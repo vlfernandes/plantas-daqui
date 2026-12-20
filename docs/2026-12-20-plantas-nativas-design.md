@@ -76,7 +76,7 @@ Cada campo tem: **valor**, **fontes** (1+), e **confiança** (`confirmado` = 2+ 
 | Rega | pouca · média · muita (após estabelecida) |
 | Porte | altura máxima adulta (m) + forma de vida (árvore, arvoreta, arbusto, erva, trepadeira, forração, palmeira, bromélia…) |
 | Crescimento | lento · médio · rápido |
-| Raiz / calçada | apta para calçada (≤ ~4–6 m, raiz não agressiva) · não recomendada · sem dados |
+| Raiz / calçada | apta para calçada (fonte de arborização urbana; raiz não agressiva) · não recomendada · sem dados — o porte decide em que calçada cabe (ver 5.4.2) |
 | Vaso ou chão | vaso · chão · ambos (+ tamanho mínimo de vaso quando houver) |
 | Solo / substrato | preferências (drenado, úmido, arenoso, argiloso, ácido…) |
 | Poda | tolera poda drástica · leve · evitar |
@@ -132,10 +132,26 @@ Sem login na v1: favoritos e "já visto" ficam salvos no próprio aparelho. **(p
 
 ### 5.4.1 Regras de publicação e cobertura (proposta — calls minhas após revisão)
 
-- **Mínimo para uma ficha contar como "curada"**: ≥1 foto com licença ok; forma de vida, porte, luz e rega preenchidos com fonte; bioma/estado da Flora do Brasil. Demais campos podem ficar "sem dados". Sem foto licenciada, a espécie fica só no catálogo até conseguirmos uma.
+- **Mínimo para uma ficha contar como "curada"** (revisto em 20/12/2026): ≥1 foto com licença ok, bioma/estado da Flora do Brasil e, conforme o tipo de planta:
+  - árvore, arbusto, palmeira → luz + porte. A rega por espécie é opcional (árvore no chão costuma viver de chuva depois de pegar); no lugar, o site mostra uma orientação geral com fonte para os primeiros meses após o plantio.
+  - trepadeira → luz + "precisa de suporte" (no lugar do porte).
+  - cacto/suculenta e erva/forração → luz + rega.
+  Demais campos podem ficar "sem dados". Sem foto licenciada, a espécie fica só no catálogo até conseguirmos uma. *(Regra proposta pelo Claude e aceita pelo idealizador.)*
+- **Pets** (decidido em 20/12/2026): "sem relatos de toxicidade" quando a espécie não aparece como tóxica nas listas completas da ASPCA **e** do Manual Veterinário MSD, as duas consultadas e citadas. Com uma só, "sem dados". O site nunca diz "segura".
 - **Filtros com "sem dados"**: uma planta só aparece num filtro (ex.: "calçada", "seguro p/ pets") se o campo tiver valor com fonte; "sem dados" nunca passa num filtro.
 - **Cobertura mínima por bioma no lançamento**: pelo menos ~20 fichas curadas em cada um dos 6 biomas (as ~200 se distribuem com peso maior em Mata Atlântica e Cerrado). Se mesmo assim houver poucos resultados, a lista mostra as curadas e, abaixo, "outras nativas da sua região (ficha em construção)" vindas do catálogo.
 - **Trocar de bioma**: permitido, com aviso visível "esta planta não é nativa da sua região"; espécies marcadas como invasoras fora da área natural (Hórus/literatura) não aparecem nesse modo.
+
+### 5.4.2 Calçada: fiação e largura (decidido em 20/12/2026)
+
+Há divergência real: árvores grandes dão mais sombra e conforto na rua, mas a maioria das ruas do Brasil tem fiação aérea. O site não toma partido: segue a regra dos manuais de arborização urbana, em que o porte aceito depende de **ter fio em cima** e da **largura da calçada**. Em vez de um selo único "serve para calçada", o filtro faz duas perguntas — *Tem fio de luz em cima? A calçada é larga?* — e explica o porquê do resultado.
+
+- Com fio: só pequeno porte.
+- Sem fio, calçada estreita: até médio porte.
+- Sem fio, calçada larga: médio e grande porte (o recomendado, pela sombra).
+- Sempre exige `calcada: apta` com fonte de arborização urbana e porte conhecido.
+
+As faixas (pequeno ≤ 5 m, médio ≤ 10 m) e o que conta como "calçada larga" são **provisórios** e serão confirmados nos manuais municipais (ex.: São Paulo) na etapa 2.
 
 ### 5.5 Curadoria a partir da internet (proposta)
 

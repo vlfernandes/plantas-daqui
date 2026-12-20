@@ -1,7 +1,7 @@
 import pytest
 from pydantic import ValidationError
 
-from nativas.ficha import Campo, Ficha, Foto, carregar_fontes, e_curada, passa_filtro, validar_ficha
+from nativas.ficha import Campo, Ficha, Foto, carregar_fontes, e_curada, passa_calcada, passa_filtro, validar_ficha
 from tests.conftest import FIX
 
 FONTES = carregar_fontes(FIX / "fontes.yaml")
@@ -37,20 +37,46 @@ def test_sem_foto_nao_e_curada():
     assert not e_curada(f)
 
 
-@pytest.mark.parametrize("campo", ["porte_m", "luz", "rega"])
-def test_sem_campo_obrigatorio_nao_e_curada(campo):
-    f = _ficha("boa.json")
-    setattr(f, campo, Campo(valor=None, confianca="sem_dados"))
-    assert not e_curada(f)
+SEM = Campo(valor=None, confianca="sem_dados")
+
+
+@pytest.mark.parametrize(
+    "tipo,obrigatorios,opcionais",
+    [
+        ("arvore", ["luz", "porte_m"], ["rega", "suporte"]),
+        ("arbusto", ["luz", "porte_m"], ["rega", "suporte"]),
+        ("palmeira", ["luz", "porte_m"], ["rega", "suporte"]),
+        ("trepadeira", ["luz", "suporte"], ["rega", "porte_m"]),
+        ("cacto_suculenta", ["luz", "rega"], ["porte_m", "suporte"]),
+        ("erva", ["luz", "rega"], ["porte_m", "suporte"]),
+    ],
+)
+def test_curada_depende_do_tipo(tipo, obrigatorios, opcionais):
+    base = _ficha("boa.json")
+    base.tipo = tipo
+    base.suporte = Campo(valor=True, citacoes=[{"fonte_id": "t1", "local": "p. 4"}], confianca="uma_fonte")
+    assert e_curada(base)
+    for campo in obrigatorios:
+        f = base.model_copy()
+        setattr(f, campo, SEM)
+        assert not e_curada(f), (tipo, campo)
+    f = base.model_copy()
+    for campo in opcionais:
+        setattr(f, campo, SEM)
+    assert e_curada(f), tipo
+
+
+def test_suporte_padrao_sem_dados():
+    assert _ficha("boa.json").suporte.confianca == "sem_dados"
 
 
 def test_sem_dados_nunca_passa_filtro():
     f = _ficha("boa.json")
-    assert passa_filtro(f, "seguro_pets") and passa_filtro(f, "calcada")
+    assert passa_filtro(f, "seguro_pets") and passa_calcada(f, tem_fio=False, larga=True)
     f.pets = Campo(valor=None, confianca="sem_dados")
     f.calcada = Campo(valor=None, confianca="sem_dados")
     assert not passa_filtro(f, "seguro_pets")
-    assert not passa_filtro(f, "calcada")
+    assert not passa_calcada(f, tem_fio=False, larga=True)
 
 
 def test_filtros_por_valor():
@@ -114,10 +140,38 @@ def test_confere_ficha_com_catalogo():
     assert validar_contra_catalogo(f, None) == ["especie_id 10560 não existe no catálogo"]
 
 
-def test_calcada_exige_porte_ate_6m():
-    f = _ficha("boa.json")  # apta e porte 6.0
-    assert passa_filtro(f, "calcada")
-    f.porte_m = Campo(valor=12.0, citacoes=[{"fonte_id": "t1", "local": "p. 1"}], confianca="uma_fonte")
-    assert not passa_filtro(f, "calcada")
-    f.porte_m = Campo(valor=None, confianca="sem_dados")
-    assert not passa_filtro(f, "calcada")
+def _porte(f, m):
+    f.porte_m = Campo(valor=m, citacoes=[{"fonte_id": "t1", "local": "p. 1"}], confianca="uma_fonte") if m else SEM
+    return f
+
+
+@pytest.mark.parametrize(
+    "porte,fio_estreita,fio_larga,sem_fio_estreita,sem_fio_larga",
+    [
+        (4.0, True, True, True, True),     # pequeno porte: serve em qualquer calçada
+        (8.0, False, False, True, True),   # médio: só sem fio
+        (12.0, False, False, False, True), # grande: só sem fio e calçada larga
+        (None, False, False, False, False),  # sem porte conhecido nunca passa
+    ],
+)
+def test_calcada_por_fio_e_largura(porte, fio_estreita, fio_larga, sem_fio_estreita, sem_fio_larga):
+    f = _porte(_ficha("boa.json"), porte)
+    assert passa_calcada(f, tem_fio=True, larga=False) is fio_estreita
+    assert passa_calcada(f, tem_fio=True, larga=True) is fio_larga
+    assert passa_calcada(f, tem_fio=False, larga=False) is sem_fio_estreita
+    assert passa_calcada(f, tem_fio=False, larga=True) is sem_fio_larga
+
+
+def test_calcada_nao_recomendada_nunca_passa():
+    f = _porte(_ficha("boa.json"), 4.0)
+    f.calcada = Campo(valor="nao_recomendada", citacoes=[{"fonte_id": "t1", "local": "p. 1"}], confianca="uma_fonte")
+    assert not passa_calcada(f, tem_fio=False, larga=True)
+
+
+def test_tipo_obrigatorio():
+    import json
+
+    d = json.loads((FIX / "fichas" / "boa.json").read_text(encoding="utf-8"))
+    del d["tipo"]
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(d)

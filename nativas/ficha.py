@@ -11,10 +11,24 @@ from pydantic import BaseModel, model_validator
 T = TypeVar("T")
 
 Confianca = Literal["confirmado", "uma_fonte", "sem_dados"]
-Filtro = Literal["calcada", "seguro_pets", "frutifera", "abelhas", "aves", "vaso"]
+Filtro = Literal["seguro_pets", "frutifera", "abelhas", "aves", "vaso"]
+Tipo = Literal["arvore", "arbusto", "palmeira", "trepadeira", "cacto_suculenta", "erva"]
 
-# Spec 5.2: "apta para calçada (≤ ~4–6 m, raiz não agressiva)".
-PORTE_MAX_CALCADA_M = 6.0
+# Calçada (decisão de 20/12/2026): o porte aceito depende de ter fiação aérea e da
+# largura da calçada, como nos manuais de arborização urbana. Faixas PROVISÓRIAS
+# (pequeno ≤5 m, médio ≤10 m): confirmar nos manuais municipais na etapa 2.
+PORTE_PEQUENO_M = 5.0
+PORTE_MEDIO_M = 10.0
+
+# Campos exigidos para "curada", além de ≥1 foto, por tipo de planta (decisão de 20/12/2026).
+OBRIGATORIOS_POR_TIPO: dict[str, tuple[str, ...]] = {
+    "arvore": ("luz", "porte_m"),
+    "arbusto": ("luz", "porte_m"),
+    "palmeira": ("luz", "porte_m"),
+    "trepadeira": ("luz", "suporte"),
+    "cacto_suculenta": ("luz", "rega"),
+    "erva": ("luz", "rega"),
+}
 
 
 class Fonte(BaseModel):
@@ -72,11 +86,13 @@ class Ficha(BaseModel):
     especie_id: int
     nome: str
     nome_popular_principal: str
+    tipo: Tipo
     resumo: str
     fotos: list[Foto]
     luz: Campo[list[Luz]]
     rega: Campo[Literal["pouca", "media", "muita"]]
     porte_m: Campo[float]
+    suporte: Campo[bool] = Campo(confianca="sem_dados")  # trepadeira precisa de apoio (cerca, pérgola)
     crescimento: Campo[Literal["lento", "medio", "rapido"]]
     calcada: Campo[Literal["apta", "nao_recomendada"]]
     vaso_ou_chao: Campo[Literal["vaso", "chao", "ambos"]]
@@ -134,12 +150,12 @@ def validar_contra_catalogo(ficha: Ficha, especie) -> list[str]:
 
 
 def e_curada(ficha: Ficha) -> bool:
-    return bool(ficha.fotos) and all(c.tem_valor for c in (ficha.porte_m, ficha.luz, ficha.rega))
+    obrigatorios = OBRIGATORIOS_POR_TIPO[ficha.tipo]
+    return bool(ficha.fotos) and all(getattr(ficha, c).tem_valor for c in obrigatorios)
 
 
 def passa_filtro(ficha: Ficha, filtro: Filtro) -> bool:
     regras = {
-        "calcada": (ficha.calcada, lambda v: v == "apta"),
         "seguro_pets": (ficha.pets, lambda v: v == "sem_relatos"),
         "frutifera": (ficha.frutifera, lambda v: v is True),
         "abelhas": (ficha.abelhas, lambda v: len(v) > 0),
@@ -147,8 +163,17 @@ def passa_filtro(ficha: Ficha, filtro: Filtro) -> bool:
         "vaso": (ficha.vaso_ou_chao, lambda v: v in ("vaso", "ambos")),
     }
     campo, regra = regras[filtro]
-    if not (campo.tem_valor and regra(campo.valor)):
+    return campo.tem_valor and regra(campo.valor)
+
+
+def passa_calcada(ficha: Ficha, *, tem_fio: bool, larga: bool) -> bool:
+    """Fonte indica calçada E porte conhecido cabe na situação.
+
+    Com fio em cima: só pequeno porte. Sem fio: médio; e grande se a calçada for larga.
+    """
+    if not (ficha.calcada.tem_valor and ficha.calcada.valor == "apta" and ficha.porte_m.tem_valor):
         return False
-    if filtro == "calcada":  # fonte indica calçada E porte conhecido dentro do limite do spec
-        return ficha.porte_m.tem_valor and ficha.porte_m.valor <= PORTE_MAX_CALCADA_M
-    return True
+    porte = ficha.porte_m.valor
+    if tem_fio:
+        return porte <= PORTE_PEQUENO_M
+    return larga or porte <= PORTE_MEDIO_M

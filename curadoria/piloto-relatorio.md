@@ -6,6 +6,8 @@ Processo: 1 agente de extração por espécie (em paralelo) → 1 agente revisor
 
 **10 fichas válidas · 6 curadas · 4 não curadas** — meta era ≥7. Não batemos.
 
+> **Atualização 20/12/2026:** com a regra de "curada" por tipo de planta (abaixo, item 1), o piloto fica com **8 curadas**: entram pequizeiro e ipê-amarelo. Continuam fora o mandacaru (falta luz para o cacto adulto) e o cipó-de-são-joão (falta fonte de "precisa de suporte"). Decisões dos itens 1–3 registradas no design doc (5.4.1 e 5.4.2).
+
 | Ficha | Curada? | sem_dados | O que faltou para curar | Alertas registrados pelo revisor |
 |---|---|---|---|---|
 | pitangueira | ✅ | 2 | — | invasora na Flórida; 3 divergências (rega, crescimento, calçada) |

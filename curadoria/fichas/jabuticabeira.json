@@ -2,106 +2,221 @@
   "especie_id": 37142,
   "nome": "Plinia peruviana",
   "nome_popular_principal": "jabuticabeira",
+  "tipo": "arvore",
   "resumo": "Árvore da Mata Atlântica famosa por dar flores e frutos pretos e doces grudados direto no tronco e nos galhos grossos. Cresce devagar, aceita sol ou meia-sombra, pode ficar anos em vaso grande e atrai abelhas e muitas aves ao quintal.",
   "fotos": [
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23791778/medium.jpeg", "autor": "(c) Douglas, some rights reserved (CC BY), uploaded by Douglas", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/23791778"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989576/medium.jpeg", "autor": "(c) E. Goossen, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/323989576"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989609/medium.jpeg", "autor": "(c) E. Goossen, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/323989609"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989627/medium.jpeg", "autor": "(c) E. Goossen, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/323989627"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989659/medium.jpeg", "autor": "(c) E. Goossen, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/323989659"}
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23791778/medium.jpeg",
+      "autor": "(c) Douglas, some rights reserved (CC BY), uploaded by Douglas",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/23791778"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989576/medium.jpeg",
+      "autor": "(c) E. Goossen, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/323989576"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989609/medium.jpeg",
+      "autor": "(c) E. Goossen, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/323989609"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989627/medium.jpeg",
+      "autor": "(c) E. Goossen, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/323989627"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323989659/medium.jpeg",
+      "autor": "(c) E. Goossen, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/323989659"
+    }
   ],
   "luz": {
-    "valor": ["sol_pleno", "meia_sombra"],
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
     "citacoes": [
-      {"fonte_id": "moura-2022-sombra-jabuticabeira", "local": "resumo (mudas de P. peruviana crescem melhor a pleno sol e com 30% de sombra)"},
-      {"fonte_id": "uf-ifas-hs1519", "local": "seção Climate, p. 4 (prefere sombra parcial, tolera sol pleno)"}
+      {
+        "fonte_id": "moura-2022-sombra-jabuticabeira",
+        "local": "resumo (mudas de P. peruviana crescem melhor a pleno sol e com 30% de sombra)"
+      },
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seção Climate, p. 4 (prefere sombra parcial, tolera sol pleno)"
+      }
     ],
     "confianca": "confirmado"
   },
   "rega": {
     "valor": "muita",
     "citacoes": [
-      {"fonte_id": "uf-ifas-hs1519", "local": "seção Irrigation, p. 3 (solo sempre úmido; pouca tolerância à seca)"}
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seção Irrigation, p. 3 (solo sempre úmido; pouca tolerância à seca)"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 15,
     "citacoes": [
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 121 (árvore de 10 m a 15 m, RS)"},
-      {"fonte_id": "uf-ifas-hs1519", "local": "Introduction, p. 1 (até 50 pés no Brasil; 10–15 pés em cultivo na Flórida)"}
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 121 (árvore de 10 m a 15 m, RS)"
+      },
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "Introduction, p. 1 (até 50 pés no Brasil; 10–15 pés em cultivo na Flórida)"
+      }
     ],
     "confianca": "confirmado"
   },
   "crescimento": {
     "valor": "lento",
     "citacoes": [
-      {"fonte_id": "uf-ifas-hs1519", "local": "Introduction, p. 1; Summary, p. 6"},
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 121 (velocidade de crescimento em viveiro: lenta)"}
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "Introduction, p. 1; Summary, p. 6"
+      },
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 121 (velocidade de crescimento em viveiro: lenta)"
+      }
     ],
     "confianca": "confirmado"
   },
-  "calcada": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "calcada": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "vaso_ou_chao": {
     "valor": "ambos",
     "citacoes": [
-      {"fonte_id": "uf-ifas-hs1519", "local": "seção Planting, p. 2 (no chão ou em vaso por longos períodos)"},
-      {"fonte_id": "bezerra-2022-jabuticaba-vaso", "local": "resumo (cultivo em vaso)"}
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seção Planting, p. 2 (no chão ou em vaso por longos períodos)"
+      },
+      {
+        "fonte_id": "bezerra-2022-jabuticaba-vaso",
+        "local": "resumo (cultivo em vaso)"
+      }
     ],
     "confianca": "confirmado"
   },
   "solo": {
-    "valor": ["ácido", "arenoso ou franco", "sempre úmido", "com matéria orgânica"],
+    "valor": [
+      "ácido",
+      "arenoso ou franco",
+      "sempre úmido",
+      "com matéria orgânica"
+    ],
     "citacoes": [
-      {"fonte_id": "uf-ifas-hs1519", "local": "seções Planting, p. 2 (pH 5–6, textura arenosa ou franca, matéria orgânica) e Irrigation, p. 3 (solo sempre úmido)"},
-      {"fonte_id": "bezerra-2022-jabuticaba-vaso", "local": "resumo (em vaso, melhor mistura: solo + areia + composto orgânico; só apoia 'com matéria orgânica')"}
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seções Planting, p. 2 (pH 5–6, textura arenosa ou franca, matéria orgânica) e Irrigation, p. 3 (solo sempre úmido)"
+      },
+      {
+        "fonte_id": "bezerra-2022-jabuticaba-vaso",
+        "local": "resumo (em vaso, melhor mistura: solo + areia + composto orgânico; só apoia 'com matéria orgânica')"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "poda": {
     "valor": "leve",
     "citacoes": [
-      {"fonte_id": "uf-ifas-hs1519", "local": "seção Pruning, p. 3–4 (poda leve de galhos fracos/secos; evitar cortar galhos grandes)"}
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seção Pruning, p. 3–4 (poda leve de galhos fracos/secos; evitar cortar galhos grandes)"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "propagacao": {
-    "valor": ["semente", "alporquia"],
+    "valor": [
+      "semente",
+      "alporquia"
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 121 (semeadura direta no saquinho)"},
-      {"fonte_id": "silva-2019-propagacao-jabuticabeira", "local": "seções de propagação por sementes e por alporquia; considerações finais"},
-      {"fonte_id": "uf-ifas-hs1519", "local": "seção Planting, p. 2 (semente é o método mais usado; enxertia e alporquia também)"}
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 121 (semeadura direta no saquinho)"
+      },
+      {
+        "fonte_id": "silva-2019-propagacao-jabuticabeira",
+        "local": "seções de propagação por sementes e por alporquia; considerações finais"
+      },
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seção Planting, p. 2 (semente é o método mais usado; enxertia e alporquia também)"
+      }
     ],
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": [9],
+    "valor": [
+      9
+    ],
     "citacoes": [
-      {"fonte_id": "malerbo-souza-2004-abelhas-jabuticabeira", "local": "Material e métodos, p. 2 (floradas de setembro de 1990 e 1991, Jaboticabal, SP; como Myrciaria cauliflora)"}
+      {
+        "fonte_id": "malerbo-souza-2004-abelhas-jabuticabeira",
+        "local": "Material e métodos, p. 2 (floradas de setembro de 1990 e 1991, Jaboticabal, SP; como Myrciaria cauliflora)"
+      }
     ],
     "confianca": "uma_fonte"
   },
-  "frutificacao_meses": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "frutificacao_meses": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "frutifera": {
     "valor": true,
     "citacoes": [
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 121 (usos: frutífera)"},
-      {"fonte_id": "uf-ifas-hs1519", "local": "seção Harvest and Use, p. 4"}
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 121 (usos: frutífera)"
+      },
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "seção Harvest and Use, p. 4"
+      }
     ],
     "confianca": "confirmado"
   },
   "pets": {
     "valor": "sem_relatos",
     "citacoes": [
-      {"fonte_id": "aspca-plantas", "local": "listas de plantas para cães e gatos (consultadas em 20/12/2026): jabuticaba/Plinia/Myrciaria não consta"},
-      {"fonte_id": "msd-vet-plantas", "local": "tabela de plantas domésticas e ornamentais tóxicas (consultada em 20/12/2026): não consta"}
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas de plantas para cães e gatos (consultadas em 20/12/2026): jabuticaba/Plinia/Myrciaria não consta"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela de plantas domésticas e ornamentais tóxicas (consultada em 20/12/2026): não consta"
+      }
     ],
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": ["Apis mellifera (abelha-europeia)", "Tetragonisca angustula (jataí)", "Chloralictus sp.", "Trigona spinipes (arapuá)"],
+    "valor": [
+      "Apis mellifera (abelha-europeia)",
+      "Tetragonisca angustula (jataí)",
+      "Chloralictus sp.",
+      "Trigona spinipes (arapuá)"
+    ],
     "citacoes": [
-      {"fonte_id": "malerbo-souza-2004-abelhas-jabuticabeira", "local": "resumo, p. 1 (Jaboticabal, SP; como Myrciaria cauliflora, sin. de P. peruviana)"}
+      {
+        "fonte_id": "malerbo-souza-2004-abelhas-jabuticabeira",
+        "local": "resumo, p. 1 (Jaboticabal, SP; como Myrciaria cauliflora, sin. de P. peruviana)"
+      }
     ],
     "confianca": "uma_fonte"
   },
@@ -120,11 +235,18 @@
       "Thraupis episcopus (sanhaço-da-amazônia)"
     ],
     "citacoes": [
-      {"fonte_id": "atlantic-frugivory", "local": "registros com Plant_Species = Plinia cauliflora, sin. de P. peruviana (IDs 2700, 5373–5381, 7045); registros de Myrciaria trunciflora excluídos"}
+      {
+        "fonte_id": "atlantic-frugivory",
+        "local": "registros com Plant_Species = Plinia cauliflora, sin. de P. peruviana (IDs 2700, 5373–5381, 7045); registros de Myrciaria trunciflora excluídos"
+      }
     ],
     "confianca": "uma_fonte"
   },
-  "borboletas": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "videos": [],
   "revisado_em": "2026-12-20",
   "revisao_notas": "Revisão independente em 20/12/2026. Sinonímia checada em data/raw/flora/taxon.txt: P. cauliflora, P. jaboticaba, Myrciaria cauliflora e M. jaboticaba = P. peruviana; P. trunciflora (jabuticaba-de-cabinho) é espécie aceita distinta. CONFIRMADO nas fontes: luz (Moura 2022, sementes de Clevelândia-PR, conceito Flora do Brasil 2020; UF/IFAS HS1519 p. 4), rega, porte (Embrapa p. 121 impressa = marcador 122; IFAS p. 1; Malerbo cita 8–12 m), crescimento, vaso_ou_chao, solo, poda, propagação (Silva 2019 trata sobretudo P. cauliflora e P. jaboticaba), frutífera, pets (ASPCA cães e gatos e MSD Vet conferidos: gênero não consta), abelhas (Malerbo 2004) e as 11 aves (ATLANTIC-FRUGIVORY, conferido no CSV). MUDANÇAS: (1) removida a fonte altmann-2019 de floração e frutificação: o artigo usa o conceito de Sobral et al. 2015 (P. peruviana com sinônimo P. trunciflora, e P. cauliflora separada no mesmo pomar), então as plantas estudadas equivalem a P. trunciflora na Flora atual. Floração caiu para uma_fonte e frutificação para sem_dados. (2) removida a citação genérica da Embrapa ('apícola', 'atrativa a avifauna') de abelhas e aves, porque ela não lista espécies; o mesmo vale para os locais de solo e propagação, que foram detalhados. OBSERVAÇÕES: a floração varia com a região, e o IFAS diz que a árvore frutifica mais de uma vez por ano, então [9] é só o registro de Jaboticabal-SP. Calçada ficou sem_dados: o IFAS só recomenda evitar entradas de garagem porque os frutos caídos mancham, o que não equivale a uma indicação para calçada. O IFAS (p. 1) avalia a espécie como não invasora na Flórida. Não há relato de ameaça, mas a Portaria MMA 148/2022 não pôde ser aberta para conferir. Ressalva: Embrapa (2023) e IFAS usam o nome P. peruviana / P. cauliflora sem descrever o conceito. O IFAS também cobre cultivares de outras espécies, mas os dados citados são gerais da jabuticaba."

@@ -14,12 +14,13 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 4. Procure **contradições** em outras fontes da biblioteca ou em uma busca rápida na web (fontes confiáveis, mesmas regras da extração). Se achar uma contradição relevante que não consiga resolver, deixe o valor mais conservador e registre `DIVERGENTE: <campo> — <o que cada fonte diz>` em `revisao_notas`.
 
 ## Campos de risco — regra dura
-- `pets`, `calcada`: só ficam com valor se a citação disser isso **explicitamente** para esta espécie. `sem_relatos` exige que as fontes de toxicologia consultadas estejam citadas.
+- `pets`, `calcada`: só ficam com valor se a citação disser isso **explicitamente** para esta espécie. `sem_relatos` exige as **duas** listas citadas (`aspca-plantas` e `msd-vet-plantas`) e que você confira que a espécie/gênero não aparece como tóxica em nenhuma; com uma só, rebaixe para `sem_dados`. `calcada: apta` precisa de fonte de arborização urbana — o porte decide depois se serve com fiação ou calçada estreita, então confira `porte_m` com cuidado.
 - Se a espécie for conhecida como **invasora** fora da sua área natural, ou **ameaçada** (Portaria MMA), registre isso em `revisao_notas` com a fonte.
 
 ## Também confira
 - `resumo`: correto, simples, sem frases copiadas das fontes.
 - `nome_popular_principal`: razoável para o Brasil.
+- `tipo`: bate com a forma de vida da Flora do Brasil.
 - `fotos`: todas com `licenca` em cc0/cc-by/cc-by-sa e `origem` no iNaturalist; se uma foto claramente não mostrar a planta (ex.: só um inseto), remova-a.
 - Nenhuma fonte citada com `status: indisponivel` sem que você tenha conseguido conferir.
 
