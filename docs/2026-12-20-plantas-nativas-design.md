@@ -146,12 +146,15 @@ Sem login na v1: favoritos e "já visto" ficam salvos no próprio aparelho. **(p
 
 Há divergência real: árvores grandes dão mais sombra e conforto na rua, mas a maioria das ruas do Brasil tem fiação aérea. O site não toma partido: segue a regra dos manuais de arborização urbana, em que o porte aceito depende de **ter fio em cima** e da **largura da calçada**. Em vez de um selo único "serve para calçada", o filtro faz duas perguntas — *Tem fio de luz em cima? A calçada é larga?* — e explica o porquê do resultado.
 
-- Com fio: só pequeno porte.
-- Sem fio, calçada estreita: até médio porte.
-- Sem fio, calçada larga: médio e grande porte (o recomendado, pela sombra).
+Regra (confirmada em `curadoria/pesquisa/calcada.md`, 12 manuais lidos):
+
+- Calçada com menos de 1,90 m: nenhuma árvore (SP, Rio).
+- Com fio, ou calçada com menos de 3 m: só pequeno porte (até 5 m — BH DN 69/2010 e Rio FPJ 003/2025).
+- Sem fio, calçada de 3 m a 5 m: até médio porte (até 10 m).
+- Sem fio, calçada de 5 m ou mais: grande porte também (Curitiba PMAU 2026, o critério mais cauteloso; Rio e Cemig 2022 já aceitam com 3 m).
 - Sempre exige `calcada: apta` com fonte de arborização urbana e porte conhecido.
 
-As faixas (pequeno ≤ 5 m, médio ≤ 10 m) e o que conta como "calçada larga" são **provisórios** e serão confirmados nos manuais municipais (ex.: São Paulo) na etapa 2.
+O site pergunta "tem fio em cima?" e a largura da calçada (em faixas simples: menos de 1,90 m · até 3 m · 3 a 5 m · mais de 5 m). SP e Cemig aceitam árvore grande sob a fiação só com poda de condução por técnico — fora do alcance do público do site, por isso não entra na regra.
 
 ### 5.5 Curadoria a partir da internet (proposta)
 

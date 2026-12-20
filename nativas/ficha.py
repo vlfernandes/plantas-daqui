@@ -14,11 +14,15 @@ Confianca = Literal["confirmado", "uma_fonte", "sem_dados"]
 Filtro = Literal["seguro_pets", "frutifera", "abelhas", "aves", "vaso"]
 Tipo = Literal["arvore", "arbusto", "palmeira", "trepadeira", "cacto_suculenta", "erva"]
 
-# Calçada (decisão de 20/12/2026): o porte aceito depende de ter fiação aérea e da
-# largura da calçada, como nos manuais de arborização urbana. Faixas PROVISÓRIAS
-# (pequeno ≤5 m, médio ≤10 m): confirmar nos manuais municipais na etapa 2.
+# Calçada (decisão de 20/12/2026, faixas confirmadas em curadoria/pesquisa/calcada.md):
+# porte pequeno ≤ 5 m e médio ≤ 10 m (DN COMAM 69/2010 BH, art. 2º; Portaria FPJ 003/2025 Rio, art. 14);
+# calçada < 1,90 m não recebe árvore (SP, Rio); com fio ou calçada < 3 m → só pequeno;
+# sem fio: ≥ 3 m → até médio, ≥ 5 m → grande (Curitiba PMAU 2026, Tab. 31; o critério mais cauteloso).
 PORTE_PEQUENO_M = 5.0
 PORTE_MEDIO_M = 10.0
+LARGURA_MIN_CALCADA_M = 1.90
+LARGURA_MEDIO_M = 3.0
+LARGURA_GRANDE_M = 5.0
 
 # Campos exigidos para "curada", além de ≥1 foto, por tipo de planta (decisão de 20/12/2026).
 OBRIGATORIOS_POR_TIPO: dict[str, tuple[str, ...]] = {
@@ -194,17 +198,20 @@ def passa_filtro(ficha: Ficha, filtro: Filtro) -> bool:
     return campo.tem_valor and regra(campo.valor)
 
 
-def passa_calcada(ficha: Ficha, *, tem_fio: bool, larga: bool) -> bool:
-    """Fonte indica calçada E porte conhecido cabe na situação.
-
-    Com fio em cima: só pequeno porte. Sem fio: médio; e grande se a calçada for larga.
-    """
+def passa_calcada(ficha: Ficha, *, tem_fio: bool, largura_m: float) -> bool:
+    """Fonte indica calçada E o porte conhecido cabe na fiação e na largura informadas."""
     if not (ficha.calcada.tem_valor and ficha.calcada.valor == "apta" and ficha.porte_m.tem_valor):
         return False
+    if largura_m < LARGURA_MIN_CALCADA_M:
+        return False
     porte = ficha.porte_m.valor
+    if porte <= PORTE_PEQUENO_M:
+        return True
     if tem_fio:
-        return porte <= PORTE_PEQUENO_M
-    return larga or porte <= PORTE_MEDIO_M
+        return False
+    if porte <= PORTE_MEDIO_M:
+        return largura_m >= LARGURA_MEDIO_M
+    return largura_m >= LARGURA_GRANDE_M
 
 
 def nomes_populares_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:

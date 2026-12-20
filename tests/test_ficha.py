@@ -72,11 +72,11 @@ def test_suporte_padrao_sem_dados():
 
 def test_sem_dados_nunca_passa_filtro():
     f = _ficha("boa.json")
-    assert passa_filtro(f, "seguro_pets") and passa_calcada(f, tem_fio=False, larga=True)
+    assert passa_filtro(f, "seguro_pets") and passa_calcada(f, tem_fio=False, largura_m=6.0)
     f.pets = Campo(valor=None, confianca="sem_dados")
     f.calcada = Campo(valor=None, confianca="sem_dados")
     assert not passa_filtro(f, "seguro_pets")
-    assert not passa_calcada(f, tem_fio=False, larga=True)
+    assert not passa_calcada(f, tem_fio=False, largura_m=6.0)
 
 
 def test_filtros_por_valor():
@@ -146,26 +146,28 @@ def _porte(f, m):
 
 
 @pytest.mark.parametrize(
-    "porte,fio_estreita,fio_larga,sem_fio_estreita,sem_fio_larga",
+    "porte,tem_fio,largura,esperado",
     [
-        (4.0, True, True, True, True),     # pequeno porte: serve em qualquer calçada
-        (8.0, False, False, True, True),   # médio: só sem fio
-        (12.0, False, False, False, True), # grande: só sem fio e calçada larga
-        (None, False, False, False, False),  # sem porte conhecido nunca passa
+        (4.0, False, 1.80, False),  # < 1,90 m: nenhuma árvore (SP, Rio)
+        (4.0, True, 2.0, True),     # pequeno serve com fio
+        (8.0, True, 6.0, False),    # com fio, só pequeno (mesmo em calçada larga)
+        (8.0, False, 2.5, False),   # estreita (< 3 m): só pequeno
+        (8.0, False, 3.0, True),    # 3–5 m sem fio: até médio
+        (12.0, False, 4.9, False),  # grande exige ≥ 5 m (Curitiba 2026)
+        (12.0, False, 5.0, True),
+        (5.0, False, 1.9, True),    # limites inclusivos
+        (None, False, 6.0, False),  # porte desconhecido nunca passa
     ],
 )
-def test_calcada_por_fio_e_largura(porte, fio_estreita, fio_larga, sem_fio_estreita, sem_fio_larga):
+def test_calcada_por_fio_e_largura(porte, tem_fio, largura, esperado):
     f = _porte(_ficha("boa.json"), porte)
-    assert passa_calcada(f, tem_fio=True, larga=False) is fio_estreita
-    assert passa_calcada(f, tem_fio=True, larga=True) is fio_larga
-    assert passa_calcada(f, tem_fio=False, larga=False) is sem_fio_estreita
-    assert passa_calcada(f, tem_fio=False, larga=True) is sem_fio_larga
+    assert passa_calcada(f, tem_fio=tem_fio, largura_m=largura) is esperado
 
 
 def test_calcada_nao_recomendada_nunca_passa():
     f = _porte(_ficha("boa.json"), 4.0)
     f.calcada = Campo(valor="nao_recomendada", citacoes=[{"fonte_id": "t1", "local": "p. 1"}], confianca="uma_fonte")
-    assert not passa_calcada(f, tem_fio=False, larga=True)
+    assert not passa_calcada(f, tem_fio=False, largura_m=6.0)
 
 
 def test_tipo_obrigatorio():
