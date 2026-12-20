@@ -113,14 +113,16 @@ def especies_para_municipio(
     biomas = list(dict.fromkeys([*municipio.biomas, *biomas_extra]))
     marcas = ",".join("?" * len(biomas))
     sql = f"""
-        SELECT * FROM especie WHERE id IN (
-            SELECT es.especie_id FROM especie_estado es
-            JOIN especie_bioma eb ON eb.especie_id = es.especie_id
-            WHERE es.uf = ? AND eb.bioma IN ({marcas})
-        ) ORDER BY nome
+        SELECT * FROM especie e WHERE e.id IN (
+            SELECT eb.especie_id FROM especie_bioma eb WHERE eb.bioma IN ({marcas})
+        ) AND (
+            e.id IN (SELECT especie_id FROM especie_estado WHERE uf = ?)
+            -- sem informação de estado na Flora: casa só pelo bioma
+            OR NOT EXISTS (SELECT 1 FROM especie_estado es WHERE es.especie_id = e.id)
+        ) ORDER BY e.nome
     """
     with closing(_conectar(db_path)) as con:
-        return [_especie(r) for r in con.execute(sql, (municipio.uf, *biomas))]
+        return [_especie(r) for r in con.execute(sql, (*biomas, municipio.uf))]
 
 
 def buscar_por_nome(db_path: Path, termo: str, limite: int = 20) -> list[Especie]:

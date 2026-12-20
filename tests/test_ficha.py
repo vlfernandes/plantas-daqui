@@ -100,3 +100,24 @@ def test_mesmo_id_com_url_diferente_e_erro(tmp_path):
     _yaml(tmp_path / "fontes.d" / "y.yaml", "x", "https://outra")
     with pytest.raises(ValueError, match="x"):
         carregar_fontes(tmp_path / "fontes.yaml")
+
+
+def test_confere_ficha_com_catalogo():
+    from nativas.ficha import validar_contra_catalogo
+    from nativas.flora import load_native_species
+
+    pitanga = {e.id: e for e in load_native_species(FIX / "flora")}[10560]
+    f = _ficha("boa.json")
+    assert validar_contra_catalogo(f, pitanga) == []
+    f.nome = "Eugenia uniflora L."
+    assert validar_contra_catalogo(f, pitanga) == ["nome 'Eugenia uniflora L.' difere do catálogo: 'Eugenia uniflora'"]
+    assert validar_contra_catalogo(f, None) == ["especie_id 10560 não existe no catálogo"]
+
+
+def test_calcada_exige_porte_ate_6m():
+    f = _ficha("boa.json")  # apta e porte 6.0
+    assert passa_filtro(f, "calcada")
+    f.porte_m = Campo(valor=12.0, citacoes=[{"fonte_id": "t1", "local": "p. 1"}], confianca="uma_fonte")
+    assert not passa_filtro(f, "calcada")
+    f.porte_m = Campo(valor=None, confianca="sem_dados")
+    assert not passa_filtro(f, "calcada")

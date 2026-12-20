@@ -18,7 +18,7 @@ def test_especies_por_municipio_multibioma(tmp_path):
         Municipio(2927408, "Salvador", "BA", ("Mata Atlântica", "Caatinga")),
     ])
     assert [e.id for e in especies_para_municipio(db, 3205309)] == [10560]
-    assert [e.id for e in especies_para_municipio(db, 2927408)] == [901]
+    assert [e.id for e in especies_para_municipio(db, 2927408)] == [901, 904]
 
 
 def test_bioma_extra(tmp_path):
@@ -65,3 +65,12 @@ def test_palavra_inteira_antes_de_prefixo(tmp_path):
         _esp(3, "Carapichea ipecacuanha", ()),
     ], [], db)
     assert [e.id for e in buscar_por_nome(db, "ipe")] == [2, 1, 3]
+
+
+def test_especie_sem_estado_casa_so_pelo_bioma(tmp_path):
+    db = _db(tmp_path, [
+        Municipio(2611101, "Petrolina", "PE", ("Caatinga",)),
+        Municipio(3205309, "Vitória", "ES", ("Mata Atlântica",)),
+    ])
+    assert 904 in [e.id for e in especies_para_municipio(db, 2611101)]
+    assert 904 not in [e.id for e in especies_para_municipio(db, 3205309)]

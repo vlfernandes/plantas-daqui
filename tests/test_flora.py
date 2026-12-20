@@ -8,7 +8,7 @@ def _por_id():
 
 
 def test_carrega_so_nativas_aceitas_vasculares():
-    assert set(_por_id()) == {10560, 901}
+    assert set(_por_id()) == {10560, 901, 904}
 
 
 def test_campos_da_pitangueira():
@@ -31,3 +31,10 @@ def test_estados_so_onde_e_nativa():
     assert e.biomas == ("Caatinga",)
     assert e.endemica is True
     assert e.formas_vida == ()
+
+
+def test_nativa_sem_estado_nao_guarda_uf_vazia():
+    e = _por_id()[904]
+    assert e.estados == ()
+    assert e.biomas == ("Caatinga",)
+    assert e.endemica is True

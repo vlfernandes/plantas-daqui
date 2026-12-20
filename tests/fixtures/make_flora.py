@@ -22,6 +22,7 @@ rows = [
     taxon(900, "Exotica sp. A", "Angiospermas", "Plantae", "Fabaceae", "Exotica", "sp", "ESPECIE", "A", "NOME_ACEITO"),
     taxon(901, "Mista baiana B", "Angiospermas", "Plantae", "Cactaceae", "Mista", "baiana", "ESPECIE", "B", "NOME_ACEITO"),
     taxon(902, "Alga nativa C", "Algas", "Plantae", "Algaceae", "Alga", "nativa", "ESPECIE", "C", "NOME_ACEITO"),
+    taxon(904, "Pais semestado D", "Angiospermas", "Plantae", "Cactaceae", "Pais", "semestado", "ESPECIE", "D", "NOME_ACEITO"),
     taxon(903, "Eugenia L.", "Angiospermas", "Plantae", "Myrtaceae", "Eugenia", "", "GENERO", "L.", "NOME_ACEITO"),
 ]
 (D / "taxon.txt").write_text(HDR + "\n" + "\n".join(rows) + "\n", encoding="utf-8")
@@ -36,6 +37,7 @@ dist = [
     '901\tBR-BA\tBR\tNativa\t{"endemism":"Endemica","phytogeographicDomain":["Caatinga"]}',
     '901\tBR-SP\tBR\tExótica\t{"endemism":"Não endemica","phytogeographicDomain":["Mata Atlântica"]}',
     '902\tBR-RJ\tBR\tNativa\t{"endemism":"Não endemica","phytogeographicDomain":["Mata Atlântica"]}',
+    '904\t\tBR\tNativa\t{"endemism":"Endemica","phytogeographicDomain":["Caatinga"]}',
     '903\tBR-RJ\tBR\tNativa\t{"endemism":"Não endemica","phytogeographicDomain":["Mata Atlântica"]}',
 ]
 (D / "distribution.txt").write_text("\n".join(dist) + "\n", encoding="utf-8")

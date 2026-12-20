@@ -14,14 +14,19 @@ sys.path.insert(0, str(RAIZ))
 
 from pydantic import ValidationError  # noqa: E402
 
-from nativas.ficha import Ficha, carregar_fontes, e_curada, validar_ficha  # noqa: E402
+from nativas.ficha import Ficha, carregar_fontes, e_curada, validar_contra_catalogo, validar_ficha  # noqa: E402
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--fichas", type=Path, default=RAIZ / "curadoria" / "fichas")
     ap.add_argument("--fontes", type=Path, default=RAIZ / "curadoria" / "fontes.yaml")
+    ap.add_argument("--catalogo", type=Path, default=RAIZ / "data" / "catalogo.sqlite",
+                    help="confere id e nome com o catálogo (pulado se o arquivo não existir)")
     args = ap.parse_args()
+    get_especie = None
+    if args.catalogo.exists():
+        from nativas.catalogo import get_especie
 
     fontes = carregar_fontes(args.fontes)
     arquivos = sorted(args.fichas.glob("*.json"))
@@ -36,6 +41,8 @@ def main() -> int:
                 print(f"    {'.'.join(map(str, err['loc']))}: {err['msg']}")
             continue
         erros = validar_ficha(ficha, fontes)
+        if get_especie is not None:
+            erros += validar_contra_catalogo(ficha, get_especie(args.catalogo, ficha.especie_id))
         if erros:
             invalidas += 1
             print(f"{arq.name}: ERRO")

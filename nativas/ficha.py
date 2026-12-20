@@ -13,6 +13,9 @@ T = TypeVar("T")
 Confianca = Literal["confirmado", "uma_fonte", "sem_dados"]
 Filtro = Literal["calcada", "seguro_pets", "frutifera", "abelhas", "aves", "vaso"]
 
+# Spec 5.2: "apta para calçada (≤ ~4–6 m, raiz não agressiva)".
+PORTE_MAX_CALCADA_M = 6.0
+
 
 class Fonte(BaseModel):
     id: str
@@ -121,6 +124,15 @@ def validar_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
     return [f"citação para fonte desconhecida: {f}" for f in desconhecidas]
 
 
+def validar_contra_catalogo(ficha: Ficha, especie) -> list[str]:
+    """Confere id e nome da ficha com a espécie do catálogo (`Especie` ou None)."""
+    if especie is None:
+        return [f"especie_id {ficha.especie_id} não existe no catálogo"]
+    if ficha.nome != especie.nome:
+        return [f"nome {ficha.nome!r} difere do catálogo: {especie.nome!r}"]
+    return []
+
+
 def e_curada(ficha: Ficha) -> bool:
     return bool(ficha.fotos) and all(c.tem_valor for c in (ficha.porte_m, ficha.luz, ficha.rega))
 
@@ -135,4 +147,8 @@ def passa_filtro(ficha: Ficha, filtro: Filtro) -> bool:
         "vaso": (ficha.vaso_ou_chao, lambda v: v in ("vaso", "ambos")),
     }
     campo, regra = regras[filtro]
-    return campo.tem_valor and regra(campo.valor)
+    if not (campo.tem_valor and regra(campo.valor)):
+        return False
+    if filtro == "calcada":  # fonte indica calçada E porte conhecido dentro do limite do spec
+        return ficha.porte_m.tem_valor and ficha.porte_m.valor <= PORTE_MAX_CALCADA_M
+    return True

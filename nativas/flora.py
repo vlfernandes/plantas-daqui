@@ -60,12 +60,14 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
     estados: dict[int, list[str]] = defaultdict(list)
     biomas: dict[int, set[str]] = defaultdict(set)
     endemica: dict[int, bool] = defaultdict(bool)
+    nativas: set[int] = set()
     for r in _linhas(dwca_dir / "distribution.txt"):
         i = int(r["id"])
         if i not in candidatos or r["establishmentMeans"] != "Nativa":
             continue
-        uf = r["locationID"].removeprefix("BR-")
-        if uf not in estados[i]:
+        nativas.add(i)
+        uf = (r["locationID"] or "").removeprefix("BR-")
+        if uf and uf not in estados[i]:  # linha sem estado = ocorrência só no nível do país
             estados[i].append(uf)
         obs = _json(r["occurrenceRemarks"])
         biomas[i].update(obs.get("phytogeographicDomain", []))
@@ -96,5 +98,5 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
             **dados,
         )
         for i, dados in candidatos.items()
-        if estados.get(i)
+        if i in nativas
     ]

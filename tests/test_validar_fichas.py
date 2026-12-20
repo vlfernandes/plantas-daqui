@@ -29,3 +29,24 @@ def test_invalida_sai_um(tmp_path):
     assert r.returncode == 1
     assert "fonte_inexistente.json: ERRO" in r.stdout
     assert "confirmado_uma_fonte.json: ERRO" in r.stdout
+
+
+def test_com_catalogo_pega_nome_errado(tmp_path):
+    import json
+
+    from nativas.catalogo import construir_catalogo
+    from nativas.flora import load_native_species
+
+    db = tmp_path / "c.sqlite"
+    construir_catalogo(load_native_species(FIX / "flora"), [], db)
+    fichas = tmp_path / "fichas"
+    fichas.mkdir()
+    d = json.loads((FIX / "fichas" / "boa.json").read_text(encoding="utf-8"))
+    d["nome"] = "Eugenia uniflora L."
+    (fichas / "pitangueira.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    r = subprocess.run(
+        [sys.executable, str(SCRIPT), "--fichas", str(fichas), "--fontes", str(FIX / "fontes.yaml"), "--catalogo", str(db)],
+        capture_output=True, text=True,
+    )
+    assert r.returncode == 1
+    assert "difere do catálogo" in r.stdout
