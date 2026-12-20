@@ -48,6 +48,10 @@
       {
         "fonte_id": "embrapa-doc294-aroeira",
         "local": "p. 17, seção 9 Plantio (PDF p. 19)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 407 (PDF p. 408) — cultivada sempre a pleno sol"
       }
     ],
     "confianca": "confirmado"
@@ -72,6 +76,18 @@
       {
         "fonte_id": "embrapa-guia-mudas",
         "local": "p. 25 (PDF p. 26)"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 62 — altura quando adulta 5 a 10 m"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 401 (PDF p. 402) — árvore ou arbusto de 5–10 m"
+      },
+      {
+        "fonte_id": "rio-fpj-norma-plantio-anexos",
+        "local": "Anexo VII, Tabela 1, PDF p. 11 — listada em porte médio (5 a 10 m)"
       }
     ],
     "confianca": "confirmado"
@@ -86,6 +102,10 @@
       {
         "fonte_id": "embrapa-baggio-aroeira",
         "local": "p. 26 (PDF p. 2) — crescimento relativamente rápido, até 1 m no 1º ano"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 62 — velocidade relativa de crescimento: rápido"
       }
     ],
     "confianca": "confirmado"
@@ -95,7 +115,7 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo II (área interna), p. 79 e p. 82 (PDF p. 77 e 80)"
+        "local": "Anexo II (área interna), p. 79 — espécies que não estavam na lista indicada para passeio público — e p. 82, porte 5–8 m (PDF p. 77 e 80)"
       }
     ],
     "confianca": "uma_fonte"
@@ -217,9 +237,14 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "toxica",
+    "citacoes": [
+      {
+        "fonte_id": "nsw-weedwise-schinus",
+        "local": "seção sobre riscos à saúde (consultada em 20/12/2026): seiva com urushiois, tóxica; causa dermatite em cavalos, bovinos e cães"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "abelhas": {
     "valor": [
@@ -272,7 +297,42 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "invasora_fora_da_area",
+        "texto": "Levada como ornamental para a Flórida (EUA), a Austrália e outros países, virou planta invasora por lá. No Brasil é nativa e não causa esse problema."
+      },
+      {
+        "tipo": "alergia",
+        "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Plante longe de janelas e de onde as pessoas ficam muito tempo."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1-aroeira",
+        "local": "p. 163 (invasora na Flórida e outros países) e p. 167 (Paisagístico: propriedades alergênicas, mesmo sem contato direto)"
+      },
+      {
+        "fonte_id": "embrapa-doc294-aroeira",
+        "local": "p. 14, seção 4 Ocorrência natural (PDF p. 16) — exótica invasora na Flórida"
+      },
+      {
+        "fonte_id": "embrapa-baggio-aroeira",
+        "local": "p. 31 (PDF p. 7) — invasora na Flórida; propriedades alergênicas, lesões e edemas"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 404 (PDF p. 405) — alquil-fenóis que podem causar dermatite alérgica"
+      },
+      {
+        "fonte_id": "nsw-weedwise-schinus",
+        "local": "planta invasora em Nova Gales do Sul; seiva com urushiois causa coceira, erupções e dificuldade para respirar"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Confirmados nas fontes: luz (Carvalho v1 p.165 heliófila/pleno sol; Doc 294 p.17), rega pouca (Doc 294 p.15, boa adaptação à deficiência hídrica), porte 10 m (v1 p.162 e guia de mudas p.25: comumente 2–10 m, até 15 m), solo (v1 p.164; Doc 294 p.15–16), poda leve (v1 p.165: podas de condução frequentes), propagação (v1 p.165 estaquia e rebrota; guia; Doc 294 só semente), fenologia (v1 p.162; folder 2008 p.2, Paraná), frutífera, abelhas (v1 p.162), aves (18 espécies com ≥3 registros conferidas no ATLANTIC-FRUGIVORY), calçada não recomendada (Manual SP: espécie só no Anexo II, área interna, cuja lista reúne espécies não indicadas para passeio público). Alterado: crescimento passou a confirmado com nova fonte (Baggio 1988, Embrapa: ~1 m no 1º ano); v1 p.165 diz crescimento em VOLUME de madeira moderado — métrica diferente, mantido rápido. Resumo ajustado ('nativa de boa parte do Brasil'; alerta de alergia). Citações de propagação/floração/aves com local mais preciso. pets segue sem_dados: ASPCA/MSD não conferidos para a espécie; v1 p.167 cita propriedades tóxicas (uso medicinal) e, na Flórida, frutos tidos como tóxicos para duas espécies de aves; UC ANR lista a espécie como tóxica (página não acessível, não citada). ATENÇÃO: v1 p.167 relata propriedades alergênicas (principalmente folhas) em pessoas sensíveis, mesmo sem contato direto. INVASORA fora da área natural: introduzida como ornamental e invasora na Flórida (EUA) e outros países (Carvalho v1 p.163; Doc 294 p.14). Não há indicação de que seja ameaçada (não conferido na Portaria MMA). Fotos 4 e 5 mostram apenas um folíolo com deformação; mantidas por mostrarem a planta."
+  "revisao_notas": "Revisão 2 (20/12/2026, regras novas). Reconferido nas fontes originais (capítulo v1 baixado e vol. 1 da biblioteca, Doc 294, folder 2008, Baggio 1988, guia de mudas, Manual SP, ATLANTIC-FRUGIVORY): luz, rega, porte, crescimento, solo, poda, propagação, fenologia, frutífera, abelhas e aves (18 espécies com ≥3 registros, recontadas no CSV do ATLANTIC-Frugivory) — valores mantidos. Tipo: Flora dá Arbusto e Árvore; mantido arvore. Acrescentadas citações: luz (Plantas p/ Futuro NE p. 407), porte 10 m (Guia Cerrado 2023 p. 62, PF NE p. 401 e Rio FPJ Anexo VII, todos 5–10 m), crescimento (Guia Cerrado p. 62: rápido). Rega segue uma_fonte (Doc 294); nenhuma outra fonte da biblioteca dá rega para cultivo. PETS mudou de sem_dados para toxica: ASPCA (listas completas de cães e gatos) e Manual MSD consultados hoje — Schinus ausente de ambas —, mas a NSW WeedWise (governo de Nova Gales do Sul) diz que a seiva tem urushiois e causa dermatite em cães, cavalos e bovinos; ficou o valor mais conservador. Também há relatos de toxicidade para gado (Baggio p. 31), aves na Flórida (v1 p. 167) e cavalos/bovinos (Agriculture Victoria, não citada). ALERTAS (campo novo): invasora fora da área natural e alergia, com fontes; não consta em ameacadas.csv (só Schinus ramboi, EN). DIVERGENTE: calcada — Manual SP (Anexo II) põe a espécie só em área interna, fora da lista para passeio público; a Portaria FPJ 003/2025 do Rio (Anexo VII, Tab. 1, p. 11) a lista para calçadas, porte médio; PF NE p. 404 diz que é muito usada na arborização urbana, e Carvalho v1 p. 167 diz que só a alergia impede o uso até sob fiação. Mantido nao_recomendada (mais conservador). DIVERGENTE: luz — Guia Cerrado 2023 p. 62 diz que tolera sombra e PF Sul p. 227/231 a chama de heliófita ou de luz difusa, resistente ao sombreamento; Carvalho, Doc 294 e PF NE mandam plantar a pleno sol. Mantido só sol_pleno. Fotos 4 e 5 mostram só um folíolo deformado, mas são da planta: mantidas."
 }

@@ -62,9 +62,13 @@
       {
         "fonte_id": "uf-ifas-fps202-eugenia-uniflora",
         "local": "p. 3, Culture — Drought tolerance: moderate"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 173 (pode ser cultivada em regiões mais secas desde que não sofra estresse hídrico, evitado com irrigação; desenvolve-se melhor em ambientes quentes e úmidos)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "porte_m": {
     "valor": 12,
@@ -90,10 +94,18 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "p. 32 (pdf p. 30), Tabela 05 (espécies de médio porte para calçada, 'Potenciais'); p. 72 (pdf p. 70), Anexo I — Lista de espécies indicadas para arborização de calçada"
+        "local": "p. 30 [impressa 32], Tabela 05 (médio porte, 'Potenciais'); p. 70 [72], Anexo I — espécies indicadas para calçada, Pitanga 6–12 m"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "p. 144 [impressa 142], Quadro 6 — Lista de espécies indicadas para plantio viário, item 28 Pitangueira, porte pequeno (faixa até 8 m, p. 141 [139])"
+      },
+      {
+        "fonte_id": "rio-fpj-norma-plantio-anexos",
+        "local": "p. 10, Anexo VII, Tabela 1 — Espécies para plantio em calçadas de logradouros públicos, Porte pequeno (até 5 m): Eugenia uniflora, pitanga (PDF só imagem; conferido na página renderizada)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "ambos",
@@ -141,7 +153,8 @@
   "propagacao": {
     "valor": [
       "semente",
-      "estaquia"
+      "estaquia",
+      "alporquia"
     ],
     "citacoes": [
       {
@@ -159,6 +172,10 @@
       {
         "fonte_id": "uf-ifas-fps202-eugenia-uniflora",
         "local": "p. 3, Use and Management (\"propagation is by seed or cuttings\")"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 175, Propagação (estaquia, alporquia ou sementes; sementes é o mais usado)"
       }
     ],
     "confianca": "confirmado"
@@ -183,6 +200,10 @@
       {
         "fonte_id": "ipe-flora-pitangueira",
         "local": "seção Ecologia & reprodução (ago–nov)"
+      },
+      {
+        "fonte_id": "rio-fpj-norma-plantio-anexos",
+        "local": "p. 10, Anexo VII, Tabela 1, coluna 'Flora' (Ago/Nov, Rio de Janeiro)"
       }
     ],
     "confianca": "confirmado"
@@ -216,6 +237,10 @@
       {
         "fonte_id": "ipe-flora-pitangueira",
         "local": "seção Ecologia & reprodução (ago–jan)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 175 (duas safras: normalmente mar–abr e ago–dez)"
       }
     ],
     "confianca": "confirmado"
@@ -243,14 +268,14 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) conferidas em 20/12/2026 — Eugenia uniflora não consta (de Myrtaceae só Eucalyptus e Callistemon)"
+        "local": "listas 'Toxic to Dogs' e 'Toxic to Cats' (dogs-plant-list e cats-plant-list) conferidas em 20/12/2026: Eugenia uniflora e o gênero Eugenia ausentes; de Myrtaceae só Eucalyptus aparece como tóxico"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' conferida em 20/12/2026 — não consta (lista não exaustiva)"
+        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' conferida em 20/12/2026: nenhuma Eugenia nem outra Myrtaceae listada"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": [
@@ -315,7 +340,34 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "invasora_fora_da_area",
+        "texto": "Fora da América do Sul ela virou praga: é invasora na Flórida (EUA), no Havaí e em várias ilhas do Pacífico e do Caribe, onde forma moitas fechadas. No Brasil é nativa e pode ser plantada à vontade."
+      },
+      {
+        "tipo": "frutos_sujam",
+        "texto": "Os frutos maduros caem e podem sujar calçadas e lugares públicos; evite plantar sobre vagas de carro ou passagens muito usadas."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "uf-ifas-fps202-eugenia-uniflora",
+        "local": "topo da página (FISC Category 1 Invasive na Flórida; UF/IFAS Assessment: invasora no sul da Flórida, cautela no centro e norte) e General Information — Invasive potential"
+      },
+      {
+        "fonte_id": "iucn-gisd-eugenia-uniflora",
+        "local": "Distribution — Alien range (EUA, Bermudas, Bahamas, Polinésia Francesa, Nova Caledônia, Ilhas Cook etc.) e Impacts (forma moitas densas que sombreiam o sub-bosque)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v2-pitangueira",
+        "local": "p. 472, Paisagístico (inconveniência dos frutos, que podem sujar lugares públicos)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Confirmado nas fontes: luz, porte, calçada, solo, poda, propagação, floração, frutificação, frutífera, pets, abelhas (Diniz 2014, Tab. 1, p. 53–54) e aves (22 espécies conferidas no ATLANTIC-FRUGIVORY; o registro só de gênero, Elaenia, ficou de fora). Fotos conferidas: todas mostram a planta. Mudanças: rega 'pouca' → 'media' (UF/IFAS FPS-202: tolerância à seca moderada; ver DIVERGENTE); vaso_ou_chao sem_dados → 'ambos' (FPS-202 indica uso em vaso/jardineira e cerca viva); solo ganhou 2ª fonte (FPS-202) → confirmado; estaquia ganhou 2ª fonte (FPS-202); frutificação ganhou ago–set (Plantas p/ Futuro NE p. 158, Pernambuco, e IPÊ ago–jan) e citação de PFNE para mar–mai; luz ganhou 3ª fonte (FPS-202); locais das citações de pets detalhados. Pets mantido uma_fonte: só a ASPCA é lista abrangente; a MSD não é exaustiva. DIVERGENTE: rega — Plantas p/ Futuro NE (p. 158) fala em 'certa tolerância à seca' em semiárido com mínimo de água, mas usa irrigação para produzir melhor (p. 160); FPS-202 diz tolerância moderada; Carvalho (p. 469–470) e IPÊ citam ocorrência em solos úmidos e áreas encharcadas; ficou 'media' (mais conservador). DIVERGENTE: crescimento — PFNE (p. 157) lento; IPÊ e FPS-202 moderado; Guia de mudas (p. 115) rápido só em viveiro; mantido sem_dados. Porte: 12 m (Guia de mudas e SP Anexo I, 6–12 m); outras fontes: Carvalho ~15 m em mata, SP Anexo II 6–8 m, PFNE arbusto de 2–4 m (raro 6–9 m), Franzon 4–5 m (raro 8–12 m), FPS-202 2,5–6 m. Luz: FPS-202 também diz que cresce em meia-sombra e Carvalho chama a espécie de 'esciófila', mas os dois recomendam sol pleno; meia_sombra não foi incluída. Calçada: o Manual de SP põe a pitanga entre as espécies 'potenciais' (ainda a testar) do Anexo I (calçada), mas também a lista no Anexo II (áreas internas); Carvalho (p. 472) avisa que os frutos podem sujar lugares públicos; FPS-202 diz que as raízes em geral não dão problema. INVASORA fora da área natural: FPS-202 (p. 1–2) diz que é invasora categoria 1 (FISC) na Flórida, invasora no sul do estado e espécie de cautela no centro e no norte. Ameaçada: não conferi a Portaria MMA 148/2022. Fonte nova: uf-ifas-fps202-eugenia-uniflora (fontes.d/pitangueira-revisao.yaml). A fonte de gênero UF/IFAS ST241 (Eugenia spp.) foi descartada por não tratar só desta espécie."
+  "revisao_notas": "Revisão independente (2ª, 20/12/2026, com as regras novas). tipo: 'arbusto' mantido — a Flora do Brasil (catálogo FB10560) dá só Arbusto. Ameaçada: Eugenia uniflora não consta em curadoria/pesquisa/ameacadas.csv (Portaria MMA 1.783/2026); Plantas p/ Futuro Sul (p. 176) diz que é muito comum e sem problemas de conservação — sem alerta. Alertas novos (antes só nas notas): invasora fora da área natural (UF/IFAS FPS-202, FISC cat. 1 na Flórida; IUCN GISD, área exótica no Pacífico, Caribe, EUA) e frutos que sujam (Carvalho, p. 472). Espinhos: FPS-202 diz 'no thorns'; alergia: nada achado. Calçada: ganhou Curitiba PMAU 2026 (Quadro 6, p. 144, plantio viário, porte pequeno) e Rio FPJ Anexo VII (p. 10, calçadas, porte pequeno até 5 m) → confirmado. O guia CPFL (p. 23) indica a pitangueira para praças e parques (altura média 10 m), não para calçada; SP a põe como 'potencial'. Rega 'media' ganhou Plantas p/ Futuro Sul (p. 173: cultivar sem estresse hídrico) → confirmado. Propagação ganhou alporquia (PFS p. 175). Frutificação e floração ganharam citações (PFS p. 175; Rio Anexo VII). Pets: regra nova cumprida — ASPCA (listas de tóxicas para cães e gatos) e MSD conferidas hoje, Eugenia ausente nas duas → sem_relatos, confirmado. FPS-202 mudou de endereço (edis → ask.ifas.ufl.edu, mesmo conteúdo); URL atualizada em fontes.d/pitangueira-revisao.yaml. DIVERGENTE: porte_m — Guia de mudas Embrapa (p. 115) e SP Anexo I: 6–12 m; SP Anexo II: 6–8 m; Carvalho: até ~15 m em mata; CPFL: média 10 m; Curitiba: porte pequeno (≤8 m), altura média medida nas ruas 4,33 m (Tab. 16, p. 94); Rio: porte pequeno (≤5 m); PFS Sul e NE: arbusto de 2–4 m, raramente 6–9 m; FPS-202: 8–20 pés (2,4–6 m). Mantido 12 m, o mais conservador para fiação e calçada estreita (as prefeituras de Curitiba e do Rio a aceitam como pequena). DIVERGENTE: rega — PFNE (p. 158) fala em certa tolerância à seca no semiárido; FPS-202 tolerância moderada; PFS (p. 173) pede evitar estresse hídrico; Carvalho e IPÊ citam solos úmidos; ficou 'media'. DIVERGENTE: crescimento — PFNE (p. 157) lento; IPÊ e FPS-202 moderado; Guia de mudas rápido só em viveiro; mantido sem_dados. Luz: FPS-202 diz que cresce em meia-sombra/meio-sol, mas recomenda sol pleno, como Carvalho e IPÊ; meia_sombra não incluída. Confirmados sem mudança: luz, solo, poda, frutífera, abelhas (Diniz 2014), aves (22 espécies, ATLANTIC-FRUGIVORY), fotos (todas mostram a planta, licenças CC BY-SA do iNaturalist)."
 }

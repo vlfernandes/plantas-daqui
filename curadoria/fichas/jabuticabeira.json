@@ -73,6 +73,10 @@
       {
         "fonte_id": "uf-ifas-hs1519",
         "local": "Introduction, p. 1 (até 50 pés no Brasil; 10–15 pés em cultivo na Flórida)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 198 (árvores de até 15 m; conceito amplo de P. peruviana, que inclui P. trunciflora)"
       }
     ],
     "confianca": "confirmado"
@@ -173,9 +177,18 @@
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 200, Fenologia (frutos de outubro a dezembro no Sul e Sudeste; sob cultivo pode haver mais de uma safra por ano)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -196,11 +209,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas de plantas para cães e gatos (consultadas em 20/12/2026): jabuticaba/Plinia/Myrciaria não consta"
+        "local": "listas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), conferidas em 20/12/2026: Plinia, Myrciaria e jaboticaba não constam; das Myrtaceae só aparecem Eucalyptus e Callistemon"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas (consultada em 20/12/2026): não consta"
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, página inteira conferida em 20/12/2026: nenhuma Myrtaceae, nem Plinia/Myrciaria/jabuticaba"
       }
     ],
     "confianca": "confirmado"
@@ -249,5 +262,20 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente em 20/12/2026. Sinonímia checada em data/raw/flora/taxon.txt: P. cauliflora, P. jaboticaba, Myrciaria cauliflora e M. jaboticaba = P. peruviana; P. trunciflora (jabuticaba-de-cabinho) é espécie aceita distinta. CONFIRMADO nas fontes: luz (Moura 2022, sementes de Clevelândia-PR, conceito Flora do Brasil 2020; UF/IFAS HS1519 p. 4), rega, porte (Embrapa p. 121 impressa = marcador 122; IFAS p. 1; Malerbo cita 8–12 m), crescimento, vaso_ou_chao, solo, poda, propagação (Silva 2019 trata sobretudo P. cauliflora e P. jaboticaba), frutífera, pets (ASPCA cães e gatos e MSD Vet conferidos: gênero não consta), abelhas (Malerbo 2004) e as 11 aves (ATLANTIC-FRUGIVORY, conferido no CSV). MUDANÇAS: (1) removida a fonte altmann-2019 de floração e frutificação: o artigo usa o conceito de Sobral et al. 2015 (P. peruviana com sinônimo P. trunciflora, e P. cauliflora separada no mesmo pomar), então as plantas estudadas equivalem a P. trunciflora na Flora atual. Floração caiu para uma_fonte e frutificação para sem_dados. (2) removida a citação genérica da Embrapa ('apícola', 'atrativa a avifauna') de abelhas e aves, porque ela não lista espécies; o mesmo vale para os locais de solo e propagação, que foram detalhados. OBSERVAÇÕES: a floração varia com a região, e o IFAS diz que a árvore frutifica mais de uma vez por ano, então [9] é só o registro de Jaboticabal-SP. Calçada ficou sem_dados: o IFAS só recomenda evitar entradas de garagem porque os frutos caídos mancham, o que não equivale a uma indicação para calçada. O IFAS (p. 1) avalia a espécie como não invasora na Flórida. Não há relato de ameaça, mas a Portaria MMA 148/2022 não pôde ser aberta para conferir. Ressalva: Embrapa (2023) e IFAS usam o nome P. peruviana / P. cauliflora sem descrever o conceito. O IFAS também cobre cultivares de outras espécies, mas os dados citados são gerais da jabuticaba."
+  "revisao_notas": "Segunda revisão em 20/12/2026 (regras novas). CONFERIDO de novo nas fontes: tipo = arvore (Flora: 'Árvore'); luz (Moura 2022: pleno sol ou até 30% de sombra; IFAS: prefere sombra parcial, tolera sol pleno); rega, solo, poda, vaso_ou_chao, crescimento e a avaliação de não invasora na Flórida (IFAS HS1519, que trata P. cauliflora, sinônimo de P. peruviana); porte (Embrapa guia de mudas, marcador p. 122); propagação (Silva 2019: alporquia enraíza acima de 80%); abelhas e floração (Malerbo-Souza 2004, PDF); as 11 aves (ATLANTIC-FRUGIVORY, conferidas no .rda do pacote atlanticr: IDs 2700, 5373–5381 e 7045, como Plinia cauliflora; registros de Myrciaria trunciflora excluídos); fotos (as 5 mostram flores e frutos no tronco). PETS: sem_relatos mantido; as duas listas foram baixadas e conferidas hoje (ASPCA cães e gatos; MSD página inteira), sem Plinia nem Myrciaria. MUDANÇAS: (1) frutificação passou de sem_dados para [10,11,12], uma_fonte, com Plantas para o Futuro Sul p. 200; (2) Plantas para o Futuro Sul p. 198 acrescentado ao porte (até 15 m); (3) campo alertas criado: frutos_sujam (IFAS p. 1), tirado do que estava só nas notas. AMEAÇA: P. peruviana e seus sinônimos (P. cauliflora, P. jaboticaba, Myrciaria cauliflora, M. jaboticaba) não constam em ameacadas.csv (Portaria MMA 1.783/2026), então não há alerta de ameaça. INVASORA: nenhuma fonte a aponta como invasora (o IFAS diz que não é invasora na Flórida), então não há alerta. CALÇADA continua sem_dados: na CPFL (PDF p. 22) a jabuticabeira, com altura média de 10 m, aparece só entre as 'indicadas para praças e parques', no grupo de grande porte (acima de 8 m). No PMAU de Curitiba (Quadro 7, p. 148 impressa) ela é de porte médio e vai em canteiro central ou condições especiais, e não está no Quadro 6 da arborização viária. Nenhuma das duas fontes diz explicitamente 'não recomendada' para calçada. RESSALVAS DE CONCEITO: Plantas para o Futuro Sul usa P. peruviana em sentido amplo, com P. trunciflora como sinônimo. Curitiba lista P. peruviana e P. cauliflora ('jabuticabeira-anã') como espécies separadas, o conceito antigo de Sobral. Pela Flora atual, P. trunciflora é espécie aceita e distinta. Por isso não usei a altura de Curitiba nem a da CPFL, e os dados de Plantas para o Futuro valem para a jabuticaba em geral. Plantas para o Futuro (p. 202) cita um teste antigo de alporquia sem sucesso (Andersen & Gomes 1976). Silva 2019, mais recente, relata enraizamento acima de 80%, por isso mantive alporquia, sem DIVERGENTE. A floração [9] é só o registro de Jaboticabal-SP, e a espécie pode florir e frutificar mais de uma vez por ano. Sem fontes novas: todas já estavam registradas.",
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "frutos_sujam",
+        "texto": "Os frutos que caem mancham o chão. Evite plantar perto de garagem, calçada ou lugar que você precise manter limpo."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "uf-ifas-hs1519",
+        "local": "Introduction, p. 1 (frutos caídos mancham; evitar plantar perto de entradas de garagem e áreas que exigem limpeza)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

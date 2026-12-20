@@ -3,7 +3,7 @@
   "nome": "Pleroma granulosum",
   "nome_popular_principal": "quaresmeira",
   "tipo": "arbusto",
-  "resumo": "Árvore nativa da Mata Atlântica, de porte médio, que se cobre de flores roxas ou rosadas, sobretudo no verão e perto da Quaresma. É uma das árvores mais usadas nas calçadas do Sudeste e suas flores atraem mamangavas.",
+  "resumo": "Arbusto grande ou arvoreta nativa da Mata Atlântica que, no fim do verão, fica coberta de flores roxas ou rosadas. É muito usada na arborização de ruas no Sul e Sudeste e suas flores são visitadas por mamangavas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266824096/medium.jpeg",
@@ -68,6 +68,10 @@
       {
         "fonte_id": "sp-viveiro-quaresmeira",
         "local": "p. 1 (8 a 12 m)"
+      },
+      {
+        "fonte_id": "cemig-arborizacao-2011",
+        "local": "p. 107 (impressa 106): atinge 12 m"
       }
     ],
     "confianca": "confirmado"
@@ -78,19 +82,39 @@
       {
         "fonte_id": "ufl-ifas-fps581",
         "local": "p. 2, Description (Growth rate: moderate)"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 704 (velocidade relativa de crescimento: moderado)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "calcada": {
     "valor": "apta",
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I — Lista de árvores: espécies indicadas para arborização de calçada, p. 65-66 (impressas 67-68), consagradas de porte médio; Tabela 05, p. 30 (impressa 32), coluna M2"
+        "local": "Tabela 05, p. 30 (impressa 32), consagradas, coluna M2; Anexo I p. 66 (impressa 68)"
+      },
+      {
+        "fonte_id": "cemig-arborizacao-2011",
+        "local": "p. 107 (impressa 106): indicada para arborização de passeios e praças"
+      },
+      {
+        "fonte_id": "curitiba-caderno-encargos",
+        "local": "Anexo 4, p. 6: espécies indicadas para arborização pública viária, pequeno porte (até 8 m)"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "Quadro 6, p. 144 (impressa 142): espécies indicadas para plantio viário, nativa, porte pequeno (até 8 m, p. 141)"
+      },
+      {
+        "fonte_id": "rio-fpj-norma-plantio-anexos",
+        "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas), p. 10 do PDF, porte pequeno (até 5 m); página só em imagem, conferida por OCR"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "ambos",
@@ -133,11 +157,15 @@
         "local": "p. 2 (sementes e estaquia de ramos semi-lenhosos)"
       },
       {
+        "fonte_id": "cemig-arborizacao-2011",
+        "local": "p. 107 (impressa 106): propagação por sementes ou estaquia"
+      },
+      {
         "fonte_id": "ufl-ifas-fps581",
-        "local": "p. 3, Use and Management (estacas)"
+        "local": "p. 3, Use and Management (cuttings)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "floracao_meses": {
     "valor": [
@@ -149,7 +177,7 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I, Médio Porte, p. 90-91 (impressas 92-93), coluna Flores/Época: dez-mar (São Paulo)"
+        "local": "Anexo I, Médio Porte, p. 90-91 (impressas 92-93), coluna Flores/Época: dez-mar (São Paulo; conferido na imagem da página, 8ª linha)"
       }
     ],
     "confianca": "uma_fonte"
@@ -165,9 +193,18 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "sem_relatos",
+    "citacoes": [
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "lista completa de plantas tóxicas e não tóxicas (1.024 nomes, todas as letras e páginas), consultada em 20/12/2026: Tibouchina/Pleroma/glory bush/princess flower ausentes"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (página completa), consultada em 20/12/2026: Tibouchina/Pleroma e família Melastomataceae ausentes"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": [
@@ -193,5 +230,24 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 2026-12-20. Conferidos nas fontes: luz, rega, crescimento, vaso_ou_chao, solo (UF/IFAS FPS-581, p. 2-3); porte 8-12 m (manual SP Anexo I p. 66 e p. 90; ficha do Viveiro Manequinho Lopes p. 1); propagação (viveiro p. 2: sementes e estaquia; UF/IFAS p. 3: estacas); floração dez-mar (manual SP p. 90-91, texto da tabela desalinhado na conversão, mas a ordem das linhas confirma dez-mar para T. granulosa); abelhas (resumo PIBIC/UNICAMP B0472: Bombus morio polinizador comum das 5 Tibouchina, incluindo T. granulosa, restinga de Ubatuba). Alterado: calcada rebaixada de confirmado para uma_fonte — a ficha do viveiro fala em 'arborização de ruas estreitas e sob redes elétricas', não em calçada explicitamente; mantido 'apta' só pelo manual de SP, que lista a espécie entre as indicadas para calçada. Observações (não divergentes): UF/IFAS (Flórida) descreve a planta cultivada como arbusto/arvoreta de 4,5-6 m e floração de maio a janeiro (hemisfério norte); as fontes brasileiras (8-12 m, dez-mar em SP) foram mantidas por serem do contexto local. UF/IFAS recomenda podas de formação, mas sem indicar intensidade, então poda segue sem_dados. Pets: nenhuma fonte de toxicologia veterinária consultada com sucesso, segue sem_dados. Invasora: UF/IFAS diz 'not known to be invasive'; porém o Havaí declarou todo o gênero Tibouchina como planta daninha nociva (hisc-glory-bush) — regra para o gênero, não um registro de invasão da espécie. Status de ameaça (Portaria MMA 148/2022) não verificado; a espécie é amplamente cultivada. Nota: a URL da UF/IFAS (edis.ifas.ufl.edu) agora redireciona para ask.ifas.ufl.edu/publication/FP581/pdf."
+  "revisao_notas": "Revisão 2 (20/12/2026, regras novas). Tipo: mantido 'arbusto' conforme a Flora do Brasil (catálogo: forma de vida Arbusto), embora várias fontes a tratem como árvore (Embrapa Cerrado p. 704; UF/IFAS 'tree'); resumo ajustado para 'arbusto grande ou arvoreta'. Confirmados nas fontes (PDFs baixados de novo): luz, rega, solo, vaso_ou_chao (UF/IFAS p. 2-3); porte 8-12 m (SP Anexo I; viveiro p. 1); floração dez-mar (SP p. 90-91, conferida na imagem da página); abelhas (PIBIC/UNICAMP B0472). Mudanças: porte_m ganhou CEMIG 2011 p. 107 (12 m); crescimento passou a confirmado (Embrapa Cerrado p. 704, moderado); propagação passou a confirmado (estaquia e semente em 2+ fontes, + CEMIG); calcada 'apta' passou a confirmado com 5 manuais de arborização viária (SP, CEMIG 'passeios', Curitiba Caderno de Encargos e PMAU Quadro 6, Rio Anexo VII Tabela 1 'calçadas', esta lida por OCR por ser página-imagem). CPFL cita a espécie só para praças e parques (não para passeio). Pets: ASPCA (lista completa, 1.024 nomes) e MSD (tabela completa) consultadas em 20/12/2026; nenhuma cita Tibouchina/Pleroma nem Melastomataceae → sem_relatos. Alertas: invasora fora da área (HPWRA: alto risco, naturalizada em Oʻahu; HISC: gênero inteiro é noxious weed no Havaí). UF/IFAS diz 'not known to be invasive' na Flórida e o HPWRA registra 'not documented as a weed elsewhere' — o alerta se restringe ao Havaí. Ameaçada: Pleroma granulosum e Tibouchina granulosa não constam em ameacadas.csv (Portaria MMA 1.783/2026). Sem espinhos (UF/IFAS 'no thorns'; SP p. 91 coluna espinhos vazia); raízes 'usually not a problem' (UF/IFAS) e 'normalmente profundo' (CEMIG) — nenhum alerta de raiz. Não alterados: poda (UF/IFAS manda podar para formar, sem intensidade) e frutificação (CEMIG diz 'inverno e verão', sem meses) seguem sem_dados; Embrapa Cerrado dá 'tolerância à sombra: parcial' em contexto de restauração, não usado em luz. DIVERGENTE: porte_m — SP, viveiro SP, CEMIG e CPFL dão 8-12 m/12 m; Curitiba PMAU e Caderno a classificam como pequeno porte (até 8 m), Rio como pequeno (até 5 m), Embrapa Cerrado 4-6 m e UF/IFAS 4,5-6 m; mantido 12 m (mais conservador para calçada e fiação). DIVERGENTE: floracao_meses — SP dez-mar; CEMIG 2011 'duas vezes ao ano, outono e primavera' (MG); viveiro SP 'entre o carnaval e a páscoa, até 4 meses'; mantido dez-mar (SP). DIVERGENTE: crescimento — Embrapa Cerrado dá 'moderado' na ficha (p. 704) e 'rápido' na tabela-resumo (p. 825); mantido médio (UF/IFAS + p. 704). Observação: o catálogo (Flora) lista só RJ como estado e a espécie como endêmica, enquanto Embrapa Cerrado e CEMIG citam ocorrência em BA, MG, SP e outros estados.",
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "invasora_fora_da_area",
+        "texto": "Fora do Brasil pode escapar do cultivo: no Havaí ela se naturalizou, foi avaliada como de alto risco de invasão, e todo o gênero Tibouchina é planta daninha proibida."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "hpwra-tibouchina-granulosa",
+        "local": "resultado High Risk (score 8), avaliação de 02/03/2011; naturalizada em Oʻahu"
+      },
+      {
+        "fonte_id": "hisc-glory-bush",
+        "local": "texto principal: todas as espécies de Tibouchina declaradas noxious weeds pelo Estado do Havaí"
+      }
+    ],
+    "confianca": "confirmado"
+  }
 }

@@ -38,23 +38,26 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno",
-      "meia_sombra"
+      "sol_pleno"
     ],
     "citacoes": [
       {
         "fonte_id": "ufl-ifas-flame-vine",
-        "local": "p. 3, Culture e Use and Management"
+        "local": "p. 3, Use and Management (full sun to partial shade)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 791 (depende de constante insolação para florescer) e p. 793 (cultivar sempre a sol pleno)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
+    "valor": "media",
     "citacoes": [
       {
-        "fonte_id": "ufl-ifas-flame-vine",
-        "local": "p. 3, Culture (drought tolerance: high)"
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 793, Aspectos ecológicos... para o cultivo (regas regulares)"
       }
     ],
     "confianca": "uma_fonte"
@@ -64,12 +67,30 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
+  "suporte": {
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "ufl-ifas-flame-vine",
+        "local": "p. 1, Introduction (sobe por gavinhas e cobre o que oferecer bom suporte; treliças, pérgolas, cercas) e p. 2, Description (altura e largura dependem da estrutura de suporte)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 791 (caramanchões, pérgolas, cercas-vivas), p. 792 (Fig. 1, apoiada em cerca de arame) e p. 793 (usada em cercas e muros)"
+      },
+      {
+        "fonte_id": "sp-cidade-amiga-fauna",
+        "local": "p. 40, Cercas e muros (alambrados ou estruturas que permitam o desenvolvimento da trepadeira)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "crescimento": {
     "valor": "rapido",
     "citacoes": [
       {
         "fonte_id": "ufl-ifas-flame-vine",
-        "local": "p. 1, Introduction; p. 2, Description (growth rate: fast)"
+        "local": "p. 1, Introduction (grows rapidly); p. 2, Description (growth rate: fast)"
       }
     ],
     "confianca": "uma_fonte"
@@ -86,28 +107,27 @@
   },
   "solo": {
     "valor": [
-      "pobre em nutrientes",
-      "arenoso",
-      "argiloso"
+      "argiloso",
+      "arenoso"
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-enraizamento-cipo-sao-joao",
-        "local": "p. 1 (adapta-se a terrenos de baixa fertilidade ou perturbados)"
-      },
-      {
         "fonte_id": "ufl-ifas-flame-vine",
         "local": "p. 3, Culture (soil tolerances: clay, sand, loam, acidic, alkaline)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 791, Hábitat (preferencialmente solos argilosos, tolera outros tipos)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "poda": {
     "valor": "drastica",
     "citacoes": [
       {
         "fonte_id": "ufl-ifas-flame-vine",
-        "local": "p. 1, Introduction (poda forte ou frequente para contê-la em treliças e pérgolas)"
+        "local": "p. 1, Introduction (heavy or frequent pruning para contê-la em treliças e pérgolas)"
       }
     ],
     "confianca": "uma_fonte"
@@ -129,6 +149,10 @@
       {
         "fonte_id": "embrapa-germinabilidade-cipo-sao-joao",
         "local": "p. 5, Resumo (germinação de 61% a 88%)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 793 (multiplica-se facilmente por sementes e por estacas)"
       }
     ],
     "confianca": "confirmado"
@@ -150,6 +174,10 @@
       {
         "fonte_id": "embrapa-enraizamento-cipo-sao-joao",
         "local": "p. 1 (Colombo, PR: abril a outubro)"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 791 (principalmente no inverno, jul–set) e p. 857, Anexo 1 melíferas (Sul: abr–dez)"
       }
     ],
     "confianca": "confirmado"
@@ -165,9 +193,18 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "sem_relatos",
+    "citacoes": [
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: Pyrostegia ausente (gênero e espécie); as únicas Bignoniaceae (Jacaranda procera, Incarvillea delavayi) estão na lista de não tóxicas"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Pyrostegia e Bignoniaceae ausentes"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": [
@@ -215,7 +252,38 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "invasora_fora_da_area",
+        "texto": "Fora da América do Sul já escapou de jardins e se espalhou pela mata no centro da Flórida (EUA)."
+      },
+      {
+        "tipo": "outro",
+        "texto": "É muito vigorosa: pode cobrir e sufocar árvores. Plante longe delas e pode com frequência."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Espalha-se fácil em áreas abertas e é considerada planta daninha de pastagens no Cerrado; evite plantar perto de pastos."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufl-ifas-flame-vine",
+        "local": "p. 1, Introduction (escapou de cultivo no centro da Flórida; pode cobrir e estrangular árvores; plantar com cautela) e p. 2 (invasive potential: ainda não considerada espécie-problema)"
+      },
+      {
+        "fonte_id": "polatto-2007-pyrostegia",
+        "local": "p. 46, Resumo, e p. 47 (uma das principais invasoras de pastagens nos Cerrados); p. 50 (invasora de ambientes degradados)"
+      },
+      {
+        "fonte_id": "embrapa-germinabilidade-cipo-sao-joao",
+        "local": "p. 8 do PDF, Introdução (espécie lianescente, invasora)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão: conferidas todas as citações nos PDFs/páginas originais (UF/IFAS FPS496, Embrapa Florestas 2003, Embrapa BPD 350, Polatto 2007, Silva 2008, Malerbo-Souza 2023). Confirmados: luz, rega (drought tolerance high), crescimento, solo, poda (heavy or frequent pruning), propagação, floração (abr–set MS; abr–out PR), abelhas (Xylocopa frontalis vem só de Malerbo-Souza; Polatto registra Xylocopa spp.), aves. Alterado: local da citação de aves (observação dos beija-flores está na p. 54, não p. 52) e detalhe do local de propagação na UF/IFAS. Fotos conferidas (todas mostram a planta, licença cc-by-sa). porte_m segue sem_dados: UF/IFAS diz que a altura depende do suporte; nenhuma fonte confiável com número. frutificacao_meses sem_dados (Polatto só traz em figura, sem meses no texto). pets segue sem_dados: a espécie não consta nas listas da ASPCA (cães e gatos) nem do MSD Vet Manual (consultadas em 2026-12-20), mas ausência em lista não é afirmação explícita; um site de baixa qualidade a chama de tóxica para cães, sem fonte. INVASORA/DANINHA: UF/IFAS (p. 1–2) relata que escapou de cultivo no centro da Flórida e pode cobrir e estrangular árvores, embora não seja considerada espécie-problema lá; Polatto 2007 (p. 46) a cita como uma das principais invasoras de pastagens no Cerrado e Embrapa BPD 350 (p. 7) a chama de 'invasora'. Não consta como ameaçada."
+  "revisao_notas": "Revisão 2 (20/12/2026, regras novas): conferidos UF/IFAS FPS496, Embrapa Florestas 2003, Embrapa BPD 350, Polatto 2007 e a biblioteca (Plantas para o Futuro Sul p. 791–793 e 857; SP Cidade Amiga da Fauna p. 40 e 97). tipo trepadeira confere com a Flora (Liana/volúvel/trepadeira). Não consta em ameacadas.csv (Portaria MMA 1.783/2026). Novo: suporte=true (UF/IFAS + PPF Sul + SP), o que torna a ficha curada; pets=sem_relatos (ASPCA cães e gatos e MSD conferidos por completo em 20/12/2026, Pyrostegia ausente; um site de baixa qualidade a chama de tóxica para cães, sem fonte — ignorado); alertas (invasora na Flórida, abafa árvores, daninha de pastagens no Cerrado) saíram das notas para o campo, com fonte. Mudou: luz só sol_pleno; rega pouca→media; solo sem 'pobre em nutrientes'; citações da PPF Sul acrescentadas a propagação e floração. DIVERGENTE: luz — UF/IFAS diz sol pleno a meia-sombra; PPF Sul diz sempre a sol pleno e que precisa de insolação constante para florescer (mantido sol_pleno). DIVERGENTE: rega — UF/IFAS dá alta tolerância à seca; PPF Sul pede regas regulares (mantido media, mais cauteloso). DIVERGENTE: solo — Embrapa Florestas 2003 diz que se adapta a terrenos de baixa fertilidade (contexto de recuperação ambiental); PPF Sul pede solo fértil no cultivo (retirado 'pobre em nutrientes'). Seguem sem_dados: porte_m (UF/IFAS: depende do suporte), calcada (não é árvore), vaso_ou_chao, frutificacao_meses, frutifera (fruto seco, mas nenhuma fonte diz se é comestível), borboletas. SP Cidade Amiga da Fauna (p. 97) indica atração de aves sem citar espécies."
 }

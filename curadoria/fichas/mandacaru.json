@@ -69,6 +69,10 @@
       {
         "fonte_id": "profciamb-mandacaru-2023",
         "local": "p. 309 (cactácea de crescimento lento)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 684 do PDF (p. 683 impressa), cap. Cereus jamacaru – Forrageiras: espécie de lento desenvolvimento"
       }
     ],
     "confianca": "confirmado"
@@ -88,6 +92,10 @@
       {
         "fonte_id": "kiill-2016-plantas-ornamentais",
         "local": "p. 1 do PDF (p. 23 do caderno): mandacaru citado com potencial para compor jardins e ser cultivado em vasos"
+      },
+      {
+        "fonte_id": "embrapa-ornamentais-caatinga",
+        "local": "p. 96 do PDF (p. 95 impressa): usado em jardins, cercas vivas e vasos"
       }
     ],
     "confianca": "confirmado"
@@ -132,9 +140,17 @@
       {
         "fonte_id": "embrapa-cultivo-mandacaru-ct181",
         "local": "p. 3–4 (plantio de cladódios de C. jamacaru de 50 cm, cicatrizados à sombra por 15 dias)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 852 do PDF (p. 851 impressa), cap. Cereus jamacaru – Medicinais, PROPAGAÇÃO: por sementes ou, mais facilmente, por via vegetativa (estacas do caule)"
+      },
+      {
+        "fonte_id": "uern-caatinga-mudas",
+        "local": "p. 62, Modos de propagação: principal método é a estaquia (cladódios)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "floracao_meses": {
     "valor": [
@@ -183,27 +199,45 @@
       {
         "fonte_id": "profciamb-mandacaru-2023",
         "local": "p. 308 (frutos para alimentação humana)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 684 do PDF (p. 683 impressa): frutos comestíveis; p. 850 do PDF: frutos consumidos in natura"
       }
     ],
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "sem_relatos",
+    "citacoes": [
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: Cereus jamacaru e o gênero Cereus ausentes das listas de tóxicas (os únicos cactos tóxicos são 'pencil cactus', Euphorbia)"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela 'Plantas domésticas e ornamentais tóxicas', consultada em 20/12/2026: nenhuma Cactaceae, gênero Cereus ausente"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": [
       "Xylocopa grisescens (mamangava)",
-      "Trigona spinipes (arapuá)"
+      "Trigona spinipes (arapuá)",
+      "Plebeia sp. (abelha sem ferrão)"
     ],
     "citacoes": [
       {
         "fonte_id": "albuquerque-lima-2023-cereus",
         "local": "Results > Floral visitors and frequency (Xylocopa grisescens visita flores de manhã cedo; Trigona spinipes consome pólen e tecidos florais sem polinizar)"
+      },
+      {
+        "fonte_id": "mma-guia-abelhas-caatinga",
+        "local": "p. 5 do PDF (foto 'Plebeia sp. e Cereus jamacaru') e créditos das fotos, p. 3"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "aves": {
     "valor": [
@@ -238,5 +272,41 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente 2026-12-20. PDFs das fontes Embrapa (CIT12002, COT181, PROFCIAMB) e Leal 2014 baixados para a biblioteca e conferidos página a página; Albuquerque-Lima 2023 e Gomes 2014 conferidos no texto completo da SciELO. Confirmados: crescimento, solo, frutífera, aves (9 spp. em Gomes Tab. 1 + 3 em PROFCIAMB), abelhas, floração, propagação, porte. Mudanças: rega passou a confirmado (CT181 p.3–5: plantio sem irrigação, 95% de sobrevivência em 10 anos); vaso_ou_chao passou a confirmado (nova fonte Kiill/Embrapa Semiárido 2016: jardins e vasos; Albuquerque-Lima também diz que é cultivado em jardins e quintais como cerca viva); frutificacao_meses preenchido com os meses explícitos (picos fev. e jun. na PB, Gomes 2014; frutos maduros em abr. na BA, Albuquerque-Lima 2023) — período irregular e dependente das chuvas, não é calendário fixo; locais das citações precisados com página/seção. Foto 15618521 removida (paisagem da África do Sul em que o cacto aparece só como silhuetas distantes marcadas por setas). luz segue sem_dados: nenhuma fonte confiável específica para C. jamacaru adulto (o livro do INSA 'Cultivo de cactos' traz só orientações genéricas para cactos; Embrapa CIT12002 fala de 50% de sombra apenas na fase de muda) — por isso a ficha NÃO fica curada. pets sem_dados: não foi possível consultar a lista completa da ASPCA e o MSD não cobre a espécie; obs.: caule e raiz têm tiramina e hordenina (Leal 2014 p.138) e espinhos de 9–30 cm (p.137) — não marcar como seguro sem fonte. calcada sem_dados (nenhuma fonte de arborização urbana trata da espécie). DIVERGENTE: porte_m — Leal 2014 (p.137): até 10 m conforme o ambiente; Albuquerque-Lima 2023 (Introdução): até 12 m; mantido 10 m (em cultivo, CT181 registrou 2,6 m após 10 anos). INVASORA fora da área natural: o ARC-PPRI (África do Sul) chama C. jamacaru ('queen of the night') de cacto invasor, alvo de controle biológico (fonte arc-ppri-harrisia). Não encontrei indicação de que a espécie esteja ameaçada; Embrapa CIT12002 p.1 diz que várias cactáceas da Caatinga estão ameaçadas, sem nomear o mandacaru."
+  "revisao_notas": "Revisão 2 (20/12/2026, regras novas). tipo mantido cacto_suculenta: a Flora do Brasil dá Árvore e Suculenta; em cultivo é tratado como cacto colunar. pets: agora sem_relatos (confirmado) — listas completas da ASPCA (cães e gatos) e tabela do MSD Vet conferidas em 20/12/2026, sem Cereus nem Cactaceae entre as tóxicas. Ressalva sem valor de campo: caule e raiz têm tiramina e hordenina (Leal 2014 p.138), e Plantas para o Futuro NE (p. 850 impressa) relata possível toxicidade de extrato etanólico em ratos em doses altas — nenhuma fonte afirma toxicidade para cães/gatos. alertas novos (confirmado): espinhos (Leal 2014 p.137; Plantas para o Futuro NE p.682) e invasora_fora_da_area (EAFRINET: invasora no Quênia, erva nociva listada na África do Sul; ARC-PPRI: cacto invasor na África do Sul). Não é ameaçada: ausente de ameacadas.csv (Portaria MMA 1.783/2026; só Cereus mirabella consta); Plantas para o Futuro NE p.853 impressa: LC na IUCN. Novas citações da biblioteca: Plantas para o Futuro NE (dois capítulos, Forrageiras p.681–686 e Medicinais p.847–854 impressas) em crescimento, propagação (passou a confirmado), frutífera e alertas; UERN 2026 p.62 em propagação; Embrapa Ornamentais da Caatinga p.96 em vaso_ou_chao; Guia MMA de abelhas da Caatinga (foto de Plebeia sp. na flor) em abelhas (passou a confirmado). luz segue sem_dados: busquei na biblioteca inteira e na web fonte confiável sobre luz para o mandacaru adulto e não achei — o INSA (p.24) só dá orientação genérica para cactos; Embrapa CIT12002 e Plantas para o Futuro NE (p.851 impressa) falam de 50% de sombra só para mudas; o resto (sites de jardinagem, lojas) não serve. Por isso a ficha NÃO fica curada. calcada sem_dados (não é árvore de calçada; não consta em calcada-especies.csv). DIVERGENTE: porte_m — Leal 2014 (p.137): até 10 m conforme o ambiente; Plantas para o Futuro NE: 3–9 m (p.847 impressa) e até 6 m (p.681 impressa); Embrapa Ornamentais da Caatinga (p.95 impressa): até 5 m; Albuquerque-Lima 2023 e UERN 2026 (p.61): até 12 m. Mantido 10 m (Leal); em cultivo, CT181 registrou 2,6 m após 10 anos. Revisão 1 (piloto) já havia conferido página a página rega, solo, crescimento, frutífera, aves, abelhas, floração e frutificação; mantidos.",
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "espinhos",
+        "texto": "Tem espinhos longos e pontudos (vários centímetros). Plante longe de passagens e de onde crianças brincam."
+      },
+      {
+        "tipo": "invasora_fora_da_area",
+        "texto": "Fora do Brasil virou praga: é considerado invasor na África do Sul e no Quênia. No Brasil é nativo."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "leal-2014-cereus-jamacaru",
+        "local": "p. 137, Aspectos botânicos: espinhos de 9 a 30 cm"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 682 do PDF (espinhos pungentes, de até 150 mm) e p. 683–684 (espinhos precisam ser eliminados antes de dar aos animais)"
+      },
+      {
+        "fonte_id": "eafrinet-cereus-jamacaru",
+        "local": "ficha: invasora em partes do Quênia; naturalizada na África austral e listada como erva daninha nociva na África do Sul; planta espinhosa"
+      },
+      {
+        "fonte_id": "arc-ppri-harrisia",
+        "local": "texto da página: 'invasive cactus, queen of the night (Cereus jamacaru) in South Africa', alvo de controle biológico"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  }
 }
