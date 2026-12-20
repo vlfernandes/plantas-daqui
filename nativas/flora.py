@@ -1,0 +1,100 @@
+"""Leitor da lista Flora e Funga do Brasil (DwC-A, JBRJ, CC-BY 4.0)."""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from collections import defaultdict
+from dataclasses import dataclass
+from pathlib import Path
+
+GRUPOS_VASCULARES = ("Angiospermas", "Gimnospermas", "Samambaias e Licófitas")
+
+csv.field_size_limit(sys.maxsize)
+
+
+@dataclass(frozen=True)
+class Especie:
+    id: int
+    nome: str
+    nome_cientifico: str
+    familia: str
+    grupo: str
+    formas_vida: tuple[str, ...]
+    estados: tuple[str, ...]
+    biomas: tuple[str, ...]
+    endemica: bool
+    nomes_populares: tuple[str, ...]
+    url_flora: str
+
+
+def _linhas(path: Path):
+    with path.open(encoding="utf-8", newline="") as f:
+        yield from csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
+
+
+def _json(texto: str) -> dict:
+    texto = (texto or "").strip()
+    return json.loads(texto) if texto else {}
+
+
+def load_native_species(dwca_dir: Path) -> list[Especie]:
+    dwca_dir = Path(dwca_dir)
+
+    candidatos: dict[int, dict] = {}
+    for r in _linhas(dwca_dir / "taxon.txt"):
+        if r["kingdom"] != "Plantae" or r["taxonRank"] != "ESPECIE" or r["taxonomicStatus"] != "NOME_ACEITO":
+            continue
+        partes = r["higherClassification"].split(";")
+        grupo = partes[1] if len(partes) > 1 else ""
+        if grupo not in GRUPOS_VASCULARES:
+            continue
+        candidatos[int(r["id"])] = {
+            "nome": f'{r["genus"]} {r["specificEpithet"]}'.strip(),
+            "nome_cientifico": r["scientificName"],
+            "familia": r["family"],
+            "grupo": grupo,
+            "url_flora": r["references"],
+        }
+
+    estados: dict[int, list[str]] = defaultdict(list)
+    biomas: dict[int, set[str]] = defaultdict(set)
+    endemica: dict[int, bool] = defaultdict(bool)
+    for r in _linhas(dwca_dir / "distribution.txt"):
+        i = int(r["id"])
+        if i not in candidatos or r["establishmentMeans"] != "Nativa":
+            continue
+        uf = r["locationID"].removeprefix("BR-")
+        if uf not in estados[i]:
+            estados[i].append(uf)
+        obs = _json(r["occurrenceRemarks"])
+        biomas[i].update(obs.get("phytogeographicDomain", []))
+        if obs.get("endemism") == "Endemica":
+            endemica[i] = True
+
+    formas: dict[int, tuple[str, ...]] = {}
+    for r in _linhas(dwca_dir / "speciesprofile.txt"):
+        i = int(r["id"])
+        if i in candidatos:
+            formas[i] = tuple(_json(r["lifeForm"]).get("lifeForm", []))
+
+    nomes: dict[int, list[str]] = defaultdict(list)
+    for r in _linhas(dwca_dir / "vernacularname.txt"):
+        i = int(r["id"])
+        nome = (r["vernacularName"] or "").strip()
+        if i in candidatos and nome and nome not in nomes[i]:
+            nomes[i].append(nome)
+
+    return [
+        Especie(
+            id=i,
+            formas_vida=formas.get(i, ()),
+            estados=tuple(estados[i]),
+            biomas=tuple(sorted(biomas[i])),
+            endemica=endemica[i],
+            nomes_populares=tuple(nomes[i]),
+            **dados,
+        )
+        for i, dados in candidatos.items()
+        if estados.get(i)
+    ]
