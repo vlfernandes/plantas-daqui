@@ -1,0 +1,76 @@
+"""Baixa Flora e Funga do Brasil + IBGE e constrói data/catalogo.sqlite.
+
+Uso: python scripts/construir_catalogo.py [--forcar]
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import sys
+import zipfile
+from pathlib import Path
+
+import httpx
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+
+from nativas.catalogo import construir_catalogo  # noqa: E402
+from nativas.flora import load_native_species  # noqa: E402
+from nativas.ibge import load_municipios  # noqa: E402
+
+RAW = RAIZ / "data" / "raw"
+IBGE = "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/documentos/"
+FONTES = {
+    "flora.zip": "https://ipt.jbrj.gov.br/jbrj/archive.do?r=lista_especies_flora_brasil",
+    "Lista_Municipio_Bioma_250mil.xls": IBGE + "Lista_Municipio_Bioma_250mil.xls",
+    "Bioma_Predominante_por_Municipio_2024.csv": IBGE + "Bioma_Predominante_por_Municipio_2024.csv",
+}
+
+
+def baixar(nome: str, url: str, forcar: bool) -> Path:
+    destino = RAW / nome
+    if destino.exists() and not forcar:
+        print(f"já existe: {destino.name}")
+        return destino
+    print(f"baixando {url}")
+    with httpx.stream("GET", url, timeout=120, follow_redirects=True) as r:
+        r.raise_for_status()
+        with destino.open("wb") as f:
+            for parte in r.iter_bytes():
+                f.write(parte)
+    return destino
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--forcar", action="store_true", help="baixar de novo mesmo se já existir")
+    args = ap.parse_args()
+
+    RAW.mkdir(parents=True, exist_ok=True)
+    arquivos = {nome: baixar(nome, url, args.forcar) for nome, url in FONTES.items()}
+
+    flora_dir = RAW / "flora"
+    with zipfile.ZipFile(arquivos["flora.zip"]) as z:
+        z.extractall(flora_dir)
+
+    especies = load_native_species(flora_dir)
+    municipios = load_municipios(
+        arquivos["Lista_Municipio_Bioma_250mil.xls"],
+        arquivos["Bioma_Predominante_por_Municipio_2024.csv"],
+    )
+    meta = {
+        "construido_em": dt.datetime.now().isoformat(timespec="seconds"),
+        "flora_baixada_em": dt.datetime.fromtimestamp(arquivos["flora.zip"].stat().st_mtime).isoformat(timespec="seconds"),
+        "flora_fonte": FONTES["flora.zip"],
+        "flora_licenca": "CC-BY 4.0 — Flora e Funga do Brasil, Jardim Botânico do Rio de Janeiro",
+    }
+    db = RAIZ / "data" / "catalogo.sqlite"
+    construir_catalogo(especies, municipios.values(), db, meta)
+    print(f"espécies nativas: {len(especies)}")
+    print(f"municípios: {len(municipios)}")
+    print(f"banco: {db}")
+
+
+if __name__ == "__main__":
+    main()

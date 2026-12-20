@@ -1,0 +1,142 @@
+"""Catálogo SQLite das espécies nativas + municípios, e consultas."""
+from __future__ import annotations
+
+import json
+import sqlite3
+import unicodedata
+from contextlib import closing
+from pathlib import Path
+from typing import Iterable, Sequence
+
+from nativas.flora import Especie
+from nativas.ibge import Municipio
+
+SCHEMA = """
+CREATE TABLE especie (
+    id INTEGER PRIMARY KEY, nome TEXT, nome_cientifico TEXT, familia TEXT, grupo TEXT,
+    formas_vida TEXT, estados TEXT, biomas TEXT, endemica INTEGER, nomes_populares TEXT, url_flora TEXT
+);
+CREATE TABLE especie_estado (especie_id INTEGER, uf TEXT);
+CREATE TABLE especie_bioma (especie_id INTEGER, bioma TEXT);
+CREATE TABLE nome_popular (especie_id INTEGER, nome TEXT, nome_busca TEXT);
+CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT);
+CREATE TABLE municipio (geocodigo INTEGER PRIMARY KEY, nome TEXT, uf TEXT);
+CREATE TABLE municipio_bioma (geocodigo INTEGER, bioma TEXT, ordem INTEGER);
+CREATE TABLE meta (chave TEXT PRIMARY KEY, valor TEXT);
+CREATE INDEX ix_estado ON especie_estado(uf, especie_id);
+CREATE INDEX ix_bioma ON especie_bioma(bioma, especie_id);
+CREATE INDEX ix_nome_popular ON nome_popular(nome_busca);
+CREATE INDEX ix_nome_busca ON nome_busca(texto);
+"""
+
+
+def normalizar(texto: str) -> str:
+    """Minúsculas, sem acentos, hífen vira espaço — para busca."""
+    decomposto = unicodedata.normalize("NFKD", texto or "")
+    sem_acento = "".join(c for c in decomposto if not unicodedata.combining(c))
+    return " ".join(sem_acento.lower().replace("-", " ").split())
+
+
+def _conectar(db_path: Path) -> sqlite3.Connection:
+    return sqlite3.connect(str(db_path))
+
+
+def construir_catalogo(
+    especies: Iterable[Especie],
+    municipios: Iterable[Municipio],
+    db_path: Path,
+    meta: dict[str, str] | None = None,
+) -> None:
+    db_path = Path(db_path)
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = db_path.with_suffix(".tmp")
+    tmp.unlink(missing_ok=True)
+    with closing(_conectar(tmp)) as con, con:
+        con.executescript(SCHEMA)
+        for e in especies:
+            con.execute(
+                "INSERT INTO especie VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                (e.id, e.nome, e.nome_cientifico, e.familia, e.grupo, json.dumps(e.formas_vida),
+                 json.dumps(e.estados), json.dumps(e.biomas), int(e.endemica),
+                 json.dumps(e.nomes_populares, ensure_ascii=False), e.url_flora),
+            )
+            con.executemany("INSERT INTO especie_estado VALUES (?,?)", [(e.id, uf) for uf in e.estados])
+            con.executemany("INSERT INTO especie_bioma VALUES (?,?)", [(e.id, b) for b in e.biomas])
+            con.executemany(
+                "INSERT INTO nome_popular VALUES (?,?,?)",
+                [(e.id, n, normalizar(n)) for n in e.nomes_populares],
+            )
+            textos = {normalizar(e.nome)} | {normalizar(n) for n in e.nomes_populares}
+            con.executemany("INSERT INTO nome_busca VALUES (?,?)", [(e.id, t) for t in textos])
+        for m in municipios:
+            con.execute("INSERT INTO municipio VALUES (?,?,?)", (m.geocodigo, m.nome, m.uf))
+            con.executemany(
+                "INSERT INTO municipio_bioma VALUES (?,?,?)",
+                [(m.geocodigo, b, i) for i, b in enumerate(m.biomas)],
+            )
+        con.executemany("INSERT INTO meta VALUES (?,?)", list((meta or {}).items()))
+    tmp.replace(db_path)
+
+
+def _especie(linha: tuple) -> Especie:
+    (i, nome, cient, fam, grupo, formas, estados, biomas, endem, nomes, url) = linha
+    return Especie(
+        id=i, nome=nome, nome_cientifico=cient, familia=fam, grupo=grupo,
+        formas_vida=tuple(json.loads(formas)), estados=tuple(json.loads(estados)),
+        biomas=tuple(json.loads(biomas)), endemica=bool(endem),
+        nomes_populares=tuple(json.loads(nomes)), url_flora=url,
+    )
+
+
+def get_especie(db_path: Path, especie_id: int) -> Especie | None:
+    with closing(_conectar(db_path)) as con:
+        linha = con.execute("SELECT * FROM especie WHERE id = ?", (especie_id,)).fetchone()
+    return _especie(linha) if linha else None
+
+
+def get_municipio(db_path: Path, geocodigo: int) -> Municipio | None:
+    with closing(_conectar(db_path)) as con:
+        m = con.execute("SELECT geocodigo, nome, uf FROM municipio WHERE geocodigo = ?", (geocodigo,)).fetchone()
+        if not m:
+            return None
+        biomas = [b for (b,) in con.execute(
+            "SELECT bioma FROM municipio_bioma WHERE geocodigo = ? ORDER BY ordem", (geocodigo,))]
+    return Municipio(m[0], m[1], m[2], tuple(biomas))
+
+
+def especies_para_municipio(
+    db_path: Path, geocodigo: int, biomas_extra: Sequence[str] = ()
+) -> list[Especie]:
+    municipio = get_municipio(db_path, geocodigo)
+    if municipio is None:
+        return []
+    biomas = list(dict.fromkeys([*municipio.biomas, *biomas_extra]))
+    marcas = ",".join("?" * len(biomas))
+    sql = f"""
+        SELECT * FROM especie WHERE id IN (
+            SELECT es.especie_id FROM especie_estado es
+            JOIN especie_bioma eb ON eb.especie_id = es.especie_id
+            WHERE es.uf = ? AND eb.bioma IN ({marcas})
+        ) ORDER BY nome
+    """
+    with closing(_conectar(db_path)) as con:
+        return [_especie(r) for r in con.execute(sql, (municipio.uf, *biomas))]
+
+
+def buscar_por_nome(db_path: Path, termo: str, limite: int = 20) -> list[Especie]:
+    t = normalizar(termo)
+    if not t:
+        return []
+    like = t.replace("%", "").replace("_", "")
+    sql = """
+        SELECT e.*, MIN(CASE
+            WHEN nb.texto = :t OR nb.texto LIKE :ini OR nb.texto LIKE :fim OR nb.texto LIKE :meio THEN 0
+            WHEN nb.texto LIKE :pre OR nb.texto LIKE :palavra THEN 1
+            ELSE 2 END) AS rank
+        FROM nome_busca nb JOIN especie e ON e.id = nb.especie_id
+        WHERE nb.texto LIKE :sub
+        GROUP BY e.id ORDER BY rank, e.nome LIMIT :lim
+    """
+    params = {"t": like, "ini": f"{like} %", "fim": f"% {like}", "meio": f"% {like} %", "pre": f"{like}%", "palavra": f"% {like}%", "sub": f"%{like}%", "lim": limite}
+    with closing(_conectar(db_path)) as con:
+        return [_especie(r[:-1]) for r in con.execute(sql, params)]
