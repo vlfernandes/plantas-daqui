@@ -21,6 +21,7 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 - `resumo`: correto, simples, sem frases copiadas das fontes.
 - `nome_popular_principal`: razoável para o Brasil.
 - `tipo`: bate com a forma de vida da Flora do Brasil.
+- `alertas`: cada um sustentado pela fonte; confira o nome em `curadoria/pesquisa/ameacadas.csv` — se a espécie for ameaçada e o alerta faltar, acrescente-o.
 - `fotos`: todas com `licenca` em cc0/cc-by/cc-by-sa e `origem` no iNaturalist; se uma foto claramente não mostrar a planta (ex.: só um inseto), remova-a.
 - Nenhuma fonte citada com `status: indisponivel` sem que você tenha conseguido conferir.
 

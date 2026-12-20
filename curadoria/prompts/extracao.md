@@ -11,6 +11,7 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 
 ## Fontes
 1. **Biblioteca local**: `curadoria/biblioteca/*.txt` (PDFs convertidos; página marcada por `=== página N ===`). Procure com `grep -n -i "<epíteto>" curadoria/biblioteca/*.txt` e leia o trecho ao redor. Também procure por sinônimos e nomes populares.
+   - Comece por `curadoria/pesquisa/biblioteca.md` (o que há na biblioteca e para que serve cada fonte) e, para árvores/arbustos, `curadoria/pesquisa/calcada-especies.csv` (espécies indicadas para calçada por manual municipal, com página).
 2. **Registro**: `curadoria/fontes.yaml` + `curadoria/fontes.d/*.yaml` — toda citação usa um `id` daqui.
 3. **Web** (quando a biblioteca não cobrir): use só fontes confiáveis — Embrapa, universidades, institutos de pesquisa, órgãos públicos (prefeituras, MMA, ICMBio, JBRJ), artigos científicos, manuais técnicos de viveiros institucionais. **Não** use blogs anônimos, lojas, fóruns, IA, Wikipédia (pode usar só para achar a fonte original que ela cita), nem PDFs piratas de livros comerciais (Lorenzi etc.).
    - Ao usar uma fonte nova, **não edite `curadoria/fontes.yaml`** (outros agentes trabalham em paralelo). Escreva-a em `curadoria/fontes.d/<slug>.yaml` (mesmo formato de lista; id curto em kebab-case, título, autor, ano, URL, licença — se não souber a licença, escreva `direitos reservados (fatos citados)`). Antes de criar um id, veja se a mesma URL já existe em `fontes.yaml` ou `fontes.d/` e reaproveite o id.
@@ -27,6 +28,10 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
   - `sem_relatos` (regra decidida em 20/12/2026) só se você consultou **as duas** listas completas, `aspca-plantas` **e** `msd-vet-plantas`, e a espécie (ou o gênero) não aparece como tóxica em nenhuma — cite as duas, com `local` dizendo o que conferiu (ex.: "lista de plantas tóxicas para cães e gatos, consultada em DD/MM/AAAA: espécie ausente"). Se só conseguiu consultar uma, `sem_dados`. O site nunca diz "segura", só "sem relatos de toxicidade".
   - `abelhas`, `aves`, `borboletas` = listas de nomes (científico, e popular entre parênteses quando houver). Para aves, procure ATLANTIC-FRUGIVORY e artigos de frugivoria; para abelhas, Embrapa/A.B.E.L.H.A./artigos de pasto meliponícola.
 - `nome_popular_principal`: o mais usado no Brasil, segundo as fontes.
+- `alertas` (lista de `{"tipo": ..., "texto": "frase curta e simples"}`; `tipo` ∈ {invasora_fora_da_area, ameacada, alergia, espinhos, frutos_sujam, raiz_agressiva, outro}): coisas que a pessoa precisa saber antes de plantar.
+  - **Ameaçada**: procure o nome em `curadoria/pesquisa/ameacadas.csv` (`grep -i "^Genero epiteto," curadoria/pesquisa/ameacadas.csv`); se constar, alerta `ameacada` com a categoria (CR/EN/VU) citando o `fonte_id` da linha. Ameaçada não impede a ficha — plantar ajuda.
+  - Invasora fora da área natural (ex.: em outro bioma ou em outros países), espinhos, alergia, frutos que sujam calçada/carro, raiz que levanta piso: só com fonte.
+  - Se pesquisou e não achou nenhum alerta, use `sem_dados` (não temos como provar ausência).
 - `tipo` ∈ {arvore, arbusto, palmeira, trepadeira, cacto_suculenta, erva} — siga a forma de vida da Flora do Brasil (catálogo); se a Flora der várias, use a mais comum em cultivo. Não é um `Campo` (não leva citação).
 - `suporte` (só trepadeiras; nos outros tipos deixe `sem_dados`): `true` se a fonte disser que precisa de apoio (cerca, muro, pérgola, treliça).
 - **O que deixa a ficha "curada"** (além de ≥1 foto): árvore/arbusto/palmeira → `luz` + `porte_m`; trepadeira → `luz` + `suporte`; cacto/suculenta e erva → `luz` + `rega`. Priorize achar fonte para esses campos.
