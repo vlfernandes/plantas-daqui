@@ -1,0 +1,76 @@
+"""Fotos com licença livre (cc0, cc-by, cc-by-sa) do iNaturalist."""
+from __future__ import annotations
+
+import time
+from typing import Callable
+from urllib.parse import quote
+
+from nativas.ficha import Foto
+
+API = "https://api.inaturalist.org/v1"
+LICENCAS_OK = {"cc0", "cc-by", "cc-by-sa"}
+USER_AGENT = "nativas-catalogo/0.1 (catalogo aberto de plantas nativas do Brasil)"
+
+_ultima_chamada = 0.0
+
+
+def _inat_get(url: str) -> dict:
+    """GET com no máximo ~1 requisição por segundo."""
+    import httpx
+
+    global _ultima_chamada
+    espera = 1.0 - (time.monotonic() - _ultima_chamada)
+    if espera > 0:
+        time.sleep(espera)
+    _ultima_chamada = time.monotonic()
+    return httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=20).json()
+
+
+def _medio(url: str) -> str:
+    return url.replace("/square.", "/medium.").replace("/square", "/medium")
+
+
+def _foto(p: dict) -> Foto | None:
+    if p.get("license_code") not in LICENCAS_OK:
+        return None
+    url = p.get("medium_url") or _medio(p.get("url") or "")
+    if not url:
+        return None
+    return Foto(
+        url=url,
+        autor=p.get("attribution") or "",
+        licenca=p["license_code"],
+        origem=f"https://www.inaturalist.org/photos/{p['id']}",
+    )
+
+
+def fotos_licenciadas(
+    nome: str, get_json: Callable[[str], dict] = _inat_get, maximo: int = 5
+) -> list[Foto]:
+    busca = get_json(f"{API}/taxa?q={quote(nome)}&rank=species&locale=pt-BR&per_page=10")
+    taxon = next((r for r in busca.get("results", []) if r.get("name") == nome), None)
+    if taxon is None:
+        return []
+
+    fotos: list[Foto] = []
+    vistos: set[str] = set()
+
+    def adicionar(p: dict) -> None:
+        f = _foto(p)
+        if f and f.origem not in vistos and len(fotos) < maximo:
+            vistos.add(f.origem)
+            fotos.append(f)
+
+    detalhe = get_json(f"{API}/taxa/{taxon['id']}?locale=pt-BR")
+    for tp in (detalhe.get("results") or [{}])[0].get("taxon_photos", []):
+        adicionar(tp.get("photo", {}))
+
+    if len(fotos) < maximo:
+        obs = get_json(
+            f"{API}/observations?taxon_id={taxon['id']}&photo_license=cc0,cc-by,cc-by-sa"
+            f"&quality_grade=research&order_by=votes&per_page=10"
+        )
+        for o in obs.get("results", []):
+            for p in o.get("photos", []):
+                adicionar(p)
+    return fotos
