@@ -11,9 +11,9 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 
 ## Fontes
 1. **Biblioteca local**: `curadoria/biblioteca/*.txt` (PDFs convertidos; página marcada por `=== página N ===`). Procure com `grep -n -i "<epíteto>" curadoria/biblioteca/*.txt` e leia o trecho ao redor. Também procure por sinônimos e nomes populares.
-2. **Registro**: `curadoria/fontes.yaml` — toda citação usa um `id` daqui.
+2. **Registro**: `curadoria/fontes.yaml` + `curadoria/fontes.d/*.yaml` — toda citação usa um `id` daqui.
 3. **Web** (quando a biblioteca não cobrir): use só fontes confiáveis — Embrapa, universidades, institutos de pesquisa, órgãos públicos (prefeituras, MMA, ICMBio, JBRJ), artigos científicos, manuais técnicos de viveiros institucionais. **Não** use blogs anônimos, lojas, fóruns, IA, Wikipédia (pode usar só para achar a fonte original que ela cita), nem PDFs piratas de livros comerciais (Lorenzi etc.).
-   - Ao usar uma fonte nova, **acrescente-a a `curadoria/fontes.yaml`** (id curto em kebab-case, título, autor, ano, URL, licença — se não souber a licença, escreva `direitos reservados (fatos citados)`).
+   - Ao usar uma fonte nova, **não edite `curadoria/fontes.yaml`** (outros agentes trabalham em paralelo). Escreva-a em `curadoria/fontes.d/<slug>.yaml` (mesmo formato de lista; id curto em kebab-case, título, autor, ano, URL, licença — se não souber a licença, escreva `direitos reservados (fatos citados)`). Antes de criar um id, veja se a mesma URL já existe em `fontes.yaml` ou `fontes.d/` e reaproveite o id.
    - Livros comerciais: só se você tiver acesso legítimo a um trecho (ex.: prévia oficial) — e só fatos.
 
 ## Saída: `curadoria/fichas/<slug>.json`

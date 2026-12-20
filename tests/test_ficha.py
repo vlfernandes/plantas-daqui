@@ -80,3 +80,23 @@ def test_pets_nao_aceita_seguro():
     f["pets"]["valor"] = "seguro"
     with pytest.raises(ValidationError):
         Ficha.model_validate(f)
+
+
+def _yaml(p, fid, url):
+    p.write_text(f"- id: {fid}\n  titulo: T\n  autor: A\n  url: {url}\n  licenca: L\n", encoding="utf-8")
+
+
+def test_fontes_d_somam_ao_registro(tmp_path):
+    _yaml(tmp_path / "fontes.yaml", "base", "https://a")
+    (tmp_path / "fontes.d").mkdir()
+    _yaml(tmp_path / "fontes.d" / "pitangueira.yaml", "nova", "https://b")
+    _yaml(tmp_path / "fontes.d" / "butia.yaml", "nova", "https://b")  # mesma fonte, dois agentes
+    assert set(carregar_fontes(tmp_path / "fontes.yaml")) == {"base", "nova"}
+
+
+def test_mesmo_id_com_url_diferente_e_erro(tmp_path):
+    _yaml(tmp_path / "fontes.yaml", "x", "https://a")
+    (tmp_path / "fontes.d").mkdir()
+    _yaml(tmp_path / "fontes.d" / "y.yaml", "x", "https://outra")
+    with pytest.raises(ValueError, match="x"):
+        carregar_fontes(tmp_path / "fontes.yaml")

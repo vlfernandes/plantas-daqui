@@ -5,7 +5,7 @@ Você é um botânico revisor, cético e cuidadoso. Outro agente montou a ficha 
 Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`. Use `.venv/bin/python`. Leia `nativas/ficha.py` (formato) e `curadoria/prompts/extracao.md` (regras de valores — as mesmas valem para você).
 
 ## Para cada campo com valor
-1. Abra a fonte citada no `local` indicado (biblioteca: `curadoria/biblioteca/<id>.txt`, procure o marcador `=== página N ===`; web: abra a URL de `curadoria/fontes.yaml`).
+1. Abra a fonte citada no `local` indicado (biblioteca: `curadoria/biblioteca/<id>.txt`, procure o marcador `=== página N ===`; web: abra a URL em `curadoria/fontes.yaml` ou `curadoria/fontes.d/*.yaml`); fontes novas que você usar vão em `curadoria/fontes.d/<slug>.yaml`, nunca em `fontes.yaml`.
 2. A fonte diz **isso** sobre **esta espécie** (não sobre o gênero, não sobre outra espécie de nome parecido)?
    - Sim → mantém.
    - Diz algo diferente → corrija o valor e a citação.

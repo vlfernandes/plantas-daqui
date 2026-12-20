@@ -96,9 +96,20 @@ class Ficha(BaseModel):
 
 
 def carregar_fontes(path: Path) -> dict[str, Fonte]:
-    dados = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or []
-    fontes = [Fonte.model_validate(d) for d in dados]
-    return {f.id: f for f in fontes}
+    """Lê o registro principal e, se existir, cada `fontes.d/*.yaml` ao lado dele.
+
+    O mesmo id em dois arquivos é aceito se a URL for igual; senão é erro.
+    """
+    path = Path(path)
+    arquivos = [path, *sorted((path.parent / "fontes.d").glob("*.yaml"))]
+    fontes: dict[str, Fonte] = {}
+    for arq in arquivos:
+        for d in yaml.safe_load(arq.read_text(encoding="utf-8")) or []:
+            f = Fonte.model_validate(d)
+            if f.id in fontes and fontes[f.id].url != f.url:
+                raise ValueError(f"fonte {f.id} repetida com URLs diferentes ({arq.name})")
+            fontes.setdefault(f.id, f)
+    return fontes
 
 
 def validar_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
