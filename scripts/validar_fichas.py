@@ -14,7 +14,7 @@ sys.path.insert(0, str(RAIZ))
 
 from pydantic import ValidationError  # noqa: E402
 
-from nativas.ficha import Ficha, carregar_fontes, e_curada, validar_contra_catalogo, validar_ficha  # noqa: E402
+from nativas.ficha import Ficha, avisos_ficha, carregar_fontes, e_curada, validar_contra_catalogo, validar_ficha  # noqa: E402
 
 
 def main() -> int:
@@ -53,6 +53,8 @@ def main() -> int:
         curadas += curada
         sem_dados = sum(not c.tem_valor for c in ficha.campos().values())
         print(f"{arq.name}: ok · {'curada' if curada else 'NÃO curada'} · {sem_dados} sem_dados")
+        for aviso in avisos_ficha(ficha, fontes):
+            print(f"    aviso: {aviso}")
     print(f"\n{len(arquivos)} fichas · {invalidas} inválidas · {curadas} curadas")
     return 1 if invalidas else 0
 

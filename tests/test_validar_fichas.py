@@ -19,7 +19,7 @@ def test_tudo_valido_sai_zero(tmp_path):
     shutil.copy(FIX / "fichas" / "boa.json", tmp_path / "pitangueira.json")
     r = _rodar(tmp_path)
     assert r.returncode == 0, r.stdout + r.stderr
-    assert "pitangueira.json: ok · curada · 2 sem_dados" in r.stdout
+    assert "pitangueira.json: ok · curada · 3 sem_dados" in r.stdout
 
 
 def test_invalida_sai_um(tmp_path):
@@ -50,3 +50,16 @@ def test_com_catalogo_pega_nome_errado(tmp_path):
     )
     assert r.returncode == 1
     assert "difere do catálogo" in r.stdout
+
+
+def test_aviso_de_fonte_indisponivel_nao_falha(tmp_path):
+    fontes = tmp_path / "fontes.yaml"
+    fontes.write_text((FIX / "fontes.yaml").read_text(encoding="utf-8").replace(
+        "licenca: CC-BY 4.0", "licenca: CC-BY 4.0\n  status: indisponivel"), encoding="utf-8")
+    fichas = tmp_path / "fichas"
+    fichas.mkdir()
+    shutil.copy(FIX / "fichas" / "boa.json", fichas / "pitangueira.json")
+    r = subprocess.run([sys.executable, str(SCRIPT), "--fichas", str(fichas), "--fontes", str(fontes)],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "aviso: fonte indisponível citada: t1" in r.stdout

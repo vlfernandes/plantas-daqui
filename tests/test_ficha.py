@@ -175,3 +175,65 @@ def test_tipo_obrigatorio():
     del d["tipo"]
     with pytest.raises(ValidationError):
         Ficha.model_validate(d)
+
+
+def _dados_boa():
+    import json
+
+    return json.loads((FIX / "fichas" / "boa.json").read_text(encoding="utf-8"))
+
+
+def test_chave_desconhecida_rejeitada():
+    d = _dados_boa()
+    d["rgea"] = d.pop("rega")  # erro de digitação não pode sumir em silêncio
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(d)
+
+
+def test_chave_desconhecida_em_campo_rejeitada():
+    d = _dados_boa()
+    d["luz"]["confiança"] = "uma_fonte"
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(d)
+
+
+@pytest.mark.parametrize("meses", [[0], [13], [1, 12, 14]])
+def test_meses_fora_de_1_a_12(meses):
+    d = _dados_boa()
+    d["floracao_meses"] = {"valor": meses, "citacoes": [{"fonte_id": "t1", "local": "p. 1"}], "confianca": "uma_fonte"}
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(d)
+
+
+@pytest.mark.parametrize("porte", [0, -1, 81])
+def test_porte_fora_do_limite(porte):
+    d = _dados_boa()
+    d["porte_m"] = {"valor": porte, "citacoes": [{"fonte_id": "t1", "local": "p. 1"}], "confianca": "uma_fonte"}
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(d)
+
+
+def test_alertas():
+    f = _ficha("boa.json")
+    assert f.alertas.confianca == "sem_dados"
+    d = _dados_boa()
+    d["alertas"] = {
+        "valor": [{"tipo": "ameacada", "texto": "Vulnerável (VU) na lista oficial"}],
+        "citacoes": [{"fonte_id": "t1", "local": "anexo"}],
+        "confianca": "uma_fonte",
+    }
+    assert Ficha.model_validate(d).alertas.valor[0].tipo == "ameacada"
+    d["alertas"]["valor"][0]["tipo"] = "perigosa"
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(d)
+
+
+def test_aviso_fonte_indisponivel():
+    from nativas.ficha import Fonte, avisos_ficha
+
+    fontes = dict(FONTES)
+    fontes["t1"] = Fonte(**{**FONTES["t1"].model_dump(), "status": "indisponivel"})
+    f = _ficha("boa.json")
+    assert validar_ficha(f, fontes) == []  # não é erro
+    assert avisos_ficha(f, fontes) == ["fonte indisponível citada: t1"]
+    assert avisos_ficha(f, FONTES) == []

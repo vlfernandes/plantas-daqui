@@ -3,10 +3,10 @@ from __future__ import annotations
 
 import datetime as dt
 from pathlib import Path
-from typing import Generic, Literal, TypeVar
+from typing import Annotated, Generic, Literal, TypeVar
 
 import yaml
-from pydantic import BaseModel, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 T = TypeVar("T")
 
@@ -42,11 +42,15 @@ class Fonte(BaseModel):
 
 
 class Citacao(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     fonte_id: str
     local: str
 
 
 class Campo(BaseModel, Generic[T]):
+    model_config = ConfigDict(extra="forbid")
+
     valor: T | None = None
     citacoes: list[Citacao] = []
     confianca: Confianca
@@ -79,10 +83,22 @@ class Foto(BaseModel):
 
 
 Luz = Literal["sol_pleno", "meia_sombra", "sombra"]
+Mes = Annotated[int, Field(ge=1, le=12)]
+Porte = Annotated[float, Field(gt=0, le=80)]
+
+
+class Alerta(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    tipo: Literal["invasora_fora_da_area", "ameacada", "alergia", "espinhos", "frutos_sujam", "raiz_agressiva", "outro"]
+    texto: str
+
 Propagacao = Literal["semente", "estaquia", "alporquia", "divisao", "rebrota"]
 
 
 class Ficha(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     especie_id: int
     nome: str
     nome_popular_principal: str
@@ -91,7 +107,7 @@ class Ficha(BaseModel):
     fotos: list[Foto]
     luz: Campo[list[Luz]]
     rega: Campo[Literal["pouca", "media", "muita"]]
-    porte_m: Campo[float]
+    porte_m: Campo[Porte]
     suporte: Campo[bool] = Campo(confianca="sem_dados")  # trepadeira precisa de apoio (cerca, pérgola)
     crescimento: Campo[Literal["lento", "medio", "rapido"]]
     calcada: Campo[Literal["apta", "nao_recomendada"]]
@@ -99,13 +115,14 @@ class Ficha(BaseModel):
     solo: Campo[list[str]]
     poda: Campo[Literal["drastica", "leve", "evitar"]]
     propagacao: Campo[list[Propagacao]]
-    floracao_meses: Campo[list[int]]
-    frutificacao_meses: Campo[list[int]]
+    floracao_meses: Campo[list[Mes]]
+    frutificacao_meses: Campo[list[Mes]]
     frutifera: Campo[bool]
     pets: Campo[Literal["toxica", "sem_relatos"]]
     abelhas: Campo[list[str]]
     aves: Campo[list[str]]
     borboletas: Campo[list[str]]
+    alertas: Campo[list[Alerta]] = Campo(confianca="sem_dados")
     videos: list[str] = []
     revisado_em: dt.date
     revisao_notas: str = ""
@@ -138,6 +155,17 @@ def validar_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
             if c.fonte_id not in fontes and c.fonte_id not in desconhecidas:
                 desconhecidas.append(c.fonte_id)
     return [f"citação para fonte desconhecida: {f}" for f in desconhecidas]
+
+
+def avisos_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
+    """Problemas que não invalidam a ficha, mas pedem conferência (ex.: fonte fora do ar)."""
+    vistas: list[str] = []
+    for campo in ficha.campos().values():
+        for c in campo.citacoes:
+            f = fontes.get(c.fonte_id)
+            if f is not None and f.status == "indisponivel" and c.fonte_id not in vistas:
+                vistas.append(c.fonte_id)
+    return [f"fonte indisponível citada: {f}" for f in vistas]
 
 
 def validar_contra_catalogo(ficha: Ficha, especie) -> list[str]:
