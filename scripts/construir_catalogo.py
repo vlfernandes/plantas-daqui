@@ -16,7 +16,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 from nativas.catalogo import construir_catalogo  # noqa: E402
-from nativas.flora import load_native_species  # noqa: E402
+from nativas.ficha import nomes_populares_das_fichas  # noqa: E402
+from nativas.flora import load_native_species, load_synonyms  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
 
 RAW = RAIZ / "data" / "raw"
@@ -66,9 +67,12 @@ def main() -> None:
         "flora_licenca": "CC-BY 4.0 — Flora e Funga do Brasil, Jardim Botânico do Rio de Janeiro",
     }
     db = RAIZ / "data" / "catalogo.sqlite"
-    construir_catalogo(especies, municipios.values(), db, meta)
+    sinonimos = load_synonyms(flora_dir)
+    nomes_extra = nomes_populares_das_fichas(RAIZ / "curadoria" / "fichas")
+    construir_catalogo(especies, municipios.values(), db, meta, sinonimos=sinonimos, nomes_extra=nomes_extra)
     print(f"espécies nativas: {len(especies)}")
     print(f"municípios: {len(municipios)}")
+    print(f"sinônimos indexados: {sum(map(len, sinonimos.values()))} · nomes de fichas: {len(nomes_extra)}")
     print(f"banco: {db}")
 
 

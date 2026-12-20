@@ -74,3 +74,37 @@ def test_especie_sem_estado_casa_so_pelo_bioma(tmp_path):
     ])
     assert 904 in [e.id for e in especies_para_municipio(db, 2611101)]
     assert 904 not in [e.id for e in especies_para_municipio(db, 3205309)]
+
+
+def test_carrega_sinonimos():
+    from nativas.flora import load_synonyms
+
+    assert load_synonyms(FIX / "flora") == {10560: ["Eugenia brasiliana"]}
+
+
+def test_busca_por_sinonimo_devolve_aceita(tmp_path):
+    from nativas.flora import load_synonyms
+
+    db = tmp_path / "c.sqlite"
+    construir_catalogo(load_native_species(FIX / "flora"), [], db, sinonimos=load_synonyms(FIX / "flora"))
+    assert [e.id for e in buscar_por_nome(db, "Eugenia brasiliana")] == [10560]
+    assert get_especie(db, 36895) is None
+
+
+def test_nomes_extra_entram_na_busca(tmp_path):
+    db = tmp_path / "c.sqlite"
+    construir_catalogo(load_native_species(FIX / "flora"), [], db, nomes_extra={10560: ["pitangueira-vermelha", "pitanga"]})
+    assert [e.id for e in buscar_por_nome(db, "pitangueira vermelha")] == [10560]
+    assert "pitangueira-vermelha" not in get_especie(db, 10560).nomes_populares  # extra não altera os dados da Flora
+
+
+def test_nome_extra_de_especie_inexistente_ignorado(tmp_path):
+    db = tmp_path / "c.sqlite"
+    construir_catalogo(load_native_species(FIX / "flora"), [], db, nomes_extra={424242: ["fantasma"]})
+    assert buscar_por_nome(db, "fantasma") == []
+
+
+@pytest.mark.parametrize("termo", ["%", "_", "%%", "pit%", "p_tanga"])
+def test_curingas_sao_literais(tmp_path, termo):
+    db = _db(tmp_path, [])
+    assert buscar_por_nome(db, termo) == []

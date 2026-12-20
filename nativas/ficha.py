@@ -205,3 +205,15 @@ def passa_calcada(ficha: Ficha, *, tem_fio: bool, larga: bool) -> bool:
     if tem_fio:
         return porte <= PORTE_PEQUENO_M
     return larga or porte <= PORTE_MEDIO_M
+
+
+def nomes_populares_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
+    """`nome_popular_principal` de cada ficha válida, para entrar na busca do catálogo."""
+    nomes: dict[int, list[str]] = {}
+    for arq in sorted(Path(fichas_dir).glob("*.json")):
+        try:
+            f = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        nomes.setdefault(f.especie_id, []).append(f.nome_popular_principal)
+    return nomes

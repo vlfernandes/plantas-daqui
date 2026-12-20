@@ -100,3 +100,16 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
         for i, dados in candidatos.items()
         if i in nativas
     ]
+
+
+def load_synonyms(dwca_dir: Path) -> dict[int, list[str]]:
+    """Sinônimos de espécie (sem autor), agrupados pelo id do nome aceito."""
+    sinonimos: dict[int, list[str]] = defaultdict(list)
+    for r in _linhas(Path(dwca_dir) / "taxon.txt"):
+        if r["taxonRank"] != "ESPECIE" or r["taxonomicStatus"] != "SINONIMO":
+            continue
+        aceito = (r["acceptedNameUsageID"] or "").strip()
+        nome = f'{r["genus"]} {r["specificEpithet"]}'.strip()
+        if aceito.isdigit() and nome and nome not in sinonimos[int(aceito)]:
+            sinonimos[int(aceito)].append(nome)
+    return dict(sinonimos)

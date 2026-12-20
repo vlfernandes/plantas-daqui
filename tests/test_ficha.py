@@ -237,3 +237,13 @@ def test_aviso_fonte_indisponivel():
     assert validar_ficha(f, fontes) == []  # não é erro
     assert avisos_ficha(f, fontes) == ["fonte indisponível citada: t1"]
     assert avisos_ficha(f, FONTES) == []
+
+
+def test_nomes_populares_das_fichas(tmp_path):
+    import shutil
+
+    from nativas.ficha import nomes_populares_das_fichas
+
+    shutil.copy(FIX / "fichas" / "boa.json", tmp_path / "pitangueira.json")
+    (tmp_path / "quebrada.json").write_text("{", encoding="utf-8")  # ficha inválida não derruba o catálogo
+    assert nomes_populares_das_fichas(tmp_path) == {10560: ["pitangueira"]}

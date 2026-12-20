@@ -46,7 +46,10 @@ def construir_catalogo(
     municipios: Iterable[Municipio],
     db_path: Path,
     meta: dict[str, str] | None = None,
+    sinonimos: dict[int, list[str]] | None = None,
+    nomes_extra: dict[int, list[str]] | None = None,
 ) -> None:
+    """Grava o catálogo. `sinonimos` e `nomes_extra` (ex.: nome popular das fichas) só entram na busca."""
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
     tmp = db_path.with_suffix(".tmp")
@@ -66,7 +69,8 @@ def construir_catalogo(
                 "INSERT INTO nome_popular VALUES (?,?,?)",
                 [(e.id, n, normalizar(n)) for n in e.nomes_populares],
             )
-            textos = {normalizar(e.nome)} | {normalizar(n) for n in e.nomes_populares}
+            extras = [*(sinonimos or {}).get(e.id, []), *(nomes_extra or {}).get(e.id, [])]
+            textos = {normalizar(e.nome)} | {normalizar(n) for n in (*e.nomes_populares, *extras)}
             con.executemany("INSERT INTO nome_busca VALUES (?,?)", [(e.id, t) for t in textos])
         for m in municipios:
             con.execute("INSERT INTO municipio VALUES (?,?,?)", (m.geocodigo, m.nome, m.uf))
@@ -129,16 +133,16 @@ def buscar_por_nome(db_path: Path, termo: str, limite: int = 20) -> list[Especie
     t = normalizar(termo)
     if not t:
         return []
-    like = t.replace("%", "").replace("_", "")
+    like = t.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")  # curingas viram literais
     sql = """
         SELECT e.*, MIN(CASE
-            WHEN nb.texto = :t OR nb.texto LIKE :ini OR nb.texto LIKE :fim OR nb.texto LIKE :meio THEN 0
-            WHEN nb.texto LIKE :pre OR nb.texto LIKE :palavra THEN 1
+            WHEN nb.texto = :exato OR nb.texto LIKE :ini ESCAPE '\\' OR nb.texto LIKE :fim ESCAPE '\\' OR nb.texto LIKE :meio ESCAPE '\\' THEN 0
+            WHEN nb.texto LIKE :pre ESCAPE '\\' OR nb.texto LIKE :palavra ESCAPE '\\' THEN 1
             ELSE 2 END) AS rank
         FROM nome_busca nb JOIN especie e ON e.id = nb.especie_id
-        WHERE nb.texto LIKE :sub
+        WHERE nb.texto LIKE :sub ESCAPE '\\'
         GROUP BY e.id ORDER BY rank, e.nome LIMIT :lim
     """
-    params = {"t": like, "ini": f"{like} %", "fim": f"% {like}", "meio": f"% {like} %", "pre": f"{like}%", "palavra": f"% {like}%", "sub": f"%{like}%", "lim": limite}
+    params = {"exato": t, "ini": f"{like} %", "fim": f"% {like}", "meio": f"% {like} %", "pre": f"{like}%", "palavra": f"% {like}%", "sub": f"%{like}%", "lim": limite}
     with closing(_conectar(db_path)) as con:
         return [_especie(r[:-1]) for r in con.execute(sql, params)]

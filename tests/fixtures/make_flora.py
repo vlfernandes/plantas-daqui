@@ -9,16 +9,16 @@ HDR = ("id\ttaxonID\tacceptedNameUsageID\tparentNameUsageID\toriginalNameUsageID
 URL = "http://reflora.jbrj.gov.br/reflora/listaBrasil/FichaPublicaTaxonUC/FichaPublicaTaxonUC.do?id=FB"
 
 
-def taxon(i, sci, grupo, kingdom, family, genus, epit, rank, author, status):
+def taxon(i, sci, grupo, kingdom, family, genus, epit, rank, author, status, aceito=""):
     hc = f"Flora e Funga;{grupo};stricto sensu;{family}"
-    cols = [i, i, "", "", "", sci, "", "", "", "", hc, kingdom, "", "", "", family, genus, epit, "",
+    cols = [i, i, aceito, "", "", sci, "", "", "", "", hc, kingdom, "", "", "", family, genus, epit, "",
             rank, author, status, "NOME_CORRETO", "2025-10-10", "Flora do Brasil", URL + str(i)]
     return "\t".join(str(c) for c in cols)
 
 
 rows = [
     taxon(10560, "Eugenia uniflora L.", "Angiospermas", "Plantae", "Myrtaceae", "Eugenia", "uniflora", "ESPECIE", "L.", "NOME_ACEITO"),
-    taxon(36895, "Eugenia brasiliana (L.) Aubl.", "Angiospermas", "Plantae", "Myrtaceae", "Eugenia", "brasiliana", "ESPECIE", "(L.) Aubl.", "SINONIMO"),
+    taxon(36895, "Eugenia brasiliana (L.) Aubl.", "Angiospermas", "Plantae", "Myrtaceae", "Eugenia", "brasiliana", "ESPECIE", "(L.) Aubl.", "SINONIMO", aceito=10560),
     taxon(900, "Exotica sp. A", "Angiospermas", "Plantae", "Fabaceae", "Exotica", "sp", "ESPECIE", "A", "NOME_ACEITO"),
     taxon(901, "Mista baiana B", "Angiospermas", "Plantae", "Cactaceae", "Mista", "baiana", "ESPECIE", "B", "NOME_ACEITO"),
     taxon(902, "Alga nativa C", "Algas", "Plantae", "Algaceae", "Alga", "nativa", "ESPECIE", "C", "NOME_ACEITO"),
