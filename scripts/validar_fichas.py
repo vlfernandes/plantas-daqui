@@ -51,7 +51,7 @@ def main() -> int:
             continue
         curada = e_curada(ficha)
         curadas += curada
-        sem_dados = sum(not c.tem_valor for c in ficha.campos().values())
+        sem_dados = ficha.contar_sem_dados()
         print(f"{arq.name}: ok · {'curada' if curada else 'NÃO curada'} · {sem_dados} sem_dados")
         for aviso in avisos_ficha(ficha, fontes):
             print(f"    aviso: {aviso}")

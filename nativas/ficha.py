@@ -134,6 +134,10 @@ class Ficha(BaseModel):
     def campos(self) -> dict[str, Campo]:
         return {nome: v for nome in type(self).model_fields if isinstance(v := getattr(self, nome), Campo)}
 
+    def contar_sem_dados(self) -> int:
+        """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
+        return sum(not c.tem_valor for n, c in self.campos().items() if n != "suporte" or self.tipo == "trepadeira")
+
 
 def carregar_fontes(path: Path) -> dict[str, Fonte]:
     """Lê o registro principal e, se existir, cada `fontes.d/*.yaml` ao lado dele.

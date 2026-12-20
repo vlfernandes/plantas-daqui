@@ -249,3 +249,10 @@ def test_nomes_populares_das_fichas(tmp_path):
     shutil.copy(FIX / "fichas" / "boa.json", tmp_path / "pitangueira.json")
     (tmp_path / "quebrada.json").write_text("{", encoding="utf-8")  # ficha inválida não derruba o catálogo
     assert nomes_populares_das_fichas(tmp_path) == {10560: ["pitangueira"]}
+
+
+def test_sem_dados_ignora_suporte_fora_de_trepadeira():
+    f = _ficha("boa.json")  # arbusto
+    base = f.contar_sem_dados()
+    f.tipo = "trepadeira"
+    assert f.contar_sem_dados() == base + 1

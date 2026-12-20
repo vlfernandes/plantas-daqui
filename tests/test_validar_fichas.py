@@ -19,7 +19,7 @@ def test_tudo_valido_sai_zero(tmp_path):
     shutil.copy(FIX / "fichas" / "boa.json", tmp_path / "pitangueira.json")
     r = _rodar(tmp_path)
     assert r.returncode == 0, r.stdout + r.stderr
-    assert "pitangueira.json: ok · curada · 3 sem_dados" in r.stdout
+    assert "pitangueira.json: ok · curada · 2 sem_dados" in r.stdout
 
 
 def test_invalida_sai_um(tmp_path):
