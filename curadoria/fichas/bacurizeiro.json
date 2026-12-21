@@ -4,7 +4,26 @@
   "nome_popular_principal": "bacurizeiro",
   "tipo": "arvore",
   "resumo": "Árvore grande da Amazônia oriental e do Meio-Norte que dá o bacuri, fruto de casca grossa e polpa branca, doce e perfumada, muito apreciado ao natural, em sucos, sorvetes e doces. Suas flores rosadas são polinizadas sobretudo por periquitos e atraem outras aves e abelhas sem ferrão. Precisa de muito espaço e sol, e de mudas de árvores diferentes para frutificar bem.",
-  "fotos": [],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714068530/medium.jpg",
+      "autor": "(c) B. Phalan, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/714068530"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714068524/medium.jpg",
+      "autor": "(c) B. Phalan, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/714068524"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714068538/medium.jpg",
+      "autor": "(c) B. Phalan, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/714068538"
+    }
+  ],
   "luz": {
     "valor": [
       "sol_pleno"
@@ -302,5 +321,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte, sem mudança: luz, porte_m, crescimento, propagacao, poda, floracao_meses, frutificacao_meses, frutifera e os quatro alertas (PPF Norte = biblioteca plantas-futuro-norte.txt, pág. do arquivo = impressa + 1; PPF Nordeste; Shanley). pets: conferidas de novo as listas completas ASPCA (cães e gatos) e a página MSD em 20/12/2026: Platonia/bacuri ausentes; na família Clusiaceae só Clusia rosea e Hypericum perforatum (outros gêneros) na ASPCA; mantido sem_relatos. Mudanças: (1) aves: acrescentada fonte nova primária, Maués e Venturieri (1996, Embrapa-CPATU), que lista os visitantes por espécie — a lista ficou só com espécies (saíram os itens genéricos) e a confiança subiu para confirmado (estudo primário + PPF Norte + PPF Nordeste, de grupos diferentes). Psittacara leucophthalmus é o nome atual de Aratinga leucophthalmus. Só os psitacídeos polinizam de fato; as outras aves só bebem néctar. (2) abelhas: Maués e Venturieri também registram Trigona fulviventris e T. pallens (pilhadoras, não polinizam); confiança subiu para confirmado (Embrapa Meio-Norte 2024, Maués e Venturieri 1996 e PPF Norte concordam que abelhas sem ferrão do gênero Trigona coletam pólen e néctar nas flores). (3) solo: 'ácido' e 'pobre em nutrientes' viraram 'tolera solo ácido' e 'tolera solo pobre' (PPF Nordeste diz que vai de baixa a alta fertilidade). (4) resumo: ajustado para não dizer que outras aves polinizam. DIVERGENTE: porte_m — nenhum manual de arborização urbana cita a espécie (não está em calcada-especies.csv); 25 m é o topo da altura típica na mata (15–25 m nas três fontes, até >30 m); PPF Nordeste diz que em cultivo aberto cresce menos e PPF Norte diz que plantas de semente passam de 20 m e as enxertadas ficam baixas, sem número. Não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (PPF Norte p. 443 impressa: fora da lista de ameaçadas). Invasora: PPF Nordeste (p. 254) cita Guimarães (1992) chamando-a de 'invasora' em bacurizais nativos do Pará, por rebrotar das raízes — dentro da área nativa; busca rápida não achou registro como invasora fora da área natural. Sem fotos: fotos_licenciadas('Platonia insignis') voltou vazia de novo (iNaturalist só tem fotos cc-by-nc ou com direitos reservados), por isso a ficha não fica curada. Continuam sem dados: rega, calcada, sob_fiacao, vaso_ou_chao, borboletas."
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte, sem mudança: luz, porte_m, crescimento, propagacao, poda, floracao_meses, frutificacao_meses, frutifera e os quatro alertas (PPF Norte = biblioteca plantas-futuro-norte.txt, pág. do arquivo = impressa + 1; PPF Nordeste; Shanley). pets: conferidas de novo as listas completas ASPCA (cães e gatos) e a página MSD em 20/12/2026: Platonia/bacuri ausentes; na família Clusiaceae só Clusia rosea e Hypericum perforatum (outros gêneros) na ASPCA; mantido sem_relatos. Mudanças: (1) aves: acrescentada fonte nova primária, Maués e Venturieri (1996, Embrapa-CPATU), que lista os visitantes por espécie — a lista ficou só com espécies (saíram os itens genéricos) e a confiança subiu para confirmado (estudo primário + PPF Norte + PPF Nordeste, de grupos diferentes). Psittacara leucophthalmus é o nome atual de Aratinga leucophthalmus. Só os psitacídeos polinizam de fato; as outras aves só bebem néctar. (2) abelhas: Maués e Venturieri também registram Trigona fulviventris e T. pallens (pilhadoras, não polinizam); confiança subiu para confirmado (Embrapa Meio-Norte 2024, Maués e Venturieri 1996 e PPF Norte concordam que abelhas sem ferrão do gênero Trigona coletam pólen e néctar nas flores). (3) solo: 'ácido' e 'pobre em nutrientes' viraram 'tolera solo ácido' e 'tolera solo pobre' (PPF Nordeste diz que vai de baixa a alta fertilidade). (4) resumo: ajustado para não dizer que outras aves polinizam. DIVERGENTE: porte_m — nenhum manual de arborização urbana cita a espécie (não está em calcada-especies.csv); 25 m é o topo da altura típica na mata (15–25 m nas três fontes, até >30 m); PPF Nordeste diz que em cultivo aberto cresce menos e PPF Norte diz que plantas de semente passam de 20 m e as enxertadas ficam baixas, sem número. Não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (PPF Norte p. 443 impressa: fora da lista de ameaçadas). Invasora: PPF Nordeste (p. 254) cita Guimarães (1992) chamando-a de 'invasora' em bacurizais nativos do Pará, por rebrotar das raízes — dentro da área nativa; busca rápida não achou registro como invasora fora da área natural. Sem fotos: fotos_licenciadas('Platonia insignis') voltou vazia de novo (iNaturalist só tem fotos cc-by-nc ou com direitos reservados), por isso a ficha não fica curada. Continuam sem dados: rega, calcada, sob_fiacao, vaso_ou_chao, borboletas.\nFechamento (21/12/2026): fotos: fotos_licenciadas (maximo=10, com sinônimos) não acha nenhuma (não há observação research grade com licença livre). Na busca direta no iNaturalist (cc0/cc-by/cc-by-sa) há 4 observações sem grau de pesquisa; usei 3 fotos da observação 389810929 (Soure, PA, identificada como Platonia insignis por outro usuário), conferidas: ramos quase sem folhas com botões florais rosados e folhas opostas, como descrito para a espécie. A observação de Balsas (MA) foi descartada (fruto vermelho, não bate com o bacuri). Como a observação não é research grade, convém nova conferência."
 }
