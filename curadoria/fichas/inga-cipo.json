@@ -119,6 +119,10 @@
       {
         "fonte_id": "embrapa-arboreas-v5",
         "local": "p. 303, Solos (solo brejoso, lençol freático superficial; pH 4,7 a 5,8) e p. 305, Plantios com finalidade ambiental (suporta encharcamento e inundação)"
+      },
+      {
+        "fonte_id": "plantpono-hpwra-inga-edulis",
+        "local": "High risk traits (tolera ampla gama de solos, inclusive ácidos, pouco férteis e encharcados)"
       }
     ],
     "confianca": "confirmado"
@@ -221,11 +225,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: gênero Inga (e a espécie) ausente"
+        "local": "listas completas de plantas para cães (985 entradas) e para gatos (983), reconsultadas em 20/12/2026: gênero Inga ausente (nas Mimosaceae/Fabaceae tóxicas só aparecem outros gêneros, ex.: Robinia)"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: gênero Inga ausente"
+        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', reconsultada em 20/12/2026: gênero Inga ausente (a única Fabaceae da tabela é Abrus precatorius)"
       }
     ],
     "confianca": "confirmado"
@@ -244,7 +248,7 @@
       },
       {
         "fonte_id": "embrapa-plantas-visitadas-meliponinas",
-        "local": "p. 2, Tabela 1 (Inga edulis entre as plantas visitadas por abelhas sem ferrão — Meliponina — no Pará)"
+        "local": "p. 2, Tabela 1 (Inga edulis entre as Leg. Mimosoideae visitadas por Meliponina — abelhas sem ferrão — no Pará; não indica gêneros)"
       },
       {
         "fonte_id": "embrapa-arboreas-v5",
@@ -266,22 +270,14 @@
     "citacoes": [
       {
         "fonte_id": "atlantic-frugivory",
-        "local": "interações com Inga edulis — aves: Ramphastos vitellinus (Ilha do Cardoso, SP; Castro 2007) e Pteroglossus aracari (Viçosa, MG; Fadini 2004)"
+        "local": "ATLANTIC_frugivory.csv (versão 2018_04_d18, repositório LEEClab/Atlantic_series), Plant_Species = Inga edulis: aves IDs 5699 (Ramphastos vitellinus, Ilha do Cardoso, SP; Castro 2007) e 5964 (Pteroglossus aracari, Viçosa, MG; Fadini 2004); os outros 6 registros são primatas; conferido em 20/12/2026"
       },
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 610, ficha Inga edulis — Identificação (polinização: morcegos, abelhas, beija-flores)"
-      },
-      {
-        "fonte_id": "embrapa-arboreas-v5",
-        "local": "p. 301, Dispersão de frutos e sementes (zoocoria, com destaque para pássaros e mamíferos)"
-      },
-      {
-        "fonte_id": "icraf-agroforestree-inga-edulis",
-        "local": "p. 1, Botanic description (macacos e aves comem a polpa doce e espalham as sementes)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": [
@@ -312,5 +308,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — nenhum manual de arborização urbana da biblioteca traz Inga edulis (calcada-especies.csv só tem I. laurina); usei o porte típico do Espécies Arbóreas (5–10 m, p. 300) pelo limite de cima; na natureza chega a ~28 m (Carvalho), 6–25 m (Guia Cerrado, p. 610) e 30 m (ICRAF). DIVERGENTE: solo — o Guia de recomposição do Cerrado (p. 610) indica 'bem drenado fértil', enquanto ICRAF e Carvalho dizem que tolera solo ácido, pobre e encharcado; ficou o que duas fontes concordam. abelhas/aves: o fato de atrair abelhas e aves tem várias fontes; os nomes de espécie vêm cada um de uma só fonte (Gonçalves et al. 2010; ATLANTIC-FRUGIVORY). Gonçalves et al. também registram uma Halictidae (grafada 'Pseudoghlochlora sp.') como polinizador eventual, não incluída. floração/frutificação: união das regiões citadas (variam muito; frutos quase o ano todo). calcada: sem_dados — Carvalho (p. 305) diz que é usada na arborização urbana de Brasília, Seropédica e Ubajara e indicada para sombreamento à beira de rios, mas nenhuma fonte de arborização a indica para calçada. poda: sem_dados — ICRAF (p. 4) diz que rebrota bem após poda, mas não se cortada abaixo de 0,75 m (contexto agroflorestal); não converti em categoria. rega: sem_dados — ICRAF diz que resiste bem à seca e também a alagamento; sem recomendação de rega. Ameaçada: não consta em ameacadas.csv. Pets: listas ASPCA (cães e gatos) e MSD baixadas em 20/12/2026; o HPWRA também diz 'não tóxica', não usado. Fonte do volume: citei embrapa-arboreas-v5 (volume inteiro, páginas do PDF = impressas); o capítulo avulso embrapa-arboreas-v5-inga-cipo é a mesma obra e não foi conferido em separado."
+  "revisao_notas": "Revisão independente (20/12/2026). Conferido no original: Espécies Arbóreas v5 p. 299–305 (biblioteca), Guia de recomposição do Cerrado p. 610 e Tabela p. 819, Plantas para o Futuro Sul p. 854, Venturieri (Meliponina, p. 2) e, baixados de novo, ICRAF Agroforestree (PDF 5 p.), Gonçalves et al. 2010 (PDF; Tabela 2 na p. 18), HPWRA/PlantPono, ATLANTIC-FRUGIVORY (CSV original), listas ASPCA cães/gatos e tabela MSD Vet. Confirmados sem mudança de valor: tipo (Flora: Árvore), nome popular, luz, porte_m, crescimento, propagação, floração, frutificação, frutífera, abelhas, borboletas, pets e o alerta de invasora fora da área (HPWRA: naturalizada na Austrália e Costa Rica; avaliação 'Evaluate', escore 3; não naturalizada no Havaí). Não consta em ameacadas.csv. Fotos: as 5 mostram a planta (muda, flores, polpa e vagem), licenças CC BY/CC0 do iNaturalist. Mudanças: (1) solo — acrescentada a HPWRA (tolera solos ácidos, pouco férteis e encharcados): 'pobre' agora tem 2 fontes (ICRAF e HPWRA); antes só o ICRAF sustentava esse item. (2) aves confirmado → uma_fonte: os nomes vêm cada um de uma só fonte (tucano e araçari só no ATLANTIC-FRUGIVORY, reconferido: IDs 5699 e 5964; beija-flores só no guia do Cerrado); removidas as citações de Espécies Arbóreas (p. 301) e ICRAF (p. 1), que falam de 'pássaros/aves' em geral sem nomear nenhuma — ambas confirmam que aves comem a polpa. Obs.: o texto do guia do Cerrado para polinização (morcegos, abelhas, beija-flores) é idêntico ao de Inga laurina, provavelmente genérico para o gênero. (3) locais de pets, abelhas (Venturieri não indica gêneros) e aves ajustados ao que foi conferido. abelhas mantido confirmado: os 4 nomes vêm de Gonçalves et al. 2010; Venturieri confirma de forma independente a visita de abelhas sem ferrão, e Espécies Arbóreas e Plantas para o Futuro Sul a indicam como melífera. DIVERGENTE: porte_m — nenhum manual de arborização urbana traz Inga edulis (calcada-especies.csv só tem I. laurina); mantidos 10 m, o limite de cima do porte usual em Espécies Arbóreas (5–10 m, p. 300); na natureza chega a ~28 m (Carvalho), 6–25 m (guia do Cerrado, p. 610) e 30 m (ICRAF, p. 1). DIVERGENTE: solo — o guia do Cerrado (p. 610) indica 'bem drenado fértil'; ICRAF, Espécies Arbóreas e HPWRA dizem que tolera solo ácido, pobre e encharcado. Mantido o que três fontes dizem. floração: o ICRAF dá junho–outubro como pico na área toda e um pico menor em março–abril no Brasil; mantidos os meses das regiões brasileiras de Espécies Arbóreas e Plantas para o Futuro Sul. calcada segue sem_dados: Espécies Arbóreas (p. 305) diz que é usada na arborização urbana de Brasília, Seropédica e Ubajara e indicada para sombreamento à beira de rios, mas nenhuma fonte a indica para calçada; a mesma página registra ramos cortados por Oncideres saga na arborização urbana do RJ. poda e rega seguem sem_dados (ICRAF p. 4: rebrota bem após poda, mas não se cortada abaixo de 0,75 m — contexto agroflorestal; resistente à seca e ao alagamento, sem recomendação de rega)."
 }

@@ -2,7 +2,7 @@
   "especie_id": 1633,
   "nome": "Pereskia aculeata",
   "nome_popular_principal": "ora-pro-nóbis",
-  "tipo": "cacto_suculenta",
+  "tipo": "trepadeira",
   "resumo": "Cacto fora do comum: tem folhas largas e carnudas e ramos compridos, com espinhos, que se apoiam e sobem em cercas e árvores. As folhas viram comida rica em proteína, muito usada em Minas Gerais e Goiás, e as flores brancas atraem muitas abelhas. Depois de pegar, aguenta bem a falta de chuva.",
   "fotos": [
     {
@@ -10,12 +10,6 @@
       "autor": "(c) Shaun Swanepoel, some rights reserved (CC BY), uploaded by Shaun Swanepoel",
       "licenca": "cc-by",
       "origem": "https://www.inaturalist.org/photos/30197971"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84727621/medium.jpg",
-      "autor": "(c) Eugenio Padilla, some rights reserved (CC BY-SA), uploaded by Eugenio Padilla",
-      "licenca": "cc-by-sa",
-      "origem": "https://www.inaturalist.org/photos/84727621"
     },
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246691162/medium.jpeg",
@@ -49,9 +43,13 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "cap. Pereskia aculeata, p. 232 impressa (PDF p. 233): relatos de cultivo em quintais também em meia sombra"
+      },
+      {
+        "fonte_id": "nparks-pereskia-aculeata",
+        "local": "página da espécie (registro atualizado em 08/11/2023): luz 'Full Sun, Semi-Shade'; cresce e floresce melhor a pleno sol"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "rega": {
     "valor": "pouca",
@@ -63,10 +61,6 @@
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "cap. Pereskia aculeata, p. 284 impressa (PDF p. 285): depois de enraizada torna-se tolerante à seca"
-      },
-      {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 5 (Introdução): tolerante à seca; p. 12: irrigar os canteiros em períodos de seca (cultivo para colheita de folhas)"
       },
       {
         "fonte_id": "silva-2018-pereskia-pelotas",
@@ -87,10 +81,6 @@
         "local": "cap. Pereskia aculeata, p. 280 impressa (PDF p. 281): normalmente conduzida como trepadeira, pode atingir até 10 m"
       },
       {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 6 (Conhecendo a espécie): características de trepadeira, podendo chegar até 10 m"
-      },
-      {
         "fonte_id": "brisbane-weeds-pereskia",
         "local": "página da espécie: trepadeira que sobe até 10 m nas árvores"
       }
@@ -98,23 +88,24 @@
     "confianca": "confirmado"
   },
   "suporte": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "tofanelli-2011-ora-pro-nobis-conducao",
+        "local": "p. 466–468 (Mineiros, GO, 2006–2008): comparou planta sem apoio (crescimento livre) com espaldeira de 1 e 2 fios; sem apoio deu resultados iguais ou melhores; conclusão: melhor mantê-la em crescimento livre, sem sistema de condução"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "crescimento": {
     "valor": "rapido",
     "citacoes": [
       {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 3 (Apresentação) e p. 11: crescimento rápido e vigoroso"
-      },
-      {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "cap. Pereskia aculeata, p. 286 impressa (PDF p. 287): crescimento rápido e vigoroso (Queiroz, 2012)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -154,11 +145,11 @@
         "local": "cap. Pereskia aculeata, p. 231 impressa (PDF p. 232): podas sucessivas a 25–50 cm do solo, deixando rebrotar até cerca de 1,5 m antes de nova poda (cada poda é uma colheita)"
       },
       {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 12 (Tratos culturais): podas a cada três meses, deixando os ramos com 1,20–1,50 m, para estimular a produção de folhas"
+        "fonte_id": "embrapa-hortalicas-ora-pro-nobis",
+        "local": "p. 2, Plantio: podas sucessivas a cada 6 a 10 semanas no plantio adensado; cada poda é uma colheita"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -179,32 +170,30 @@
         "local": "p. 2, Plantio: viável por sementes, mas comumente por estacas semilenhosas de 15–20 cm"
       },
       {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 11: plantio normalmente por estacas de cerca de 20 cm, de fácil enraizamento"
+        "fonte_id": "nparks-pereskia-aculeata",
+        "local": "página da espécie: propagação por estaca de caule e semente"
+      },
+      {
+        "fonte_id": "tofanelli-2011-ora-pro-nobis-conducao",
+        "local": "p. 467: mudas formadas de estacas de 30 cm da porção mediana de ramos maduros"
       }
     ],
     "confianca": "confirmado"
   },
   "floracao_meses": {
     "valor": [
-      1,
-      2,
       3,
       4,
       5
     ],
     "citacoes": [
       {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "cap. Pereskia aculeata, p. 284 impressa (PDF p. 285): floração de janeiro a abril (Farago et al., 2004)"
-      },
-      {
         "fonte_id": "silva-2018-pereskia-pelotas",
-        "local": "Resumo, Resultados e Tabela 1: floração de março a maio de 2013 em Pelotas (RS)"
+        "local": "Resumo, Resultados e Tabela 1: floração em março, abril e maio de 2013 em Pelotas (RS)"
       },
       {
         "fonte_id": "becker-2023-pereskia-cereus",
-        "local": "seção 1: floresce normalmente perto da Páscoa; seção 4.5: observações em março de 2018 e 2019, Porto Alegre (RS)"
+        "local": "seção 1: floresce normalmente perto da Páscoa; seção 4.5: flores observadas em março de 2018 e 2019, Porto Alegre (RS)"
       }
     ],
     "confianca": "confirmado"
@@ -277,12 +266,12 @@
         "local": "cap. Pereskia aculeata, p. 284 impressa (PDF p. 285): floração rica em pólen e néctar, melífera; Figura 4: Apis mellifera visitante floral"
       },
       {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 8 (Floração): flores com odor agradável que atrai grande quantidade de abelhas"
-      },
-      {
         "fonte_id": "sp-cidade-amiga-fauna",
         "local": "apêndice 'Lista das espécies vegetais atrativas à fauna', PDF p. 97: Pereskia aculeata atrai abelhas e borboletas"
+      },
+      {
+        "fonte_id": "nparks-pereskia-aculeata",
+        "local": "página da espécie: flores visitadas por abelhas e mamangavas (carpenter bees)"
       }
     ],
     "confianca": "confirmado"
@@ -340,21 +329,21 @@
         "local": "cap. Pereskia aculeata, p. 285 impressa (PDF p. 286): usar luvas na colheita e no manuseio por causa dos acúleos"
       },
       {
-        "fonte_id": "ufrrj-cartilha-ora-pro-nobis",
-        "local": "p. 7: acúleos do caule e dos ramos; p. 13: colher com tesoura e luvas para não ferir as mãos"
-      },
-      {
         "fonte_id": "nsw-weedwise-pereskia",
         "local": "página da espécie (revisada em 2024): planta muito espinhosa que forma moitas densas e sufoca outras plantas; não deve ser vendida em partes de NSW; erradicação prioritária em Greater Sydney e North Coast"
       },
       {
         "fonte_id": "brisbane-weeds-pereskia",
         "local": "página da espécie: Council Pest Vegetation; Alert List for Environmental Weeds; potencial erva invasora séria no litoral do sul de Queensland e nordeste de NSW; ramos com espinhos em gancho"
+      },
+      {
+        "fonte_id": "nparks-pereskia-aculeata",
+        "local": "página da espécie: espinhos no caule e nos ramos; pode virar invasora formando moitas fechadas e espinhentas"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão. Fontes do mesmo grupo (Embrapa Hortaliças/UnB: capítulos de Plantas para o Futuro NE e CO e o fôlder Embrapa Hortaliças) contadas como UMA fonte; por isso solo ficou uma_fonte. tipo: Flora do Brasil dá Liana/trepadeira; mantido cacto_suculenta conforme a seleção (suporte fica sem_dados por regra). DIVERGENTE: porte_m — até 10 m (PPF NE/CO, UFRRJ, Brisbane); fôlder Embrapa Hortaliças p. 1: até 4 m; NSW WeedWise: até 12 m no dossel. Nenhuma fonte de paisagismo/arborização dá porte; em cultivo para folhas é podada a ~1,5 m. DIVERGENTE: crescimento — PPF CO p. 284 impressa diz 'taxa de crescimento moderado' (Marsaro-Júnior et al., 2011), mas a mesma obra (p. 286) e a UFRRJ dizem rápido e vigoroso. floracao_meses: a fonte citada pela PPF CO para janeiro–abril (Farago et al., 2004) trata de P. grandifolia — conferir; março aparece nas três fontes (RS e CO). frutificacao_meses: NE fevereiro–março, RS (Pelotas) abril–maio; meses diferentes por região, por isso uma_fonte. poda: as duas fontes falam de poda de colheita de folhas (drástica e frequente); não há fonte sobre poda ornamental. luz: só a Prefeitura de SP diz sol direto; meia sombra vem de relatos de quintal (PPF NE). rega: tolerante à seca depois de pegar; para colher folhas, UFRRJ recomenda irrigar nos períodos secos. vaso_ou_chao sem_dados: nenhuma fonte fala em vaso (pista da seleção não confirmada). Não ameaçada: ausente de ameacadas.csv; PPF NE p. 232 impressa: 'Pouco Preocupante'. INSA (cultivo de cactos, PDF p. 9–10) e PPF CO cap. Alimentícias (Tabelas 1 e 2) só citam o gênero/a espécie como alimentícia, sem dado de campo; não citados."
+  "revisao_notas": "Revisão 20/12/2026. CONFIRMADO na fonte: rega (PPF NE p. 229, PPF CO p. 284, Silva 2018), porte 10 m (PPF NE/CO, Brisbane), solo, propagação, frutificação, frutífera, aves (6 registros de 5 espécies no CSV do ATLANTIC-Frugivory), abelhas e borboleta (Becker 2023, seção 2.3/Tabela 2), alertas (NSW, Brisbane, PPF). pets: conferidas as duas listas em 20/12/2026 — ASPCA cães e gatos (seção de tóxicas inteira, A–Y: só o pencil cactus, Euphorbia, aparece; nenhuma Cactaceae) e MSD (tabela de Abrus a Zamia: sem Pereskia/Cactaceae); Pereskia não é gênero de planta tóxica conhecida; mantido sem_relatos. MUDANÇAS: (1) tipo cacto_suculenta → trepadeira: a Flora do Brasil dá só 'Liana/volúvel/trepadeira' e a regra manda seguir a Flora; SP Arbustivas ('Uso: trepadeira'), SP Cidade Amiga da Fauna (lista 'Trepadeiras'), PPF NE/CO e ATLANTIC (liana) concordam; o fôlder da Embrapa Hortaliças fala em 'porte arbustivo' com ramos prostrados. (2) suporte sem_dados → false (uma_fonte): Tofanelli & Resende 2011 testaram e recomendam crescimento livre, sem apoio; a NParks diz que sobe em treliças e pérgolas e a PPF NE (p. 231) cita espaldeiras com tutoramento em MG — usa apoio quando tem, mas não precisa. Com tipo trepadeira, luz + suporte deixam a ficha curada. (3) Citações da cartilha UFRRJ removidas de rega, porte, crescimento, poda, propagação, abelhas e alertas: o PDF (>10 MB) não abriu para conferência; além disso, a busca indica autoras de capa diferentes das registradas em fontes.d/ora-pro-nobis.yaml (Juliana Serra Afonso e Larissa Albuquerque; Panain e Coneglian como apoio) — conferir o registro. (4) floracao_meses 1–5 → 3–5: a PPF CO baseia 'janeiro a abril' em Farago et al. 2004, que é sobre P. grandifolia (citação removida); ficaram Silva 2018 (Pelotas, mar–mai) e Becker 2023 (Porto Alegre, março/Páscoa). (5) crescimento confirmado → uma_fonte (sem a UFRRJ só sobra PPF CO p. 286). (6) luz uma_fonte → confirmado com a NParks (pleno sol e meia sombra). (7) poda confirmado → uma_fonte (PPF NE e fôlder são do mesmo grupo Embrapa Hortaliças). (8) Removida a foto 84727621 (só uma semente na ponta do dedo, não mostra a planta). Acrescentadas NParks e Tofanelli em propagação/abelhas/alertas. Fontes do mesmo grupo (Embrapa Hortaliças/UnB: PPF NE, PPF CO e fôlder) contadas como UMA. DIVERGENTE: porte_m — até 10 m (PPF NE/CO, Brisbane); fôlder Embrapa Hortaliças: até 4 m; NSW: até 12 m no dossel; NParks: 3–10 m; nenhuma fonte de paisagismo urbano dá porte; em cultivo para folhas fica ~1,5 m com poda. DIVERGENTE: crescimento — PPF CO p. 286 'rápido e vigoroso'; a mesma obra p. 284 'moderado' (Marsaro-Júnior et al. 2011); NParks 'Fast to Moderate'; mantido rápido (o valor que mais alerta para uma planta espinhenta que pode fechar o espaço). DIVERGENTE: floracao_meses — SP Arbustivas diz floração na 'Primavera'; Silva 2018 e Becker 2023 (RS) dão março–maio; PPF CO jan–abr (com base em P. grandifolia). DIVERGENTE: rega — PPF NE/CO e Silva 2018: muito resistente à seca depois de pegar (Silva: cultivo sem irrigação); NParks: 'Moderate Water'; mantido pouca, sem encharcar. DIVERGENTE: poda — Embrapa Hortaliças (PPF NE p. 231 e fôlder): podas drásticas e frequentes de colheita; Tofanelli 2011: melhor deixar crescer livre, sem podas. Ambas falam de produção de folhas; não há fonte sobre poda ornamental. Invasora fora da área natural: sim — Austrália (NSW WeedWise: erradicação prioritária em Greater Sydney e North Coast, venda proibida em partes do estado; Brisbane: Alert List for Environmental Weeds) e NParks (pode virar invasora). No Brasil é nativa. Não ameaçada: ausente de ameacadas.csv; PPF NE p. 232 e PPF CO p. 285: 'Pouco Preocupante'. vaso_ou_chao e calcada: sem fonte."
 }
