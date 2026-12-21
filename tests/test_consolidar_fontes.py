@@ -26,3 +26,19 @@ def test_junta_fontes_d_e_remove_nao_citadas(tmp_path):
     assert ids == ["t1", "t2"]
     assert list((cur / "fontes.d").glob("*.yaml")) == []
     assert "removidas (não citadas): sobra" in r.stdout
+
+
+def test_mantem_fontes_citadas_nas_pesquisas(tmp_path):
+    cur = tmp_path / "curadoria"
+    (cur / "fichas").mkdir(parents=True)
+    (cur / "fontes.d").mkdir()
+    (cur / "pesquisa").mkdir()
+    shutil.copy(FIX / "fichas" / "boa.json", cur / "fichas" / "pitangueira.json")
+    shutil.copy(FIX / "fontes.yaml", cur / "fontes.yaml")
+    (cur / "fontes.d" / "a.yaml").write_text(
+        "- id: rio-norma\n  titulo: R\n  autor: C\n  ano: 2025\n  url: https://exemplo.org/r\n  licenca: x\n", encoding="utf-8")
+    (cur / "pesquisa" / "calcada.md").write_text("Rio (`rio-norma`) diz 1,90 m.", encoding="utf-8")
+    r = subprocess.run([sys.executable, str(SCRIPT), "--curadoria", str(cur)], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    ids = [f["id"] for f in yaml.safe_load((cur / "fontes.yaml").read_text(encoding="utf-8"))]
+    assert "rio-norma" in ids

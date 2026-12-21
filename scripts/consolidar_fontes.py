@@ -2,10 +2,12 @@
 
 Uso: python scripts/consolidar_fontes.py [--curadoria curadoria] [--manter id1 id2 ...]
 `--manter`: ids que ficam mesmo sem citação em ficha (ex.: flora-brasil, inaturalist).
+Fontes citadas em curadoria/pesquisa/ também são mantidas.
 """
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -29,6 +31,11 @@ def main() -> int:
     for arq in sorted((cur / "fichas").glob("*.json")):
         ficha = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
         citadas |= {c.fonte_id for campo in ficha.campos().values() for c in campo.citacoes}
+
+    # fontes citadas pelas pesquisas (calcada.md, ameacadas.csv…) também ficam
+    textos = " ".join(p.read_text(encoding="utf-8", errors="ignore") for p in (cur / "pesquisa").glob("**/*") if p.is_file()) \
+        if (cur / "pesquisa").exists() else ""
+    citadas |= {i for i in fontes if re.search(rf"(?<![\w-]){re.escape(i)}(?![\w-])", textos)}
 
     faltando = sorted(citadas - set(fontes) - set(args.manter))
     if faltando:
