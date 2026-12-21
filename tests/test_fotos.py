@@ -37,3 +37,24 @@ def test_url_em_tamanho_medio():
 
 def test_nome_inexistente():
     assert fotos_licenciadas("Nada inexistente", lambda url: {"results": []}) == []
+
+
+def test_tenta_sinonimo_quando_nome_aceito_nao_existe_no_inat():
+    def get(url: str) -> dict:
+        if "/v1/taxa?" in url and "brasiliana" in url:
+            return {"results": []}
+        return fake_get(url)
+
+    fotos = fotos_licenciadas("Eugenia brasiliana", get, maximo=5, sinonimos=["Eugenia uniflora"])
+    assert len(fotos) == 5
+
+
+def test_nao_consulta_sinonimo_se_nome_aceito_tem_fotos():
+    consultas = []
+
+    def get(url: str) -> dict:
+        consultas.append(url)
+        return fake_get(url)
+
+    fotos_licenciadas("Eugenia uniflora", get, maximo=5, sinonimos=["Outra coisa"])
+    assert not any("Outra" in u for u in consultas)

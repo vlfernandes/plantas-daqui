@@ -45,8 +45,17 @@ def _foto(p: dict) -> Foto | None:
 
 
 def fotos_licenciadas(
-    nome: str, get_json: Callable[[str], dict] = _inat_get, maximo: int = 5
+    nome: str, get_json: Callable[[str], dict] = _inat_get, maximo: int = 5, sinonimos: list[str] = ()
 ) -> list[Foto]:
+    """Fotos do nome aceito; se não houver nenhuma, tenta cada sinônimo (o iNaturalist usa taxonomia própria)."""
+    for candidato in (nome, *sinonimos):
+        fotos = _fotos_do_nome(candidato, get_json, maximo)
+        if fotos:
+            return fotos
+    return []
+
+
+def _fotos_do_nome(nome: str, get_json: Callable[[str], dict], maximo: int) -> list[Foto]:
     busca = get_json(f"{API}/taxa?q={quote(nome)}&rank=species&locale=pt-BR&per_page=10")
     taxon = next((r for r in busca.get("results", []) if r.get("name") == nome), None)
     if taxon is None:

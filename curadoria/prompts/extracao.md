@@ -37,7 +37,8 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 - **O que deixa a ficha "curada"** (além de ≥1 foto): árvore/arbusto/palmeira → `luz` + `porte_m`; trepadeira → `luz` + `suporte`; cacto/suculenta e erva → `luz` + `rega`. Priorize achar fonte para esses campos.
 - `resumo`: 1–3 frases em português simples, **com suas palavras** (nunca copie frases das fontes), dizendo o que a planta é e por que vale plantar.
 - `fotos`: rode
-  `.venv/bin/python -c "from nativas.fotos import fotos_licenciadas; import json; print(json.dumps([f.model_dump() for f in fotos_licenciadas('NOME CIENTÍFICO', maximo=5)], ensure_ascii=False))"`
+  `.venv/bin/python -c "from nativas.fotos import fotos_licenciadas; from nativas.flora import load_synonyms; import json; sin=load_synonyms('data/raw/flora').get(ID, []); print(json.dumps([f.model_dump() for f in fotos_licenciadas('NOME CIENTÍFICO', maximo=5, sinonimos=sin)], ensure_ascii=False))"`
+  (troque ID pelo especie_id; se as fotos vierem de um sinônimo, anote em `revisao_notas`)
   e use o resultado tal como vier (não troque licenças, não adicione fotos de outros lugares).
 - `videos`: opcional — só links do YouTube de canais institucionais ou técnicos (Embrapa, universidades, viveiros institucionais).
 - `revisado_em`: data de hoje. `revisao_notas`: `"extração inicial — aguardando revisão"`.
