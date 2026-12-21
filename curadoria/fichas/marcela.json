@@ -3,7 +3,7 @@
   "nome": "Achyrocline satureioides",
   "nome_popular_principal": "marcela",
   "tipo": "erva",
-  "resumo": "Erva dos campos do Sul e do Sudeste, de folhagem acinzentada e perfumada, com pequenas flores amarelo-douradas no outono. Muito conhecida pelo chá, fica bonita em vasos e canteiros, e cultivá-la ajuda a diminuir a coleta nas populações naturais.",
+  "resumo": "Erva de campos e beiras de estrada, mais comum no Sul do Brasil, com folhagem acinzentada e cheirosa e cachos de florzinhas amarelas no fim do verão e no outono. Famosa pelo chá, também fica bonita em vasos e canteiros, e plantá-la ajuda a poupar as populações silvestres da coleta.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37168063/medium.jpg",
@@ -93,7 +93,7 @@
     "citacoes": [
       {
         "fonte_id": "ufmg-tcc-2022-marcela-ornamental",
-        "local": "p. 31-32 (resultados e discussão): cultivada em vasos de 50 L a céu aberto; indicada desde o cultivo em vasos até a formação de maciços no jardim"
+        "local": "p. 19 (3.4 Experimento): cultivada em vasos de 50 L a céu aberto; p. 31 (resultados e discussão): indicada desde o cultivo em vasos até a formação de maciços"
       },
       {
         "fonte_id": "guariniello-2018-macela-propagacao",
@@ -137,9 +137,13 @@
       {
         "fonte_id": "ufmg-tcc-2022-marcela-ornamental",
         "local": "p. 19 (3.3 Produção de mudas): mudas produzidas por estacas apicais de 5 cm"
+      },
+      {
+        "fonte_id": "ufmg-tcc-2022-marcela-ornamental",
+        "local": "p. 16 (revisão): sementes germinam só a 20–25 °C, com semeadura superficial e 21–24% de germinação (Ikuta, 1996); por isso a estaquia é indicada"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "floracao_meses": {
     "valor": [
@@ -222,5 +226,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m (Flora Campestre ~1 m; Plantas para o Futuro Sul p. 541: até 1,5 m na natureza; TCC UFMG cita 0,6–1,2 m de Lorenzi & Matos). Dúvidas: rega 'media' lida de 'sofre com as secas / produz melhor em várzeas' (fonte de cultivo agrícola); luz só sol_pleno, embora a fonte diga que tolera encostas pouco ensolaradas; propagacao: estaquia em 3 fontes, semente só em 1 (por isso uma_fonte). Floração/frutificação: Plantas para o Futuro diz só 'verão e outono'. Não está na lista oficial de ameaçadas (só A. eriodes, VU). Fotos: iNaturalist usa a grafia 'Achyrocline saturejoides'; fotos_licenciadas foi chamada com essa grafia (com 'satureioides' volta vazia). Embrapa Circular Técnica 94 (2019, cultivo de macela no Cerrado) não pôde ser baixada (infoteca fora do ar)."
+  "revisao_notas": "Revisão 21/12/2026. Confirmados na fonte: luz (PFS Sul p. 542 'prefere luz'; mantido só sol_pleno, embora tolere encostas pouco ensolaradas), rega 'media' (PFS p. 542: sofre com secas por raiz superficial, produz melhor em várzeas — leitura conservadora, fonte agrícola, uma_fonte), solo, porte ~1 m e floração/frutificação mar–abr (Flora Campestre UFRGS, RS), vaso_ou_chao (TCC UFMG + Guariniello/INTA), alerta de coleta (PFS p. 542 + UFRGS), pets sem_relatos (listas ASPCA cães e gatos e MSD baixadas e conferidas em 21/12/2026: Achyrocline/marcela/macela ausentes; nenhum congênere tóxico conhecido), 5 fotos conferidas (todas mostram a planta; cc-by, iNaturalist). Mudanças: propagacao uma_fonte→confirmado (semente agora em PFS p. 542 e TCC UFMG p. 16; estaquia em 3 fontes); citação do TCC em vaso_ou_chao corrigida para p. 19 e p. 31 (numeração impressa); resumo reescrito (a espécie ocorre também na BA e MG, não só Sul/Sudeste; flores 'verão e outono' segundo PFS). DIVERGENTE: porte_m — Flora Campestre UFRGS ~1 m; PFS Sul p. 541 até 1,5 m; Guariniello et al. 2018 (INTA) 0,2–0,5 m; TCC UFMG fala em 'pequeno porte'; nenhuma fonte de cultivo urbano dá altura, mantido 1 m (uma_fonte). Floração: TCC UFMG p. 31 repete 'outono, principalmente março e abril' com o mesmo texto da UFRGS (provável cópia), não contado como 2ª fonte; PFS diz só 'verão e outono'. Conservação: não consta em ameacadas.csv (só A. eriodes, VU). Invasora: não achei fonte que a trate como invasora; há só registro de naturalização na Galiza, Espanha (nota florística, dialnet.unirioja.es/descarga/articulo/9464373.pdf), sem alerta. Embrapa Circular Técnica 94 (2019, Achyrocline spp. no Cerrado) segue inacessível (infoteca sem resposta)."
 }

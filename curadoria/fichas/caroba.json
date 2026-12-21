@@ -3,7 +3,7 @@
   "nome": "Jacaranda cuspidifolia",
   "nome_popular_principal": "caroba",
   "tipo": "arvore",
-  "resumo": "Árvore de porte médio do Cerrado e do Pantanal que perde as folhas e se cobre de flores roxas em forma de tubo no fim do inverno e na primavera. Já é usada na arborização de cidades, gosta de sol e suas flores atraem abelhas nativas e beija-flores.",
+  "resumo": "Árvore de porte médio do Cerrado, do Pantanal e de matas secas do interior do Sudeste. Perde as folhas e se cobre de flores roxas em forma de tubo entre setembro e dezembro. Já é usada na arborização de cidades, gosta de sol pleno e suas flores são visitadas por abelhas e beija-flores.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1472119/medium.jpg",
@@ -241,12 +241,12 @@
   },
   "abelhas": {
     "valor": [
-      "abelhas nativas (espécies não identificadas nas fontes)"
+      "abelhas (espécies não identificadas nas fontes)"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
-        "local": "p. 52 impressa (PDF p. 50), Utilização: apícola, mais visitada por abelhas nativas"
+        "local": "p. 52 impressa (PDF p. 50), Utilização: apícola, mas mais visitada por abelhas nativas (Pantanal)"
       },
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
@@ -265,19 +265,15 @@
   },
   "aves": {
     "valor": [
-      "beija-flores (espécies não identificadas nas fontes)"
+      "Trochilidae (beija-flores; espécies não identificadas na fonte)"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 498, Identificação (polinização: abelhas, beija-flores)"
-      },
-      {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "p. 1001 impressa (PDF p. 1002), Aspectos ecológicos: polinização feita principalmente por abelhas e pássaros"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -291,5 +287,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Notas: frutificação varia muito por região (Pantanal abr-jul; Cerrado/DF ago-nov; Lorenzi via Plantas para o Futuro out-jan) — valor é a união, cada região citada. Floração do manual de SP (set-out) e solo 'seletiva xerófita' lidos de tabela desalinhada no texto, conferidos pela posição das linhas no PDF (14 linhas nas p. 90-91 impressas). sob_fiacao sem_dados: SP só tem a regra geral de porte médio fora de rede convencional (Tab. 02), não específica da espécie. BP91 e calendário 2018 não baixaram hoje (infoteca fora do ar); usei os textos extraídos dos PDFs oficiais por outros agentes no scratchpad. Plantas do Pantanal (Pott & Pott) e BP91 são do mesmo grupo (Embrapa Pantanal) — floração e abelhas seguem confirmadas por Plantas para o Futuro e pelo guia do Cerrado. Não está na lista de ameaçadas (Portaria MMA 1.783/2026). Sementes dispersas pelo vento: não há aves frugívoras a listar. Nenhum estudo achado com espécies de abelhas visitantes de J. cuspidifolia."
+  "revisao_notas": "revisão independente em 21/12/2026. Conferidos na fonte: luz, porte_m (SP Anexo I 5-10 m = Embrapa Cerrado = Plantas para o Futuro), crescimento, calcada (SP Anexo I 'espécies indicadas para calçada' p. 72 impressa e Tabela 05, só colunas M), solo, propagação, floração e frutificação (todas as citações abertas; BP91 e calendário 2018 conferidos em cópia do PDF oficial, pois a infoteca segue fora do ar; manual de viveiro 2016 baixado e conferido). Linha da caroba na tabela de características de SP (p. 90-91 impressas) reconferida pela posição y do texto no PDF: floração set-out e umidade do solo 'seletiva xerófita'. pets: listas ASPCA (cães e gatos) e MSD baixadas hoje; Jacaranda só aparece como não tóxica na ASPCA (J. procera), nenhuma Bignoniaceae entre as tóxicas, MSD sem o gênero — mantido sem_relatos. Mudanças: abelhas passou de 'abelhas nativas' para 'abelhas' (só Pott & Pott diz 'mais visitada por abelhas nativas'; Embrapa Cerrado, Plantas para o Futuro e BP91 dizem só abelhas/apícola); aves rebaixado para uma_fonte (Plantas para o Futuro diz 'pássaros', não beija-flores; só o guia Embrapa Cerrado cita beija-flores); resumo ajustado (abelhas em geral; inclui Mata Atlântica do interior, conforme Flora do Brasil). Mesmo grupo contado como uma fonte: Pott & Pott 1994 e BP91 (Embrapa Pantanal; BP91 cita Pott & Pott); manual de viveiro 2016 e guia de recomposição 2023 (Embrapa Cerrados) — confianças seguem válidas. sob_fiacao mantido sem_dados: SP só dá a regra geral (Tab. 02: porte médio só sem rede ou com rede compacta isolada), não uma frase sobre a espécie. Não ameaçada (ausente da Portaria MMA 1.783/2026; Plantas para o Futuro: não avaliada). Nenhum registro de invasora achado (busca web; invasiva é J. mimosifolia, outra espécie). Nenhum estudo achado com espécies de abelhas ou beija-flores visitantes de J. cuspidifolia. Fotos: as 5 mostram a planta (flores, galhos, fruto). Sem divergências."
 }

@@ -63,10 +63,6 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "cap. Commiphora leptophloeos, p. 746 impressa (PDF p. 747), Características botânicas: árvore com 6-9 m de altura; cap. Melíferas, p. 984 impressa (PDF p. 985): árvore com 6-9 m"
-      },
-      {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 291, Forma biológica: as árvores maiores chegam perto de 12 m de altura"
       }
     ],
     "confianca": "uma_fonte"
@@ -161,7 +157,7 @@
       },
       {
         "fonte_id": "fernandes-2023-aves-commiphora",
-        "local": "p. 24, 2.1 Espécie de planta observada: floração de novembro a janeiro (Caatinga, Ceará)"
+        "local": "p. 24, 2.1 Espécie de planta observada: floração de novembro a janeiro, no fim da estação seca (citando Maia, 2004)"
       }
     ],
     "confianca": "confirmado"
@@ -181,7 +177,7 @@
       },
       {
         "fonte_id": "fernandes-2023-aves-commiphora",
-        "local": "p. 24: frutificação de março a maio (Ceará; mesmo dado de Maia, 2004)"
+        "local": "p. 24, 2.1 Espécie de planta observada: frutificação de março a maio (citando Maia, 2004, a mesma origem do dado do Espécies Arbóreas)"
       }
     ],
     "confianca": "uma_fonte"
@@ -233,10 +229,6 @@
         "local": "p. 28-29 impressas (PDF p. 15), Imburana: espécie-chave para abelhas nativas; ninhos de Melipona subnitida (jandaíra); flores dão pólen e néctar"
       },
       {
-        "fonte_id": "ribeiro-2016-polinizadores-semiarido",
-        "local": "p. 44: mais de 70% das 172 árvores com ninho de mandaçaia eram umburana-de-cambão"
-      },
-      {
         "fonte_id": "embrapa-arboreas-v3",
         "local": "p. 292, Vetor de polinização: abelhas sem ferrão dos gêneros Melipona e Trigona; p. 295, Apícola: pólen e néctar"
       }
@@ -251,7 +243,7 @@
     "citacoes": [
       {
         "fonte_id": "fernandes-2023-aves-commiphora",
-        "local": "p. 21 (resumo) e p. 26: as duas espécies com mais registros de consumo de frutos/sementes (17 cada) em 62 h de observação focal na Caatinga do Ceará"
+        "local": "p. 21 (resumo) e p. 26: as duas espécies com mais registros de consumo de frutos/sementes (17 cada) em 62 h de observação focal numa área de caatinga (autores da UECE, Iguatu-CE)"
       }
     ],
     "confianca": "uma_fonte"
@@ -287,5 +279,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — nenhum manual de arborização urbana cita a espécie (fora de calcada-especies.csv); usado 9 m, topo da faixa típica de 6-9 m do Plantas para o Futuro Nordeste; Espécies Arbóreas v. 3 (p. 291) dá até cerca de 12 m nas árvores maiores. Nome: nas fontes a grafia mais frequente é 'umburana-de-cambão' (PPF NE cap. madeireiras, Kiill 2016, Ribeiro 2016, Ornamentais da Caatinga, Meliponicultura cap. 6); 'imburana-de-cambão' aparece em Alvarez & Kiill 2014 e PPF NE cap. melíferas; Espécies Arbóreas usa 'imburana-de-espinho'. Não consta em ameacadas.csv (Portaria MMA 1.783/2026); PPF NE p. 750 impressa relata redução das populações pela extração, sem status oficial. Uso paisagístico citado por Kiill 2016 (p. 23), Alvarez & Kiill 2014 (p. 66, lista de árvores da Caatinga para arborização urbana), Espécies Arbóreas (p. 295, arborização urbana e rodoviária) e PPF NE (p. 747 impressa, arborização de parques e ruas), mas nenhuma fonte fala em calçada/passeio, por isso calcada = sem_dados."
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos nas fontes: luz, crescimento, solo, propagação, floração, frutificação, frutífera, abelhas, aves, alertas (espinhos) — todos sustentados para esta espécie (Espécies Arbóreas v. 3 p. 291-295; PPF Nordeste cap. Madeireiras p. 746-750 e cap. Melíferas p. 977, 984-985 impressas; Guia de plantas visitadas por abelhas na Caatinga p. 28-29; Fernandes et al. 2023 p. 21-26). pets: conferidas em 21/12/2026 as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário; Commiphora, Bursera/Burseraceae, myrrh e imburana ausentes — mantido sem_relatos. Mudanças: porte_m — removida a citação do Espécies Arbóreas (diz até ~12 m nas árvores maiores, não 9 m); valor 9 m segue só do PPF NE (6-9 m), uma_fonte. abelhas — removida a citação de Ribeiro (2016): o PDF da Embrapa Infoteca não respondeu e não deu para conferir; mandaçaia segue sustentada pelo PPF NE (p. 985 impressa). Fernandes 2023: corrigido o local de floração/frutificação/aves — o texto não diz que a área fica no Ceará e a fenologia vem de Maia (2004), a mesma origem do Espécies Arbóreas, por isso frutificação continua uma_fonte. Fotos: as 5 mostram a planta (tronco descascando, ramos, folhas novas). tipo arvore bate com a Flora (Arbusto, Árvore). DIVERGENTE: porte_m — PPF NE: árvore de 6-9 m; Espécies Arbóreas v. 3 (p. 291): as maiores chegam perto de 12 m; nenhum manual de arborização urbana dá porte para a espécie (busca rápida na web sem resultado; fora de calcada-especies.csv), usado 9 m. calcada fica sem_dados: Espécies Arbóreas (p. 295) e PPF NE (p. 747 impressa) recomendam para arborização urbana/de ruas, mas nenhuma fonte fala em calçada/passeio. Não ameaçada: Commiphora leptophloeos e o sinônimo Bursera leptophloeos não constam em ameacadas.csv (Portaria MMA 1.783/2026); PPF NE p. 750 impressa diz que não consta como ameaçada, mas relata redução das populações pela extração de madeira. Não há registro de invasora. Nome: 'umburana-de-cambão' é a grafia mais frequente nas fontes; 'imburana-de-cambão' aparece no PPF NE cap. Melíferas e em Pernambuco (Espécies Arbóreas p. 291) — mantido."
 }

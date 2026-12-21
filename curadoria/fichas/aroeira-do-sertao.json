@@ -89,10 +89,6 @@
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "p. 839 (PDF p. 840) — a espécie apresenta lento desenvolvimento"
-      },
-      {
-        "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 934 (PDF p. 935), capítulo Medicinais — mudas rápidas no viveiro, desenvolvimento mais lento no campo"
       }
     ],
     "confianca": "confirmado"
@@ -223,11 +219,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: Astronium/Myracrodruon ausentes (da família Anacardiaceae só aparece Toxicodendron)"
+        "local": "listas de plantas tóxicas para cães e para gatos (A–Z), conferidas em 21/12/2026: Astronium/Myracrodruon, 'aroeira' e nenhum outro gênero de Anacardiaceae aparecem"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Astronium/Myracrodruon e 'aroeira' ausentes"
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, conferida em 21/12/2026: Astronium/Myracrodruon, 'aroeira' e nenhum gênero de Anacardiaceae aparecem"
       }
     ],
     "confianca": "confirmado"
@@ -243,15 +239,11 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "kiill-2010-caatinga-ameacadas-polinizadores",
-        "local": "p. 65 (texto e Figura 2) — visitantes da aroeira-do-sertão em Juazeiro, BA: irapuá, manduri e abelha africanizada (68% das visitas); mandaçaia na flor masculina"
-      },
-      {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 999 (PDF p. 1000), capítulo Melíferas — principais visitantes: Apis mellifera, Trigona spinipes, Frieseomelita doederleini, Melipona asilvai, M. mandacaia e M. subnitida"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
@@ -291,5 +283,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — nenhum manual de arborização urbana (calcada-especies.csv, Fortaleza) dá porte para a espécie; usei 15 m, a altura adulta do guia de recomposição do Cerrado (6–15 m) e o porte usual de Plantas para o Futuro NE (5–15 m). Outras fontes dão mais: Carvalho 5–20 m (Caatinga/Cerrado) e até 30 m em floresta; Pott & Pott 6–20 m; PPF NE madeireiras 8–20 m; PPF Centro-Oeste 15–30 m. DIVERGENTE: crescimento — Carvalho diz lento a moderado e o guia de recomposição diz 'moderado'; PPF CO diz lento; escolhi lento. luz: todas as fontes dizem heliófila, mas Carvalho (p. 184) e PPF NE (p. 768) recomendam, em silvicultura, plantio misto ou sombreado com pioneiras para melhorar a forma do tronco. rega: as fontes falam em boa tolerância à seca (Carvalho p. 182; PPF NE p. 768), mas Carvalho diz que ela sofre com falta de umidade no solo (pontas secam); deixei sem_dados. calcada: Carvalho (p. 186, citando Lorenzi 1992) e PPF NE dizem que é usada na arborização de ruas e praças (Brasília), mas nenhum manual de arborização a indica para calçada; sem_dados. poda: Carvalho diz que precisa de desbrota/desrama para formar tronco e que cicatriza mal (p. 184) — contexto florestal, não usei. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); esteve como Vulnerável na lista de 1992 e na IN MMA 2008 (Carvalho p. 184; PPF NE p. 770; PPF CO p. 840; ICMBio guia p. 47; Kiill 2010), hoje Pouco Preocupante (CNCFlora, via PPF) — por isso sem alerta 'ameacada'. Dioica (Carvalho p. 180; PPF NE p. 768): só plantas femininas dão sementes. abelhas: Embrapa Meliponicultura cap. 6 (p. 69, perg. 127) e o Guia de plantas visitadas por abelhas na Caatinga (PDF p. 9) confirmam que é nectarífera/resinífera e muito visitada por abelhas nativas, mas não nomeiam espécies; o texto de Kiill 2010 foi lido de cópia baixada por outro agente (o servidor Alice não respondeu nesta sessão). aves: ATLANTIC-FRUGIVORY (8.410 registros) sem registros para Myracrodruon/Astronium urundeuva; Carvalho p. 186 repete Pott & Pott 1994 (uma fonte). Dispersão é pelo vento. Fotos: fotos_licenciadas('Astronium urundeuva') voltou vazio porque o iNaturalist usa o sinônimo Myracrodruon urundeuva (táxon 803529); as fotos vêm da mesma função chamada com esse sinônimo — conferir se mostram a planta."
+  "revisao_notas": "Revisão 21/12/2026. Conferidos na fonte e mantidos: luz (Carvalho PDF p. 185; guia Cerrado p. 434; PPF NE PDF p. 769; PPF CO PDF p. 839), porte_m, solo, propagacao, floracao_meses, frutificacao_meses, aves (Pott & Pott PDF p. 29), alertas, pets, fotos (as 5 mostram a planta: flores com abelha, frutos, casca, árvore). Alterado: crescimento — removida a citação de PPF NE (o capítulo Madeireiras só repete Carvalho e o de Medicinais diz apenas que no campo é mais lento que no viveiro); continua confirmado por Carvalho + PPF CO. abelhas — removida a citação de Kiill 2010: o servidor Alice não respondeu (timeout/reset) e não achei outra cópia acessível; as cópias locais de outros agentes eram de outro artigo ou só texto sem PDF; as 6 espécies seguem sustentadas por PPF NE p. 999 (PDF p. 1000), confiança rebaixada para uma_fonte. pets — 'local' da ASPCA corrigido (Toxicodendron não aparece nas listas de tóxicas conferidas; nenhuma Anacardiaceae aparece). Mantido sem_relatos: as duas listas conferidas, gênero sem planta tóxica conhecida. Obs.: PPF CO (PDF p. 839–840) relata toxicidade aguda de extrato de folhas só por injeção intraperitoneal em teste pré-clínico, não ingestão por cães/gatos. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para a espécie (calcada-especies.csv só traz A. fraxinifolium e A. graveolens); 15 m vem do guia de recomposição do Cerrado (adulta 6–15 m) e de PPF NE Medicinais (5–15(30) m); Carvalho 5–20 m na Caatinga/Cerrado e até 27–30 m no Chaco/floresta; Pott & Pott 6–20 m; PPF NE Madeireiras 8–20 m; PPF CO 15–30 m. DIVERGENTE: crescimento — Carvalho p. 185 'lento a moderado'; PPF CO p. 839 'lento desenvolvimento'; guia de recomposição do Cerrado p. 434 'Moderado'; mantido lento. luz: todas dizem heliófila, mas Carvalho (p. 184) diz que plantio isolado a pleno sol prejudica a forma do tronco (fica muito esgalhada) e recomenda plantio misto com pioneiras; PPF NE e PPF CO falam em sombreamento inicial na silvicultura. rega/calcada/poda/vaso_ou_chao: sem fonte adequada (Carvalho p. 186 e PPF NE citam uso em ruas e praças, mas nenhum manual de arborização a indica para calçada). Conservação: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026; foi Vulnerável na lista de 1992 e na IN MMA 2008 (Carvalho p. 184; PPF NE p. 770; PPF CO p. 840), hoje Pouco Preocupante (CNCFlora, via PPF); o livro Ornamentais da Caatinga (p. 42) ainda a descreve como ameaçada e de corte proibido — informação desatualizada, sem alerta 'ameacada'. Invasora: não achei registro como invasora fora da área natural; Carvalho p. 182 diz que 'invade pastagens' dentro da área nativa. Sexo: Carvalho p. 180 diz dioica ou monoica; PPF NE p. 768 e PPF CO p. 835 dizem dioica — só plantas femininas dão sementes."
 }
