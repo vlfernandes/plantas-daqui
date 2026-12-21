@@ -2,8 +2,8 @@
   "especie_id": 6906,
   "nome": "Combretum leprosum",
   "nome_popular_principal": "mofumbo",
-  "tipo": "trepadeira",
-  "resumo": "Arbusto escandente da Caatinga e do Cerrado, de ramos longos que se apoiam na vegetação, com grandes cachos de florzinhas amarelo-claras e perfumadas. É resistente e cresce rápido, e o néctar das flores atrai muitas abelhas e borboletas.",
+  "tipo": "arbusto",
+  "resumo": "Arbusto ou arvoreta da Caatinga e do Cerrado, de ramos longos que costumam se escorar na vegetação vizinha, com grandes cachos de florzinhas amarelo-claras e perfumadas. É resistente, cresce rápido e o néctar das flores atrai muitas abelhas e borboletas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363871115/medium.jpeg",
@@ -56,6 +56,10 @@
       {
         "fonte_id": "quirino-machado-2001-combretum",
         "local": "Resultados, Biologia floral e visitantes: hábito arbustivo escandente, 2–3 m de altura"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 982 impressa (PDF p. 983), cap. Melíferas: arbusto escandente ou arvoreta, 2–4 m (p. 875 impressa: até 4 m de comprimento)"
       }
     ],
     "confianca": "confirmado"
@@ -110,16 +114,14 @@
   },
   "floracao_meses": {
     "valor": [
-      7,
-      8,
-      9,
-      10,
-      11
+      3,
+      4,
+      5
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-plantas-do-pantanal-1994",
-        "local": "p. 84 do índice (PDF p. 82), Combretum leprosum 'carne-de-vaca': flor jul–nov (região do Pantanal)"
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 983 impressa (PDF p. 984), cap. Melíferas, 'Floração: março a maio' (Região Nordeste); também Tabela 1, p. 977"
       }
     ],
     "confianca": "uma_fonte"
@@ -150,23 +152,16 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e gatos, consultadas em 21/12/2026: gênero Combretum ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: gênero Combretum ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
       "Apis mellifera (abelha-europeia/africanizada)",
-      "Trigona spinipes (arapuá)"
+      "Trigona spinipes (arapuá)",
+      "Melipona subnitida (jandaíra)",
+      "Augochloropsis sp."
     ],
     "citacoes": [
       {
@@ -179,7 +174,7 @@
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 877 impressa (PDF p. 878): polinizada por diversas abelhas, Apis mellifera o polinizador mais efetivo (citando Quirino e Machado 2001)"
+        "local": "p. 877 impressa (PDF p. 878): Apis mellifera o polinizador mais efetivo (citando Quirino e Machado 2001); p. 983 impressa (PDF p. 984), cap. Melíferas: principais visitantes Apis mellifera, Melipona subnitida, Trigona spinipes e Augochloropsis sp."
       }
     ],
     "confianca": "confirmado"
@@ -223,5 +218,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. FICHA NÃO CURADA: faltam luz e suporte (obrigatórios para trepadeira); nenhuma fonte achada diz exposição de planta adulta nem se precisa de apoio. Estudo de viveiro (Nogueira Neto et al., Anais UFERSA 2019, projetocaatinga.ufersa.edu.br) mostrou mudas piores sob sombreamento, mas é só fase de muda — não usado para luz. TIPO: catálogo traz Arbusto, Árvore e Liana; fontes descrevem 'arbusto escandente' de ramos volúveis (Quirino e Machado 2001; Plantas para o Futuro NE) ou 'arbustiva ou arvoreta' (guia MMA); mantido 'trepadeira' conforme a seleção — revisor pode preferir 'arbusto' (aí os obrigatórios seriam luz + porte_m). DIVERGENTE: porte_m — 2–3 m (guia MMA; Quirino e Machado) vs. árvore ereta 5–15 m no Pantanal (Pott e Pott 1994); Plantas para o Futuro NE diz até 4 m de comprimento. Nenhuma fonte de cultivo urbano. DIVERGENTE: floracao_meses — Pantanal jul–nov; na Caatinga floresce na estação chuvosa (guia MMA; Plantas p/ Futuro NE; Quirino e Machado: período chuvoso jan–set, sem meses exatos para a espécie). Abelhas: Apis mellifera tem 2 fontes (Quirino e Machado 2001; Silva et al. 2017); Trigona spinipes só em Quirino e Machado. Abelhas nativas: o guia MMA diz que o néctar é o principal recurso das abelhas nativas, mas não nomeia espécies. Pistas da seleção: camargo-2008 (p. 2 do folder) confirma o mofumbo como espécie apícola, mas não nomeia abelhas nem dá outro dado de cultivo — não citado; embrapa-arboreas-v4 p. 309 só cita o mofumbo como companheiro do jucá na Caatinga — não citado. Recomendação para arborização urbana/paisagística (guia MMA p. 34; Plantas p/ Futuro NE p. 879) não especifica calçada — calcada fica sem_dados. Fotos do iNaturalist vieram com o nome do catálogo (sem sinônimo)."
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO nas fontes: porte 2–3 m (guia MMA p. 34; Quirino e Machado 2001) e 2–4 m (Plantas p/ Futuro NE p. 982, citação acrescentada); crescimento rápido (guia MMA); propagação por semente e estaquia (PFF NE p. 878); fruto set–mai no Pantanal (Pott e Pott 1994 p. 82); borboletas (Quirino e Machado 2001); Apis mellifera (Quirino e Machado; Silva et al. 2017, PDF conferido); alerta de alelopatia (PFF NE p. 877, citando Lorenzi e Matos 2008); fotos (5, CC BY, iNaturalist, todas mostram a planta; nome do catálogo, sem sinônimo). MUDANÇAS: tipo trepadeira→arbusto — todas as fontes descrevem arbusto escandente/arvoreta que se sustenta sozinho (guia MMA a classifica entre as árvores; PFF NE 'arbusto escandente ou arvoreta'), nenhuma diz que precisa de apoio; abelhas: acrescentadas Melipona subnitida (jandaíra) e Augochloropsis sp. e 2ª fonte para Trigona spinipes (PFF NE p. 983, cap. Melíferas — mesmo livro do cap. Medicinais, conta como uma fonte); floracao_meses jul–nov (Pantanal) → mar–mai (Nordeste, PFF NE p. 983), coerente com 'estação chuvosa' (guia MMA; Quirino e Machado: jan–set) e com a floração observada em maio/2016 no RN (Silva et al. 2017); pets sem_relatos → sem_dados: Combretum ausente das listas ASPCA (cães e gatos) e MSD (conferidas 21/12/2026), mas o gênero inclui Combretum indicum (= Quisqualis indica, jasmim-da-índia), cujos frutos/sementes em doses grandes causam náusea, vômito e soluço (PROSEA, fonte prosea-combretum-indicum) — regra do gênero com planta tóxica conhecida. Resumo reescrito para arbusto. DIVERGENTE: floracao_meses — Nordeste mar–mai (PFF NE) vs. Pantanal jul–nov (Pott e Pott 1994). DIVERGENTE: frutificacao_meses — Pantanal set–mai (Pott e Pott 1994) vs. Nordeste 'frutifica na estação seca' sem meses (PFF NE p. 877); mantido o dado do Pantanal com a região no local. DIVERGENTE: porte_m — 2–4 m (guia MMA; Quirino e Machado; PFF NE) vs. árvore ereta 5–15 m no Pantanal (Pott e Pott 1994); nenhuma fonte de cultivo urbano. Propagação: o estudo original de estaquia (Oliveira et al. 2014, Revista Verde) teve baixo enraizamento e conclui que são necessários mais estudos; PFF NE fala em 20–30% de pega. Não é ameaçada (fora de ameacadas.csv; PFF NE p. 878) nem há registro de invasora. FICHA NÃO CURADA: falta luz (obrigatório para arbusto); só há estudo de mudas em viveiro (UFERSA, mudas piores sob sombreamento), que não diz a exposição da planta adulta."
 }
