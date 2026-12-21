@@ -110,6 +110,8 @@ def load_synonyms(dwca_dir: Path) -> dict[int, list[str]]:
             continue
         aceito = (r["acceptedNameUsageID"] or "").strip()
         nome = f'{r["genus"]} {r["specificEpithet"]}'.strip()
+        if "_" in nome:  # epíteto com sufixo de variedade colado (dado sujo da Flora)
+            continue
         if aceito.isdigit() and nome and nome not in sinonimos[int(aceito)]:
             sinonimos[int(aceito)].append(nome)
     return dict(sinonimos)

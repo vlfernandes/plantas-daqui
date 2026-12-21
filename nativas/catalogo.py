@@ -19,7 +19,7 @@ CREATE TABLE especie (
 CREATE TABLE especie_estado (especie_id INTEGER, uf TEXT);
 CREATE TABLE especie_bioma (especie_id INTEGER, bioma TEXT);
 CREATE TABLE nome_popular (especie_id INTEGER, nome TEXT, nome_busca TEXT);
-CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT);
+CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT, peso INTEGER);  -- peso: 0 aceito, 1 ficha, 2 popular, 3 sinônimo
 CREATE TABLE municipio (geocodigo INTEGER PRIMARY KEY, nome TEXT, uf TEXT);
 CREATE TABLE municipio_bioma (geocodigo INTEGER, bioma TEXT, ordem INTEGER);
 CREATE TABLE meta (chave TEXT PRIMARY KEY, valor TEXT);
@@ -69,9 +69,11 @@ def construir_catalogo(
                 "INSERT INTO nome_popular VALUES (?,?,?)",
                 [(e.id, n, normalizar(n)) for n in e.nomes_populares],
             )
-            extras = [*(sinonimos or {}).get(e.id, []), *(nomes_extra or {}).get(e.id, [])]
-            textos = {normalizar(e.nome)} | {normalizar(n) for n in (*e.nomes_populares, *extras)}
-            con.executemany("INSERT INTO nome_busca VALUES (?,?)", [(e.id, t) for t in textos])
+            pesos: dict[str, int] = {}
+            for peso, nomes in ((3, (sinonimos or {}).get(e.id, [])), (2, e.nomes_populares),
+                                (1, (nomes_extra or {}).get(e.id, [])), (0, [e.nome])):
+                pesos.update({normalizar(n): peso for n in nomes})  # o menor peso vence
+            con.executemany("INSERT INTO nome_busca VALUES (?,?,?)", [(e.id, t, p) for t, p in pesos.items()])
         for m in municipios:
             con.execute("INSERT INTO municipio VALUES (?,?,?)", (m.geocodigo, m.nome, m.uf))
             con.executemany(
@@ -138,11 +140,13 @@ def buscar_por_nome(db_path: Path, termo: str, limite: int = 20) -> list[Especie
         SELECT e.*, MIN(CASE
             WHEN nb.texto = :exato OR nb.texto LIKE :ini ESCAPE '\\' OR nb.texto LIKE :fim ESCAPE '\\' OR nb.texto LIKE :meio ESCAPE '\\' THEN 0
             WHEN nb.texto LIKE :pre ESCAPE '\\' OR nb.texto LIKE :palavra ESCAPE '\\' THEN 1
-            ELSE 2 END) AS rank
+            ELSE 2 END) AS rank,
+            MIN(CASE WHEN nb.texto = :exato THEN nb.peso ELSE 9 END) AS peso_exato,
+            EXISTS (SELECT 1 FROM nome_busca f WHERE f.especie_id = e.id AND f.peso = 1) AS tem_ficha
         FROM nome_busca nb JOIN especie e ON e.id = nb.especie_id
         WHERE nb.texto LIKE :sub ESCAPE '\\'
-        GROUP BY e.id ORDER BY rank, e.nome LIMIT :lim
+        GROUP BY e.id ORDER BY rank, peso_exato, tem_ficha DESC, e.nome LIMIT :lim
     """
     params = {"exato": t, "ini": f"{like} %", "fim": f"% {like}", "meio": f"% {like} %", "pre": f"{like}%", "palavra": f"% {like}%", "sub": f"%{like}%", "lim": limite}
     with closing(_conectar(db_path)) as con:
-        return [_especie(r[:-1]) for r in con.execute(sql, params)]
+        return [_especie(r[:-3]) for r in con.execute(sql, params)]

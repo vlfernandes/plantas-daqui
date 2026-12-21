@@ -108,3 +108,23 @@ def test_nome_extra_de_especie_inexistente_ignorado(tmp_path):
 def test_curingas_sao_literais(tmp_path, termo):
     db = _db(tmp_path, [])
     assert buscar_por_nome(db, termo) == []
+
+
+def test_nome_aceito_exato_vem_antes_de_sinonimo_de_outra(tmp_path):
+    db = tmp_path / "c.sqlite"
+    construir_catalogo([_esp(1, "Myrcia nivea", ()), _esp(2, "Myrcia tomentosa", ())], [], db,
+                       sinonimos={1: ["Myrcia tomentosa"]})
+    assert [e.id for e in buscar_por_nome(db, "Myrcia tomentosa")] == [2, 1]
+
+
+def test_especie_com_ficha_vem_antes_no_empate(tmp_path):
+    db = tmp_path / "c.sqlite"
+    construir_catalogo([_esp(1, "Aaa aaa", ("pitanga",)), _esp(2, "Zzz zzz", ("pitanga",))], [], db,
+                       nomes_extra={2: ["pitangueira"]})
+    assert [e.id for e in buscar_por_nome(db, "pitanga")][0] == 2
+
+
+def test_sinonimo_com_lixo_ignorado(tmp_path):
+    from nativas.flora import load_synonyms
+
+    assert all("_" not in n for ns in load_synonyms(FIX / "flora").values() for n in ns)

@@ -94,7 +94,7 @@ Porte = Annotated[float, Field(gt=0, le=80)]
 class Alerta(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    tipo: Literal["invasora_fora_da_area", "ameacada", "alergia", "espinhos", "frutos_sujam", "raiz_agressiva", "outro"]
+    tipo: Literal["invasora_fora_da_area", "invasora_no_brasil", "ameacada", "alergia", "espinhos", "frutos_sujam", "raiz_agressiva", "outro"]
     texto: str
 
 Propagacao = Literal["semente", "estaquia", "alporquia", "divisao", "rebrota"]

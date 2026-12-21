@@ -265,3 +265,10 @@ def test_fonte_que_veta_fiacao_tira_do_filtro_com_fio():
     f.sob_fiacao = Campo(valor=False, citacoes=[{"fonte_id": "t1", "local": "p. 9"}], confianca="uma_fonte")
     assert not passa_calcada(f, tem_fio=True, largura_m=2.0)
     assert passa_calcada(f, tem_fio=False, largura_m=2.0)
+
+
+def test_alerta_invasora_no_brasil():
+    d = _dados_boa()
+    d["alertas"] = {"valor": [{"tipo": "invasora_no_brasil", "texto": "invade a Mata Atlântica"}],
+                    "citacoes": [{"fonte_id": "t1", "local": "p. 1"}], "confianca": "uma_fonte"}
+    assert Ficha.model_validate(d).alertas.valor[0].tipo == "invasora_no_brasil"
