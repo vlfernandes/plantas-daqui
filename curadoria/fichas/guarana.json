@@ -2,7 +2,7 @@
   "especie_id": 24714,
   "nome": "Paullinia cupana",
   "nome_popular_principal": "guaraná",
-  "tipo": "trepadeira",
+  "tipo": "arbusto",
   "resumo": "Cipó lenhoso da Amazônia que, plantado em área aberta, toma forma de arbusto. Dá cachos de frutos vermelho-alaranjados que se abrem e mostram a semente preta envolta em branco, lembrando um olho; é dessa semente, cheia de cafeína, que se faz o pó e o xarope de guaraná. As flores dependem de abelhas nativas para virar fruto.",
   "fotos": [
     {
@@ -46,27 +46,19 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
+    "valor": 3.0,
+    "citacoes": [
+      {
+        "fonte_id": "arruda-2009-fitomassa-guaranazeiro",
+        "local": "p. 2005 (p. 1 do PDF), introdução: cultivado em campo aberto, arbusto subereto com aproximadamente 3,0 m de altura (cita Cavalcante 1976)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "suporte": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados"
-  },
-  "suporte": {
-    "valor": false,
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-plantar-guarana",
-        "local": "p. 10 do PDF (p. 9 impressa): trepadeira lenhosa que, em espaço aberto, vira arbusto semiereto"
-      },
-      {
-        "fonte_id": "embrapa-brasil50-guarana-2023",
-        "local": "p. 181 impressa (p. 4 do PDF): cipó na floresta; nos plantios comerciais tomou forma arbustiva"
-      },
-      {
-        "fonte_id": "embrapa-correa-1983-sistemas-cultivo-guarana",
-        "local": "p. 317–318 impressas (p. 2–3 do PDF): sistema 'sem tutoramento a pleno sol' e sistema tradicional avaliados ao lado do tutorado"
-      }
-    ],
-    "confianca": "confirmado"
   },
   "crescimento": {
     "valor": "lento",
@@ -118,8 +110,8 @@
         "local": "p. 25 do PDF (p. 24 impressa): após a colheita, poda de galhos secos, quebrados e doentes e da ponta dos ramos muito desenvolvidos"
       },
       {
-        "fonte_id": "embrapa-ro-folder-guaranazeiro-2011",
-        "local": "p. 1, seção Poda: poda de limpeza após a colheita (ramos secos, quebrados, doentes e que arrastam no chão)"
+        "fonte_id": "embrapa-correa-1983-sistemas-cultivo-guarana",
+        "local": "p. 319 impressa (p. 4 do PDF): podas de limpeza e de produção, eliminando ramos doentes, velhos e as extremidades dos ramos que produziram no ano anterior"
       }
     ],
     "confianca": "confirmado"
@@ -192,7 +184,7 @@
     "citacoes": [
       {
         "fonte_id": "merck-vet-suplementos-herbais",
-        "local": "seção Ma Huang and Guarana Toxicoses in Animals (revisão 06/2024, consultado em 21/12/2026): guaraná (Paullinia cupana) é fonte natural de cafeína; sinais de intoxicação em animais (vômito, agitação, taquicardia, tremores, convulsões) — refere-se a suplementos com guaraná"
+        "local": "seção Ma Huang and Guarana Toxicoses in Animals (revisão completa 06/2024, atualizada 07/2026; consultado em 21/12/2026): guaraná (Paullinia cupana) é fonte natural de cafeína; sinais de intoxicação em animais (vômito, agitação, taquicardia, tremores, convulsões), com doses de tratamento para cães e gatos — trata de ingestão de suplementos com guaraná"
       }
     ],
     "confianca": "uma_fonte"
@@ -255,5 +247,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Notas: (1) suporte=false: as fontes dizem que, cultivado em área aberta, vira arbusto semiereto sem precisar de apoio; Corrêa et al. 1983 (p. 319 e 324) mostram que tutorar + podar aumentou a produção, mas o plantio tradicional é sem tutor. (2) frutifera=true com ressalva: o que se consome é a semente processada (pó, xarope, bebida), não a polpa crua; revisar se isso conta como 'fruto comestível' para o filtro. (3) pets=toxica com base numa só fonte (Merck Vet), que trata de intoxicação de animais por suplementos de guaraná (cafeína), não pela planta em si; as listas ASPCA e MSD de plantas tóxicas não puderam ser conferidas inteiras (páginas truncadas/paginadas) e não mostraram o gênero. Revisar. (4) poda=leve: Plantar e folder de Rondônia citam poda de limpeza após a colheita; o folder (p. 2) e o Sistema de Produção (p. 18 do PDF) também descrevem poda de frutificação em abril–maio, que reduz 50% dos lançamentos e do comprimento dos ramos — mais forte que 'leve'. (5) floração/frutificação valem para o Amazonas (Manaus/Maués); o Plantar (p. 34 do PDF) diz que floresce nos meses mais secos e os frutos amadurecem 2–3 meses depois, coerente. (6) abelhas: lista de um único estudo (Oliveira 2018, INPA/Embrapa); Plantar p. 27 do PDF e Corrêa 1983 p. 321 confirmam que a polinização depende de insetos/abelhas. (7) Ornamental: Trepadeiras ornamentais do Cerrado (embrapa-trepadeiras-cerrado, p. 53) cita P. cupana entre as espécies ditas ornamentais da família; a mesma página diz que folhas de Sapindaceae podem ser tóxicas a peixes (dado de família, não usado como alerta). (8) porte_m sem_dados: nenhuma fonte institucional dá altura em cultivo (Corrêa 1983 só fala em poda de formação com caule até ~1,70 m). rega, calcada, vaso_ou_chao, aves e borboletas sem fonte. Não consta em ameacadas.csv (só P. marginata). Fotos do iNaturalist vieram com o nome do catálogo (sem sinônimo)."
+  "revisao_notas": "Revisão 21/12/2026. Conferidos nas fontes (PDFs baixados): luz, solo, propagação, floração, frutificação, frutífera, abelhas, crescimento e alertas batem com o local citado. MUDOU: (1) tipo trepadeira→arbusto: a Flora do Brasil dá Arbusto e Liana; pela regra vale a forma mais comum em cultivo, e todas as fontes dizem que cultivado a céu aberto vira arbusto semiereto (Plantar p. 10 do PDF; folder RO p. 1; Brasil em 50 Alimentos p. 181; Arruda 2009). Com isso suporte foi para sem_dados (campo só de trepadeira); as fontes indicam que não precisa de apoio, embora Corrêa 1983 (p. 319/324) mostre que tutorar + podar aumentou a produção. (2) porte_m sem_dados→3 m (uma_fonte, Arruda et al. 2009, Embrapa). DIVERGENTE: porte_m — Arruda 2009 diz ~3 m em campo aberto; Erickson et al. 1984 (Economic Botany, citado no HPWRA p. 3) diz 'talvez 2 m' de altura com o dobro de largura; mantido o valor maior (mais conservador). Nenhum manual de arborização urbana cita a espécie. (3) poda: troquei a citação do folder de Rondônia por Corrêa 1983 (p. 319), que descreve só poda de limpeza/ponta dos ramos; DIVERGENTE: poda — o folder RO (p. 2) e o Sistema de Produção AM (p. 18 do PDF) recomendam, em plantio comercial, poda de frutificação em abril–maio cortando 50% dos lançamentos e 50% do comprimento dos restantes, mais forte que 'leve'. (4) pets mantido toxica (uma_fonte, Merck Vet), valor mais conservador. DIVERGENTE: pets — Merck Vet trata intoxicação de animais por suplementos de guaraná (cafeína; dá doses para cães e gatos); o HPWRA (p. 6–7) responde 'não' para tóxico a animais, com base em estudo em ratos e camundongos (Mattei et al. 1998). Nenhuma das duas trata da planta inteira mordida por pets. ASPCA não lista guaraná nem Paullinia. Nota de gênero: Paullinia spp. são citadas como tóxicas a peixes (Plantas do Pantanal, Pott & Pott 1994; Trepadeiras ornamentais do Cerrado p. 53). Frutífera=true com ressalva: o que se come é a semente processada (pó, xarope), não a polpa crua. Invasora: HPWRA (2016) dá baixo risco (escore −7), sem registro de naturalização fora da área nativa. Não consta em ameacadas.csv (só P. marginata). Floração/frutificação valem para o Amazonas. Fotos: as 3 mostram frutos de guaraná; vieram do iNaturalist com o nome do catálogo (sem sinônimo); a de Diogo Luiz (RJ, research grade) tem frutos pilosos, mas foi mantida."
 }

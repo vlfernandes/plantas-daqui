@@ -77,7 +77,7 @@
     "citacoes": [
       {"fonte_id": "ufrgs-floracampestre-parodia-ottonis", "local": "campo Floração: outubro a janeiro (campos do RS)"},
       {"fonte_id": "plantas-futuro-sul", "local": "p. 781: setembro a novembro (dado de Melo & Gonçalves 2005, Parque Estadual de Vila Velha, PR)"},
-      {"fonte_id": "goncalves-melo-2005-abelhas-vila-velha", "local": "Resultados, Plantas visitadas: floriu em setembro e outubro (Vila Velha, PR, 2002–2003)"}
+      {"fonte_id": "goncalves-melo-2005-abelhas-vila-velha", "local": "Discussão (plantas ameaçadas): floriu em setembro e outubro; Resultados: florida nas coletas de outubro de 2002 e 2003 (Vila Velha, PR)"}
     ],
     "confianca": "confirmado"
   },
@@ -100,7 +100,7 @@
   "abelhas": {
     "valor": ["Ceratina (Rhysoceratina) sp.", "Dialictus sp.", "Ancyloscelis sp.", "Augochloropsis sp.", "Callonychium sp.", "Megachile sp. (abelha-cortadeira)", "Psaenythia sp."],
     "citacoes": [
-      {"fonte_id": "goncalves-melo-2005-abelhas-vila-velha", "local": "Resultados, Plantas visitadas (parágrafo sobre plantas raras/ameaçadas): muitas visitas de Ceratina (Rhysoceratina) sp.1 e Dialictus sp.4; visitas ocasionais de Ancyloscelis, Augochloropsis, Callonychium, Megachile e Psaenythia (Vila Velha, PR)"}
+      {"fonte_id": "goncalves-melo-2005-abelhas-vila-velha", "local": "Discussão (parágrafo sobre plantas ameaçadas): muitas visitas de Ceratina (Rhysoceratina) sp.1 e Dialictus sp.4; visitas ocasionais de Ancyloscelis, Augochloropsis, Callonychium, Megachile e Psaenythia (Vila Velha, PR)"}
     ],
     "confianca": "uma_fonte"
   },
@@ -109,18 +109,17 @@
   "alertas": {
     "valor": [
       {"tipo": "ameacada", "texto": "Vulnerável (VU) na lista de plantas ameaçadas do Rio Grande do Sul. A coleta na natureza ajuda a fazê-la sumir: compre só muda de viveiro, nunca arranque do campo."},
-      {"tipo": "espinhos", "texto": "Tem espinhos finos de 1 a 4 cm. Use luva ao mexer e deixe longe de crianças pequenas."}
+      {"tipo": "espinhos", "texto": "Tem espinhos finos e curvos, de cerca de 1 cm até 4 cm. Use luva ao mexer e deixe longe de crianças pequenas."}
     ],
     "citacoes": [
       {"fonte_id": "plantas-futuro-sul", "local": "p. 784, Situação de conservação (Vulnerável na lista do RS) e Perspectivas (coleta de exemplares a campo pode provocar seu rápido desaparecimento); p. 780 (espinhos de 0,8–1,5 cm)"},
       {"fonte_id": "ufrgs-floracampestre-parodia-ottonis", "local": "campo Grau de ameaça: VU (lista do RS)"},
-      {"fonte_id": "moia-2021-cactos-santa-maria", "local": "Resultados e Discussão: VU no RS (categorias conferidas pelo Decreto Estadual nº 52.109/2014, seção 2.2)"},
-      {"fonte_id": "rhs-parodia-ottonis", "local": "seção Botanical details: espinhos finos, curvos e retorcidos de até 4 cm"},
-      {"fonte_id": "ncsu-toolbox-parodia", "local": "seção Insects, Diseases and Other Plant Problems: espinhos — usar luvas ao manusear (gênero)"}
+      {"fonte_id": "moia-2021-cactos-santa-maria", "local": "Resultados e Discussão: P. ottonis considerada VU; categorias de ameaça do RS segundo SEMA-RS 2014 (Decreto Estadual nº 52.109/2014), seção 2.2"},
+      {"fonte_id": "rhs-parodia-ottonis", "local": "seção Botanical details: espinhos finos, curvos e retorcidos de até 4 cm"}
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. (1) Nome popular: Plantas para o Futuro Sul (p. 780) e Flora Campestre UFRGS dão 'tuna-de-bola' em primeiro lugar ('cacto-bola'/'cactus-bola' vem em seguida); por isso nome_popular_principal = tuna-de-bola, mas o arquivo ficou cacto-bola.json como pedido no lote — revisor decide se renomeia. Outros nomes: tuninha, mandacaruzinho, tuna-amarela. (2) Não consta da lista nacional (ameacadas.csv / Portaria MMA 1783/2026); o alerta é da lista estadual do RS (VU). Plantas para o Futuro cita a lista do RS de 2004/2006; Moia 2021 confere pelo Decreto 52.109/2014. (3) Luz: PPF (p. 781) e RHS indicam alguma tolerância a sombra leve/luz filtrada, e NC State (gênero) diz 'sol pleno a meia-sombra'; mantido só sol_pleno — avaliar incluir meia_sombra. (4) Rega 'pouca' vem de resistência a seca e sensibilidade a encharcamento (PPF, UFRGS); DIVERGENTE: rega — RHS (cultivo em estufa no Reino Unido) manda regar moderadamente da metade da primavera ao fim do verão. (5) DIVERGENTE: floracao_meses — PPF/Gonçalves & Melo (Vila Velha, PR) dão set–nov/set–out; UFRGS (RS) dá out–jan; valor = união. PPF repete o dado de Gonçalves & Melo, então contam como uma fonte. (6) porte_m: 0,15 m = início da faixa de 6–8 pol. (NC State, item P. ottonis); RHS dá classe 0,1–0,5 m; PPF dá diâmetro 5–7 cm (sem altura). (7) Crescimento: PPF diz plântulas lentas, mas relata também mudas comerciais em 18 meses com repicagens; NC State dá 'slow' só para o gênero (não citado no campo). (8) Propagação: 'divisao' = brotações basais (PPF, RHS offsets); PPF cita também 'tubérculos subterrâneos' nas raízes. (9) frutifera sem_dados: frutos secos e deiscentes (PPF p. 780); o uso culinário é geleia do caule (PPF p. 781; UFRGS 'geleia-de-tuna'), não do fruto. (10) Abelhas: único registro é Gonçalves & Melo 2005 (PR), com identificação só até gênero/morfoespécie. (11) Fotos: busca no iNaturalist com o nome do catálogo funcionou (não foi preciso sinônimo). (12) Embrapa 'Cores e formas no Bioma Pampa' (p. 42) fala só do gênero Parodia (cultivo e coleta ilegal) — não citada."
+  "revisao_notas": "REVISÃO 21/12/2026 — conferidas todas as citações (PPF p. 780–784 na biblioteca; UFRGS Flora Campestre, RHS, NC State, Moia et al. 2021, Gonçalves & Melo 2005, listas ASPCA cães/gatos e MSD na web). Confirmado: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses, frutificacao_meses, pets, abelhas, alertas. Mudanças: (a) alertas/espinhos — texto '1 a 4 cm' trocado por 'cerca de 1 cm até 4 cm' (PPF: 0,8–1,5 cm; RHS: até 4 cm) e removida a citação NC State, que fala só do gênero; (b) locais corrigidos: em Gonçalves & Melo 2005 a frase 'floriu em setembro e outubro' e a lista de abelhas estão na Discussão (os Resultados dizem só que estava florida em outubro de 2002 e 2003); em Moia 2021 o texto diz 'is considered VU' e as categorias vêm de SEMA-RS 2014. pets: seção de tóxicas das listas ASPCA (cães e gatos) e tabela MSD conferidas em 21/12/2026 — Parodia/Notocactus/Cactaceae ausentes (único 'cactus' tóxico da ASPCA é Euphorbia tirucalli); Parodia não é gênero de planta tóxica conhecida, sem_relatos mantido. Ameaça: não consta de ameacadas.csv (Portaria MMA 1783/2026, que lista outras 7 Parodia); VU só na lista estadual do RS (PPF p. 784; UFRGS; Moia 2021). Invasora: nenhuma fonte encontrada (busca web rápida; POWO dá distribuição nativa só no NE da Argentina, Sul do Brasil, Paraguai e Uruguai). Fotos: as 5 vistas, todas mostram o cacto; mesmo resultado de fotos_licenciadas com o nome do catálogo (sem sinônimo). Nome: tuna-de-bola mantido (PPF e UFRGS); arquivo continua cacto-bola.json — renomear não é tarefa do revisor. Luz: só sol_pleno; PPF (p. 781) e RHS indicam alguma tolerância a sombra leve/luz filtrada — não incluí meia_sombra por ser tolerância, não recomendação. crescimento: RHS diz 5–10 anos até o tamanho final, mas sem chamar de lento — não citado. DIVERGENTE: rega — PPF/UFRGS: resiste a secas longas e o encharcamento mata a muda (pouca); RHS (estufa no Reino Unido): regar moderadamente da metade da primavera ao fim do verão; mantido o mais conservador para cacto, 'pouca'. DIVERGENTE: floracao_meses — Gonçalves & Melo (PR): set–out (PPF repete como set–nov, mesma origem); UFRGS (RS): out–jan; valor = união 9–1. porte_m: 0,15 m = início da faixa 15–20 cm de NC State (item 'ottonis'); RHS: 0,1–0,5 m."
 }
