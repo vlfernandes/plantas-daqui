@@ -3,7 +3,7 @@
   "nome": "Citharexylum myrianthum",
   "nome_popular_principal": "pau-viola",
   "tipo": "arvore",
-  "resumo": "O pau-viola (também chamado tarumã-branco ou tucaneira) é uma árvore da Mata Atlântica que perde as folhas no inverno e se cobre de cachos de florzinhas brancas e perfumadas no fim da primavera. Seus frutinhos alaranjados a vermelhos atraem tucanos, sabiás e bem-te-vis, e ele vai bem em terrenos úmidos e até encharcados, a pleno sol.",
+  "resumo": "O pau-viola (também chamado tarumã-branco ou tucaneira) é uma árvore da Mata Atlântica que perde as folhas em parte do ano e, no fim da primavera, se cobre de cachos de florzinhas brancas e perfumadas. Seus frutinhos alaranjados a vermelhos atraem tucanos, sabiás e bem-te-vis, e ele vai bem em terrenos úmidos e até encharcados, a pleno sol.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114116901/medium.jpeg",
@@ -82,18 +82,9 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": "apta",
-    "citacoes": [
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "lista de espécies de grande porte da Chave Arborizar (códigos G, legenda 'Tabela 06'), Potenciais, p. 36 impressa (PDF p. 34); Anexo I, Porte Grande, p. 72 impressa (PDF p. 70)"
-      },
-      {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 246 (PDF p. 247): cultivo em parques e jardins ou na arborização de ruas e avenidas livres de fiação elétrica"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "sob_fiacao": {
     "valor": false,
@@ -180,6 +171,10 @@
       {
         "fonte_id": "bueno-leonhardt-2011-citharexylum",
         "local": "p. 52 (PDF p. 6), Fenologia: floresce de novembro a dezembro (RS)"
+      },
+      {
+        "fonte_id": "embrapa-pampa-ornamentais",
+        "local": "p. 246 (PDF p. 247): flores em novembro e dezembro (Pampa)"
       }
     ],
     "confianca": "confirmado"
@@ -308,5 +303,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Observações: (1) Nome popular: SP e ICMBio usam pau-viola; Espécies Arbóreas v1 usa tarumã-branco; Pampa ornamentais usa tucaneira; Curitiba PMAU, jacataúva (só inventário, não indicação). (2) DIVERGENTE: porte_m — manual de SP 8-20 m (Anexo I p. 72) e 10-20 m (p. 100); na natureza 6-15 m, até 25 m (Espécies Arbóreas v1 p. 869) e 5-15 (25) m (Bueno & Leonhardt 2011 p. 52). Usado 20 m (limite superior do manual urbano, como nas demais fichas). (3) DIVERGENTE: sob_fiacao — Pampa ornamentais indica só ruas livres de fiação; o manual de SP (Tabela 02, p. 27 impressa) admite porte grande sob rede convencional com poda de condução desde a formação. Mantido false. (4) Ameaçada: não consta em ameacadas.csv. Invasora: nada encontrado. Alerta de raiz vem só da Embrapa (Sanchotene 1985 citado). (5) rega e vaso_ou_chao ficaram sem_dados: as fontes falam de solo úmido/encharcado e de uso em praças e parques, mas nenhuma fala de rega ou vaso. frutifera sem_dados: nenhuma fonte trata de consumo humano. (6) Espécies Arbóreas v1 diz que a semente não tem dormência; ICMBio indica escarificação mecânica do pirênio — divergência só de tratamento, não muda propagacao. 'rebrota' vem só da Embrapa (brotação de raízes e da touça). (7) Abelhas: Embrapa e Bueno citam o mesmo original (Kuhlmann & Kuhn), por isso uma_fonte. A dissertação de Rocca-de-Andrade (Unicamp, 2001; orient. M. Sazima) relata, segundo o resumo visto só por buscador, Trigona spinipes e vespas Polistes como pilhadoras de néctar e a borboleta Papilio anchisiades como visitante; não consegui abrir o texto, então não usei. Polinizadores principais: mariposas Sphingidae e beija-flores (Embrapa, Rocca & Sazima 1999) — sem campo próprio. (8) Espécies Arbóreas v1 diz que não tolera solos de Cerrado ácidos e com alumínio (mortalidade de 100% em plantio experimental) e que é intolerante a baixas temperaturas, embora mudas altas tenham se aclimatado em Curitiba. (9) ATLANTIC-Frugivory: lido da cópia local do CSV já baixada por outro lote (mesmo conjunto de dados registrado em atlantic-frugivory); também há registros de mamíferos (bugio, anta) e lagarto teiú. (10) Fotos: iNaturalist com o nome do catálogo (não precisou de sinônimo)."
+  "revisao_notas": "Revisão independente em 21/12/2026. CONFERIDO na fonte: luz (Embrapa Espécies Arbóreas v1 p. 872 e Bueno & Leonhardt 2011 p. 53, baixado do Iheringia); porte_m 20 (SP Anexo I p. 72 impressa: 8-20 m; tabela p. 100: 10-20 m; Pampa p. 246: até 20 m); crescimento 'moderado' (Embrapa p. 872); solo (Embrapa p. 871/873, Bueno p. 53/59, SP p. 101 'seletiva higrófita' — linha do pau-viola conferida na imagem da página); poda de condução (Embrapa p. 872); propagação (Embrapa p. 871-872, ICMBio p. 53, Bueno p. 52-53); floração out-dez e frutificação jan-mar na tabela SP p. 101 (conferida na imagem), Embrapa p. 870, Bueno p. 52, Pampa p. 246; aves no CSV do ATLANTIC-Frugivory (97 registros de C. myrianthum, 48 aves; as 14 listadas aparecem, exceto R. toco, que vem da Embrapa p. 870); abelhas e borboletas (Embrapa p. 870/873; Bueno cita o mesmo Kuhlmann & Kuhn, por isso uma_fonte); pets: listas ASPCA (cães e gatos) e MSD baixadas de novo em 21/12/2026 — Citharexylum/fiddlewood ausentes, gênero sem planta tóxica conhecida; fotos: 5 licenças CC BY conferidas na API do iNaturalist (obs. 70224429 e 211227712, nome do catálogo) e todas mostram a planta. MUDANÇAS: (1) calcada apta → sem_dados. DIVERGENTE: calcada — SP Anexo I (p. 72) põe o pau-viola só entre as 'potenciais' de porte grande (ainda a testar) e Pampa ornamentais (p. 246) indica para ruas livres de fiação; mas a Embrapa Espécies Arbóreas v1 (p. 873, citando Sanchotene 1985, referência de arborização urbana) aponta como restrição as raízes que afloram com facilidade e o sistema radicial extenso, critério que o próprio manual de SP (p. 67) usa para excluir espécies de calçada. Ficou o valor mais conservador; um humano pode restaurar 'apta' (SP + Pampa) se julgar o risco aceitável. (2) resumo: tirado 'no inverno' (as fontes dizem só que é caducifólia, sem época da queda). (3) floracao_meses: acrescentada a citação de Pampa ornamentais p. 246 (nov-dez). Mantidos: DIVERGENTE: porte_m — na natureza 6-15 m, até 25 m (Embrapa p. 869) e 5-15 (25) m (Bueno p. 52), usado 20 m do manual de SP. DIVERGENTE: sob_fiacao — Pampa indica só ruas livres de fiação; SP (Tabela 02, p. 27) admite porte grande sob rede convencional com poda de condução (regra geral, não da espécie); mantido false. Outros: não está em ameacadas.csv nem na Portaria MMA; nenhuma fonte o dá como invasor (Embrapa p. 869 diz só que 'pode invadir tabocais' na própria área natural). Embrapa p. 871: não tolera solos de Cerrado ácidos com alumínio; p. 872: intolerante a baixas temperaturas. Nome popular: SP e ICMBio usam pau-viola (Embrapa lista pau-viola em SP); razoável. Nenhuma fonte nova (fontes.d/pau-viola-revisao.yaml vazio)."
 }

@@ -3,7 +3,7 @@
   "nome": "Tacinga inamoena",
   "nome_popular_principal": "quipá",
   "tipo": "cacto_suculenta",
-  "resumo": "Cactinho baixo da Caatinga, formado por raquetes pequenas e ovais de cor verde-acinzentada, com flores vermelho-alaranjadas e frutos amarelo-alaranjados que podem ser comidos. Por ser pequeno, fica bonito em vaso, e suas flores atraem beija-flores e abelhas nativas durante boa parte do ano.",
+  "resumo": "Cactinho baixo da Caatinga, formado por raquetes pequenas e ovais de cor verde-acinzentada, com flores vermelho-alaranjadas e frutos amarelo-alaranjados que podem ser comidos. Por ser pequeno, fica bonito em vaso, e suas flores atraem beija-flores, borboletas e abelhas nativas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312597382/medium.jpg",
@@ -125,6 +125,8 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
       8,
       9,
       10,
@@ -134,7 +136,7 @@
     "citacoes": [
       {
         "fonte_id": "costa-2021-biologia-floral-tacinga-inamoena",
-        "local": "p. 45, Resultados 3.1: floração de agosto a dezembro de 2019 nas áreas II e III (Paraíba); na área I, de setembro até o fim do acompanhamento (fev/2020); pico em setembro–outubro"
+        "local": "p. 45, Resultados 3.1: floração de agosto a dezembro de 2019 nas áreas II e III (Paraíba); na área I, de setembro/2019 até o fim do acompanhamento (fev/2020; p. 40, métodos: ago/2019–fev/2020); pico em setembro–outubro"
       }
     ],
     "confianca": "uma_fonte"
@@ -254,30 +256,34 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Quase não tem espinhos grandes, mas é coberto de pelinhos (gloquídios) que se soltam fácil, grudam na pele, irritam e são difíceis de tirar. Mexa sempre com luvas."
+        "texto": "Não tem espinhos grandes, mas é coberto de tufos de pelinhos (gloquídios) que se soltam fácil, grudam na pele, irritam e são difíceis de tirar. Mexa sempre com luvas."
       },
       {
         "tipo": "outro",
-        "texto": "Os frutos também têm esses pelinhos: esfregue e lave bem a casca antes de comer."
+        "texto": "Os pelinhos já machucaram olhos e boca de cabras e ovelhas que pastaram a planta. Plante longe de onde cães, gatos ou crianças brincam."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Os frutos também têm esses pelinhos: lave e esfregue bem a casca para tirá-los antes de comer."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-ornamentais-caatinga",
-        "local": "p. 103 do PDF (p. 102 impressa): caule coberto de pelos pequenos e abundantes que se soltam com facilidade, irritam a pele e são de difícil remoção (p. 102 do PDF: sem espinhos)"
+        "local": "p. 103 do PDF (p. 102 impressa): caule coberto de pelos pequenos e abundantes que se soltam com facilidade, irritam a pele e são de difícil remoção (p. 102 do PDF: não apresenta espinhos)"
       },
       {
-        "fonte_id": "gonzaga-2025-tacinga-inamoena-jbrj",
-        "local": "Discussion: pericarpelo com gloquídios, que tornam o fruto difícil e pouco atraente de comer"
+        "fonte_id": "pequeno-2021-lesoes-tacinga-ovinos-caprinos",
+        "local": "p. 22 do PDF (p. 21 impressa): planta sem espinhos, com abundantes tufos de gloquídeos que se desprendem fácil e irritam pele e mucosas; p. 20 e 24 do PDF: dois surtos de lesões oculares e orais por gloquídeos em caprinos e ovinos que pastavam a planta e comiam seus frutos (Pocinhos e Barra de Santa Rosa, PB)"
       },
       {
         "fonte_id": "souza-2007-quipa-frutos",
-        "local": "p. 293, Material e Métodos: frutos submetidos à abrasão para retirada dos gloquídios antes do preparo"
+        "local": "p. 293, Material e Métodos: frutos lavados em água corrente e submetidos à abrasão para retirada dos gloquídeos antes do preparo"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. rega: sem_dados — nenhuma fonte confiável específica da espécie fala de rega (só sites de vendedores/enciclopédias amadoras, não usados; o livro do INSA trata de cactos em geral), por isso a ficha ainda não fica 'curada'. luz: só Embrapa Ornamentais da Caatinga. porte_m 0,8 = limite superior da altura média na natureza (Costa 2021, citando Quirino & Machado); Embrapa diz apenas 'pequeno porte'; nenhuma fonte de cultivo dá número. vaso_ou_chao 'ambos': Embrapa indica vaso; o plantio no chão vem do canteiro do Cactário do JBRJ (Gonzaga et al. 2025) — cada parte com uma fonte. floracao_meses só da Paraíba (Costa 2021, ago/2019–fev/2020); no JBRJ (ex situ, Rio) a floração foi do fim de julho a setembro em 2018–2023 (Gonzaga et al. 2025), com frutos amadurecendo em ~11 meses. frutificacao_meses 1–12 vem da revisão de literatura de Costa 2021 (p. 20: 'se estende ao longo de todo o ano'); Souza et al. 2007 colheram frutos maduros em ago, out e jan (Cariri-Curimataú, PB). frutifera: Souza 2007; Costa 2021 (p. 20) diz que a planta também é usada como alimento humano e forragem em secas e que os frutos são usados como remédio caseiro. propagacao: só semente com fonte da espécie (germinação baixa, ~30%); Costa 2021 (p. 22, citando Ribeiro et al. 2015) diz que ~85% dos indivíduos na natureza são clonais, mas nenhuma fonte descreve estaquia para jardim; o livro insa-cultivo-cactos (p. 15 do PDF) mostra extração de sementes de frutos de Tacinga (gênero) e só traz foto da espécie nas p. 7 e 14 — não citado por ser genérico. aves: beija-flores visitam as flores (Costa; Gonzaga); a frugivoria por papagaios vem de Blanco et al. 2016 (amostras pequenas; Table 2: 4 sementes de T. inamoena testadas, nenhuma viável) — Costa 2021 (p. 22) repete esse dado citando Blanco, então conta como uma fonte; Costa também cita dispersão por lagartos e jabuti (Chelonoidis carbonaria). abelhas 'confirmado' porque Trigona sp. aparece nas duas fontes independentes (PB e RJ); demais abelhas só em Gonzaga 2025; Costa classifica abelhas e borboletas como pilhadoras de néctar. alertas: a Embrapa diz que o quipá não tem espinhos, mas tem gloquídios — usado tipo 'espinhos' por ser o mais próximo; não consta em ameacadas.csv (só Tacinga braunii). pets: Opuntia está na lista de não tóxicas da ASPCA (gênero do sinônimo Opuntia inamoena). Fotos: iNaturalist com o nome aceito (Tacinga inamoena), não precisou de sinônimo; não conferidas visualmente."
+  "revisao_notas": "revisão independente (21/12/2026). CONFIRMADO nas fontes: luz (Embrapa p. 102 do PDF: meia sombra ou luz intensa); vaso_ou_chao (Embrapa: vaso; Gonzaga 2025: canteiro 24 do Cactário do JBRJ desde 2016); porte_m, solo, propagacao, frutificacao_meses (Costa 2021, p. 19, 20, 22-23, 45, 49-50); frutifera (Souza 2007: polpa e pericarpo comestíveis, adequado in natura; frutos maduros colhidos em ago, out e jan); abelhas, borboletas e aves (Costa Tab. 7; Gonzaga Table 1; Blanco 2016 Table 1 via Europe PMC: 3/75 e 1/43 amostras, e 0 de 4 sementes viáveis); pets (listas ASPCA cães e gatos e MSD Vet conferidas de novo em 21/12/2026: Tacinga ausente, Opuntia só na lista de não tóxicas da ASPCA, MSD sem Tacinga/Opuntia/Cactaceae); 5 fotos conferidas pela API do iNaturalist (observações 179543546 e 172738703, taxon Tacinga inamoena, cc-by) e visualmente (todas mostram a planta; as 4 de Joey Santore mostram raquetes amareladas/enrugadas, provavelmente pela seca). MUDANÇAS: (1) floracao_meses 8-12 -> 8-12 + 1-2, porque Costa 2021 p. 45 registra floração na área I de setembro até o fim do acompanhamento (fev/2020); (2) alertas: removida a citação de Gonzaga 2025 — o trecho fala de gloquídios no pericarpelo da flor, comida por lagartos, não do fruto para consumo humano; acrescentada fonte nova pequeno-2021-lesoes-tacinga-ovinos-caprinos (dissertação UFPB, Ciência Animal), que confirma os gloquídios e relata dois surtos de lesões nos olhos e na boca de cabras e ovelhas que pastavam o quipá (lesão mecânica, não toxicidade); acrescentado alerta sobre animais; texto do alerta de frutos ajustado a Souza 2007 (lavar e esfregar); (3) resumo: tirado durante boa parte do ano (na natureza flora ~ago-fev, no JBRJ só fim de jul-set) e incluídas borboletas. pets mantido sem_relatos pela regra (as duas listas conferidas; nenhuma fonte fala de toxicidade), MAS atenção: Pequeno 2021 mostra que os gloquídios machucam animais que mordem a planta — o alerta cobre isso; se o filtro seguro_pets for entendido como seguro em sentido amplo, considerar rebaixar para sem_dados. DIVERGENTE: porte_m — Costa 2021 (citando Quirino & Machado) dá altura média 0,3-0,8 m; Pequeno 2021 (citando Andrade Lima 1989 e Taylor & Zappi 2004) dá 0,2-1,0 m; ambos na natureza, nenhuma fonte de cultivo dá número; mantido 0,8 (Embrapa só diz pequeno porte). Observação: Gonzaga 2025 diz que Costa 2021 registrou floração o ano todo na Paraíba, mas Costa (p. 45) só registra frutificação o ano todo — leitura equivocada de Gonzaga, não usada. rega continua sem_dados: busca na web (INSA cultivo de cactos — genérico para cactos; Embrapa BP 204 — Tacinga subcylindrica in vitro; notícia do JBRJ — sem dados de cultivo; só enciclopédias amadoras/lojas falam de rega, não usadas), por isso a ficha NÃO fica curada. Não é invasora (nenhuma fonte encontrada) nem ameaçada (ameacadas.csv e Portaria MMA 1783/2026: só Tacinga braunii). iNaturalist com o nome aceito, sem sinônimo."
 }

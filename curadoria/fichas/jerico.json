@@ -3,7 +3,7 @@
   "nome": "Selaginella convoluta",
   "nome_popular_principal": "jericó",
   "tipo": "erva",
-  "resumo": "Pequena planta da Caatinga, parente antiga das samambaias, que forma rosetas rente ao chão. Na seca ela se enrola e parece morta, mas volta a ficar verde poucas horas depois da chuva — por isso é chamada de planta-da-ressurreição. Pode ser usada como forração em canteiros de jardins secos.",
+  "resumo": "Pequena planta da Caatinga, parente antiga das samambaias, que forma rosetas rente ao chão. Na seca ela se enrola e parece morta, mas volta a ficar verde poucas horas depois da chuva — por isso é chamada de planta-da-ressurreição. Pode ser usada como forração em canteiros.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1667587/medium.JPG",
@@ -38,12 +38,13 @@
   ],
   "luz": {
     "valor": [
+      "sol_pleno",
       "meia_sombra"
     ],
     "citacoes": [
       {
         "fonte_id": "aidar-2023-selaginella-convoluta",
-        "local": "p. 2, Introdução: além de ilhas de solo em afloramentos rochosos, cobre o solo em áreas planas sob o estrato arbustivo-arbóreo da Caatinga (habitat natural, não cultivo); p. 4, Ex-situ experiment: plantas mantidas em vaso sob telado com 75% de sombra (condição experimental)"
+        "local": "p. 10, Discussão (citando Xavier 2007): na Caatinga ocupa desde áreas parcialmente sombreadas sob arbustos e árvores até áreas abertas ou pouco sombreadas (bordas de ilhas de solo em afloramentos rochosos); espécie considerada mesófila a heliófila (habitat natural, não cultivo)"
       }
     ],
     "confianca": "uma_fonte"
@@ -57,7 +58,7 @@
       },
       {
         "fonte_id": "aidar-2023-selaginella-convoluta",
-        "local": "p. 1, Abstract, e p. 4, Results: tolera desidratação extrema, aguenta vários meses dessecada no campo e se recupera em poucas horas após reidratação"
+        "local": "p. 1, Abstract, e p. 4, Results: tolera desidratação extrema, aguenta pelo menos vários meses dessecada no campo e se recupera em poucas horas após reidratação"
       }
     ],
     "confianca": "confirmado"
@@ -96,21 +97,20 @@
       },
       {
         "fonte_id": "alvarez-kiill-2014-arborizacao-caatinga",
-        "local": "p. 2 do PDF (p. 64 do Informativo): jericó citado como forração para jardins"
+        "local": "p. 2 do PDF (p. 64 do Informativo), Resultados e Discussão — Paisagismo: jericó citado como exemplo de forração em projeto paisagístico"
       }
     ],
     "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
-      "raso",
       "pedregoso",
       "bem drenado"
     ],
     "citacoes": [
       {
         "fonte_id": "aidar-2023-selaginella-convoluta",
-        "local": "p. 2, Introdução: substratos sem solo profundo e de drenagem fácil (ilhas de solo em afloramentos rochosos); p. 3, Material e métodos: solo da área estudada pedregoso, rochoso e bem drenado (habitat natural, não cultivo)"
+        "local": "p. 3, Material e métodos (In situ experiment): solo da área onde a espécie ocorre naturalmente é pedregoso, rochoso e bem drenado (habitat natural, não cultivo)"
       }
     ],
     "confianca": "uma_fonte"
@@ -176,5 +176,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Notas: (1) nome popular: 'jericó' é o nome usado nas três fontes da Embrapa Semiárido; embrapa-ornamentais-caatinga (p. 81 impressa) também dá pé-de-papagaio, mão-fechada e 'ressurreição'. (2) luz vem do habitat natural descrito por Aidar et al. 2023 (afloramentos rochosos e chão sob o estrato arbustivo-arbóreo) e da condição experimental (telado 75% de sombra); nenhuma fonte dá recomendação de luz para cultivo — sol_pleno não entrou por falta de fonte explícita; conferir. (3) rega 'pouca' = resistência à seca (planta revivescente); mas alvarez-kiill-2014 (p. 64) avisa que ainda não se sabe como o jericó se comporta se molhado o ano inteiro, e sem água ele fica enrolado e marrom (dormente) — o visual verde depende de chuva/rega. No experimento de Aidar et al. as plantas em vaso eram irrigadas diariamente. (4) vaso_ou_chao: as pistas da seleção diziam 'vaso', mas nenhuma fonte indica cultivo ornamental em vaso; Kiill 2016 e Alvarez & Kiill 2014 (mesmo grupo, conta como uma fonte) indicam forração em canteiros → 'chao'. Aidar et al. 2023 cultivou em vasos de 200 mL só para experimento. (5) é uma licófita (reproduz-se por esporos, sem flores nem frutos): floracao_meses, frutificacao_meses, frutifera, abelhas, aves e borboletas ficaram sem_dados por falta de fonte que afirme isso explicitamente; o revisor pode decidir tratá-los como não se aplica. (6) porte, crescimento e propagação: nenhuma fonte encontrada. (7) alertas: não consta em curadoria/pesquisa/ameacadas.csv (só Selaginella mendoncae, VU); nenhum outro alerta encontrado. (8) fotos do iNaturalist com o nome do catálogo (Selaginella convoluta); as duas primeiras e a terceira parecem ser do México (Escalante-Pasos, Cenoteando) — a espécie ocorre também fora do Brasil, mas conferir identificação."
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO: rega 'pouca' (embrapa-ornamentais-caatinga p. 82 do PDF/81 impressa + Aidar et al. 2023 p. 1 e 4 — grupos distintos da Embrapa Semiárido); vaso_ou_chao 'chao' (Kiill 2016 p. 23 forração em canteiros; Alvarez & Kiill 2014 p. 64 forração — mesmo grupo, uma_fonte); pets 'sem_relatos' (listas de tóxicas da ASPCA para cães e gatos e tabela do MSD Vet conferidas em 21/12/2026: Selaginella/Selaginellaceae ausentes como tóxicas); tipo 'erva' (Flora do Brasil: Erva); nome 'jericó' (Embrapa); fotos: as 5 mostram rosetas de Selaginella, licenças CC BY/CC BY-SA do iNaturalist (3 do México — a espécie tem distribuição neotropical). MUDADO: (1) luz de [meia_sombra] para [sol_pleno, meia_sombra] — Aidar et al. 2023 p. 10 diz explicitamente que ocorre de áreas parcialmente sombreadas a abertas (mesófila a heliófila); a citação antiga (telado 75% e chão sob arbustos) não sustentava só meia-sombra. Ainda é habitat natural, não recomendação de cultivo. (2) solo: removido 'raso' — a frase de Aidar p. 2 sobre substratos rasos e de fácil drenagem fala de espécies revivescentes em geral, não desta espécie; mantidos 'pedregoso' e 'bem drenado' (p. 3, solo da área de estudo). (3) resumo: tirado 'jardins secos' (nenhuma fonte diz isso; Alvarez & Kiill 2014 p. 64 dizem que não se sabe como o jericó se comporta se molhado o ano inteiro). (4) locais das citações de rega e vaso_ou_chao precisados. Notas: fora da chuva a planta fica enrolada e seca (Embrapa, p. 81 impressa) — o verde depende de água; licófita sem flores nem frutos, por isso floração, frutificação, frutífera e polinizadores ficaram sem_dados (nenhuma fonte afirma explicitamente). Porte, crescimento, propagação e poda: nenhuma fonte encontrada (busca na web só achou estudos fisiológicos e de cultivo in vitro). Alertas: não consta em ameacadas.csv/Portaria MMA 1.783/2026 (só S. mendoncae, VU); nenhum relato de invasora encontrado. Nenhuma divergência."
 }
