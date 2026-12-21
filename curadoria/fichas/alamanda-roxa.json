@@ -3,7 +3,7 @@
   "nome": "Allamanda blanchetii",
   "nome_popular_principal": "alamanda-roxa",
   "tipo": "arbusto",
-  "resumo": "Arbusto da Caatinga, de ramos longos e flexíveis, com flores grandes em forma de funil, cor rosa-arroxeada. Fica bonito solto como arbusto, apoiado em cerca ou caindo de muros, e as flores dão néctar para abelhas grandes, borboletas e beija-flores. Todas as partes são tóxicas se ingeridas.",
+  "resumo": "Arbusto nativo da Caatinga e do Cerrado, de ramos compridos que se apoiam em cercas ou caem de muros, com flores grandes em forma de funil, cor rosa-arroxeada. As flores dão néctar para abelhas grandes, borboletas e beija-flores. Todas as partes são tóxicas se comidas, para pessoas e animais.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64082872/medium.jpg",
@@ -44,11 +44,15 @@
     "citacoes": [
       {
         "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
-        "local": "Culture: full sun; partial shade — Use and Management: melhor crescimento e floração a pleno sol"
+        "local": "Culture, Light requirement: plant grows in full sun; plant grows in partial shade; Use and Management: melhor crescimento e floração a pleno sol"
       },
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Light Preference: Full Sun"
+        "local": "Plant Care and Propagation, Light Preference: Full Sun"
+      },
+      {
+        "fonte_id": "plantpono-hpwra-allamanda-blanchetii",
+        "local": "p. 8, questão 409: cita Whistler (2000) e Staples & Herbst (2005) — prefere locais de meia-sombra"
       }
     ],
     "confianca": "confirmado"
@@ -58,21 +62,17 @@
     "citacoes": [
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Water Preference: Moderate Water; cultivation: não gosta de solo encharcado"
-      },
-      {
-        "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
-        "local": "Culture: Drought tolerance: moderate"
+        "local": "Plant Care and Propagation, Water Preference: Moderate Water; Cultivation: não gosta de solo encharcado"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 3.0,
     "citacoes": [
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Plant Size/Form: Maximum Height 3 m; descrição: arbusto escandente de 1,5–3 m (cultivo, Singapura)"
+        "local": "Classifications and Characteristics, Maximum Height: 3 m; Growth Form: arbusto escandente de 1,5–3 m (cultivo, Singapura)"
       }
     ],
     "confianca": "uma_fonte"
@@ -87,11 +87,11 @@
     "citacoes": [
       {
         "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
-        "local": "Description: Growth rate: moderate"
+        "local": "Description, Growth rate: moderate"
       },
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Growth Rate: Fast to Moderate"
+        "local": "Plant Care and Propagation, Plant Growth Rate: Fast to Moderate"
       }
     ],
     "confianca": "confirmado"
@@ -111,7 +111,7 @@
     "citacoes": [
       {
         "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
-        "local": "General Information, Uses: container or above-ground planter; ground cover; Use and Management: arbusto isolado com manutenção"
+        "local": "General Information, Uses: container or above-ground planter; ground cover; Use and Management: arbusto isolado ou em vaso"
       }
     ],
     "confianca": "uma_fonte"
@@ -125,11 +125,11 @@
     "citacoes": [
       {
         "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
-        "local": "Culture, Soil tolerances: occasionally wet; acidic; slightly alkaline; clay; sand; loam; Use and Management: solo sem nematoides"
+        "local": "Culture, Soil tolerances: occasionally wet; acidic; slightly alkaline; clay; sand; loam"
       },
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Soil: Fertile Loamy Soils, Moist Soils, Well-Drained Soils"
+        "local": "Plant Care and Propagation, Rootzone Tolerance: Fertile Loamy Soils, Moist Soils, Well-Drained Soils"
       }
     ],
     "confianca": "confirmado"
@@ -140,9 +140,13 @@
       {
         "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
         "local": "Introduction: beliscar as pontas novas mantém a planta cheia; poda excessiva reduz a floração (floresce nos ramos novos)"
+      },
+      {
+        "fonte_id": "nparks-allamanda-blanchetii",
+        "local": "Plant Care and Propagation, Pruning: desponte regular adensa a planta; desponte excessivo reduz os botões florais"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "propagacao": {
     "valor": [
@@ -155,7 +159,7 @@
       },
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Propagation Method: Stem Cutting"
+        "local": "Plant Care and Propagation, Propagation Method: Stem Cutting"
       }
     ],
     "confianca": "confirmado"
@@ -172,15 +176,29 @@
     "citacoes": [
       {
         "fonte_id": "araujo-2011-allamanda-blanchetii",
-        "local": "Resultados, Fenologia: floração de fevereiro a julho, pico em março–abril (RPPN Fazenda Almas, Caatinga da Paraíba)"
+        "local": "Resumo e Resultados, Fenologia reprodutiva: floração de fevereiro a julho, pico em março–abril (população natural, RPPN Fazenda Almas, Caatinga da Paraíba)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "araujo-2011-allamanda-blanchetii",
+        "local": "Discussão, Fenologia reprodutiva: frutificação de fevereiro a setembro (população natural, RPPN Fazenda Almas, Caatinga da Paraíba)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": false,
@@ -197,10 +215,14 @@
     "citacoes": [
       {
         "fonte_id": "uf-ifas-fp032-allamanda-blanchetii",
-        "local": "Other, Toxicity: todas as partes tóxicas, seiva causa dermatite, efeito catártico se ingerida; Use and Management: cuidado com crianças e animais de estimação"
+        "local": "Other, Toxicity: todas as partes tóxicas, efeito catártico se ingerida; Use and Management: cuidado com crianças e animais de estimação"
+      },
+      {
+        "fonte_id": "plantpono-hpwra-allamanda-blanchetii",
+        "local": "p. 7, questão 405 (Toxic to animals: y): cita Sena Filho et al. (2007) — A. blanchetii entre as plantas mais encontradas em casos de intoxicação de animais de estimação no RS"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": [
@@ -211,7 +233,7 @@
     "citacoes": [
       {
         "fonte_id": "araujo-2011-allamanda-blanchetii",
-        "local": "Resultados, Visitantes florais"
+        "local": "Resultados, Visitantes florais: Eulaema nigrita principal polinizador; Xylocopa grisescens e Melitoma sp. como pilhadoras"
       },
       {
         "fonte_id": "mma-guia-abelhas-caatinga",
@@ -228,7 +250,7 @@
     "citacoes": [
       {
         "fonte_id": "araujo-2011-allamanda-blanchetii",
-        "local": "Resultados, Visitantes florais: beija-flores tomam néctar pelos furos feitos por Xylocopa"
+        "local": "Resultados, Visitantes florais: beija-flores pilham néctar pelas fendas feitas por Xylocopa grisescens"
       }
     ],
     "confianca": "uma_fonte"
@@ -240,7 +262,7 @@
     "citacoes": [
       {
         "fonte_id": "araujo-2011-allamanda-blanchetii",
-        "local": "Resultados, Visitantes florais: borboleta mais frequente (polinizadora secundária)"
+        "local": "Resultados, Visitantes florais: Epargyreus sp. foi a borboleta mais frequente (polinizadora secundária)"
       }
     ],
     "confianca": "uma_fonte"
@@ -259,12 +281,16 @@
       },
       {
         "fonte_id": "nparks-allamanda-blanchetii",
-        "local": "Plant Ethnobotany/Hazard: Irritant - Sap, Toxic Upon Ingestion"
+        "local": "Landscaping Features, Usage Hazard: Irritant - Sap, Toxic Upon Ingestion"
+      },
+      {
+        "fonte_id": "plantpono-hpwra-allamanda-blanchetii",
+        "local": "p. 8, questão 407: cita Tobar Vargas et al. (2013) — tóxica se ingerida; látex pode irritar a pele"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Nome popular: 'alamanda-roxa' em embrapa-trepadeiras-cerrado (p. 11, como 'Allamanda blanchetti', OCR 'Alamancla-roxa') e eppo-allamanda-blanchetii (common names, Portuguese); mma-guia-abelhas-caatinga (p. 37) usa 'sete-patacas-roxa'. porte_m: uf-ifas-fp032 diz que altura e largura 'dependem do suporte' (sem número); usado o máximo de 3 m do NParks (faixa 1,5–3 m). Exsicata de Pernambuco cita ~2,5 m na natureza (não usada). DIVERGENTE: crescimento — uf-ifas-fp032 dá 'moderate' na tabela mas fala em 'rapid growth' no texto; NParks 'Fast to Moderate'. tipo: Flora do Brasil/catálogo = arbusto; uf-ifas e NParks a tratam também como trepadeira/arbusto escandente que pode ser conduzida em treliça (suporte não preenchido por ser arbusto). floracao_meses: dado de população natural na Paraíba; em cultivo nos trópicos (Flórida, Singapura) as fontes dizem que floresce o ano todo; mma-guia diz 'estação chuvosa'. frutificacao_meses: araujo-2011 diz só que a frutificação segue a floração e vai até setembro (sem mês de início) → sem_dados. abelhas: mma-guia-abelhas-caatinga cita araujo-2011 como referência (mesmo dado) → uma_fonte. NParks também a marca como atrativa para abelhas e borboletas e cita 'sunbirds' (aves asiáticas, não incluídas). pets: toxica pela uf-ifas-fp032 (menciona animais de estimação); ASPCA/MSD não conferidas. calcada: alvarez-kiill-2014-arborizacao-caatinga (p. 65) só cita 'alamandas (Allamanda spp.)' como exemplo de floração exuberante em paisagismo, sem falar de calçada nem da espécie → não usada em campos. Ameaçada: não consta em ameacadas.csv. uf-ifas-fp032: 'not known to be invasive'. Fotos do iNaturalist com o nome do catálogo (algumas podem ser de plantas cultivadas fora do Brasil)."
+  "revisao_notas": "Revisão 21/12/2026. Conferidas na fonte: uf-ifas-fp032 (página da UF/IFAS), nparks (página), araujo-2011 (texto completo na SciELO), mma-guia-abelhas-caatinga p. 37, embrapa-trepadeiras-cerrado p. 11, eppo (nome 'alamanda-roxa' em português confirmado). Confirmados: luz, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses, frutifera, abelhas, aves, borboletas, alertas, fotos (5, licenças conferidas na API do iNaturalist; todas mostram a planta, uma mostra só o fruto). Mudanças: (1) rega → uma_fonte: 'Drought tolerance: moderate' da uf-ifas não é dado de rega; fica só NParks (Moderate Water). (2) poda → confirmado: NParks (Pruning) também diz que desponte excessivo reduz os botões florais. (3) frutificacao_meses preenchido (2–9): araujo-2011, Discussão, diz 'frutificação (fevereiro a setembro)' — a extração tinha lido só o resumo. (4) pets → confirmado: nova fonte plantpono-hpwra-allamanda-blanchetii (p. 7, q. 405) cita Sena Filho et al. 2007 com A. blanchetii em casos de intoxicação de pets no RS. ASPCA (listas de cães e gatos, consultadas 21/12/2026): gênero ausente; MSD Vet: lista Allamanda cathartica (mesmo gênero) como tóxica (plumericina, irritante gastrointestinal) — reforça, mas não citada por ser outra espécie. (5) luz: acrescentada plantpono (p. 8, q. 409), que cita Whistler 2000 e Staples & Herbst 2005 dizendo que prefere meia-sombra (para as flores não desbotarem); alertas: acrescentada plantpono (p. 8, q. 407). (6) resumo reescrito (inclui Cerrado, bioma do catálogo; tirada a sugestão de 'solto como arbusto'). DIVERGENTE: crescimento — uf-ifas dá 'moderate' na tabela mas fala em 'rapid growth' no texto; NParks 'Fast to Moderate'; mantido 'medio'. DIVERGENTE: porte_m — NParks 1,5–3 m (mantido 3); plantpono p. 9 cita Rauch & Weissich 2000 (~1,8 m a pleno sol) e Staples & Herbst 2005 (1,8–4,6 m); uf-ifas: depende do suporte. Invasora fora da área natural: plantpono (p. 1 e 4) dá nota 4,0 ('Evaluate') e cita Randall 2007 — naturalizada na Austrália e registrada como planta daninha de ambiente natural, escapada de cultivo; mas cita também que não se naturalizou em Porto Rico, Ilhas Virgens e Ilhas Cook, e uf-ifas diz 'not known to be invasive'. Registro fraco, sem impactos descritos → sem alerta 'invasora_fora_da_area'; o parente A. cathartica (alamanda-amarela) é que é invasora conhecida no norte de Queensland. Plantpono também diz que rebrota de raízes (suckering). Ameaçada: não consta em ameacadas.csv nem na mma-portaria-1783-2026. calcada/sob_fiacao: sem fonte de arborização urbana para a espécie (alvarez-kiill-2014 p. 65 só cita Allamanda spp.) → sem_dados. suporte: sem_dados por ser arbusto (catálogo/Flora do Brasil); as fontes a descrevem como arbusto escandente que pode ser conduzido em treliça. floracao_meses é de população natural na Paraíba; em cultivo nos trópicos (Flórida, Singapura) as fontes dizem que floresce o ano todo; mma-guia: 'estação chuvosa'. abelhas: mma-guia cita araujo-2011 (mesmo dado) → uma_fonte. Nome popular: 'alamanda-roxa' (embrapa-trepadeiras-cerrado p. 11; eppo); mma-guia usa 'sete-patacas-roxa'."
 }
