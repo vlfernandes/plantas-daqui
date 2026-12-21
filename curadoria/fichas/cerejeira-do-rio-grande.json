@@ -47,7 +47,7 @@
       },
       {
         "fonte_id": "embrapa-doc211-cerejeira-do-mato",
-        "local": "Características de plantas, p. 13–14: espécie heliófila; mudas cresceram mais em capoeira aberta que sob eucaliptos"
+        "local": "Características de plantas, p. 13–14: espécie heliófila; o sombreamento não afetou a sobrevivência das mudas, mas em 7 anos cresceram mais em capoeira que sob eucaliptos; dispensa sombreamento inicial"
       }
     ],
     "confianca": "confirmado"
@@ -93,10 +93,6 @@
       {
         "fonte_id": "embrapa-guia-mudas",
         "local": "p. 107 impressa (PDF p. 108): velocidade de crescimento em viveiro lenta"
-      },
-      {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 199, Tabela 15: altura média de 3,2 m aos 7 anos em plantio no PR"
       }
     ],
     "confianca": "confirmado"
@@ -106,7 +102,7 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I 'espécies indicadas para arborização de calçada', potenciais de porte pequeno, p. 70 impressa (PDF p. 68): 5–8 m; Tabela 04, lista de espécies de pequeno porte, potenciais, p. 31 impressa (PDF p. 29)"
+        "local": "Anexo I 'Lista de árvores — espécies indicadas para arborização de calçada' (p. 67 impressa, PDF p. 65), grupo 'potenciais' (pouco usadas, a testar em plantios futuros), porte pequeno 5–8 m, p. 70 impressa (PDF p. 68); Tabela 04, pequeno porte, potenciais, p. 31 impressa (PDF p. 29)"
       },
       {
         "fonte_id": "embrapa-arboreas-v3",
@@ -131,7 +127,7 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 198 (Solos): fertilidade química alta, bem drenado, textura areno-argilosa; não vegeta em solo encharcado"
+        "local": "p. 198 (Solos): fertilidade química alta, bem drenado, textura areno-argilosa; 'não vegetando em solos úmidos'"
       },
       {
         "fonte_id": "plantas-futuro-sul",
@@ -300,7 +296,7 @@
       },
       {
         "fonte_id": "atlantic-frugivory",
-        "local": "tabela atlantic_frugivory, plant_species = Eugenia involucrata: registros 1992 (Aburria jacutinga) e 1993 (Penelope superciliaris)"
+        "local": "ATLANTIC_frugivory.csv (versão 2018_04_d18, repositório LEEClab/Atlantic_series), Plant_Species = Eugenia involucrata: IDs 1992 (Aburria jacutinga, Galetti et al. 1997) e 1993 (Penelope superciliaris, Zaca et al. 2006)"
       },
       {
         "fonte_id": "embrapa-guia-mudas",
@@ -321,5 +317,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte: luz, porte_m, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, pets (listas ASPCA cães e gatos e MSD Vet: nenhum Eugenia nem Myrtaceae tóxica além de Eucalyptus, outro gênero), abelhas, aves (ATLANTIC-FRUGIVORY reconferido no CSV original) e as 5 fotos (todas mostram a planta, CC BY, iNaturalist). Mudado: crescimento perdeu a citação de embrapa-arboreas-v3 (a Tabela 15 só traz alturas, não diz 'lento'; seguem 2 fontes); locais de luz, solo, calcada e aves ajustados ao texto exato das fontes. Observações: Arbóreas v3 p. 199 chama a espécie de esciófila mas manda plantar a pleno sol; Doc 211 a chama de heliófila — mantido sol_pleno. No hábitat é citada como higrófila, de solos úmidos (Arbóreas p. 197, Plantas para o Futuro Sul p. 163), mas para cultivo as fontes pedem solo bem drenado e Arbóreas p. 198 diz que não vegeta em solos úmidos — rega segue sem_dados. Apis mellifera como polinizadora vem do mesmo grupo (Rego et al. 2006) em Arbóreas e Doc 211; o 'confirmado' de abelhas se apoia também no Anexo de melíferas de Plantas para o Futuro Sul. Não é ameaçada (ausente de ameacadas.csv / Portaria MMA 1.783/2026) nem há registro de invasora fora da área natural (busca web: só E. uniflora é invasora). DIVERGENTE: calcada — SP (Manual Técnico, Anexo I) a indica para calçada como 'potencial' de porte pequeno (5–8 m) e Arbóreas v3 p. 200 (citando Lorenzi) para ruas estreitas e sob rede elétrica; já CPFL (Guia de arborização, item 4.2.2, p. 17) a põe entre árvores de grande porte (>8 m, média 10 m) para praças e parques, e Curitiba PMAU 2026 (Quadro 7, p. 148) só para canteiro central/condições especiais, fora da lista de plantio viário (Quadro 6). Mantido 'apta' com porte_m = 15 m (o maior porte citado), o que pela regra do site limita a calçadas ≥ 5 m sem fiação — não usar a indicação 'sob rede elétrica'."
 }

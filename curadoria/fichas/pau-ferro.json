@@ -3,7 +3,7 @@
   "nome": "Libidibia ferrea",
   "nome_popular_principal": "jucá",
   "tipo": "arvore",
-  "resumo": "Árvore pequena da Caatinga, também chamada de pau-ferro, com tronco liso que solta placas e fica manchado de cinza e branco, como pele camuflada. Dá cachos de flores amarelas muito procurados por abelhas nativas, aguenta bem a seca e serve para enfeitar praças e jardins e para recuperar áreas degradadas.",
+  "resumo": "Árvore pequena da Caatinga, também chamada de pau-ferro, com tronco liso que solta placas e fica manchado de cinza e branco. Dá cachos de flores amarelas muito procuradas por abelhas nativas, aguenta bem a seca e serve para enfeitar praças e jardins e para recuperar áreas degradadas. Não confunda com o pau-ferro das ruas do Sudeste e do Sul, uma árvore bem maior.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301635803/medium.jpg",
@@ -38,8 +38,7 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno",
-      "meia_sombra"
+      "sol_pleno"
     ],
     "citacoes": [
       {
@@ -47,12 +46,8 @@
         "local": "p. 311, Características Silviculturais (espécie heliófila; plantio a pleno sol)"
       },
       {
-        "fonte_id": "embrapa-doc96-campanha-2010",
-        "local": "p. 19 (PDF p. 16), Jucá — Informações ecológicas (tolerante à sombra)"
-      },
-      {
         "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 1156–1157 (PDF p. 1157–1158), cap. Libidibia ferrea – Ornamentais (tolerante à sombra; mudas a pleno sol)"
+        "local": "p. 1157 (PDF p. 1158), cap. Libidibia ferrea – Ornamentais (mudas devem ser cultivadas a pleno sol)"
       }
     ],
     "confianca": "confirmado"
@@ -63,15 +58,19 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 6,
+    "valor": 10,
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 307–308, Descrição Botânica (árvores maiores com cerca de 6 m na idade adulta; exemplar excepcional de 10 m em Fortaleza)"
+        "local": "p. 307–308, Descrição Botânica (árvores maiores com cerca de 6 m na idade adulta; exemplar de 10 m no Passeio Público de Fortaleza)"
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 542 (PDF p. 543), cap. Libidibia ferrea – Forrageiras, Características botânicas (árvore de até 5,5 m)"
+        "local": "p. 1153 (PDF p. 1154), cap. Ornamentais, Características botânicas (arvoretas a árvore de 3 a 10 m); p. 542 (PDF p. 543), cap. Forrageiras (até 5,5 m)"
+      },
+      {
+        "fonte_id": "uern-caatinga-mudas",
+        "local": "p. 57, Jucá — Descrição (geralmente até 8 m)"
       }
     ],
     "confianca": "confirmado"
@@ -96,7 +95,7 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 312, Produtos e Utilizações — Paisagístico (arborização de ruas e avenidas, parques, jardins e ao longo de passeios)"
+        "local": "p. 312, Produtos e Utilizações — Paisagístico (pode ser usada na arborização de ruas ou de avenidas, em parques, jardins residenciais e ao longo de passeios)"
       }
     ],
     "confianca": "uma_fonte"
@@ -155,11 +154,11 @@
       },
       {
         "fonte_id": "embrapa-doc96-campanha-2010",
-        "local": "p. 20 (PDF p. 17), Jucá (propaga-se por sementes, brotação do tronco e de raiz; rebrota quando podada)"
+        "local": "p. 20 (PDF p. 17), Jucá (rebrota quando podada; propaga-se por sementes, brotação do tronco e de raiz)"
       },
       {
         "fonte_id": "uern-caatinga-mudas",
-        "local": "p. 58–59, Jucá — Modos de propagação (via semente, dormência tegumentar)"
+        "local": "p. 58 (marcador p. 58), Jucá — Modos de propagação (via semente, dormência tegumentar)"
       }
     ],
     "confianca": "confirmado"
@@ -194,9 +193,13 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 543 (PDF p. 544), cap. Forrageiras (produção de vagens de junho a setembro, Machado 2005)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 308, Frutificação (frutos maduros em agosto, em Pernambuco)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "frutifera": {
     "valor": null,
@@ -242,7 +245,11 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Planeje o lugar: a árvore pode ficar de médio porte, então plante longe da fiação elétrica e de construções e de outras árvores."
+        "texto": "Não confunda com o pau-ferro plantado nas ruas do Sudeste e do Sul (Libidibia leiostachya), que passa de 10 m e pode chegar a 20 m ou mais. Ao comprar a muda, confira o nome científico."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Planeje o lugar: a árvore pode chegar a uns 10 m, então plante longe da fiação elétrica, de construções e de outras árvores."
       },
       {
         "tipo": "outro",
@@ -251,17 +258,25 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 1157 (PDF p. 1158), cap. Ornamentais, Perspectivas e recomendações (árvore de médio a grande porte; plantio planejado por causa da rede elétrica e construções)"
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 312, Espécies Afins (outro pau-ferro, Caesalpinia leiostachya, frequentemente confundido com o jucá); p. 311, Características Silviculturais — Hábito (acamamento parcial do caule, bifurcações desde a base; tutores e poda de condução)"
       },
       {
-        "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 311, Características Silviculturais — Hábito (acamamento parcial do caule, bifurcações desde a base; uso de tutores e poda de condução)"
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 747, Pau-ferro (Caesalpinia ferrea var. parvifolia / var. leiostachya) — Descrição (10 a 20 m de altura, até 35 m em Pernambuco)"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "p. 144 [142], Quadro 6 (pau-ferro Libidibia leiostachya, porte grande, plantio viário)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 1157 (PDF p. 1158), cap. Ornamentais, Perspectivas e recomendações (árvore de médio a grande porte; plantio planejado por causa da rede elétrica e construções)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes, para L. ferrea no sentido do catálogo (jucá da Caatinga, = Caesalpinia ferrea var. ferrea; não a var./espécie leiostachya): Espécies Arbóreas v4 p. 305–312, Plantas p/ Futuro NE (Forrageiras p. 542–546 e Ornamentais p. 1153–1157), Doc. 96 Embrapa Caprinos (PDF baixado de novo, p. 19–20), UERN p. 57–58, Guia MMA de abelhas da Caatinga p. 3, 7 e 22. Mantidos: tipo (Flora: Árvore), nome popular 'jucá' (Embrapa v4 e PPF Forrageiras usam jucá; evita confusão com o pau-ferro do Sudeste), crescimento, solo, poda, propagação, floração, abelhas, calcada, fotos (5, cc-by, iNaturalist). Mudanças: (1) luz: retirada meia_sombra (ver DIVERGENTE); PPF Ornamentais passou a sustentar sol pleno (mudas a pleno sol). (2) porte_m 6 → 10 m (valor mais conservador; PPF Ornamentais 3–10 m, Embrapa exemplar de 10 m) + UERN (até 8 m). (3) frutificação ganhou Embrapa v4 p. 308 (agosto, PE) → confirmado. (4) alertas: novo alerta de confusão com o pau-ferro grande (L. leiostachya; Embrapa v4 p. 312, v1 p. 747, PMAU Curitiba p. 144); texto do alerta de porte ajustado a ~10 m. (5) resumo reescrito sem a comparação inventada e com o aviso de confusão; locais de citação precisados. Observação: PPF Ornamentais cita Campanha & Araújo 2010 (= Doc. 96) para sombra, solo e propagação — contado como a mesma fonte; nos campos afetados restam ≥2 fontes independentes. calcada 'apta' fica uma_fonte (Embrapa v4 p. 312, explícito 'ao longo de passeios'); o Guia MMA p. 22 diz 'muito utilizado em arborização ornamental de ruas e avenidas' e o Doc. 96/PPF falam só em arborização urbana, parques e jardins — não citados por não dizerem calçada. Os manuais municipais (SP Anexo I: Caesalpinia ferrea 20–30 m; Rio Anexo VII: Libidibia ferrea >10 m; CPFL: 15 m; Curitiba Caderno: Libidibia ferrea) tratam do pau-ferro de rua, que o PMAU Curitiba 2026 e a CPFL identificam como leiostachya — não usados para esta espécie. pets segue sem_dados: o antigo gênero Caesalpinia tem espécie tóxica na ASPCA (C. gilliesii, ave-do-paraíso), então não se aceita sem_relatos por ausência. Não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (PPF NE p. 546 e 1157: fora da Portaria 443/2014 e da IUCN). Não achei registro de invasora fora da área natural (avaliação HPWRA/plantpono: não conhecida como invasora, baixo risco). Taxonomia: estudo recente propõe separar o complexo em L. ferrea, L. juca, L. leiostachya e L. parvifolia; a ficha segue o catálogo. DIVERGENTE: luz — Embrapa v4 p. 311: heliófila, plantio a pleno sol; Doc. 96 p. 19 (repetido por PPF Ornamentais p. 1156): tolerante à sombra; mantido só sol_pleno. DIVERGENTE: porte_m — Embrapa v4 ~6 m (excepcional 10 m), PPF Forrageiras até 5,5 m, UERN até 8 m, PPF Ornamentais 3–10 m e 'médio a grande porte'; mantido 10 m (mais conservador; mesma classe 'médio' para calçada)."
 }

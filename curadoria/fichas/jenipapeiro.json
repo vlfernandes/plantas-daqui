@@ -3,7 +3,7 @@
   "nome": "Genipa americana",
   "nome_popular_principal": "jenipapeiro",
   "tipo": "arvore",
-  "resumo": "Árvore nativa de quase todo o Brasil, comum à beira de rios e matas úmidas, que dá o jenipapo, fruto usado em doces, licores e na jenipapada. Suas flores brancas e perfumadas atraem abelhas, os frutos alimentam aves como tucanos e aracuãs, e ela aguenta solo encharcado. É indicada pelos manuais de São Paulo e do Rio de Janeiro para calçadas, como árvore de porte médio.",
+  "resumo": "Árvore nativa de quase todo o Brasil, comum à beira de rios e em matas úmidas, que dá o jenipapo, fruto usado em doces, licores e na jenipapada. Suas flores claras e perfumadas atraem abelhas, os frutos alimentam aves como tucanos e aracuãs, e ela aguenta solo encharcado. Como os frutos são grandes e caem no chão, fica melhor em quintais, praças e parques do que na calçada.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177579025/medium.jpeg",
@@ -75,7 +75,7 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I, p. 90 (PDF p. 88), Médio Porte (altura 8-14 m)"
+        "local": "Anexo II (espécies para área interna), p. 90 (PDF p. 88), Médio Porte (altura 8-14 m)"
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
@@ -103,18 +103,14 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I (espécies indicadas para arborização de calçada), p. 90 (PDF p. 88), Médio Porte"
-      },
-      {
-        "fonte_id": "rio-fpj-norma-plantio-anexos",
-        "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas), p. 10, porte médio (acima de 5 a 10 m)"
+        "local": "Anexo II, p. 79-80 (PDF p. 77-78), introdução: espécies da lista que não entraram na lista para passeio público (motivos como frutos grandes); Genipa americana na p. 90 (PDF p. 88), Médio Porte"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -290,10 +286,6 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 172 (pdf p. 173), Aspectos ecológicos (mamangavas Bombus morio e Epicharis rustica flava)"
-      },
-      {
-        "fonte_id": "embrapa-bp91-apicolas-pantanal",
-        "local": "PDF p. 39, Tabela 1 (espécie apícola do Pantanal)"
       }
     ],
     "confianca": "confirmado"
@@ -358,5 +350,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz, porte, crescimento, solo, propagação, floração, frutificação, frutífera, abelhas, aves (ATLANTIC-FRUGIVORY: Ortalis canicollis, Ramphastos toco, Thraupis episcopus), alertas e pets (ASPCA cães e gatos e MSD conferidos hoje: Genipa ausente; Rubiaceae só com Gardenia, outro gênero). Mudanças: (1) calcada apta -> nao_recomendada (uma_fonte): o manual de SP traz o jenipapo no Anexo II (área interna), lista de espécies que ficaram fora da lista de calçada por motivos como frutos grandes; a citação antiga dizia Anexo I por engano. (2) porte_m: local da citação de SP corrigido para Anexo II. (3) abelhas: removida a citação do BP91 (só diz que é apícola, não nomeia abelhas). (4) resumo reescrito sem a indicação para calçada. DIVERGENTE: calcada — Rio (Portaria FPJ, Anexo VII, Tab. 1, p. 10) indica para calçada, porte médio 5-10 m; SP (Anexo II) a exclui da lista de passeio; mantido o valor conservador. DIVERGENTE: crescimento — Embrapa Árvores v1 e Embrapa Cerrado 2023 dizem moderado; Plantas para o Futuro Norte (p. 808, citando Lorenzi) diz rápido; mantido medio. Observações: floração no Nordeste citada como abr-mai (PPF Nordeste p. 172), fora do intervalo da ficha; frutificação varia muito por região (Embrapa v1: jun-jul no PA, ago no RJ, abr no ES e MS) — a ficha mostra out-mar (Cerrado/Pantanal/SP/MG). BP91 e Plantas do Pantanal 1994 são do mesmo grupo (Embrapa Pantanal) e contam como uma fonte na floração. Não consta em ameacadas.csv; sem registro de invasora (UF/IFAS, Flórida: 'not a problem species'). Fotos: as 5 são da mesma observação e mostram aracuãs comendo frutos na copa; a planta (folhas e frutos) aparece, mas convém trocar por fotos da árvore."
 }

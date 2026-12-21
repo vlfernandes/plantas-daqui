@@ -37,102 +37,210 @@
     }
   ],
   "luz": {
-    "valor": ["sol_pleno"],
+    "valor": [
+      "sol_pleno"
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 202 (pdf p. 204), Características Silviculturais (espécie heliófila; pode ser plantado a pleno sol)"},
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 209 (pdf p. 210), cap. Dipteryx alata — Baru (sobrevivência de 96% em plantio a pleno sol e de 55% em sub-bosque)"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 31 (pdf p. 30), Espaçamento (a copa deve receber o máximo de sol para boa produção de frutos)"}
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 202 (pdf p. 204), Características Silviculturais (espécie heliófila; pode ser plantado a pleno sol)"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 209 (pdf p. 210), cap. Dipteryx alata — Baru (sobrevivência de 96% em plantio a pleno sol e de 55% em sub-bosque)"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 31 (pdf p. 30), Espaçamento (a copa deve receber o máximo de sol para boa produção de frutos)"
+      }
     ],
     "confianca": "confirmado"
   },
-  "rega": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "porte_m": {
     "valor": 20,
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 199 (pdf p. 201), Descrição (5 a 10 m, podendo atingir até 20 m na idade adulta)"},
-      {"fonte_id": "embrapa-recomposicao-cerrado-2023", "local": "p. 592, Plantio (altura quando adulta: 8 m a 20 m)"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 20 (pdf p. 19), Madeireiro (altura média de 15 m, podendo atingir até 20 m)"}
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 199 (pdf p. 201), Descrição (5 a 10 m, podendo atingir até 20 m na idade adulta)"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 592, Plantio (altura quando adulta: 8 m a 20 m)"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 20 (pdf p. 19), Madeireiro (altura média de 15 m, podendo atingir até 20 m)"
+      }
     ],
     "confianca": "confirmado"
   },
-  "suporte": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "crescimento": {
     "valor": "medio",
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 202 (pdf p. 204), Crescimento e Produção (crescimento moderado)"},
-      {"fonte_id": "embrapa-recomposicao-cerrado-2023", "local": "p. 592, Plantio (velocidade relativa de crescimento: moderado)"}
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 202 (pdf p. 204), Crescimento e Produção (crescimento moderado)"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 592, Plantio (velocidade relativa de crescimento: moderado)"
+      }
     ],
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
-      {"fonte_id": "sp-arborizacao", "local": "p. 108 (pdf p. 106), Anexo I — lista de árvores indicadas para arborização de calçada, grande porte (15–25 m)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 204 (pdf p. 206), Paisagístico (arborização urbana e praças; em MT, considerado excelente para calçadas e alamedas, citando Guarim Neto 1986)"}
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "p. 108 (pdf p. 106), Anexo II — lista de espécies para ÁREA INTERNA, grande porte (Dipteryx alata, 15–25 m); a introdução do Anexo II (p. 79, pdf p. 77) diz que essas espécies não estão na lista indicada para passeio público por razões como copa, frutos grandes etc."
+      }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 209 (pdf p. 210), plantios de 5 x 5 m para produção de frutos"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 31 (pdf p. 30), Espaçamento (copa de cerca de 8 m de diâmetro, distância sugerida entre árvores)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 209 (pdf p. 210), plantios de 5 x 5 m para produção de frutos"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 31 (pdf p. 30), Espaçamento (copa de cerca de 8 m de diâmetro, distância sugerida entre árvores)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 202 (pdf p. 204), Métodos de regeneração (plantio em campo a pleno sol, espaçamento 3,0 x 1,5 m)"
+      }
     ],
     "confianca": "confirmado"
   },
   "solo": {
-    "valor": ["bem drenado", "areno-argiloso", "fertilidade média"],
+    "valor": [
+      "bem drenado",
+      "areno-argiloso",
+      "fertilidade média"
+    ],
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 204 (pdf p. 205), Habitat (solos bem drenados, textura arenoargilosa, média fertilidade)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 201 (pdf p. 203), Solos e Nutrição (fertilidade média, areno-argilosos; em plantio cresce melhor com boa drenagem)"},
-      {"fonte_id": "embrapa-recomposicao-cerrado-2023", "local": "p. 592, Plantio (solo bem drenado, fértil)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 204 (pdf p. 205), Habitat (solos bem drenados, textura arenoargilosa, média fertilidade)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 201 (pdf p. 203), Solos e Nutrição (fertilidade média, areno-argilosos; em plantio cresce melhor com boa drenagem)"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 592, Plantio (solo bem drenado, fértil)"
+      }
     ],
     "confianca": "confirmado"
   },
-  "poda": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "poda": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "propagacao": {
-    "valor": ["semente"],
+    "valor": [
+      "semente"
+    ],
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 209 (pdf p. 210), Propagação (sementes de frutos maduros)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 202 (pdf p. 204), Produção de Mudas (semeadura; germinação até 95%)"},
-      {"fonte_id": "embrapa-viveiro-cerrado-2016", "local": "p. 65 (pdf p. 67), ficha 33 Baru (semeadura do fruto ou da semente; germinação até 95%; recomendada semeadura direta)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 209 (pdf p. 210), Propagação (sementes de frutos maduros)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 202 (pdf p. 204), Produção de Mudas (semeadura; germinação até 95%)"
+      },
+      {
+        "fonte_id": "embrapa-viveiro-cerrado-2016",
+        "local": "p. 65 (pdf p. 67), ficha 33 Baru (semeadura do fruto ou da semente; germinação até 95%; recomendada semeadura direta)"
+      }
     ],
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": [11, 12, 1, 2],
+    "valor": [
+      11,
+      12,
+      1,
+      2
+    ],
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 208 (pdf p. 209), Cerrado/Centro-Oeste (floração de novembro a fevereiro)"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 16 (pdf p. 15), Fenologia (floração de novembro a fevereiro)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 200 (pdf p. 202), Floração (nov–dez no DF; out–dez em GO; out–jan em SP; nov–mai em MT e MG)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 208 (pdf p. 209), Cerrado/Centro-Oeste (floração de novembro a fevereiro)"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 16 (pdf p. 15), Fenologia (floração de novembro a fevereiro)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 200 (pdf p. 202), Floração (nov–dez no DF; out–dez em GO; out–jan em SP; nov–mai em MT e MG)"
+      }
     ],
     "confianca": "confirmado"
   },
   "frutificacao_meses": {
-    "valor": [7, 8, 9, 10],
+    "valor": [
+      7,
+      8,
+      9,
+      10
+    ],
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 208 (pdf p. 209), Cerrado/Centro-Oeste (frutos maduros de julho a outubro, variando com ano e local)"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 16 (pdf p. 15), Fenologia (julho a outubro, variando com a localidade)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 200 (pdf p. 202), Frutificação (mai–jul em MT; ago–set no DF; ago–out em GO; set–out em SP; out em MG)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 208 (pdf p. 209), Cerrado/Centro-Oeste (frutos maduros de julho a outubro, variando com ano e local)"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 16 (pdf p. 15), Fenologia (julho a outubro, variando com a localidade)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 200 (pdf p. 202), Frutificação (mai–jul em MT; ago–set no DF; ago–out em GO; set–out em SP; out em MG)"
+      }
     ],
     "confianca": "confirmado"
   },
   "frutifera": {
     "valor": true,
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 204–205 (pdf p. 205–206), Uso econômico (polpa consumida in natura; amêndoa torrada ou cozida)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 203–204 (pdf p. 205–206), Alimentação humana (polpa e amêndoas, cruas ou torradas)"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 11 (pdf p. 10), Introdução (polpa e semente comestíveis)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 204–205 (pdf p. 205–206), Uso econômico (polpa consumida in natura; amêndoa torrada ou cozida)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 203–204 (pdf p. 205–206), Alimentação humana (polpa e amêndoas, cruas ou torradas)"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 11 (pdf p. 10), Introdução (polpa e semente comestíveis)"
+      }
     ],
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {"fonte_id": "aspca-plantas", "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: Dipteryx ausente"},
-      {"fonte_id": "msd-vet-plantas", "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Dipteryx ausente"}
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -142,7 +250,10 @@
       "Apis mellifera (abelha-do-mel)"
     ],
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 208–209 (pdf p. 209–210), visitantes florais e polinizadores (Oliveira & Sigrist 2008; Tarazi et al. 2010)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 208–209 (pdf p. 209–210), visitantes florais e polinizadores (Oliveira & Sigrist 2008; Tarazi et al. 2010)"
+      }
     ],
     "confianca": "uma_fonte"
   },
@@ -152,28 +263,62 @@
       "Hylocharis chrysura (beija-flor-dourado)"
     ],
     "citacoes": [
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 208–209 (pdf p. 209–210) (arara-azul come a semente; beija-flor visita as flores)"}
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 208–209 (pdf p. 209–210) (arara-azul come a semente; beija-flor visita as flores)"
+      }
     ],
     "confianca": "uma_fonte"
   },
-  "borboletas": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "alertas": {
     "valor": [
-      {"tipo": "ameacada", "texto": "Ameaçada de extinção (categoria VU, vulnerável) na lista oficial do Brasil. Plantar ajuda a espécie."},
-      {"tipo": "outro", "texto": "Árvore grande (15 a 25 m de altura) e de copa larga (6 a 11 m de diâmetro)."},
-      {"tipo": "outro", "texto": "A castanha deve ser comida torrada ou cozida, nunca crua."},
-      {"tipo": "outro", "texto": "Não tolera frio forte."}
+      {
+        "tipo": "ameacada",
+        "texto": "Ameaçada de extinção (categoria VU, vulnerável) na lista oficial do Brasil. Plantar ajuda a espécie."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Árvore grande (em geral 15 a 20 m, podendo passar de 25 m em solo fértil) e de copa larga (6 a 11 m de diâmetro)."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Coma a castanha torrada ou cozida: crua, ela tem substâncias que atrapalham o aproveitamento das proteínas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não tolera frio forte."
+      }
     ],
     "citacoes": [
-      {"fonte_id": "mma-portaria-1783-2026", "local": "Anexo, nº 1566 (Fabaceae, Dipteryx alata, VU); curadoria/pesquisa/ameacadas.csv"},
-      {"fonte_id": "embrapa-doc116-baru", "local": "p. 14 (pdf p. 13), Botânica (até mais de 25 m; copa de 6 a 11 m de diâmetro)"},
-      {"fonte_id": "sp-arborizacao", "local": "p. 108 (pdf p. 106), Anexo I (grande porte, 15–25 m)"},
-      {"fonte_id": "plantas-futuro-centro-oeste", "local": "p. 205 (pdf p. 206), amêndoa deve ser torrada ou cozida para reduzir fatores antinutricionais (inibidor de tripsina)"},
-      {"fonte_id": "embrapa-arboreas-v1", "local": "p. 202 (pdf p. 204), Características Silviculturais (intolerante a baixas temperaturas)"}
+      {
+        "fonte_id": "mma-portaria-1783-2026",
+        "local": "Anexo, nº 1566 (Fabaceae, Dipteryx alata, VU); curadoria/pesquisa/ameacadas.csv"
+      },
+      {
+        "fonte_id": "embrapa-doc116-baru",
+        "local": "p. 14 (pdf p. 13), Botânica (altura média de 15 m, podendo passar de 25 m em solos férteis; copa de 6 a 11 m); p. 18 (pdf p. 17), Alimentar (semente in natura não recomendada, deve ser torrada para reduzir o inibidor de tripsina)"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "p. 108 (pdf p. 106), Anexo II — área interna, grande porte (Dipteryx alata, 15–25 m)"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 205 (pdf p. 206), amêndoa deve ser torrada ou cozida para reduzir fatores antinutricionais (inibidor de tripsina)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 202 (pdf p. 204), Características Silviculturais (intolerante a baixas temperaturas)"
+      }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão de 20/12/2026. Conferidos na fonte e mantidos: luz, porte_m (20 m: Embrapa Arbóreas v1, Guia de recomposição 2023 e Doc 116), crescimento, solo, propagacao (inclusive o Manual de viveiro 2016, ficha 33), floração, frutificação, frutifera, abelhas, aves, fotos (todas mostram a planta) e o alerta de ameaçada (VU, Portaria MMA 1.783/2026, nº 1566). Atenção à contagem de fontes: o capítulo de Plantas para o Futuro (Sano, Brito e Ribeiro) e o Doc 116 da Embrapa (Sano, Ribeiro e Brito) são do mesmo grupo e contam como uma fonte; os campos confirmados têm também outra fonte independente (Embrapa Arbóreas v1 ou Guia de recomposição). Mudanças: (1) calcada de apta para nao_recomendada — a citação do Manual de SP estava errada: o baru está no Anexo II (área interna), cuja introdução diz que essas espécies ficaram fora da lista para passeio público; só a Embrapa Arbóreas v1 (p. 204, citando Guarim Neto 1986 em MT) o indica para calçadas. Valor mais conservador mantido. (2) pets de sem_relatos para sem_dados — mesmo gênero do cumaru/tonka (Dipteryx odorata), cujas sementes têm cumarina (a FDA considera adulterado o alimento com tonka, 21 CFR 189.130); além disso, não foi possível conferir as listas completas da ASPCA e do MSD (páginas truncadas). (3) vaso_ou_chao: adicionada a Embrapa Arbóreas v1 (plantio em campo), já que Plantas para o Futuro e Doc 116 contam como uma só fonte. (4) alertas: texto de porte ajustado ao que as fontes dizem (média de 15 m, até mais de 25 m) e a citação do Manual de SP corrigida para o Anexo II; alerta da castanha reescrito ('nunca crua' era mais forte que a fonte) e somado o Doc 116 (p. 18). DIVERGENTE: calcada — Embrapa Arbóreas v1 (p. 204): excelente para calçadas e alamedas em MT (Guarim Neto 1986); Manual Técnico de Arborização Urbana de SP (Anexo II, p. 79 e 108): só para área interna, fora da lista de passeio. DIVERGENTE: luz — o Guia de recomposição 2023 (p. 592) marca 'tolerância à sombra: sim', e Plantas para o Futuro relata sobrevivência menor em sub-bosque (55% contra 96% a pleno sol); Embrapa Arbóreas v1 a chama de heliófila. Mantido só sol_pleno. Nota: a Embrapa Arbóreas v1 (p. 204) registra o consumo popular das amêndoas cruas, mas o Doc 116 e Plantas para o Futuro recomendam torrar ou cozinhar; o alerta segue a recomendação. Não achei registro do baru como invasora fora da área natural."
 }

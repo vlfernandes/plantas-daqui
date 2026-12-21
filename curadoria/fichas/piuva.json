@@ -3,7 +3,7 @@
   "nome": "Handroanthus impetiginosus",
   "nome_popular_principal": "ipê-roxo",
   "tipo": "arvore",
-  "resumo": "Árvore nativa de grande porte, presente em quase todo o Brasil, que perde as folhas na seca e então se cobre de cachos de flores rosa-arroxeadas. Muito usada em ruas, praças e parques, suas flores alimentam abelhas e também aves como aracuãs e beija-flores. No Pantanal é chamada de piúva-da-mata.",
+  "resumo": "Árvore nativa de grande porte, encontrada do Norte ao Sudeste do Brasil, que perde as folhas na seca e então se cobre de cachos de flores rosa-arroxeadas. Muito usada em ruas, praças e parques, suas flores alimentam abelhas e também aves como aracuãs e beija-flores. No Pantanal é chamada de piúva-da-mata.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58482025/medium.jpeg",
@@ -79,10 +79,6 @@
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 55 (impressa 57), Tabebuia impetiginosa (árvore ereta de 12–20 m)"
-      },
-      {
-        "fonte_id": "curitiba-pmau-2026",
-        "local": "p. 143 (impressa 141), Quadro 6 — Ipê-rosa, porte grande (acima de 12 m)"
       }
     ],
     "confianca": "confirmado"
@@ -118,7 +114,7 @@
       },
       {
         "fonte_id": "curitiba-pmau-2026",
-        "local": "p. 143 (impressa 141), Quadro 6 — lista de espécies indicadas para plantio viário (Ipê-rosa, porte grande)"
+        "local": "p. 143 (impressa 141), Quadro 6 — lista de espécies indicadas para plantio viário (item 17, Ipê-rosa, porte grande; faixas de porte definidas na p. 141)"
       },
       {
         "fonte_id": "curitiba-caderno-encargos",
@@ -226,7 +222,7 @@
       },
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo II, p. 101 (impressa 103), época de floração (mai–ago; São Paulo, SP)"
+        "local": "Anexo II, p. 101 (impressa 103), coluna Época [de floração] da linha de H. impetiginosus (mai–ago; São Paulo, SP; linha conferida pela posição no PDF)"
       }
     ],
     "confianca": "confirmado"
@@ -332,5 +328,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). tipo = arvore confere (Guia de recomposição do Cerrado p. 492: forma de vida Árvore). Espécie certa em todas as fontes (Tabebuia impetiginosa e T. avellanedae são sinônimos). Conferidos na fonte e mantidos: luz, crescimento, calçada, solo, propagação, floração, frutificação, pets, abelhas, aves. Pets: refeitas as consultas em 20/12/2026 às listas completas da ASPCA (cães e gatos: Handroanthus/Tabebuia ausentes; as únicas Bignoniaceae, Jacaranda procera e Incarvillea delavayi, estão entre as não tóxicas) e do Manual MSD Veterinário (gênero e família ausentes); nenhum gênero próximo é tóxico conhecido, então sem_relatos fica. Mudanças: (1) porte_m: removida a citação do PMAU Curitiba, que só diz porte grande (acima de 12 m) e não sustenta 20 m; seguem Manual SP Anexo II (8–20 m) e Plantas do Pantanal 1994 (12–20 m), confirmado. (2) resumo: 'quase todo o Brasil' trocado por 'do Norte ao Sudeste', porque a espécie quase não ocorre no Sul (Flora do Brasil via Plantas para o Futuro; Embrapa Arbóreas: limite sul no Paraná). (3) Ajustes de local: Manual SP p. 101 (a tabela sai desalinhada no texto; a linha mai–ago foi conferida pela posição no PDF) e PMAU Curitiba p. 141/143. Observações de independência: o BP 91 da Embrapa Pantanal tira a floração e o solo de Pott & Pott 1994 (nota 'c'), a mesma Plantas do Pantanal já citada, então conta como uma fonte com ela; os campos continuam confirmados por outras fontes. Plantas para o Futuro Nordeste repete dados de Carvalho (Embrapa Arbóreas) para abelhas e crescimento e de Salomão & Camillo (Plantas para o Futuro Centro-Oeste) para aves; como são grupos diferentes, foram mantidas, mas não são dados novos. No Manual SP Anexo I as colunas de nome popular e altura do porte grande saem trocadas; vale só a indicação da espécie para calçada (consagrada, porte grande). Frutificação varia por região: Pantanal jul–set (calendário Embrapa), SP jun–set (Embrapa Arbóreas), Amazônia jul–nov (Shanley), Cerrado set–nov (Manual de viveiro p. 79; Plantas para o Futuro Centro-Oeste: meados de set a out; Guia de recomposição: coleta out–nov). Ficou jul–set. Conservação: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro Nordeste p. 757: ainda não avaliada pelo CNCFlora, com declínio por exploração da madeira; Embrapa Arbóreas p. 565 a cita como em perigo na lista de conservação ex situ do Instituto Florestal de SP, e Plantas para o Futuro Centro-Oeste p. 804 a dá como ameaçada no Pará (listas estaduais, não nacionais). Invasora: não. Plant Pono (HPWRA, 2013) dá risco baixo, com um registro de naturalização em Nova Gales do Sul (Austrália) e nenhum de invasão; GBIF a dá como introduzida em Burkina Faso, RD Congo e Índia, sem invasão. Sem espinhos (Plant Pono). Alertas continua sem_dados. Plantas para o Futuro Centro-Oeste p. 986 recomenda evitar perto de piscinas (queda de folhas); com uma só fonte, não virou alerta. Fotos: as 5 são CC BY do iNaturalist e mostram a espécie (observações com grau de pesquisa), mas 4 delas (obs. 36944139 e 102622370, Mazatlán, México) são da forma de flor branca. Só a de Campo Grande (MS) mostra a flor rosa-arroxeada descrita no resumo. Vale trocar as fotos quando houver opção. DIVERGENTE: luz — Embrapa Arbóreas p. 565 e Plantas para o Futuro CO: heliófila, tolera sombra média só quando jovem; Guia de recomposição do Cerrado p. 492: tolera sombra (em restauração). Ficou só sol_pleno. DIVERGENTE: crescimento — Guia do Cerrado: lento; Embrapa Arbóreas e Plantas para o Futuro NE: lento a moderado; Plantas para o Futuro CO p. 808: lento no campo, mas rápido em solos férteis, úmidos e bem drenados; Plantas do Pantanal 1994: rápido. Ficou lento, o mais conservador para quem planta. DIVERGENTE: porte_m — Manual SP 8–20 m e Pantanal 12–20 m; Plantas para o Futuro NE: 8–12 m; Plantas para o Futuro CO e Guia do Cerrado: 8–30 m; Embrapa Arbóreas: 10–15 m na Caatinga e até 50 m na Amazônia. Ficou 20 m, teto das fontes de cultivo urbano; isso já a enquadra como grande na regra de calçada. Rega, poda, vaso_ou_chao, frutifera e borboletas seguem sem_dados. Flores comestíveis (Plantas do Pantanal; Plantas para o Futuro NE p. 1139) não contam para frutifera. A casca tem lapachol, abortivo (Plantas do Pantanal; Plantas para o Futuro NE p. 1139), mas isso trata de uso medicinal humano e não muda pets. O gênero Handroanthus foi proposto ao Apêndice II da CITES (CoP19, Prop. 44; adoção não conferida). Isso trata do comércio de madeira e não afeta quem planta."
 }
