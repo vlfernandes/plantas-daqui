@@ -3,7 +3,7 @@
   "nome": "Paubrasilia echinata",
   "nome_popular_principal": "pau-brasil",
   "tipo": "arvore",
-  "resumo": "A árvore que deu nome ao país: nativa da Mata Atlântica do litoral, de folhagem verde-escura e cachos de flores amarelas perfumadas, muito procuradas por abelhas. Hoje está criticamente ameaçada, e plantar uma muda ajuda a conservar a espécie.",
+  "resumo": "A árvore que deu nome ao país: nativa da Mata Atlântica do litoral, tem folhagem verde-escura e cachos de flores amarelas perfumadas, polinizadas principalmente por abelhas. Está criticamente ameaçada de extinção, e plantar uma muda ajuda a conservar a espécie.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465890788/medium.jpeg",
@@ -63,7 +63,7 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I, tabela de características, Grande Porte, PDF p. 104 (impressa 106): Caesalpinia echinata, Pau Brasil, altura 10-20 m, tronco 40-70 cm, copa globosa"
+        "local": "Anexo II ('lista de árvores — espécies indicadas para a arborização de área interna', PDF p. 77, impressa 79), Grande Porte, PDF p. 104 (impressa 106): Caesalpinia echinata, Pau Brasil, altura 10-20 m, tronco 40-70 cm, copa globosa (linha conferida no PDF renderizado)"
       },
       {
         "fonte_id": "rio-fpj-norma-plantio-anexos",
@@ -92,15 +92,15 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I ('lista de árvores — espécies indicadas para arborização de calçada', PDF p. 65, impressa 67), Grande Porte, PDF p. 104 (impressa 106): Caesalpinia echinata"
+        "local": "Anexo II (PDF p. 77, impressa 79): lista de área interna reúne espécies que, por espinhos, desrama, copa, raízes ou frutos grandes, não entraram na lista de passeio público (Anexo I); Caesalpinia echinata está no Anexo II, Grande Porte, PDF p. 104-105 (impressa 106-107), com espinhos marcados; ausente do Anexo I"
       },
       {
-        "fonte_id": "rio-fpj-norma-plantio-anexos",
-        "local": "Anexo VII, Tabela 1 'Espécies para plantio em calçadas de logradouros públicos', PDF p. 11, porte grande (acima de 10 m)"
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "Quadro 7, PDF p. 150 (impressa 148): Paubrasilia echinata indicada só para canteiro central ou condições especiais (área gramada que comporte toda a copa), não na lista de calçada (linha conferida no PDF renderizado)"
       }
     ],
     "confianca": "confirmado"
@@ -227,6 +227,10 @@
       {
         "fonte_id": "borges-2009-pau-brasil-polinizacao",
         "local": "resumo (Estação Ecológica de Tapacurá, PE): polinizadores efetivos são principalmente abelhas médias e grandes dos gêneros Centris e Xylocopa, além da introduzida Apis mellifera; texto completo não consultado"
+      },
+      {
+        "fonte_id": "borges-2009-pau-brasil-polinizacao-zenodo",
+        "local": "resumo (Estação Ecológica de Tapacurá, PE, 2004-2006): polinizadores efetivos principalmente abelhas médias e grandes de Centris e Xylocopa; Apis mellifera também visita"
       }
     ],
     "confianca": "uma_fonte"
@@ -253,7 +257,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "Não aguenta frio forte nem geada."
+        "texto": "Sensível ao frio: não tolera temperaturas baixas."
       },
       {
         "tipo": "outro",
@@ -282,5 +286,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Fontes da biblioteca usam o sinônimo Caesalpinia echinata (Embrapa Arbóreas v1, SP, Rio); fotos do iNaturalist vieram com o nome aceito Paubrasilia echinata. Linhas das tabelas do Manual SP (PDF p. 104-105) e da Tabela 1 do Rio (PDF p. 11, girada) conferidas renderizando os PDFs. DIVERGENTE: porte_m — Manual SP 10-20 m; Rio porte grande (>10 m); Curitiba PMAU p. 150 (impressa 148), Quadro 7, porte médio (8-12 m); JB Araribá (citando Lorenzi) 8-12 m; Embrapa Arbóreas v1 p. 722: 5-15 m, até 30 m na natureza. Usado 15 m (meio da faixa do Manual SP, compatível com o Rio). Calçada: Curitiba PMAU indica a espécie só para canteiro central ou condições especiais (Quadro 7), não para calçada; SP e Rio a listam para calçada, como grande porte (o porte já limita a calçadas largas sem fiação). Luz: a Embrapa desaconselha plantio puro a pleno sol (contexto florestal) e diz que tolera sombreamento; JB Araribá diz heliófita ou esciófita; registrei sol_pleno e meia_sombra; conferir. Propagação: estaquia (estacas de raízes) só na Embrapa; semente em duas fontes. Embrapa diz que brota da touça após corte (rebrota, não incluída). Solo: 'terrenos secos' no Manual SP e no JB Araribá provavelmente vêm da mesma origem (Lorenzi, citado pelo JB); a Embrapa descreve solos bem drenados e arenosos da área natural. Abelhas: Embrapa p. 722 diz polinização principalmente por abelhas, sem nomes; JB Araribá diz melitofilia e melífera; nomes de gêneros só do resumo de Borges et al. 2009 (texto completo restrito, não lido). pets: sem_dados — a ASPCA (lista de plantas tóxicas para cães, consultada em 21/12/2026) lista Caesalpinia gilliesii e C. pulcherrima como tóxicas, e Caesalpinia é o gênero antigo desta espécie; a lista MSD não foi consultada. Frutífera: nenhuma fonte trata o fruto como comestível; deixado sem_dados. Aves: dispersão autocórica (Embrapa p. 722); sem registro de aves. Ameaçada: CR em ameacadas.csv (Portaria MMA 1.783/2026); IUCN/CNCFlora antigos dão EN (JB Araribá). Floração regional: em PE de dezembro a maio (Embrapa); meses do Sudeste usados."
+  "revisao_notas": "Revisão 21/12/2026. Confirmados na fonte: Embrapa Arbóreas v1 (p. 722-727 do PDF, como Caesalpinia echinata), protocolo do JB Araribá (PDF da BGCI lido), Manual SP (PDF p. 104-105 renderizadas), Rio Anexo VII Tab. 1 (PDF p. 11 renderizada), Curitiba PMAU Quadro 7 (PDF p. 150 renderizada), Portaria MMA 1.783/2026 (CR), resumo de Borges et al. 2009 (Zenodo). Fotos: as 5 mostram a planta (flores, folhagem, tronco), licenças cc-by/cc-by-sa, refeitas com o nome aceito Paubrasilia echinata. MUDANÇAS: (1) calcada apta -> nao_recomendada: a linha do Manual SP está no Anexo II (área interna, PDF p. 77-118), não no Anexo I (calçada) como dizia a extração; o Anexo II reúne espécies excluídas da calçada por espinhos e outras razões, e o pau-brasil tem espinhos marcados; Curitiba (Quadro 7) a indica só para canteiro central. DIVERGENTE: calcada — Rio (Portaria FPJ 003/2025, Anexo VII Tab. 1) lista Caesalpinia echinata para calçadas, porte grande; SP e Curitiba não; mantido o valor mais conservador. (2) porte_m: citação do SP corrigida para Anexo II (vale para porte). (3) alerta de frio reescrito para o que a Embrapa diz (não tolera baixas temperaturas; 'geada' não está explícito). (4) resumo ajustado ('polinizadas principalmente por abelhas', como na Embrapa). DIVERGENTE: porte_m — Manual SP 10-20 m; Rio grande (>10 m); Curitiba PMAU porte médio; JB Araribá (citando Lorenzi) 8-12 m; Embrapa 5-15 m, até 30 m na natureza; mantido 15 m (meio da faixa do SP, compatível com o Rio). DIVERGENTE: luz — Embrapa: semi-heliófila, tolera sombreamento, plantio puro a pleno sol não recomendado (contexto florestal); JB Araribá: heliófita ou esciófita; mantido sol_pleno + meia_sombra. Solo: 'terrenos secos' no SP e no JB podem ter a mesma origem (Lorenzi); bem drenado/arenoso só da Embrapa (área natural). Abelhas: gêneros só de Borges et al. 2009 (resumo; o registro Zenodo é a mesma publicação, conta como uma fonte). pets: sem_dados mantido — Caesalpinia (gênero antigo) tem espécies na lista tóxica da ASPCA (C. gilliesii, C. pulcherrima), e a MSD não foi conferida. Ameaçada: CR na Portaria MMA 1.783/2026 (ameacadas.csv); IUCN 1998 e CNCFlora 2012 davam EN (JB Araribá). Não achei registro de invasora. Floração regional: em PE de dezembro a maio (Embrapa); meses do Sudeste usados."
 }

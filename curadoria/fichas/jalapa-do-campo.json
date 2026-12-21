@@ -3,20 +3,8 @@
   "nome": "Mandevilla illustris",
   "nome_popular_principal": "jalapa-do-campo",
   "tipo": "erva",
-  "resumo": "Planta baixa dos campos do Cerrado, com flores grandes cor-de-rosa forte e centro amarelo, que nasce de uma raiz grossa enterrada. No inverno seco a parte de cima morre e ela volta a brotar com as primeiras chuvas, florindo no começo do verão. É bonita para jardins de plantas do Cerrado e está sendo arrancada da natureza por causa do uso medicinal.",
+  "resumo": "Planta baixa dos campos do Cerrado, com flores grandes cor-de-rosa forte e centro amarelo, que nasce de uma raiz grossa enterrada. No inverno seco a parte de cima morre e ela volta a brotar com as primeiras chuvas, florindo no fim da primavera. É bonita para jardins de plantas do Cerrado e está sendo arrancada da natureza por causa do uso medicinal.",
   "fotos": [
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111752171/medium.jpg",
-      "autor": "(c) Swallowtail Garden Seeds, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/111752171"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111752172/medium.jpg",
-      "autor": "(c) Swallowtail Garden Seeds, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/111752172"
-    },
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111752173/medium.jpg",
       "autor": "(c) João Medeiros, some rights reserved (CC BY)",
@@ -141,18 +129,9 @@
     "confianca": "uma_fonte"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Mandevilla e Dipladenia ausentes (outras Apocynaceae, como Nerium, Adenium, Thevetia e Vinca, aparecem como tóxicas)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (Abrus a Zamia), consultada em 21/12/2026: Mandevilla e Dipladenia ausentes (constam Allamanda, Adenium, Catharanthus, Nerium e Thevetia, da mesma família)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -186,5 +165,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Única fonte com dados da espécie: Plantas para o Futuro Centro-Oeste, cap. 5 (Appezzato-da-Glória, p. 1015-1018 impressas). A síntese (ppf-centro-oeste-sintese, Tabela 3, p. 1101 impressa / PDF p. 1102) confirma só que foi priorizada como ornamental (▲) e citada como medicinal (▯) — não cita campo de ficha, por isso não aparece nas citações. NÃO CURADA: luz e rega sem fonte. O PPF diz só o habitat (fisionomias campestres do Cerrado e cerrado típico, cita Durigan et al. 2004) e que 'não há relatos disponíveis na literatura sobre aspectos agronômicos e silviculturais para o cultivo'; não deduzi sol pleno do habitat. Buscas na web (português e inglês) só acharam dicas de cultivo do gênero (M. sanderi/splendens, sites comerciais) — não usadas. Pistas da seleção não confirmadas: 'abelhas' (nenhum estudo de visitantes florais de M. illustris encontrado; Koschnitzke et al. 2024, Rev. Biodiversidade 23(3), sobre Mandevilla em Ibitipoca, não estudou M. illustris) e 'vaso' (nenhuma fonte) → sem_dados. porte_m 0,8 = altura máxima na natureza (sem fonte de cultivo). Planta hemicriptófita: a parte aérea seca no inverno e rebrota do xilopódio com as chuvas (PPF p. 1016) — importante para o leigo não achar que morreu. Raízes tuberosas seccionadas formam gemas (PPF p. 1017), mas o PPF diz que o xilopódio não é unidade de propagação; não incluí 'divisao'/'rebrota'. pets: regra aplicada (gênero ausente na ASPCA e no MSD) → sem_relatos; ATENÇÃO revisor: o PPF descreve a planta como purgativo drástico e um sinônimo é Echites venenosus; não há fonte sobre cães/gatos, mas talvez valha não marcá-la como 'seguro_pets'. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); o PPF (p. 1018) relata risco por coleta indiscriminada para uso medicinal (Souza et al., 2009), sem categoria oficial → sem alerta 'ameacada'. Nome popular: PPF dá 'Jalapa, jalapa-do-campo'; Koschnitzke et al. 2024 dão 'jalapa-vermelha, jalapa-do-campo'. Usei 'jalapa-do-campo' porque 'jalapa' sozinho também designa Operculina macrocarpa (PPF Nordeste) e Mandevilla pohliana. Fotos: iNaturalist com o nome aceito (5 fotos, sem uso de sinônimo); duas são de 'Swallowtail Garden Seeds' (empresa), licença CC BY conforme veio da função."
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO no PPF Centro-Oeste (cap. 5, Appezzato-da-Glória; marcadores '=== página 1016–1019 ===' = p. 1015–1018 impressas): porte_m 0,8 (subarbusto até 80 cm, altura na natureza — não há fonte de cultivo; o próprio PPF diz que não há relatos de cultivo), propagacao semente+estaquia, floração 11–12 e frutificação 1–2 (Maroni et al. 2006), frutifera=false (fruto = dois folículos secos com sementes plumosas; partes usadas só ornamental/medicinal), alerta de látex/purgativo, nome popular (PPF: 'Jalapa, jalapa-do-campo'), tipo erva (Flora do Brasil: só Subarbusto; ramos aéreos herbáceos que secam todo inverno — hemicriptófita — por isso mantido erva). MUDADO: (1) pets sem_relatos → sem_dados. Conferi as listas completas (HTML inteiro baixado hoje) da ASPCA (cães e gatos) e da tabela do Manual MSD Veterinário: Mandevilla, Dipladenia e Echites não aparecem em nenhuma, tóxica ou não tóxica. Mas a própria espécie é descrita pelo PPF (p. 1016 impressa, cita Almeida et al. 1998) como 'purgativo drástico', com látex abundante, um sinônimo é Echites venenosus, e a família tem várias tóxicas nas duas listas (Nerium, Thevetia, Adenium, Allamanda, Catharanthus). Ausência nas listas não é relato de segurança; pelo espírito da regra de gênero, valor mais conservador. DIVERGENTE: pets — ASPCA e MSD: gênero ausente; PPF: planta purgativa drástica (efeito em pessoas, sem dado para cães/gatos). Buscas na web só acharam blogs/lojas sobre Mandevilla (não usados). (2) fotos: removidas 111752171 e 111752172 ('Swallowtail Garden Seeds') — não são fotos, são gravuras do séc. XIX rotuladas 'Dipladenia nobilis', com flores brancas/rosa-claro de centro vermelho, diferente da espécie (PPF: rosa intenso com centro amarelo); enganariam o leigo. Ficam 3 fotos de campo (nome do catálogo, sem sinônimo), todas mostrando a planta, cc-by. (3) resumo: 'florindo no começo do verão' → 'no fim da primavera' (floração nov–dez). NÃO CURADA: luz e rega continuam sem fonte (PPF só dá habitat: campos e cerrado típico; nada deduzido). Nada achado em outras fontes da biblioteca (só outras Mandevilla: M. coccinea, M. velame, M. tenuifolia). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (lá constam só M. crassinoda, M. rubra, M. semirii); o PPF (p. 1018 impressa) relata risco por coleta indiscriminada (Souza et al. 2009), sem categoria oficial → sem alerta 'ameacada'. Invasora: nenhum registro encontrado. Sem fontes novas (nenhum arquivo em fontes.d)."
 }
