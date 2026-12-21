@@ -56,15 +56,11 @@
     "valor": "pouca",
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 159, Clima (deficiência hídrica forte na maior parte da área de ocorrência; chuva média anual a partir de 580 mm)"
-      },
-      {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "cap. 5 Forrageiras, p. 586 impressa (PDF p. 587), Uso econômico: mantém as folhas verdes durante toda a estiagem e rebrota bem na seca"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 9,
@@ -216,18 +212,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos (de Adam-and-Eve a Yucca), consultadas em 21/12/2026: Pityrocarpa, Piptadenia, catanduva e angico ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus precatorius a Zamia pumila), consultada em 21/12/2026: Pityrocarpa/Piptadenia ausentes (única Fabaceae listada: Abrus)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -279,5 +266,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. porte_m: nenhum manual de arborização urbana cita a espécie (fora de calcada-especies.csv); 9 m é a altura das árvores maiores na natureza (Espécies Arbóreas v4 p. 157; PPF NE 4-9 m); o cap. Forrageiras do PPF NE (p. 585 impressa) dá 4-15 m. Rega 'pouca' inferida da tolerância à seca descrita nas fontes, nenhuma fala em rega. Propagação: estaquia só no PPF NE (cap. Madeireiras); semente e rebrota nas duas fontes. Floração varia por estado (Espécies Arbóreas p. 158); usado o pico dez-abr da Caatinga. O cap. Forrageiras do PPF NE cita Maia-Silva et al. 2012 (= mma-guia-abelhas-caatinga) para floração e abelhas, então PPF e o guia não são totalmente independentes nesses campos; Espécies Arbóreas sustenta sozinha a 2ª fonte. Não consta em ameacadas.csv; sem espinhos (Espécies Arbóreas p. 157; PPF ramos inermes). Pista camargo-2008-flora-apicola-nordeste não conferida: infoteca.cnptia.embrapa.br não respondeu (timeout) em 21/12/2026, por isso não foi citada. Nome: 'catanduva' é o título nas três fontes; a tabela de melíferas do PPF usa 'angico-de-bezerro'."
+  "revisao_notas": "Revisão (21/12/2026). Conferidos nas fontes e mantidos: tipo (Flora: arbusto/árvore), nome popular (catanduva é o título em Espécies Arbóreas v4, PPF NE e guia MMA), resumo, luz, porte_m, crescimento, vaso_ou_chao, solo, poda, propagação, floração, frutificação, abelhas, alerta de praga em pastagem (Espécies Arbóreas p. 160, citando Lorenzi 1998) e as 5 fotos (todas mostram ramo com folhas e espigas da planta; cc-by, iNaturalist). Mudou: (1) rega 'pouca' confirmado→uma_fonte — a citação de Espécies Arbóreas p. 159 só descreve o clima da área de ocorrência (deficiência hídrica), não a tolerância da planta nem rega; ficou só PPF NE (folhas verdes na estiagem, rebrota na seca); nenhuma fonte dá rega de cultivo. (2) pets sem_relatos→sem_dados — a espécie e o gênero não aparecem nas listas ASPCA (cães e gatos, conferidas em 21/12/2026) nem MSD, mas a catanduva era Piptadenia até 2007 e Piptadenia viridiflora (surucucu; Espécies Arbóreas v5 dá Pityrocarpa viridiflora como sinônimo) é planta cianogênica tóxica para bovinos (Tokarnia et al. 1999, PVB 19(2):84-90, fonte tokarnia-1999-cianogenicas-bovinos); pela regra de gênero com planta tóxica conhecida, não se afirma sem_relatos. Nenhuma fonte achada sobre toxicidade da própria P. moniliformis. DIVERGENTE: porte_m — Espécies Arbóreas p. 157 (árvores maiores ~9 m) e PPF NE caps. Madeireiras p. 808 e Melíferas p. 1000 (4-9 m) vs PPF NE cap. Forrageiras p. 585 (4-15 m); nenhum manual de arborização urbana cita a espécie (fora de calcada-especies.csv), então 9 m é altura na natureza, não em cultivo. Floração: Espécies Arbóreas dá meses por estado (PI nov-dez, CE jan-mar, BA mar-jun, MA jul-out); dez-abr é o pico na Caatinga (PPF NE, guia MMA). O cap. Forrageiras do PPF NE cita Maia-Silva et al. 2012 (= guia MMA) para floração e abelhas; a 2ª fonte independente nesses campos é Espécies Arbóreas. Não consta em ameacadas.csv; sem registro como invasora fora da área natural (o caráter invasor citado é em pastagens dentro da área de ocorrência). Calçada e fiação seguem sem_dados (nenhum manual urbano)."
 }

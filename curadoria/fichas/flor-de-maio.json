@@ -3,7 +3,7 @@
   "nome": "Schlumbergera truncata",
   "nome_popular_principal": "flor-de-maio",
   "tipo": "cacto_suculenta",
-  "resumo": "Cacto sem espinhos que, na natureza, vive agarrado a árvores nas matas de serra do Rio de Janeiro e arredores. Tem ramos achatados e pendentes e, no outono, abre flores vistosas cor-de-rosa, vermelhas ou brancas nas pontas. É fácil de cultivar em vaso ou cesto suspenso, em lugar claro mas protegido do sol forte.",
+  "resumo": "Cacto sem espinhos que, na natureza, vive agarrado a árvores nas matas de serra do Rio de Janeiro e arredores. Tem ramos achatados e pendentes e, entre o fim do outono e o começo do inverno, abre flores vistosas cor-de-rosa, vermelhas ou brancas nas pontas. É fácil de cultivar em vaso ou cesto suspenso, em lugar claro mas protegido do sol forte.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287978242/medium.jpg",
@@ -48,10 +48,6 @@
       {
         "fonte_id": "clemson-hgic-thanksgiving-christmas-cacti",
         "local": "seção de cultivo: cactos de fim de ano (S. truncata) crescem melhor com sombra leve; sol forte de verão deixa a planta pálida/amarelada"
-      },
-      {
-        "fonte_id": "uw-extension-holiday-cactus",
-        "local": "seção Light: luz clara indireta ou sombra leve; evitar sol direto forte e prolongado"
       }
     ],
     "confianca": "confirmado"
@@ -61,7 +57,7 @@
     "citacoes": [
       {
         "fonte_id": "ncsu-toolbox-schlumbergera-truncata",
-        "local": "seção Soil: umidade 'Moist' e 'Occasionally Dry'; evitar excesso de rega"
+        "local": "seção Soil: umidade 'Moist' e 'Occasionally Dry'; seção Care: evitar excesso de rega, regar quando o substrato secar"
       },
       {
         "fonte_id": "clemson-hgic-thanksgiving-christmas-cacti",
@@ -126,10 +122,6 @@
       {
         "fonte_id": "clemson-hgic-thanksgiving-christmas-cacti",
         "local": "seção de substrato: deve ser bem drenado e arejado (terra vegetal com perlita)"
-      },
-      {
-        "fonte_id": "uw-extension-holiday-cactus",
-        "local": "seção de substrato: rico em matéria orgânica, levemente ácido e bem drenado"
       }
     ],
     "confianca": "confirmado"
@@ -140,13 +132,9 @@
       {
         "fonte_id": "clemson-hgic-thanksgiving-christmas-cacti",
         "local": "seção de cuidados: desbastar (pinçar) as pontas dos ramos no início do verão para ramificar e dar mais flores"
-      },
-      {
-        "fonte_id": "uw-extension-holiday-cactus",
-        "local": "seção Pruning: pinçar as plantas novas para estimular ramificação"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -183,10 +171,6 @@
       {
         "fonte_id": "salla-figueiredo-2004-schlumbergera",
         "local": "p. 36, Introduction — floração entre maio e julho (outono/inverno no Brasil); plantas cultivadas em Jundiaí-SP"
-      },
-      {
-        "fonte_id": "leal-2007-schlumbergera-sementes",
-        "local": "p. 277, Introdução — flores formadas no outono-inverno (sem meses)"
       }
     ],
     "confianca": "uma_fonte"
@@ -198,7 +182,7 @@
     "citacoes": [
       {
         "fonte_id": "leal-2007-schlumbergera-sementes",
-        "local": "p. 278, Material e métodos — frutos colhidos em abril de 2004 (Curitiba-PR)"
+        "local": "p. 278, Material e métodos — frutos colhidos em abril de 2004 de matrizes em vaso (experimento em Curitiba-PR; local das matrizes não informado)"
       }
     ],
     "confianca": "uma_fonte"
@@ -209,18 +193,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos, consultadas em 21/12/2026: Schlumbergera ausente das listas de tóxicas; o gênero aparece só entre as não tóxicas (Christmas cactus, S. bridgesii; S. russelliana)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Schlumbergera, Zygocactus e Cactaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -238,11 +213,21 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Se cães ou gatos comerem os ramos, pode dar vômito e diarreia; em gatos já houve relato de falta de coordenação."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "aspcapro-holiday-plants",
+        "local": "seção Christmas Cactus (Schlumbergera truncata): em cães, vômito, diarreia (às vezes com sangue), falta de apetite e apatia; em gatos, também ataxia"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Notas: (1) aves sem_dados: Salla & Figueiredo 2004 (p. 35 e 37) dizem que a flor tem síndrome de ornitofilia e é POSSIVELMENTE polinizada por beija-flores, mas nenhum beija-flor foi observado; NC State diz genericamente 'Hummingbirds pollinate the flowers'. Nenhuma fonte nomeia espécie de ave. (2) rega 'media': mapeado de 'regar quando seco ao toque / úmido e às vezes seco' (NC State, Clemson) — não é cacto de rega escassa. (3) propagacao: estaquia tem 4 fontes; semente só Leal et al. 2007. (4) porte_m 0,6 = limite superior da faixa 30–60 cm (Leal); Salla p. 36 diz que alcança 60 cm de comprimento (ramos pendentes). (5) luz/rega/solo/poda vêm de extensões universitárias dos EUA (cultivo em vaso/interior). (6) Não consta em ameacadas.csv (só outras Schlumbergera). (7) floração nos EUA é nov–dez (hemisfério norte) — meses do Brasil só de Salla."
+  "revisao_notas": "Revisão 21/12/2026. Confirmado nas fontes: luz (NC State + Clemson), rega, solo, vaso_ou_chao, propagacao (estaquia em 4 fontes; semente só Leal 2007), floracao mai–jul (Salla & Figueiredo 2004, p. 36), frutificacao abr (Leal 2007, p. 278), porte 30–60 cm (Leal 2007, p. 277), fotos (todas mostram a planta, licenças ok). Mudanças: (1) removidas as citações de uw-extension-holiday-cactus em luz, solo e poda — o texto trata o gênero/cactos de fim de ano em geral, não S. truncata; poda caiu para uma_fonte (só Clemson). (2) floracao_meses: removida a citação de Leal 2007, que só diz 'outono-inverno' sem meses. (3) frutificacao: local corrigido (Leal não diz onde estavam as matrizes; o experimento foi em Curitiba). (4) pets rebaixado de sem_relatos para sem_dados: ASPCA (lista) e MSD de fato não listam Schlumbergera como tóxica (ASPCA lista S. bridgesii e S. russelliana como não tóxicas), mas a própria ASPCA, em aspcapro-holiday-plants, nomeia S. truncata e relata vômito, diarreia (às vezes com sangue), anorexia e apatia em cães e ataxia em gatos; Pet Poison Helpline (petmd-christmas-cactus-cats, sobre S. bridgesii) a chama de 'baixa toxicidade' com sintomas digestivos. Acrescentado alerta 'outro' com esses sinais. (5) resumo: época de flor ajustada para fim do outono/começo do inverno. DIVERGENTE: pets — listas ASPCA/MSD não a dão como tóxica; ASPCApro relata sinais gastrointestinais em cães e ataxia em gatos após ingestão de S. truncata; mantido o valor mais conservador (sem_dados). DIVERGENTE: porte_m — Leal 2007 (citando Lorenzi & Souza) dá 30–60 cm de altura; NC State dá 9–12 pol (23–30 cm) de altura em cultivo; mantido 0,6 (faixa brasileira), uma_fonte. Não é ameaçada (não consta em ameacadas.csv; constam S. kautskyi, S. microsphaerica, S. opuntioides e S. russelliana). Sem registro confiável de invasão fora da área natural (busca rápida: só relato não confirmado de escape em Honolulu). aves segue sem_dados: Salla 2004 e NC State falam em polinização por beija-flores sem nomear espécies."
 }
