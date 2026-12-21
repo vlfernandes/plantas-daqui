@@ -5,82 +5,214 @@
   "tipo": "arbusto",
   "resumo": "Arvoreta espinhenta típica do Pampa gaúcho, onde forma os parques de espinilho da fronteira oeste. Dá bolinhas amarelas e perfumadas no fim do inverno, procuradas pelas abelhas, e serve como planta ornamental e para formar cortinas e barreiras verdes.",
   "fotos": [
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232741837/medium.jpg", "autor": "(c) Tomás Carranza Perales, some rights reserved (CC BY), uploaded by Tomás Carranza Perales", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/232741837"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332608931/medium.jpg", "autor": "(c) Holger Braun, some rights reserved (CC BY), uploaded by Holger Braun", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/332608931"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54285073/medium.jpeg", "autor": "(c) Karim Haddad, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/54285073"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54285121/medium.jpeg", "autor": "(c) Karim Haddad, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/54285121"},
-    {"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54285137/medium.jpeg", "autor": "(c) Karim Haddad, some rights reserved (CC BY)", "licenca": "cc-by", "origem": "https://www.inaturalist.org/photos/54285137"}
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232741837/medium.jpg",
+      "autor": "(c) Tomás Carranza Perales, some rights reserved (CC BY), uploaded by Tomás Carranza Perales",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/232741837"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332608931/medium.jpg",
+      "autor": "(c) Holger Braun, some rights reserved (CC BY), uploaded by Holger Braun",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/332608931"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54285073/medium.jpeg",
+      "autor": "(c) Karim Haddad, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/54285073"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54285121/medium.jpeg",
+      "autor": "(c) Karim Haddad, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/54285121"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54285137/medium.jpeg",
+      "autor": "(c) Karim Haddad, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/54285137"
+    }
   ],
   "luz": {
-    "valor": ["sol_pleno"],
-    "citacoes": [{"fonte_id": "rhs-vachellia-caven", "local": "Position (Full sun)"}],
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rhs-vachellia-caven",
+        "local": "Position (Full sun)"
+      }
+    ],
     "confianca": "uma_fonte"
   },
   "rega": {
     "valor": "pouca",
-    "citacoes": [{"fonte_id": "rhs-vachellia-caven", "local": "How to Grow, Cultivation (tolerante à seca depois de estabelecida; Drought resistance: Yes)"}],
+    "citacoes": [
+      {
+        "fonte_id": "rhs-vachellia-caven",
+        "local": "How to Grow, Cultivation (tolerante à seca depois de estabelecida; Drought resistance: Yes)"
+      }
+    ],
     "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 7.0,
     "citacoes": [
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 85 (PDF p. 86), Hábito e altura da planta adulta (árvore de 4 m a 7 m)"},
-      {"fonte_id": "rhs-vachellia-caven", "local": "Size, Max Height (4–8 m)"}
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 85 (PDF p. 86), Hábito e altura da planta adulta (árvore de 4 m a 7 m)"
+      },
+      {
+        "fonte_id": "rhs-vachellia-caven",
+        "local": "Size, Max Height (4–8 m)"
+      }
     ],
     "confianca": "confirmado"
   },
-  "suporte": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "crescimento": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "calcada": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "sob_fiacao": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "vaso_ou_chao": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "crescimento": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "calcada": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "sob_fiacao": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "vaso_ou_chao": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "solo": {
-    "valor": ["bem drenado", "arenoso"],
-    "citacoes": [{"fonte_id": "rhs-vachellia-caven", "local": "Soil Types (Loam, Sand) e Moisture (Moist but well-drained, Well-drained)"}],
+    "valor": [
+      "bem drenado",
+      "arenoso"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rhs-vachellia-caven",
+        "local": "Soil Types (Loam, Sand) e Moisture (Moist but well-drained, Well-drained)"
+      }
+    ],
     "confianca": "uma_fonte"
   },
-  "poda": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "poda": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "propagacao": {
-    "valor": ["semente", "estaquia"],
+    "valor": [
+      "semente",
+      "estaquia"
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 85 (PDF p. 86), Quebra de dormência (escarificação mecânica com lixa), Semeadura (direto em recipiente individual), germinação 97%"},
-      {"fonte_id": "rhs-vachellia-caven", "local": "How to Grow, Propagation (sementes pré-embebidas; estacas semilenhosas)"}
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 85 (PDF p. 86), Quebra de dormência (escarificação mecânica com lixa), Semeadura (direto em recipiente individual), germinação 97%"
+      },
+      {
+        "fonte_id": "rhs-vachellia-caven",
+        "local": "How to Grow, Propagation (sementes pré-embebidas; estacas semilenhosas)"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": [7, 8, 9, 10],
-    "citacoes": [{"fonte_id": "plantas-futuro-sul", "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul): Vachellia caven, recomendada para RS, floração jul–out"}],
+    "valor": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul): Vachellia caven, recomendada para RS, floração jul–out"
+      }
+    ],
     "confianca": "uma_fonte"
   },
-  "frutificacao_meses": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "frutifera": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
+  "frutificacao_meses": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "frutifera": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
   "pets": {
     "valor": "sem_relatos",
     "citacoes": [
-      {"fonte_id": "aspca-plantas", "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) conferidas em 21/12/2026 — Vachellia/Acacia (espécie e gênero) não consta"},
-      {"fonte_id": "msd-vet-plantas", "local": "tabela 'Plantas domésticas e ornamentais tóxicas' (de Abrus a Zamia) conferida em 21/12/2026 — Vachellia/Acacia não consta"}
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) conferidas em 21/12/2026 — Vachellia/Acacia (espécie e gênero) não consta"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' (de Abrus a Zamia) conferida em 21/12/2026 — Vachellia/Acacia não consta"
+      }
     ],
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": ["Apis mellifera (abelha-europeia/africanizada)"],
-    "citacoes": [{"fonte_id": "plantas-futuro-sul", "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas usadas por Apis mellifera na Região Sul; critérios nas p. 842-844): Vachellia caven listada"}],
-    "confianca": "uma_fonte"
-  },
-  "aves": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "borboletas": {"valor": null, "citacoes": [], "confianca": "sem_dados"},
-  "alertas": {
     "valor": [
-      {"tipo": "espinhos", "texto": "Tem espinhos fortes e pontudos, aos pares, nos ramos e no tronco; plante longe de onde passam crianças e animais."}
+      "Apis mellifera (abelha-europeia/africanizada)"
     ],
     "citacoes": [
-      {"fonte_id": "embrapa-guia-mudas", "local": "p. 85 (PDF p. 86), Dicas para identificação da muda (espinhos em forma de agulha, sempre pareados)"},
-      {"fonte_id": "ufrgs-floracampestre-campos-espinilho", "local": "texto da página (árvore de pequeno porte com tronco espinhoso; produtores se incomodam com os espinhos)"}
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas usadas por Apis mellifera na Região Sul; critérios nas p. 842-844): Vachellia caven listada"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "aves": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "espinhos",
+        "texto": "Tem espinhos fortes e pontudos, aos pares, nos ramos e no tronco; plante longe de onde passam crianças e animais."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 85 (PDF p. 86), Dicas para identificação da muda (espinhos em forma de agulha, sempre pareados)"
+      },
+      {
+        "fonte_id": "ufrgs-floracampestre-campos-espinilho",
+        "local": "texto da página (árvore de pequeno porte com tronco espinhoso; produtores se incomodam com os espinhos)"
+      }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Notas: fotos vieram com o nome do catálogo (Vachellia caven), sem precisar de sinônimo. Não consta em ameacadas.csv nem em calcada-especies.csv. porte_m = 7 m (valor dentro das duas faixas: Guia de mudas RS 4-7 m; RHS 4-8 m). luz, rega e solo só no RHS (cultivo no Reino Unido); não achei fonte brasileira de cultivo para esses campos. crescimento ficou sem_dados: o Guia de mudas diz crescimento rápido só em viveiro (seguindo o precedente da revisão do araçá), e o RHS dá 20-50 anos até a maturidade. propagacao como uma_fonte porque só 'semente' tem duas fontes (estaquia só no RHS). Usos ornamental e cortinamento vegetal: Guia de mudas p. 85. As leguminosas do Pampa (Embrapa Clima Temperado, 2016) só lista a espécie como prioritária para restauração, e é do mesmo grupo do Guia de mudas; não citei. Não achei relato de invasora fora da área natural. O Guia de mudas a chama de 'árvore'; a ficha segue a forma de vida da Flora do Brasil (arbusto)."
+  "revisao_notas": "Revisão 21/12/2026: nenhum valor alterado. Confirmados na fonte: Guia de mudas p. 85 (PDF p. 86: árvore 4-7 m, usos ornamental e cortinamento vegetal, espinhos em agulha pareados, escarificação/semeadura, 97%); Plantas para o Futuro Sul p. 859 (Anexo 1 de melíferas usadas por Apis mellifera, critérios p. 843-844: V. caven, RS, floração jul-out; sinônimo Acacia caven no Anexo 2, p. 860); RHS (sol pleno, 'drought tolerant once established', solo Loam/Sand bem drenado, semente pré-embebida e estacas semilenhosas, max height 4-8 m; flores amarelas em pompom, perfumadas — sustenta o resumo); UFRGS Flora Campestre (árvore de pequeno porte, tronco com espinhos que incomodam criadores). porte_m 7 m mantido (dentro de 4-7 m e 4-8 m; não há manual de arborização urbana para a espécie; a descrição do RHS diz 'até 5 m', mas 7 é o valor mais conservador para calçada/fiação). pets sem_relatos mantido: listas completas da ASPCA (cães e gatos) baixadas e conferidas em 21/12/2026 sem Acacia/Vachellia; tabela MSD (Abrus a Zamia) sem Acacia/Vachellia. Observação: a página de cianeto do MSD (msd-vet-cianeto) lista Acacia greggii (hoje Senegalia, outro gênero) como cianogênica para animais de produção; não é do gênero Vachellia nem relato para cães/gatos, por isso não rebaixei. Fotos: as 5 conferidas visualmente (flores, árvore inteira, vagens, folhas, tronco com espinhos), todas cc-by do iNaturalist com o nome do catálogo. Não consta em ameacadas.csv nem na Portaria MMA 1783/2026 da biblioteca; não achei registro de invasora fora da área natural (outras Vachellia, como V. farnesiana e V. karroo, são invasoras na Austrália; V. caven não). Nome popular: 'espinilho' também designa Gleditsia amorphoides no PR/SC (Espécies Arbóreas v1, p. 845), mas para V. caven é o nome do Guia de mudas e de Plantas para o Futuro; mantido. tipo arbusto segue a Flora do Brasil (o Guia chama de árvore; RHS 'shrub or small tree'). Sem segunda fonte para luz, rega, solo (só RHS); busca por fonte institucional sul-americana sem sucesso (PDF da prefeitura de Ñuñoa não respondeu)."
 }

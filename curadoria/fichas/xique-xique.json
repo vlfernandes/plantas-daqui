@@ -37,7 +37,9 @@
     }
   ],
   "luz": {
-    "valor": ["sol_pleno"],
+    "valor": [
+      "sol_pleno"
+    ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-nordeste",
@@ -54,8 +56,8 @@
         "local": "p. 721–723 do PDF (p. 720–722 impressas): sobrevive a secas extremas, tolera solos secos e degradados; uso eficiente da água pela espécie"
       },
       {
-        "fonte_id": "embrapa-ct40-mudas-xique-xique",
-        "local": "p. 1: cactáceas nativas (entre elas o xique-xique) têm baixa exigência de água"
+        "fonte_id": "embrapa-ornamentais-caatinga",
+        "local": "p. 94 do PDF (p. 93 impressa): sobrevive à aridez do Sertão; indicado para jardins xéricos (jardins secos)"
       }
     ],
     "confianca": "confirmado"
@@ -93,26 +95,27 @@
         "local": "p. 1 do PDF (p. 23 do caderno): xique-xique citado entre cactos com potencial para compor jardins e ser cultivados em vasos"
       },
       {
-        "fonte_id": "embrapa-ct40-mudas-xique-xique",
-        "local": "p. 1 (cactáceas nativas como o xique-xique: paisagismo em praças e jardins e cultivo em vasos) e p. 6, Fig. 5C (muda de xique-xique em uso ornamental)"
-      },
-      {
         "fonte_id": "embrapa-ornamentais-caatinga",
-        "local": "p. 94 do PDF (p. 93 impressa): indicado para jardins xéricos, junto com bromélias"
+        "local": "p. 94 do PDF (p. 93 impressa): indicado para jardins xéricos, junto com bromélias (só plantio no chão)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "solo": {
-    "valor": ["pedregoso", "arenoso", "seco", "pobre"],
+    "valor": [
+      "pedregoso",
+      "arenoso",
+      "seco",
+      "degradado"
+    ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 720–722 do PDF: afloramentos de rocha, solos pouco desenvolvidos, tolera solos pedregosos, secos e degradados"
+        "local": "p. 721–722 do PDF (p. 720–721 impressas): afloramentos de rocha e solos pouco desenvolvidos; tolera solos pedregosos; tolera solos secos e degradados"
       },
       {
         "fonte_id": "embrapa-ct40-mudas-xique-xique",
-        "local": "p. 1: comum em afloramentos rochosos e solos areno-pedregosos"
+        "local": "p. 1: comum em afloramentos rochosos e solos areno-pedregosos (P. gounellei subsp. gounellei)"
       }
     ],
     "confianca": "confirmado"
@@ -123,7 +126,10 @@
     "confianca": "sem_dados"
   },
   "propagacao": {
-    "valor": ["semente", "estaquia"],
+    "valor": [
+      "semente",
+      "estaquia"
+    ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-nordeste",
@@ -196,7 +202,7 @@
     "citacoes": [
       {
         "fonte_id": "santos-2019-frugivoria-cactaceae-caatinga",
-        "local": "Resultados e Tab. I–II (aves comendo frutos de P. gounellei subsp. gounellei, Parque Nacional do Catimbau-PE, fev.–ago./2017)"
+        "local": "Resultados, Tab. I–II e Discussão ('das sete espécies de aves observadas se alimentando dos frutos de P. gounellei subsp. gounellei'; Forpus xanthopterygius nos Resultados), Parque Nacional do Catimbau-PE, fev.–ago./2017"
       }
     ],
     "confianca": "uma_fonte"
@@ -241,5 +247,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Fontes da biblioteca usam o sinônimo Pilosocereus gounellei; fotos do iNaturalist vieram com o nome do catálogo (Xiquexique gounellei). tipo cacto_suculenta (catálogo sem forma de vida; Plantas para o Futuro NE: arbusto, cacto colunar). luz uma_fonte: só Plantas para o Futuro NE (citando Silva et al. 2007/EMPARN) diz que não tolera sombra; o INSA (p. 24) e a Embrapa Ornamentais da Caatinga (p. 89) falam de sol só para cactos em geral, não usados. rega 'confirmado' apoia-se em resistência à seca (PFF) e na frase da CT40 sobre baixa exigência de água das cactáceas nativas em geral (o xique-xique está entre as citadas) — revisor pode rebaixar para uma_fonte. propagacao: semente em duas fontes; estaquia só em PFF (o INSA p. 22 descreve estaquia para cactos em geral). porte_m: 3 m é altura máxima na natureza (PFF p. 719 impressa); nenhuma fonte de cultivo dá altura (INSA p. 10 impressa só diz 'crescimento alto e colunar'; Embrapa Ornamentais p. 93: arbustivo, ramos que se arrastam no chão). aves: Santos et al. 2019 — o texto dos Resultados diz 'seis' espécies em P. gounellei, mas a Tab. II marca sete (inclui Columbina picui, com dado ambíguo na Tab. I); mantidas as sete. A Embrapa Ornamentais da Caatinga (p. 89) diz que frutos de cactos como o xique-xique atraem sofreu, cancã e sabiá (Turdus leucomelas), mas fala de cactos em geral — não incluídos. floracao/frutificacao sem_dados: Gomes et al. 2017 (Plant Ecology 218:1325–1338, doi 10.1007/s11258-017-0771-5) teria picos de frutificação fev.–mai. e 7 aves + 2 lagartos, mas não consegui ler o resumo/texto (paywall), não usado; TCC da UFPB (Barros) relata frutificação contínua, não usado por ser monografia de graduação. abelhas/borboletas sem_dados: polinização relatada por mariposas esfingídeas (busca web, artigo não lido). Não é ameaçada: ausente de ameacadas.csv (Portaria MMA 1.783/2026); PFF p. 722 impressa: não ameaçada pela IUCN 2016. A CT40 (p. 2) cita populações afetadas por extrativismo, sem categoria oficial — sem alerta. calcada sem_dados (cacto, fora de calcada-especies.csv). poda sem_dados."
+  "revisao_notas": "Revisão independente em 21/12/2026. Confirmado nas fontes (sinônimo Pilosocereus gounellei): luz (PFF NE p. 721 impressa, cita Silva et al. 2007), porte 3 m (altura na natureza; nenhuma fonte de cultivo dá altura, sem divergência), crescimento lento, propagação (semente em PFF e CT40; estaquia só PFF), frutífera, espinhos (até 10 cm na Embrapa Ornamentais; centrais 10–150 mm no PFF), aves (Santos et al. 2019: a Discussão fala em sete espécies em P. gounellei, incluindo Columbina picui e Forpus xanthopterygius — a contradição com 'seis' nos Resultados se resolve; mantidas as sete). pets sem_relatos conferido: ASPCA (listas de cães e de gatos, 21/12/2026) só traz Cactaceae na parte não tóxica e o único 'cactus' tóxico é Euphorbia tirucalli; MSD sem nenhuma Cactaceae. Mudanças: (1) rega — retirada a citação da CT40 (a frase sobre baixa exigência de água fala das cactáceas nativas em geral, não desta espécie); entra a Embrapa Ornamentais da Caatinga p. 93 impressa (aridez, jardins xéricos), segue confirmado. (2) vaso_ou_chao — retirada a CT40 (frase sobre vasos é das cactáceas em geral; Fig. 5C só mostra uso ornamental); 'ambos' (vaso + jardim) fica só com Kiill 2016, que cita o xique-xique nominalmente; a Embrapa Ornamentais (mesma autora/grupo) só sustenta o plantio no chão → uma_fonte. (3) solo — 'pobre' trocado por 'degradado', que é o que o PFF diz. Não usados: Embrapa Ornamentais p. 89 (aves de frutos de cactos em geral); CT40 e INSA sobre cactos em geral; Abud et al. 2012 (Braz. J. Bot.) repete o crescimento lento das plântulas do mesmo grupo citado pelo PFF — não conta como 2ª fonte. floracao/frutificacao, abelhas, borboletas, poda seguem sem_dados (ver notas da extração: Gomes et al. 2017 não lido). Não é ameaçada (ausente de ameacadas.csv e da Portaria MMA 1.783/2026; PFF: não ameaçada pela IUCN 2016); a CT40 p. 2 cita populações afetadas por extrativismo, sem categoria oficial. Não achei registro como invasora fora da área natural. Fotos: as cinco mostram o cacto; vieram do iNaturalist com o nome do catálogo (sem uso de sinônimo). Sem fontes novas."
 }

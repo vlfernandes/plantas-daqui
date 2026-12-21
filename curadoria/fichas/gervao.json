@@ -3,7 +3,7 @@
   "nome": "Stachytarpheta cayennensis",
   "nome_popular_principal": "gervão",
   "tipo": "erva",
-  "resumo": "Erva ou pequeno subarbusto nativo de quase todo o Brasil, com espigas finas de florzinhas azul-arroxeadas que aparecem em quase todos os meses. É uma das plantas que mais atraem borboletas, além de abelhas, e cresce fácil ao sol; como se espalha sozinha pelas sementes, convém controlar as espigas secas.",
+  "resumo": "Erva ou pequeno subarbusto nativo de quase todo o Brasil, com espigas finas de florzinhas azul-claras a lilás (às vezes brancas) que aparecem em quase todos os meses. Atrai muitas espécies de borboletas e também abelhas, e cresce fácil ao sol; como se espalha sozinha pelas sementes, convém cortar as espigas secas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269453993/medium.jpeg",
@@ -44,13 +44,9 @@
       {
         "fonte_id": "nparks-stachytarpheta-cayennensis",
         "local": "seção Plant Care and Propagation — Light Preference: Full Sun"
-      },
-      {
-        "fonte_id": "unf-jardim-botanico-stachytarpheta-cayennensis",
-        "local": "ficha da planta — full sun to part shade"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": "media",
@@ -58,21 +54,13 @@
       {
         "fonte_id": "nparks-stachytarpheta-cayennensis",
         "local": "seção Plant Care and Propagation — Water Preference: Moderate Water"
-      },
-      {
-        "fonte_id": "unf-jardim-botanico-stachytarpheta-cayennensis",
-        "local": "ficha da planta — average water requirements, tolera alguma seca"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 1.0,
     "citacoes": [
-      {
-        "fonte_id": "unf-jardim-botanico-stachytarpheta-cayennensis",
-        "local": "ficha da planta — herbácea perene de cerca de 3 a 4 pés (≈0,9–1,2 m)"
-      },
       {
         "fonte_id": "nparks-stachytarpheta-cayennensis",
         "local": "seção Description and Ethnobotany, Growth Form — arbusto perene de cerca de 0,4 a 1,5 m"
@@ -80,6 +68,10 @@
       {
         "fonte_id": "unirio-huni-stachytarpheta-cayennensis",
         "local": "descrição — subarbusto de 1 a 1,5 m de altura"
+      },
+      {
+        "fonte_id": "francisco-2019-unesp-gervao-roxo",
+        "local": "p. 16–18 impressas (PDF p. 20–22), 2.1 e 2.3 — subarbusto de 0,5 a 1,5 m (Santos 2015) e de 70–100 cm (Lorenzi & Matos 2002); p. 29 impressa (PDF p. 33), Tabela 5 — clones cultivados em Botucatu/SP com 34 a 106 cm"
       }
     ],
     "confianca": "confirmado"
@@ -135,10 +127,6 @@
       {
         "fonte_id": "francisco-2019-unesp-gervao-roxo",
         "local": "p. 21 impressa (PDF p. 25), 5.1 Coleta das estacas e preparo das mudas — mudas feitas de estacas de ~20 cm"
-      },
-      {
-        "fonte_id": "unf-jardim-botanico-stachytarpheta-cayennensis",
-        "local": "ficha da planta — mudas espontâneas nascem das sementes na primavera seguinte"
       }
     ],
     "confianca": "confirmado"
@@ -238,7 +226,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "Espalha-se sozinha pelas sementes e é comum como planta daninha em pastos e beiras de estrada. Corte as espigas secas antes de soltarem sementes e evite plantar perto de áreas naturais."
+        "texto": "Espalha-se sozinha pelas sementes e é comum como planta daninha em pastos e beiras de estrada. Corte as espigas secas antes de soltarem sementes."
       }
     ],
     "citacoes": [
@@ -251,8 +239,8 @@
         "local": "p. 19 impressa (PDF p. 23), 2.3 — invasora em ilhas do Pacífico, ameaça na Austrália e em expansão na Flórida, por competir com a flora nativa; planta espontânea indesejada em cultivos"
       },
       {
-        "fonte_id": "unf-jardim-botanico-stachytarpheta-cayennensis",
-        "local": "ficha da planta — naturalizada no sul da Flórida; em clima quente pode se espalhar agressivamente por sementes"
+        "fonte_id": "nsw-weedwise-stachytarpheta-cayennensis",
+        "local": "página da espécie (revisada em 2025) — planta-praga em Nova Gales do Sul, invade pastagens e lavouras e suprime plantas nativas; sementes espalhadas por máquinas, veículos, animais e roupas"
       },
       {
         "fonte_id": "nparks-stachytarpheta-cayennensis",
@@ -267,5 +255,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Tipo: Flora do Brasil dá Erva e Subarbusto; usado erva (pedido do lote). Nome popular 'gervão' em UNIRIO/HUNI, Fonseca et al. 2006, SP Cidade Amiga da Fauna (p. 96) e Plantas do Pantanal (p. 290 impressa, PDF p. 288: 'gervão', 'gerbão'); o catálogo traz 'rincão'; a dissertação Unesp usa 'gervão-roxo'. Não consta em ameacadas.csv. Fotos: iNaturalist retornou fotos com o nome do catálogo (não foi preciso sinônimo); fotos não conferidas visualmente. DIVERGENTE: luz — UNF diz sol pleno a meia-sombra, NParks só sol pleno (mantido sol_pleno). DIVERGENTE: porte_m — Fonseca et al. 2006 dão até 70 cm na natureza (MG); Unesp 2019 cita 60–150 cm e 70–100 cm (Lorenzi & Matos); mantido 1,0 m (cabe nas faixas de NParks, UNF e UNIRIO). Atenção: a NParks descreve flores brancas (às vezes azul-claras) e nomes 'white snakeweed', enquanto as fontes brasileiras descrevem flores azuis/violetas — conferir se a ficha da NParks trata do mesmo táxon. A UNF dá sinonímia com S. urticifolia, que muitos tratam como espécie distinta — conferir. Abelhas: nenhuma fonte nomeia espécies visitantes de S. cayennensis (só de S. maximiliani e S. glabra, não usadas). Borboletas: espécies só de Fonseca et al.; UNIRIO, NParks, UNF e Unesp confirmam atração de borboletas sem nomear espécies. Aves: UNF cita beija-flores (contexto da Flórida), sem espécie — deixado sem_dados. Poda: NParks recomenda tirar flores passadas (não é regra de poda; ficou sem_dados). Frutifera: UNIRIO diz que as flores são comestíveis (PANC) e o fruto é seco e minúsculo, mas nenhuma fonte diz que o fruto é comestível — sem_dados. Seguem sem_dados: calcada, vaso_ou_chao, frutificacao_meses, aves. Pets: a ASPCA lista outras Verbenaceae (Lantana, Aloysia) como tóxicas, não Stachytarpheta."
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO conferindo cada fonte: NParks (luz, rega, crescimento, solo, propagação, abelhas; sinônimo S. australis e flores brancas a azul-claras batem com S. cayennensis), UNIRIO/HUNI (subarbusto 1–1,5 m, flores violeta/azul/lilás, abelhas e borboletas, potencialmente invasora/ruderal), Fonseca et al. 2006 (sem flores só em maio/2003 em Peti-MG; 445 lepidópteros de 98 espécies, 4 espécies dominantes de Hesperiidae; não fala de abelhas), SP Cidade Amiga da Fauna p. 96 (gervão: abelhas), dissertação Unesp 2019 (estacas de ~20 cm; invasora no Pacífico/Austrália/Flórida citando PIER). MUDOU: removida a ficha do UNF Botanical Garden de todos os campos — ela trata S. urticifolia como sinônimo (o GBIF/backbone aceita S. urticifolia como espécie distinta) e descreve flores azul-escuras e 0,9–1,2 m, o que corresponde a S. urticifolia, não às flores azul-pálidas de S. cayennensis (Fonseca et al.; NParks); com isso luz e rega caíram para uma_fonte (só NParks) — não achei outra fonte confiável de luz/rega para a espécie (UF/IFAS Florida Bee Gardens trata só 'Stachytarpheta spp.'; página do CEPLAMT/UFMG fora do ar). porte_m: trocada a citação UNF pela Unesp 2019 (0,5–1,5 m; 70–100 cm; clones cultivados 34–106 cm); valor 1,0 m mantido. alertas: incluída fonte nova NSW WeedWise (fontes.d/gervao-revisao.yaml) para a invasão na Austrália; retirada do texto a recomendação 'evite plantar perto de áreas naturais' (nenhuma fonte diz isso); resumo ajustado para a cor real das flores (azul-claras a lilás, às vezes brancas) e sem o superlativo sobre borboletas. Pets: conferidas as listas ASPCA (cães e gatos) e MSD Vet (pt) em 21/12/2026 — Stachytarpheta ausente; da família só Lantana camara e Aloysia triphylla (outros gêneros) constam na ASPCA; busca rápida não achou relato de toxicidade da espécie; sem_relatos mantido. Não consta em ameacadas.csv (vários outros Stachytarpheta constam, não este). Invasora fora da área natural: Austrália (NSW WeedWise; UNIRIO), ilhas do Pacífico e Flórida (Unesp citando PIER). Fotos: 5 fotos conferidas visualmente (flores azul-claras e brancas, folha, planta inteira), todas cc-by do iNaturalist com o nome do catálogo (sem sinônimo). Nome popular 'gervão' (UNIRIO, Fonseca, SP Cidade Amiga, Plantas do Pantanal p. 290) mantido; tipo erva coerente com Flora do Brasil (Erva, Subarbusto). DIVERGENTE: porte_m — Fonseca et al. 2006: até 70 cm (MG); NSW WeedWise: em geral 1,5 m, até 2,5 m (Austrália); NParks 0,4–1,5 m; UNIRIO 1–1,5 m; mantido 1,0 m. DIVERGENTE: luz — UNF (táxon duvidoso, removido) dizia sol pleno a meia-sombra; NParks só sol pleno; mantido sol_pleno. Seguem sem_dados: calcada, vaso_ou_chao, poda, frutificacao_meses, frutifera, aves."
 }

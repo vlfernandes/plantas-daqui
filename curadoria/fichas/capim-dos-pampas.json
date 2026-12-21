@@ -139,10 +139,6 @@
       {
         "fonte_id": "embrapa-pampa-gramineas",
         "local": "p. 52 do PDF (p. 51 impressa): o capim-dos-pampas se ajusta ao cultivo em vasos e floreiras; p. 44 do PDF (p. 43 impressa) e p. 97 (p. 96 impressa): planta de destaque no gramado e maciços"
-      },
-      {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "p. 749 (projetos paisagísticos, parques e jardins, isolada ou em maciços — só chão)"
       }
     ],
     "confianca": "uma_fonte"
@@ -204,10 +200,6 @@
       {
         "fonte_id": "ttu-cortaderia-selloana",
         "local": "propagação: divisão das touceiras"
-      },
-      {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "p. 750, Propagação (reprodução por sementes limitada em indivíduos isolados, por ser funcionalmente dioica)"
       }
     ],
     "confianca": "confirmado"
@@ -282,7 +274,7 @@
       },
       {
         "tipo": "invasora_fora_da_area",
-        "texto": "Fora da sua região natural (como Austrália, Nova Zelândia, EUA e África do Sul) virou planta invasora, espalhando sementes pelo vento. Evite plantar perto de áreas naturais fora do Sul e Sudeste."
+        "texto": "Fora da América do Sul (como Austrália, Nova Zelândia, EUA e África do Sul) virou planta invasora: as sementes voam com o vento e a touceira forma moitas densas que abafam outras plantas."
       },
       {
         "tipo": "outro",
@@ -309,11 +301,15 @@
       {
         "fonte_id": "plantas-futuro-sul",
         "local": "p. 748 (introduzida na Austrália, Nova Zelândia, América do Norte e África do Sul, GISD 2009; raiz até 4 m de diâmetro e 3,5 m de profundidade); p. 750 (touceiras abrigam animais peçonhentos, principalmente cobras); p. 751 (fora do ambiente natural torna-se invasora agressiva; dispersão pelo vento)"
+      },
+      {
+        "fonte_id": "iucn-gisd-cortaderia-selloana",
+        "local": "perfil da espécie: nativa de Argentina, Brasil, Chile, Paraguai e Uruguai; exótica em Austrália, Nova Zelândia, EUA, França, Itália etc.; sementes dispersas pelo vento; forma touceiras densas que excluem outras plantas; folhas afiadas cortam a pele"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. (1) Nome popular: capim-dos-pampas é o primeiro em Plantas para o Futuro Sul (p. 748), Embrapa Gramíneas (p. 96 impressa) e Flora Campestre UFRGS; outros: macega, penacho, pluma, paina, cana-tinga, palha-de-penacho. (2) Não consta de ameacadas.csv (a linha 'selloana' é Eduandrea selloana); Flora Campestre dá grau de ameaça NE. (3) DIVERGENTE: rega — NC State diz que precisa de água e adubo abundantes na estação de crescimento, embora a classifique como tolerante à seca; PPF, Texas Tech e RHS apontam tolerância à seca → 'pouca'. (4) Luz: NC State marca também meia-sombra; mantido só sol_pleno. (5) porte_m 3 m = altura máxima incluindo a pluma (Embrapa/UFRGS/PPF); fontes de cultivo estrangeiras dão faixas maiores (RHS 2,5–4 m; NC State 6–12 pés; Texas Tech 5–12 pés). Não há manual de arborização urbana (erva). (6) vaso_ou_chao 'ambos' só com Embrapa para vaso (p. 51 impressa); dada a touceira de até 3 m, revisor pode preferir 'chao'. (7) Poda 'drastica' vem só do Texas Tech (cortar rente ao chão no fim do inverno); RHS fala em cortar e pentear hastes florais e folhas secas do ano anterior (menos claro se é drástica). (8) PPF (p. 852, Anexo 1) lista a espécie como melífera (dez–mar), sem citar espécies de abelhas → abelhas sem_dados. (9) Alertas: NC State cita também alta inflamabilidade (não incluído). Na seleção a pista 'folhas com bordas cortantes' foi usada como tipo 'outro' (não são espinhos). (10) Frutificação, aves e borboletas: nada encontrado. (11) Fotos: iNaturalist com o nome do catálogo funcionou (não foi preciso sinônimo); as fotos incluem plantas cultivadas fora do Brasil. (12) UGA Extension (C 983) e o fact sheet da UF/IFAS foram encontrados mas não abriram (403/redirect) — não citados."
+  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO na fonte: luz (UFRGS, PPF p. 748–749, RHS, Texas Tech, NC State), rega (PPF p. 748–750, Texas Tech 'low water requirement', RHS drought resistance), porte_m 3 m (Embrapa Gramíneas p. 96 impressa, UFRGS, PPF p. 748; RHS 2,5–4 m), crescimento (Texas Tech, NC State), solo, floração dez–mar (Embrapa, UFRGS, PPF), pets sem_relatos (ASPCA: página Pampas Grass, Cortaderia selloana, não tóxica para cães, gatos e cavalos; MSD: Cortaderia/Poaceae ausentes da tabela Abrus–Zamia; NC State também marca não tóxica), alertas, fotos (5, todas mostram a planta; licenças ok). MUDANÇAS: (1) vaso_ou_chao — removida a citação de PPF p. 749, que só fala de uso em jardins/parques e não sustenta 'ambos'; fica 'ambos' com uma_fonte (Embrapa p. 51 impressa diz que o capim-dos-pampas se ajusta a vasos e floreiras); dado o porte de 3 m, pense em vaso grande. (2) propagacao — removida a citação de PPF p. 750 (fala de reprodução natural por sementes limitada e cultura in vitro, não de método de cultivo); semente (RHS) e divisão (RHS, Texas Tech) seguem confirmados. (3) alertas — texto da invasora reescrito sem a recomendação deduzida 'evite plantar perto de áreas naturais fora do Sul e Sudeste' (nenhuma fonte diz isso); acrescentada fonte nova iucn-gisd-cortaderia-selloana (fontes.d/capim-dos-pampas-revisao.yaml). INVASORA fora da área natural: sim — PPF p. 748 e 751 (GISD 2009; Austrália, Nova Zelândia, América do Norte, África do Sul; invasora agressiva fora do ambiente natural) e GISD (perfil da espécie). Não é ameaçada: não consta de ameacadas.csv nem da Portaria MMA 1783/2026 (a linha 'selloana' é Eduandrea selloana); UFRGS dá grau NE. DIVERGENTE: rega — NC State diz que precisa de água e adubo abundantes na estação de crescimento (mas também a chama de tolerante à seca); PPF, Texas Tech e RHS apontam tolerância à seca → mantido 'pouca' (depois de estabelecida). DIVERGENTE: poda — Texas Tech manda cortar rente ao chão no fim do inverno ('drastica'); RHS só manda cortar e pentear hastes florais e folhas secas do ano anterior (mais perto de 'leve'); mantido 'drastica' com uma_fonte. Outras observações: NC State marca também meia-sombra e alta inflamabilidade (fonte única, não virou alerta); nome popular capim-dos-pampas é o primeiro em PPF, Embrapa e UFRGS (outros: macega, penacho, pluma, paina, cana-tinga). Abelhas: PPF Anexo 1 (p. 852) a lista como melífera, sem espécies de abelha → mantido sem_dados. Frutificação, aves, borboletas, calçada e fiação: sem fonte (erva; não se aplica manual de arborização). Fotos: nome do catálogo funcionou no iNaturalist, não foi usado sinônimo."
 }

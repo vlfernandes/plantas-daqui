@@ -62,11 +62,15 @@
     "citacoes": [
       {
         "fonte_id": "nparks-canna-indica-musafolia",
-        "local": "campo Water Preference: Lots of Water, Moderate Water; sensível à seca, tolera umidade excessiva mas não encharcamento"
+        "local": "campo Water Preference: Lots of Water, Moderate Water; Drought Tolerance: sensível à seca"
       },
       {
         "fonte_id": "ncsu-toolbox-canna-indica",
-        "local": "Describe Your Garden > Soil Drainage: moist, good drainage; Description: solo úmido e bem drenado"
+        "local": "Description: prefere locais úmidos (wet sites); Soil Drainage: moist, good drainage"
+      },
+      {
+        "fonte_id": "rhs-canna-indica",
+        "local": "Cultivation: regar com fartura (water freely) na estação de crescimento"
       }
     ],
     "confianca": "confirmado"
@@ -204,7 +208,7 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Canna (Canna indica) ausente da seção de tóxicas; aparece só na seção 'Non-Toxic' para cães e para gatos"
+        "local": "listas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), conferidas em 21/12/2026: gênero Canna ausente da seção de tóxicas; 'Canna (Achira, Indian shot, ...)' consta só na seção Non-Toxic, para cães e para gatos"
       },
       {
         "fonte_id": "msd-vet-plantas",
@@ -275,5 +279,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Notas: (1) biblioteca local sem nenhum registro de Canna indica (nem sinônimos C. edulis/C. coccinea, nem 'biri'/'cana-da-índia'); quase tudo vem de fontes de horticultura estrangeiras (NCSU, RHS, NParks). (2) Nome 'biri' usado pela EPAMIG (folder Hortaliças PANC 2025, como Canna indica) e por Silva & Mongelo 2008 (UFGD, como Canna edulis, sinônimo heterotípico segundo a Flora do Brasil); a Flora do Brasil só lista parirí, caeté e caité-de-thallo-roxo. Fotos do iNaturalist vieram com o nome do catálogo. (3) rega 'muita' é leitura de NParks ('Lots of Water, Moderate Water', sensível à seca) + NCSU (solo sempre úmido, mas drenado); RHS diz 'moist but well-drained' — conferir se 'media' é mais adequado. (4) poda: em clima com geada as fontes (NCSU, UF/IFAS) mandam cortar rente ao chão no inverno; no Brasil vale só a retirada de flores murchas. (5) floração/frutificação: NCSU dá ago–out e RHS meio do verão ao outono, ambas no Hemisfério Norte; sem fonte brasileira, ficou sem_dados. (6) porte 2 m: sem manual de arborização (é erva); NParks é o cultivar 'Musafolia' (até 3,6 m). (7) aves: H. furcifer é registro da Argentina (via Maruyama et al. 2015, que estudou C. paniculata e cita Glinos & Cocucci 2011); a ave também ocorre no Brasil, mas não achei registro brasileiro de beija-flor em C. indica. (8) Weeds of Australia (Lucid) também a trata como invasora e diz que as sementes talvez sejam dispersas por aves (não confirmado) — não usado. (9) frutifera sem_dados: o que se come é o rizoma (fécula), não o fruto."
+  "revisao_notas": "Revisão 21/12/2026. Conferidas na web todas as fontes citadas (NCSU, RHS, NParks, folder EPAMIG p. 2, ASPCA cães e gatos, MSD Vet, Brisbane, NSW WeedWise, Maruyama et al. 2015); biblioteca local sem registro de Canna indica/sinônimos. Confirmado: luz, porte_m (RHS 1,5–2,5 m, ~2 m; NParks até 2 m), crescimento (só NParks), vaso_ou_chao, solo, poda, propagacao, pets (ASPCA lista Canna só como não tóxica; MSD sem Canna/Cannaceae, só Cannabis), abelhas/borboletas (só NCSU), aves, alerta de invasora (Austrália: NSW e SE de Queensland, touceiras densas em margens de rios). Mudou: rega — valor 'muita' mantido, mas citações ajustadas (NParks dá 'Lots of Water, Moderate Water' e sensível à seca; NCSU diz que prefere locais úmidos; acrescentado RHS 'water freely'); local da citação ASPCA reescrito. Nenhum campo rebaixado. Observações: aves — H. furcifer é registro da Argentina (Glinos & Cocucci 2011, via Maruyama 2015); não achei registro brasileiro de visitantes florais. Floração/frutificação seguem sem_dados (só datas do Hemisfério Norte). Nome 'biri': EPAMIG usa para C. indica; C. edulis (sinônimo na Flora do Brasil) também é chamada de biri (UFGD); Flora do Brasil lista parirí, caeté, caité-de-thallo-roxo. 'cana-da-índia' no resumo é nome popular corrente, sem fonte institucional conferida. Não consta em ameacadas.csv (Portaria MMA). Fotos: as 5 do iNaturalist mostram a planta (flores, frutos, touceira), licenças CC BY/CC BY-SA; nenhuma removida. Sem fontes novas (biri-revisao.yaml não foi necessário). Sem DIVERGENTE."
 }
