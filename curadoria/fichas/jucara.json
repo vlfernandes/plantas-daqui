@@ -44,9 +44,17 @@
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "p. 706 (PDF p. 708), Características silviculturais: espécie esciófila, não tolera sol direto quando jovem, precisa de sombreamento temporário de intensidade média; plantio a pleno sol não é viável; mudas de até 3 anos não suportam sombra excessiva nem sol direto"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 480, ficha Euterpe edulis — Plantio: tolerância à sombra: sim"
+      },
+      {
+        "fonte_id": "dorneles-2013-euterpe-abelhas",
+        "local": "p. 48 (PDF p. 2), Introdução: ocupa o estrato médio da floresta e é tolerante à sombra"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "rega": {
     "valor": null,
@@ -54,23 +62,36 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 10.0,
+    "valor": 15.0,
     "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 178, Características botânicas: tronco atinge em média 15 m de altura"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 480, ficha Euterpe edulis: altura quando adulta 5 m a 15 m"
+      },
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "p. 701 (PDF p. 703), Descrição — forma biológica: palmeira com 5 a 10 m de altura, até 20 m na idade adulta"
       },
       {
         "fonte_id": "embrapa-guia-mudas",
-        "local": "p. 35 (PDF p. 36), hábito e altura: palmeira de 5 m a 10 m, podendo chegar a 20 m"
+        "local": "p. 35 (PDF p. 36), hábito e altura da planta adulta: palmeira de 5 m a 10 m, podendo chegar a 20 m"
       }
     ],
     "confianca": "confirmado"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "lento",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 480, ficha Euterpe edulis — Plantio: velocidade relativa de crescimento: lento (também na tabela de palmeiras, p. 481)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -209,7 +230,7 @@
     "citacoes": [
       {
         "fonte_id": "dorneles-2013-euterpe-abelhas",
-        "local": "p. 47 (Resumo) e p. 51 (PDF p. 5), Tabela 2: abelhas sociais visitantes das flores em sistema agroflorestal, Ilha de Santa Catarina; Plebeia as mais frequentes"
+        "local": "p. 47 (Resumo) e p. 52 (PDF p. 6), Tabela 2: abelhas sociais visitantes das flores em sistema agroflorestal, Ilha de Santa Catarina; Plebeia as mais frequentes (havia meliponário no local com colônias dessas espécies, p. 48–49)"
       }
     ],
     "confianca": "uma_fonte"
@@ -287,5 +308,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidas nas fontes, para E. edulis: luz, solo, propagação, floração, frutificação, frutífera, aves (ATLANTIC-FRUGIVORY reconsultado: 350 registros de aves, 43 espécies — bate), abelhas, alertas (Portaria MMA 1.783/2026 nº 321 VU; Embrapa; Doc. 372) e pets (ASPCA cães e gatos e MSD conferidas: nenhuma Arecaceae/Euterpe como tóxica; as 'palms' tóxicas são cicadáceas, Cordyline e Schefflera). Fotos conferidas: todas mostram a juçara. Mudanças: porte_m 10 → 15 m (valor mais conservador; ver DIVERGENTE); luz ganhou 2 fontes (tolerância à sombra) → confirmado; crescimento sem_dados → lento (guia Embrapa Cerrado); corrigida a página da Tabela 2 de Dorneles (p. 52, não 51). calcada segue sem_dados: Curitiba (Anexo R, produção de mudas) e EDP (palmeiras para áreas verdes) citam a espécie, mas não para calçada. Não é invasora fora da área natural (busca rápida: a literatura trata dela como ameaçada por palmeiras exóticas e pelo açaí amazônico/híbridos). DIVERGENTE: porte_m — Embrapa Arbóreas e Guia de mudas: 5–10 m, até 20 m adulta; Doc. 372: 5–12 m; Plantas para o Futuro Sul: média 15 m; guia Cerrado: 5–15 m; mantido 15. DIVERGENTE: luz — Embrapa Arbóreas: esciófila, plantio a pleno sol inviável e muda até 3 anos não aguenta sol direto; Plantas para o Futuro Sul: adultas a céu aberto em quintais recebem muito sol e produzem mais cachos; mantido só meia_sombra. DIVERGENTE: solo — Embrapa Arbóreas: drenagem boa a regular, não vai bem em argiloso encharcado (embora mais densa onde há água superficial); guia Cerrado: 'maldrenado fértil'; mantido o texto da Embrapa Arbóreas. Obs.: vaso_ou_chao 'chao' sustentado só indiretamente (cultivo em quintais, jardins e bordas de mata)."
 }

@@ -3,7 +3,7 @@
   "nome": "Anacardium occidentale",
   "nome_popular_principal": "cajueiro",
   "tipo": "arvore",
-  "resumo": "Árvore brasileira de copa larga e baixa que dá o caju, cujo 'fruto' carnoso vira suco e doce, e a castanha. Gosta de sol forte, aguenta seca e solo pobre, e suas flores perfumadas atraem muitas abelhas nativas.",
+  "resumo": "Árvore brasileira de copa larga e baixa que dá o caju: a parte carnosa vira suco e doce, e a castanha é o fruto de verdade. Gosta de sol forte, aguenta seca e solo pobre, e suas flores perfumadas atraem muitas abelhas nativas. O cajueiro comum fica grande; o cajueiro-anão é bem menor.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250741175/medium.jpeg",
@@ -75,19 +75,15 @@
     "confianca": "confirmado"
   },
   "porte_m": {
-    "valor": 10,
+    "valor": 15,
     "citacoes": [
       {
-        "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 60, ficha (altura quando adulta: 5 m a 10 m)"
+        "fonte_id": "embrapa-sistema-producao-caju-2016",
+        "local": "PDF p. 12, Parte aérea (cajueiro-comum: mais comum entre 8 m e 15 m, podendo chegar a 20 m; cajueiro-anão raramente passa de 5 m)"
       },
       {
-        "fonte_id": "camargo-2008-flora-apicola-nordeste",
-        "local": "p. 5 do folder, Cajueiro (altura de 5 m a 10 m)"
-      },
-      {
-        "fonte_id": "uf-ifas-hs1127-cashew",
-        "local": "p. 2, Description/Tree (6–10,7 m em condições ideais; 4,5–7,6 m em condições piores)"
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "p. 5, tabela 'O que devemos plantar?' (Caju, Anacardium occidentale: porte grande, acima de 10 m de altura)"
       }
     ],
     "confianca": "confirmado"
@@ -103,20 +99,25 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "p. 5, tabela de porte × calçada (porte grande, acima de 10 m: apenas em parques, praças, grandes jardins, quintais e canteiros centrais) e lista de espécies (Caju: porte grande)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
     "citacoes": [
       {
         "fonte_id": "uf-ifas-hs1127-cashew",
-        "local": "p. 4, Spacing (plantar a 4,6–6,1 m ou mais de construções, fios e outras árvores)"
+        "local": "p. 4, Spacing e Site Selection (no jardim, plantar a 4,6–6,1 m ou mais de construções, fios e outras árvores; a árvore fica moderadamente grande se não for podada)"
       },
       {
-        "fonte_id": "embrapa-ct1-cajueiro-anao-precoce",
-        "local": "PDF p. 30–31, espaçamento de 8 m x 6 m (mínimo 6 m x 4 m) para o cajueiro-anão"
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "p. 5 (porte grande: plantar em parques, praças, grandes jardins e quintais)"
       }
     ],
     "confianca": "confirmado"
@@ -139,7 +140,7 @@
       },
       {
         "fonte_id": "embrapa-ct1-cajueiro-anao-precoce",
-        "local": "PDF p. 12–13, Solos (profundo, bem drenado, textura franco-arenosa)"
+        "local": "PDF p. 12–13, Solos (bom solo é profundo, sem impedimento até 200 cm, e bem drenado; textura areia-franca/franco-arenosa considerada regular)"
       },
       {
         "fonte_id": "plantas-futuro-centro-oeste",
@@ -183,7 +184,7 @@
       },
       {
         "fonte_id": "uern-caatinga-mudas",
-        "local": "p. 43, Modos de propagação (sementes; estaquia e mergulhia entre os métodos assexuados)"
+        "local": "p. 43, Modos de propagação (sementes; estaquia, mergulhia, cultura in vitro e enxertia entre os métodos assexuados)"
       },
       {
         "fonte_id": "uf-ifas-hs1127-cashew",
@@ -333,12 +334,16 @@
       {
         "tipo": "outro",
         "texto": "Não aguenta geada; em lugares frios as mudas sofrem e a produção cai."
+      },
+      {
+        "tipo": "frutos_sujam",
+        "texto": "Os cajus maduros caem da árvore e estragam em um ou dois dias no chão; evite plantar sobre calçada, garagem ou onde estaciona carro."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "uf-ifas-hs1127-cashew",
-        "local": "p. 2, Caution e Fruit (óleo da casca é venenoso e vesicante; usar luvas; não descascar castanha em casa; seiva de tronco, folhas e flores pode causar dermatite; fumaça tóxica) e p. 1 e 3 (não tolera geada)"
+        "local": "p. 2, Caution e Fruit (óleo da casca é venenoso e vesicante; usar luvas; não descascar castanha em casa; seiva de tronco, folhas e flores pode causar dermatite; fumaça tóxica), p. 1 e 3 (não tolera geada) e p. 3, Production (fruto maduro cai e estraga no chão em um ou dois dias)"
       },
       {
         "fonte_id": "embrapa-processamento-castanha-caju-2006",
@@ -353,5 +358,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente 20/12/2026. Conferidos na fonte e mantidos: luz, rega, crescimento, solo, poda, propagação, floração, frutificação, frutífera, pets, abelhas, aves, fotos (5, todas mostram o cajueiro; licenças cc-by/cc-by-sa do iNaturalist). pets sem_relatos confirmado nas duas listas (ASPCA cães 985 e gatos 983 itens; MSD): Anacardium ausente; da família só Toxicodendron. Alterados: porte_m 10→15 (Embrapa Sistema de Produção do Caju: cajueiro-comum mais comum entre 8 e 15 m, até 20 m; cartilha de João Pessoa: porte grande, >10 m) — valor mais conservador; calcada sem_dados→nao_recomendada (cartilha de arborização de João Pessoa: porte grande só em parques, praças, quintais e canteiros centrais); vaso_ou_chao: retirada a citação do CT1 (espaçamento de pomar comercial não fala de jardim), acrescentada a cartilha de João Pessoa; alertas: acrescentado frutos_sujam (UF/IFAS p. 3); resumo ajustado (cajueiro-comum grande × anão pequeno); locais de citação corrigidos em solo (CT1) e propagação (UERN cita mergulhia, não alporquia; alporquia fica só pela UF/IFAS). DIVERGENTE: porte_m — Embrapa Recomposição do Cerrado p. 60 e Camargo 2008 dizem 5–10 m; UF/IFAS 6–10,7 m; UERN p. 41 diz 3–6 m; Embrapa SP Caju 8–15 m (até 20 m) e João Pessoa >10 m; ficou 15 (conservador para calçada/fiação). Invasora: não consta como invasora; naturalizada em ilhas do Índico e na Jamaica, avaliada como baixo risco no Havaí (plantpono-hpwra-anacardium-occidentale). Ameaçada: não consta em ameacadas.csv (Portaria MMA). Observação: a infoteca da Embrapa estava fora do ar (503) na revisão; os PDFs da Embrapa foram conferidos em cópias baixadas das mesmas URLs no mesmo dia."
 }

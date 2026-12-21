@@ -21,7 +21,7 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 `slug` = nome popular principal em kebab-case sem acento (ex.: `pitangueira.json`). Formato = modelo `Ficha` em `nativas/ficha.py` (leia o arquivo). Regras:
 
 - Cada campo é `{"valor": ..., "citacoes": [{"fonte_id": "...", "local": "p. 123" | "seção X"}], "confianca": ...}`.
-  - `confirmado` = ≥2 fontes **distintas** concordam. `uma_fonte` = 1 fonte. `sem_dados` = nenhuma fonte → `valor: null`, `citacoes: []`.
+  - `confirmado` = ≥2 fontes **distintas** concordam. Capítulos do mesmo livro, ou trabalhos do mesmo grupo de pesquisa repetindo o mesmo dado, contam como **uma** fonte. `uma_fonte` = 1 fonte. `sem_dados` = nenhuma fonte → `valor: null`, `citacoes: []`.
   - **Nunca invente nem "deduza" um valor.** Na dúvida, `sem_dados`.
 - Valores permitidos (exatos): `luz` ⊂ {sol_pleno, meia_sombra, sombra}; `rega` ∈ {pouca, media, muita} (depois de estabelecida); `porte_m` = altura máxima típica em cultivo/adulta, em metros (número); `crescimento` ∈ {lento, medio, rapido}; `calcada` ∈ {apta, nao_recomendada} — "apta" só se uma fonte de arborização urbana/paisagismo indicar para calçada ou passeio; `vaso_ou_chao` ∈ {vaso, chao, ambos}; `solo` = lista curta em português simples (ex.: "bem drenado", "úmido", "arenoso"); `poda` ∈ {drastica, leve, evitar}; `propagacao` ⊂ {semente, estaquia, alporquia, divisao, rebrota}; `floracao_meses`/`frutificacao_meses` = números 1–12 (se a fonte indicar região, cite-a no `local`); `frutifera` = fruto comestível por pessoas; `pets` ∈ {toxica, sem_relatos}:
   - `toxica` só com fonte que afirme toxicidade para cães/gatos (ou animais domésticos em geral).

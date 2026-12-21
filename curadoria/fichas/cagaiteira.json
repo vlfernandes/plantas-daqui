@@ -3,7 +3,7 @@
   "nome": "Eugenia dysenterica",
   "nome_popular_principal": "cagaiteira",
   "tipo": "arvore",
-  "resumo": "Árvore do Cerrado de tronco torto e casca grossa de cortiça, que perde as folhas e se cobre de flores brancas no fim da seca. Dá a cagaita, fruta amarela, suculenta e levemente ácida, boa para suco, sorvete e geleia, e suas flores atraem abelhas nativas. É de crescimento lento, mas pede pouco cuidado e é indicada em São Paulo como árvore pequena para calçada.",
+  "resumo": "Árvore do Cerrado de tronco torto e casca grossa de cortiça, que perde as folhas e se cobre de flores brancas no fim da seca. Dá a cagaita, fruta amarela, suculenta e levemente ácida, boa para suco, sorvete e geleia, e suas flores recebem visitas de abelhas nativas. Cresce devagar, aguenta seca e solo pobre, e consta na lista de árvores de pequeno porte para calçadas do manual de São Paulo.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93848641/medium.jpg",
@@ -58,11 +58,11 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 9,
+    "valor": 11,
     "citacoes": [
       {
-        "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 300, Plantio (altura quando adulta: 4 m a 9 m)"
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 216 (pdf p. 217), Características botânicas (altura de 4 a 11 m)"
       }
     ],
     "confianca": "uma_fonte"
@@ -91,7 +91,7 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "p. 31 (pdf p. 29), Tabela 04, espécies de pequeno porte — Potenciais; Anexo I p. 70 (pdf p. 68), 4–8 m"
+        "local": "p. 31 (pdf p. 29), Tabela 04, espécies de pequeno porte para calçada — grupo 'Potenciais' (não 'Consagradas'); Anexo I p. 84 (pdf p. 82), altura 4–8 m"
       }
     ],
     "confianca": "uma_fonte"
@@ -187,7 +187,7 @@
       },
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 300, Coleta de sementes (set, out, nov), Cerrado"
+        "local": "p. 300, calendário de coleta de sementes (set, out, nov; frutos colhidos ao iniciarem a queda) e p. 826, tabela (Set.–Nov.), Cerrado"
       },
       {
         "fonte_id": "plantas-futuro-centro-oeste",
@@ -247,10 +247,6 @@
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "p. 218 (pdf p. 219), polinização por abelhas, incluindo Bombus spp."
-      },
-      {
-        "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 300, Polinização (abelhas)"
       }
     ],
     "confianca": "confirmado"
@@ -269,7 +265,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Comer muitas frutas de uma vez pode soltar o intestino."
+        "texto": "Os frutos têm efeito laxante."
       }
     ],
     "citacoes": [
@@ -282,5 +278,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão de 20/12/2026. Conferidos na fonte e mantidos: luz, crescimento, calcada, vaso_ou_chao, solo, propagacao, floracao_meses (tabela da p. 1120 conferida pela imagem da página), frutificacao_meses, frutifera, pets (listas ASPCA cães/gatos e MSD conferidas em 20/12/2026: nenhuma Eugenia; da família só Eucalyptus consta como tóxico na ASPCA), abelhas, alertas, fotos (as 5 mostram a planta) e tipo (Flora: árvore/arbusto; Embrapa: árvore). Mudanças: porte_m de 9 para 11 m (valor mais conservador, ver DIVERGENTE), com 1 fonte; removida de abelhas a citação embrapa-recomposicao-cerrado-2023, que só diz 'abelhas' sem nomear espécies; alerta reescrito para 'Os frutos têm efeito laxante' (a fonte não fala em quantidade); resumo ajustado ('pede pouco cuidado' não tinha fonte; SP lista a espécie como 'potencial', não consagrada); locais de citação precisados. DIVERGENTE: porte_m — plantas-futuro-centro-oeste p. 216 diz 4–11 m; embrapa-recomposicao-cerrado-2023 p. 300 diz 4–9 m; sp-arborizacao Anexo I diz 4–8 m. Mantido 11 m; com isso o filtro de calçada só a aceita sem fiação e em calçada ≥ 5 m, apesar de SP indicá-la como pequeno porte. Conservação: não consta em ameacadas.csv (Portaria MMA); icmbio-germinacao-100 p. 73 a classifica como 'Quase ameaçada' (não é categoria de ameaça, sem alerta). Sem registro de invasora encontrado."
 }

@@ -3,7 +3,7 @@
   "nome": "Psidium cattleyanum",
   "nome_popular_principal": "araçá",
   "tipo": "arvore",
-  "resumo": "O araçá é uma árvore pequena da Mata Atlântica, parente da goiabeira, que dá frutinhas amarelas ou vermelhas, doces e um pouco azedas, ótimas para comer no pé, em sucos e geleias. Cabe em calçadas e quintais, suas flores brancas recebem abelhas nativas e os frutos atraem muitos pássaros.",
+  "resumo": "O araçá é uma árvore pequena da Mata Atlântica, parente da goiabeira, que dá frutinhas amarelas ou vermelhas, doces e levemente azedinhas, boas para comer no pé, em sucos e geleias. Manuais de arborização de São Paulo e do Rio o indicam para calçadas, suas flores brancas recebem abelhas nativas e os frutos alimentam muitos pássaros.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448298543/medium.jpg",
@@ -28,12 +28,6 @@
       "autor": "(c) nick_goldwater, some rights reserved (CC BY)",
       "licenca": "cc-by",
       "origem": "https://www.inaturalist.org/photos/70870375"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420621346/medium.jpg",
-      "autor": "(c) Kevin Faccenda, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/420621346"
     }
   ],
   "luz": {
@@ -54,22 +48,14 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 6.0,
+    "valor": 10.0,
     "citacoes": [
       {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "p. 205, Características botânicas (arvoreta ou arbusto, até 6 m)"
-      },
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "p. 32 (PDF p. 30), Porte Pequeno, 3-6 m; Anexo I, p. 82 (PDF p. 80), altura 3-6 m"
-      },
-      {
-        "fonte_id": "esalq-spr31-mirtaceas",
-        "local": "Araçá-amarelo, p. 8 (PDF p. 9), Características morfológicas (altura entre 3 e 6 m)"
+        "fonte_id": "embrapa-guia-mudas",
+        "local": "p. 123 (PDF p. 124), Hábito e altura da planta adulta (árvore de pequeno porte de 3 m a 10 m)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "crescimento": {
     "valor": null,
@@ -81,11 +67,11 @@
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Tabela 04 — lista de espécies de pequeno porte (potenciais) para plantio em calçadas pela Chave Arborizar, p. 31 (PDF p. 29)"
+        "local": "Tabela 04 — lista de espécies de Pequeno Porte (potenciais) da Chave Arborizar, p. 31 (PDF p. 29)"
       },
       {
         "fonte_id": "rio-fpj-norma-plantio-anexos",
-        "local": "Anexo VII, Tabela 1 — Espécies para plantio em calçadas de logradouros públicos, Porte Pequeno (até 5 m), PDF p. 10"
+        "local": "Anexo VII, Tabela 1 — Espécies para plantio em calçadas de logradouros públicos, Porte Pequeno (até 5 m de altura), PDF p. 10"
       }
     ],
     "confianca": "confirmado"
@@ -155,9 +141,13 @@
       {
         "fonte_id": "plantas-futuro-sul",
         "local": "Região Sul: p. 206 (natural out-nov; em cultivo fim de set-out e dez) e p. 857, Anexo 1 melíferas (nov-dez)"
+      },
+      {
+        "fonte_id": "rio-fpj-norma-plantio-anexos",
+        "local": "Anexo VII, Tabela 1, coluna 'Floração' (Set/Dez), PDF p. 10 — Rio de Janeiro"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "frutificacao_meses": {
     "valor": [
@@ -176,7 +166,7 @@
       },
       {
         "fonte_id": "esalq-spr31-mirtaceas",
-        "local": "Araçá-amarelo, p. 9 (PDF p. 10), Fenologia (frutos amadurecem de set a mar; SP)"
+        "local": "Araçá-amarelo, p. 9 (PDF p. 10), Fenologia (frutos amadurecem de set a mar)"
       },
       {
         "fonte_id": "sp-arborizacao",
@@ -254,7 +244,7 @@
     "citacoes": [
       {
         "fonte_id": "atlantic-frugivory",
-        "local": "tabela ATLANTIC-Frugivory.csv (repositório do conjunto de dados), registros com Plant_Species = Psidium cattleianum e Frug_Class = Aves"
+        "local": "tabela ATLANTIC-Frugivory.csv do conjunto de dados, registros com Plant_Species = Psidium cattleianum e Frug_Class = Aves (8 espécies de aves; conferido em 20/12/2026)"
       }
     ],
     "confianca": "uma_fonte"
@@ -268,7 +258,7 @@
     "valor": [
       {
         "tipo": "invasora_fora_da_area",
-        "texto": "Fora do Brasil virou praga em ilhas como o Havaí e na Flórida; plante só dentro da sua área natural."
+        "texto": "Levado para fora da América do Sul, virou praga em ilhas como o Havaí e na Flórida, onde a orientação é não plantar."
       }
     ],
     "citacoes": [
@@ -289,5 +279,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão 20/12/2026. Confirmados nas fontes: luz (PFS p. 205), calcada apta (SP Tab. 04 e Rio Anexo VII Tab. 1, ambas listas explícitas para calçada), solo, poda, propagação, frutificação, frutífera, abelhas (Costa 2015 Tab. 2 p. 15 e Discussão p. 17; PFS Anexo 1), aves (8 espécies conferidas no CSV ATLANTIC-Frugivory), pets sem_relatos (ASPCA cães e gatos: Psidium ausente, de Myrtaceae só Eucalyptus tóxico; MSD: tabela de Abrus a Zamia sem Psidium), alerta de invasora (GISD; UF/IFAS: FISC Cat. 1, 'Do not plant'). Não consta em ameacadas.csv (Portaria MMA 1.783/2026), nem precisa de alerta 'ameacada'. Mudanças: porte_m 6 → 10 (valor conservador, ver DIVERGENTE); floracao_meses ganhou 2ª fonte (Rio, set-dez) → confirmado; local corrigido nas citações do SP (a faixa 3-6 m está no quadro da p. 70 [PDF 68] e no Anexo I p. 82 [PDF 80], não na p. 32); resumo reescrito (tirado 'cabe em calçadas' genérico, dito quais manuais indicam); texto do alerta ajustado ao que as fontes dizem; removida 1 foto (420621346, só paisagem, sem a planta visível). DIVERGENTE: porte_m — Plantas p/ Futuro Sul p. 205 (até 6 m), SP Anexo I (3-6 m) e ESALQ SPR31 p. 8 (3-6 m) vs. Embrapa Guia de mudas RS p. 123 (3-10 m), CPFL p. 20 (altura média 9 m) e Curitiba PMAU 2026 Quadro 7 p. 148 [PDF 150] (porte médio, que lá é 8-12 m); mantido 10 m (mais conservador). DIVERGENTE: calcada — SP e Rio indicam para calçada (porte pequeno), mas CPFL p. 20 indica só para praças e parques e o PMAU Curitiba 2026 não o lista no plantio viário (Quadro 6), só em canteiro central/condições especiais (Quadro 7); mantido apta pelas duas listas explícitas; com porte 10 m o site só o aceita em calçada sem fiação e ≥ 3 m. DIVERGENTE: frutificacao_meses — PFS e ESALQ e SP: set/out-mar; Plantas p/ Futuro Centro-Oeste p. 305-306 [PDF 306-307] diz que no Sul a maturação natural começa em fevereiro e vai até o inverno (cultivar Ya-cy: dez a mai); mantido set-mar. Obs.: ESALQ diz floração 'junho e dezembro' (ambíguo), não usado. Crescimento segue sem_dados: Embrapa Guia de mudas diz crescimento rápido em viveiro e ESALQ diz desenvolvimento das mudas lento."
 }

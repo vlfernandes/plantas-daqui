@@ -3,7 +3,7 @@
   "nome": "Euterpe oleracea",
   "nome_popular_principal": "açaizeiro",
   "tipo": "palmeira",
-  "resumo": "Palmeira da Amazônia oriental que cresce em touceiras de vários troncos finos e dá os cachos de frutinhos roxos de onde sai o açaí. Fica muito bonita em jardins, gosta de sol forte e de bastante água, suas flores recebem muitas abelhas nativas e os frutos alimentam várias aves.",
+  "resumo": "Palmeira nativa do leste da Amazônia que forma touceiras com vários troncos finos e produz os cachos de frutinhos roxos usados para fazer o açaí. É uma ótima palmeira ornamental para jardins grandes: gosta de sol forte e de muita água, suas flores atraem várias abelhas sem ferrão e os frutos servem de alimento para aves.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325772564/medium.jpeg",
@@ -272,14 +272,10 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-acai-terra-firme-cap14-polinizacao",
-        "local": "Tabela 14.1, p. 218–219 (PDF p. 10–11): visitantes mais frequentes das flores femininas, potenciais polinizadores (nordeste do Pará); abelhas nativas sem ferrão"
-      },
-      {
-        "fonte_id": "ppf-norte-acai",
-        "local": "p. 310 impressa (p. 8 do PDF): flores atraem inúmeros insetos, caso das abelhas, necessários à polinização; Figura 5, p. 314 (p. 12 do PDF): abelha em flores masculinas"
+        "local": "Tabela 14.1, p. 218–219 (PDF p. 10–11): meliponíneos entre os visitantes mais frequentes das flores femininas, potenciais polinizadores (nordeste do Pará)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
@@ -303,15 +299,11 @@
     "citacoes": [
       {
         "fonte_id": "tiberio-2016-acai-mata-atlantica",
-        "local": "Results, Table 1: 12 espécies de aves comendo frutos de E. oleracea plantada no PE Carlos Botelho, SP"
+        "local": "Results, Table 1: 12 espécies de aves comendo frutos de E. oleracea plantada no PE Carlos Botelho, SP (Penelope obscura, Pyrrhura frontalis, Brotogeris tirica, Trogon viridis, Ramphastos vitellinus, R. dicolorus, Myiozetetes similis, Turdus flavipes, T. rufiventris, T. amaurochalinus, T. albicollis, Tangara seledon)"
       },
       {
         "fonte_id": "atlantic-frugivory",
-        "local": "ATLANTIC-FRUGIVORY via pacote atlanticr (objeto atlantic_frugivory), plant_species = Euterpe oleracea — 7 registros, 1 por espécie, todos de Alves 2008 (litoral de SP; planta marcada como exótica na Mata Atlântica); conferido em 20/12/2026"
-      },
-      {
-        "fonte_id": "shanley-frutiferas-amazonia",
-        "local": "Açaí (Cymerys e Shanley), p. 167 (PDF p. 169), Caça: frutos na dieta de tucano, inhambu, aracuã e jacu (Amazônia; só nomes populares)"
+        "local": "objeto atlantic_frugivory do pacote atlanticr (data/atlantic_frugivory.rda), plant_species = Euterpe oleracea: 7 registros (IDs 6447–6453), todos de Alves 2008, litoral de SP, planta marcada como exótica — Turdus amaurochalinus, T. flavipes, T. rufiventris, Elaenia flavogaster, Megarynchus pitangua, Thraupis sayaca, Pitangus sulphuratus; conferido em 20/12/2026"
       }
     ],
     "confianca": "confirmado"
@@ -332,11 +324,15 @@
       {
         "fonte_id": "tiberio-2016-acai-mata-atlantica",
         "local": "Abstract, Results e Discussion: indivíduos e híbridos fora da área plantada, 72 híbridos com E. edulis, menos juçaras e plântulas no local da introdução (PE Carlos Botelho, SP)"
+      },
+      {
+        "fonte_id": "souza-prevedello-2021-euterpe",
+        "local": "Highlights, Abstract e Introduction: E. oleracea é exótica na Mata Atlântica, pode competir e hibridizar com a juçara ameaçada; os autores recomendam evitar novas introduções"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidas nas fontes: biblioteca (Plantas para o Futuro Norte — cap. Alimentícias p. 303–316 [= ppf-norte-acai], cap. Ornamentais p. 1326–1331 e cap. Fibrosas p. 872; Shanley p. 163–169; Manual SP Anexo II p. 118–119) e PDFs baixados de novo (Embrapa terra firme caps. 3 e 14, Fruticultura Tropical cap. 19, A cultura do açaí 1995, Tiberio et al. 2016). Confirmados sem mudança de valor: tipo (Flora: Palmeira), luz, rega, porte_m, calcada, vaso_ou_chao, solo, propagação, floração, frutificação, frutífera, aves (12 espécies na Tabela 1 de Tiberio + 7 registros do ATLANTIC-FRUGIVORY, recontados no .rda do atlanticr) e abelhas (15 meliponíneos da Tabela 14.1). pets sem_relatos mantido: listas completas da ASPCA (cães 985 e gatos 983 entradas) e tabela do MSD Vet reabertas em 20/12/2026 — Euterpe ausente; as palmeiras Arecaceae da ASPCA estão todas na parte não tóxica e as 'palmeiras' do MSD são cicadáceas (Cycas, Zamia). calcada nao_recomendada: Manual SP põe o açaí no Anexo II (área interna), que reúne espécies que ficaram fora da lista para passeio público; obs.: PPF Norte cita uso em canteiro central de avenida e ao lado de ciclovia em Belém, não em calçada. Mudanças: (1) abelhas — removida a citação ppf-norte-acai (diz só que abelhas visitam as flores, sem nomear espécies) → uma_fonte; (2) aves — removida a citação de Shanley (só nomes populares genéricos: tucano, jacu, inhambu, aracuã) → segue confirmado; (3) alertas — nova fonte Souza & Prevedello 2021 (E. oleracea exótica na Mata Atlântica, compete e hibridiza com a juçara; recomendam evitar novas introduções) → confirmado; (4) resumo reescrito com palavras próprias. Invasora fora da área natural: sim, na Mata Atlântica (Tiberio et al. 2016; Souza & Prevedello 2021). Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026; lá só E. edulis, VU). Fotos: as 5 mostram a planta (açaizal na beira de rio, base com raízes vermelhas, folhas jovens), todas CC BY do iNaturalist. crescimento segue sem_dados: PPF Norte p. 310 diz crescimento inicial lento e Shanley p. 169 traz '5 metros por ano' num quadro, dados que não se conciliam. Obs.: Tiberio 2016 viu frutos maduros de jun a set em SP (dentro do intervalo jul–dez das outras fontes, salvo junho). DIVERGENTE: porte_m — PPF Norte (2 capítulos): estipes de 3 a 20 m; Shanley p. 163: passa de 25 m; Manual SP: 8–16 m em cultivo urbano; mantido 20 m (maioria das fontes; a ficha já não indica calçada)."
 }

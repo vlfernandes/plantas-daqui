@@ -10,7 +10,8 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
    - Sim → mantém.
    - Diz algo diferente → corrija o valor e a citação.
    - Não diz / não dá para conferir → remova a citação; se não sobrar nenhuma, `sem_dados`.
-3. Ajuste `confianca` pela regra: ≥2 fontes distintas = `confirmado`; 1 = `uma_fonte`; 0 = `sem_dados`.
+3. Ajuste `confianca` pela regra: ≥2 fontes distintas = `confirmado`; 1 = `uma_fonte`; 0 = `sem_dados`. Capítulos do mesmo livro (ou do mesmo grupo de pesquisa repetindo o mesmo dado) contam como **uma** fonte.
+   - `pets`: se a planta for do mesmo gênero de uma planta tóxica conhecida (ex.: *Theobroma* → cacau/chocolate), não aceite `sem_relatos` só pela ausência nas listas: use `sem_dados`.
 4. Procure **contradições** em outras fontes da biblioteca ou em uma busca rápida na web (fontes confiáveis, mesmas regras da extração). Se achar uma contradição relevante que não consiga resolver, deixe o valor mais conservador e registre `DIVERGENTE: <campo> — <o que cada fonte diz>` em `revisao_notas`.
 
 ## Campos de risco — regra dura

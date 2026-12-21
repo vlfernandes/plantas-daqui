@@ -72,6 +72,10 @@
       {
         "fonte_id": "shanley-frutiferas-amazonia",
         "local": "p. 228 impressa (p. 230 do PDF), tabela de Theobroma spp.: cupuaçu de 4 a 10 m, atingindo 18 m"
+      },
+      {
+        "fonte_id": "embrapa-cultura-cupuacu-1995",
+        "local": "p. 9 impressa (p. 10 do PDF), Introdução: em cultivo, 4 a 8 m (até 18 m espontâneo na mata)"
       }
     ],
     "confianca": "confirmado"
@@ -159,9 +163,17 @@
       {
         "fonte_id": "embrapa-cultura-cupuacu-1995",
         "local": "p. 43 impressa, Floração e frutificação (Pará: de junho a março, pico de novembro a janeiro)"
+      },
+      {
+        "fonte_id": "ppf-norte-cupuacu",
+        "local": "p. 6 do PDF (p. 523 impressa): pico de floração de julho a setembro (estiagem amazônica), com poucas flores em quase todos os meses"
+      },
+      {
+        "fonte_id": "embrapa-polinizadores-cupuacu-2025",
+        "local": "p. 118 impressa: pico da floração entre julho e agosto (Belém, PA)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "frutificacao_meses": {
     "valor": [
@@ -178,9 +190,17 @@
       {
         "fonte_id": "embrapa-cultura-cupuacu-1995",
         "local": "p. 43–44 impressas, Floração e frutificação (Pará: de novembro a junho, máximo em fevereiro e março)"
+      },
+      {
+        "fonte_id": "shanley-frutiferas-amazonia",
+        "local": "p. 228 impressa (p. 230 do PDF), tabela de Theobroma spp.: cupuaçu frutifica no primeiro semestre do ano"
+      },
+      {
+        "fonte_id": "embrapa-amapa-rt12-cupuacu",
+        "local": "p. 3, item 7 Colheita (Amapá: colheita concentrada nas chuvas, em geral de fevereiro a maio)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "frutifera": {
     "valor": true,
@@ -201,18 +221,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 20/12/2026: Theobroma/cupuaçu/cacau não consta (de Malvaceae só Hibiscus, Alcea e Pachira)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas, consultada em 20/12/2026: Theobroma não consta"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -269,5 +280,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes (PDFs da Embrapa baixados, capítulo do Plantas para o Futuro Norte na biblioteca, Shanley, listas ASPCA e MSD): luz, porte, solo, poda, propagação, floração, frutificação, frutífera, abelhas, pets e alerta de frutos pesados que caem — todos sustentados. Mudanças: porte_m ganhou a citação da Embrapa 1995 (4–8 m em cultivo); valor 10 m mantido (teto em cultivo pelo PPF Norte e Shanley; na mata passa de 18–30 m, por isso não usar em calçada/fiação sem poda). floracao_meses: + PPF Norte (pico jul–set, flores esparsas o ano todo) e Embrapa 2025 (pico jul–ago, Belém) → confirmado; as fontes divergem no mês de pico (Embrapa 1995: nov–jan no Pará), mas todas caem dentro de jun–mar. frutificacao_meses: + Shanley (1º semestre) e Embrapa Amapá (fev–mai) → confirmado; nov–dez só vêm da Embrapa 1995 (Pará). abelhas: as 5 espécies são polinizadoras efetivas na Tabela 5.1 (Embrapa 2025); o PPF confirma só Plebeia minima, Ptilotrigona lurida e Trigonisca (gênero). pets: Theobroma ausente das listas ASPCA (cães e gatos) e MSD, reconferidas em 20/12/2026 → sem_relatos mantido; atenção humana: é do mesmo gênero do cacau (chocolate/teobromina é tóxico para cães em fontes veterinárias de alimentos, não nas listas de plantas); a semente de cupuaçu tem teacrina no lugar de teobromina e não achei fonte sobre toxicidade do cupuaçu para pets. Não consta em ameacadas.csv; não é conhecida como invasora: avaliação HPWRA (hpwra-theobroma-grandiflorum, 2022) classifica como baixo risco e sem registro de naturalização. Fotos (5, iNaturalist, cc-by/cc-by-sa) mostram fruto e flores da espécie. calcada segue sem_dados (nenhum manual de arborização cita a espécie). | Mantenedor (20/12/2026): pets rebaixado para sem_dados — mesmo gênero do cacau (Theobroma), cuja teobromina é tóxica para cães; ausência nas listas ASPCA/MSD não basta aqui."
 }
