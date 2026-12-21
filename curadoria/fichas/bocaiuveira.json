@@ -3,7 +3,7 @@
   "nome": "Acrocomia totai",
   "nome_popular_principal": "bocaiuveira",
   "tipo": "palmeira",
-  "resumo": "Palmeira espinhenta do Pantanal e do oeste de Mato Grosso do Sul, São Paulo e Paraná, cujos cachos de cocos verdes têm polpa e castanha comestíveis, usadas em farinha, bolos e sorvetes. Gosta de sol forte e de chão que não alaga, e seus frutos alimentam araras e muitos outros bichos; por causa dos espinhos, precisa de um canto longe de passagem.",
+  "resumo": "Palmeira espinhenta do Pantanal e do Cerrado (Mato Grosso do Sul, São Paulo e Paraná), cujos cachos de cocos verdes têm polpa e castanha comestíveis, usadas em farinha, bolos e sorvetes. Gosta de sol forte e de chão que não alaga, e seus frutos alimentam araras e muitos outros bichos; por causa dos espinhos, precisa de um canto longe de passagem.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380340138/medium.jpeg",
@@ -47,10 +47,10 @@
       },
       {
         "fonte_id": "embrapa-fol73-bocaiuva",
-        "local": "p. 1, Cultivo: preferencialmente em locais ensolarados, não alagáveis"
+        "local": "p. 1, Cultivo: preferencialmente em locais ensolarados, não alagáveis (fôlder da Embrapa Pantanal baseado em Pott & Pott 1994; conta como a mesma fonte)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -63,13 +63,9 @@
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 226 do PDF (p. 228 impressa), verbete Acrocomia aculeata (=A. totai Mart.), 'bocaiúva', 'bocaiuveira': palmeira de 5 a 20 m de altura (Pantanal)"
-      },
-      {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "cap. Acrocomia spp. (macaúba; inclui A. totai), p. 122 do PDF (p. 121 impressa), Características botânicas: estipe pode atingir até 20 m"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "crescimento": {
     "valor": null,
@@ -110,7 +106,7 @@
         "local": "p. 18, Tabela 1 (Arecaceae, bocaiúva): muito frequente em áreas não alagáveis, solos arenosos ou argilosos"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "poda": {
     "valor": null,
@@ -133,10 +129,6 @@
       {
         "fonte_id": "embrapa-fol172-sementes-bocaiuva",
         "local": "p. 1–2: protocolo de colheita e beneficiamento de sementes para produção de mudas (Corumbá, MS); germinação lenta, vários meses"
-      },
-      {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "cap. Acrocomia spp., p. 133 do PDF (p. 132 impressa), Propagação: via sementes, com germinação natural baixa"
       }
     ],
     "confianca": "confirmado"
@@ -204,11 +196,7 @@
       },
       {
         "fonte_id": "vianna-2021-acrocomia-totai",
-        "local": "Introduction: polpa consumida fresca ou em sorvete, suco e farinha; amêndoa comestível fresca ou torrada"
-      },
-      {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "cap. Acrocomia spp., p. 124 do PDF (p. 123 impressa), Alimentação humana: polpa e amêndoa comestíveis, frutos sem substâncias tóxicas"
+        "local": "Introduction: polpa consumida fresca ou em sorvetes e sucos; amêndoa consumida fresca ou torrada, moída para doces"
       },
       {
         "fonte_id": "embrapa-fol172-sementes-bocaiuva",
@@ -222,26 +210,19 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) baixadas e conferidas em 20/12/2026: Acrocomia, macaw palm, grugru e coyol ausentes; as palmeiras Arecaceae listadas aparecem como não tóxicas"
+        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) baixadas e conferidas em 20/12/2026: Acrocomia, macaw palm, grugru e coyol ausentes; as palmeiras Arecaceae listadas aparecem como não tóxicas; reconferido na revisão de 20/12/2026"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' baixada e conferida em 20/12/2026: Acrocomia ausente; as 'palmeiras' tóxicas citadas são cicadáceas (Cycas, Zamia), não Arecaceae"
+        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' baixada e conferida em 20/12/2026: Acrocomia ausente; as 'palmeiras' tóxicas citadas são cicadáceas (Cycas, Zamia), não Arecaceae; reconferido na revisão de 20/12/2026"
       }
     ],
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": [
-      "Apis mellifera (abelha-africanizada)"
-    ],
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-bp91-apicolas-pantanal",
-        "local": "p. 18, Tabela 1: bocaiúva listada entre as espécies apícolas do Pantanal (boletim voltado à apicultura com Apis mellifera africanizada; termos de indexação, p. 5); não identifica a abelha visitante por planta"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "aves": {
     "valor": [
@@ -294,5 +275,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos no texto: Pott & Pott 1994 p. 226 do PDF (verbete Acrocomia aculeata = A. totai, Pantanal), Plantas para o Futuro Centro-Oeste pp. 121-133, fôlderes 73 e 172, COT 78, BP 91 e calendário de sementes da Embrapa Pantanal, Vianna et al. 2021, Tella et al. 2020, e as listas completas da ASPCA (cães e gatos) e do Manual MSD (Acrocomia ausente; só cicadáceas aparecem como 'palmeiras' tóxicas). Mudanças: (1) abelhas -> sem_dados: o BP 91 só lista a bocaiúva como planta apícola e não diz que Apis mellifera a visita (o valor era dedução dos termos de indexação); busca rápida não achou estudo de visitantes florais de A. totai. (2) porte_m, propagacao e frutifera: removida a citação de Plantas para o Futuro, que nesses trechos fala da 'macaúba' em geral (gênero/A. aculeata), não de A. totai; porte_m -> uma_fonte. (3) luz e solo -> uma_fonte: o fôlder 73, o fôlder 172 (frase do solo) e o BP 91 repetem o verbete de Pott & Pott 1994 (mesma unidade, citam o livro), então contam como uma fonte só. (4) resumo: corrigida a distribuição (Pantanal e Cerrado de MS, SP e PR, segundo o catálogo). Confirmados: espinhos (Pott, Plantas para o Futuro p. 122 e 131 citando A. totai, Vianna), floração e frutificação (Pott + observação própria do COT 78 + calendário 2018), frutífera, propagação por semente (Pott + protocolo do fôlder 172), aves (Tella: arara-azul; Pott: araras e ema), pets sem_relatos (duas listas). DIVERGENTE: porte_m — Pott & Pott 1994 dão 5-20 m no Pantanal; o fôlder 73 da Embrapa Pantanal diz que cresce até 10 m; mantido 20 m (mais conservador para calçada/fiação), sem fonte de arborização urbana para A. totai. Nota: o manual de SP lista Acrocomia aculeata (10-15 m) só no Anexo II (áreas internas, fora do passeio por espinhos etc.), espécie diferente no catálogo — não usado; calcada segue sem_dados. Espécies Arbóreas vol. 3 trata A. totai como sinônimo de A. aculeata (dados do Brasil todo) — não citado, sem contradição. Não consta em ameacadas.csv (só A. corumbaensis, A. emensis, A. glaucescens e A. hassleri). Não achei fonte confiável que a trate como invasora. Fotos: todas cc-by do iNaturalist e mostram a palmeira, mas 380340138, 380340226 e 349161398 parecem a mesma imagem."
 }

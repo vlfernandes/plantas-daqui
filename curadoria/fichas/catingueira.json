@@ -63,18 +63,14 @@
     "confianca": "confirmado"
   },
   "porte_m": {
-    "valor": 10,
+    "valor": 5,
     "citacoes": [
       {
-        "fonte_id": "abrates-nt06-catingueira",
-        "local": "p. 1, Distribuição geográfica (até 10 m em várzeas úmidas; menos de 2 m em áreas semiáridas)"
-      },
-      {
-        "fonte_id": "embrapa-cartilha-catingueira-2023",
-        "local": "p. 2, Características Gerais (porte arbóreo, até 10 m)"
+        "fonte_id": "edp-guia-arborizacao",
+        "local": "p. 87, Relação nº 1 (espécies para áreas verdes e calçadas com restrições de espaço), parágrafo das espécies nativas de porte baixo: \"Caesalpinia gardneriana, C. pyramidalis – catingueira\"; porte baixo → 5 m pela regra de porte"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": null,
@@ -134,7 +130,7 @@
         "local": "p. 811 (pdf p. 812), adapta-se a muitos tipos de solo"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "poda": {
     "valor": "drastica",
@@ -232,17 +228,16 @@
       "Centris spp.",
       "Apis mellifera (abelha-europeia)",
       "Trigona spp. (abelhas sem ferrão)",
-      "Frieseomelitta spp. (abelhas sem ferrão)",
       "Melipona spp. (abelhas sem ferrão)"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v5",
-        "local": "p. 226, Vetor de polinização (Apis mellifera, Xylocopa spp. e Centris; visitantes Trigona, Frieseomelitta e Melipona; abelhas fazem ninho nos troncos)"
+        "local": "p. 226, Vetor de polinização (Apis mellifera, Xylocopa spp. e Centris como polinizadores principais; Trigona e Melipona entre os visitantes; abelhas fazem ninho nos troncos)"
       },
       {
         "fonte_id": "abrates-nt06-catingueira",
-        "local": "p. 3, Tipo sexual (Xylocopa e Centris como principais polinizadores do gênero; Trigona, Frieseomelitta e Melipona coletam néctar)"
+        "local": "p. 3, Usos (abrigo para abelhas sem ferrão Melipona e Trigona, que fazem ninho nos ocos dos troncos; potencial melífero)"
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
@@ -269,7 +264,7 @@
         "local": "p. 2, Fenologia (principais visitantes florais: abelhas, borboletas e beija-flores)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": [
@@ -289,7 +284,7 @@
         "local": "p. 2, Fenologia (principais visitantes florais: abelhas, borboletas e beija-flores)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -316,5 +311,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz, rega, crescimento, vaso_ou_chao, poda, propagação, floração, frutificação, alerta de odor, tipo (Flora: arbusto/árvore), nome popular, resumo e as 5 fotos (todas mostram a planta, cc-by, iNaturalist). Alterado: (1) porte_m 10 → 5: o Guia EDP de arborização (p. 87, Relação nº 1) lista C. pyramidalis entre as nativas de porte baixo, e a regra dá prioridade ao manual urbano; o 10 m vinha da altura máxima na natureza. (2) As fontes NT06 (ABRATES; Matias, Silva e Dantas, Embrapa Semiárido) e o fôlder Embrapa 2023 (Kiill e Dantas, Embrapa Semiárido) são do mesmo grupo e contam como uma fonte. (3) solo confirmado → uma_fonte: cada item (arenoso / pedregoso / pobre) só tem uma fonte. Espécies Arbóreas v5 fala em fertilidade média; a NT06 diz que tolera até os solos mais pobres. (4) aves e borboletas confirmado → uma_fonte; abelhas: removida Frieseomelitta. Motivo: em Espécies Arbóreas v5 (p. 226) e na NT06 (p. 3), os visitantes florais (borboletas, beija-flores, Trigona/Frieseomelitta/Melipona) e o ninho nos troncos vêm de Maia-Silva et al. 2012 (mma-guia-abelhas-caatinga, p. 23). Mas a ficha \"catingueira\" desse guia é de Poincianella bracteosa, espécie que se confunde com esta (Espécies Arbóreas v5, p. 231). Só o fôlder Embrapa 2023 cita beija-flores e borboletas para C. pyramidale. Trigona e Melipona ficam pelo abrigo nos ocos (NT06, Usos; Plantas para o Futuro NE, Zanella 2003). DIVERGENTE: porte_m — Guia EDP: porte baixo (5 m). Espécies Arbóreas v5 p. 226: até ~12 m na estação chuvosa e menos de 2 m na seca. Plantas para o Futuro NE: 2–4 m na maioria das vezes, até 8 m em áreas úmidas (p. 598) e 4–12 m (p. 810). NT06/fôlder: até 10 m. O trecho do EDP junta C. gardneriana e C. pyramidalis num parágrafo sobre nativas de parques e arboretos, então não serve como indicação para calçada. DIVERGENTE: abelhas/aves/borboletas — o dado sobre visitantes repetido pela Embrapa v5 e pela NT06 vem de uma ficha sobre P. bracteosa (ver acima). calcada continua sem_dados: nenhum manual indica a espécie para calçada; o fôlder 2023 só cita \"arborização urbana e paisagismo\" como potencial. pets continua sem_dados: a espécie era tratada em Caesalpinia, gênero com planta tóxica conhecida (C. gilliesii, ave-do-paraíso, na lista da ASPCA). Não consta em ameacadas.csv, e Plantas para o Futuro NE (p. 603) diz que não está em lista de ameaçadas. Endêmica da Caatinga, sem registro de invasora. Nenhuma fonte nova."
 }

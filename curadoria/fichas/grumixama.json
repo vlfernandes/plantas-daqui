@@ -44,17 +44,21 @@
     "citacoes": [
       {
         "fonte_id": "nparks-eugenia-brasiliensis",
-        "local": "seção Growth Requirements/Cultivation (vai bem a pleno sol ou meia-sombra); consultado em 20/12/2026"
+        "local": "seções Description and Ethnobotany > Cultivation (vai bem a pleno sol ou meia-sombra) e Plant Care and Propagation (Light Preference: Full Sun); consultado em 20/12/2026"
+      },
+      {
+        "fonte_id": "hpwra-eugenia-brasiliensis",
+        "local": "questão 409, p. 8 (melhor a pleno sol, tolera sombra leve, citando Rauch & Weissich 2009) e resumo dos traços, p. 16"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "rega": {
     "valor": "media",
     "citacoes": [
       {
         "fonte_id": "nparks-eugenia-brasiliensis",
-        "local": "seção Growth Requirements (Water Preference: Moderate Water); consultado em 20/12/2026"
+        "local": "seção Plant Care and Propagation (Water Preference: Moderate Water); consultado em 20/12/2026"
       }
     ],
     "confianca": "uma_fonte"
@@ -82,7 +86,7 @@
       },
       {
         "fonte_id": "morton-1987-grumichama",
-        "local": "seção Climate/Propagation (crescimento lento quando jovem; 7 anos para 2,1 m no Havaí)"
+        "local": "seção Culture (crescimento lento quando jovem; 7 anos para chegar a ~2,1 m no Havaí)"
       }
     ],
     "confianca": "confirmado"
@@ -120,11 +124,11 @@
       },
       {
         "fonte_id": "morton-1987-grumichama",
-        "local": "seção Climate/Soil (prefere solo franco-arenoso profundo e fértil; vai melhor em areia ácida que em calcário)"
+        "local": "seção Soil (prefere solo franco-arenoso profundo e fértil; vai melhor em areia ácida que em calcário)"
       },
       {
         "fonte_id": "nparks-eugenia-brasiliensis",
-        "local": "seção Cultivation (solos ricos em matéria orgânica)"
+        "local": "seções Cultivation (solos ricos em matéria orgânica) e Rootzone Tolerance (bem drenados, férteis)"
       }
     ],
     "confianca": "confirmado"
@@ -283,5 +287,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos na fonte, sem mudança de valor: tipo 'arvore' (Flora do Brasil: Árvore), porte_m, crescimento, calcada, solo, poda, propagação, floração, frutificação, frutífera, pets, abelhas, aves (7 registros no CSV ATLANTIC-FRUGIVORY 2018_04_d18, IDs 1982 e 6119–6124), alertas e fotos (5, licenças CC0/CC BY/CC BY-SA do iNaturalist; uma mostra só as sementes, mantida por ser da planta). Mudanças: luz ganhou a 2ª fonte (HPWRA, Q409 e resumo: melhor a pleno sol, tolera sombra leve) → confirmado; corrigidos os 'local' de NParks (luz, rega, solo) e de Morton (crescimento está em 'Culture', solo em 'Soil'). Pets: ASPCA (listas de cães e gatos) e MSD conferidas hoje — Eugenia ausente; das Myrtaceae só Eucalyptus é tóxico na ASPCA (Callistemon consta como não tóxico); HPWRA Q405 também diz sem evidência de toxicidade (citando Morton). Gênero sem parente tóxico conhecido → sem_relatos mantido. Ameaçada: não consta em curadoria/pesquisa/ameacadas.csv (Portaria MMA 1.783/2026) — sem alerta. Invasora: não é reconhecida como invasora; o HPWRA (score 3, 'Evaluate') registra que está naturalizada em Oahu, Maui e Havaí (ilha), forma moitas densas na área nativa e é dispersa por aves, mas sem relatos de impacto negativo — sem alerta, só esta nota. Calçada: SP Anexo I é o anexo de calçada (pp. 67–76; grumixama na lista de grande porte, 10–15 m) e Tabela 06 só a marca na coluna G2 (sem fiação, calçada larga, tráfego de carros de passeio); ESALQ (p. 30) diz que serve sob rede elétrica e em ruas estreitas. Curitiba PMAU 2026 a indica só para canteiro central/condições especiais (Quadro 7, p. 148), não para plantio viário (Quadro 6). DIVERGENTE: porte_m — SP Anexo I e ESALQ (p. 29): 10–15 m; NParks: 5–12 m; Morton: 7,5–10,5 m (var. leucocarpa até 20 m); ESALQ (p. 30) também a chama de 'pequeno porte' e apta sob fiação. Mantido 15 m (manual de arborização, e o mais conservador para fiação e calçada estreita). DIVERGENTE: crescimento — ESALQ (p. 31) e Morton: lento (ESALQ p. 30 cita cultivo florestal 'de rápido crescimento' em SP); NParks: moderado. Mantido 'lento', o mais conservador. Notas menores: Pesagro-Rio (p. 1) cita uma 2ª floração no início do outono no RJ, que nem sempre frutifica; Morton dá safra de novembro a fevereiro no Brasil (ESALQ e Pesagro: nov–dez) — meses mantidos."
 }

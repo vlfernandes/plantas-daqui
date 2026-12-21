@@ -256,3 +256,12 @@ def test_sem_dados_ignora_suporte_fora_de_trepadeira():
     base = f.contar_sem_dados()
     f.tipo = "trepadeira"
     assert f.contar_sem_dados() == base + 1
+
+
+def test_fonte_que_veta_fiacao_tira_do_filtro_com_fio():
+    f = _porte(_ficha("boa.json"), 4.0)
+    assert f.sob_fiacao.confianca == "sem_dados"
+    assert passa_calcada(f, tem_fio=True, largura_m=2.0)
+    f.sob_fiacao = Campo(valor=False, citacoes=[{"fonte_id": "t1", "local": "p. 9"}], confianca="uma_fonte")
+    assert not passa_calcada(f, tem_fio=True, largura_m=2.0)
+    assert passa_calcada(f, tem_fio=False, largura_m=2.0)

@@ -3,7 +3,7 @@
   "nome": "Syagrus romanzoffiana",
   "nome_popular_principal": "jerivá",
   "tipo": "palmeira",
-  "resumo": "Palmeira alta e elegante, a nativa mais plantada no Sul e Sudeste, que aguenta frio e até geada. Seus coquinhos alaranjados têm polpa doce que se pode comer e alimentam aves, como sanhaços, jacus e tucanos, além de muitos mamíferos; as flores dão pólen e néctar para abelhas, inclusive as sem ferrão.",
+  "resumo": "Palmeira alta e elegante, a palmeira nativa mais cultivada no Brasil, sobretudo no Sul, e uma das poucas que aguentam frio e até geada. Seus coquinhos alaranjados têm polpa doce que se pode comer e alimentam aves, como sanhaços, jacus e tucanos, além de muitos mamíferos; as flores dão pólen e néctar para abelhas, inclusive as sem ferrão.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123453473/medium.jpg",
@@ -22,12 +22,6 @@
       "autor": "(c) mauro halpern, some rights reserved (CC BY)",
       "licenca": "cc-by",
       "origem": "https://www.inaturalist.org/photos/117395604"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138658571/medium.jpeg",
-      "autor": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/138658571"
     },
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1182870/medium.jpg",
@@ -118,7 +112,7 @@
       },
       {
         "fonte_id": "curitiba-pmau-2026",
-        "local": "p. 148 (PDF p. 150), Quadro 7 — espécies indicadas para canteiro central ou condições especiais, nº 13 Jerivá, porte grande (não está entre as indicadas para plantio viário em calçada)"
+        "local": "p. 148 (PDF p. 150), Quadro 7 — espécies indicadas só para canteiro central ou condições especiais, nº 13 Jerivá (não consta da lista para calçada; p. 90 e 97: os jerivás em calçada vêm de plantios particulares)"
       }
     ],
     "confianca": "confirmado"
@@ -260,18 +254,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas para cães e para gatos, consultadas em 20/12/2026: Syagrus, Arecastrum, queen palm e jerivá ausentes; as 'palms' tóxicas listadas são cicadáceas (sago/cardboard/coontie), Schefflera e Dracaena"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Syagrus e demais Arecaceae ausentes; a 'palmeira-sagu' citada é cicadácea"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -364,6 +349,10 @@
       {
         "tipo": "outro",
         "texto": "Fica alta: não plante embaixo de fios elétricos."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Cães costumam comer os coquinhos caídos e podem ter vômito e diarreia; o caroço fibroso pode até entupir o intestino. Recolha os frutos do chão se tiver cachorro."
       }
     ],
     "citacoes": [
@@ -380,13 +369,13 @@
         "local": "p. 315 (PDF p. 315), Paisagístico: em Curitiba, incompatível com a fiação aérea e com frutos que sujam as calçadas, podendo provocar acidentes aos pedestres"
       },
       {
-        "fonte_id": "neoenergia-guia-arborizacao",
-        "local": "p. 7, recomendação 6: evitar palmeiras sob a rede elétrica, pelo padrão de crescimento e limitações de condução"
+        "fonte_id": "animal-poisons-helpline-queen-palm",
+        "local": "nota de 31/03/2023: cães atraídos pelos frutos caídos; o interior fibroso pode ficar preso no estômago ou intestino; casos mais comuns com vômito, diarreia, falta de apetite e apatia passageiros"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte: luz, porte_m, crescimento, calcada, vaso_ou_chao, solo, propagacao, floracao, frutificacao, frutifera, abelhas (inclui tabela ATLANTIC flower-invertebrate, 17 registros), aves (ATLANTIC-Frugivory, 7 registros/5 espécies), alertas de invasora (Brisbane: Council Pest Vegetation; UF/IFAS: Caution, 2006–2026). Mudanças: (1) pets sem_relatos → sem_dados: ASPCA (cães e gatos) e MSD conferidas em 20/12/2026 sem Syagrus/Arecaceae tóxicas, mas a Animal Poisons Helpline relata cães com vômito/diarreia e risco de obstrução após comer os frutos caídos; ficou o valor conservador e o risco virou alerta. (2) Removida a citação neoenergia-guia-arborizacao dos alertas (fala de palmeiras em geral, não desta espécie); o alerta de fiação segue sustentado por Espécies Arbóreas v2 (Curitiba). (3) Removida 1 foto (138658571: só um esquilo comendo o fruto, a planta não aparece). (4) Resumo corrigido: as fontes dizem 'palmeira nativa mais cultivada', não 'nativa mais plantada'. (5) Local da citação Curitiba PMAU em calcada esclarecido (indicação só para canteiro central). Observações: porte_m = 15 m pelos manuais urbanos (SP Anexo II de área interna, 8–15 m; CPFL 15 m); na natureza chega a 30 m (Espécies Arbóreas v2, Guia de mudas). Plantas para o Futuro Sul repete muitos dados de Carvalho 2006 (Espécies Arbóreas v2); nos campos afetados há outra fonte independente. Recomposição do Cerrado indica tolerância parcial à sombra (luz mantida só sol_pleno). Não consta como ameaçada (ameacadas.csv). Espécies Arbóreas v2 cita a lagarta Brassolis sp. como praga das folhas (não usada em borboletas). DIVERGENTE: pets — ASPCA e MSD não listam a espécie como tóxica; Animal Poisons Helpline relata problemas gastrointestinais e obstrução em cães que comem os frutos. DIVERGENTE: solo — Espécies Arbóreas v2 e Plantas para o Futuro Sul: solos férteis ou pobres, secos ou temporariamente encharcados; Guia de recomposição do Cerrado (p. 484, 811): solo bem drenado e fértil."
 }

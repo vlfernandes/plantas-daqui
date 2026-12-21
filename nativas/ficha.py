@@ -115,6 +115,7 @@ class Ficha(BaseModel):
     suporte: Campo[bool] = Campo(confianca="sem_dados")  # trepadeira precisa de apoio (cerca, pérgola)
     crescimento: Campo[Literal["lento", "medio", "rapido"]]
     calcada: Campo[Literal["apta", "nao_recomendada"]]
+    sob_fiacao: Campo[bool] = Campo(confianca="sem_dados")  # fonte diz se pode ficar sob rede elétrica
     vaso_ou_chao: Campo[Literal["vaso", "chao", "ambos"]]
     solo: Campo[list[str]]
     poda: Campo[Literal["drastica", "leve", "evitar"]]
@@ -136,7 +137,8 @@ class Ficha(BaseModel):
 
     def contar_sem_dados(self) -> int:
         """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
-        return sum(not c.tem_valor for n, c in self.campos().items() if n != "suporte" or self.tipo == "trepadeira")
+        return sum(not c.tem_valor for n, c in self.campos().items()
+                   if not (n == "suporte" and self.tipo != "trepadeira") and n != "sob_fiacao")
 
 
 def carregar_fontes(path: Path) -> dict[str, Fonte]:
@@ -209,10 +211,11 @@ def passa_calcada(ficha: Ficha, *, tem_fio: bool, largura_m: float) -> bool:
     if largura_m < LARGURA_MIN_CALCADA_M:
         return False
     porte = ficha.porte_m.valor
+    if tem_fio:  # só pequeno porte, e nunca se uma fonte vetar a fiação
+        vetada = ficha.sob_fiacao.tem_valor and ficha.sob_fiacao.valor is False
+        return porte <= PORTE_PEQUENO_M and not vetada
     if porte <= PORTE_PEQUENO_M:
         return True
-    if tem_fio:
-        return False
     if porte <= PORTE_MEDIO_M:
         return largura_m >= LARGURA_MEDIO_M
     return largura_m >= LARGURA_GRANDE_M

@@ -67,10 +67,14 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-doc199-licuri",
-        "local": "p. 7 impressa / 8 do PDF (Características da planta: palmeira de altura mediana, podendo atingir até 10 m)"
+        "local": "p. 7 impressa / 8 do PDF (Características da planta: palmeira de altura mediana, podendo atingir até 10 m — altura na natureza)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 1056 impressa / 1057 do PDF (Características botânicas: palmeira de porte mediano, de 8 a 12 m de altura — altura na natureza)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "crescimento": {
     "valor": "lento",
@@ -95,8 +99,12 @@
         "local": "p. 1061 impressa / 1062 do PDF (potencial ornamental; pode ser empregada na arborização urbana, citando Drumond 2007)"
       },
       {
+        "fonte_id": "embrapa-doc243-arborizacao-semiarido",
+        "local": "p. 17 impressa / 18 do PDF (Tabela 1: licurizeiro entre as espécies da Caatinga recomendadas para arborização urbana)"
+      },
+      {
         "fonte_id": "alvarez-kiill-2014-arborizacao-caatinga",
-        "local": "p. 66 (licurizeiro entre as espécies da Caatinga com potencial para os espaços verdes das cidades do Semiárido)"
+        "local": "p. 66 (repete a lista de Alvarez et al. 2012 — mesma fonte que o Doc. 243, não conta em separado)"
       }
     ],
     "confianca": "confirmado"
@@ -217,6 +225,10 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 1060 impressa / 1061 do PDF (frutos consumidos frescos ou como leite de coco, doces, farinha e óleo)"
+      },
+      {
+        "fonte_id": "mapa-2012-boas-praticas-licuri",
+        "local": "p. 9 (amêndoa consumida in natura, torrada, em cocadas, licores e leite de licuri)"
       }
     ],
     "confianca": "confirmado"
@@ -226,11 +238,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (985 entradas) e para gatos (983), consultadas em 20/12/2026: Syagrus, queen palm e licuri ausentes; as únicas 'palms' tóxicas são cicadáceas (Cycas, Zamia)"
+        "local": "listas de plantas para cães e para gatos, conferidas de novo em 20/12/2026: Syagrus (licuri, jerivá/queen palm) ausente; as 'palms' tóxicas listadas são cicadáceas (Cycas, Zamia) e não palmeiras verdadeiras; várias Arecaceae constam como não tóxicas"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Syagrus e outras Arecaceae ausentes; a 'palmeira-sagu' citada é cicadácea"
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, conferida de novo em 20/12/2026: Syagrus e demais Arecaceae ausentes; a 'palmeira-sagu' citada é cicadácea (Cycas)"
       }
     ],
     "confianca": "confirmado"
@@ -296,5 +308,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente 20/12/2026. Conferidos nas fontes (Embrapa Doc. 199, MAPA 2012, Plantas para o Futuro NE, Plantas ornamentais da Caatinga, Alvarez & Kiill 2014): luz, rega, solo, poda, propagação, frutificação, frutífera, abelhas, aves, alerta de espinhos — mantidos. Alterações: porte_m ganhou a 2ª fonte (PFN: 8–12 m) → confirmado; frutifera ganhou citação do MAPA p. 9; vaso_ou_chao passou a citar a fonte original da lista urbana (Embrapa Doc. 243, Tabela 1) — Alvarez & Kiill 2014 repete a mesma lista e conta como a mesma fonte (confiança segue confirmado por Drumond 2007 via PFN + Doc. 243); pets: listas ASPCA e MSD conferidas de novo — Syagrus não tem espécie tóxica conhecida nas listas (a queen palm/jerivá não aparece; só há consultas a centro de intoxicação australiano por ingestão de frutos, sem toxicidade estabelecida), então mantido sem_relatos. calcada segue sem_dados: Doc. 243 e Alvarez & Kiill recomendam para arborização urbana, mas nenhuma fonte indica calçada/passeio nem consta em calcada-especies.csv. Observações de independência: o MAPA 2012 teve revisão técnica de M. A. Drumond (autor do Doc. 199) e o capítulo do PFN cita Drumond 2007 para seca e propagação, mas os textos trazem dados de outras referências (Bondar, Rocha 2009, Oliveira et al. 2016), por isso foram mantidos como fontes distintas. Não é ameaçada (ausente de ameacadas.csv) nem há registro de invasora. Fotos: as 5 mostram a palmeira (porte, estipe, frutos, flores), licença CC BY. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para o licuri; o valor 10 m é altura na natureza (Drumond 2007: até 10 m; PFN: 8–12 m). DIVERGENTE: floracao_meses — Embrapa Doc. 199 e MAPA dizem que floresce praticamente o ano todo (Doc. 199 p. 7: cachos de flores sobretudo de maio a agosto); PFN p. 1063 impressa / 1064 do PDF diz floração de julho a outubro; mantido o ano todo (2 fontes), com o pico variando conforme as chuvas de cada local."
 }

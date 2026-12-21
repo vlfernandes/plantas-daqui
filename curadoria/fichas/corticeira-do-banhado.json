@@ -3,7 +3,7 @@
   "nome": "Erythrina crista-galli",
   "nome_popular_principal": "corticeira-do-banhado",
   "tipo": "arvore",
-  "resumo": "Árvore de tronco grosso e casca parecida com cortiça, nativa das beiras de rios e banhados do Sul e Sudeste. Na primavera fica coberta de cachos de flores vermelhas que chamam beija-flores e abelhas, e aguenta bem terrenos úmidos ou que alagam de vez em quando.",
+  "resumo": "Árvore de tronco grosso e casca parecida com cortiça, nativa das beiras de rios, várzeas e banhados do Sul, Sudeste e Centro-Oeste. Na primavera se cobre de cachos de flores vermelhas (rosadas em lugares quentes) que atraem beija-flores e abelhas, e aguenta bem terrenos úmidos ou que alagam de vez em quando.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58497902/medium.jpeg",
@@ -63,11 +63,11 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 15,
+    "valor": 9,
     "citacoes": [
       {
-        "fonte_id": "embrapa-guia-mudas",
-        "local": "p. 73 (PDF p. 74), Hábito e altura da planta adulta (árvore de 6 m a 15 m, podendo chegar a 20 m)"
+        "fonte_id": "sp-arborizacao",
+        "local": "Anexo II (espécies para área interna), tabela Pequeno Porte, p. 80 impressa (PDF p. 78): Erythrina crista-galli, crista de galo, altura 6–9 m"
       }
     ],
     "confianca": "uma_fonte"
@@ -82,14 +82,10 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 596, Plantio (velocidade relativa de crescimento: rápido)"
-      },
-      {
-        "fonte_id": "embrapa-guia-mudas",
-        "local": "p. 73 (PDF p. 74), velocidade de crescimento em viveiro: rápida"
+        "local": "p. 596, Plantio (velocidade relativa de crescimento: rápido; grupo FL3 — árvores de crescimento rápido, legenda p. 834)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": "nao_recomendada",
@@ -208,18 +204,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães (985 entradas) e para gatos (983 entradas), consultadas em 20/12/2026: gênero Erythrina (coral tree) ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: espécie e gênero Erythrina ausentes (única Fabaceae listada: Abrus precatorius)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -229,7 +216,7 @@
     "citacoes": [
       {
         "fonte_id": "costa-morais-2008-erythrina-crista-galli",
-        "local": "p. 53–54, Resultados e Tabela 2 (visitantes florais em Santa Maria-RS; T. spinipes 84% das visitas)"
+        "local": "p. 51 (Resumo) e p. 54, Tabela 2 (Trigona spinipes 84,00% e Apis mellifera 4,23% das 1.275 visitas, Santa Maria-RS)"
       }
     ],
     "confianca": "uma_fonte"
@@ -241,11 +228,7 @@
     "citacoes": [
       {
         "fonte_id": "costa-morais-2008-erythrina-crista-galli",
-        "local": "p. 54, Tabela 2 e texto (beija-flor visitando as flores em Santa Maria-RS)"
-      },
-      {
-        "fonte_id": "embrapa-arboreas-v2",
-        "local": "p. 184, Vetor de polinização (beija-flores) e p. 188, Paisagístico (atrai beija-flores)"
+        "local": "p. 51 (Resumo) e p. 54, Tabela 2 e texto (Chlorostilbon aureoventris, 0,79% das visitas, Santa Maria-RS)"
       }
     ],
     "confianca": "uma_fonte"
@@ -259,7 +242,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Tronco, galhos e até as folhas têm espinhos curvos (acúleos). Plante longe de onde as pessoas passam."
+        "texto": "Galhos e folhas costumam ter espinhos curvos (acúleos), e o tronco às vezes também. Plante longe de onde as pessoas passam."
       },
       {
         "tipo": "invasora_fora_da_area",
@@ -267,13 +250,13 @@
       },
       {
         "tipo": "outro",
-        "texto": "As folhas podem fazer mal se forem comidas por pessoas."
+        "texto": "Folhas e casca têm substâncias que podem fazer mal se forem ingeridas."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v2",
-        "local": "p. 184, Descrição — Tronco (armado de acúleos) e Ramificação (ramos e folhas com espinhos curvos)"
+        "local": "p. 183–184, Descrição — Tronco (armado de acúleos, pouco numerosos, às vezes ausentes) e Ramificação (ramos e folhas geralmente com espinhos curvos); p. 187, Constituintes fitoquímicos (casca com o alcaloide eritrina, de ação narcótica e sedativa)"
       },
       {
         "fonte_id": "embrapa-guia-mudas",
@@ -281,16 +264,16 @@
       },
       {
         "fonte_id": "nsw-weedwise-erythrina-crista-galli",
-        "local": "Profile — How does this weed affect you? (invasora de rios e várzeas em NSW; folhas causam mal-estar se ingeridas) e What does it look like? — Stems (prickles)"
+        "local": "Profile — Where is it found? e How does this weed affect you? (invasora de cursos d'água e várzeas no litoral de NSW); Human health (folhas podem causar mal-estar se ingeridas; levemente venenosa para pessoas); What does it look like? — Stems (prickles)"
       },
       {
         "fonte_id": "brisbane-weeds-cockspur-coral-tree",
-        "local": "descrição (caules com espinhos) e Impact (planta daninha ambiental emergente em Queensland e NSW)"
+        "local": "descrição (caules com espinhos esparsos) e Impact (planta daninha emergente em Queensland e NSW, invade cursos d'água e áreas úmidas)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes: Espécies Arbóreas v2 p. 181–188, Guia de mudas p. 73 (PDF 74), Guia de recomposição do Cerrado p. 596 e legenda p. 834, Guia ICMBio de germinação (PDF p. 36), Plantas p/ Futuro Sul p. 853, Manual SP Anexo II PDF p. 77–79 (tabela lida com extração por layout: na linha da espécie, floração set–dez e coluna Espinhos marcada), Costa & Morais 2008 (PDF baixado, p. 51–54), NSW WeedWise, Brisbane Weeds e RHS. Mantidos: tipo (Flora: Árvore), nome popular, luz (sol pleno em 3 fontes; meia-sombra só pela 'tolerância à sombra: parcial' do Guia do Cerrado, por isso uma_fonte), calcada nao_recomendada (SP Anexo II: lista de espécies fora da lista de passeio público por espinhos etc.), vaso_ou_chao, solo, poda, propagação, floração, frutificação, abelhas e as 5 fotos (licenças cc-by do iNaturalist; a 1ª mostra flores brancas, provavelmente a var. leucochlora/ceibo-blanco, mas é a espécie). Mudanças: (1) pets sem_relatos → sem_dados: Erythrina está ausente das listas ASPCA e MSD, mas o gênero tem toxicidade conhecida (casca e sementes de E. corallodendron com alcaloides de Erythrina, Hong Kong HA — hk-ha-toxicplant-erythrina-corallodendron; a própria E. crista-galli tem o alcaloide eritrina na casca, Arbóreas v2 p. 187, e folhas que causam mal-estar em pessoas, NSW), então a ausência nas listas não basta. (2) porte_m 15 → 9 m pela regra do manual de arborização urbana (SP Anexo II, 6–9 m, mesmo critério usado em outras fichas para o Anexo II); DIVERGENTE: porte_m — SP 6–9 m (área interna; não há a espécie no Anexo I de calçada), Guia do Cerrado 6–12 m, Guia de mudas 6–15 m (até 20), Arbóreas v2 até cerca de 20 m na natureza; se o critério for não usar o anexo de área interna para porte, o valor volta a 15 m. (3) crescimento confirmado → uma_fonte: o Guia de mudas fala de velocidade em viveiro, não da planta no chão. (4) aves: retirada a citação da Arbóreas v2, que diz só 'beija-flores', sem a espécie. (5) alerta 'outro' ampliado para incluir a casca (alcaloide, Arbóreas v2 p. 187); alerta de espinhos ajustado (no tronco os acúleos podem faltar). (6) resumo: distribuição inclui o Centro-Oeste (Flora: MT, MS, DF) e flores rosadas em regiões quentes (Arbóreas v2 p. 184). Invasora fora da área natural: sim, na Austrália (NSW WeedWise; Brisbane City Council). Não consta em ameacadas.csv (Portaria MMA 1.783/2026). Outras divergências menores, sem mudança: floração varia por região (RJ jun–set, MG set–out, SP out–dez pela Arbóreas v2; set–dez em SP pelo manual SP); Arbóreas v2 cita que suporta inundação mas não encharcamento permanente, enquanto Torres et al. recomendam solo permanentemente encharcado; RHS dá 1,5–2,5 m em cultivo no Reino Unido (clima frio, não aplicável)."
 }

@@ -3,7 +3,7 @@
   "nome": "Erythrina speciosa",
   "nome_popular_principal": "mulungu-do-litoral",
   "tipo": "arvore",
-  "resumo": "Arvoreta da Mata Atlântica que fica sem folhas no inverno e se cobre de cachos eretos de flores vermelhas, como velas de um candelabro. Na época mais fria do ano, quando há pouca comida, o néctar atrai beija-flores, cambacicas e abelhas. Gosta de solo úmido, mas tem espinhos nos galhos, então plante longe da passagem das pessoas.",
+  "resumo": "Arvoreta da Mata Atlântica que perde as folhas no inverno e se enche de cachos eretos de flores vermelhas, parecidos com velas de um candelabro. Nessa época fria, as flores dão néctar a beija-flores, cambacicas e abelhas. Gosta de solo úmido, mas tem espinhos no tronco e nos galhos, então plante longe de onde as pessoas passam.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572320383/medium.jpg",
@@ -59,50 +59,34 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 6,
+    "valor": 5,
     "citacoes": [
-      {
-        "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 500, Descrição Botânica (arvoretas maiores chegam perto de 6 m de altura na idade adulta)"
-      },
-      {
-        "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 600, ficha Erythrina speciosa, Plantio (altura quando adulta: 3 m a 6 m)"
-      },
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo II (área interna), Pequeno Porte, p. 80 (PDF p. 78): Eritrina candelabro, 3-5 m"
-      },
       {
         "fonte_id": "cpfl-guia-arborizacao",
-        "local": "PDF p. 19 (pp. 36–37), nº 11 Mulungu (Erythrina speciosa): altura média de 5 m"
+        "local": "PDF p. 19 (pp. 36–37), Arborização Urbana Viária — espécies indicadas para plantio no lado oposto à rede elétrica, nº 11 Mulungu (Erythrina speciosa): altura média de 5 m"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "crescimento": {
-    "valor": "rapido",
+    "valor": "medio",
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 503, Crescimento e Produção (crescimento inicial em altura rápido, 3 m aos 2 anos)"
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 600, ficha Erythrina speciosa, Plantio (velocidade relativa de crescimento: moderado)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
-        "fonte_id": "edp-guia-arborizacao",
-        "local": "p. 86, Relação nº 1 — espécies arbóreas e arbustivas recomendadas para áreas verdes e calçadas com restrições de espaço (Erythrina speciosa, eritrina candelabro; 'possui espinhos')"
-      },
-      {
-        "fonte_id": "cpfl-guia-arborizacao",
-        "local": "PDF p. 19 (pp. 36–37), Arborização Urbana Viária — espécies indicadas para plantio no lado oposto à rede elétrica, nº 11 Mulungu (Erythrina speciosa)"
+        "fonte_id": "sp-arborizacao",
+        "local": "Anexo II (área interna — reúne espécies que, por espinhos e outros motivos, não estavam na lista indicada para passeio público), p. 79 impressa (PDF p. 77); Erythrina speciosa na tabela Pequeno Porte, p. 80–81 impressas (PDF p. 78–79), 3–5 m, coluna Espinhos marcada"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -207,18 +191,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães (985 entradas) e para gatos (983 entradas), consultadas em 20/12/2026: gênero Erythrina (coral tree) ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: espécie e gênero Erythrina ausentes (única Fabaceae listada: Abrus precatorius)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -300,5 +275,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026), com as regras atuais de extracao.md/revisao.md. Conferidos nas fontes: Embrapa Arbóreas v4 p. 499–504; Embrapa Recomposição do Cerrado p. 600 (+ legenda de solos p. 38–39); Plantas p/ Futuro Centro-Oeste, cap. 'Erythrina speciosa e Erythrina verna' p. 792–797 (impressas); ICMBio germinação p. 71; CPFL p. 36–37; EDP p. 86; Manual SP Anexo II p. 79–81 (colunas da p. 81 conferidas por extração com layout do PDF: linha da E. speciosa = jun-set, Espinhos X, seletiva higrófita); artigos de Mendonça & Anjos 2006 e Vitali-Veiga & Machado 2000 (SciELO, reabertos). Fotos: as 5 mostram a planta (flores, silhueta, folhas trifolioladas aculeadas). Confirmados sem mudança: tipo (Flora: Arbusto/Árvore → árvore, arvoreta em cultivo), luz, solo, poda, propagação, floração, frutificação, abelhas, aves, alertas (espinhos). Mudanças: (1) porte_m 6 → 5 m: regra de porte em cultivo — o único manual de arborização com número em lista de rua é o da CPFL (altura média 5 m, lado oposto à rede); retirada a citação do Manual SP porque está no Anexo II (área interna), não no de calçada; retiradas as alturas de natureza (Embrapa Arbóreas ~6 m; Recomposição 3–6 m) → uma_fonte. (2) calcada apta → nao_recomendada (valor conservador; ver DIVERGENTE). (3) crescimento rapido → medio (ver DIVERGENTE). (4) pets sem_relatos → sem_dados: gênero Erythrina tem espécies de toxicidade conhecida (sementes de E. velutina 'venenosas', Embrapa Arbóreas v3 p. 391; sementes e inflorescências de E. verna tóxicas, PPF Centro-Oeste p. 794 impressa; sementes de E. speciosa contêm alcaloides, PPF p. 792 impressa) — a ausência nas listas ASPCA/MSD não basta pela regra nova; nenhuma fonte afirma toxicidade da espécie para cães/gatos, então também não vai como 'toxica'. (5) resumo reescrito (tirada a frase 'quando há pouca comida', que nenhuma fonte diz). DIVERGENTE: calcada — EDP p. 86 (Relação nº 1: áreas verdes e calçadas com restrições de espaço, 'possui espinhos') e CPFL p. 36–37 (arborização viária, lado oposto à rede) indicam para rua; o Manual SP deixou a espécie fora da lista de passeio público e a pôs no Anexo II (área interna), citando espinhos entre os motivos de exclusão; Vitali-Veiga & Machado 2000 sugerem plantio em ruas, mas não é fonte de arborização. Mantido o mais conservador. DIVERGENTE: crescimento — Embrapa Arbóreas v4 p. 503: crescimento inicial rápido (3 m aos 2 anos, citando Lorenzi), mas na mesma página plântulas de semeadura direta com 'lento crescimento'; Embrapa Recomposição p. 600: moderado. DIVERGENTE: porte_m — Embrapa Arbóreas v4 p. 500: arvoretas maiores chegam perto de 6 m; Recomposição p. 600: 3–6 m adulta; Manual SP Anexo II: 3–5 m; CPFL (lista de rua): média 5 m. Obs. propagação: confianca mantida em uma_fonte — semente tem 3 fontes, mas estaquia só a Embrapa Arbóreas (Occhioni 1974), e o PPF Centro-Oeste diz não ter achado dados de estaquia para a espécie. Obs. CPFL rotula a espécie como 'origem exótica' — erro do guia; é nativa e endêmica do Brasil (Flora). Não ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026. Invasora: sem registro de invasão documentada; naturalizada em O'ahu (Havaí) e avaliada como alto risco (escore 11, 'H') na Hawai'i-Pacific Weed Risk Assessment (plantpono-hpwra-erythrina-speciosa, 2012) — é previsão de risco, não invasão constatada, por isso não virou alerta."
 }
