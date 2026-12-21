@@ -234,18 +234,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas para cães e para gatos, conferidas de novo em 20/12/2026: Syagrus (licuri, jerivá/queen palm) ausente; as 'palms' tóxicas listadas são cicadáceas (Cycas, Zamia) e não palmeiras verdadeiras; várias Arecaceae constam como não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, conferida de novo em 20/12/2026: Syagrus e demais Arecaceae ausentes; a 'palmeira-sagu' citada é cicadácea (Cycas)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -308,5 +299,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente 20/12/2026. Conferidos nas fontes (Embrapa Doc. 199, MAPA 2012, Plantas para o Futuro NE, Plantas ornamentais da Caatinga, Alvarez & Kiill 2014): luz, rega, solo, poda, propagação, frutificação, frutífera, abelhas, aves, alerta de espinhos — mantidos. Alterações: porte_m ganhou a 2ª fonte (PFN: 8–12 m) → confirmado; frutifera ganhou citação do MAPA p. 9; vaso_ou_chao passou a citar a fonte original da lista urbana (Embrapa Doc. 243, Tabela 1) — Alvarez & Kiill 2014 repete a mesma lista e conta como a mesma fonte (confiança segue confirmado por Drumond 2007 via PFN + Doc. 243); pets: listas ASPCA e MSD conferidas de novo — Syagrus não tem espécie tóxica conhecida nas listas (a queen palm/jerivá não aparece; só há consultas a centro de intoxicação australiano por ingestão de frutos, sem toxicidade estabelecida), então mantido sem_relatos. calcada segue sem_dados: Doc. 243 e Alvarez & Kiill recomendam para arborização urbana, mas nenhuma fonte indica calçada/passeio nem consta em calcada-especies.csv. Observações de independência: o MAPA 2012 teve revisão técnica de M. A. Drumond (autor do Doc. 199) e o capítulo do PFN cita Drumond 2007 para seca e propagação, mas os textos trazem dados de outras referências (Bondar, Rocha 2009, Oliveira et al. 2016), por isso foram mantidos como fontes distintas. Não é ameaçada (ausente de ameacadas.csv) nem há registro de invasora. Fotos: as 5 mostram a palmeira (porte, estipe, frutos, flores), licença CC BY. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para o licuri; o valor 10 m é altura na natureza (Drumond 2007: até 10 m; PFN: 8–12 m). DIVERGENTE: floracao_meses — Embrapa Doc. 199 e MAPA dizem que floresce praticamente o ano todo (Doc. 199 p. 7: cachos de flores sobretudo de maio a agosto); PFN p. 1063 impressa / 1064 do PDF diz floração de julho a outubro; mantido o ano todo (2 fontes), com o pico variando conforme as chuvas de cada local."
+  "revisao_notas": "Revisão independente 20/12/2026. Conferidos nas fontes (Embrapa Doc. 199, MAPA 2012, Plantas para o Futuro NE, Plantas ornamentais da Caatinga, Alvarez & Kiill 2014): luz, rega, solo, poda, propagação, frutificação, frutífera, abelhas, aves, alerta de espinhos — mantidos. Alterações: porte_m ganhou a 2ª fonte (PFN: 8–12 m) → confirmado; frutifera ganhou citação do MAPA p. 9; vaso_ou_chao passou a citar a fonte original da lista urbana (Embrapa Doc. 243, Tabela 1) — Alvarez & Kiill 2014 repete a mesma lista e conta como a mesma fonte (confiança segue confirmado por Drumond 2007 via PFN + Doc. 243); pets: listas ASPCA e MSD conferidas de novo — Syagrus não tem espécie tóxica conhecida nas listas (a queen palm/jerivá não aparece; só há consultas a centro de intoxicação australiano por ingestão de frutos, sem toxicidade estabelecida), então mantido sem_relatos. calcada segue sem_dados: Doc. 243 e Alvarez & Kiill recomendam para arborização urbana, mas nenhuma fonte indica calçada/passeio nem consta em calcada-especies.csv. Observações de independência: o MAPA 2012 teve revisão técnica de M. A. Drumond (autor do Doc. 199) e o capítulo do PFN cita Drumond 2007 para seca e propagação, mas os textos trazem dados de outras referências (Bondar, Rocha 2009, Oliveira et al. 2016), por isso foram mantidos como fontes distintas. Não é ameaçada (ausente de ameacadas.csv) nem há registro de invasora. Fotos: as 5 mostram a palmeira (porte, estipe, frutos, flores), licença CC BY. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para o licuri; o valor 10 m é altura na natureza (Drumond 2007: até 10 m; PFN: 8–12 m). DIVERGENTE: floracao_meses — Embrapa Doc. 199 e MAPA dizem que floresce praticamente o ano todo (Doc. 199 p. 7: cachos de flores sobretudo de maio a agosto); PFN p. 1063 impressa / 1064 do PDF diz floração de julho a outubro; mantido o ano todo (2 fontes), com o pico variando conforme as chuvas de cada local. | Fechamento (21/12/2026): pets rebaixado para sem_dados pela regra de gênero (gênero Syagrus: coquinhos do jerivá relatados como nocivos a cães)."
 }

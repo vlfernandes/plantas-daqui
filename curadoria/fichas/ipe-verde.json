@@ -109,9 +109,18 @@
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 30 — Tabela 05 potencial"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "PDF p. 143 — Quadro 6"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -269,5 +278,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferido na fonte e mantido: luz sol_pleno (guia Embrapa p. 128 'tolerância à sombra: não'; Freitas/UFU: cresce mais a pleno sol; D-Plant ESALQ: heliófita); porte_m 12 (Manual SP Anexo I p. 70 [72] e tabela p. 86 [88]: 6–12 m; PMAU Curitiba Quadro 6 p. 143, porte médio = 8–12 m pelo critério da p. 141 [139]; o Caderno de Encargos de Curitiba, Anexo 4, repete médio 8–12 m — mesma prefeitura, não contado à parte); calcada apta (SP Tabela 05 Chave Arborizar p. 30 [32]; Curitiba Quadro 6 plantio viário; Rio Anexo VII Tabela 1, PDF p. 10, conferida na imagem escaneada: ipe-verde, porte médio 5 a 10 m, flor verde, Dez/Mar); floração dez–mar (SP tabela p. 87 [89], linha conferida pelo layout do PDF: dez–mar na coluna de floração da última linha, a do ipê-verde; Rio; ESALQ); frutificação abr–out (Manual de viveiro p. 62; calendário Embrapa Pantanal, listas de abril a outubro; ESALQ maio–out); solo, propagação, crescimento, abelhas (Bittencourt et al. 2011, só o resumo: abelhas médias e grandes) e borboletas conferidos. pets: seções de tóxicas das listas ASPCA (cães e gatos) e tabela MSD conferidas, sem Cybistax nem Bignoniaceae; gênero sem parente tóxico conhecido; mantido sem_relatos. Mudou: resumo reescrito (tirada a afirmação sem fonte 'coisa rara entre as árvores' e 'verde-claras' — as fontes dizem só 'verde'); texto das citações de pets ajustado ao que foi conferido. DIVERGENTE: porte_m — Manual SP 6–12 m, PMAU Curitiba 8–12 m e D-Plant ESALQ 6–12 m vs. Portaria FPJ Rio porte médio 5–10 m e guia Embrapa p. 128 altura adulta 4–8 m (natureza); mantido 12 m, mais conservador para calçada e fiação. Obs.: no guia Embrapa a germinação é 50–80% na p. 128 e 10–19% na tabela da p. 812 (não afeta campos da ficha). Não consta em ameacadas.csv (Portaria MMA); busca na web não achou relato de invasão nem de toxicidade para animais; alertas sem_dados. Fotos (5, cc-by, iNaturalist) conferidas: todas mostram a planta (flores, folhas, frutos)."
+  "revisao_notas": "Revisão independente (20/12/2026). Conferido na fonte e mantido: luz sol_pleno (guia Embrapa p. 128 'tolerância à sombra: não'; Freitas/UFU: cresce mais a pleno sol; D-Plant ESALQ: heliófita); porte_m 12 (Manual SP Anexo I p. 70 [72] e tabela p. 86 [88]: 6–12 m; PMAU Curitiba Quadro 6 p. 143, porte médio = 8–12 m pelo critério da p. 141 [139]; o Caderno de Encargos de Curitiba, Anexo 4, repete médio 8–12 m — mesma prefeitura, não contado à parte); calcada apta (SP Tabela 05 Chave Arborizar p. 30 [32]; Curitiba Quadro 6 plantio viário; Rio Anexo VII Tabela 1, PDF p. 10, conferida na imagem escaneada: ipe-verde, porte médio 5 a 10 m, flor verde, Dez/Mar); floração dez–mar (SP tabela p. 87 [89], linha conferida pelo layout do PDF: dez–mar na coluna de floração da última linha, a do ipê-verde; Rio; ESALQ); frutificação abr–out (Manual de viveiro p. 62; calendário Embrapa Pantanal, listas de abril a outubro; ESALQ maio–out); solo, propagação, crescimento, abelhas (Bittencourt et al. 2011, só o resumo: abelhas médias e grandes) e borboletas conferidos. pets: seções de tóxicas das listas ASPCA (cães e gatos) e tabela MSD conferidas, sem Cybistax nem Bignoniaceae; gênero sem parente tóxico conhecido; mantido sem_relatos. Mudou: resumo reescrito (tirada a afirmação sem fonte 'coisa rara entre as árvores' e 'verde-claras' — as fontes dizem só 'verde'); texto das citações de pets ajustado ao que foi conferido. DIVERGENTE: porte_m — Manual SP 6–12 m, PMAU Curitiba 8–12 m e D-Plant ESALQ 6–12 m vs. Portaria FPJ Rio porte médio 5–10 m e guia Embrapa p. 128 altura adulta 4–8 m (natureza); mantido 12 m, mais conservador para calçada e fiação. Obs.: no guia Embrapa a germinação é 50–80% na p. 128 e 10–19% na tabela da p. 812 (não afeta campos da ficha). Não consta em ameacadas.csv (Portaria MMA); busca na web não achou relato de invasão nem de toxicidade para animais; alertas sem_dados. Fotos (5, cc-by, iNaturalist) conferidas: todas mostram a planta (flores, folhas, frutos). | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao, curitiba-pmau-2026)."
 }

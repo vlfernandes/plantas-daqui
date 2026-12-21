@@ -180,18 +180,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos (dogs-plant-list e cats-plant-list), conferidas na revisão em 20/12/2026: Byrsonima e Malpighiaceae ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, conferida na revisão em 20/12/2026: Byrsonima e Malpighiaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -244,5 +235,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026 (regras atuais). Confirmados: solo, floracao_meses, frutificacao_meses, frutifera, pets (Byrsonima ausente das listas ASPCA cães/gatos e MSD; gênero sem planta tóxica conhecida), abelhas (Sazan 2014, Tab. II), alertas e fotos (5, todas mostram a planta). Sinonímia conferida: B. orbignyana é sinônimo de B. cydoniifolia na Flora e Funga do Brasil (flora-brasil, via checklist oficial no GBIF); Pott & Pott 1994 ainda tratava as duas como espécies distintas (B. cydoniifolia aparece em 'Outras spp.' na p. impressa 190), mas a canjiqueira do livro é a B. orbignyana, e a Embrapa Pantanal (CT 127, 2025) usa B. cydoniifolia para a mesma planta. Mudanças: tipo arvore→arbusto (Pott 1994 'arbusto a arvoreta', CT 127 'espécie arbustiva', BP 91 'arbusto'; Flora dá Arbusto e Árvore); porte_m confirmado→uma_fonte (a CT 127, Sazan e Teodoro repetem o 1–5 m de Pott & Pott; mesmo grupo = uma fonte); propagacao ganhou Teodoro & Aoki 2024 porque Alexandre 2015 e Silva 2020 são do mesmo grupo da UNEMAT Cáceres (Ikeda-Castrillon) e contam como uma; resumo reescrito (porte 1–5 m). porte_m = 5 é a altura máxima na natureza: nenhum manual de arborização urbana nem fonte de paisagismo dá porte para a espécie. Frutificação: Teodoro & Aoki (dados de campo) dão dez–fev; Pott 1994 dá set–jan e Sazan 2014 dez–abr — mantido dez–fev (núcleo dez–jan comum às três). Alerta 'outro' é sobre ser nativa que domina pastos no Pantanal (Pott 1994; CT 127; Silva 2020 cita a Lei do Pantanal); não é invasora fora da área nem ameaçada (ausente da Portaria MMA 1.783/2026 e de ameacadas.csv). Continua sem fonte para luz, rega, crescimento, calcada, vaso_ou_chao, poda, aves e borboletas → ficha não curada (falta luz)."
+  "revisao_notas": "Revisão 20/12/2026 (regras atuais). Confirmados: solo, floracao_meses, frutificacao_meses, frutifera, pets (Byrsonima ausente das listas ASPCA cães/gatos e MSD; gênero sem planta tóxica conhecida), abelhas (Sazan 2014, Tab. II), alertas e fotos (5, todas mostram a planta). Sinonímia conferida: B. orbignyana é sinônimo de B. cydoniifolia na Flora e Funga do Brasil (flora-brasil, via checklist oficial no GBIF); Pott & Pott 1994 ainda tratava as duas como espécies distintas (B. cydoniifolia aparece em 'Outras spp.' na p. impressa 190), mas a canjiqueira do livro é a B. orbignyana, e a Embrapa Pantanal (CT 127, 2025) usa B. cydoniifolia para a mesma planta. Mudanças: tipo arvore→arbusto (Pott 1994 'arbusto a arvoreta', CT 127 'espécie arbustiva', BP 91 'arbusto'; Flora dá Arbusto e Árvore); porte_m confirmado→uma_fonte (a CT 127, Sazan e Teodoro repetem o 1–5 m de Pott & Pott; mesmo grupo = uma fonte); propagacao ganhou Teodoro & Aoki 2024 porque Alexandre 2015 e Silva 2020 são do mesmo grupo da UNEMAT Cáceres (Ikeda-Castrillon) e contam como uma; resumo reescrito (porte 1–5 m). porte_m = 5 é a altura máxima na natureza: nenhum manual de arborização urbana nem fonte de paisagismo dá porte para a espécie. Frutificação: Teodoro & Aoki (dados de campo) dão dez–fev; Pott 1994 dá set–jan e Sazan 2014 dez–abr — mantido dez–fev (núcleo dez–jan comum às três). Alerta 'outro' é sobre ser nativa que domina pastos no Pantanal (Pott 1994; CT 127; Silva 2020 cita a Lei do Pantanal); não é invasora fora da área nem ameaçada (ausente da Portaria MMA 1.783/2026 e de ameacadas.csv). Continua sem fonte para luz, rega, crescimento, calcada, vaso_ou_chao, poda, aves e borboletas → ficha não curada (falta luz). | Fechamento (21/12/2026): pets rebaixado para sem_dados pela regra de gênero (gênero Byrsonima: casca do murici tóxica em dose alta (mesma regra do murici))."
 }
