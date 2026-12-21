@@ -3,7 +3,7 @@
   "nome": "Pachystachys lutea",
   "nome_popular_principal": "camarão-amarelo",
   "tipo": "arbusto",
-  "resumo": "Arbusto baixo, de cerca de 1 m, com espigas amarelas vistosas de onde saem flores brancas durante boa parte do ano. É fácil de multiplicar por estaca, vai bem em canteiros e em vasos e suas flores são procuradas por beija-flores.",
+  "resumo": "Arbusto baixo, de cerca de 1 m, com espigas amarelas vistosas de onde saem flores brancas durante boa parte do ano. Pega fácil de estaca, fica bonito em canteiros e em vasos, e é citado como planta que atrai beija-flores.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53569411/medium.jpg",
@@ -48,7 +48,7 @@
       },
       {
         "fonte_id": "wisc-hort-pachystachys-lutea",
-        "local": "prefere sol pleno; sombra leve em regiões quentes"
+        "local": "sol pleno (sombra leve em regiões quentes — 'light shade in southern states')"
       },
       {
         "fonte_id": "nparks-pachystachys-lutea",
@@ -74,7 +74,7 @@
       },
       {
         "fonte_id": "wisc-hort-pachystachys-lutea",
-        "local": "manter úmido por igual durante a floração; regar pouco no inverno"
+        "local": "Care: 'Keep plants evenly moist when in bloom'; regar pouco no inverno (em vaso, dentro de casa)"
       }
     ],
     "confianca": "confirmado"
@@ -216,11 +216,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas para cães (dogs-plant-list) e gatos (cats-plant-list), seção Toxic completa (Adam-and-Eve a Yucca), consultadas em 21/12/2026: Pachystachys ausente; nenhuma Acanthaceae na seção tóxica"
+        "local": "listas para cães (dogs-plant-list) e gatos (cats-plant-list), conferidas na revisão em 21/12/2026: Pachystachys ausente; Acanthaceae só aparece na seção Non-Toxic"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Pachystachys e família Acanthaceae ausentes"
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, conferida na revisão em 21/12/2026: Pachystachys e Acanthaceae ausentes"
       }
     ],
     "confianca": "confirmado"
@@ -238,13 +238,9 @@
       {
         "fonte_id": "flmnh-yellow-shrimp-plant",
         "local": "Nectar value: 1/5, 'Hummingbird plant' (pouco néctar; sem citar espécies)"
-      },
-      {
-        "fonte_id": "ufl-lakeco-hummingbird-acanthaceae",
-        "local": "seção Golden Shrimp Plant, em artigo sobre Acanthaceae que atraem beija-flores (sem citar espécies; Flórida)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -258,5 +254,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. ORIGEM: o catálogo (Flora do Brasil) dá a espécie como nativa da Amazônia, mas Florida Museum ('Ecuador to Peru'), NParks ('Peru') e Wisconsin ('El Salvador to Peru') não citam o Brasil — conferir o status de origem na Flora do Brasil (a página do Reflora bloqueou acesso automatizado). DIVERGENTE: porte_m — UF/IFAS dá 0,6–0,9 m na tabela e 0,9–1,2 m na introdução; NParks até 1 m; Florida Museum até 1,2 m; blog UF Lake County 1,2 m; usei 1,0 m. luz: sol_pleno vem de UF/IFAS, Wisconsin e NParks; meia_sombra de UF/IFAS, Florida Museum e Wisconsin. aves: Florida Museum e UF/IFAS Lake County são unidades diferentes da mesma universidade (contei como 2 fontes; rebaixar para uma_fonte se o revisor discordar); Florida Museum diz que o néctar é escasso (1/5) e o blog diz que é farto — divergem. Nenhuma fonte cita espécies de aves nem estudo no Brasil. borboletas: a pista da seleção não se confirmou — fontes de borboletas achadas (UF FFL) tratam de Justicia brandegeana, outra espécie; blog Lake County só diz 'todos os polinizadores'. floracao_meses: único dado é 'o ano todo nos trópicos' (Wisconsin); UF/IFAS e Florida Museum dão primavera a outono na Flórida. Pragas citadas (não são alertas do esquema): cochonilhas e ácaros (UF/IFAS p. 3); pulgões, cochonilhas, ácaros e moscas-brancas (Wisconsin). Fotos: o iNaturalist retornou fotos com o nome do catálogo (não foi preciso sinônimo)."
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO na fonte: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, poda, propagacao, floracao_meses (UF/IFAS FPS452 lido no PDF; Wisconsin, NParks e Florida Museum lidos nas páginas); pets reconferido nas duas listas (ASPCA: Acanthaceae só como não tóxica; MSD: gênero e família ausentes). MUDOU: aves rebaixado de confirmado para uma_fonte — o blog UF/IFAS Lake County fala de beija-flores para a família Acanthaceae em geral e, no trecho da espécie, só diz que atrai 'todos os polinizadores'; fica só o Florida Museum ('Hummingbird plant'). Nenhum estudo brasileiro com beija-flores em P. lutea encontrado. Resumo ajustado para não afirmar mais do que a fonte única sustenta. ORIGEM resolvida: USDA GRIN (grin-pachystachys-lutea) dá a espécie como nativa do Brasil (Acre; Wasshausen 1986), Equador e Peru — coerente com o catálogo (Amazônia). Reflora bloqueou acesso automatizado (não contornado). INVASORA: não — HPWRA (plantpono-hpwra-pachystachys-lutea) classifica como baixo risco (score -4, sem evidência de naturalização) e UF/IFAS diz 'not known to be invasive'. AMEAÇADA: não consta em ameacadas.csv (a lista traz Pachystachys dubiosa EN, outra espécie). alertas segue sem_dados. DIVERGENTE: porte_m — UF/IFAS 0,6–0,9 m (tabela) e 0,9–1,2 m (introdução); NParks até 1 m; Florida Museum até 1,2 m; Wisconsin 0,9–1,8 m (3–6 pés) em clima quente; mantido 1,0 m. DIVERGENTE: aves — Florida Museum diz néctar quase nulo (1/5) e o blog Lake County diz néctar farto. floracao_meses: ano todo só nos trópicos (Wisconsin); UF/IFAS e Florida Museum dão primavera a outono na Flórida. Fotos: as 5 conferidas visualmente (todas mostram a planta), licenças CC; vieram com o nome do catálogo, sem sinônimo. Pragas (não são alertas do esquema): cochonilhas e ácaros (UF/IFAS p. 3)."
 }

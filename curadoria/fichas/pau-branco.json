@@ -31,11 +31,20 @@
     }
   ],
   "luz": {
-    "valor": ["sol_pleno"],
-    "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 414, Características Silviculturais (como Auxemma oncocalyx): espécie heliófila"}
+    "valor": [
+      "sol_pleno"
     ],
-    "confianca": "uma_fonte"
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 414, Características Silviculturais (como Auxemma oncocalyx): espécie heliófila"
+      },
+      {
+        "fonte_id": "girao-2022-ufc-pau-branco",
+        "local": "p. 45 impressa (PDF p. 47), cap. sobre a espécie: a planta é heliófila (citando Araújo Filho 2013 e Coelho 2015, grupo distinto do de Carvalho)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "rega": {
     "valor": null,
@@ -45,8 +54,14 @@
   "porte_m": {
     "valor": 10,
     "citacoes": [
-      {"fonte_id": "fortaleza-manual-arborizacao-2020", "local": "p. 121, Tabela 13 (Árvores de médio porte), item 5: Cordia oncocalyx, pau-branco; p. 11, Glossário: árvore de médio porte = altura entre 5 e 10 m"},
-      {"fonte_id": "uern-caatinga-mudas", "local": "p. 68, Pau-Branco — Descrição: altura entre 8 e 10 m"}
+      {
+        "fonte_id": "fortaleza-manual-arborizacao-2020",
+        "local": "p. 121, Tabela 13 (Árvores de médio porte), item 5: Cordia oncocalyx, pau-branco; p. 11, Glossário: árvore de médio porte = altura entre 5 e 10 m"
+      },
+      {
+        "fonte_id": "uern-caatinga-mudas",
+        "local": "p. 68, Pau-Branco — Descrição: altura entre 8 e 10 m"
+      }
     ],
     "confianca": "confirmado"
   },
@@ -58,17 +73,25 @@
   "calcada": {
     "valor": "apta",
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 415, Produtos e Utilizações — Paisagístico: pode ser usado em paisagismo, particularmente na arborização de ruas estreitas e sob fios elétricos"},
-      {"fonte_id": "fortaleza-manual-arborizacao-2020", "local": "p. 120–121, cap. 7 Espécies indicadas para o plantio em Fortaleza, Tabela 13 (médio porte), item 5: Cordia oncocalyx; p. 68: passeios de 2,00 a 2,40 m podem receber árvores de pequeno ou médio porte (até 8 m)"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 415, Produtos e Utilizações — Paisagístico: pode ser usado em paisagismo, particularmente na arborização de ruas estreitas e sob fios elétricos"
+      },
+      {
+        "fonte_id": "fortaleza-manual-arborizacao-2020",
+        "local": "p. 121, cap. 7 Espécies indicadas para o plantio em Fortaleza, Tabela 13 (médio porte), item 5: Cordia oncocalyx (lista geral do manual, usada no plantio em logradouros públicos, p. 56); p. 68: passeios de 2,00 a 2,40 m podem receber árvores de pequeno ou médio porte (até 8 m)"
+      },
+      {
+        "fonte_id": "girao-2022-ufc-pau-branco",
+        "local": "p. 49 impressa (PDF p. 51): o manual de arborização de Fortaleza (edição anterior) incluiu o pau-branco como opção para plantio em calçadas; árvore adequada à arborização urbana (p. 48 impressa)"
+      }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": true,
-    "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 415, Paisagístico: indicado para arborização de ruas estreitas e sob fios elétricos"}
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -76,40 +99,81 @@
     "confianca": "sem_dados"
   },
   "solo": {
-    "valor": ["profundo", "não muito seco", "sem encharcamento"],
+    "valor": [
+      "profundo",
+      "não muito seco",
+      "sem encharcamento"
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 413, Solos: solos de fertilidade regular a boa, medianamente profundos, não muito secos"},
-      {"fonte_id": "plantas-futuro-nordeste", "local": "cap. 5 Madeireiras/Energéticas, Cordia oncocalyx, p. 799 impressa (PDF p. 800): vários tipos de solo, exceto os extremamente rasos e mal drenados; melhor em solos profundos e não muito secos"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 413, Solos: solos de fertilidade regular a boa, medianamente profundos, não muito secos"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "cap. 5 Madeireiras/Energéticas, Cordia oncocalyx, p. 799 impressa (PDF p. 800): vários tipos de solo, exceto os extremamente rasos e mal drenados; melhor em solos profundos e não muito secos"
+      }
     ],
     "confianca": "confirmado"
   },
   "poda": {
     "valor": "leve",
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 414, Características Silviculturais — Hábito: forma irregular, ramifica desde a base em touceiras de 2 a 3 troncos; precisa de desbrota e desrama para formar o tronco"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 414, Características Silviculturais — Hábito: forma irregular, ramifica desde a base em touceiras de 2 a 3 troncos; precisa de desbrota e desrama para formar o tronco"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "propagacao": {
-    "valor": ["semente"],
+    "valor": [
+      "semente"
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 414, Sementes e Produção de Mudas (dormência tegumentar; emergência lenta, 70 a 100 dias)"},
-      {"fonte_id": "uern-caatinga-mudas", "local": "p. 69–70, Pau-Branco — Modos de propagação (frutos escarificados; germinação in vitro)"},
-      {"fonte_id": "plantas-futuro-nordeste", "local": "cap. 5, Cordia oncocalyx, p. 799 impressa (PDF p. 800): propagação por sementes, com quebra de dormência por escarificação química ou física"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 414, Sementes e Produção de Mudas (dormência tegumentar; emergência lenta, 70 a 100 dias)"
+      },
+      {
+        "fonte_id": "uern-caatinga-mudas",
+        "local": "p. 69–70, Pau-Branco — Modos de propagação (frutos escarificados; germinação in vitro)"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "cap. 5, Cordia oncocalyx, p. 799 impressa (PDF p. 800): propagação por sementes, com quebra de dormência por escarificação química ou física"
+      }
     ],
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": [3, 4, 5, 6, 7, 8],
+    "valor": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 412, Floração: março a agosto no Ceará; maio a agosto no Rio Grande do Norte"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 412, Floração: março a agosto no Ceará; maio a agosto no Rio Grande do Norte"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": [6, 7, 8],
+    "valor": [
+      6,
+      7,
+      8
+    ],
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 412, Frutificação: frutos amadurecem de junho a agosto, com a árvore sem folhas"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 412, Frutificação: frutos amadurecem de junho a agosto, com a árvore sem folhas"
+      }
     ],
     "confianca": "uma_fonte"
   },
@@ -121,15 +185,26 @@
   "pets": {
     "valor": "sem_relatos",
     "citacoes": [
-      {"fonte_id": "aspca-plantas", "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 21/12/2026: Cordia e Auxemma ausentes (da família só aparece Borago officinalis, outro gênero)"},
-      {"fonte_id": "msd-vet-plantas", "local": "tabela Plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), consultada em 21/12/2026: Cordia, Auxemma e Boraginaceae ausentes"}
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 21/12/2026: Cordia e Auxemma ausentes (da família só aparece Borago officinalis, outro gênero)"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela Plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), consultada em 21/12/2026: Cordia, Auxemma e Boraginaceae ausentes"
+      }
     ],
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": ["abelhas nativas (espécies não identificadas nas fontes)"],
+    "valor": [
+      "abelhas nativas (espécies não identificadas nas fontes)"
+    ],
     "citacoes": [
-      {"fonte_id": "mma-guia-abelhas-caatinga", "local": "PDF p. 14 (impressas 26–27), Pau-branco: além de moscas Syrphidae (polinizadoras), algumas espécies de abelhas nativas visitam as flores, sobretudo para coletar néctar; indicado para áreas de criação de abelhas"}
+      {
+        "fonte_id": "mma-guia-abelhas-caatinga",
+        "local": "PDF p. 14 (impressas 26–27), Pau-branco: além de moscas Syrphidae (polinizadoras), algumas espécies de abelhas nativas visitam as flores, sobretudo para coletar néctar; indicado para áreas de criação de abelhas"
+      }
     ],
     "confianca": "uma_fonte"
   },
@@ -145,14 +220,20 @@
   },
   "alertas": {
     "valor": [
-      {"tipo": "outro", "texto": "Não aguenta frio: é para regiões quentes, sem geada."}
+      {
+        "tipo": "outro",
+        "texto": "Não aguenta frio: é para regiões quentes, sem geada."
+      }
     ],
     "citacoes": [
-      {"fonte_id": "embrapa-arboreas-v2", "local": "p. 414, Características Silviculturais: extremamente suscetível ao frio; p. 413, Clima: geadas ausentes na área de ocorrência"}
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 414, Características Silviculturais: extremamente suscetível ao frio; p. 413, Clima: geadas ausentes na área de ocorrência"
+      }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Fotos: o iNaturalist tem 4 fotos licenciadas com o nome do catálogo (Cordia oncocalyx); não foi preciso usar sinônimo. Sinônimo usado nas fontes: Auxemma oncocalyx (Espécies Arbóreas v2 p. 409–415, Alvarez & Kiill 2014 p. 66). Contagem de fontes: o capítulo da UERN repete Carvalho (Espécies Arbóreas) em propagação, mas a altura de 8–10 m é dado próprio; PPF NE é independente. DIVERGENTE: porte_m — 10 m segue a regra do manual urbano (Fortaleza: médio porte, 5–10 m) e UERN (8–10 m); Espécies Arbóreas p. 411 dá até cerca de 12 m na natureza; PPF NE p. 798 impressa dá 6–8 m; o guia MMA de abelhas diz 'médio porte'. DIVERGENTE: crescimento — Espécies Arbóreas p. 414: desenvolvimento lento no campo (mudas lentas, 8–10 meses no viveiro); PPF NE p. 799 impressa: crescimento relativamente rápido no campo; deixado sem_dados. DIVERGENTE: sob_fiacao — Espécies Arbóreas indica sob fios elétricos, mas o manual de Fortaleza (p. 68) só admite árvores de pequeno porte em passeios de 1,50–3,00 m sob rede elétrica, e lista o pau-branco como médio porte (regra geral, não específica da espécie). Calçada: além das duas citações, o guia MMA de abelhas (PDF p. 14) e Alvarez & Kiill 2014 (p. 66, alvarez-kiill-2014-arborizacao-caatinga; lido na cópia já baixada por outro agente, mesmo md5 do PDF do Alice, que não respondeu hoje) citam uso em arborização urbana/espaços verdes de cidades do Semiárido, sem falar em calçada. Luz: só Espécies Arbóreas diz heliófila (UERN e Carvalho pedem canteiro semissombreado só na fase de muda). Rega: nenhuma fonte fala de rega; a espécie vive com até 6 meses de seca (Carvalho p. 413), mas isso não foi convertido em valor. Propagação: Carvalho p. 411 e PPF NE citam boa rebrota de tocos após corte (regeneração, não método de propagação); não incluído. Abelhas: o guia MMA não nomeia espécies; o polinizador principal são moscas Syrphidae (Carvalho p. 412). Não consegui acessar Embrapa Doc. 104 'Flora apícola no Nordeste' (citado pelo guia; infoteca com erro SSL/timeout) nem a revisão de Guimarães, Coelho & Azevedo 2013 (Revista Verde 8(5):31–39; dialnet com ECONNRESET) — podem nomear abelhas e confirmar luz/crescimento. Floração: o guia MMA diz 'estação chuvosa', coerente com mar–ago do Ceará. Frutífera: fruto seco envolto em cálice inflado, dispersão pelo vento; nenhuma fonte diz se é comestível — sem_dados. Ameaçada: não consta em ameacadas.csv (nem como Auxemma); Carvalho p. 414 e o guia MMA dizem que vem sendo eliminada pelo corte e precisa de conservação, mas sem categoria oficial — sem alerta 'ameacada'. Endêmica da Caatinga (CE, RN, PB, PE segundo o catálogo e PPF NE). Pets: ASPCA lista Borago officinalis (Boraginaceae, outro gênero) como tóxica; Cordia não aparece."
+  "revisao_notas": "Revisão 21/12/2026 (revisor independente). CONFIRMADOS na fonte: porte_m (Fortaleza 2020, p. 121 Tab. 13 médio porte + p. 11 glossário 5–10 m; UERN p. 68 8–10 m), solo (Carvalho p. 413; PPF NE p. 799 impressa), poda (Carvalho p. 414), propagação (Carvalho p. 414; UERN p. 69–70, que também usa Araújo et al. 2022; PPF NE), floração/frutificação (Carvalho p. 412), pets (ASPCA cães e gatos e MSD conferidos de novo em 21/12/2026: Cordia/Auxemma ausentes; da família só Borago officinalis na ASPCA), abelhas (guia MMA PDF p. 14: 'algumas espécies de abelhas nativas', sem nomes), alerta de frio (Carvalho p. 413–414). Fotos: as 4 do iNaturalist (nome do catálogo, cc-by) mostram a planta; sinônimo não foi necessário. MUDANÇAS: (1) luz: acrescentada a tese UFC de Girão 2022 (fonte nova, fontes.d/pau-branco-revisao.yaml), p. 45 impressa: heliófila — uma_fonte → confirmado. (2) calçada: mantido 'apta' (confirmado); acrescentada a tese de Girão (p. 49 impressa), que diz que o manual de Fortaleza indicou o pau-branco para calçadas; ressalva: a Tabela 13 do manual atual é a lista geral de espécies indicadas (usada em logradouros públicos), não uma lista exclusiva de calçada. (3) sob_fiacao: true → sem_dados (ver DIVERGENTE). DIVERGENTE: sob_fiacao — Carvalho p. 415 indica 'sob fios elétricos', mas o manual de Fortaleza (p. 68) só admite árvores de pequeno porte em passeios de 1,50–3,00 m sob rede elétrica e classifica o pau-branco como médio porte (p. 121); com porte_m = 10, ficou o valor conservador (sem_dados), como na ficha da cerejeira-do-rio-grande. DIVERGENTE: porte_m — 10 m pelo manual de Fortaleza atual (médio porte, 5–10 m) e UERN (8–10 m); Girão 2022 (PDF p. 51 e 70) diz que uma edição anterior do manual, também de 2020 (39 p.) listava o pau-branco como pequeno porte, 2–4 m; Carvalho p. 411: até ~12 m na natureza; PPF NE p. 798 impressa: 6–8 m. Mantido 10 (mais cauteloso para calçada). DIVERGENTE: crescimento — Carvalho p. 414: lento no campo; PPF NE p. 799 impressa: relativamente rápido; Girão 2022 p. 45 impressa: rápido, cerca de 1 m por ano em solo fértil. Mantido sem_dados. Rega: nenhuma fonte; a espécie aguenta até 6 meses de seca (Carvalho p. 413), não convertido em valor. Frutífera: fruto seco dentro de cálice inflado, dispersão pelo vento; nenhuma fonte diz se é comestível — sem_dados. Girão p. 45 impressa: não resiste a fogo nem a enchentes longas (coerente com 'sem encharcamento'). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (nem como Auxemma); Carvalho p. 414, guia MMA e Guimarães et al. 2013 (resumo) falam em risco pela exploração da madeira, sem categoria oficial — sem alerta 'ameacada'. Invasora: nenhum registro encontrado (endêmica da Caatinga: CE, RN, PB, PE). Não acessados: Guimarães, Coelho & Azevedo 2013 (Revista Verde; dialnet com ECONNRESET de novo) e Embrapa Circ. Téc. 153 (Carvalho 2008, mesmo autor de Espécies Arbóreas)."
 }

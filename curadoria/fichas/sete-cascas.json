@@ -3,7 +3,7 @@
   "nome": "Handroanthus spongiosus",
   "nome_popular_principal": "sete-cascas",
   "tipo": "arvore",
-  "resumo": "O sete-cascas é um ipê de flores amarelas que só existe no Sertão nordestino. O nome vem do tronco, coberto por camadas de casca que se soltam, e a árvore perde as folhas na seca e floresce por poucos dias. Está ameaçado de extinção, por isso plantar mudas de viveiro legal ajuda a conservar a espécie e enfeita praças e jardins do Semiárido.",
+  "resumo": "O sete-cascas é um ipê de flores amarelas que só existe no Nordeste do Brasil, principalmente na Caatinga. O nome vem do tronco, coberto por camadas de casca que se soltam; a árvore perde as folhas na seca e depois floresce por poucos dias. Está ameaçado de extinção, por isso plantar mudas de viveiro legal ajuda a conservar a espécie e enfeita praças e jardins do Semiárido.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406224142/medium.jpeg",
@@ -54,11 +54,11 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 8,
+    "valor": 10,
     "citacoes": [
       {
-        "fonte_id": "silva-2024-mudas-handroanthus-spongiosus",
-        "local": "p. 2, Introdução: pode chegar a 8 m de altura (citando Gentry 1992 e Flora do Brasil)"
+        "fonte_id": "cncflora-handroanthus-spongiosus-2019",
+        "local": "seção Ecologia, Detalhes: árvore de até 10 m de altura (citando Espírito Santo et al. 2013); também no resumo da avaliação"
       }
     ],
     "confianca": "uma_fonte"
@@ -153,7 +153,7 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: Handroanthus e Tabebuia ausentes (da família Bignoniaceae só aparece Jacaranda procera, como não tóxica)"
+        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: Handroanthus e Tabebuia ausentes; da família Bignoniaceae só aparecem Jacaranda procera e Incarvillea delavayi, ambas na lista de não tóxicas"
       },
       {
         "fonte_id": "msd-vet-plantas",
@@ -198,5 +198,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. Fotos: o iNaturalist retornou fotos com o nome do catálogo (Handroanthus spongiosus); não foi preciso usar sinônimo. Uso ornamental conferido (não vira campo, mas sustenta o resumo): alvarez-kiill-2014-arborizacao-caatinga p. 64 (PDF p. 2; sete-cascas como elemento focal no paisagismo) e p. 66 (PDF p. 4; entre as árvores da Caatinga destacadas para arborização de cidades do Semiárido, citando Alvarez et al. 2012); kiill-2016-plantas-ornamentais p. 23 (opção para paisagismo); embrapa-ornamentais-caatinga PDF p. 21, 36 e 48 (flor amarela, casca em camadas que dá o nome). Nenhuma delas indica calçada nem fiação, por isso calcada e sob_fiacao ficaram sem_dados. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para a espécie (conferi calcada-especies.csv, cartilha de João Pessoa e manual de Fortaleza; o de Recife não baixou). Usei a altura na natureza: 8 m (Silva et al. 2024, citando Gentry 1992); o CNCFlora 2019 diz árvore de até 10 m (citando Espírito Santo et al. 2013). floracao_meses: [10, 11] é o período em que as duas fontes concordam; Costa et al. 2019 também têm coletas com flor em maio, agosto, dezembro e janeiro. Silva et al. 2023 (Flora 306:152371, resumo) dizem que as fenofases reprodutivas ocorrem na estação chuvosa (nov-abr), sem separar flor e fruto; o PDF completo (Alice/Embrapa) não abriu. frutificacao_meses: Silva et al. 2024 confirmam frutos maduros em novembro (Pernambuco). abelhas: a pista da seleção não foi confirmada — não achei fonte que cite visitantes ou polinizadores desta espécie (só de outros ipês); ficou sem_dados. luz: o viveiro de Silva et al. 2024 usou 50% de sombra para as mudas, o que não muda o sol pleno da planta adulta (heliófita, CNCFlora). Os PDFs de Embrapa (Alice/Infoteca) estavam fora do ar nesta sessão: Alvarez & Kiill 2014 e Kiill 2016 foram lidos de cópias já baixadas na sessão por outros agentes a partir das URLs registradas; a tese de Silva (UEFS 2023, Alice doc 1171684), que pode ter fenologia e propagação, ficou sem leitura."
+  "revisao_notas": "Revisão 21/12/2026. Confirmados nas fontes: luz sol_pleno (CNCFlora: heliófita); solo arenoso (Ferreira et al. 2011, p. 2: ocorre em solos argilosos, francos e arenosos, com preferência pelos arenosos; Silva et al. 2024, p. 2, citando Gentry e Flora do Brasil — fontes independentes); propagacao semente (Silva et al. 2024: mudas de sementes de frutos maduros colhidos em novembro de 2019, sob tela de 50% de interceptação de luz, 180 dias); floracao_meses [10, 11] (CNCFlora citando Oliveira 2010; Costa et al. 2019: flores em maio, agosto e de outubro a janeiro em PE); frutificacao_meses [11, 12, 1, 2] (Costa et al. 2019); alerta ameacada EN (Portaria MMA 1.783/2026, nº 715, e ameacadas.csv; CNCFlora 2019 EN). pets sem_relatos conferido nas duas listas (ASPCA cães e gatos, MSD) em 21/12/2026; nenhum gênero tóxico conhecido próximo. O PDF de Ferreira et al. 2011 (site da SEB fora do ar nesta sessão) foi conferido numa cópia baixada da URL registrada por outro agente na mesma sessão. Mudanças: (1) resumo — dizia que a espécie 'só existe no Sertão nordestino', mas o CNCFlora e a Flora do Brasil (catálogo) registram também áreas de transição com Cerrado e Mata Atlântica (inclusive Salvador e sul da Bahia); corrigido para 'Nordeste do Brasil, principalmente na Caatinga'. (2) porte_m 8 → 10. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para a espécie (calcada-especies.csv sem registro; Alvarez & Kiill 2014 e Kiill 2016 indicam uso em paisagismo sem altura); as duas fontes de altura na natureza divergem: Silva et al. 2024 dizem que pode chegar a 8 m (citando Gentry 1992 e Flora do Brasil) e o CNCFlora 2019 diz árvore de até 10 m (citando Espírito Santo et al. 2013). Sem como resolver (Flora do Brasil bloqueou acesso automático), fiquei com o valor mais conservador, 10 m. (3) pets — local da ASPCA corrigido: além de Jacaranda procera, aparece também Incarvillea delavayi (Bignoniaceae), ambas como não tóxicas. Mantidos sem_dados: rega, crescimento, calcada, sob_fiacao, vaso_ou_chao, poda, frutifera, abelhas, aves, borboletas (Silva et al. 2024 citam uso em 'arborização urbana' de forma genérica, sem indicar calçada; não basta para calcada apta). Não é conhecida como invasora. Fotos: as 5 são de observações de grau de pesquisa de Handroanthus spongiosus no iNaturalist (cc-by) e mostram a árvore em flor ou as flores; não foi preciso usar sinônimo. Não usei fontes novas."
 }
