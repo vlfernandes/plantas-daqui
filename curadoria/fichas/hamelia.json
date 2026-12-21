@@ -72,15 +72,15 @@
     "confianca": "confirmado"
   },
   "porte_m": {
-    "valor": 2.5,
+    "valor": 3.7,
     "citacoes": [
       {
         "fonte_id": "ufl-ifas-fps237-hamelia-patens",
-        "local": "p. 2, Description: Height 6 to 12 feet (1,8–3,7 m), Flórida"
+        "local": "p. 2, Description: Height 6 to 12 feet (1,8–3,7 m); p. 1: 8 a 12 pés sem apoio (Flórida, cultivo)"
       },
       {
         "fonte_id": "ufl-gardening-solutions-firebush",
-        "local": "pode chegar a 15 pés no sul da Flórida, mas é facilmente mantido entre 5 e 8 pés (1,5–2,4 m)"
+        "local": "Characteristics: pode chegar a 15 pés no sul da Flórida, mas é facilmente mantido entre 5 e 8 pés (1,5–2,4 m) com poda"
       }
     ],
     "confianca": "uma_fonte"
@@ -192,9 +192,13 @@
       {
         "fonte_id": "ufl-ifas-fps237-hamelia-patens",
         "local": "p. 1 e p. 3, Flower: year-round flowering (Flórida, EUA)"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-hamelia-patens",
+        "local": "Description: floresce o ano todo no habitat tropical (como anual em clima temperado, só verão–outono)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "frutificacao_meses": {
     "valor": [
@@ -228,7 +232,7 @@
       },
       {
         "fonte_id": "ncsu-toolbox-hamelia-patens",
-        "local": "campo Fruit/Edibility: frutos comestíveis, mas pouco usados pelo gosto residual"
+        "local": "campos Edibility (frutos comestíveis, mas pouco usados pelo gosto residual) e Fruit Value To Gardener: Edible"
       }
     ],
     "confianca": "confirmado"
@@ -238,11 +242,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas Plants Toxic / Non-Toxic to Dogs e to Cats (páginas dogs-plant-list e cats-plant-list), consultada em 20/12/2026: Hamelia / firebush ausente; da família Rubiaceae só Gardenia aparece como tóxica e Ixora como não tóxica"
+        "local": "listas Plants Toxic / Non-Toxic to Dogs e to Cats (dogs-plant-list e cats-plant-list, 985 entradas), conferidas na revisão em 20/12/2026: Hamelia / firebush ausente; da família Rubiaceae só Gardenia aparece como tóxica e Ixora como não tóxica"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "página Plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Hamelia e Rubiaceae ausentes"
+        "local": "página Plantas domésticas e ornamentais tóxicas para animais, conferida na revisão em 20/12/2026: Hamelia e Rubiaceae ausentes"
       }
     ],
     "confianca": "confirmado"
@@ -280,7 +284,7 @@
     "citacoes": [
       {
         "fonte_id": "ufl-gardening-solutions-firebush",
-        "local": "flores atraem borboletas, incluindo zebra longwing (Heliconius charithonia) e gulf fritillary (Agraulis vanillae), Flórida"
+        "local": "Characteristics: flores atraem borboletas, incluindo zebra longwing e gulf fritillary (só nomes populares na fonte; correspondem a Heliconius charithonia e Agraulis/Dione vanillae), Flórida"
       },
       {
         "fonte_id": "ncsu-toolbox-hamelia-patens",
@@ -296,5 +300,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — NCSU (Carolina do Norte, cultivo como anual) dá 0,3–0,9 m; UF/IFAS dá 1,8–3,7 m e até ~4,5 m no sul da Flórida. DIVERGENTE: crescimento — NCSU diz Medium, UF/IFAS diz fast. DIVERGENTE: rega — UF Gardening Solutions diz tolerante à seca depois de estabelecida. Alertas: a avaliação de risco HPWRA (Plant Pono/CGAPS, Havaí, 2008) classifica a espécie como 'High Risk' de invasão e diz que escapou de cultivo em outras regiões, sem citar quais; não virou alerta porque a espécie é nativa em todo o Brasil — revisor decide. Nome popular: o catálogo (Flora do Brasil) dá 'valmoura' e 'mato-de-oreção'; não achei fonte brasileira para 'hamélia' ou 'flor-de-fogo'. Todas as fontes de cultivo são dos EUA; nenhuma fonte brasileira de cultivo encontrada."
+  "revisao_notas": "Revisão 20/12/2026. Conferi as três fontes web (UF/IFAS FPS-237, UF Gardening Solutions, NCSU Toolbox) e as listas ASPCA e MSD; nada sobre a espécie na biblioteca local nem em ameacadas.csv (não ameaçada). Confirmados: luz, rega, solo, propagacao, frutifera, pets (sem_relatos: ausente nas duas listas; gênero Hamelia sem planta tóxica conhecida; busca web sem relato de toxicidade em cães/gatos), aves, crescimento, poda, vaso_ou_chao, frutificacao_meses, borboletas, fotos (todas mostram a planta). Obs.: FPS-237 e Gardening Solutions são do mesmo grupo (UF/IFAS) e contam como uma fonte; luz e solo seguem confirmados pela NCSU. Mudanças: porte_m 2,5 → 3,7 m (2,5 não aparece em nenhuma fonte; usei o topo da faixa de cultivo da FPS-237, 6–12 pés, como nas demais fichas); floracao_meses ganhou a NCSU (floresce o ano todo no habitat tropical) → confirmado; citação de borboletas corrigida (a fonte dá só os nomes populares em inglês); local da NCSU em frutifera corrigido. DIVERGENTE: porte_m — UF/IFAS 1,8–3,7 m (até ~4,5 m no sul da Flórida, 1,5–2,4 m com poda); NCSU 3–4,5 m no habitat nativo e 0,3–0,9 m como anual em clima temperado. DIVERGENTE: crescimento — UF/IFAS diz fast, NCSU diz Medium; mantido rapido (uma_fonte), coerente com clima tropical. DIVERGENTE: rega — UF Gardening Solutions diz tolerante à seca depois de estabelecida; FPS-237 dá tolerância moderada e diz que cresce melhor bem suprida de umidade, NCSU indica solo úmido; mantido media (mais conservador). Invasora: a HPWRA (plantpono-hpwra-hamelia-patens, 2008) classifica como High Risk (nota 7) para o Havaí, onde não está naturalizada, e diz que escapou de cultivo em outras regiões tropicais, sem nomeá-las; a FPS-237 diz 'not known to be invasive'. Sem invasão documentada em local nomeado, não virou alerta. Nome popular: valmoura (Flora do Brasil); não achei fonte brasileira para 'hamélia'/'flor-de-fogo'. Todas as fontes de cultivo são dos EUA."
 }

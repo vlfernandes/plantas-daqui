@@ -3,7 +3,7 @@
   "nome": "Capsicum baccatum",
   "nome_popular_principal": "pimenta dedo-de-moça",
   "tipo": "arbusto",
-  "resumo": "Arbusto de cerca de 1 metro, nativo do Brasil, que reúne pimentas muito usadas na cozinha, como a dedo-de-moça, a cambuci e a cumari. Dá frutos vermelhos e picantes, cabe em vaso e, na forma de frutos pequenos (cumari), atrai passarinhos que comem os frutos maduros.",
+  "resumo": "Arbusto nativo do Brasil, de cerca de 1 metro de altura, que dá origem a pimentas muito usadas na cozinha, como a dedo-de-moça, a cambuci e a cumari. A dedo-de-moça tem frutos compridos que ficam vermelhos e têm ardência média; já os frutinhos maduros da cumari caem fácil e servem de comida para passarinhos.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10994621/medium.jpeg",
@@ -43,24 +43,15 @@
     "citacoes": [
       {
         "fonte_id": "ufv-ficha-pimentas-capsicum",
-        "local": "p. 13, Pimenta Dedo-de-Moça (Capsicum baccatum), item Luz: precisa de sol pleno para produzir bem"
-      },
-      {
-        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
-        "local": "p. 12, 'Planejamento, local, sol e época de plantio' (pimenteiras Capsicum em geral): luz ao longo de todo o dia, evitar sombra de construções e árvores; toleram leve sombreamento"
-      }
-    ],
-    "confianca": "confirmado"
-  },
-  "rega": {
-    "valor": "media",
-    "citacoes": [
-      {
-        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
-        "local": "p. 16, 'Cuidados com as plantas' (pimenteiras Capsicum em geral): irrigação diária ou a cada 2–3 dias conforme solo e clima; sem água há queda de flores e frutos, e o excesso também prejudica (p. 12: muito sensíveis a encharcamento)"
+        "local": "p. 12–13, Pimenta Dedo-de-Moça (Capsicum baccatum), item Luz: precisa de sol pleno para boa produção"
       }
     ],
     "confianca": "uma_fonte"
+  },
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 1.0,
@@ -71,7 +62,7 @@
       },
       {
         "fonte_id": "ufv-ficha-pimentas-capsicum",
-        "local": "p. 13, Pimenta Dedo-de-Moça (Capsicum baccatum), item Tamanho da planta: 0,5 a 1,20 m de altura"
+        "local": "p. 12–13, Pimenta Dedo-de-Moça (Capsicum baccatum), item Tamanho da planta: entre 0,5 m e 1,20 m de altura"
       },
       {
         "fonte_id": "embrapa-ct172-pimentas",
@@ -91,28 +82,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": "ambos",
-    "citacoes": [
-      {
-        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
-        "local": "p. 5 (pimenteiras podem ser cultivadas em vasos para ornamentar casas e jardins), p. 14 (cultivo em pequenas quantidades em vasos) e p. 16 (transplante para o campo ou para vasos)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "solo": {
-    "valor": [
-      "bem drenado",
-      "fértil",
-      "rico em matéria orgânica"
-    ],
-    "citacoes": [
-      {
-        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
-        "local": "p. 12 (pimenteiras Capsicum em geral): área que não encharque, solos férteis e ricos em matéria orgânica; p. 11: caule apodrece em contato com solo úmido"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "poda": {
     "valor": null,
@@ -125,15 +102,15 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
-        "local": "p. 15, 'As mudas': mudas produzidas de sementes em bandejas, germinação em 1 a 2 semanas, mudas prontas em 45–60 dias"
+        "fonte_id": "epamig-ia235-cultivo-pimenta",
+        "local": "PDF p. 2: sementes de pimenta produzidas pelos agricultores ou extraídas de frutos maduros; a 'Dedo-de-moça' e a 'Cambuci' podem ser obtidas de empresas produtoras de sementes"
       },
       {
-        "fonte_id": "epamig-ia235-cultivo-pimenta",
-        "local": "PDF p. 2: sementes de pimenta produzidas pelos agricultores ou extraídas de frutos maduros; 'Dedo-de-moça' e 'Cambuci' vendidas por empresas de sementes"
+        "fonte_id": "embrapa-ct172-pimentas",
+        "local": "p. 14 e p. 27: sementes da cultivar de dedo-de-moça BRS Mari comercializadas por empresas de sementes"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "floracao_meses": {
     "valor": null,
@@ -150,11 +127,15 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-ct172-pimentas",
-        "local": "p. 8–9, tipos 'Dedo-de-moça' (tempero fresco, pimenta calabresa) e 'Cumari' (consumida fresca ou em conserva)"
+        "local": "p. 8–9, tipos 'Dedo-de-moça' (tempero fresco, pimenta calabresa; C. baccatum var. pendulum) e 'Cumari' (consumida fresca ou em conservas)"
       },
       {
         "fonte_id": "epamig-ia235-cultivo-pimenta",
         "local": "PDF p. 8–9, 'Dedo-de-moça' (uma das pimentas mais consumidas no Brasil) e 'Cumari' (usada em conservas)"
+      },
+      {
+        "fonte_id": "ufv-ficha-pimentas-capsicum",
+        "local": "p. 13, Pimenta Dedo-de-Moça (Capsicum baccatum), item Uso da pimenta: usada na alimentação, fresca ou em conservas"
       }
     ],
     "confianca": "confirmado"
@@ -192,7 +173,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Fruto picante: causa ardor na boca e na pele ao contato."
+        "texto": "Fruto picante: a dedo-de-moça arde de forma moderada e a cumari arde bastante."
       },
       {
         "tipo": "alergia",
@@ -201,17 +182,21 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
-        "local": "p. 3 (pimenta causa ardor ou queimação em contato com a boca ou a pele) e p. 6 (algumas pessoas podem ser alérgicas às pimentas: formigamento na língua, irritação na pele, tosse, coriza)"
+        "fonte_id": "embrapa-ct172-pimentas",
+        "local": "p. 8–9: pungência média da dedo-de-moça (25 mil SHU) e alta da cumari; p. 19: BRS Mari 96 mil SHU"
       },
       {
-        "fonte_id": "embrapa-ct172-pimentas",
-        "local": "p. 8–9: pungência média do tipo dedo-de-moça (25 mil SHU; BRS Mari 96 mil SHU, p. 19) e alta da cumari"
+        "fonte_id": "epamig-ia235-cultivo-pimenta",
+        "local": "PDF p. 8–9: 'Dedo-de-moça' com pungência suave; 'Cumari' com pungência elevada"
+      },
+      {
+        "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
+        "local": "p. 6: algumas pessoas podem ser alérgicas às pimentas Capsicum, sobretudo às mais picantes (formigamento na língua, irritação na pele, tosse, coriza); a dedo-de-moça aparece na mesma página, na escala de Scoville"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão"
+  "revisao_notas": "Revisão independente (20/12/2026). As 4 fontes foram baixadas e conferidas no texto (EPAMIG IA 235, Embrapa CT 172, ficha UFV, cartilha UFRRJ). Confirmados: porte_m 1 m (EPAMIG p. 8 'cerca de 1 m'; UFV 0,5–1,2 m; BRS Mari 90 cm), tipo arbusto (Flora: Arbusto), frutífera, aves (EPAMIG p. 9, cumari = C. baccatum var. baccatum/praetermissum, mesma espécie; a dedo-de-moça, var. pendulum, não é citada para aves) e as 5 fotos (flores, frutos e planta compatíveis com C. baccatum; CC0/CC BY/CC BY-SA, iNaturalist). Mudanças: (1) a cartilha UFRRJ dá recomendações de cultivo para pimentas Capsicum em geral (gênero com espécies de 1 a 4 m e exigências diferentes), não para C. baccatum; por isso saiu de luz (fica só UFV, uma_fonte) e rega, vaso_ou_chao e solo, que dependiam só dela, foram para sem_dados. Foi mantida apenas no alerta de alergia, por ser um aviso de cautela e a cartilha incluir explicitamente a dedo-de-moça na mesma página. (2) propagacao: saiu a UFRRJ; ficam EPAMIG e Embrapa CT 172, que têm autora em comum (C. S. da C. Ribeiro, programa Capsicum da Embrapa Hortaliças) e contam como um grupo → uma_fonte. Pelo mesmo motivo, frutífera ganhou a ficha UFV (p. 13) como fonte independente. (3) alertas: texto do alerta de ardor ajustado ao que as fontes dizem da espécie (dedo-de-moça moderada, cumari alta); a parte 'ardor na pele' vinha da definição genérica de pimenta. (4) resumo reescrito: tirado 'cabe em vaso' (sem fonte para a espécie) e 'frutos picantes' generalizado (a cambuci tem frutos doces ou pouco picantes, EPAMIG p. 9). (5) locais da UFV corrigidos para p. 12–13. pets segue sem_dados: nenhuma fonte trata da espécie; o gênero inclui pimentas ornamentais (C. annuum) e não se aceita sem_relatos por ausência. Não é ameaçada (só C. friburgense consta em ameacadas.csv, EN) e não foi achada fonte que a aponte como invasora. Nenhuma fonte nova foi usada. Nota: fontes de cultivo específicas para C. baccatum (rega, solo, vaso) não foram encontradas na biblioteca nem em busca rápida; os guias da Embrapa também tratam Capsicum em geral."
 }

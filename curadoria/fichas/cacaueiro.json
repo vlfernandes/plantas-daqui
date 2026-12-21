@@ -3,7 +3,7 @@
   "nome": "Theobroma cacao",
   "nome_popular_principal": "cacaueiro",
   "tipo": "arvore",
-  "resumo": "Árvore pequena da Amazônia que dá o cacau: frutos que nascem colados no tronco, com polpa branca agridoce boa para sucos e geleias e sementes que viram chocolate. Vive bem à sombra de árvores maiores, o que a torna uma boa escolha para quintais úmidos e quentes com outras frutíferas.",
+  "resumo": "Árvore pequena da Amazônia que dá o cacau: os frutos nascem direto no tronco e nos galhos grossos, com uma polpa branca e doce que vira suco e geleia, e sementes que são a base do chocolate. Cresce bem à sombra de árvores maiores, por isso combina com quintais quentes e úmidos junto de outras frutíferas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30611320/medium.jpeg",
@@ -173,9 +173,13 @@
       {
         "fonte_id": "msd-vet-chocolate",
         "local": "Chocolate Toxicosis in Animals (revisão 09/2024, consultado em 20/12/2026): chocolate vem das sementes torradas de Theobroma cacao; teobromina e cafeína intoxicam sobretudo cães; mortes de animais que comeram cobertura (mulch) de casca de semente de cacau"
+      },
+      {
+        "fonte_id": "plantpono-hpwra-theobroma-cacao",
+        "local": "p. 1 (questão 405, Toxic to animals: sim) e p. 8 (cita Drolet et al. 1984: cão morto após comer cobertura de casca de semente de cacau, por teobromina); p. 22, resumo: \"Toxic to cats & dogs\" (WRA de 13/08/2018, consultado em 20/12/2026)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": null,
@@ -196,18 +200,22 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "As sementes (e o chocolate feito com elas) são tóxicas para cães; não deixe o cachorro comer frutos caídos ou cascas de semente."
+        "texto": "As sementes do cacau (base do chocolate) e as cascas delas têm substâncias tóxicas para cães e gatos; não deixe o animal comer sementes nem cobertura de casca de cacau."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "msd-vet-chocolate",
-        "local": "Chocolate Toxicosis in Animals: sementes de T. cacao, teobromina; cães; casca de semente usada como cobertura de solo"
+        "local": "Chocolate Toxicosis in Animals (revisão 09/2024): chocolate vem das sementes torradas de T. cacao; teobromina e cafeína; intoxicação mais comum em cães, muitas espécies suscetíveis; mortes de animais que comeram cobertura de casca de semente de cacau"
+      },
+      {
+        "fonte_id": "plantpono-hpwra-theobroma-cacao",
+        "local": "p. 8 (questão 405) e p. 22: tóxica para cães e gatos; casca de semente usada como cobertura de solo matou um cão (Drolet et al. 1984)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — Cartilha CEPLAC p. 5 do PDF: 2,5–3 m em cultivo (até 5 m em planta de semente; até 20 m na mata); Shanley p. 228: árvore de 10 a 12 m (sem dizer se é em cultivo); nenhum manual de arborização urbana cita a espécie; mantido 3 m (fonte de cultivo)."
+  "revisao_notas": "Revisão 20/12/2026. Confirmado nas fontes (PDFs abertos): luz (Cartilha CEPLAC p. 5 e 22–24 do PDF; Silva & Carvalho 1986 p. 444–445), porte_m 3 m (Cartilha p. 5: 2,5–3 m em cultivo), solo (p. 17), poda leve (p. 37–41: poda de formação e manutenção, retirando ramos sombreados/improdutivos; 'leve' é a leitura mais próxima, a fonte não usa a palavra), propagacao (BT 202 p. 10 e 24 do PDF; Cartilha p. 19–22), frutificação o ano todo (Cartilha p. 73, calendário do Pará), frutifera (Cartilha p. 12; Shanley p. 228). Fotos conferidas: todas mostram a planta. Mudanças: pets passou a confirmado com a HPWRA (Plant Pono, 2018), que diz explicitamente 'tóxica para cães e gatos' para T. cacao; alerta reescrito para não afirmar o que a fonte não diz (frutos caídos) e ganhou a 2ª fonte (confirmado); resumo reescrito ('agridoce' trocado por 'doce', como na Cartilha p. 12: polpa rica em açúcares). Floração ficou sem_dados (a Cartilha p. 73 só diz que a floração ocorre 120–150 dias antes da colheita; não dá meses). calcada sem_dados: espécie ausente de calcada-especies.csv e dos manuais da biblioteca. Não consta em ameacadas.csv. Invasora: HPWRA dá risco baixo (escore −2); naturalizada em Porto Rico e citada em listas de daninhas, mas sem impacto comprovado fora da área nativa — sem alerta de invasora. DIVERGENTE: porte_m — Cartilha CEPLAC p. 5 do PDF: 2,5–3 m em cultivo (até 5 m em planta de semente; até 20 m na mata); Shanley p. 228: árvore de 10 a 12 m (sem dizer se é em cultivo); HPWRA p. 7 (citando Lim 2012): geralmente 4–8 m, raramente 20 m; nenhum manual de arborização urbana cita a espécie; mantido 3 m (fonte de cultivo)."
 }

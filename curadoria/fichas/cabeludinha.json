@@ -44,7 +44,7 @@
     "citacoes": [
       {
         "fonte_id": "guimaraes-2018-cabeludinha-sombreamento",
-        "local": "Discussão — a espécie é descrita como 'esciófita ou heliófita' (citando Lorenzi 2009), e as mudas jovens preferem ambiente parcialmente sombreado (50% de sombra recomendados no viveiro)"
+        "local": "Discussão — 'Apesar de ser esciófita ou heliófita (Lorenzi 2009)': tolera sombra ou sol; plântulas cresceram melhor com ~50–60% de sombreamento (dado de viveiro, citação secundária de Lorenzi)"
       }
     ],
     "confianca": "uma_fonte"
@@ -191,6 +191,10 @@
       {
         "fonte_id": "guimaraes-2018-cabeludinha-sombreamento",
         "local": "Introdução — frutos ricos em vitamina C, apreciados para consumo in natura"
+      },
+      {
+        "fonte_id": "sp-viveiros-arvores-c",
+        "local": "ficha Cabeludinha (Myrciaria glazioviana) — tipo: nativa, frutífera"
       }
     ],
     "confianca": "confirmado"
@@ -200,11 +204,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic to Dogs/Cats' e 'Plants Non-Toxic to Dogs/Cats' (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Myrciaria, Plinia e cabeludinha ausentes; de Myrtaceae só Eucalyptus (tóxico) e Callistemon (não tóxico)"
+        "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats' (dogs-plant-list e cats-plant-list), conferidas em 20/12 e 21/12/2026: Myrciaria, Plinia e cabeludinha ausentes; de Myrtaceae só Eucalyptus (tóxico) e Callistemon (não tóxico)"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Myrciaria, Plinia e qualquer Myrtaceae ausentes"
+        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', conferida em 20/12 e 21/12/2026: Myrciaria, Plinia e qualquer Myrtaceae ausentes"
       }
     ],
     "confianca": "confirmado"
@@ -240,6 +244,6 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão. NOME: a ESALQ (SPR31) trata a cabeludinha como Plinia glomerata (sin. Eugenia tomentosa, Phyllocalyx tomentosus); POWO/WFO registram que M. glomerata foi aplicado a M. glazioviana por autores brasileiros — a descrição (arvoreta de 3–5 m, folhas pilosas por baixo, fruto peludo) bate com a cabeludinha, mas conferir. DIVERGENTE: floracao_meses — ESALQ ago–set (SP); Pesagro 'início da primavera' (RJ); Prefeitura de SP (sp-viveiros-arvores-c) maio/junho. frutificacao_meses: valor = meses com ≥2 fontes (out: ESALQ+Pref. SP; nov: ESALQ+Pesagro); ESALQ dá set–nov, Pesagro nov–dez (RJ). porte_m: Pref. SP dá 3–6 m; Rodriguésia 2018 'arbusto de 3 m'. luz: única fonte é nota científica citando Lorenzi 2009 ('esciófita ou heliófita'), mapeado para sol_pleno+meia_sombra — conferir. Mudas: UTFPR (Rezzadori 2021, dissertação) diz que mudas não devem ser formadas a pleno sol. ameacada: não consta em ameacadas.csv (Rodriguésia a chama de 'muito rara'). aves/abelhas: ATLANTIC-FRUGIVORY (CSV 2018_04_d18) sem registros de M. glazioviana/Plinia glomerata; nenhuma fonte sobre abelhas. vaso: nenhuma fonte encontrada."
+  "revisado_em": "2026-12-21",
+  "revisao_notas": "revisão 21/12/2026 — conferidos todos os campos nas fontes: CPFL p. 17 (altura média 4 m, nativa, lista 'lado oposto à rede elétrica' do guia de arborização viária → porte 4, calcada apta, sob_fiacao false); ESALQ SPR31 pp. 11–13 (3–5 m, solo, crescimento lento no campo, fenologia, sementes, sujeira dos frutos); Pesagro nº 18 pp. 1–4 (M. glazioviana nomeada; semente, poda de formação/limpeza, produção nov–dez no RJ, consumo fresco); Rodriguésia 2018 (luz, vitamina C); Pref. SP viveiros (3–6 m, frutos em outubro, frutífera); ASPCA cães/gatos e MSD reconferidas em 21/12/2026 — Myrciaria/Plinia ausentes. Alterações: só textos de 'local' (luz, pets) e +1 citação em frutifera (Pref. SP); nenhum valor mudou. NOME: a ESALQ chama a cabeludinha de 'Plinia glomerata (Cambess.)' e lista sinônimos (Eugenia tomentosa Cambess., Phyllocalyx tomentosus) que o GBIF/Flora atual põe em Eugenia puberula; já Eugenia cabelludo/M. glomerata aparecem no GBIF ligados a M. glazioviana (var. glazioviana). A descrição da ESALQ (arvoreta 3–5 m, folhas muito pilosas por baixo, sépalas lanosas, nome 'cabeludinha') é a da cabeludinha cultivada; mantida, mas o nome da ESALQ é taxonomicamente confuso. luz: única fonte é citação secundária (Lorenzi 2009) numa nota sobre plântulas; mantido sol_pleno+meia_sombra como uma_fonte. DIVERGENTE: floracao_meses — ESALQ ago–set (SP); Pesagro 'início da primavera' (RJ); Pref. SP maio/junho; mantido ago–set (uma_fonte). frutificacao_meses: out (ESALQ+Pref. SP) e nov (ESALQ+Pesagro); ESALQ dá set–nov, Pesagro nov–dez. porte_m: manual CPFL (4 m) tem prioridade; Pref. SP 3–6 m, Rodriguésia 'arbusto de 3 m'. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1783/2026); Rodriguésia cita 'muito rara' (Oliveira Filho et al. 2008), sem categoria oficial. Invasora: nenhuma fonte encontrada (ESALQ só cita introdução na Califórnia e Flórida). Fotos: as 5 mostram a planta (folhas, porte, fruto). Sem dados: rega, vaso_ou_chao, abelhas, aves (ATLANTIC-FRUGIVORY sem registros), borboletas."
 }

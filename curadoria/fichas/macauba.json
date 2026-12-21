@@ -73,11 +73,11 @@
     "confianca": "confirmado"
   },
   "crescimento": {
-    "valor": "medio",
+    "valor": "lento",
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 357, Crescimento e Produção: crescimento moderado, cerca de 0,50 m de altura por ano (Lopez et al., 1987)"
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 474, ficha Acrocomia aculeata, Plantio: velocidade relativa de crescimento lento (também na tabela de atributos, p. 810; legenda p. 834)"
       }
     ],
     "confianca": "uma_fonte"
@@ -220,15 +220,20 @@
   },
   "abelhas": {
     "valor": [
-      "Lestrimelitta limao (abelha-limão)"
+      "Apis mellifera (abelha-europeia/africanizada)",
+      "Trigona spinipes (arapuá)"
     ],
     "citacoes": [
       {
+        "fonte_id": "delima-2018-acrocomia-review",
+        "local": "pp. 155-156 (tratamento de A. aculeata): polinização principalmente por besouros; Apis mellifera e Trigona spinipes coletam pólen e são polinizadoras ocasionais (raramente visitam flores femininas)"
+      },
+      {
         "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 354, Vetor de polinização: diversas espécies de abelhas, com destaque para a abelha-iraxim ou abelha-limão (Lestrimelitta limao) (Kuhlmann & Kuhn, 1947); p. 357, Apícola: excelente pasto apícola, néctar e muito pólen"
+        "local": "p. 354, Vetor de polinização: diversas espécies de abelhas; p. 357, Apícola: excelente pasto apícola, com néctar e pólen em grande quantidade (Kuhlmann & Kuhn, 1947)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "aves": {
     "valor": [
@@ -243,15 +248,11 @@
       },
       {
         "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 354, Dispersão de frutos e sementes: zoocórica, por vários animais, entre eles emas e araras (Pott & Pott, 1994; só nomes populares)"
+        "local": "p. 354, Dispersão de frutos e sementes: zoocórica, por vários animais, entre eles emas e araras (Pott & Pott, 1994); p. 358, Plantios com finalidade ambiental: araras, baitacas, papagaios e periquitos apreciam a polpa (Kuhlmann & Kuhn, 1947)"
       },
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 474, ficha Acrocomia aculeata: dispersão por mamíferos e araras"
-      },
-      {
-        "fonte_id": "atlantic-frugivory",
-        "local": "objeto atlantic_frugivory do pacote atlanticr (data/atlantic_frugivory.rda), plant_species = Acrocomia aculeata: 4 registros, só mamíferos (Dasyprocta leporina, Tapirus terrestris), nenhuma ave; conferido em 20/12/2026"
       }
     ],
     "confianca": "confirmado"
@@ -281,6 +282,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: crescimento (Espécies Arbóreas v3 p. 357: moderado, 0,5 m/ano; Recomposição do Cerrado p. 474 e tabela p. 810: lento). Porte: em cultivo 10-15 m (manual de SP e Recomposição); na natureza até cerca de 20 m (Espécies Arbóreas v3 p. 354; Plantas para o Futuro CO p. 121). luz: meia_sombra vem só da Recomposição ('parcial'); Espécies Arbóreas diz heliófila. Atenção: Espécies Arbóreas trata A. totai como sinônimo, e parte dos dados de MS (Pott & Pott) pode ser de A. totai. ATLANTIC-FRUGIVORY não tem registro de aves para a espécie. A regra do guia da Neoenergia ('nada de palmeiras sob a rede') não foi usada em sob_fiacao por ser genérica, não específica da espécie."
+  "revisado_em": "2026-12-21",
+  "revisao_notas": "Revisão independente em 21/12/2026. Conferidos na fonte e mantidos: luz, porte_m (SP Anexo II palmeiras p. 116 impressa, 10-15 m; Recomposição p. 474, 10-15 m), calcada nao_recomendada (só no Anexo II de área interna do manual de SP, ausente do Anexo I e das listas de Curitiba, Rio, BH e Cemig), solo, propagacao (inclui Manual de Viveiro, PDF p. 35, baixado de novo), floracao, frutificacao, frutifera, aves (Silva et al. 2021 reconferido), alerta de espinhos, tipo palmeira (Flora: Palmeira) e as 5 fotos (todas mostram a palmeira; cc-by, iNaturalist). pets sem_relatos mantido: listas completas da ASPCA (cães e gatos) e do Manual MSD baixadas de novo em 21/12/2026; Acrocomia/macaw palm ausentes, palmeiras Arecaceae só aparecem como não tóxicas (as tóxicas são cicadáceas); busca na web sem relato de toxicidade. Mudanças: (1) abelhas: retirada Lestrimelitta limao — Espécies Arbóreas (p. 354, citando Kuhlmann & Kuhn 1947) a põe como polinizadora, mas o gênero é cleptoparasita obrigatório que não visita flores (James et al. 2022, p. 2, citando Michener 2000); entram Apis mellifera e Trigona spinipes, que coletam pólen da espécie (de Lima et al. 2018, pp. 155-156), com Espécies Arbóreas confirmando pasto apícola. (2) crescimento medio → lento, valor mais conservador. DIVERGENTE: crescimento — Espécies Arbóreas v3 p. 357: moderado, 0,5 m/ano (Lopez et al. 1987, Paraguai); Recomposição do Cerrado p. 474 e p. 810: lento. (3) aves: removida a citação ATLANTIC-Frugivory, que não tem registro de ave para a espécie (só mamíferos) e não sustenta o valor; acrescentada p. 358 de Espécies Arbóreas. luz fica uma_fonte: sol_pleno só em Espécies Arbóreas (heliófila) e meia_sombra só na Recomposição (tolerância à sombra 'parcial'). Porte na natureza até cerca de 20 m (Espécies Arbóreas p. 354; Plantas para o Futuro CO p. 121). Polinização principal é por besouros (Plantas para o Futuro CO p. 130; de Lima et al. 2018). Espécies Arbóreas trata A. totai como sinônimo; parte dos dados de MS (Pott & Pott) pode ser de A. totai. Não é ameaçada (só A. corumbaensis, A. emensis, A. glaucescens e A. hassleri constam da Portaria MMA 1.783/2026) nem há registro de invasora fora da área natural (busca em 21/12/2026). sob_fiacao segue sem_dados."
 }
