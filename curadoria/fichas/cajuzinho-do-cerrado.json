@@ -214,18 +214,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plants' para cães (985 itens) e gatos (983 itens), consultadas em 21/12/2026: Anacardium ausente; da família Anacardiaceae só Toxicodendron aparece"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 21/12/2026: espécie e gênero ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -250,7 +241,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "Rebrota do caule subterrâneo depois de corte ou fogo; num pasto ou gramado, fica difícil de arrancar."
+        "texto": "Rebrota do caule subterrâneo depois de corte ou fogo e pode virar praga em pastagens; depois de pegar, é difícil de eliminar."
       }
     ],
     "citacoes": [
@@ -260,12 +251,12 @@
       },
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
-        "local": "p. 29 (PDF p. 27), Utilização (castanha torrada; resina da castanha queima calo e verruga) e Ecologia (xilopódio sobrevive a fogo e cortes; vira invasora de pastagem cultivada)"
+        "local": "p. 29 (PDF p. 27), Utilização (castanha torrada; resina da castanha queima calo e verruga) e Ecologia (xilopódio sobrevive a fogo e cortes; torna-se invasora de pastagem cultivada)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — não há manual de arborização/paisagismo para a espécie; alturas da natureza: Plantas para o Futuro CO p. 140 dá 0,3–1,5 m e Plantas do Pantanal p. 29 dá 0,5–1,5 m (usado 1,5); Embrapa Recomposição do Cerrado p. 56 dá 0,5–3 m. tipo: o catálogo (Flora do Brasil) traz só 'Árvore', mas todas as fontes descrevem arbusto/subarbusto (Recomposição: 'arbusto ou árvore'); usado arbusto, como pedido na seleção. Embrapa Recomposição do Cerrado (2023) e Manual de Viveiro (2016) são do mesmo grupo (Embrapa Cerrados) e repetem dados de sementes: contados como uma fonte. Ameaçada: não consta em ameacadas.csv. Calçada: não consta em calcada-especies.csv."
+  "revisao_notas": "Revisão independente 21/12/2026. Conferidos na fonte e mantidos: luz (Recomposição p. 56/808; Manual de Viveiro PDF p. 38, baixado da URL registrada), rega, porte_m, crescimento, solo, propagação, floração, frutificação, frutífera, tipo, nome popular, resumo e as 5 fotos (todas mostram a planta, com pseudofrutos; cc-by do iNaturalist). Alterados: pets sem_relatos→sem_dados — Anacardium de fato não aparece nas listas da ASPCA (cães e gatos, conferidas em 21/12/2026; da família só Toxicodendron) nem na do MSD, mas o gênero inclui o cajueiro, cuja castanha crua tem líquido cáustico, e as próprias fontes desta espécie (Plantas para o Futuro CO p. 142; Plantas do Pantanal p. 29) dizem que a resina da castanha queima a pele; pela regra do gênero com parte tóxica conhecida, não cabe 'sem relatos' (obs.: a ficha do cajueiro ficou com sem_relatos — vale alinhar). alertas: texto do 2º alerta trocado ('pasto ou gramado' → pastagens), porque a fonte (Plantas do Pantanal p. 29) só fala de pastagem cultivada. Confiança: luz uma_fonte (Recomposição e Manual de Viveiro são do mesmo grupo Embrapa Cerrados); solo uma_fonte (cada valor sustentado por só uma fonte). rega 'pouca' apoia-se em tolerância à seca (raízes profundas, caule subterrâneo; Plantas do Pantanal: xilopódio armazena água), sem recomendação direta de rega. Abelhas/borboletas: Plantas para o Futuro CO p. 146 diz polinizado por abelhas e borboletas e Recomposição p. 56 diz polinização por abelhas e uso melífero, mas sem nomes de espécies — campos ficam sem_dados. DIVERGENTE: porte_m — sem manual de arborização/paisagismo; alturas na natureza: Plantas para o Futuro CO p. 140 0,3–1,5 m, Plantas do Pantanal p. 29 0,5–1,5 m (usado 1,5), Recomposição p. 56 0,5–3 m. floracao_meses: Plantas para o Futuro CO dá jul–set (Centro-Oeste) e Plantas do Pantanal ago–nov (Pantanal); usada a união 7–11. tipo: Flora do Brasil (catálogo) traz só 'Árvore', mas todas as fontes descrevem arbusto/subarbusto (Recomposição: 'arbusto ou árvore'); mantido arbusto. Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026. Invasora fora da área: nenhum registro encontrado (busca web 21/12/2026); o comportamento invasor citado é em pastagens dentro da área nativa."
 }

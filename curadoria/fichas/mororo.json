@@ -28,12 +28,6 @@
       "autor": "(c) cristianol1456, some rights reserved (CC BY-SA)",
       "licenca": "cc-by-sa",
       "origem": "https://www.inaturalist.org/photos/420408177"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420408261/medium.jpeg",
-      "autor": "(c) cristianol1456, some rights reserved (CC BY-SA)",
-      "licenca": "cc-by-sa",
-      "origem": "https://www.inaturalist.org/photos/420408261"
     }
   ],
   "luz": {
@@ -97,10 +91,6 @@
       {
         "fonte_id": "embrapa-arboreas-v4",
         "local": "p. 382, Produtos e Utilizações — Paisagístico (recomendada para arborização de ruas estreitas e sob rede elétrica; ornamental em parques e jardins)"
-      },
-      {
-        "fonte_id": "alvarez-kiill-2014-arborizacao-caatinga",
-        "local": "p. 66, seção Arborização urbana e utilização de espécies nativas (mororó na lista de arbóreas da Caatinga destacadas para os espaços verdes das cidades do Semiárido, citando Alvarez et al. 2012; não fala em calçada especificamente)"
       }
     ],
     "confianca": "uma_fonte"
@@ -120,14 +110,10 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 381, Sistemas de plantio (a pleno sol, em plantio misto, em vegetação secundária e em linhas) e SAFs (cercas vivas)"
-      },
-      {
-        "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 490 (pdf p. 491), cap. Forrageiras (cultivo por mudas, espaçamento 1 x 1 m, em faixas na pastagem)"
+        "local": "p. 381, Sistemas de plantio (a pleno sol, em plantio misto e em linhas) e SAFs (cercas vivas); p. 382, Paisagístico (parques, jardins e arborização de ruas)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -218,11 +204,11 @@
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list, 985 entradas; cats-plant-list, 983 entradas), consultadas em 21/12/2026: Bauhinia, mororó e orchid tree ausentes"
+        "local": "listas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list, 985 entradas; cats-plant-list, 983 entradas), consultadas em 21/12/2026: Bauhinia, mororó e orchid tree ausentes; reconferida na revisão de 21/12/2026: Bauhinia ausente"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' (tabela de Abrus a Zamia), consultada em 21/12/2026: Bauhinia ausente; da família Fabaceae aparece só Abrus precatorius (outro gênero)"
+        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' (tabela de Abrus a Zamia), consultada em 21/12/2026: Bauhinia ausente; da família Fabaceae aparece só Abrus precatorius (outro gênero); reconferida na revisão de 21/12/2026: Bauhinia ausente"
       }
     ],
     "confianca": "confirmado"
@@ -266,5 +252,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "extração inicial — aguardando revisão. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá altura para a espécie; usei 5 m (arvoreta de ~5 m, Plantas para o Futuro NE p. 832; 5,4 m aos 8 anos em plantio, Espécies Arbóreas v4 p. 381); na natureza as maiores chegam a 7,8 m (Espécies Arbóreas v4 p. 378). A CONFERIR: calcada 'apta' e sob_fiacao vêm só da seção Paisagístico do Espécies Arbóreas (ruas estreitas e sob rede elétrica), não de manual municipal; alerta de espinhos tem uma fonte só (Plantas para o Futuro não cita espinhos)."
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte e mantidos: tipo (Flora do Brasil: Arbusto/Árvore; Espécies Arbóreas v4 p. 378 'arbustiva a arbórea'), nome popular, resumo (flores abrindo no fim da tarde: Plantas p/ Futuro NE p. 834, antese após 16h30), luz, rega, porte_m, crescimento, sob_fiacao, solo, poda, propagação (semente nas duas fontes; estaquia só no Espécies Arbóreas p. 381), floração, frutificação, abelhas, alerta de espinhos (Espécies Arbóreas p. 381). pets sem_relatos mantido: listas da ASPCA (cães 985 e gatos 983 entradas) e tabela do MSD Vet baixadas de novo em 21/12/2026 — Bauhinia/orchid tree ausentes em todas; busca web sem relato de toxicidade do gênero para cães/gatos. MUDANÇAS: calcada — retirada a citação de Alvarez & Kiill 2014 (pela própria descrição só cita o mororó para 'espaços verdes das cidades', não calçada; o PDF não abriu nesta revisão), fica só o Espécies Arbóreas v4 p. 382 ('arborização de ruas estreitas e sob rede elétrica'; mesmo critério aceito em pau-ferro), uma_fonte; vaso_ou_chao — retirada a citação do Plantas p/ Futuro (plantio forrageiro 1 x 1 m em pastagem não fala de jardim), local do Espécies Arbóreas ampliado com o uso paisagístico; confirmado→uma_fonte; fotos — removida a 420408261 (só serapilheira com plântulas irreconhecíveis); as outras 4 (observação iNat 236318067, grau pesquisa, CC BY-SA) mostram folhas bilobadas de plantas jovens. Não ameaçada (ausente de ameacadas.csv; Plantas p/ Futuro NE p. 492 e p. 835) e sem registro de invasora encontrado. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá altura; 5 m vem da arvoreta de ~5 m (Plantas p/ Futuro NE p. 832) e de 5,4 m aos 8 anos em plantio (Espécies Arbóreas v4 p. 381, Tab. 22), mas na natureza as maiores chegam a 7,8 m (p. 378) — sob fiação pode precisar de poda. Calçada e sob fiação dependem de uma fonte só (livro silvicultural, não manual municipal)."
 }
