@@ -2682,11 +2682,11 @@ lotes:
     nome: Bowdichia virgilioides
     nome_popular: sucupira-preta
     tipo: arvore
-    motivos: &id001
+    motivos:
     - ornamental
     - abelhas
-    alertas: &id002 []
-    fontes: &id003
+    alertas: []
+    fontes:
     - fonte_id: embrapa-viveiro-cerrado-2016
       local: p. 49, ficha Sucupira-preta
     - fonte_id: sp-arborizacao
@@ -2696,11 +2696,11 @@ lotes:
     nome: Arachis repens
     nome_popular: amendoim-rasteiro
     tipo: erva
-    motivos: &id004
+    motivos:
     - ornamental
     - abelhas
-    alertas: &id005 []
-    fontes: &id006
+    alertas: []
+    fontes:
     - fonte_id: sp-viveiros-herbaceas-a
       local: ficha Amendoim rasteiro (altura, propagação, floração)
   - slug: bacupari
@@ -2708,11 +2708,11 @@ lotes:
     nome: Garcinia gardneriana
     nome_popular: bacupari
     tipo: arvore
-    motivos: &id007
+    motivos:
     - frutifera
     - ornamental
-    alertas: &id008 []
-    fontes: &id009
+    alertas: []
+    fontes:
     - fonte_id: sp-arborizacao
       local: Anexo I, p. 94 (PDF p. 92)
   - slug: copaiba
@@ -2720,13 +2720,13 @@ lotes:
     nome: Copaifera langsdorffii
     nome_popular: copaíba
     tipo: arvore
-    motivos: &id010
+    motivos:
     - aves
     - abelhas
     - sombra
-    alertas: &id011
+    alertas:
     - árvore grande; não indicada para calçada estreita
-    fontes: &id012
+    fontes:
     - fonte_id: embrapa-viveiro-cerrado-2016
       local: p. 59, ficha Copaíba
     - fonte_id: icmbio-germinacao-100
@@ -2736,12 +2736,12 @@ lotes:
     nome: Paubrasilia echinata
     nome_popular: pau-brasil
     tipo: arvore
-    motivos: &id013
+    motivos:
     - ornamental
     - abelhas
-    alertas: &id014
+    alertas:
     - criticamente ameaçada (CR); acúleos no tronco e ramos
-    fontes: &id015
+    fontes:
     - fonte_id: sp-arborizacao
       local: Anexo I, p. 106 (PDF p. 104), como Caesalpinia echinata
   - slug: pau-pombo
@@ -2749,11 +2749,11 @@ lotes:
     nome: Tapirira guianensis
     nome_popular: pau-pombo
     tipo: arvore
-    motivos: &id016
+    motivos:
     - aves
     - abelhas
-    alertas: &id017 []
-    fontes: &id018
+    alertas: []
+    fontes:
     - fonte_id: embrapa-viveiro-cerrado-2016
       local: p. 119, ficha Pau-pombo
     - fonte_id: icmbio-germinacao-100
@@ -2763,13 +2763,13 @@ lotes:
     nome: Mandevilla illustris
     nome_popular: jalapa-do-campo
     tipo: erva
-    motivos: &id019
+    motivos:
     - ornamental
     - abelhas
     - vaso
-    alertas: &id020
+    alertas:
     - látex; família com espécies tóxicas — não ingerir
-    fontes: &id021
+    fontes:
     - fonte_id: ppf-centro-oeste-sintese
       local: p. 1101, Tabela 3 (ornamental, priorizada)
   - slug: bromelia-tocha
@@ -2777,12 +2777,12 @@ lotes:
     nome: Billbergia pyramidalis
     nome_popular: bromélia-tocha
     tipo: erva
-    motivos: &id022
+    motivos:
     - ornamental
     - vaso
-    alertas: &id023
+    alertas:
     - folhas com espinhos na borda
-    fontes: &id024
+    fontes:
     - fonte_id: nparks-billbergia-pyramidalis
       local: ficha (origem, luz, água, propagação e usos)
   - slug: paineira
@@ -2790,14 +2790,14 @@ lotes:
     nome: Ceiba speciosa
     nome_popular: paineira
     tipo: arvore
-    motivos: &id025
+    motivos:
     - ornamental
     - aves
     - abelhas
     - sombra
-    alertas: &id026
+    alertas:
     - acúleos grossos no tronco
-    fontes: &id027
+    fontes:
     - fonte_id: embrapa-guia-mudas
       local: p. 91 (PDF p. 92)
     - fonte_id: icmbio-germinacao-100
@@ -2807,11 +2807,11 @@ lotes:
     nome: Campomanesia guazumifolia
     nome_popular: sete-capotes
     tipo: arvore
-    motivos: &id028
+    motivos:
     - frutifera
     - aves
-    alertas: &id029 []
-    fontes: &id030
+    alertas: []
+    fontes:
     - fonte_id: sp-arborizacao
       local: Anexo I, pequeno porte, p. 80 (PDF p. 78)
   - slug: perpetua-roxa
@@ -2819,100 +2819,145 @@ lotes:
     nome: Centratherum punctatum
     nome_popular: perpétua-roxa
     tipo: erva
-    motivos: &id031
+    motivos:
     - ornamental
     - borboletas
-    alertas: &id032 []
-    fontes: &id033
+    alertas: []
+    fontes:
     - fonte_id: sp-viveiros-herbaceas-p
       local: ficha Perpétua-roxa (altura, luz, floração)
 - lote: 18
   especies:
-  - slug: sucupira-preta
-    id: 29489
-    nome: Bowdichia virgilioides
-    nome_popular: sucupira-preta
+  - slug: lobeira
+    id: 14805
+    nome: Solanum lycocarpum
+    nome_popular: lobeira
+    tipo: arbusto
+    motivos:
+    - frutifera
+    - aves
+    - abelhas
+    alertas:
+    - espinhos; o fruto verde não deve ser comido
+    fontes:
+    - fonte_id: ppf-centro-oeste-alimenticias
+      local: p. 115, Tabela 1
+    - fonte_id: embrapa-arboreas-v4
+      local: pdf p. 339 e seguintes, capítulo Lobeira
+  - slug: guriri
+    id: 15666
+    nome: Allagoptera arenaria
+    nome_popular: guriri
+    tipo: palmeira
+    motivos:
+    - ornamental
+    - vaso
+    alertas: []
+    fontes:
+    - fonte_id: gasparini-2021-allagoptera
+      local: resumo (plantio, crescimento e adubação)
+  - slug: cambui
+    id: 10756
+    nome: Myrcia selloi
+    nome_popular: cambuí
     tipo: arvore
-    motivos: *id001
-    alertas: *id002
-    fontes: *id003
-  - slug: amendoim-rasteiro
-    id: 29478
-    nome: Arachis repens
-    nome_popular: amendoim-rasteiro
+    motivos:
+    - frutifera
+    - aves
+    - calcada
+    - ornamental
+    alertas: []
+    fontes:
+    - fonte_id: esalq-spr31-mirtaceas
+      local: Cambuí, p. 22 (PDF p. 23)
+  - slug: neomarica-azul
+    id: 17833
+    nome: Neomarica caerulea
+    nome_popular: neomárica-azul
     tipo: erva
-    motivos: *id004
-    alertas: *id005
-    fontes: *id006
-  - slug: bacupari
-    id: 6853
-    nome: Garcinia gardneriana
-    nome_popular: bacupari
+    motivos:
+    - ornamental
+    - vaso
+    alertas: []
+    fontes:
+    - fonte_id: sp-viveiros-herbaceas-n
+      local: ficha Neomarica-azul (altura, luz, floração)
+  - slug: mutamba
+    id: 9065
+    nome: Guazuma ulmifolia
+    nome_popular: mutamba
     tipo: arvore
-    motivos: *id007
-    alertas: *id008
-    fontes: *id009
-  - slug: copaiba
-    id: 22896
-    nome: Copaifera langsdorffii
-    nome_popular: copaíba
-    tipo: arvore
-    motivos: *id010
-    alertas: *id011
-    fontes: *id012
-  - slug: pau-brasil
-    id: 602728
-    nome: Paubrasilia echinata
-    nome_popular: pau-brasil
-    tipo: arvore
-    motivos: *id013
-    alertas: *id014
-    fontes: *id015
-  - slug: pau-pombo
-    id: 4408
-    nome: Tapirira guianensis
-    nome_popular: pau-pombo
-    tipo: arvore
-    motivos: *id016
-    alertas: *id017
-    fontes: *id018
-  - slug: jalapa-do-campo
-    id: 4662
-    nome: Mandevilla illustris
-    nome_popular: jalapa-do-campo
+    motivos:
+    - aves
+    - abelhas
+    - sombra
+    alertas: []
+    fontes:
+    - fonte_id: embrapa-viveiro-cerrado-2016
+      local: p. 73, ficha Mutamba
+    - fonte_id: ppf-centro-oeste-alimenticias
+      local: p. 115, Tabela 1
+  - slug: gengibre-azul
+    id: 6938
+    nome: Dichorisandra thyrsiflora
+    nome_popular: gengibre-azul
     tipo: erva
-    motivos: *id019
-    alertas: *id020
-    fontes: *id021
-  - slug: bromelia-tocha
-    id: 5947
-    nome: Billbergia pyramidalis
-    nome_popular: bromélia-tocha
-    tipo: erva
-    motivos: *id022
-    alertas: *id023
-    fontes: *id024
-  - slug: paineira
-    id: 9037
-    nome: Ceiba speciosa
-    nome_popular: paineira
+    motivos:
+    - ornamental
+    - abelhas
+    alertas: []
+    fontes:
+    - fonte_id: sp-arbustivas
+      local: Gengibre-azul, p. 9 (PDF p. 12)
+  - slug: pau-de-tucano
+    id: 15322
+    nome: Vochysia tucanorum
+    nome_popular: pau-de-tucano
     tipo: arvore
-    motivos: *id025
-    alertas: *id026
-    fontes: *id027
-  - slug: sete-capotes
-    id: 10316
-    nome: Campomanesia guazumifolia
-    nome_popular: sete-capotes
+    motivos:
+    - ornamental
+    - abelhas
+    - aves
+    - calcada
+    alertas: []
+    fontes:
+    - fonte_id: sp-arborizacao
+      local: p. 72 (pdf p. 70), Anexo I, Porte Médio — Pau-de-tucano
+    - fonte_id: icmbio-germinacao-100
+      local: pdf p. 65, ficha Vochysia tucanorum
+  - slug: araticum-do-mato
+    id: 110263
+    nome: Annona sylvatica
+    nome_popular: araticum-do-mato
     tipo: arvore
-    motivos: *id028
-    alertas: *id029
-    fontes: *id030
-  - slug: perpetua-roxa
-    id: 16046
-    nome: Centratherum punctatum
-    nome_popular: perpétua-roxa
+    motivos:
+    - frutifera
+    - aves
+    alertas: []
+    fontes:
+    - fonte_id: embrapa-arboreas-v3-ariticum-da-mata
+      local: capítulo da espécie (como Rollinia sylvatica)
+  - slug: pau-santo
+    id: 6860
+    nome: Kielmeyera coriacea
+    nome_popular: pau-santo
+    tipo: arvore
+    motivos:
+    - ornamental
+    - abelhas
+    alertas: []
+    fontes:
+    - fonte_id: embrapa-viveiro-cerrado-2016
+      local: p. 87, ficha Pau-santo
+  - slug: pingo-de-sangue
+    id: 4199
+    nome: Ruellia brevifolia
+    nome_popular: pingo-de-sangue
     tipo: erva
-    motivos: *id031
-    alertas: *id032
-    fontes: *id033
+    motivos:
+    - ornamental
+    - vaso
+    alertas: []
+    fontes:
+    - fonte_id: sp-viveiros-herbaceas-p
+      local: ficha Pingo de sangue (altura, luz, floração)
