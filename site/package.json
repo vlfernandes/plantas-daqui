@@ -11,7 +11,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "test": "vitest run"
+    "test": "vitest run",
+    "verificar": "node ../scripts/verificar_build.mjs dist"
   },
   "devDependencies": {
     "mapshaper": "^0.8.25",

@@ -1,0 +1,44 @@
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Variáveis do repositório (Settings > Secrets and variables > Actions > Variables)
+      SITE_URL: ${{ vars.SITE_URL }}
+      BASE_PATH: ${{ vars.BASE_PATH }}
+    steps:
+      - uses: actions/checkout@v7
+      # A action constrói e envia o artefato numa única etapa; por isso a
+      # verificação de páginas-chave e tamanho (<= 600 MB) roda dentro do
+      # build-cmd, antes do upload. Se falhar, nada é publicado.
+      - uses: withastro/action@v6
+        with:
+          path: site
+          node-version: 24
+          build-cmd: npm run build && npm run verificar
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
