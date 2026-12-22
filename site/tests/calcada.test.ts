@@ -76,3 +76,18 @@ describe('regra da calçada em palavras (sem números repetidos fora de calcada.
     ]);
   });
 });
+
+describe('opcoesLargura (formulário de camadas)', () => {
+  it('toda opção é aceita por lerFiltro e volta como a mesma largura', async () => {
+    const { lerFiltro } = await import('../src/lib/filtros');
+    const { opcoesLargura, LARGURAS } = await import('../src/lib/calcada');
+    const ops = opcoesLargura();
+    expect(ops).toHaveLength(LARGURAS.length);
+    for (const o of ops) {
+      const r = lerFiltro(`fio-sim,largura-${o.valor}`);
+      expect(r.largura, o.valor).toBe(Number(o.valor));
+      expect(r.camadas.calcada).toBeDefined();
+      expect(o.texto).toMatch(/^[A-ZÀ-Ú0-9]/);
+    }
+  });
+});

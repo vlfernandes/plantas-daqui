@@ -1,8 +1,9 @@
 // Regras do site explicadas na página Sobre, frase a frase, com as fontes de cada uma (ids de
 // curadoria/fontes.yaml; as que nenhuma ficha cita vêm de dados/fontes-regras.json). Os números da
 // calçada vêm de lib/calcada.ts (textoRegraCalcada); os locais, de curadoria/pesquisa/calcada.md.
+// As citações dos manuais (BH, Rio) são escritas literalmente: não derivam das constantes do site.
 // "p. X do PDF (Y impressa)": a página do arquivo e a impressa no documento, quando diferem.
-import { metros, PORTE_PEQUENO_M, textoRegraCalcada } from './calcada';
+import { textoRegraCalcada } from './calcada';
 import type { Fonte } from './tipos';
 
 export type CitacaoId = { id: string; local: string };
@@ -54,8 +55,8 @@ export function regraCalcada(): Frase[] {
     {
       texto: pequeno,
       citacoes: [
-        { id: 'bh-dn-comam-69-2010', local: `art. 2º, p. 1: pequeno porte até ${metros(PORTE_PEQUENO_M)} m` },
-        { id: 'rio-fpj-norma-plantio', local: `art. 14, p. 5: pequeno porte até ${metros(PORTE_PEQUENO_M)} m` },
+        { id: 'bh-dn-comam-69-2010', local: 'art. 2º, p. 1: pequeno porte até 5 m' },
+        { id: 'rio-fpj-norma-plantio', local: 'art. 14, p. 5: pequeno porte até 5 m' },
         { id: 'curitiba-pmau-2026', local: `${CURITIBA_TAB31}: com fiação, só pequeno porte (médio e grande não são admitidos); sem fiação, médio só a partir de 3,0 m` },
         { id: 'pr-manual-pmau', local: 'p. 12: sob a rede, só pequeno porte (até 6 m), fora do alinhamento' },
         { id: 'neoenergia-guia-arborizacao', local: 'p. 4 e p. 6–7: evitar plantar sob a rede; se não for possível, só pequeno porte' },

@@ -8,7 +8,7 @@ export function GET() {
     slug: p.slug,
     popular: p.popular,
     cientifico: p.cientifico,
-    foto: p.foto?.url ?? null,
+    foto: p.foto ? { url: p.foto.url, autor: p.foto.autor, licenca: p.foto.licenca, origem: p.foto.origem } : null,
     estados: p.estados,
     biomas: p.biomas,
   }));

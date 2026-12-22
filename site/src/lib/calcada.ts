@@ -26,6 +26,13 @@ export const FAIXAS_LARGURA: Readonly<Record<number, string>> = {
   [LARGURA_GRANDE_M]: `${metros(LARGURA_GRANDE_M)} m ou mais`,
 };
 
+/** Opções de largura do formulário de camadas (valor da URL e rótulo), todas aceitas por lerFiltro. */
+export const opcoesLargura = (): { valor: string; texto: string }[] =>
+  LARGURAS.map((w) => {
+    const faixa = FAIXAS_LARGURA[w] ?? `${metros(w)} m`;
+    return { valor: String(w), texto: faixa.charAt(0).toUpperCase() + faixa.slice(1) };
+  });
+
 /** largura ≥ 1,90 e (com fio: calcada_fio_ok; sem fio: largura ≥ calcada_largura_min). */
 export function passaCalcada(p: CamposCalcada, c: Calcada): boolean {
   if (c.largura < LARGURA_MIN_CALCADA_M) return false;

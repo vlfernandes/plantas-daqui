@@ -2,6 +2,7 @@
 // Camadas do mapa: os filtros como uma legenda ligável. Cada opção mostra quantas plantas
 // ficariam com ela ligada (scripts/onde.ts preenche os contadores e guarda o estado em ?f=).
 // "Sem dados" nunca passa em camada nenhuma (regra em lib/filtros.ts).
+import { LARGURA_MEDIO_M, LARGURA_MIN_CALCADA_M, PORTE_PEQUENO_M, metros, opcoesLargura } from '../lib/calcada';
 import { url } from '../lib/rotas';
 
 type Opcao = { valor: string; texto: string };
@@ -39,12 +40,7 @@ const ligaveis = [
   { nome: 'aves', selo: 'aves', texto: 'Atrai aves' },
   { nome: 'pets', selo: 'pets', texto: 'Sem relatos de toxicidade para pets', ajuda: 'nas fontes consultadas' },
 ];
-const larguras = [
-  { valor: '1.5', texto: 'Menos de 1,90 m' },
-  { valor: '1.9', texto: '1,90 a 3 m' },
-  { valor: '3', texto: '3 a 5 m' },
-  { valor: '5', texto: '5 m ou mais' },
-];
+const larguras = opcoesLargura();
 ---
 
 <details class="camadas" data-camadas>
@@ -103,8 +99,8 @@ const larguras = [
         Calçada
       </legend>
       <p class="regra" id="calcada-regra">
-        Com fio em cima ou calçada com menos de 3&nbsp;m, só árvore pequena (até 5&nbsp;m); abaixo de
-        1,90&nbsp;m, nenhuma. <a href={url('sobre/#calcada')}>Por que essa regra</a>
+        Com fio em cima ou calçada com menos de {metros(LARGURA_MEDIO_M)}&nbsp;m, só árvore pequena (até {metros(PORTE_PEQUENO_M)}&nbsp;m); abaixo de
+        {metros(LARGURA_MIN_CALCADA_M)}&nbsp;m, nenhuma. <a href={url('sobre/#calcada')}>Por que essa regra</a>
       </p>
       <fieldset class="pergunta">
         <legend>Tem fio elétrico na calçada?</legend>

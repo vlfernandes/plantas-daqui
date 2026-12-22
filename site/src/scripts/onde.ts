@@ -344,7 +344,7 @@ function iniciar() {
     if (!calcada) {
       calcadaTexto.textContent = 'Responda as duas perguntas para ligar esta camada.';
     } else if (calcada.largura < LARGURA_MIN_CALCADA_M) {
-      calcadaTexto.textContent = 'Com menos de 1,90 m, nenhuma árvore: a calçada precisa ficar livre para quem anda.';
+      calcadaTexto.textContent = `Com menos de ${metros(LARGURA_MIN_CALCADA_M)} m, nenhuma árvore: a calçada precisa ficar livre para quem anda.`;
     } else {
       const faixa = FAIXAS_LARGURA[calcada.largura] ?? `${metros(calcada.largura)} m`;
       calcadaTexto.textContent = `${calcada.temFio ? 'Com fio' : 'Sem fio'}, calçada de ${faixa}: ${plantas(visiveis)} com as camadas ligadas.`;

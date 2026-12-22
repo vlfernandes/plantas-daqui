@@ -7,7 +7,7 @@ import { carregarJson } from '../lib/dados';
 import { caixaMunicipio, projetar, type Projecao } from '../lib/mapa';
 import { ordenarRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
-import { fotoPequena } from '../lib/rotulos';
+import { creditoFoto, fotoPequena } from '../lib/rotulos';
 import type { Bioma, Municipio, PlantaInicio } from '../lib/tipos';
 import {
   ajustarAspecto,
@@ -328,7 +328,7 @@ function iniciar() {
         if (p.foto) {
           const img = document.createElement('img');
           img.className = 'foto';
-          img.src = fotoPequena(p.foto);
+          img.src = fotoPequena(p.foto.url);
           img.alt = '';
           img.width = 56;
           img.height = 56;
@@ -348,6 +348,12 @@ function iniciar() {
         cientifico.className = 'cientifico';
         cientifico.textContent = p.cientifico;
         nomes.append(popular, cientifico);
+        if (p.foto) {
+          const credito = document.createElement('span');
+          credito.className = 'credito';
+          credito.textContent = creditoFoto(p.foto);
+          nomes.append(credito);
+        }
         a.append(nomes);
         li.append(a);
         return li;

@@ -140,7 +140,7 @@ import { BIOMAS } from '../lib/biomas';
     align-items: center;
     gap: var(--e-3);
     min-height: 4.25rem;
-    padding: var(--e-2) var(--e-4);
+    padding: var(--e-1) var(--e-4);
     color: var(--tinta);
     text-decoration: none;
     transition: background-color var(--dur-curta) var(--ease-saida);
@@ -167,6 +167,13 @@ import { BIOMAS } from '../lib/biomas';
   .plantas :global(.cientifico) {
     display: block;
     font-size: var(--t-pequeno);
+    line-height: 1.3;
+    color: var(--tinta-suave);
+  }
+
+  .plantas :global(.credito) {
+    display: block;
+    font-size: 0.75rem;
     line-height: 1.3;
     color: var(--tinta-suave);
   }

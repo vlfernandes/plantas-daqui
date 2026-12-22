@@ -1,7 +1,7 @@
 // Camadas (filtros) dos resultados. Regra de ouro: "sem dados" (null) nunca passa.
 // A calçada não reimplementa a regra dos manuais: usa só o que o exportador pré-calculou com
 // nativas/ficha.py::passa_calcada (calcada_fio_ok e calcada_largura_min).
-import { LARGURAS, passaCalcada, type Calcada } from './calcada';
+import { LARGURAS, PORTE_MEDIO_M, PORTE_PEQUENO_M, passaCalcada, type Calcada } from './calcada';
 import type { PlantaResumo } from './tipos';
 
 export { LARGURA_MIN_CALCADA_M, LARGURAS, passaCalcada, type Calcada } from './calcada';
@@ -21,9 +21,7 @@ export type Camadas = {
   calcada?: Calcada;
 };
 
-/** Limites do porte (m): pequeno ≤ 5, médio > 5 e ≤ 10, grande > 10 (os mesmos dos manuais). */
-export const PORTE_PEQUENO_M = 5;
-export const PORTE_MEDIO_M = 10;
+/** Limites do porte (PORTE_PEQUENO_M, PORTE_MEDIO_M) vêm de calcada.ts, conferidos contra ficha.py. */
 
 export const PORTES: readonly Porte[] = ['pequeno', 'medio', 'grande'];
 export const LUZES: readonly string[] = ['sol_pleno', 'meia_sombra', 'sombra'];

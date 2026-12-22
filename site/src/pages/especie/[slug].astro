@@ -6,7 +6,11 @@ import FotoComCredito from '../../components/FotoComCredito.astro';
 import { BIOMAS, slugBioma } from '../../lib/biomas';
 import { lerCatalogo, textoAmeaca } from '../../lib/catalogo';
 import { url } from '../../lib/rotas';
-import type { EspecieCatalogo } from '../../lib/tipos';
+import fontes from '../../../dados/fontes.json';
+import type { EspecieCatalogo, Fonte } from '../../lib/tipos';
+
+const URL_PORTARIA = (fontes as Fonte[]).find((f) => f.id === 'mma-portaria-1783-2026')?.url;
+if (!URL_PORTARIA) throw new Error('fontes.json sem mma-portaria-1783-2026');
 
 export function getStaticPaths() {
   return Array.from(lerCatalogo(), (e) => ({ params: { slug: e.slug }, props: { e } }));
@@ -85,7 +89,7 @@ const descricao = `${e.cientifico}, ${e.familia}: planta nativa do Brasil${
         {e.ameacada && (
           <p class="nota">
             Categoria segundo a{' '}
-            <a href="https://www.in.gov.br/web/dou/-/portaria-gm/mma-n-1.783-de-26-de-outubro-de-2026-740664196" rel="noopener">
+            <a href={URL_PORTARIA} rel="noopener">
               Portaria MMA nº 1.783/2026
             </a>
             .
