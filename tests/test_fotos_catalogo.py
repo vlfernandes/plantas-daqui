@@ -186,3 +186,14 @@ def test_refazer_sem_foto_so_reprocessa_nulos(tmp_path):
 
 def foto_dict():
     return {"url": "u", "autor": "a", "licenca": "cc0", "origem": "o"}
+
+
+def test_rodada_grava_a_data_no_metadado(tmp_path):
+    db = banco(tmp_path, [(1, "A a", ["Aa"])])
+    saida = tmp_path / "fotos_catalogo.json"
+    rodar(tmp_path, db, saida, get_json=FakeInat(), hoje=lambda: "2026-12-20")
+    meta = json.loads((tmp_path / "fotos_catalogo_em.json").read_text())
+    assert meta == {"atualizado_em": "2026-12-20"}
+    # rodada sem nada pendente também conta: a lista foi conferida nesse dia
+    rodar(tmp_path, db, saida, get_json=FakeInat(), hoje=lambda: "2026-12-21")
+    assert json.loads((tmp_path / "fotos_catalogo_em.json").read_text())["atualizado_em"] == "2026-12-21"

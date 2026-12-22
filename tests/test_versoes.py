@@ -100,3 +100,28 @@ def test_data_primeira_aparicao_nao_confunde_ids_com_o_mesmo_prefixo(tmp_path):
     git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "b", "--date=2026-12-21T10:00:00")
     assert data_primeira_aparicao(tmp_path, "aspca-plantas", ["f.yaml"]) == "2026-12-21"
     assert data_primeira_aparicao(tmp_path, "aspca-plantas-2", ["f.yaml"]) == "2026-12-20"
+
+
+def test_data_fotos_le_o_metadado_da_rodada(tmp_path, capsys):
+    from nativas.versoes import data_fotos
+
+    (tmp_path / "fotos_catalogo.json").write_text("{}")
+    (tmp_path / "fotos_catalogo_em.json").write_text('{"atualizado_em": "2026-11-30"}')
+    assert data_fotos(tmp_path) == "2026-11-30"
+    assert "AVISO" not in capsys.readouterr().err
+
+
+def test_data_fotos_sem_metadado_usa_a_data_do_arquivo_com_aviso(tmp_path, capsys):
+    import datetime
+    import os
+
+    from nativas.versoes import data_fotos
+
+    arq = tmp_path / "fotos_catalogo.json"
+    arq.write_text("{}")
+    t = datetime.datetime(2026, 10, 5, 12).timestamp()
+    os.utime(arq, (t, t))
+    assert data_fotos(tmp_path) == "2026-10-05"
+    assert "AVISO" in capsys.readouterr().err
+    arq.unlink()
+    assert data_fotos(tmp_path) is None

@@ -10,6 +10,7 @@ import json
 import re
 import sqlite3
 import subprocess
+import sys
 from contextlib import closing
 from pathlib import Path
 
@@ -94,3 +95,19 @@ def data_arquivo(path: Path) -> str | None:
     if not path.exists():
         return None
     return datetime.date.fromtimestamp(path.stat().st_mtime).isoformat()
+
+
+def data_fotos(raw: Path) -> str | None:
+    """Dia da última rodada de scripts/fotos_catalogo.py (fotos_catalogo_em.json). Sem esse metadado
+    (cache antigo), cai na data do arquivo fotos_catalogo.json, com AVISO: ela muda com qualquer cópia."""
+    raw = Path(raw)
+    meta = raw / "fotos_catalogo_em.json"
+    if meta.exists():
+        data = json.loads(meta.read_text(encoding="utf-8")).get("atualizado_em")
+        if data:
+            return data
+    data = data_arquivo(raw / "fotos_catalogo.json")
+    if data:
+        print(f"AVISO: {meta.name} não existe; a data das fotos é a do arquivo fotos_catalogo.json ({data}). "
+              "Rode scripts/fotos_catalogo.py para registrar a data da rodada.", file=sys.stderr)
+    return data

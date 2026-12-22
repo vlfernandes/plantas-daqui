@@ -1,11 +1,14 @@
 """Fotos licenciadas (iNaturalist) para as espécies do catálogo, de forma incremental e retomável.
 
 Uso: python scripts/fotos_catalogo.py [--limite N] [--lote 25]
-Grava data/raw/fotos_catalogo.json = {"<id>": Foto | null, ..., "_feitos": [ids]} (lido por exportar_site.py).
+Grava data/raw/fotos_catalogo.json = {"<id>": Foto | null, ..., "_feitos": [ids]} (lido por exportar_site.py)
+e data/raw/fotos_catalogo_em.json = {"atualizado_em": "AAAA-MM-DD"}, o dia da última rodada (a data das fotos
+no Sobre; a data do arquivo muda com qualquer cópia, esta não).
 """
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import os
 import sqlite3
@@ -28,6 +31,11 @@ def _gravar(saida: Path, dados: dict) -> None:
     tmp = saida.with_suffix(saida.suffix + ".tmp")
     tmp.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
     os.replace(tmp, saida)
+
+
+def meta_path(saida: Path) -> Path:
+    """data/raw/fotos_catalogo.json → data/raw/fotos_catalogo_em.json (lido por nativas/versoes.py::data_fotos)."""
+    return saida.with_name(saida.stem + "_em.json")
 
 
 def pendentes(db: Path, feitos: set[int], curadas: set[int]) -> list[tuple[int, str]]:
@@ -56,7 +64,8 @@ def _com_tentativas(chamada: Callable[[], list], dormir: Callable[[float], None]
 def processar(db: Path, saida: Path, curadas: set[int], sinonimos: dict[int, list[str]],
               get_json: Callable[[str], dict] = _inat_get, limite: int | None = None, lote: int = 25,
               refazer_sem_foto: bool = False, dormir: Callable[[float], None] = time.sleep,
-              esperas=ESPERAS_ERRO) -> tuple[int, bool]:
+              esperas=ESPERAS_ERRO, hoje: Callable[[], str] = lambda: datetime.date.today().isoformat(),
+              ) -> tuple[int, bool]:
     """Processa até `limite` espécies, gravando a cada `lote` (e ao sair, mesmo por Ctrl-C).
 
     Erro de HTTP/rede nunca vira "sem foto": após as tentativas, a rodada para e a espécie
@@ -90,6 +99,7 @@ def processar(db: Path, saida: Path, curadas: set[int], sinonimos: dict[int, lis
                 print(f"{n}/{len(fila)} processadas, {com_foto} com foto", flush=True)
     finally:
         _gravar(saida, dados)
+        _gravar(meta_path(saida), {"atualizado_em": hoje()})
     return com_foto, completa
 
 

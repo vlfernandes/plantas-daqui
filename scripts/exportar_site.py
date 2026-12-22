@@ -134,7 +134,7 @@ FONTES_ARQUIVOS = ["curadoria/fontes.yaml", "curadoria/fontes.d", "site/dados/fo
 def gerar_versoes(raiz: Path, catalogo: Path, raw: Path, curadoria: Path, saida: Path) -> list[dict]:
     """site/dados/versoes.json: de quando é cada base. Lê o que está em data/ (fora do git) na hora da exportação."""
     from nativas.ficha import carregar_fontes
-    from nativas.versoes import (data_arquivo, data_biomas, data_malhas, data_primeira_aparicao,
+    from nativas.versoes import (data_biomas, data_fotos, data_malhas, data_primeira_aparicao,
                                  data_ultimo_commit, montar_versoes, sem_data, versao_flora)
 
     flora = versao_flora(catalogo, raw / "flora" / "eml.xml")
@@ -151,7 +151,7 @@ def gerar_versoes(raiz: Path, catalogo: Path, raw: Path, curadoria: Path, saida:
         {"id": "malhas", "nome": "Malhas de estados e municípios do IBGE", "tipo": "baixada",
          "data": data_malhas(raw / "malhas"), "url": URL_IBGE_MALHAS},
         {"id": "fotos", "nome": "Fotos do iNaturalist", "tipo": "atualizada",
-         "data": data_arquivo(raw / "fotos_catalogo.json"), "url": URL_FOTOS},
+         "data": data_fotos(raw), "url": URL_FOTOS},
         {"id": "fichas", "nome": "Fichas de cultivo", "tipo": "revisada",
          "data": data_ultimo_commit(raiz, "curadoria/fichas"), "url": "#curada"},
         consultada("aspca-plantas", "ASPCA: plantas tóxicas e não tóxicas"),
