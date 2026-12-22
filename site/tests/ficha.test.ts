@@ -59,6 +59,8 @@ describe('formatarCampo', () => {
     expect(formatarCampo('propagacao', campo(['semente', 'estaquia', 'divisao'])).texto).toBe(
       'semente, estaquia ou divisão',
     );
+    expect(formatarCampo('propagacao', campo(['rebrota', 'alporquia'])).texto).toBe('rebrota ou alporquia');
+    expect(formatarCampo('propagacao', campo(['divisao_de_touceira'])).texto).toBe('divisão de touceira');
     expect(formatarCampo('solo', campo(['arenoso', 'bem drenado'])).texto).toBe('arenoso, bem drenado');
     expect(formatarCampo('suporte', campo(true)).texto).toBe('precisa de suporte para subir');
     expect(formatarCampo('sob_fiacao', campo(false)).texto).toBe('não plantar sob a rede elétrica');

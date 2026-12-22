@@ -1,5 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, LARGURAS, metros, textoSeloCalcada } from '../src/lib/calcada';
+import { readFileSync } from 'node:fs';
+import {
+  FAIXAS_LARGURA,
+  LARGURA_GRANDE_M,
+  LARGURA_MEDIO_M,
+  LARGURA_MIN_CALCADA_M,
+  LARGURAS,
+  metros,
+  PORTE_MEDIO_M,
+  PORTE_PEQUENO_M,
+  textoRegraCalcada,
+  textoSeloCalcada,
+} from '../src/lib/calcada';
 
 const p = (calcada_fio_ok: boolean, calcada_largura_min: number | null) => ({ calcada_fio_ok, calcada_largura_min });
 
@@ -41,5 +53,26 @@ describe('textoSeloCalcada', () => {
     expect(textoSeloCalcada(p(false, 5), { temFio: false, largura: 3 })).toBeNull();
     expect(textoSeloCalcada(p(false, 1.9), { temFio: true, largura: 3 })).toBeNull();
     expect(textoSeloCalcada(p(true, 1.9), { temFio: true, largura: 1.5 })).toBeNull();
+  });
+});
+
+describe('regra da calçada em palavras (sem números repetidos fora de calcada.ts)', () => {
+  it('as constantes de texto batem com nativas/ficha.py (a regra de verdade)', () => {
+    const py = readFileSync(new URL('../../nativas/ficha.py', import.meta.url), 'utf8');
+    const num = (nome: string) => Number(new RegExp(`^${nome} = ([\\d.]+)`, 'm').exec(py)?.[1]);
+    expect(PORTE_PEQUENO_M).toBe(num('PORTE_PEQUENO_M'));
+    expect(PORTE_MEDIO_M).toBe(num('PORTE_MEDIO_M'));
+    expect(LARGURA_MIN_CALCADA_M).toBe(num('LARGURA_MIN_CALCADA_M'));
+    expect(LARGURA_MEDIO_M).toBe(num('LARGURA_MEDIO_M'));
+    expect(LARGURA_GRANDE_M).toBe(num('LARGURA_GRANDE_M'));
+    expect(LARGURAS).toEqual([1.5, LARGURA_MIN_CALCADA_M, LARGURA_MEDIO_M, LARGURA_GRANDE_M]);
+  });
+  it('frases da regra, montadas das faixas e dos portes', () => {
+    expect(textoRegraCalcada()).toEqual([
+      'Calçada com menos de 1,90 m: nenhuma árvore.',
+      'Com fio de luz em cima, ou calçada de 1,90 a 3 m: só pequeno porte (até 5 m).',
+      'Sem fio, calçada de 3 a 5 m: até médio porte (até 10 m).',
+      'Sem fio, calçada de 5 m ou mais: grande porte também.',
+    ]);
   });
 });

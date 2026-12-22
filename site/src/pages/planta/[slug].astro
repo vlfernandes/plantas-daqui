@@ -14,7 +14,7 @@ import Selos from '../../components/Selos.astro';
 import SimbolosFicha from '../../components/SimbolosFicha.astro';
 import fontesJson from '../../../dados/fontes.json';
 import { slugBioma } from '../../lib/biomas';
-import { textoSeloCalcada } from '../../lib/calcada';
+import { textoRegraCalcada, textoSeloCalcada } from '../../lib/calcada';
 import {
   criarNotas,
   explicarCalcada,
@@ -59,6 +59,7 @@ const refAlertas = alertasSemDados ? { notas: [], primeiras: [] } : notas.citar(
 const pets = f('pets');
 const toxica = campo('pets').valor === 'toxica';
 const calcada = explicarCalcada(p, notas);
+const regraCalcada = textoRegraCalcada();
 
 /* ----- como cuidar ----- */
 const linhasCuidado: LinhaCuidado[] = [
@@ -237,14 +238,14 @@ const nome = maiuscula(p.popular);
             <span class="valor">{pets.texto}</span>
             <RefNotas refs={pets} confirmado={pets.confirmado} />
           </p>
-          {
-            pets.semDados && (
-              <p class="miolo nota-regra">
-                Só dizemos "sem relatos" quando a planta não aparece nas listas de tóxicas da ASPCA e do Manual
-                Veterinário MSD, as duas conferidas.
-              </p>
-            )
-          }
+          <p class="miolo nota-regra">
+            {
+              pets.semDados
+                ? 'Ainda não há fontes suficientes para dizer se ela é tóxica para pets.'
+                : 'O resultado vem das fontes nas notas.'
+            }{' '}
+            <a href={url('/sobre/#pets')}>Como decidimos</a>
+          </p>
         </section>
 
         <section class="quadro-legenda calcada" aria-labelledby="titulo-calcada">
@@ -262,10 +263,13 @@ const nome = maiuscula(p.popular);
                 </p>
               ))
             }
-            <p class="nota-regra">
-              Regra dos manuais de arborização urbana: o porte aceito depende de ter fio de luz em cima e da largura
-              da calçada. Com menos de 1,90 m, nenhuma árvore.
-            </p>
+            <div class="nota-regra">
+              <p>Regra do site para calçada, pelo porte adulto:</p>
+              <ul class="regra">
+                {regraCalcada.map((r) => <li>{r}</li>)}
+              </ul>
+              <p><a href={url('/sobre/#calcada')}>Como decidimos</a></p>
+            </div>
           </div>
         </section>
       </aside>
@@ -542,6 +546,21 @@ const nome = maiuscula(p.popular);
   .nota-regra {
     font-size: 0.875rem;
     color: var(--tinta-suave);
+  }
+  div.nota-regra {
+    display: grid;
+    gap: var(--e-1);
+    padding-top: var(--e-2);
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+  }
+  .regra {
+    margin: 0;
+    padding-inline-start: 1.1em;
+  }
+  .nota-regra a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
   }
   .valor {
     display: inline-block;

@@ -73,7 +73,6 @@ const TEXTOS: Record<string, Record<string, string>> = {
     muita: 'muita, depois de estabelecida',
   },
   crescimento: { lento: 'lento', medio: 'médio', rapido: 'rápido' },
-  calcada: { apta: 'indicada nos manuais de arborização urbana', nao_recomendada: 'não recomendada' },
   vaso_ou_chao: { vaso: 'vaso', chao: 'chão', ambos: 'vaso ou chão' },
   poda: { leve: 'só poda leve', drastica: 'tolera poda drástica', evitar: 'evitar podar' },
   pets: {
@@ -84,7 +83,15 @@ const TEXTOS: Record<string, Record<string, string>> = {
   sob_fiacao: { true: 'pode ficar sob a rede elétrica', false: 'não plantar sob a rede elétrica' },
   frutifera: { true: 'fruto comestível', false: 'fruto não comestível' },
 };
-const PROPAGACAO: Record<string, string> = { divisao: 'divisão' };
+// Valores de propagação nos dados: semente, estaquia, alporquia, rebrota, divisao.
+const PROPAGACAO: Record<string, string> = {
+  semente: 'semente',
+  estaquia: 'estaquia',
+  alporquia: 'alporquia',
+  rebrota: 'rebrota',
+  divisao: 'divisão',
+};
+const textoPropagacao = (v: string) => PROPAGACAO[v] ?? v.replace(/_/g, ' ').replace(/\bdivisao\b/g, 'divisão');
 const FAUNA = new Set(['abelhas', 'aves', 'borboletas']);
 
 /** "a, b ou c" */
@@ -97,7 +104,7 @@ function texto(nome: string, valor: unknown): string {
   if (nome === 'luz') return textoLuz(valor as string[]);
   if (nome === 'porte_m') return textoPorte(valor as number);
   if (nome === 'floracao_meses' || nome === 'frutificacao_meses') return textoMeses(valor as number[]);
-  if (nome === 'propagacao') return listaOu((valor as string[]).map((v) => PROPAGACAO[v] ?? v));
+  if (nome === 'propagacao') return listaOu((valor as string[]).map(textoPropagacao));
   if (FAUNA.has(nome)) {
     const n = (valor as unknown[]).length;
     return n === 1 ? '1 espécie registrada' : `${n} espécies registradas`;
