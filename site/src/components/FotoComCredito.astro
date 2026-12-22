@@ -12,8 +12,10 @@ interface Props {
   cientifico: string;
   slug: string;
   principal?: boolean;
+  /** Sem foto, omite o relevo desenhado (páginas leves do catálogo). */
+  semRelevo?: boolean;
 }
-const { foto, nome, cientifico, slug, principal = false } = Astro.props;
+const { foto, nome, cientifico, slug, principal = false, semRelevo = false } = Astro.props;
 
 // iNaturalist: medium ≈ 500 px, large ≈ 1024 px no lado maior
 const grande = (u: string) => u.replace(/\/medium\.(jpe?g|png)$/i, '/large.$1');
@@ -21,7 +23,7 @@ const temGrande = foto ? grande(foto.url) !== foto.url : false;
 const nomeTransicao = principal ? `foto-${slug}` : undefined;
 // Sem foto: um relevo próprio da planta (semente pelo slug), no mesmo desenho do fundo do site
 const semente = [...slug].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
-const relevo = foto ? null : gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 5, niveis: 9, minimo: 10, semente });
+const relevo = foto || semRelevo ? null : gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 5, niveis: 9, minimo: 10, semente });
 ---
 
 <figure class:list={['foto-credito', { principal }]}>
@@ -40,6 +42,17 @@ const relevo = foto ? null : gerarCurvas({ largura: 400, altura: 300, passo: 8, 
           decoding="async"
           transition:name={nomeTransicao}
         />
+      </div>
+    ) : semRelevo ? (
+      <div class="quadro sem-foto">
+        <svg class="marcas" viewBox="0 0 100 75" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M0 8h5M8 0v5M100 8h-5M92 0v5M0 67h5M8 75v-5M100 67h-5M92 75v-5" />
+        </svg>
+        <p class="rotulo-carta">
+          <span class="nome">{nome}</span>
+          {cientifico !== nome && <span class="cientifico">{cientifico}</span>}
+          <span class="aviso">Ainda sem foto com licença aberta</span>
+        </p>
       </div>
     ) : (
       <div class="quadro sem-foto" transition:name={nomeTransicao}>

@@ -22,9 +22,11 @@ interface Props {
   imagem?: string;
   /** false: só tinge a página, sem o rótulo "Bioma: …" no cabeçalho (planta de vários biomas). */
   rotuloBioma?: boolean;
+  /** Página enxuta (catálogo de ~35 mil espécies): sem fundo de curvas inline e sem roteador de transições. */
+  leve?: boolean;
 }
 
-const { titulo, descricao, bioma, canonical, imagem, rotuloBioma = true } = Astro.props;
+const { titulo, descricao, bioma, canonical, imagem, rotuloBioma = true, leve = false } = Astro.props;
 const tituloCompleto = titulo === 'Plantas Daqui' ? titulo : `${titulo} · Plantas Daqui`;
 const urlCanonica =
   canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
@@ -47,11 +49,11 @@ const urlCanonica =
     {imagem && <meta property="og:image" content={imagem} />}
     <link rel="preload" href={fonteTitulo} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={fonteTexto} as="font" type="font/woff2" crossorigin />
-    <ClientRouter />
+    {!leve && <ClientRouter />}
   </head>
   <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-    <CurvasDeNivel />
+    {!leve && <CurvasDeNivel />}
     <Cabecalho bioma={rotuloBioma ? bioma : undefined} />
     <main id="conteudo">
       <slot />

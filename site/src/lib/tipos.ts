@@ -56,3 +56,19 @@ export type PlantaCompleta = PlantaResumo & {
 
 /** Uma entrada de dados/fontes.json. */
 export type Fonte = { id: string; titulo: string; autor: string; ano: number | null; url: string; licenca: string };
+
+/** Espécie do catálogo completo (dados/catalogo/<n>.json); `curada` é o slug da ficha, se houver. */
+export type EspecieCatalogo = {
+  id: number;
+  slug: string;
+  cientifico: string;
+  familia: string;
+  populares: string[];
+  biomas: Bioma[];
+  estados: string[];
+  endemica: boolean;
+  ameacada: string | null;
+  url_flora: string;
+  curada: string | null;
+  foto: Foto | null;
+};

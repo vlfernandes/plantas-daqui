@@ -1,0 +1,224 @@
+---
+// Página enxuta de uma espécie do catálogo (≈35 mil). Sem JavaScript. Espécie com ficha
+// (curada) vira só um redirecionamento para /planta/<slug>/, sem duplicar conteúdo.
+import Base from '../../layouts/Base.astro';
+import FotoComCredito from '../../components/FotoComCredito.astro';
+import { BIOMAS, slugBioma } from '../../lib/biomas';
+import { lerCatalogo, textoAmeaca } from '../../lib/catalogo';
+import { url } from '../../lib/rotas';
+import type { EspecieCatalogo } from '../../lib/tipos';
+
+export function getStaticPaths() {
+  return Array.from(lerCatalogo(), (e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+
+interface Props {
+  e: EspecieCatalogo;
+}
+const { e } = Astro.props;
+
+const ficha = e.curada ? url(`planta/${e.curada}/`) : null;
+const fichaAbsoluta = ficha ? (Astro.site ? new URL(ficha, Astro.site).href : ficha) : undefined;
+const biomas = BIOMAS.filter((b) => e.biomas.includes(b.nome));
+const estados = [...e.estados].sort((a, b) => a.localeCompare(b));
+const popular = e.populares[0];
+const descricao = `${e.cientifico}, ${e.familia}: planta nativa do Brasil${
+  biomas.length ? ` (${biomas.map((b) => b.nome).join(', ')})` : ''
+}. Dados da Flora e Funga do Brasil.`;
+---
+
+{
+  ficha ? (
+    <html lang="pt-BR">
+      <head>
+        <meta charset="utf-8" />
+        <title>{e.cientifico} · Plantas Daqui</title>
+        <meta http-equiv="refresh" content={`0; url=${ficha}`} />
+        <link rel="canonical" href={fichaAbsoluta} />
+        <meta name="robots" content="noindex" />
+      </head>
+      <body>
+        <p>
+          Esta espécie tem ficha completa: <a href={ficha}>abrir a ficha de {e.cientifico}</a>.
+        </p>
+      </body>
+    </html>
+  ) : (
+    <Base titulo={e.cientifico} descricao={descricao} bioma={e.biomas[0]} rotuloBioma={false} leve>
+      <article class="especie">
+        <header class="topo">
+          <h1>{popular ?? e.cientifico}</h1>
+          {popular && <p class="cientifico">{e.cientifico}</p>}
+          {e.populares.length > 1 && <p class="outros">Também: {e.populares.slice(1).join(', ')}</p>}
+          <p class="familia">Família {e.familia}</p>
+          {(e.endemica || e.ameacada) && (
+            <ul class="avisos">
+              {e.endemica && <li class="aviso">Endêmica do Brasil</li>}
+              {e.ameacada && (
+                <li class="aviso ameaca">
+                  {textoAmeaca(e.ameacada)}
+                </li>
+              )}
+            </ul>
+          )}
+        </header>
+
+        <div class="corpo">
+          <FotoComCredito foto={e.foto} nome={popular ?? e.cientifico} cientifico={e.cientifico} slug={e.slug} semRelevo />
+
+          <section class="quadro" aria-labelledby="onde">
+            <h2 id="onde" class="rotulo">Onde ocorre</h2>
+            {biomas.length > 0 && (
+              <ul class="biomas">
+                {biomas.map((b) => (
+                  <li data-bioma={b.slug}>
+                    <span class="amostra" aria-hidden="true" />
+                    {b.nome}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p class="estados">{estados.length ? `Estados: ${estados.join(', ')}` : 'Estados: sem dados'}</p>
+          </section>
+        </div>
+
+        {e.ameacada && (
+          <p class="nota">
+            Categoria segundo a{' '}
+            <a href="https://www.in.gov.br/web/dou/-/portaria-gm/mma-n-1.783-de-26-de-outubro-de-2026-740664196" rel="noopener">
+              Portaria MMA nº 1.783/2026
+            </a>
+            .
+          </p>
+        )}
+
+        <p class="sem-ficha">
+          Ficha de cultivo ainda não disponível para esta espécie. <a href={url('busca/')}>Buscar plantas com ficha</a>
+        </p>
+
+        <p class="nota">
+          <a href={e.url_flora} rel="noopener">Ver na Flora e Funga do Brasil</a>
+          <br />
+          Fonte: Flora e Funga do Brasil (CC-BY 4.0)
+        </p>
+      </article>
+    </Base>
+  )
+}
+
+<style>
+  .especie {
+    padding-block: var(--e-4) var(--e-8);
+    display: grid;
+    gap: var(--e-5);
+  }
+  .topo {
+    display: grid;
+    gap: var(--e-2);
+  }
+  h1 {
+    font-size: clamp(2.25rem, 1.4rem + 4vw, 4.25rem);
+    line-height: 0.95;
+    overflow-wrap: anywhere;
+  }
+  .cientifico {
+    margin: 0;
+    font-style: italic;
+    font-size: var(--t-lead);
+  }
+  .outros,
+  .familia,
+  .nota {
+    margin: 0;
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+  .avisos {
+    margin: var(--e-1) 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-2);
+  }
+  .aviso {
+    padding: var(--e-1) var(--e-3);
+    border: var(--fio);
+    background: var(--bioma-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.3;
+  }
+  .ameaca {
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+  }
+  .corpo {
+    display: grid;
+    gap: var(--e-5);
+    align-items: start;
+  }
+  .quadro {
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .rotulo {
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    line-height: 1.2;
+  }
+  .biomas {
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--e-1) var(--e-4);
+  }
+  .biomas li {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: 1.75rem;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--bioma-forte);
+  }
+  .amostra {
+    flex: none;
+    width: 1.375rem;
+    height: 0.875rem;
+    background: color-mix(in oklab, var(--bioma) 62%, var(--papel));
+    border: var(--fio);
+  }
+  .estados {
+    margin: 0;
+    padding: var(--e-3) var(--e-4);
+    border-top: var(--fio);
+  }
+  .sem-ficha {
+    margin: 0;
+    padding: var(--e-3) var(--e-4);
+    border: var(--fio-grosso);
+    max-width: var(--medida);
+  }
+  .nota a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+  }
+  @media (min-width: 48rem) {
+    .corpo {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
