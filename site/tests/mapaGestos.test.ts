@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { arrastar, LIMIAR_ESTADO, limitar, nivelDaCaixa, zoomNoPonto, type Limites } from '../src/lib/mapaGestos';
+import {
+  areasLivres,
+  arrastar,
+  encaixar,
+  LIMIAR_ESTADO,
+  limitar,
+  nivelDaCaixa,
+  zoomNoPonto,
+  type Limites,
+} from '../src/lib/mapaGestos';
 import type { Caixa } from '../src/lib/zoom';
 
 const perto = (a: Caixa, b: Caixa, d = 6) => {
@@ -128,5 +137,57 @@ describe('nivelDaCaixa', () => {
   it('vale a menor dimensão (quadro baixo e largo do celular)', () => {
     expect(nivelDaCaixa({ x: 0, y: 0, w: 900, h: LIMIAR_ESTADO })).toBe('estado');
     expect(nivelDaCaixa({ x: 0, y: 0, w: 900, h: LIMIAR_ESTADO + 1 })).toBe('brasil');
+  });
+});
+
+describe('areasLivres', () => {
+  it('sem obstáculos, o quadro inteiro', () => {
+    expect(areasLivres({ w: 400, h: 300 }, [])).toEqual([{ x: 0, y: 0, w: 400, h: 300 }]);
+  });
+  it('legenda no canto de baixo à direita: sobram a faixa de cima e a da esquerda', () => {
+    const a = areasLivres({ w: 600, h: 800 }, [{ x: 250, y: 500, w: 350, h: 300 }]);
+    expect(a).toContainEqual({ x: 0, y: 0, w: 600, h: 500 });
+    expect(a).toContainEqual({ x: 0, y: 0, w: 250, h: 800 });
+    expect(a).toHaveLength(2);
+  });
+  it('ignora a parte do obstáculo fora do quadro', () => {
+    const a = areasLivres({ w: 100, h: 100 }, [{ x: 80, y: -20, w: 50, h: 40 }]);
+    expect(a).toContainEqual({ x: 0, y: 0, w: 80, h: 100 });
+    expect(a).toContainEqual({ x: 0, y: 20, w: 100, h: 80 });
+  });
+});
+
+describe('encaixar', () => {
+  const tela = { w: 600, h: 800 };
+  it('sem obstáculos, centraliza o alvo no quadro com folga', () => {
+    const c = encaixar({ x: 100, y: 100, w: 100, h: 100 }, tela, [{ x: 0, y: 0, w: 600, h: 800 }], 0);
+    expect(c.w).toBeCloseTo(100);
+    expect(c.h).toBeCloseTo((100 * 800) / 600);
+    expect(c.x + c.w / 2).toBeCloseTo(150);
+    expect(c.y + c.h / 2).toBeCloseTo(150);
+  });
+  it('cabe na área livre escolhida: o centro do alvo cai no centro dela', () => {
+    const livres = [
+      { x: 0, y: 0, w: 600, h: 500 },
+      { x: 0, y: 0, w: 250, h: 800 },
+    ];
+    const alvo = { x: 0, y: 0, w: 200, h: 100 }; // largo: vai para a faixa de cima
+    const c = encaixar(alvo, tela, livres, 0);
+    const escala = tela.w / c.w; // px por unidade
+    expect(escala).toBeCloseTo(3); // 600 / 200
+    // centro do alvo (100, 50) em pixels = centro da área (300, 250)
+    expect((100 - c.x) * escala).toBeCloseTo(300);
+    expect((50 - c.y) * escala).toBeCloseTo(250);
+    expect(c.h).toBeCloseTo(c.w * (800 / 600));
+  });
+  it('alvo alto vai para a faixa da esquerda', () => {
+    const livres = [
+      { x: 0, y: 0, w: 600, h: 500 },
+      { x: 0, y: 0, w: 250, h: 800 },
+    ];
+    const c = encaixar({ x: 0, y: 0, w: 50, h: 300 }, tela, livres, 0);
+    const escala = tela.w / c.w;
+    expect(escala).toBeCloseTo(800 / 300);
+    expect((25 - c.x) * escala).toBeCloseTo(125);
   });
 });

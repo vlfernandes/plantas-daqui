@@ -103,6 +103,16 @@ function iniciar() {
     },
     // Se o quadro mudar de forma (girar o celular), o lugar continua no alfinete, a não ser que a
     // pessoa já tenha mexido no mapa.
+    // a legenda pousa sobre o mapa (no computador, e no celular depois do lugar achado)
+    obstaculos: () => [legenda.parentElement ?? legenda],
+    // celular: ao entrar num estado o quadro do mapa cresce até quase a tela toda (index.astro)
+    aoExplorar: (sim) => {
+      raiz.toggleAttribute('data-explorando', sim);
+      if (sim && matchMedia('(max-width: 59.99rem)').matches) {
+        const topo = figura.getBoundingClientRect().top;
+        window.scrollTo({ top: scrollY + topo - 8, behavior: movimentoReduzido() ? 'instant' : 'smooth' });
+      }
+    },
     reenquadrar: () =>
       svg.dataset.estado === 'achado' &&
       caixaFinal &&
@@ -165,6 +175,7 @@ function iniciar() {
     pararTudo();
     lembrarBioma(slug); // a ficha aberta depois se tinge deste bioma, se a planta for de lá
 
+    mapa.encerrarExploracao(); // o quadro volta ao tamanho normal antes das medidas
     // 2. Escreve o estado final.
     // (legenda e estado vêm antes da medida: no celular mudam a altura do quadro do mapa)
     preencherLegenda(m, bioma, slug, regiao);

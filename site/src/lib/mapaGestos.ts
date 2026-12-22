@@ -68,3 +68,60 @@ export function zoomNoPonto(c: Caixa, fator: number, px: number, py: number, lim
 export function arrastar(c: Caixa, dx: number, dy: number, lim: Limites): Caixa {
   return limitar({ x: c.x - dx * c.w, y: c.y - dy * c.h, w: c.w, h: c.h }, lim);
 }
+
+/** Retângulo em pixels do quadro. */
+export type Retangulo = { x: number; y: number; w: number; h: number };
+
+/**
+ * Maiores retângulos do quadro que não tocam nenhum obstáculo (legenda, botões, trilha), em pixels.
+ * Força bruta sobre as bordas dos obstáculos: são poucos.
+ */
+export function areasLivres(tela: { w: number; h: number }, obstaculos: Retangulo[]): Retangulo[] {
+  const obs = obstaculos
+    .map((o) => {
+      const x0 = Math.max(0, o.x);
+      const y0 = Math.max(0, o.y);
+      const x1 = Math.min(tela.w, o.x + o.w);
+      const y1 = Math.min(tela.h, o.y + o.h);
+      return { x0, y0, x1, y1 };
+    })
+    .filter((o) => o.x1 > o.x0 && o.y1 > o.y0);
+  const xs = [...new Set([0, tela.w, ...obs.flatMap((o) => [o.x0, o.x1])])].sort((a, b) => a - b);
+  const ys = [...new Set([0, tela.h, ...obs.flatMap((o) => [o.y0, o.y1])])].sort((a, b) => a - b);
+  const livres: Retangulo[] = [];
+  for (let i = 0; i < xs.length; i++)
+    for (let j = i + 1; j < xs.length; j++)
+      for (let k = 0; k < ys.length; k++)
+        for (let l = k + 1; l < ys.length; l++) {
+          const [x0, x1, y0, y1] = [xs[i], xs[j], ys[k], ys[l]];
+          if (obs.some((o) => o.x0 < x1 && o.x1 > x0 && o.y0 < y1 && o.y1 > y0)) continue;
+          livres.push({ x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
+        }
+  const dentro = (a: Retangulo, b: Retangulo) =>
+    a !== b && a.x >= b.x && a.y >= b.y && a.x + a.w <= b.x + b.w && a.y + a.h <= b.y + b.h;
+  return livres.filter((a) => !livres.some((b) => dentro(a, b)));
+}
+
+/**
+ * Caixa de viewBox (na proporção do quadro) que mostra o alvo o maior possível dentro de uma das
+ * áreas livres, com `folga` (fração do alvo) de cada lado, e o centro do alvo no centro dessa área.
+ */
+export function encaixar(alvo: Caixa, tela: { w: number; h: number }, livres: Retangulo[], folga = 0.06): Caixa {
+  const aw = alvo.w * (1 + 2 * folga);
+  const ah = alvo.h * (1 + 2 * folga);
+  const areas = livres.length ? livres : [{ x: 0, y: 0, w: tela.w, h: tela.h }];
+  let melhor = areas[0];
+  let escala = 0;
+  for (const a of areas) {
+    const s = Math.min(a.w / aw, a.h / ah); // pixels por unidade do mapa
+    if (s > escala) {
+      escala = s;
+      melhor = a;
+    }
+  }
+  const w = tela.w / escala;
+  const h = tela.h / escala;
+  const cx = alvo.x + alvo.w / 2;
+  const cy = alvo.y + alvo.h / 2;
+  return { x: cx - (melhor.x + melhor.w / 2) / escala, y: cy - (melhor.y + melhor.h / 2) / escala, w, h };
+}

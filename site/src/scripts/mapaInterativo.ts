@@ -1,22 +1,32 @@
 // Mapa do início com zoom: Brasil → estado → município (components/Mapa.astro).
 //
 // Gestos
-// - Computador: roda (ou pinça do trackpad) aproxima no ponto do cursor; arrastar move; passar o mouse
-//   mostra o nome; clicar num estado aproxima até ele; clicar num município escolhe a cidade.
+// - Computador: a roda rola a página; Ctrl/⌘ + roda (e a pinça do trackpad, que chega com ctrlKey)
+//   aproxima no ponto do cursor. Arrastar move; passar o mouse mostra o nome; clicar num estado
+//   aproxima até ele; clicar num município escolhe a cidade.
 // - Celular: um dedo continua rolando a página (touch-action: pan-x pan-y); dois dedos aproximam e
-//   movem o mapa (pinça). Tocar num estado aproxima até ele; tocar num município mostra o nome e tocar
-//   de novo escolhe. Se um dedo tenta mover o mapa já aproximado, aparece "Use dois dedos".
-// - Botões +, − e "Brasil" no canto; Esc volta um nível (tira o realce, depois volta ao Brasil).
+//   movem o mapa (pinça). Tocar num estado aproxima até ele (e o quadro cresce, ver index.astro);
+//   tocar num município mostra o nome (e aproxima no ponto se ele for pequeno demais) e tocar de novo
+//   escolhe. Um arrasto de um dedo que não rolou a página ensina a pinça (uma vez por sessão).
+// - Botões +, − e "Brasil" no canto; trilha "Brasil › Estado" no nível estado; Esc volta um nível.
 //
 // Toda escrita do viewBox passa por aplicar(): ela também decide o nível (brasil/estado), posiciona o
 // alfinete e o rótulo (HTML por cima, em pixels) e o estado dos botões.
 import { carregarJson } from '../lib/dados';
-import { arrastar, limitar, nivelDaCaixa, zoomNoPonto, type Limites } from '../lib/mapaGestos';
+import {
+  areasLivres,
+  arrastar,
+  encaixar,
+  limitar,
+  nivelDaCaixa,
+  zoomNoPonto,
+  type Limites,
+  type Retangulo,
+} from '../lib/mapaGestos';
 import type { Municipio } from '../lib/tipos';
 import { NOME_UF } from '../lib/ufs';
 import {
   ajustarAspecto,
-  centralizarEm,
   escreverCaixa,
   interpolarCaixa,
   lerCaixa,
@@ -42,6 +52,10 @@ export type OpcoesMapa = {
   escolher: (m: Municipio) => void;
   /** Quando o quadro muda de forma: devolve a caixa a usar, ou null para manter o centro. */
   reenquadrar?: () => Caixa | null;
+  /** Elementos de fora que pousam sobre o mapa (a legenda): o enquadramento de um estado os evita. */
+  obstaculos?: () => Element[];
+  /** A pessoa entrou num estado (true) ou voltou ao Brasil / escolheu a cidade (false). */
+  aoExplorar?: (sim: boolean) => void;
 };
 
 export type ControleMapa = {
@@ -56,6 +70,8 @@ export type ControleMapa = {
   marcar(ponto: readonly [number, number] | null): void;
   /** Carrega a UF do município e desenha o contorno dele. */
   destacar(m: Municipio): void;
+  /** Sai do modo de explorar (o início chama ao mostrar um lugar). */
+  encerrarExploracao(): void;
   /** A pessoa mexeu no mapa desde a última viagem do início. */
   readonly mexido: boolean;
   animando(): boolean;
@@ -75,14 +91,34 @@ const SOBREPOSICOES = `
   'M7.4 9.3L8.6 11L8.5 12.9L10 13.8L10.3 14.7L9 16.3L10.6 17.5L11.9 16L12.3 14.6L13.9 13.5L15.5 12.6L16 11.3L17 8.4L17.9 7.3L18 6.7L17.9 6.3L17 5.6L15.3 4.8L13.4 4L11.7 3.2L9.8 2.5L8.1 3L6.3 2.6L5.1 3.2L3.6 2.8L3.6 5.3L2 6.5L2.7 7.8L4.9 7.7Z',
 )}</button>
 </div>
+<div class="trilha" role="group" aria-label="Onde o mapa está" data-trilha hidden>
+<button type="button" data-voltar>${ICONE('M12.5 4.5 7 10l5.5 5.5')}Brasil</button><span aria-current="location" data-trilha-uf></span>
+</div>
 <p class="aviso-mapa" role="status" data-aviso></p>
-<p class="dica-gesto" aria-hidden="true" data-dica hidden>Use dois dedos para mover o mapa</p>`;
+<p class="dica-gesto" aria-hidden="true" data-dica hidden></p>`;
 const RETANGULO_FORA = 'M-4000,-4000H4800V4800H-4000Z'; // véu: tudo menos os municípios do foco (evenodd)
 const T_ESTADO = 680; // mergulho até um estado
 const T_BOTAO = 360;
 const T_BRASIL = 560;
 const movimentoReduzido = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const distancia = (a: Ponto, b: Ponto) => Math.hypot(a.x - b.x, a.y - b.y);
+const MENOR_ALVO = 24; // px: município menor que isso aproxima no primeiro toque
+const mac = () => /Mac|iPhone|iPad/.test(navigator.platform);
+
+/** "Uma vez por sessão" (sessionStorage; sem ele, uma vez por página). */
+const jaVisto = new Set<string>();
+function primeiraVez(chave: string): boolean {
+  const k = `plantasdaqui:dica:${chave}`;
+  try {
+    if (sessionStorage.getItem(k)) return false;
+    sessionStorage.setItem(k, '1');
+    return true;
+  } catch {
+    if (jaVisto.has(k)) return false;
+    jaVisto.add(k);
+    return true;
+  }
+}
 
 export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   const svg = q<SVGSVGElement>(figura, '[data-mapa-svg]');
@@ -103,6 +139,12 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   const btnBrasil = q<HTMLButtonElement>(controles, '[data-zoom="brasil"]');
   const aviso = q<HTMLElement>(figura, '[data-aviso]');
   const dica = q<HTMLElement>(figura, '[data-dica]');
+  const trilha = q<HTMLElement>(figura, '[data-trilha]');
+  const trilhaUf = q<HTMLElement>(figura, '[data-trilha-uf]');
+
+  // o ClientRouter troca a página sem recarregar: ouvintes do documento e observadores saem junto
+  const fim = new AbortController();
+  document.addEventListener('astro:before-swap', () => fim.abort(), { once: true });
 
   const caixaBrasil = lerCaixa(svg.getAttribute('viewBox') ?? '0 0 800 800');
   figura.dataset.interativo = '';
@@ -151,7 +193,8 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
           ? tela.w - controles.offsetWidth - 18
           : tela.w;
       rotulo.style.left = `${Math.min(direita - meia, Math.max(meia, x))}px`;
-      rotulo.style.top = `${Math.max(rotulo.offsetHeight + 12, y)}px`;
+      const teto = trilha.hidden || nivelDaCaixa(atual) !== 'estado' ? 0 : trilha.offsetTop + trilha.offsetHeight;
+      rotulo.style.top = `${Math.max(teto + rotulo.offsetHeight + 12, y)}px`;
     }
   }
 
@@ -167,7 +210,10 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     atual = c;
     svg.setAttribute('viewBox', escreverCaixa(c));
     const nivel = nivelDaCaixa(c);
-    if (figura.dataset.nivel !== nivel) figura.dataset.nivel = nivel;
+    if (figura.dataset.nivel !== nivel) {
+      figura.dataset.nivel = nivel;
+      if (nivel === 'brasil' && !viajando) explorar(false); // afastou com a pinça ou o botão −
+    }
     // fio dos municípios: mais leve com o estado inteiro na tela, mais firme bem perto
     const escala = caixaBrasil.w / Math.min(c.w, c.h);
     figura.style.setProperty('--opacidade-municipios', String(Math.min(0.62, Math.max(0.2, 0.08 + escala * 0.028))));
@@ -193,9 +239,14 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   function viajar(trechos: Trecho[], aoTerminar?: () => void) {
     parar();
     if (!trechos.length) return;
+    const terminar = () => {
+      viajando = false;
+      if (nivelDaCaixa(atual) === 'brasil') explorar(false); // chegou ao Brasil pelo botão −
+      aoTerminar?.();
+    };
     if (movimentoReduzido()) {
       aplicar(trechos[trechos.length - 1].para);
-      aoTerminar?.();
+      terminar();
       return;
     }
     viajando = true;
@@ -213,11 +264,36 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
         inicio = agora;
         quadroViagem = requestAnimationFrame(passo);
       } else {
-        viajando = false;
-        aoTerminar?.();
+        terminar();
       }
     };
     quadroViagem = requestAnimationFrame(passo);
+  }
+
+  let explorando = false;
+  function explorar(sim: boolean) {
+    if (sim === explorando) return;
+    explorando = sim;
+    op.aoExplorar?.(sim);
+    medir(); // o quadro pode ter mudado de altura (celular)
+  }
+
+  function voltarAoBrasil() {
+    limparRealce();
+    explorar(false); // antes de medir a casa: no celular o quadro volta ao tamanho normal
+    irPara(casa(), T_BRASIL);
+  }
+
+  /** Retângulos (px do quadro) cobertos por botões, trilha e legenda. */
+  function obstaculos(): Retangulo[] {
+    const r = svg.getBoundingClientRect();
+    const rel = (e: Element) => {
+      const b = e.getBoundingClientRect();
+      return { x: b.left - r.left - 8, y: b.top - r.top - 8, w: b.width + 16, h: b.height + 16 };
+    };
+    // a trilha ainda pode estar escondida (o estado carrega depois): reserva o lugar dela
+    const reservaTrilha = { x: 0, y: 0, w: Math.min(260, tela.w * 0.6), h: 12 + 44 + 8 };
+    return [rel(controles), reservaTrilha, ...(op.obstaculos?.() ?? []).map(rel)];
   }
 
   function irPara(para: Caixa, dur: number) {
@@ -234,8 +310,10 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   const caminhos = new Map<number, string>(); // id → d, de todas as UFs já carregadas
   let nomesP: Promise<Map<number, Municipio>> | null = null;
   const nomes = () => {
-    nomesP ??= op.municipios().then((l) => new Map(l.map((m) => [m.g, m])));
-    nomesP.catch(() => (nomesP = null));
+    if (!nomesP) {
+      nomesP = op.municipios().then((lista) => new Map(lista.map((m) => [m.g, m])));
+      nomesP.catch(() => (nomesP = null)); // falhou: a próxima chamada tenta de novo
+    }
     return nomesP;
   };
   let nomesCarregados: Map<number, Municipio> | null = null;
@@ -279,6 +357,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     veu.removeAttribute('d');
     foraDoFoco.removeAttribute('d');
     for (const p of estados) p.removeAttribute('data-foco-uf');
+    trilha.hidden = true;
     limparRealce();
   }
 
@@ -300,6 +379,8 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     for (const p of estados) p.toggleAttribute('data-foco-uf', p.dataset.uf === uf);
     focoUf = uf;
     figura.dataset.foco = uf;
+    trilhaUf.textContent = NOME_UF[uf] ?? uf;
+    trilha.hidden = false;
     if (!reduzido) requestAnimationFrame(() => requestAnimationFrame(() => delete grupoMunicipios.dataset.entrando));
     if (escolhidoId !== null && caminhos.has(escolhidoId)) escolhido.setAttribute('d', caminhos.get(escolhidoId)!);
   }
@@ -330,8 +411,11 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   function entrarNoEstado(p: SVGPathElement) {
     const uf = p.dataset.uf!;
     limparRealce();
+    explorar(true); // no celular o quadro cresce antes de medir o destino
     const b = p.getBBox();
-    const destino = limitar(centralizarEm({ x: b.x, y: b.y, w: b.width, h: b.height }, aspecto(), 0.06), lim());
+    const alvo = { x: b.x, y: b.y, w: b.width, h: b.height };
+    // o estado cabe na parte do quadro que não está sob a legenda, os botões ou a trilha
+    const destino = limitar(encaixar(alvo, tela, areasLivres(tela, obstaculos()), 0.04), lim());
     // perto de um estado vizinho, tocar nele só troca o foco (nunca afasta)
     if (destino.w < atual.w * 0.98) irPara(destino, T_ESTADO);
     else mexido = true;
@@ -395,14 +479,25 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     op.escolher(m);
   }
 
-  /** Toque ou clique sem arrastar. */
-  function tocar(alvo: EventTarget | null, tipo: string) {
+  /** Toque ou clique sem arrastar; `onde` em px do quadro. */
+  function tocar(alvo: EventTarget | null, tipo: string, onde?: Ponto) {
     const el = alvo instanceof Element ? alvo : null;
     const muni = el?.closest<SVGPathElement>('[data-id]');
     if (muni && nivelDaCaixa(atual) === 'estado') {
       const id = Number(muni.dataset.id);
-      if (tipo !== 'touch' || realceId === id) escolherId(id);
-      else realcar(id);
+      if (tipo !== 'touch' || realceId === id) {
+        escolherId(id);
+        return;
+      }
+      // primeiro toque: destaca e mostra o nome; se o município é pequeno demais para o dedo,
+      // aproxima no ponto tocado para o segundo toque acertar
+      const b = muni.getBoundingClientRect();
+      const tam = Math.max(b.width, b.height);
+      if (onde && tam < MENOR_ALVO && atual.w > op.minW * 1.01) {
+        const fator = Math.min(6, (MENOR_ALVO * 2.5) / Math.max(tam, 4));
+        irPara(zoomNoPonto(atual, fator, onde.x / tela.w, onde.y / tela.h, lim()), T_BOTAO);
+      }
+      realcar(id);
       return;
     }
     const estado = el?.closest<SVGPathElement>('[data-uf]');
@@ -514,17 +609,13 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
 
   function soltar(e: PointerEvent, cancelado: boolean) {
     if (e.pointerType === 'touch') {
-      const eraUnico = toques.size === 1 && !pinca;
       toques.delete(e.pointerId);
       if (pinca && toques.size < 2) {
         pinca = null;
         revisarFoco();
       }
       if (!cancelado && toqueIni && toqueIni.id === e.pointerId && !pincou) {
-        if (distancia(ponto(e), toqueIni.p) < 10) tocar(toqueIni.alvo, 'touch');
-      } else if (cancelado && eraUnico && !pincou) {
-        // o navegador ficou com o gesto (rolagem da página): se o mapa está perto, ensina a pinça
-        mostrarDica();
+        if (distancia(ponto(e), toqueIni.p) < 10) tocar(toqueIni.alvo, 'touch', toqueIni.p);
       }
       if (toques.size === 0) {
         pincou = false;
@@ -558,33 +649,64 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   svg.addEventListener('gesturestart', (e) => e.preventDefault());
 
   let temporizadorDica = 0;
-  function mostrarDica() {
-    if (naCasa(atual)) return; // no Brasil inteiro, rolar a página é o esperado
+  function mostrarDica(chave: string, texto: string) {
+    if (!primeiraVez(chave)) return;
+    dica.textContent = texto;
     dica.hidden = false;
     clearTimeout(temporizadorDica);
-    temporizadorDica = window.setTimeout(() => (dica.hidden = true), 1600);
+    temporizadorDica = window.setTimeout(() => (dica.hidden = true), 2200);
   }
+
+  // Um dedo arrastou sobre o mapa e a página não rolou (arrasto de lado, ou fim da página): a pessoa
+  // queria mover o mapa. Rolagem comum da página nunca mostra a dica.
+  let arrastoDedo: { x: number; y: number; rolagem: number } | null = null;
+  svg.addEventListener(
+    'touchstart',
+    (e) => {
+      const t = e.touches[0];
+      arrastoDedo = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, rolagem: scrollY } : null;
+    },
+    { passive: true },
+  );
+  svg.addEventListener(
+    'touchmove',
+    (e) => {
+      if (e.touches.length > 1) arrastoDedo = null;
+    },
+    { passive: true },
+  );
+  svg.addEventListener(
+    'touchend',
+    (e) => {
+      const a = arrastoDedo;
+      arrastoDedo = null;
+      const t = e.changedTouches[0];
+      if (!a || !t || e.touches.length) return;
+      const andou = Math.hypot(t.clientX - a.x, t.clientY - a.y);
+      if (andou > 30 && Math.abs(scrollY - a.rolagem) < 4)
+        mostrarDica('dois-dedos', 'Use dois dedos para mover o mapa');
+    },
+    { passive: true },
+  );
 
   /* ---------- roda do mouse e pinça do trackpad ---------- */
 
   let alvoRoda: Caixa | null = null;
-  let ultimaRoda = 0;
-  let rodaLivre = false;
 
   svg.addEventListener(
     'wheel',
     (e) => {
-      const agora = performance.now();
-      const novoGesto = agora - ultimaRoda > 250;
-      ultimaRoda = agora;
+      // A roda sozinha rola a página; só Ctrl/⌘ + roda (ou a pinça do trackpad) aproxima.
+      if (!e.ctrlKey && !e.metaKey) {
+        if (e.deltaY) mostrarDica('roda', mac() ? '⌘ + rolar para aproximar' : 'Ctrl + rolar para aproximar');
+        return;
+      }
       const dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? tela.h : 1);
       if (!dy) return;
-      const fator = Math.exp(-dy * (e.ctrlKey ? 0.01 : 0.0022));
+      e.preventDefault(); // sem isso Ctrl + roda dá zoom na página inteira
+      // pinça do trackpad manda passos pequenos; o dente da roda, ~100
+      const fator = Math.exp(-dy * (Math.abs(dy) < 40 ? 0.01 : 0.0025));
       const base = alvoRoda ?? atual;
-      // Gesto que começa no Brasil inteiro e afasta: a página rola, o mapa não prende a roda.
-      if (novoGesto) rodaLivre = fator < 1 && naCasa(base);
-      if (rodaLivre) return;
-      e.preventDefault();
       cancelAnimationFrame(quadroViagem);
       viajando = false;
       mexido = true;
@@ -626,15 +748,12 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     if (!b || b.getAttribute('aria-disabled') === 'true') return;
     limparRealce();
     const z = b.dataset.zoom;
-    if (z === 'brasil') irPara(casa(), T_BRASIL);
+    if (z === 'brasil') voltarAoBrasil();
     else irPara(zoomNoPonto(alvoRoda ?? atual, z === 'mais' ? 2 : 0.5, 0.5, 0.5, lim()), T_BOTAO);
   });
 
-  // o ClientRouter troca a página sem recarregar: o ouvinte do documento sai junto com o mapa
-  const fim = new AbortController();
-  document.addEventListener('astro:before-swap', () => fim.abort(), {
-    once: true,
-  });
+  trilha.querySelector('[data-voltar]')!.addEventListener('click', voltarAoBrasil);
+
   document.addEventListener(
     'keydown',
     (e) => {
@@ -646,8 +765,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
         limparRealce();
       } else if (!naCasa(viajando && fimViagem ? fimViagem : atual)) {
         e.preventDefault();
-        esconderRotulo();
-        irPara(casa(), T_BRASIL);
+        voltarAoBrasil();
       }
     },
     { signal: fim.signal },
@@ -655,7 +773,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
 
   /* ---------- quadro muda de forma ---------- */
 
-  new ResizeObserver(() => {
+  const observador = new ResizeObserver(() => {
     const eraCasa = naCasa(atual);
     medir();
     if (viajando) return;
@@ -672,7 +790,9 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     const cy = atual.y + atual.h / 2;
     const h = atual.w / aspecto();
     aplicar(limitar({ x: cx - atual.w / 2, y: cy - h / 2, w: atual.w, h }, lim()));
-  }).observe(figura);
+  });
+  observador.observe(figura);
+  fim.signal.addEventListener('abort', () => observador.disconnect());
 
   aplicar(casa());
 
@@ -691,6 +811,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       pontoAlfinete = p;
       posicionar();
     },
+    encerrarExploracao: () => explorar(false),
     destacar(m) {
       escolhidoId = m.g;
       limparRealce();

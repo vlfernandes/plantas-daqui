@@ -69,8 +69,8 @@ def caminho_linhas(colecao: dict, casas: int = 1) -> str:
             linhas.extend(g["coordinates"])
         else:
             raise ValueError(f"geometria não suportada: {g['type']}")
-    return "".join("M" + "L".join(f"{x:.{casas}f},{y:.{casas}f}" for x, y in (projetar(lon, lat) for lon, lat in l))
-                   for l in linhas)
+    return "".join("M" + "L".join(f"{x:.{casas}f},{y:.{casas}f}" for x, y in (projetar(lon, lat) for lon, lat in linha))
+                   for linha in linhas)
 
 
 # Atributo `Bioma` do shapefile do IBGE (Biomas_250mil, UTF-8) -> nome usado no site.

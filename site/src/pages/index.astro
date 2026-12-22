@@ -115,6 +115,11 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     .inicio[data-estado='achado'] .carta :global(.coordenadas) {
       display: none;
     }
+    /* quadro baixo (lugar achado): a trilha sai, a legenda logo abaixo já diz o lugar e o botão do
+       Brasil continua no canto */
+    .inicio[data-estado='achado']:not([data-explorando]) .carta :global(.trilha) {
+      display: none;
+    }
     /* quadro baixo: os botões de zoom em linha */
     .inicio[data-estado='achado'] .carta :global(.controles) {
       flex-direction: row;
@@ -141,6 +146,25 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
       z-index: 1;
       margin: -2.75rem var(--e-3) 0;
       box-shadow: 0 12px 28px -12px rgb(20 25 31 / 0.35);
+    }
+    /* Explorando um estado: o quadro do mapa cresce até quase a tela útil (acima da barra de abas)
+       para os municípios caberem no dedo; volta ao normal ao sair do estado ou escolher a cidade */
+    .inicio[data-explorando] .carta,
+    .inicio[data-explorando][data-estado='achado'] .carta {
+      flex: none;
+      grid-template-rows: calc(100svh - var(--barra) - var(--e-4)) auto;
+    }
+    .inicio[data-explorando][data-estado='achado'] .carta :global(.mapa) {
+      /* quadro alto: o nome do lugar volta a ter espaço; as coordenadas continuam fora */
+      --pin-y: 0.42;
+    }
+    /* quadro alto: os botões voltam a ser coluna */
+    .inicio[data-explorando][data-estado='achado'] .carta :global(.controles) {
+      flex-direction: column;
+    }
+    .inicio[data-explorando][data-estado='achado'] .carta :global(.controles button + button) {
+      border-left: 0;
+      border-top: var(--fio);
     }
     /* o texto de apoio já foi lido antes do CEP: sem vão até o rodapé */
     .inicio {

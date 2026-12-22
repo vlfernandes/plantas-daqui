@@ -32,13 +32,15 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     </defs>
     <path class="veu" fill-rule="evenodd" data-veu></path>
     <path class="divisas" d={malhaEstados.divisas} data-divisas></path>
+    {/* áreas de toque dos estados ABAIXO dos municípios: a malha do país (5%) e a da UF (8%) não
+         coincidem, e na borda o município desenhado tem de ganhar do estado vizinho */}
+    <g class="estados" clip-path="url(#mapa-brasil)" data-estados>
+      {estados.map(([uf, d]) => <path data-uf={uf} d={d} />)}
+    </g>
     <g class="municipios" data-municipios></g>
     <path class="realce" data-realce></path>
     <path class="escolhido" data-escolhido></path>
     <path class="contorno" id="mapa-contorno" d={mapa.contorno}></path>
-    <g class="estados" clip-path="url(#mapa-brasil)" data-estados>
-      {estados.map(([uf, d]) => <path data-uf={uf} d={d} />)}
-    </g>
   </svg>
 
   <div class="marcador" data-marcador hidden>
@@ -385,6 +387,77 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     outline-offset: 0;
   }
 
+  /* Trilha do nível estado: "‹ Brasil | Bahia", rótulo de carta no canto de cima à esquerda */
+  .mapa :global(.trilha) {
+    position: absolute;
+    z-index: 2;
+    top: var(--e-3);
+    left: var(--e-3);
+    display: flex;
+    align-items: stretch;
+    max-width: calc(100% - var(--alvo) - 2 * var(--e-3) - var(--e-2));
+    border: var(--fio);
+    background: var(--papel-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.1;
+  }
+  .mapa :global(.trilha[hidden]),
+  .mapa[data-nivel='brasil'] :global(.trilha) {
+    display: none;
+  }
+  .mapa :global(.trilha button) {
+    display: flex;
+    align-items: center;
+    gap: 0.125rem;
+    min-height: var(--alvo);
+    margin: 0;
+    padding: 0 var(--e-3) 0 var(--e-2);
+    border: 0;
+    border-right: var(--fio);
+    border-radius: 0;
+    background: transparent;
+    color: var(--bioma-forte);
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .mapa :global(.trilha button svg) {
+    width: 1.125rem;
+    height: 1.125rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+  @media (hover: hover) {
+    .mapa :global(.trilha button:hover) {
+      background: var(--tinta);
+      color: var(--papel-claro);
+    }
+  }
+  .mapa :global(.trilha button:focus-visible) {
+    position: relative;
+    z-index: 1;
+    outline-offset: 0;
+  }
+  .mapa :global(.trilha [data-trilha-uf]) {
+    align-self: center;
+    overflow: hidden;
+    padding: 0 var(--e-3);
+    font-weight: var(--peso-titulo);
+    color: var(--tinta);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
   .mapa :global(.aviso-mapa) {
     position: absolute;
     z-index: 2;
@@ -397,6 +470,9 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     background: var(--papel-claro);
     font-size: var(--t-pequeno);
     line-height: 1.35;
+  }
+  .mapa[data-nivel='estado'] :global(.trilha:not([hidden]) ~ .aviso-mapa) {
+    top: calc(var(--e-3) + var(--alvo) + var(--e-2));
   }
   .mapa :global(.aviso-mapa:empty) {
     display: none;
