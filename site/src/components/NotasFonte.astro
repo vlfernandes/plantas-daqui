@@ -18,12 +18,12 @@ const abertura = Astro.slots.has('default');
   <header class="cabeca">
     <h2 id="titulo-notas">{titulo}</h2>
     {abertura ? <slot /> : <p>
-      Cada número ao lado de um dado leva à fonte de onde ele saiu. O símbolo
+      O símbolo
       <svg class="marca" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
         <use href="#marca-confirmado"></use>
       </svg>
-      <span class="visualmente-oculto">de dois tiques</span> marca um dado confirmado: duas ou mais fontes
-      independentes dizem o mesmo.
+      <span class="visualmente-oculto">de dois tiques</span> marca o dado que duas ou mais fontes
+      independentes confirmam.
     </p>}
   </header>
   {

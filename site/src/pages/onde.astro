@@ -17,7 +17,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
 
 <Base
   titulo="Plantas da sua região"
-  descricao="As plantas nativas do bioma e do estado onde você mora, com camadas para porte, luz, vaso, fauna, pets e calçada."
+  descricao="As plantas nativas do bioma e do estado onde você mora, por porte, luz, vaso, bichos, pets e calçada."
 >
   <Selos />
   <LinhaPlanta />
@@ -27,10 +27,9 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
       <section class="aviso">
         <h1>Esta página precisa de JavaScript</h1>
         <p>
-          A lista das plantas da sua região é montada no seu aparelho. Sem JavaScript, procure as
-          plantas pelo nome.
+          Sem ele, dá para ver as plantas com ficha no Explorar.
         </p>
-        <p><a class="acao" href={url('busca/')}>Buscar plantas pelo nome</a></p>
+        <p><a class="acao" href={url('explorar/')}>Explorar as plantas</a></p>
       </section>
     </noscript>
 
@@ -48,7 +47,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
 
     <section class="aviso" data-e="erro" hidden>
       <h1 tabindex="-1">Não conseguimos carregar as plantas</h1>
-      <p>Pode ser a conexão. Os dados são do próprio site; tente de novo em instantes.</p>
+      <p>Confira a conexão e tente de novo.</p>
       <p><button type="button" class="acao" data-tentar>Tentar de novo</button></p>
     </section>
 
@@ -62,9 +61,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
           <span class="total" data-r-total></span>
         </h1>
         <p class="explica">
-          Plantas com ficha que a Flora e Funga do Brasil registra no seu estado e no seu bioma.
-          Primeiro as que, no seu estado, só ocorrem neste bioma; em cada grupo, as mais úteis para
-          a fauna.{' '}
+          Plantas com ficha que a Flora e Funga do Brasil registra no seu estado e no seu bioma.{' '}
           <a href={url('/')}>Trocar o lugar</a>
         </p>
       </header>

@@ -71,11 +71,11 @@ describe('de quando são os dados', () => {
   });
 
   it('escreve o que a data significa', () => {
-    expect(rotuloData('baixada', '2026-12-20')).toBe('download em dez. 2026');
+    expect(rotuloData('baixada', '2026-12-20')).toBe('baixamos em dez. 2026');
     expect(rotuloData('edicao', '2019-10-01')).toBe('edição de out. 2019');
-    expect(rotuloData('consultada', '2026-12-20')).toBe('consulta em dez. 2026');
-    expect(rotuloData('revisada', '2026-12-21')).toBe('revisão em dez. 2026');
-    expect(rotuloData('atualizada', '2026-12-22')).toBe('atualização em dez. 2026');
+    expect(rotuloData('consultada', '2026-12-20')).toBe('consultamos em dez. 2026');
+    expect(rotuloData('revisada', '2026-12-21')).toBe('revisamos em dez. 2026');
+    expect(rotuloData('atualizada', '2026-12-22')).toBe('atualizamos em dez. 2026');
   });
 
   it('versoes.json tem datas ISO, ids únicos e link', () => {

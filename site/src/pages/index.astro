@@ -16,7 +16,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
 
 <Base
   titulo="Plantas Daqui"
-  descricao="Plantas nativas do Brasil para o seu quintal, varanda ou calçada, escolhidas pelo bioma de onde você mora, com a fonte de cada dado."
+  descricao="Plantas nativas do Brasil para o quintal, a varanda e a calçada, pelo bioma de onde você mora. Cada dado com a fonte."
 >
   <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-uf-biomas={JSON.stringify(ufBiomas)}>
     <div class="texto">
@@ -25,8 +25,8 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
         <FormLugar />
       </div>
       <p class="lead">
-        Diga onde você mora e veja as plantas nativas do seu bioma, com fotos, cuidados e a fonte
-        de cada dado.
+        Diga onde você mora e veja as nativas do seu bioma: como cuidar e quem elas alimentam, com a
+        fonte de cada dado.
       </p>
     </div>
     <div class="carta">

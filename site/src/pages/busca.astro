@@ -28,7 +28,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
 
 <Base
   titulo="Buscar plantas"
-  descricao={`Procure pelo nome popular ou científico entre as ${n(total)} espécies nativas do Brasil. As que têm ficha de cultivo aparecem primeiro.`}
+  descricao={`Procure pelo nome popular ou científico entre as ${n(total)} espécies nativas do Brasil.`}
 >
   <div class="busca" data-busca data-manifesto={JSON.stringify(manifesto)}>
     <script is:inline>
@@ -42,8 +42,8 @@ const n = (x: number) => x.toLocaleString('pt-BR');
     <header class="topo">
       <h1 data-b-titulo>Buscar plantas</h1>
       <p class="explica" data-b-explica>
-        Pelo nome popular ou científico, entre as <span class="numero">{n(total)}</span> espécies nativas do Brasil
-        da Flora e Funga do Brasil. As que já têm ficha de cultivo vêm primeiro.
+        Pelo nome popular ou científico, entre as <span class="numero">{n(total)}</span> espécies nativas
+        que a Flora e Funga do Brasil lista.
       </p>
     </header>
 
@@ -71,8 +71,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
         <button type="submit">Buscar</button>
       </div>
       <p class="dica" id="b-dica">
-        Mínimo de {MIN_TERMO} letras. Acentos e maiúsculas não importam; a busca acha nomes que começam
-        com o que você digitou.
+        O começo do nome basta, com ou sem acento.
       </p>
     </form>
 
@@ -86,8 +85,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
       <section class="aviso">
         <h2>A busca precisa de JavaScript</h2>
         <p>
-          Ela procura nos arquivos do próprio site, no seu aparelho. Sem JavaScript, veja as plantas
-          com ficha uma a uma no explorar.
+          Sem ele, dá para ver as plantas com ficha no Explorar.
         </p>
         <p><a class="acao" href={url('explorar/')}>Explorar as plantas com ficha</a></p>
       </section>

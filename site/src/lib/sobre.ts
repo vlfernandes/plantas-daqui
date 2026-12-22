@@ -12,7 +12,7 @@ export type Frase = { texto: string; citacoes: CitacaoId[] };
 export const REGRA_CURADA: Frase[] = [
   {
     texto:
-      'Uma planta ganha ficha quando tem ao menos uma foto com licença aberta (CC0, CC BY ou CC BY-SA), bioma e estados conferidos na Flora e Funga do Brasil e os dados mínimos de cultivo do tipo dela, cada um com fonte:',
+      'Para ganhar ficha, a planta precisa de pelo menos uma foto com licença aberta (CC0, CC BY ou CC BY-SA), de bioma e estados conferidos na Flora e Funga do Brasil e dos dados mínimos de cultivo do tipo dela, cada um com fonte:',
     citacoes: [
       { id: 'flora-brasil', local: 'bioma, estados e forma de vida de cada espécie' },
       { id: 'inaturalist', local: 'fotos, só com licença CC0, CC BY ou CC BY-SA' },
@@ -30,7 +30,7 @@ export const MINIMOS_POR_TIPO: readonly { tipo: string; minimo: string }[] = [
 export const REGRA_PETS: Frase[] = [
   {
     texto:
-      'A ficha diz “sem relatos de toxicidade nas fontes consultadas” só quando a espécie, e o gênero dela, não aparece como tóxica em nenhuma das duas listas completas: a da ASPCA e a do Manual Veterinário MSD. As duas são consultadas e citadas em cada ficha.',
+      'A ficha só diz “sem relatos de toxicidade nas fontes consultadas” quando nem a espécie nem o gênero dela aparecem como tóxicos em nenhuma das duas listas completas, a da ASPCA e a do Manual Veterinário MSD. Toda ficha consulta e cita as duas.',
     citacoes: [
       { id: 'aspca-plantas', local: 'lista completa de plantas tóxicas e não tóxicas para cães, gatos e cavalos' },
       { id: 'msd-vet-plantas', local: 'lista de plantas domésticas e ornamentais tóxicas para animais' },
@@ -88,7 +88,7 @@ export function regraCalcada(): Frase[] {
 export const CALCADA_RESSALVAS: Frase[] = [
   {
     texto:
-      'Os manuais não concordam em tudo. O limite do pequeno porte vai de 5 m (Belo Horizonte e Rio) a 8 m (Curitiba e CPFL); ficamos com 5 m, que mantém a copa abaixo da rede de baixa tensão.',
+      'Os manuais divergem no limite do pequeno porte: 5 m em Belo Horizonte e no Rio, 8 m em Curitiba e na CPFL. Ficamos com 5 m, que mantém a copa abaixo da rede de baixa tensão.',
     citacoes: [
       { id: 'bh-dn-comam-69-2010', local: 'art. 2º, p. 1' },
       { id: 'rio-fpj-norma-plantio', local: 'art. 14, p. 5' },
@@ -99,7 +99,7 @@ export const CALCADA_RESSALVAS: Frase[] = [
   },
   {
     texto:
-      'São Paulo e a Cemig aceitam árvore grande sob a fiação só com poda de condução feita por técnico desde a muda. Isso foge do alcance de quem planta em casa, então não entra na regra.',
+      'São Paulo e a Cemig aceitam árvore grande sob a fiação se um técnico fizer a poda de condução desde a muda. Quem planta em casa não tem como garantir isso, então fica fora da regra.',
     citacoes: [
       { id: 'sp-arborizacao', local: 'Tab. 02, p. 25 do PDF (27 impressa)' },
       { id: 'cemig-arborizacao-2022', local: 'p. 150 do PDF (151 impressa)' },
@@ -148,15 +148,16 @@ export function mesAno(iso: string): string {
   return `${MESES[Number(mes) - 1]} ${ano}`;
 }
 
+// Primeira pessoa do plural: serve para qualquer linha, sem concordar com o nome da base.
 const ROTULO_DATA: Record<TipoData, string> = {
-  baixada: 'download em',
+  baixada: 'baixamos em',
   edicao: 'edição de',
-  consultada: 'consulta em',
-  revisada: 'revisão em',
-  atualizada: 'atualização em',
+  consultada: 'consultamos em',
+  revisada: 'revisamos em',
+  atualizada: 'atualizamos em',
 };
 
-/** "download em dez. 2026", "edição de out. 2019"... */
+/** "baixamos em dez. 2026", "edição de out. 2019"... */
 export function rotuloData(tipo: TipoData, iso: string): string {
   return `${ROTULO_DATA[tipo]} ${mesAno(iso)}`;
 }

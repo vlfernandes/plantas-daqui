@@ -73,7 +73,7 @@ function iniciar() {
   const jaVistas = new Set(vistos());
   function escreverContagem() {
     const n = itens.filter((i) => jaVistas.has(i.slug)).length;
-    contagem.textContent = n === 0 ? `Nenhuma vista ainda · ${total} para ver` : `${n} de ${total} já vistas neste aparelho`;
+    contagem.textContent = n === 0 ? `Nenhuma vista ainda · ${total} para ver` : `${n} de ${total} já vistas`;
     contagem.hidden = false;
   }
   escreverContagem();

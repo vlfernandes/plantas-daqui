@@ -202,7 +202,7 @@ describe('calçada explicada', () => {
   it('apta sem porte conhecido: não diz em que calçada cabe', () => {
     const p: PlantaCompleta = { ...base, calcada_largura_min: null, campos: { calcada: campo('apta') } };
     const r = explicarCalcada(p, criarNotas());
-    expect(r.frases[0].texto).toMatch(/porte adulto: sem dados/);
+    expect(r.frases[0].texto).toMatch(/porte adulto está sem dados/);
   });
 
   it('sem dados', () => {

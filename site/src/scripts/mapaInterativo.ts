@@ -698,7 +698,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     (e) => {
       // A roda sozinha rola a página; só Ctrl/⌘ + roda (ou a pinça do trackpad) aproxima.
       if (!e.ctrlKey && !e.metaKey) {
-        if (e.deltaY) mostrarDica('roda', mac() ? '⌘ + rolar para aproximar' : 'Ctrl + rolar para aproximar');
+        if (e.deltaY) mostrarDica('roda', mac() ? 'Segure ⌘ e role para aproximar' : 'Segure Ctrl e role para aproximar');
         return;
       }
       const dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? tela.h : 1);

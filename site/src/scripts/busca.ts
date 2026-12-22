@@ -69,7 +69,7 @@ function iniciar() {
   if (bioma && infoBioma) {
     document.documentElement.dataset.bioma = bioma.slug;
     titulo.textContent = `Nativas ${doBioma(bioma.nome)}`;
-    explica.textContent = `As ${n(infoBioma.n)} espécies do catálogo que ocorrem ${noBioma(bioma.nome)}, segundo a Flora e Funga do Brasil. A maioria ainda não tem ficha de cultivo; as que têm vêm primeiro. Procure pelo nome popular ou científico.`;
+    explica.textContent = `As ${n(infoBioma.n)} espécies nativas que a Flora e Funga do Brasil registra ${noBioma(bioma.nome)}. A maioria ainda não tem ficha de cultivo.`;
     filtroNome.textContent = doBioma(bioma.nome);
     filtro.hidden = false;
     campoBioma.value = bioma.slug;
@@ -114,9 +114,9 @@ function iniciar() {
     // Se o mesmo nome já é de outra espécie acima, o aviso é esse (para não parecer duplicata).
     const tambem = q<HTMLElement>(li, '[data-r-tambem]');
     if (e.mesmoNome) {
-      tambem.textContent = `outra espécie também chamada ${e.mesmoNome}`;
+      tambem.textContent = `outra espécie chamada ${e.mesmoNome}`;
     } else if (e.t !== normalizar(e.p) && e.t !== normalizar(e.ci)) {
-      tambem.textContent = `achada por “${nomeExibido(e)}”`;
+      tambem.textContent = `também conhecida como ${nomeExibido(e)}`;
     }
     const tipo = q<HTMLElement>(li, '[data-r-tipo]');
     tipo.textContent = e.c ? 'com ficha' : 'catálogo';
@@ -222,7 +222,7 @@ function iniciar() {
         void executar();
         termo.focus();
       });
-      mostrarSaida(['Pode ser a conexão. Os dados são do próprio site; tente de novo em instantes.', tentar]);
+      mostrarSaida(['Confira a conexão e tente de novo.', tentar]);
     } finally {
       clearTimeout(aviso);
       if (meu === pedido) resultados.removeAttribute('aria-busy');

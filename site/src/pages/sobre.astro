@@ -46,7 +46,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
 
 <Base
   titulo="Como funciona e fontes"
-  descricao="Como o Plantas Daqui escolhe as plantas da sua região, as regras de ficha, pets e calçada com as fontes de cada uma, e a lista completa das fontes."
+  descricao="Como o Plantas Daqui escolhe as plantas da sua região, as regras de pets e calçada e todas as fontes."
 >
   <Selos />
 
@@ -54,8 +54,8 @@ const n = (x: number) => x.toLocaleString('pt-BR');
     <header class="topo">
       <h1>Como funciona</h1>
       <p class="explica">
-        O Plantas Daqui mostra as plantas nativas do lugar onde você mora, com o que cada uma precisa e
-        quem ela alimenta. Cada dado tem fonte; quando não há fonte, está escrito “sem dados”.
+        O Plantas Daqui mostra as plantas nativas de onde você mora, do que cada uma precisa e quem ela
+        alimenta. Todo dado tem fonte. Sem fonte, a ficha diz “sem dados”.
       </p>
       <nav class="indice" aria-label="Nesta página">
         <ul>
@@ -77,24 +77,24 @@ const n = (x: number) => x.toLocaleString('pt-BR');
           <span class="marco" aria-hidden="true"></span>
           <h3>Seu lugar</h3>
           <p>
-            Você diz o CEP, o nome da cidade ou usa a localização do aparelho. O CEP vira município pelo
-            ViaCEP. A localização é comparada com os municípios no próprio aparelho e não sai dele.
+            Você digita o CEP ou a cidade, ou usa a localização do aparelho. O ViaCEP diz de que município é o
+            CEP. A localização é conferida no próprio aparelho e não sai dele.
           </p>
         </li>
         <li>
           <span class="marco" aria-hidden="true"></span>
           <h3>O bioma</h3>
           <p>
-            Cada município cai em um ou mais dos seis biomas, pela malha de biomas do IBGE (1:250.000).
-            Quando são vários, o predominante vem primeiro e dá para trocar.
+            Pela malha de biomas do IBGE (1:250.000), cada município fica em um ou mais dos seis biomas.
+            Se são vários, o predominante vem primeiro, e você pode trocar.
           </p>
         </li>
         <li>
           <span class="marco" aria-hidden="true"></span>
           <h3>As plantas</h3>
           <p>
-            A lista traz as plantas com ficha que ocorrem no seu estado e no seu bioma, segundo a Flora e
-            Funga do Brasil. As mais úteis para a fauna (abelhas, aves, borboletas, fruta) vêm primeiro.
+            Entram as plantas com ficha que a Flora e Funga do Brasil registra no seu estado e no seu bioma.
+            As mais úteis para a fauna (abelhas, aves, borboletas, fruta) vêm primeiro.
           </p>
         </li>
         <li>
@@ -102,19 +102,18 @@ const n = (x: number) => x.toLocaleString('pt-BR');
           <h3>O resto do catálogo</h3>
           <p>
             As outras nativas do Brasil estão na <a href={url('busca/')}>busca</a>, com nome, família e
-            onde ocorrem, mas ainda sem ficha de cultivo.
+            onde ocorrem. Ainda não têm ficha de cultivo.
           </p>
         </li>
       </ol>
       <p class="aparelho">
-        Favoritos e plantas já vistas ficam guardados só neste aparelho. Não há conta, e o site não
-        recebe nada disso.
+        Favoritos e plantas já vistas ficam só neste aparelho, sem conta. O site não recebe nada disso.
       </p>
     </section>
 
     <section class="secao" id="dados" aria-labelledby="titulo-dados">
       <h2 id="titulo-dados">De quando são os dados</h2>
-      <p>Estas são as bases que o site usa, com a data de cada uma. O que mudou depois delas ainda não está aqui.</p>
+      <p>O que mudou nas fontes depois dessas datas ainda não está no site.</p>
       <ul class="versoes">
         {versoes.map((v) => (
           <li>
@@ -129,10 +128,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
 
     <section class="secao" aria-labelledby="titulo-regras">
       <h2 id="titulo-regras">As regras</h2>
-      <p class="explica-secao">
-        Três regras decidem o que o site afirma. Os números ao lado de cada frase levam à fonte e à
-        página de onde ela saiu.
-      </p>
+      
 
       <div class="regras">
         <section class="quadro-legenda" id="curada" aria-labelledby="titulo-curada">
@@ -163,7 +159,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
               }
             </dl>
             <p>
-              Os outros campos podem ficar “sem dados”, e isso aparece escrito na ficha. Sem foto com licença
+              Os outros campos podem ficar sem fonte, e aí a ficha diz “sem dados”. Sem foto com licença
               aberta, a espécie fica só no catálogo até aparecer uma.
             </p>
             <p>
@@ -171,11 +167,10 @@ const n = (x: number) => x.toLocaleString('pt-BR');
               fonte. “Sem dados” nunca passa.
             </p>
             <p class="nota-regra">
-              Cada ficha foi montada lendo as fontes com ajuda de um agente de IA, que guarda a fonte e a
-              página de cada dado. Um segundo agente, que não viu a primeira leitura, confere cada dado contra
-              o trecho citado e corrige ou rebaixa para “sem dados”. Pets e calçada só ficam com valor se a
-              fonte disser isso com todas as letras. Um agente não é um botânico: por isso cada dado mostra a
-              fonte, para você conferir.
+              Um agente de IA lê as fontes e monta cada ficha, anotando a fonte e a página de cada dado. Outro
+              agente, que não viu essa leitura, confere cada dado com o trecho citado e corrige ou troca por
+              “sem dados”. Pets e calçada só ganham valor quando a fonte diz isso com todas as letras. Agente
+              não é botânico, então cada dado mostra a fonte, para você conferir.
             </p>
           </div>
         </section>
@@ -199,8 +194,8 @@ const n = (x: number) => x.toLocaleString('pt-BR');
               tóxica, a ficha diz “tóxica para pets”, com a fonte.
             </p>
             <p>
-              O site nunca diz que uma planta é “segura”: não haver relato não prova que ela não faz mal. Se
-              um animal comeu uma planta e você desconfia de intoxicação, procure um veterinário.
+              Falta de relato não prova que a planta não faz mal. Se o seu animal comeu uma planta e você
+              desconfia de intoxicação, procure um veterinário.
             </p>
           </div>
         </section>
@@ -213,9 +208,9 @@ const n = (x: number) => x.toLocaleString('pt-BR');
           <div class="miolo duas">
             <div class="coluna">
               <p>
-                Árvore grande dá mais sombra, mas a maioria das ruas tem fio de luz em cima. O site não toma
-                partido: segue os manuais de arborização urbana, em que o porte aceito depende de ter fio e da
-                largura da calçada. Pelo porte adulto da planta:
+                Árvore grande dá mais sombra, mas a maioria das ruas tem fio de luz em cima. O site segue os
+                manuais de arborização urbana: o porte aceito depende do fio e da largura da calçada. Pelo
+                porte adulto da planta:
               </p>
               <ul class="regra">
                 {
@@ -249,7 +244,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
 
       <div class="notas-regras">
         <NotasFonte notas={listaNotas} fontes={fontes} titulo="Fontes das regras">
-          <p>Cada número nas regras acima leva aqui: a fonte e as páginas de onde a regra saiu.</p>
+          <p>Com a página de onde saiu cada regra.</p>
         </NotasFonte>
       </div>
     </section>
@@ -257,8 +252,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
     <section class="secao" id="fontes" aria-labelledby="titulo-fontes">
       <h2 id="titulo-fontes">Todas as fontes <span class="numero total">({n(fontes.length)})</span></h2>
       <p class="explica-secao">
-        Tudo o que as fichas e as regras citam, em ordem alfabética do título. Em cada ficha, o número ao
-        lado de um dado diz qual destas fontes o sustenta e em que página.
+        Tudo o que as fichas e as regras citam, em ordem alfabética.
       </p>
       <nav class="letras" aria-label="Fontes por letra">
         <ul>
@@ -314,8 +308,8 @@ const n = (x: number) => x.toLocaleString('pt-BR');
         </li>
         <li>
           <a href="https://www.inaturalist.org/">iNaturalist</a>: as fotos, só com licença CC0,
-          <span class="sem-quebra">CC BY</span> ou <span class="sem-quebra">CC BY-SA</span>. O nome de quem
-          fotografou, a licença e o link para a foto original aparecem junto de cada uma.
+          <span class="sem-quebra">CC BY</span> ou <span class="sem-quebra">CC BY-SA</span>. Cada uma leva o
+          nome de quem fotografou e o link para a original.
         </li>
         <li><a href="https://viacep.com.br/">ViaCEP</a>: a consulta do CEP.</li>
         <li>
@@ -323,7 +317,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
           <span class="sem-quebra">SIL Open Font License</span>.
         </li>
       </ul>
-      <p class="sem-venda">O site não vende nada, e não há anúncios.</p>
+      <p class="sem-venda">O site não vende nada nem tem anúncios.</p>
     </section>
   </div>
 </Base>

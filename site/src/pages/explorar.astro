@@ -21,7 +21,7 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
 
 <Base
   titulo="Explorar"
-  descricao={`As ${curadas.length} plantas nativas com ficha de cultivo, em fotos grandes, com o bioma e a região de cada uma.`}
+  descricao={`Fotos das ${curadas.length} plantas nativas com ficha de cultivo, com o bioma e os estados de cada uma.`}
 >
   <Selos />
   <SimbolosFicha />
@@ -110,8 +110,7 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
     <section class="fim" aria-labelledby="titulo-fim">
       <h2 id="titulo-fim">Fim do mapa</h2>
       <p>
-        Estas são todas as plantas com ficha até agora. As outras nativas do Brasil estão no catálogo,
-        com nome, família e onde ocorrem.
+        Por enquanto, as plantas com ficha são estas. As outras nativas do Brasil estão no catálogo.
       </p>
       <ul class="saidas">
         <li><a href={url('busca/')}>Buscar no catálogo</a></li>

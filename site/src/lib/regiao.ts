@@ -68,4 +68,4 @@ export function ordenarRegiao<T extends Pick<PlantaResumo, 'estados' | 'biomas'>
 }
 
 /** Título honesto do segundo grupo da lista. */
-export const TEXTO_OUTRAS = 'Também ocorrem no seu estado e neste bioma (a Flora não diz se juntos)';
+export const TEXTO_OUTRAS = 'Também ocorrem no seu estado e neste bioma, talvez não no mesmo lugar';

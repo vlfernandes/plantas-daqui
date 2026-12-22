@@ -247,11 +247,7 @@ const semFonte = textoSemFonte(
             <RefNotas refs={pets} confirmado={pets.confirmado} />
           </p>
           <p class="miolo nota-regra">
-            {
-              pets.semDados
-                ? 'Ainda não há fontes suficientes para dizer se ela é tóxica para pets.'
-                : 'O resultado vem das fontes nas notas.'
-            }{' '}
+            {pets.semDados && 'Ainda não há fontes suficientes para dizer se ela é tóxica para pets. '}
             <a href={url('/sobre/#pets')}>Como decidimos</a>
           </p>
         </section>
@@ -274,7 +270,7 @@ const semFonte = textoSemFonte(
                   ))
                 }
                 <div class="nota-regra">
-                  <p>Regra do site para calçada, pelo porte adulto:</p>
+                  <p>A regra do site, pelo porte adulto:</p>
                   <ul class="regra">
                     {regraCalcada.map((r) => <li>{r}</li>)}
                   </ul>

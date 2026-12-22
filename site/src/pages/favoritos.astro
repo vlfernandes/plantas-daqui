@@ -7,20 +7,20 @@ import Selos from '../components/Selos.astro';
 import { url } from '../lib/rotas';
 ---
 
-<Base titulo="Favoritos" descricao="As plantas que você guardou, só neste aparelho.">
+<Base titulo="Favoritos" descricao="As plantas que você guardou.">
   <Selos />
   <LinhaPlanta />
 
   <div class="favoritos" data-favoritos>
     <header class="topo">
       <h1 tabindex="-1" data-f-titulo>Favoritos</h1>
-      <p class="explica">Guardados só neste aparelho: não há conta, e nada sai daqui.</p>
+      <p class="explica">Ficam só neste aparelho.</p>
     </header>
 
     <noscript>
       <section class="quadro vazio">
         <h2>Os favoritos precisam de JavaScript</h2>
-        <p>A lista fica guardada no seu aparelho e é lida por ele. Sem JavaScript, explore as plantas com ficha.</p>
+        <p>Sem ele, dá para ver as plantas com ficha no Explorar.</p>
         <p><a class="acao" href={url('explorar/')}>Explorar as plantas</a></p>
       </section>
     </noscript>
@@ -30,15 +30,14 @@ import { url } from '../lib/rotas';
     <section class="quadro vazio" data-f-e="vazio" hidden>
       <h2>Nenhuma planta guardada ainda</h2>
       <p>
-        Na ficha de uma planta, toque em <strong>Guardar nos favoritos</strong>. Ela aparece aqui, para
-        você voltar quando quiser.
+        Na ficha de uma planta, toque em <strong>Guardar nos favoritos</strong>.
       </p>
       <p><a class="acao" href={url('explorar/')}>Explorar as plantas</a></p>
     </section>
 
     <section class="quadro vazio" data-f-e="erro" hidden>
       <h2>Não conseguimos carregar as plantas</h2>
-      <p>Pode ser a conexão. Os dados são do próprio site; tente de novo em instantes.</p>
+      <p>Confira a conexão e tente de novo.</p>
       <p><button type="button" class="acao" data-f-tentar>Tentar de novo</button></p>
     </section>
 

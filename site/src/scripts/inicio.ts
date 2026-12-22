@@ -375,7 +375,7 @@ function iniciar() {
     rVazio.textContent =
       regiao === null
         ? 'Não conseguimos carregar as plantas agora. A página da região tenta de novo.'
-        : `Ainda não há plantas com ficha completa para ${bioma} em ${m.uf}. A página da região mostra o que já existe no catálogo.`;
+        : `Ainda não temos fichas de plantas de ${bioma} em ${m.uf}. Na página da região estão as nativas do catálogo.`;
     rVer.href = url(`onde/?m=${m.g}&b=${slug}`);
     rVerTexto.textContent =
       regiao === null || total === 0

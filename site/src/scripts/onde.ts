@@ -342,7 +342,7 @@ function iniciar() {
     desligarCalcada.hidden = !metade;
     calcadaTexto.toggleAttribute('data-ligada', Boolean(calcada));
     if (!calcada) {
-      calcadaTexto.textContent = 'Responda as duas perguntas para ligar esta camada.';
+      calcadaTexto.textContent = 'Responda as duas para ligar a camada.';
     } else if (calcada.largura < LARGURA_MIN_CALCADA_M) {
       calcadaTexto.textContent = `Com menos de ${metros(LARGURA_MIN_CALCADA_M)} m, nenhuma árvore: a calçada precisa ficar livre para quem anda.`;
     } else {
@@ -421,7 +421,7 @@ function iniciar() {
     // Região vazia: o que existe no catálogo e os outros biomas do município.
     vazioRegiao.hidden = total > 0;
     if (total === 0) {
-      vazioRegiaoTexto.textContent = `Ainda não temos fichas de cultivo de plantas de ${b} em ${m.uf}. O catálogo já lista as espécies nativas do bioma, com nome e ocorrência.`;
+      vazioRegiaoTexto.textContent = `Ainda não temos fichas de plantas de ${b} em ${m.uf}. No catálogo estão as nativas do bioma, com nome e onde ocorrem.`;
       const saidas: HTMLLIElement[] = [];
       for (const outro of m.b.filter((x) => x !== b)) {
         const li = document.createElement('li');
@@ -448,7 +448,7 @@ function iniciar() {
 
     // Nada passa nas camadas: diferente de região vazia.
     vazioCamadas.hidden = !(total > 0 && visiveis.length === 0);
-    vazioCamadasTexto.textContent = `${ligadas === 1 ? 'A camada ligada deixou' : `As ${ligadas} camadas ligadas deixaram`} de fora as ${plantas(total)} desta região. Uma planta sem dado num campo nunca passa na camada desse campo. Desligue alguma camada ou limpe todas.`;
+    vazioCamadasTexto.textContent = `${total === 1 ? 'A planta desta região não passa' : `Nenhuma das ${total} plantas desta região passa`} ${ligadas === 1 ? 'na camada ligada' : `nas ${ligadas} camadas ligadas`}. Planta sem dado num campo não passa na camada dele. Desligue alguma camada ou limpe todas.`;
 
     catalogo.hidden = total === 0;
     desenharCamadas(visiveis.length);

@@ -294,7 +294,7 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
         if (meu !== pedido) return;
         dizer(
           err.code === err.PERMISSION_DENIED
-            ? 'Sem permissão para usar a localização. Tudo bem: use o CEP ou busque pela cidade.'
+            ? 'Sem permissão para usar a localização. Use o CEP ou busque pela cidade.'
             : 'Não deu para achar sua localização agora. Use o CEP ou busque pela cidade.',
           'erro',
         );

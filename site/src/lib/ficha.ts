@@ -186,7 +186,7 @@ export function explicarCalcada(p: PlantaCompleta, notas: Notas): { semDados: bo
     } else {
       frases.push({
         texto:
-          'Os manuais de arborização indicam para calçada, mas falta o porte adulto: sem dados para dizer em que largura cabe.',
+          'Os manuais de arborização indicam para calçada, mas o porte adulto está sem dados, então não dá para dizer em que largura cabe.',
         ...refCalcada,
       });
     }

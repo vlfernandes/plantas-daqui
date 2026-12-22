@@ -38,7 +38,7 @@ const { slug, popular } = Astro.props;
     botao.addEventListener('click', () => {
       const favorita = alternarFavorito(slug);
       mostrar(botao, favorita);
-      if (aviso) aviso.textContent = favorita ? 'Guardada nos favoritos deste aparelho.' : 'Tirada dos favoritos.';
+      if (aviso) aviso.textContent = favorita ? 'Guardada nos favoritos.' : 'Tirada dos favoritos.';
     });
   }
 
