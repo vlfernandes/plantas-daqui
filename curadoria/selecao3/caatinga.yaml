@@ -1,0 +1,487 @@
+bioma: Caatinga
+# Páginas: "PDF p." = número da página no PDF (marcador "=== página N ===" do .txt da biblioteca).
+# No Plantas ornamentais da Caatinga (embrapa-ornamentais-caatinga), a página impressa é a do PDF menos 1.
+candidatas:
+  - id: 5747
+    nome: Cochlospermum vitifolium
+    nome_popular: pacoté (algodão-bravo)
+    tipo: arvore
+    porte: pequeno
+    motivos: [ornamental, abelhas]
+    porque: "Árvore pequena que na seca fica sem folhas e coberta de flores amarelas grandes; cresce rápido e a Embrapa a indica para arborizar cidades do Semiárido."
+    alerta: "perde todas as folhas na seca"
+    fontes:
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 13 (pacoté: ornamental, crescimento rápido, jardins melíferos)"}
+      - {fonte_id: embrapa-doc243-arborizacao-semiarido, local: "PDF p. 17 (pacoté, flores amarelas na seca)"}
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 49-50"}
+
+  - id: 15543
+    nome: Allamanda puberula
+    nome_popular: quatro-patacas (alamanda-da-caatinga)
+    tipo: arbusto
+    porte: nd
+    motivos: [ornamental, abelhas, cerca_viva]
+    porque: "Alamanda nativa do sertão, de flor amarela grande, que aguenta sol forte e pouca água; faz-se muda por estaca ou semente."
+    alerta: "seiva leitosa; o gênero Allamanda é tóxico se ingerido"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 27 e 53-54"}
+      - {fonte_id: embrapa-doc243-arborizacao-semiarido, local: "PDF p. 17 (floração notável)"}
+      - {fonte_id: alvarez-kiill-2014-arborizacao-caatinga, local: "PDF p. 3 (alamandas entre as de floração exuberante)"}
+      - {url: "https://scielo.br/j/oh/a/T98Kn9jsJQsVpSpN47C3zWw/?lang=en", titulo: "Seed characterization of Allamanda puberula A. DC. and seedling production (Ornamental Horticulture, 2021)", local: "propagação por estaca e semente"}
+
+  - id: 22300
+    nome: Crateva tapia
+    nome_popular: trapiá
+    tipo: arvore
+    porte: medio
+    motivos: [frutifera, abelhas, aves, sombra]
+    porque: "Copa que segura folha quase o ano todo, flores brancas cheias de néctar e fruta adocicada; o guia de abelhas da Caatinga o indica para paisagismo urbano."
+    alerta: "folhas e flores com cheiro de alho"
+    fontes:
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 17 (trapiá: néctar, frutos, paisagismo urbano)"}
+      - {url: "https://www.scielo.br/j/rbeaa/a/bf8KnFFpnZFzLxdrYBNJb3h/?lang=en", titulo: "Physiological maturity of Crateva tapia seeds (Rev. Bras. Eng. Agríc. Ambiental)", local: "colheita de sementes"}
+      - {url: "https://repositorio.ufc.br/ri/bitstream/riufc/19168/1/2014_dis_tmsilva.pdf", titulo: "Dissertação UFC 2014 (mudas de frutíferas nativas, inclui trapiá)", local: "crescimento de mudas"}
+
+  - id: 10792
+    nome: Myrciaria floribunda
+    nome_popular: cambuí (camboim)
+    tipo: arvore
+    porte: pequeno
+    motivos: [frutifera, aves, abelhas, ornamental]
+    porque: "Arvoreta de quintal que dá frutinha doce, parecida com jabuticaba miúda, em cachos; tem capítulo próprio no Plantas para o Futuro do Nordeste."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 206-217 (Myrciaria floribunda)"}
+      - {fonte_id: embrapa-arca-noe-frutas-nativas, local: "PDF p. 205"}
+
+  - id: 18449
+    nome: Cratylia mollis
+    nome_popular: camaratuba
+    tipo: arbusto
+    porte: nd
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto que se apoia e se espalha, com cachos lilases; é forrageira estudada para o Semiárido e o livro de ornamentais da Caatinga o destaca pela flor."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 528-533 (Cratylia mollis)"}
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 21-22 e 55"}
+
+  - id: 20252
+    nome: Passiflora luetzelburgii
+    nome_popular: maracujá-de-raposa (maracujá-poca)
+    tipo: trepadeira
+    porte: nd
+    motivos: [ornamental, abelhas, frutifera]
+    porque: "Maracujá do sertão de flor vermelho-escarlate, de grande apelo ornamental; boa para cerca e grade em lugar seco."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 68"}
+      - {fonte_id: alvarez-kiill-2014-arborizacao-caatinga, local: "PDF p. 3 (laranja: Passiflora luetzelburgii)"}
+      - {fonte_id: embrapa-arca-noe-frutas-nativas, local: "PDF p. 82"}
+      - {fonte_id: plantas-futuro-centro-oeste, local: "PDF p. 926-931 (capítulo de Passiflora)"}
+
+  - id: 1416
+    nome: Arrojadoa rhodantha
+    nome_popular: rabo-de-raposa
+    tipo: cacto_suculenta
+    porte: nd
+    motivos: [ornamental, vaso, aves]
+    porque: "Cacto colunar fino, de até 2 m, com tufos de espinhos rosados e flores tubulares rosa visitadas por beija-flores; fica bonito em vaso e jardim seco."
+    alerta: "espinhos"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 95"}
+      - {fonte_id: kiill-2012-arrojadoa-polinizacao, local: "artigo inteiro (polinização por beija-flores)"}
+      - {url: "https://www.gov.br/insa/pt-br/centrais-de-conteudo/publicacoes-do-insa/biodiversidade/livro-cultivo-de-cactos-passo-a-passo-para-iniciantes", titulo: "INSA — Cultivo de cactos: passo a passo para iniciantes (2023); cópia em curadoria/biblioteca/insa-cultivo-cactos.pdf", local: "substrato, rega, estaquia (geral para cactos)"}
+
+  - id: 46209
+    nome: Dyckia spectabilis
+    nome_popular: macambira-de-flecha (macambira-de-lajedo)
+    tipo: erva
+    porte: nd
+    motivos: [ornamental, aves, abelhas]
+    porque: "Bromélia de pedra, em roseta espinhenta, com haste alta de flores amarelas; ótima para jardim seco e pedregoso. (No catálogo saiu do gênero Encholirium para Dyckia.)"
+    alerta: "folhas com espinhos nas margens"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 113 (como Encholirium spectabile)"}
+      - {fonte_id: kiill-2016-plantas-ornamentais, local: "p. 23-24 (Encholirium spectabile)"}
+
+  - id: 6412
+    nome: Tillandsia usneoides
+    nome_popular: barba-de-velho
+    tipo: erva
+    porte: nd
+    motivos: [ornamental, vaso]
+    porque: "Bromélia sem raiz que pende em fios prateados de galhos e grades; vive só com ar e umidade e é fácil de achar à venda."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 109-110 e 117"}
+      - {fonte_id: embrapa-plantas-do-pantanal-1994, local: "PDF p. 66"}
+
+  - id: 605408
+    nome: Microdesmia rigida
+    nome_popular: oiticica
+    tipo: arvore
+    porte: grande
+    motivos: [sombra, abelhas]
+    porque: "Árvore sempre verde de copa larga, a sombra clássica das beiras de rio e das praças do Ceará; vive muito e aguenta a seca. (Nome antigo: Licania rigida.)"
+    alerta: "copa e raízes grandes: precisa de espaço"
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "PDF p. 383-389 (Oiticica)"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 1046-1056 (Licania rigida)"}
+
+  - id: 105525
+    nome: Varronia globosa
+    nome_popular: moleque-duro
+    tipo: arbusto
+    porte: nd
+    motivos: [abelhas, borboletas, ornamental]
+    porque: "Arbusto de florzinhas brancas muito visitadas por abelhas nativas e borboletas; o guia o indica para jardim melífero perto de meliponário."
+    alerta: ""
+    fontes:
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 38"}
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 53"}
+
+  - id: 105672
+    nome: Cynophalla flexuosa
+    nome_popular: feijão-bravo
+    tipo: arbusto
+    porte: nd
+    motivos: [abelhas, ornamental, cerca_viva]
+    porque: "Arbusto de folha perene e flores brancas de estames longos, cheias de néctar justamente na seca, quando falta flor para as abelhas."
+    alerta: ""
+    fontes:
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 16"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 701-706 (Cynophalla flexuosa)"}
+
+  - id: 126852
+    nome: Tradescantia ambigua
+    nome_popular: trapoeraba
+    tipo: erva
+    porte: nd
+    motivos: [forracao, ornamental, vaso]
+    porque: "Erva perene de uns 50 cm com flores rosadas, tratada como ornamental no Plantas para o Futuro; serve para forrar canteiro e para vaso."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 1228-1232 (Tradescantia ambigua, cap. ornamentais)"}
+
+  - id: 20629
+    nome: Talinum paniculatum
+    nome_popular: major-gomes (beldroega-grande)
+    tipo: erva
+    porte: nd
+    motivos: [vaso, ornamental]
+    porque: "Hortaliça de folha comestível (PANC) que nasce fácil em vaso e canteiro, com florzinhas rosas e frutinhos vermelhos."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 327-335 (Talinum paniculatum e T. triangulare)"}
+      - {fonte_id: plantas-futuro-norte, local: "PDF p. 508-518"}
+
+  - id: 15460
+    nome: Zephyranthes sylvatica
+    nome_popular: lírio-da-caatinga (cebola-brava)
+    tipo: erva
+    porte: nd
+    motivos: [ornamental, vaso]
+    porque: "Bulbo que solta lírios vermelhos logo depois da primeira chuva, antes das folhas; cabe em vaso e canteiro de jardim seco."
+    alerta: "bulbos de Amaryllidaceae costumam ser tóxicos se ingeridos"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 21-22 e 73 (como Z. 'sylcatica')"}
+
+  - id: 1540
+    nome: Harrisia adscendens
+    nome_popular: caixa-cobri
+    tipo: cacto_suculenta
+    porte: nd
+    motivos: [ornamental, frutifera, aves]
+    porque: "Cacto de ramos finos e verdes com espinhos prateados, flores brancas grandes e frutos vermelho-amarelados; bom para jardim seco."
+    alerta: "espinhos"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 98"}
+      - {fonte_id: embrapa-arca-noe-frutas-nativas, local: "PDF p. 167"}
+
+  - id: 1754
+    nome: Tacinga palmadora
+    nome_popular: palmatória
+    tipo: cacto_suculenta
+    porte: nd
+    motivos: [ornamental, abelhas, aves, cerca_viva]
+    porque: "Palmatória de raquetes curtas que forma moita de até 2 m; aguenta seca total e pode virar cerca viva espinhenta."
+    alerta: "espinhos e gloquídios (espinhos finos que grudam na pele)"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 101"}
+      - {url: "https://www.gov.br/insa/pt-br/centrais-de-conteudo/publicacoes-do-insa/biodiversidade/livro-cultivo-de-cactos-passo-a-passo-para-iniciantes", titulo: "INSA — Cultivo de cactos: passo a passo para iniciantes (2023); cópia em curadoria/biblioteca/insa-cultivo-cactos.pdf", local: "PDF p. 14-15 (Tacinga/Opuntia, estaquia de raquetes)"}
+
+  - id: 17516
+    nome: Croton grewioides
+    nome_popular: canela-de-cunhã (alecrim-de-cabocla)
+    tipo: arbusto
+    porte: nd
+    motivos: [abelhas, vaso]
+    porque: "Arbusto baixo e aromático, com cheiro de canela, usado como tempero e chá; tem capítulo no Plantas para o Futuro e vai bem em vaso grande."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 354-358 (Croton grewioides)"}
+
+  - id: 14700
+    nome: Physalis pubescens
+    nome_popular: camapu (joá-de-capote)
+    tipo: erva
+    porte: nd
+    motivos: [frutifera, vaso]
+    porque: "Erva que dá frutinha doce dentro de um 'balãozinho', da família da physalis de mercado; cresce rápido em vaso e canteiro."
+    alerta: "fruto verde e folhas não devem ser comidos (família do tomate)"
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 238-245 (Physalis pubescens)"}
+
+  - id: 85042
+    nome: Sterculia striata
+    nome_popular: chichá
+    tipo: arvore
+    porte: grande
+    motivos: [frutifera, sombra, aves]
+    porque: "Árvore de sombra cujas sementes torradas se comem como amendoim; tem ficha de cultivo na Embrapa e no Plantas para o Futuro."
+    alerta: "pelos irritantes dentro do fruto aberto"
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "PDF p. 175-181 (Chichá)"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 317-326 (Sterculia striata)"}
+      - {fonte_id: embrapa-arca-noe-frutas-nativas, local: "PDF p. 186-192"}
+
+  - id: 13915
+    nome: Coutarea hexandra
+    nome_popular: quina-quina
+    tipo: arvore
+    porte: pequeno
+    motivos: [ornamental, abelhas]
+    porque: "Arvoreta ou arbusto grande com flores em trombeta rosa-lilás, perfumadas; cabe em quintal pequeno."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 883-887 (Coutarea hexandra)"}
+
+  - id: 617052
+    nome: Macropsychanthus grandiflorus
+    nome_popular: mucunã
+    tipo: trepadeira
+    porte: nd
+    motivos: [ornamental, abelhas]
+    porque: "Cipó vigoroso de cachos eretos de flores violeta, que cobre caramanchão e cerca grande. (Nome antigo: Dioclea grandiflora.)"
+    alerta: "cipó forte: pode abafar arbustos; sementes não são comestíveis"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 25-26 e 69 (como Dioclea grandiflora)"}
+
+  - id: 29808
+    nome: Periandra coccinea
+    nome_popular: cunhã-da-flor-vermelha
+    tipo: trepadeira
+    porte: nd
+    motivos: [ornamental, abelhas, aves]
+    porque: "Trepadeira delicada de flores vermelhas, boa para grade e cerca baixa em lugar ensolarado."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 70"}
+
+  - id: 617020
+    nome: Adenocalymma candolleanum
+    nome_popular: cipó-de-cesto
+    tipo: trepadeira
+    porte: nd
+    motivos: [ornamental, abelhas]
+    porque: "Cipó da família dos ipês que floresce de uma vez em cachos de trombetas amarelas, formando buquês. (Nome antigo: Neojobertia candolleana.)"
+    alerta: "floração curta"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 71 (como Neojobertia candolleana)"}
+
+  - id: 16994
+    nome: Ipomoea brasiliana
+    nome_popular: jitirana
+    tipo: trepadeira
+    porte: nd
+    motivos: [ornamental, abelhas]
+    porque: "Corda-de-viola nativa de flores grandes que enfeita cerca e grade na estação das chuvas; cresce rápido de semente."
+    alerta: "sementes de Ipomoea são tóxicas se ingeridas"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 65-66 (jitiranas)"}
+
+  - id: 22781
+    nome: Amburana cearensis
+    nome_popular: cumaru (umburana-de-cheiro)
+    tipo: arvore
+    porte: medio
+    motivos: [abelhas, sombra, ornamental]
+    porque: "Árvore de casca avermelhada que descasca e sementes perfumadas; é das mais citadas da Caatinga, com produção de mudas bem descrita."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "PDF p. 433-441 (Cerejeira / Amburana)"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 342-347 e 733-739"}
+      - {fonte_id: embrapa-doc243-arborizacao-semiarido, local: "PDF p. 18 (Tabela 1)"}
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 32"}
+
+  - id: 25762
+    nome: Pseudobombax marginatum
+    nome_popular: imbiruçu (embiratanha)
+    tipo: arvore
+    porte: medio
+    motivos: [ornamental, aves]
+    porque: "Tronco listrado de verde e cinza e flores brancas grandes de pincel; está na lista da Embrapa de árvores da Caatinga para arborização urbana."
+    alerta: "perde as folhas na seca"
+    fontes:
+      - {fonte_id: embrapa-doc243-arborizacao-semiarido, local: "PDF p. 18 (Tabela 1)"}
+      - {fonte_id: alvarez-kiill-2014-arborizacao-caatinga, local: "PDF p. 4 (lista de espécies)"}
+
+  - id: 15551
+    nome: Aspidosperma pyrifolium
+    nome_popular: pereiro
+    tipo: arvore
+    porte: pequeno
+    motivos: [ornamental, sombra, calcada]
+    porque: "Árvore pequena e resistente, de copa arredondada, recomendada pela Embrapa para ruas de cidades do Semiárido."
+    alerta: "folhas tóxicas para o gado (aborto em cabras e ovelhas)"
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "PDF p. 445-453 (Pereiro)"}
+      - {fonte_id: embrapa-doc243-arborizacao-semiarido, local: "PDF p. 18 (Tabela 1)"}
+      - {fonte_id: kiill-2016-plantas-ornamentais, local: "p. 23-24"}
+
+  - id: 17582
+    nome: Jatropha mollissima
+    nome_popular: pinhão-bravo
+    tipo: arbusto
+    porte: nd
+    motivos: [abelhas, borboletas, ornamental]
+    porque: "Arbusto de até 3 m com flores vermelhas que atraem abelhas sem ferrão e borboletas; o guia de abelhas o chama de ornamental."
+    alerta: "látex e sementes tóxicos"
+    fontes:
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 20"}
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 53 (pinhões)"}
+
+  - id: 1436
+    nome: Cereus albicaulis
+    nome_popular: rabo-de-cachorro (mandacaruzinho)
+    tipo: cacto_suculenta
+    porte: nd
+    motivos: [ornamental, vaso, aves]
+    porque: "Cacto fino e ramificado, parente pequeno do mandacaru, que cabe em vaso e jardim seco."
+    alerta: "espinhos"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 98"}
+      - {url: "https://www.gov.br/insa/pt-br/centrais-de-conteudo/publicacoes-do-insa/biodiversidade/livro-cultivo-de-cactos-passo-a-passo-para-iniciantes", titulo: "INSA — Cultivo de cactos: passo a passo para iniciantes (2023); cópia em curadoria/biblioteca/insa-cultivo-cactos.pdf", local: "cultivo geral de cactos"}
+
+  - id: 16578
+    nome: Bromelia laciniosa
+    nome_popular: macambira (macambira-de-cachorro)
+    tipo: erva
+    porte: nd
+    motivos: [ornamental, aves, cerca_viva]
+    porque: "Bromélia de chão de uns 60 cm que forma touceiras e abriga bichos; aguenta seca e sol e serve de barreira espinhenta."
+    alerta: "folhas com espinhos fortes"
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 115-116"}
+
+  - id: 25954
+    nome: Angelonia campestris
+    nome_popular: violeta-do-campo
+    tipo: erva
+    porte: nd
+    motivos: [ornamental, abelhas, vaso]
+    porque: "Erva florida de flores lilás a roxas, parente das angelônias vendidas em floricultura; boa para canteiro e vaso."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 76"}
+
+  - id: 25478
+    nome: Croton blanchetianus
+    nome_popular: marmeleiro
+    tipo: arbusto
+    porte: nd
+    motivos: [abelhas, cerca_viva]
+    porque: "Arbusto aromático que brota rápido depois da chuva e dá muita flor para abelhas; tem capítulo no Plantas para o Futuro."
+    alerta: "o catálogo trata C. sonderianus (outro nome usado para o marmeleiro) como sinônimo de C. jacobinensis; conferir qual espécie as fontes descrevem"
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 348-353 (Croton blanchetianus)"}
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 21 (marmeleiro, como C. sonderianus)"}
+
+  - id: 18874
+    nome: Mimosa tenuiflora
+    nome_popular: jurema-preta
+    tipo: arvore
+    porte: pequeno
+    motivos: [abelhas, cerca_viva]
+    porque: "Arvoreta de crescimento rápido, florada branca muito procurada por abelhas e boa para recuperar terra pobre."
+    alerta: "espinhos"
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 570-578 (Mimosa tenuiflora)"}
+      - {fonte_id: embrapa-arboreas-v4, local: "PDF p. 309-319 (Jurema-preta)"}
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 30"}
+
+  - id: 18071
+    nome: Anadenanthera colubrina
+    nome_popular: angico
+    tipo: arvore
+    porte: grande
+    motivos: [abelhas, sombra]
+    porque: "Árvore grande de copa leve e flores em bolinhas brancas, das mais plantadas em reflorestamento e distribuídas por prefeituras do Nordeste."
+    alerta: "porte grande; sementes tóxicas"
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "PDF p. 93-127 (Angico-branco)"}
+      - {fonte_id: uern-caatinga-mudas, local: "PDF p. 32-36"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 741-746"}
+
+  - id: 4396
+    nome: Schinopsis brasiliensis
+    nome_popular: baraúna
+    tipo: arvore
+    porte: grande
+    motivos: [sombra, abelhas]
+    porque: "Árvore símbolo do sertão, de madeira duríssima e copa bonita; há método de muda descrito pela UERN e pela Embrapa."
+    alerta: "porte grande; seiva pode irritar a pele (família da aroeira)"
+    fontes:
+      - {fonte_id: embrapa-arboreas-v3, local: "PDF p. 81-88 (Baraúna)"}
+      - {fonte_id: uern-caatinga-mudas, local: "PDF p. 37-40"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 774-779"}
+      - {fonte_id: embrapa-doc243-arborizacao-semiarido, local: "PDF p. 18 (Tabela 1)"}
+
+  - id: 83548
+    nome: Parkia platycephala
+    nome_popular: faveira (fava-de-bolota)
+    tipo: arvore
+    porte: grande
+    motivos: [sombra, abelhas]
+    porque: "Árvore grande de sombra com pompons vermelhos pendentes, visitados à noite por morcegos; muito usada em praças do Piauí e Maranhão."
+    alerta: "porte grande"
+    fontes:
+      - {fonte_id: embrapa-arboreas-v5, local: "PDF p. 265-271 (Faveira)"}
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 579-585"}
+
+  - id: 16094
+    nome: Egletes viscosa
+    nome_popular: macela-da-terra
+    tipo: erva
+    porte: nd
+    motivos: [vaso, abelhas]
+    porque: "Erva baixa de florzinhas amarelas, o chá de macela do Ceará; tem capítulo de cultivo no Plantas para o Futuro."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 903-911 (Egletes viscosa)"}
+
+  - id: 17494
+    nome: Cnidoscolus quercifolius
+    nome_popular: faveleira (favela)
+    tipo: arvore
+    porte: pequeno
+    motivos: [abelhas, ornamental]
+    porque: "Arvoreta de folhas brilhantes e recortadas que aguenta qualquer seca e dá flores brancas para abelhas; tem capítulos no Plantas para o Futuro."
+    alerta: "pelos urticantes que queimam a pele; látex"
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "PDF p. 689-696 e 868-874"}
+      - {fonte_id: mma-guia-abelhas-caatinga, local: "PDF p. 19"}
+      - {fonte_id: embrapa-ornamentais-caatinga, local: "PDF p. 35"}
+
+  - id: 1430
+    nome: Brasiliopuntia brasiliensis
+    nome_popular: palmatória (cacto-árvore)
+    tipo: cacto_suculenta
+    porte: nd
+    motivos: [ornamental, aves]
+    porque: "Cacto com tronco e raquetes finas, de jeito de arvorezinha, que se cultiva como ornamental até no Sul; cresce de estaca."
+    alerta: "espinhos longos (até 4 cm) e gloquídios"
+    fontes:
+      - {fonte_id: curitiba-pmau-2026, local: "PDF p. 112 (palmatória plantada em Curitiba, espinhos até 40 mm)"}
+      - {url: "https://www.gov.br/insa/pt-br/centrais-de-conteudo/publicacoes-do-insa/biodiversidade/livro-cultivo-de-cactos-passo-a-passo-para-iniciantes", titulo: "INSA — Cultivo de cactos: passo a passo para iniciantes (2023); cópia em curadoria/biblioteca/insa-cultivo-cactos.pdf", local: "PDF p. 14-15 (estaquia de raquetes, geral)"}

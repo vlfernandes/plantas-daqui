@@ -1,0 +1,443 @@
+bioma: Pampa
+# Páginas = marcador "=== página N ===" do .txt da biblioteca (página do PDF, não a impressa).
+candidatas:
+  - id: 39667
+    nome: Glandularia selloi
+    nome_popular: verbena-do-campo
+    tipo: erva
+    motivos: [forracao, borboletas, abelhas, ornamental, vaso]
+    porque: "Forração baixa de flor lilás que floresce quase o ano todo e enche o canteiro de borboletas."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 249 (ficha glandulária); p. 268"}
+  - id: 82710
+    nome: Calliandra brevipes
+    nome_popular: caliandra-rosa
+    tipo: arbusto
+    motivos: [cerca_viva, ornamental, abelhas, borboletas]
+    porque: "Arbusto de pompons rosa e branco que a Prefeitura de Porto Alegre usa em cerca viva e maciço nas calçadas."
+    alerta: ""
+    fontes:
+      - {fonte_id: poa-smamus-ornamentais-logradouros-2024, local: "p. 9 (espaçamento: cerca viva 50-60 cm) e p. 27"}
+      - {fonte_id: plantas-futuro-sul, local: "p. 851, 860, 893 (espécies de interesse apícola)"}
+  - id: 15214
+    nome: Verbena rigida
+    nome_popular: verbena-rígida
+    tipo: erva
+    motivos: [ornamental, borboletas, abelhas, forracao, vaso]
+    porque: "Verbena roxa dos campos, rústica e que aguenta seca, ótima para bordadura e para atrair borboletas."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 829-833 (capítulo Verbena rigida, ornamentais)"}
+      - {fonte_id: sp-cidade-amiga-fauna, local: "p. 96 (lista de espécies atrativas à fauna)"}
+  - id: 14691
+    nome: Petunia integrifolia
+    nome_popular: petúnia-roxa
+    tipo: erva
+    motivos: [ornamental, vaso, forracao, abelhas]
+    porque: "A petúnia nativa que deu origem às petúnias de jardim: flor roxa o ano quase todo, em vaso ou canteiro."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 786-789 (capítulo Petunia integrifolia, ornamentais)"}
+  - id: 8341
+    nome: Salvia procurrens
+    nome_popular: sálvia-rasteira
+    tipo: erva
+    motivos: [forracao, ornamental, abelhas]
+    porque: "Sálvia rasteira de flor azul que cobre o chão e serve de grama que não precisa cortar."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 157 (ficha sálvia-rasteira); p. 267"}
+  - id: 15971
+    nome: Aspilia montevidensis
+    nome_popular: mal-me-quer-do-campo
+    tipo: erva
+    motivos: [ornamental, abelhas, borboletas, vaso]
+    porque: "Margaridinha amarela dos campos que floresce muito tempo e atrai abelhas e borboletas."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 737-739 (capítulo Aspilia montevidensis, ornamentais)"}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 79 (ficha bem-me-quer-do-campo)"}
+  - id: 605053
+    nome: Monteverdia ilicifolia
+    nome_popular: espinheira-santa
+    tipo: arbusto
+    motivos: [cerca_viva, aves, ornamental]
+    porque: "Planta medicinal muito conhecida, de folhas com espinhos na margem, que forma cerca viva e dá frutinhos para aves."
+    alerta: "Folhas com margem espinhosa. Na fonte aparece como Maytenus ilicifolia (sinônimo)."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 636-648 (capítulo Maytenus ilicifolia, medicinais)"}
+      - {fonte_id: embrapa-arboreas-v2, local: "p. 227-235 (Maytenus ilicifolia)"}
+  - id: 14700
+    nome: Physalis pubescens
+    nome_popular: camapu
+    tipo: erva
+    motivos: [frutifera, vaso]
+    porque: "Erva que dá frutinhas doces dentro de um balãozinho de papel, fácil de plantar em canteiro ou vaso."
+    alerta: "Frutos verdes e folhas não devem ser comidos (solanácea)."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 193-197 (capítulo Physalis pubescens, alimentícias)"}
+  - id: 12507
+    nome: Passiflora actinia
+    nome_popular: maracujá-do-mato
+    tipo: trepadeira
+    motivos: [frutifera, ornamental, abelhas, borboletas]
+    porque: "Maracujá nativo do Sul que aguenta frio, cobre cerca e pérgola e dá fruta doce."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 189-192 (capítulo Passiflora actinia, alimentícias)"}
+  - id: 4904
+    nome: Ilex paraguariensis
+    nome_popular: erva-mate
+    tipo: arvore
+    porte: medio
+    motivos: [aves, sombra, abelhas]
+    porque: "A árvore do chimarrão: dá para ter a própria erva no quintal, e as aves comem os frutinhos."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 632-635 (capítulo Ilex paraguariensis, medicinais)"}
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 457-468 (erva-mate)"}
+      - {fonte_id: curitiba-pmau-2026, local: "p. 82, 297"}
+  - id: 4254
+    nome: Sambucus australis
+    nome_popular: sabugueiro-do-brasil
+    tipo: arbusto
+    motivos: [ornamental, aves, abelhas, cerca_viva]
+    porque: "Arbusto de buquês brancos perfumados, depois frutinhos pretos para os passarinhos; pega fácil de estaca."
+    alerta: "Frutos verdes, folhas e casca podem fazer mal se ingeridos."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 684-686 (capítulo Sambucus australis, medicinais)"}
+  - id: 38563
+    nome: Phyllanthus sellowianus
+    nome_popular: sarandi
+    tipo: arbusto
+    motivos: [ornamental, cerca_viva]
+    porque: "Arbusto de ramos avermelhados e folhinha miúda, bom para lugar úmido; Porto Alegre usa em maciços públicos."
+    alerta: ""
+    fontes:
+      - {fonte_id: poa-smamus-ornamentais-logradouros-2024, local: "p. 9 (maciços, 100 cm entre mudas) e p. 26 (sarandi-vermelho, sol e ambientes úmidos)"}
+      - {url: "https://www.ufrgs.br/floracampestre/", titulo: "Flora Campestre (UFRGS)", local: "buscar Phyllanthus sellowianus"}
+  - id: 12957
+    nome: Andropogon bicornis
+    nome_popular: capim-rabo-de-burro
+    tipo: erva
+    motivos: [ornamental, aves]
+    porque: "Capim de penachos brancos que balançam com o vento; Porto Alegre já usa em canteiros públicos."
+    alerta: "Pode se espalhar por sementes em terreno aberto."
+    fontes:
+      - {fonte_id: embrapa-pampa-gramineas, local: "p. 65 (ficha), p. 47"}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 217 (cola-de-sorro)"}
+      - {fonte_id: poa-smamus-ornamentais-logradouros-2024, local: "p. 23 (capim vassoura)"}
+  - id: 12998
+    nome: Aristida jubata
+    nome_popular: barba-de-bode
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Capim de touceira com cabeleira prateada, bonito em jardim seco e em vaso grande."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-gramineas, local: "p. 77 (ficha Aristida jubata)"}
+      - {fonte_id: poa-smamus-ornamentais-logradouros-2024, local: "p. 24"}
+  - id: 13487
+    nome: Paspalum notatum
+    nome_popular: grama-batatais
+    tipo: erva
+    motivos: [forracao]
+    porque: "A grama nativa mais comum dos gramados do Brasil: aguenta pisoteio e seca."
+    alerta: "Espalha por rizomas; invade canteiros vizinhos."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 338-341 (capítulo Paspalum notatum, forrageiras)"}
+      - {fonte_id: embrapa-pampa-gramineas, local: "p. 41 (gramados)"}
+  - id: 91140
+    nome: Rumohra adiantiformis
+    nome_popular: samambaia-preta
+    tipo: erva
+    motivos: [vaso, ornamental, forracao]
+    porque: "Samambaia de folha firme e duradoura, muito usada em arranjos; vai bem em vaso e canteiro à sombra."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 794-807 (capítulo Rumohra adiantiformis, ornamentais)"}
+  - id: 5956
+    nome: Bromelia antiacantha
+    nome_popular: banana-do-mato
+    tipo: erva
+    motivos: [frutifera, cerca_viva, aves, ornamental]
+    porque: "Bromélia grande de folhas espinhosas que forma barreira viva e dá cachos de frutos amarelos comestíveis."
+    alerta: "Folhas com espinhos fortes nas margens."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 568-577 (capítulo Bromelia antiacantha, medicinais)"}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 119"}
+  - id: 127935
+    nome: Opuntia elata
+    nome_popular: palma-laranja
+    tipo: cacto_suculenta
+    motivos: [ornamental, frutifera, abelhas, vaso]
+    porque: "Cacto de raquetes com flores laranja que pede pouca água e dá frutos comestíveis."
+    alerta: "Espinhos e gloquídios (pelinhos que grudam na pele)."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 184-187 (capítulo Opuntia elata, alimentícias)"}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 125"}
+      - {fonte_id: carneiro-2016-cactos-rs, local: "Opuntia elata"}
+  - id: 5378
+    nome: Mikania glomerata
+    nome_popular: guaco
+    tipo: trepadeira
+    motivos: [cerca_viva, abelhas]
+    porque: "Trepadeira medicinal (xarope de guaco) que cobre cerca e alambrado rapidamente."
+    alerta: "Vigorosa; precisa de poda. Uso medicinal com orientação."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 649-651 (capítulo Mikania glomerata, medicinais)"}
+  - id: 105435
+    nome: Varronia curassavica
+    nome_popular: erva-baleeira
+    tipo: arbusto
+    motivos: [abelhas, aves, cerca_viva]
+    porque: "Arbusto medicinal rústico, de flores brancas para abelhas e frutinhos vermelhos para aves."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 715-719 (capítulo Varronia curassavica, medicinais)"}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 131 (como Cordia curassavica)"}
+  - id: 102352
+    nome: Petunia axillaris
+    nome_popular: petúnia-branca
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Petúnia nativa de flores brancas que perfumam à noite e atraem mariposas."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 237 (ficha petúnia-branca)"}
+      - {fonte_id: plantas-futuro-sul, local: "p. 788-789"}
+  - id: 14612
+    nome: Calibrachoa excellens
+    nome_popular: petúnia-da-praia
+    tipo: erva
+    motivos: [ornamental, vaso, forracao]
+    porque: "Mini-petúnia rasteira de flor rosa-arroxeada, ótima para vaso pendente e jardineira."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 233 (ficha petúnia-da-praia)"}
+  - id: 5503
+    nome: Solidago chilensis
+    nome_popular: arnica-do-campo
+    tipo: erva
+    motivos: [ornamental, abelhas, borboletas]
+    porque: "Erva de cachos amarelos no fim do verão, medicinal e muito visitada por abelhas."
+    alerta: "Espalha por rizomas."
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 109 (ficha lanceta)"}
+      - {fonte_id: plantas-futuro-sul, local: "p. 844, 858 (interesse apícola)"}
+  - id: 12582
+    nome: Phytolacca dioica
+    nome_popular: umbu
+    tipo: arvore
+    porte: grande
+    motivos: [sombra, aves]
+    porque: "A árvore símbolo dos campos gaúchos: cresce rápido e dá sombra enorme em sítio e praça."
+    alerta: "Base do tronco e raízes muito grossas: só para terreno grande, longe de muros e calçadas. Frutos e folhas tóxicos."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v3, local: "p. 179-184 (umbu)"}
+      - {fonte_id: plantas-futuro-sul, local: "p. 856 (interesse apícola)"}
+  - id: 29676
+    nome: Erythrina falcata
+    nome_popular: corticeira-da-serra
+    tipo: arvore
+    porte: grande
+    motivos: [ornamental, aves, abelhas, sombra]
+    porque: "Árvore que se cobre de flores vermelhas e enche de beija-flores e periquitos."
+    alerta: "Ramos com acúleos; árvore grande."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 415-420 (corticeira-da-serra)"}
+      - {fonte_id: curitiba-pmau-2026, local: "p. 35, 84, 221"}
+  - id: 114153
+    nome: Jacaranda micrantha
+    nome_popular: caroba
+    tipo: arvore
+    porte: grande
+    motivos: [ornamental, abelhas, sombra]
+    porque: "Jacarandá nativo do Sul de flores lilás e folhagem fina, bonito em praça e quintal grande."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 353-359 (caroba)"}
+  - id: 31381
+    nome: Parapiptadenia rigida
+    nome_popular: angico-vermelho
+    tipo: arvore
+    porte: grande
+    motivos: [sombra, abelhas]
+    porque: "Árvore de crescimento rápido, copa leve e flores para abelhas; muito usada em reflorestamento no Sul."
+    alerta: "Árvore grande."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 503-506 (capítulo Parapiptadenia rigida, madeireiras)"}
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 107-114 (angico-vermelho)"}
+      - {fonte_id: curitiba-pmau-2026, local: "p. 84, 257"}
+  - id: 10242
+    nome: Myrsine umbellata
+    nome_popular: capororoca
+    tipo: arvore
+    porte: medio
+    motivos: [aves, abelhas]
+    porque: "Árvore média cujos frutinhos roxos atraem muitos passarinhos."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 197 (ficha capororoca)"}
+      - {fonte_id: embrapa-arboreas-v2, local: "p. 159-160"}
+  - id: 4261
+    nome: Echinodorus grandiflorus
+    nome_popular: chapéu-de-couro
+    tipo: erva
+    motivos: [ornamental, abelhas]
+    porque: "Planta de folhas grandes e flores brancas para lago, brejo ou vaso com água; também é chá medicinal."
+    alerta: "Precisa de solo encharcado ou lâmina d'água."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 608-613 (capítulo Echinodorus grandiflorus, medicinais)"}
+  - id: 26425
+    nome: Eryngium pandanifolium
+    nome_popular: gravatá-do-banhado
+    tipo: erva
+    motivos: [ornamental, abelhas]
+    porque: "Roseta escultural de folhas compridas com hastes de flores bordô, para jardim úmido ou beira de lago."
+    alerta: "Folhas com dentes espinhosos na margem."
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 67 (ficha gravatá-do-banhado)"}
+  - id: 101171
+    nome: Sesbania punicea
+    nome_popular: acácia-vermelha
+    tipo: arbusto
+    motivos: [ornamental, aves, abelhas]
+    porque: "Arbusto de cachos de flores vermelho-alaranjadas, visitado por beija-flores; cresce rápido em lugar úmido."
+    alerta: "Sementes e folhas tóxicas para pessoas e animais."
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 175 (ficha fedegoso-da-praia)"}
+  - id: 112843
+    nome: Bignonia callistegioides
+    nome_popular: trepadeira-roxa
+    tipo: trepadeira
+    motivos: [ornamental, abelhas, cerca_viva]
+    porque: "Trepadeira de flores em trombeta lilás na primavera, muito usada para cobrir muro e pérgola no Sul."
+    alerta: "Vigorosa; pode precisar de poda."
+    fontes:
+      - {url: "https://fm-digital-assets.fieldmuseum.org/2407/578/1403_brazil_climbing_plants_of_porto_alegre_botanical_garden.pdf", titulo: "Climbing plants of Porto Alegre Botanical Garden (Field Museum, guia fotográfico)", local: "Bignonia callistegioides (como Clytostoma)"}
+      - {url: "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108621-1", titulo: "Plants of the World Online — Bignonia callistegioides", local: "distribuição"}
+  - id: 113320
+    nome: Dolichandra unguis-cati
+    nome_popular: unha-de-gato
+    tipo: trepadeira
+    motivos: [ornamental, abelhas, cerca_viva]
+    porque: "Trepadeira de flores amarelas que gruda sozinha em muro e cobre paredes quentes."
+    alerta: "Agressiva: gruda em paredes e telhados e é difícil de arrancar; invasora em outros países."
+    fontes:
+      - {fonte_id: sp-cidade-amiga-fauna, local: "p. 97 (lista de espécies atrativas à fauna)"}
+  - id: 15167
+    nome: Lantana montevidensis
+    nome_popular: lantana-rasteira
+    tipo: arbusto
+    motivos: [forracao, borboletas, ornamental, vaso]
+    porque: "Lantana baixinha de flores lilás que forra barranco e cai de jardineira; ímã de borboletas."
+    alerta: "Frutos verdes e folhas tóxicos para animais."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/lantana-montevidensis/common-name/trailing-shrubverbena/", titulo: "NC State Extension — Lantana montevidensis", local: "ficha"}
+      - {fonte_id: moreira-heiden-2023-verbenaceae-pampa, local: "conferir se cita a espécie"}
+  - id: 8356
+    nome: Salvia uliginosa
+    nome_popular: sálvia-do-brejo
+    tipo: arbusto
+    motivos: [ornamental, abelhas, borboletas]
+    porque: "Sálvia alta de flores azul-celeste do verão ao outono, para canteiro úmido; muito cultivada lá fora."
+    alerta: "Espalha por rizomas."
+    fontes:
+      - {url: "https://www.rhs.org.uk/plants/16378/salvia-uliginosa/details", titulo: "RHS — Salvia uliginosa", local: "ficha"}
+  - id: 8781
+    nome: Heimia salicifolia
+    nome_popular: erva-da-vida
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto de folha fina e flores amarelas no verão, rústico e bom para sol pleno."
+    alerta: "Planta com alcaloides: não consumir."
+    fontes:
+      - {url: "https://www.rhs.org.uk/plants/8445/heimia-salicifolia/details", titulo: "RHS — Heimia salicifolia", local: "ficha"}
+  - id: 20620
+    nome: Portulaca grandiflora
+    nome_popular: onze-horas
+    tipo: cacto_suculenta
+    motivos: [ornamental, vaso, forracao, abelhas]
+    porque: "Suculenta rasteira de flores coloridas que abrem com o sol; aguenta calor e esquecimento de rega."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/", titulo: "NC State Extension — Portulaca grandiflora", local: "ficha"}
+  - id: 4292
+    nome: Alstroemeria psittacina
+    nome_popular: alstroeméria-papagaio
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Flor vermelha e verde que lembra papagaio, perene e fácil, para canteiro à meia-sombra."
+    alerta: "Espalha por tubérculos; seiva pode irritar a pele."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/alstroemeria-psittacina", titulo: "NC State Extension — Alstroemeria psittacina", local: "ficha"}
+      - {url: "https://www.scielo.br/j/rod/a/fRBWLTxDnyLQLKR7wcKhCnw/?lang=pt", titulo: "Assis 2012 — Alstroemeriaceae na Região Sul do Brasil (Rodriguésia)", local: "A. psittacina"}
+  - id: 4379
+    nome: Zephyranthes robusta
+    nome_popular: lírio-do-vento
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Bulbo que solta flores rosa grandes depois das chuvas; vai bem em vaso e bordadura."
+    alerta: "Bulbo tóxico se ingerido. Mais conhecida como Habranthus robustus (sinônimo)."
+    fontes:
+      - {url: "https://www.rhs.org.uk/plants/8193/wd/details", titulo: "RHS — Habranthus robustus", local: "ficha"}
+  - id: 103869
+    nome: Vasconcellea quercifolia
+    nome_popular: mamãozinho-do-mato
+    tipo: arvore
+    porte: pequeno
+    motivos: [frutifera, aves]
+    porque: "Parente do mamão que aguenta geada e dá frutinhos doces para doce e para os pássaros."
+    alerta: "Látex do fruto verde irrita a pele."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 209-213 (capítulo Vasconcellea quercifolia, alimentícias)"}
+  - id: 32228
+    nome: Elionurus muticus
+    nome_popular: capim-limão-do-campo
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Capim de touceira com cheiro de limão, ótimo para jardim seco e pedregoso."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-pampa-gramineas, local: "p. 101 (ficha capim-limão)"}
+  - id: 620518
+    nome: Cinnagrostis viridiflavescens
+    nome_popular: capim-penacho
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Capim de plumas claras que Porto Alegre usa em canteiros públicos."
+    alerta: "Nas fontes aparece como Calamagrostis viridiflavescens (sinônimo)."
+    fontes:
+      - {fonte_id: embrapa-pampa-gramineas, local: "p. 91 (ficha Calamagrostis viridiflavescens), p. 189"}
+      - {fonte_id: poa-smamus-ornamentais-logradouros-2024, local: "p. 24 (capim penacho)"}
+  - id: 36586
+    nome: Ocimum carnosum
+    nome_popular: alfavaca-anis
+    tipo: erva
+    motivos: [abelhas, vaso]
+    porque: "Manjericão nativo com cheiro de anis, para chá e tempero, fácil em vaso."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 663-664 (capítulo Ocimum carnosum, medicinais)"}
+  - id: 108417
+    nome: Scutia buxifolia
+    nome_popular: coronilha
+    tipo: arvore
+    porte: pequeno
+    motivos: [cerca_viva, aves, abelhas]
+    porque: "Arvoreta espinhenta de folha miúda que forma cerca viva fechada e dá frutinhos para aves."
+    alerta: "Espinhos nos ramos."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v5, local: "p. 249-253 (coronilha)"}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 225"}
+  - id: 5867
+    nome: Aechmea recurvata
+    nome_popular: bromélia-recurvata
+    tipo: erva
+    motivos: [vaso, ornamental, aves]
+    porque: "Bromélia pequena de centro vermelho na floração, para vaso, tronco de árvore ou pedra."
+    alerta: "Folhas com espinhos miúdos."
+    fontes:
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 117 (ficha cravo-do-mato)"}

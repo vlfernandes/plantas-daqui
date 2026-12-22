@@ -1,0 +1,405 @@
+# Seleção rodada 3 — Cerrado (40 candidatas, em ordem de prioridade)
+# Páginas "p." são as do PDF (marcadores === página N === do .txt), não a numeração impressa.
+# Fontes externas citadas por URL:
+#  - Mello & Pastore 2021, "Ornamental flora of the Cerrado in landscape architecture" (Ornamental Horticulture 27(1)):
+#    entrevistas com paisagistas, tabela 1 com as 84 espécies do Cerrado usadas em projetos.
+#  - Lima & Silva 2025, Revista EIXO (IFB) 14(1): produção de mudas de 7 ornamentais do Cerrado em viveiro.
+bioma: Cerrado
+candidatas:
+  - id: 10907
+    nome: Bougainvillea spectabilis
+    nome_popular: primavera (buganvília)
+    tipo: trepadeira
+    motivos: [ornamental, cerca_viva, abelhas, borboletas, vaso]
+    porque: "A primavera é nativa daqui e floresce meses a fio. Cobre muro, pérgola e cerca e também vive em vaso grande ao sol."
+    alerta: "Ramos com espinhos. Cresce muito e pede poda de condução."
+    fontes:
+      - {fonte_id: sp-arbustivas, local: "p. 16 (ficha Bougainvillea spectabilis)"}
+      - {url: "https://www.scielo.br/j/oh/a/3XTdKF8SKFwKQmrkZ9XNmBL/?lang=en", titulo: "Effect of rooting hormones and media on vegetative propagation of Bougainvillea (Ornamental Horticulture, 2023)", local: "estaquia"}
+  - id: 82710
+    nome: Calliandra brevipes
+    nome_popular: esponjinha (caliandra-rosa)
+    tipo: arbusto
+    motivos: [ornamental, cerca_viva, abelhas, aves, borboletas]
+    porque: "Arbusto de pompons rosa e branco que atrai beija-flor. Aceita poda e forma cerca viva baixa."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 742"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021, Ornamental flora of the Cerrado in landscape architecture", local: "Tabela 1"}
+  - id: 114196
+    nome: Jacaranda ulei
+    nome_popular: carobinha-do-campo
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto de até 2 m, coberto de flores roxas de jacarandá. É a cara do Cerrado num canteiro de sol."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 1006-1011 (portfólio)"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 134"}
+      - {url: "https://revistaeixo.ifb.edu.br/index.php/revistaeixo/article/download/77/57/1324", titulo: "Lima & Silva 2025, Morfologia e sobrevivência de plântulas de espécies ornamentais nativas do Cerrado", local: "resultados"}
+  - id: 14605
+    nome: Brunfelsia uniflora
+    nome_popular: manacá-de-cheiro
+    tipo: arbusto
+    motivos: [ornamental, borboletas, vaso, calcada]
+    porque: "Flores perfumadas que abrem roxas e passam a branco. Arbusto clássico de jardim, de calçada e de vaso."
+    alerta: "Planta tóxica (folhas, frutos e sementes), sobretudo para cães e gatos."
+    fontes:
+      - {fonte_id: cpfl-guia-arborizacao, local: "p. 19"}
+      - {fonte_id: sp-cidade-amiga-fauna, local: "p. 96 (lista de atrativas: borboletas)"}
+      - {fonte_id: curitiba-pmau-2026, local: "p. 297"}
+  - id: 4508
+    nome: Allamanda cathartica
+    nome_popular: alamanda-amarela
+    tipo: trepadeira
+    motivos: [ornamental, cerca_viva, abelhas]
+    porque: "Trompetes amarelos quase o ano todo. Sobe em cerca ou pérgola, ou fica como arbusto se for podada."
+    alerta: "Látex leitoso tóxico se ingerido; irrita a pele."
+    fontes:
+      - {fonte_id: sp-arbustivas, local: "p. 9"}
+      - {fonte_id: embrapa-trepadeiras-cerrado, local: "p. 11 (conferir no PDF; OCR ruim)"}
+  - id: 604637
+    nome: Thaumatophyllum bipinnatifidum
+    nome_popular: guaimbê (banana-de-macaco)
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Folhagem grande e recortada para meia-sombra, em vaso ou canteiro. Nativa e muito vendida."
+    alerta: "Tem cristais de oxalato de cálcio: irrita a boca se for mastigada (cuidado com crianças e pets)."
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 1046-1050 (portfólio, como Philodendron bipinnatifidum)"}
+      - {fonte_id: edp-guia-arborizacao, local: "p. 56"}
+  - id: 13487
+    nome: Paspalum notatum
+    nome_popular: grama-batatais
+    tipo: erva
+    motivos: [forracao]
+    porque: "É o gramado nativo mais comum do país: rústico, aguenta pisoteio e seca e vende em placas."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 670-674"}
+      - {fonte_id: embrapa-pampa-gramineas, local: "buscar 'Paspalum notatum'"}
+  - id: 83691
+    nome: Senna alata
+    nome_popular: fedegosão (mata-pasto)
+    tipo: arbusto
+    motivos: [ornamental, abelhas, borboletas]
+    porque: "Velas de flores amarelas no fim do ano. Cresce rápido e enche um canto de sol em pouco tempo."
+    alerta: "Folhas e sementes tóxicas para o gado. Semeia sozinha com facilidade."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 648"}
+      - {fonte_id: embrapa-plantas-do-pantanal-1994, local: "buscar 'Senna alata'"}
+  - id: 7022
+    nome: Ipomoea alba
+    nome_popular: dama-da-noite (boa-noite)
+    tipo: trepadeira
+    motivos: [ornamental, cerca_viva]
+    porque: "Flores brancas enormes e perfumadas que abrem ao anoitecer. Cobre cerca e caramanchão bem rápido."
+    alerta: "Sementes não devem ser comidas."
+    fontes:
+      - {fonte_id: embrapa-trepadeiras-cerrado, local: "p. 28 (conferir no PDF; OCR ruim)"}
+  - id: 12509
+    nome: Passiflora amethystina
+    nome_popular: maracujá-roxo
+    tipo: trepadeira
+    motivos: [ornamental, abelhas, borboletas, vaso]
+    porque: "Maracujá de flor roxa e folhagem delicada, para treliça ou vaso. É alimento de lagartas de borboletas."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-trepadeiras-cerrado, local: "p. 50 (conferir no PDF; OCR ruim)"}
+  - id: 15756
+    nome: Aristolochia gigantea
+    nome_popular: papo-de-peru
+    tipo: trepadeira
+    motivos: [ornamental, borboletas]
+    porque: "Flor enorme e curiosa, que as crianças adoram. Hospeda lagartas de borboletas rabo-de-andorinha."
+    alerta: "Planta tóxica (ácido aristolóquico). Não usar como chá."
+    fontes:
+      - {fonte_id: sp-arbustivas, local: "p. 9"}
+  - id: 31789
+    nome: Cattleya walkeriana
+    nome_popular: catleia-walkeriana
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "A orquídea símbolo do Cerrado: pequena, perfumada e fácil de achar clonada em orquidários."
+    alerta: "Espécie Vulnerável (Portaria MMA 1.783/2026). Comprar só muda de cultivo legalizado, nunca planta tirada do mato."
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 957-964 (portfólio)"}
+  - id: 122278
+    nome: Gomesa varicosa
+    nome_popular: chuva-de-ouro (oncídio)
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Orquídea de cachos amarelos muito comum em orquidários. Fica bem em vaso ou amarrada em árvore."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 965-974 (portfólio, como Coppensia varicosa)"}
+  - id: 13034
+    nome: Axonopus aureus
+    nome_popular: capim-flabelo (capim-ourinho)
+    tipo: erva
+    motivos: [ornamental, forracao]
+    porque: "Capim baixo de espigas douradas, muito usado por paisagistas em jardins de Cerrado."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 921-924 (portfólio)"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 330"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021", local: "Tabela 1"}
+  - id: 13577
+    nome: Schizachyrium sanguineum
+    nome_popular: capim-vermelho
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Capim que fica vermelho-vinho na seca. Foi a nativa mais citada por paisagistas de jardins de Cerrado."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 374"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021", local: "Tabela 1 e discussão (mais citada)"}
+  - id: 13505
+    nome: Paspalum stellatum
+    nome_popular: capim-estrela (orelha-de-coelho)
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Touceira com espigas em estrela, que vira destaque em canteiro de pedras e em arranjo seco."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 1036-1040 (portfólio)"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 366"}
+  - id: 17242
+    nome: Rhynchospora globosa
+    nome_popular: estrelinha (espeta-nariz)
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Erva de brejo com flor branca em estrela. Vai bem em jardim úmido, beira de lago e vaso."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 1056-1058 (portfólio)"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021", local: "Tabela 1"}
+  - id: 13308
+    nome: Loudetiopsis chrysothrix
+    nome_popular: capim-brinco-de-princesa
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Capim de espigas pendentes douradas, um dos mais bonitos dos campos do Cerrado."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 1012-1015 (portfólio)"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 348"}
+  - id: 114466
+    nome: Zeyheria montana
+    nome_popular: bolsa-de-pastor
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto de até 3 m com cachos de flores amarelo-alaranjadas. Rústico, gosta de sol e solo pobre."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 138"}
+      - {url: "https://revistaeixo.ifb.edu.br/index.php/revistaeixo/article/download/77/57/1324", titulo: "Lima & Silva 2025", local: "resultados"}
+  - id: 16878
+    nome: Kielmeyera rubriflora
+    nome_popular: rosa-do-campo
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto de flores rosas grandes, parecidas com rosas simples. Aguenta seca e solo fraco."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 152"}
+  - id: 21388
+    nome: Vellozia squamata
+    nome_popular: canela-de-ema
+    tipo: arbusto
+    motivos: [ornamental]
+    porque: "Planta escultural de tronco grosso e flor lilás, ótima para jardim de pedras ao sol."
+    alerta: "Cresce muito devagar. Comprar só muda de viveiro."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 406"}
+  - id: 25233
+    nome: Lychnophora ericoides
+    nome_popular: arnica-do-cerrado (candeia)
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto aromático, de folhas finas e flores lilases, ligado à tradição da arnica caseira."
+    alerta: "Muito coletada no mato. Comprar só muda de viveiro."
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 412-421"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 120"}
+      - {url: "https://revistaeixo.ifb.edu.br/index.php/revistaeixo/article/download/77/57/1324", titulo: "Lima & Silva 2025", local: "resultados"}
+  - id: 28021
+    nome: Chamaecrista orbiculata
+    nome_popular: planta-moeda
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Folhas redondinhas como moedas e flores amarelas. Arbusto de sol, curioso e fácil de manter."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 202"}
+  - id: 31104
+    nome: Mimosa claussenii
+    nome_popular: mimosa-do-cerrado
+    tipo: arbusto
+    motivos: [ornamental, abelhas]
+    porque: "Arbusto de pompons rosados e folhagem fina, usado por paisagistas em jardins de Cerrado."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 222"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021", local: "Tabela 1"}
+  - id: 126124
+    nome: Aldama bracteata
+    nome_popular: margarida-do-campo
+    tipo: erva
+    motivos: [ornamental, abelhas, borboletas]
+    porque: "Margaridas amarelas do campo que florescem depois das chuvas e enchem o canteiro de abelhas."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 100"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021", local: "Tabela 1"}
+  - id: 114891
+    nome: Bidens gardneri
+    nome_popular: picão-vermelho
+    tipo: erva
+    motivos: [ornamental, borboletas, abelhas]
+    porque: "Erva baixa de flores vermelho-alaranjadas, boa para bordadura de sol."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 110"}
+      - {fonte_id: embrapa-plantas-do-pantanal-1994, local: "p. 85"}
+  - id: 33719
+    nome: Mandevilla velame
+    nome_popular: velame-branco
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Subarbusto baixo com flores brancas grandes de mandevila. Vai bem em canteiro seco ao sol."
+    alerta: "Família das apocináceas: seiva possivelmente tóxica (confirmar)."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 84"}
+  - id: 103961
+    nome: Gomphrena arborescens
+    nome_popular: para-tudo (perpétua-do-campo)
+    tipo: erva
+    motivos: [ornamental]
+    porque: "Perpétua nativa de flores rosadas que duram muito, também em arranjo seco."
+    alerta: "Raiz muito coletada como medicinal. Comprar só muda ou semente de viveiro."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 54"}
+  - id: 4261
+    nome: Echinodorus grandiflorus
+    nome_popular: chapéu-de-couro
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Folhas grandes e flores brancas para lago, jardim encharcado ou vaso com água."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 779-789"}
+      - {fonte_id: plantas-futuro-sul, local: "buscar 'Echinodorus grandiflorus'"}
+  - id: 4330
+    nome: Pfaffia glomerata
+    nome_popular: ginseng-brasileiro (fáfia)
+    tipo: erva
+    motivos: [vaso, borboletas]
+    porque: "Erva medicinal cultivada em escala no Brasil. Dá em vaso e em canteiro e rebrota da raiz."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 844-861"}
+  - id: 20629
+    nome: Talinum paniculatum
+    nome_popular: major-gomes (bredo)
+    tipo: erva
+    motivos: [vaso, ornamental, abelhas]
+    porque: "Hortaliça nativa (PANC) de folha comestível e florzinhas rosa. Vive em vaso e se espalha sozinha."
+    alerta: ""
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 346-351"}
+  - id: 34319
+    nome: Dyckia goehringii
+    nome_popular: díquia
+    tipo: erva
+    motivos: [ornamental, vaso]
+    porque: "Bromélia terrestre de pedra, em roseta espinhenta e flores laranja. Ótima em vaso ao sol e quase sem rega."
+    alerta: "Folhas com espinhos nas margens. Comprar só muda de cultivo."
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 980-984 (portfólio Dyckia)"}
+  - id: 113320
+    nome: Dolichandra unguis-cati
+    nome_popular: unha-de-gato
+    tipo: trepadeira
+    motivos: [ornamental, abelhas, borboletas]
+    porque: "Cobre muro inteiro e fica toda amarela na floração. Gruda sozinha na parede."
+    alerta: "Muito vigorosa. Invasora em outros países (Austrália, África do Sul). Usar só onde dê para controlar."
+    fontes:
+      - {fonte_id: sp-cidade-amiga-fauna, local: "p. 97"}
+      - {fonte_id: embrapa-plantas-do-pantanal-1994, local: "p. 51 (como Macfadyena unguis-cati)"}
+  - id: 10326
+    nome: Campomanesia pubescens
+    nome_popular: gabiroba-do-campo
+    tipo: arbusto
+    motivos: [frutifera, abelhas, aves, ornamental]
+    porque: "Arbusto baixo de flor branca e fruta doce, cabe em jardim pequeno e em vaso grande."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 298"}
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 181-188 (portfólio Gabiroba)"}
+      - {url: "https://www.scielo.br/j/oh/a/psJqXYzV7yQJGtsTGxfyVYB", titulo: "Mello & Pastore 2021", local: "Tabela 1"}
+  - id: 26373
+    nome: Anacardium nanum
+    nome_popular: cajuí-rasteiro (caju-anão)
+    tipo: arbusto
+    motivos: [frutifera, abelhas, vaso]
+    porque: "Cajuzinho que não passa de 1,5 m. Dá caju e castanha num canteiro ou vaso grande."
+    alerta: "Castanha crua irrita a pele e a boca. Só comer torrada."
+    fontes:
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 139-146"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 58"}
+  - id: 10863
+    nome: Psidium firmum
+    nome_popular: araçá-rasteiro
+    tipo: arbusto
+    motivos: [frutifera, aves, abelhas]
+    porque: "Araçazeiro de até 1 m, de fruta perfumada, para canteiro e vaso."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 306"}
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 295-314 (portfólio Psidium spp.)"}
+  - id: 9668
+    nome: Miconia albicans
+    nome_popular: canela-de-velho
+    tipo: arbusto
+    motivos: [aves, abelhas]
+    porque: "Arbusto de folhas prateadas no verso e frutinhas que os passarinhos disputam."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 280"}
+  - id: 19772
+    nome: Brosimum gaudichaudii
+    nome_popular: mama-cadela
+    tipo: arvore
+    porte: pequeno
+    motivos: [frutifera, aves]
+    porque: "Arvoreta de 1,5 a 4 m com frutinha doce e alaranjada, que lembra chiclete."
+    alerta: "Raiz e casca contêm furocumarinas: podem manchar e queimar a pele exposta ao sol."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v5, local: "pp. 331-338"}
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 708-717"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 292"}
+  - id: 110557
+    nome: Xylopia aromatica
+    nome_popular: pimenta-de-macaco
+    tipo: arvore
+    porte: pequeno
+    motivos: [aves, abelhas, ornamental]
+    porque: "Arvoreta fina de copa em andares. Os frutos abrem vermelhos com sementes que as aves comem; dá sombra leve."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "pp. 455-463"}
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 428-433"}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "buscar 'Xylopia aromatica'"}
+  - id: 23480
+    nome: Physocalymma scaberrimum
+    nome_popular: resedá-nacional (cega-machado)
+    tipo: arvore
+    porte: medio
+    motivos: [ornamental, abelhas, calcada]
+    porque: "Fica toda rosa-lilás na seca, sem folhas, e é usada em arborização no Centro-Oeste."
+    alerta: "Pode passar de 10 m em solo bom. Em solo pobre fica arbustiva."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "pp. 419-425"}
+      - {fonte_id: plantas-futuro-centro-oeste, local: "pp. 1051-1055 (portfólio)"}
+      - {fonte_id: sp-arborizacao, local: "p. 32"}
