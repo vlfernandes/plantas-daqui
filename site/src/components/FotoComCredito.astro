@@ -3,7 +3,7 @@
 // A principal compartilha o nome de transição com a linha da lista (foto-<slug>).
 // Sem foto: o quadro fica, com o nome da planta como rótulo de carta, nunca imagem quebrada.
 import { gerarCurvas } from '../lib/curvas';
-import { creditoFoto } from '../lib/rotulos';
+import { creditoFoto, srcsetFoto } from '../lib/rotulos';
 import type { Foto } from '../lib/tipos';
 
 interface Props {
@@ -14,12 +14,14 @@ interface Props {
   principal?: boolean;
   /** Sem foto, omite o relevo desenhado (páginas leves do catálogo). */
   semRelevo?: boolean;
+  /** Largura exibida (atributo sizes); o padrão cobre a principal da ficha e as miniaturas. */
+  tamanhos?: string;
 }
-const { foto, nome, cientifico, slug, principal = false, semRelevo = false } = Astro.props;
+const { foto, nome, cientifico, slug, principal = false, semRelevo = false, tamanhos } = Astro.props;
 
-// iNaturalist: medium ≈ 500 px, large ≈ 1024 px no lado maior
-const grande = (u: string) => u.replace(/\/medium\.(jpe?g|png)$/i, '/large.$1');
-const temGrande = foto ? grande(foto.url) !== foto.url : false;
+// iNaturalist: medium ≈ 500 px, large ≈ 1024 px, original ≈ 2048 px no lado maior
+const srcset = foto ? srcsetFoto(foto.url) : undefined;
+const sizes = tamanhos ?? (principal ? '(min-width: 60rem) 40rem, 100vw' : '(min-width: 60rem) 14rem, 45vw');
 const nomeTransicao = principal ? `foto-${slug}` : undefined;
 // Sem foto: um relevo próprio da planta (semente pelo slug), no mesmo desenho do fundo do site
 const semente = [...slug].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
@@ -32,8 +34,8 @@ const relevo = foto || semRelevo ? null : gerarCurvas({ largura: 400, altura: 30
       <div class="quadro">
         <img
           src={foto.url}
-          srcset={temGrande ? `${foto.url} 500w, ${grande(foto.url)} 1024w` : undefined}
-          sizes={principal ? '(min-width: 60rem) 40rem, 100vw' : '(min-width: 60rem) 14rem, 45vw'}
+          srcset={srcset}
+          sizes={srcset ? sizes : undefined}
           alt={principal ? `${nome} (${cientifico})` : `Outra foto de ${nome}`}
           width="500"
           height="375"

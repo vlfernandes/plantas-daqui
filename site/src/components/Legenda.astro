@@ -21,8 +21,9 @@ import { BIOMAS } from '../lib/biomas';
 
   <div class="resultado" data-resultado hidden>
     <div class="cabeca">
-      <p class="lugar" data-r-lugar></p>
-      <h2 class="bioma-nome" tabindex="-1" data-r-bioma></h2>
+      <h2 class="bioma-nome" tabindex="-1" data-r-bioma>
+        <span class="nome" data-r-bioma-nome></span><span class="lugar" data-r-lugar></span>
+      </h2>
       <p class="tambem" data-r-tambem hidden></p>
     </div>
     <ol class="plantas" data-r-plantas></ol>
@@ -92,19 +93,23 @@ import { BIOMAS } from '../lib/biomas';
     border-bottom: var(--fio);
     background: var(--bioma-claro);
   }
-  .lugar {
-    margin: 0;
-    font-family: var(--fonte-titulo);
-    font-weight: var(--peso-rotulo);
-    font-size: var(--t-rotulo);
-    letter-spacing: var(--espaco-rotulo);
-    text-transform: uppercase;
-    line-height: 1.2;
-  }
+  /* um título só: o bioma em cor cheia e o lugar, mais leve, na mesma linha */
   .bioma-nome {
-    margin-top: var(--e-1);
+    margin: 0;
     font-size: var(--t-h2);
+    line-height: 1.05;
     color: var(--bioma-forte);
+  }
+  /* o nome do bioma nunca quebra; se não couber junto, o lugar desce inteiro para a linha de baixo */
+  .nome {
+    white-space: nowrap;
+  }
+  .lugar {
+    font-weight: var(--peso-rotulo);
+    font-size: 0.62em;
+    letter-spacing: 0.03em;
+    color: var(--tinta);
+    white-space: nowrap;
   }
   /* recebe o foco por script (celular) só para fechar o teclado e situar o leitor de tela */
   .bioma-nome:focus {

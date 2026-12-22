@@ -1,6 +1,6 @@
 // /onde/: município (?m=) + bioma (?b=) → curadas do estado + bioma, com camadas (?f=).
 // Também aceita ?cep= (formulário do início sem JS): resolve aqui e troca a URL por ?m=&b=.
-import { vistos } from '../lib/aparelho';
+import { lembrarBioma, vistos } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
 import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros } from '../lib/calcada';
 import { carregarJson } from '../lib/dados';
@@ -15,7 +15,7 @@ import {
   type EstadoFiltro,
   type Porte,
 } from '../lib/filtros';
-import { biomaEscolhido, plantasDaRegiao } from '../lib/regiao';
+import { biomaEscolhido, ordenarRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
 import type { Bioma, Municipio, PlantaResumo } from '../lib/tipos';
 import { preencherLinha } from './linhaPlanta';
@@ -46,6 +46,10 @@ function iniciar() {
   const lateral = q<HTMLElement>(raiz, '.lateral');
   const contagem = q<HTMLElement>(raiz, '[data-r-contagem]');
   const lista = q<HTMLOListElement>(raiz, '[data-r-lista]');
+  const listaOutras = q<HTMLOListElement>(raiz, '[data-r-lista-outras]');
+  const divisor = q<HTMLElement>(raiz, '[data-r-divisor]');
+  const quadroLista = q<HTMLElement>(raiz, '.lista-quadro');
+  const biomasUf = JSON.parse(raiz.dataset.ufBiomas ?? '{}') as Record<string, Bioma[]>;
   const vazioRegiao = q<HTMLElement>(raiz, '[data-r-vazio-regiao]');
   const vazioRegiaoTexto = q<HTMLElement>(raiz, '[data-r-vazio-regiao-texto]');
   const vazioRegiaoSaidas = q<HTMLUListElement>(raiz, '[data-r-vazio-regiao-saidas]');
@@ -76,6 +80,7 @@ function iniciar() {
   let bioma: Bioma | null = null;
   let todas: PlantaResumo[] = [];
   let regiao: PlantaResumo[] = [];
+  let confirmadas = new Set<string>(); // slugs confirmados para a região (estado e bioma juntos)
 
   function mostrarEstado(nome: string) {
     for (const s of estados) s.hidden = s.dataset.e !== nome;
@@ -359,10 +364,10 @@ function iniciar() {
   }
 
   // A foto ganha o nome da transição só na linha clicada: nomes únicos e captura leve.
-  lista.addEventListener('click', (e) => {
+  quadroLista.addEventListener('click', (e) => {
     const a = (e.target as Element).closest<HTMLAnchorElement>('[data-l-link]');
     if (!a) return;
-    for (const img of lista.querySelectorAll<HTMLImageElement>('img[style]')) img.style.viewTransitionName = '';
+    for (const img of quadroLista.querySelectorAll<HTMLImageElement>('img[style]')) img.style.viewTransitionName = '';
     const img = a.querySelector<HTMLImageElement>('[data-l-foto]');
     const slug = a.pathname.replace(/\/+$/, '').split('/').pop();
     if (img && slug) img.style.viewTransitionName = `foto-${slug}`;
@@ -377,7 +382,7 @@ function iniciar() {
   // Volta do bfcache: a foto da linha clicada ainda tem o nome da transição; limpa para não repetir.
   window.addEventListener('pageshow', (e) => {
     if (!e.persisted || !raiz.isConnected) return;
-    for (const img of lista.querySelectorAll<HTMLImageElement>('img[style]')) img.style.viewTransitionName = '';
+    for (const img of quadroLista.querySelectorAll<HTMLImageElement>('img[style]')) img.style.viewTransitionName = '';
   });
 
   function desenhar() {
@@ -385,9 +390,13 @@ function iniciar() {
     const b = bioma!;
     const slug = slugBioma(b);
     document.documentElement.dataset.bioma = slug;
+    lembrarBioma(slug); // a ficha aberta depois se tinge deste bioma, se a planta for de lá
     document.title = `${b} · ${m.n}-${m.uf} · Plantas Daqui`;
 
-    regiao = plantasDaRegiao(todas, m.uf, b);
+    // confirmadas para a região primeiro; contagens e camadas valem para todas
+    const ordem = ordenarRegiao(todas, m.uf, b, biomasUf[m.uf]);
+    regiao = ordem.lista;
+    confirmadas = new Set(regiao.slice(0, ordem.confirmadas).map((p) => p.slug));
     const total = regiao.length;
     rBioma.textContent = b;
     rLugar.textContent = `${m.n}-${m.uf}`;
@@ -399,7 +408,11 @@ function iniciar() {
     const visiveis = filtrar(regiao, filtro.camadas);
     const ligadas = camadasLigadas(filtro.camadas);
     const jaVistas = new Set(vistos());
-    lista.replaceChildren(...visiveis.map((p) => linha(p, jaVistas)));
+    const visConfirmadas = visiveis.filter((p) => confirmadas.has(p.slug));
+    const visOutras = visiveis.filter((p) => !confirmadas.has(p.slug));
+    lista.replaceChildren(...visConfirmadas.map((p) => linha(p, jaVistas)));
+    listaOutras.replaceChildren(...visOutras.map((p) => linha(p, jaVistas)));
+    divisor.hidden = visOutras.length === 0;
 
     lateral.hidden = total === 0;
     contagem.textContent =

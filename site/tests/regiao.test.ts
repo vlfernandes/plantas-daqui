@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { biomaEscolhido, plantasDaRegiao } from '../src/lib/regiao';
+import { biomaEscolhido, biomasPorUf, ordenarRegiao, plantasDaRegiao, separarConfirmadas } from '../src/lib/regiao';
 import type { PlantaResumo } from '../src/lib/tipos';
 import curadas from '../dados/curadas.json';
+import municipios from '../dados/municipios.json';
+import type { Municipio } from '../src/lib/tipos';
 
 const p = (slug: string, estados: string[], biomas: PlantaResumo['biomas']) =>
   ({ slug, estados, biomas }) as PlantaResumo;
@@ -46,5 +48,65 @@ describe('biomaEscolhido', () => {
   });
   it('município sem bioma: null', () => {
     expect(biomaEscolhido([], 'cerrado')).toBeNull();
+  });
+});
+
+describe('biomasPorUf', () => {
+  it('junta os biomas dos municípios de cada UF, na ordem fixa dos biomas', () => {
+    const r = biomasPorUf([
+      { uf: 'PR', b: ['Mata Atlântica'] },
+      { uf: 'PR', b: ['Cerrado', 'Mata Atlântica'] },
+      { uf: 'AC', b: ['Amazônia'] },
+    ]);
+    expect(r).toEqual({ AC: ['Amazônia'], PR: ['Cerrado', 'Mata Atlântica'] });
+  });
+  it('com dados reais, o PR tem Mata Atlântica e Cerrado', () => {
+    const r = biomasPorUf(municipios as Municipio[]);
+    expect(r.PR).toEqual(expect.arrayContaining(['Mata Atlântica', 'Cerrado']));
+    expect(Object.keys(r)).toHaveLength(27);
+  });
+});
+
+describe('separarConfirmadas', () => {
+  const lista = [
+    p('pequi', ['PR'], ['Cerrado', 'Mata Atlântica']),
+    p('grumixama', ['PR'], ['Mata Atlântica']),
+    p('pitanga', ['PR'], ['Caatinga', 'Mata Atlântica', 'Pampa']),
+    p('ipe', ['PR'], ['Cerrado', 'Mata Atlântica', 'Pantanal']),
+  ];
+  it('confirma quando o bioma escolhido é o único da planta entre os biomas da UF', () => {
+    const r = separarConfirmadas(lista, 'Mata Atlântica', ['Cerrado', 'Mata Atlântica']);
+    expect(r.confirmadas.map((x) => x.slug)).toEqual(['grumixama', 'pitanga']);
+    expect(r.outras.map((x) => x.slug)).toEqual(['pequi', 'ipe']);
+  });
+  it('UF de um bioma só: todas confirmadas, na ordem', () => {
+    const r = separarConfirmadas(lista, 'Mata Atlântica', ['Mata Atlântica']);
+    expect(r.confirmadas.map((x) => x.slug)).toEqual(['pequi', 'grumixama', 'pitanga', 'ipe']);
+    expect(r.outras).toEqual([]);
+  });
+  it('UF desconhecida: nada confirmado', () => {
+    expect(separarConfirmadas(lista, 'Mata Atlântica', undefined).confirmadas).toEqual([]);
+  });
+});
+
+describe('ordenarRegiao', () => {
+  it('confirmadas primeiro, ordem de fauna mantida em cada grupo; total = todas da região', () => {
+    const lista = [
+      p('a', ['PR'], ['Cerrado', 'Mata Atlântica']),
+      p('b', ['PR'], ['Mata Atlântica']),
+      p('c', ['SC'], ['Mata Atlântica']),
+      p('d', ['PR'], ['Mata Atlântica', 'Pampa']),
+    ];
+    const r = ordenarRegiao(lista, 'PR', 'Mata Atlântica', ['Cerrado', 'Mata Atlântica']);
+    expect(r.lista.map((x) => x.slug)).toEqual(['b', 'd', 'a']);
+    expect(r.confirmadas).toBe(2);
+  });
+  it('com dados reais: em Curitiba (PR, Mata Atlântica) o pequizeiro não abre a lista', () => {
+    const ufs = biomasPorUf(municipios as Municipio[]);
+    const r = ordenarRegiao(curadas as PlantaResumo[], 'PR', 'Mata Atlântica', ufs.PR);
+    expect(r.lista).toHaveLength(plantasDaRegiao(curadas as PlantaResumo[], 'PR', 'Mata Atlântica').length);
+    const pos = r.lista.findIndex((x) => x.slug === 'pequizeiro');
+    expect(pos).toBeGreaterThanOrEqual(r.confirmadas);
+    expect(r.confirmadas).toBeGreaterThan(0);
   });
 });

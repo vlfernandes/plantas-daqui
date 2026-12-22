@@ -6,13 +6,19 @@ import FormLugar from '../components/FormLugar.astro';
 import Legenda from '../components/Legenda.astro';
 import Mapa from '../components/Mapa.astro';
 import projecao from '../../dados/projecao.json';
+import municipios from '../../dados/municipios.json';
+import { biomasPorUf } from '../lib/regiao';
+import type { Municipio } from '../lib/tipos';
+
+// biomas presentes em cada UF (27 linhas): separa as plantas confirmadas para a região
+const ufBiomas = biomasPorUf(municipios as Municipio[]);
 ---
 
 <Base
   titulo="Plantas Daqui"
   descricao="Plantas nativas do Brasil para o seu quintal, varanda ou calçada, escolhidas pelo bioma de onde você mora, com a fonte de cada dado."
 >
-  <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)}>
+  <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-uf-biomas={JSON.stringify(ufBiomas)}>
     <div class="texto">
       <h1>Veja as plantas que são daqui.</h1>
       <div class="acao">
@@ -66,6 +72,18 @@ import projecao from '../../dados/projecao.json';
     margin-top: -1px;
   }
 
+  /* Lugar achado: a linha de estado do formulário só fala ao leitor de tela (aria-live); o que
+     ela diz já está na legenda. Erros continuam visíveis. */
+  .inicio[data-estado='achado'] :global(.estado:not([data-tipo='erro'])) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
   /* Celular: título, CEP, mapa no meio e a legenda no pé da primeira tela;
      o texto de apoio desce para depois do mapa */
   @media (max-width: 59.99rem) {
@@ -82,9 +100,32 @@ import projecao from '../../dados/projecao.json';
       flex: 1 0 auto;
       grid-template-rows: minmax(15rem, 1fr) auto;
     }
-    /* Com o lugar achado a legenda cresce; o mapa ganha altura para a aproximação aparecer */
+    /* Lugar achado: mapa mais baixo e a legenda subindo sobre o pé dele, como um quadro de
+       legenda de carta, para as primeiras plantas caberem na primeira tela */
+    .inicio[data-estado='achado'] {
+      min-height: 0;
+    }
     .inicio[data-estado='achado'] .carta {
-      grid-template-rows: minmax(min(22rem, 46svh), 1fr) auto;
+      flex: none;
+      grid-template-rows: clamp(9.5rem, 23svh, 13rem) auto;
+    }
+    .inicio[data-estado='achado'] .carta :global(.mapa) {
+      min-height: 0;
+      /* ponta do alfinete acima do quadro de legenda; o nome do lugar fica abaixo das coordenadas */
+      --pin-y: 0.52;
+    }
+    .inicio[data-estado='achado'] .pe {
+      position: relative;
+      z-index: 1;
+      margin: -2.75rem var(--e-3) 0;
+      box-shadow: 0 12px 28px -12px rgb(20 25 31 / 0.35);
+    }
+    /* o texto de apoio já foi lido antes do CEP: sem vão até o rodapé */
+    .inicio {
+      padding-bottom: 0;
+    }
+    :global(body:has([data-inicio]) .rodape) {
+      margin-top: var(--e-7);
     }
     h1 {
       order: 1;

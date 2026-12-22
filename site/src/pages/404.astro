@@ -10,8 +10,7 @@ const relevo = gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 6, niv
 <Base titulo="Página não encontrada" descricao="Este endereço não existe no Plantas Daqui.">
   <div class="perdido">
     <div class="texto">
-      <p class="codigo rotulo">Erro 404 · fora da área mapeada</p>
-      <h1>Você saiu do mapa</h1>
+      <h1>Você saiu do mapa<span class="visualmente-oculto">. </span> <span class="codigo">Erro 404: fora da área mapeada</span></h1>
       <p class="explica">
         Esta página não existe ou mudou de lugar. Se você digitou o endereço, vale conferir se não ficou
         uma letra trocada.
@@ -49,7 +48,7 @@ const relevo = gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 6, niv
 <style>
   .perdido {
     display: grid;
-    gap: var(--e-7);
+    gap: var(--e-5);
     align-items: center;
     padding-block: var(--e-7) var(--e-6);
   }
@@ -57,7 +56,14 @@ const relevo = gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 6, niv
     display: grid;
     gap: var(--e-4);
   }
+  /* o código do erro faz parte do título, numa linha menor (nada de rótulo acima do título) */
   .codigo {
+    display: block;
+    margin-top: var(--e-3);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    font-weight: var(--peso-rotulo);
+    line-height: 1.2;
     color: var(--tinta-suave);
   }
   h1 {
@@ -72,7 +78,7 @@ const relevo = gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 6, niv
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: var(--e-3) var(--e-5);
+    gap: var(--e-1) var(--e-5);
     margin: var(--e-2) 0 0;
     padding: 0;
     list-style: none;

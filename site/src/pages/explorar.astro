@@ -6,11 +6,10 @@ import Base from '../layouts/Base.astro';
 import curadasJson from '../../dados/curadas.json';
 import { BIOMAS, slugBioma } from '../lib/biomas';
 import { url } from '../lib/rotas';
-import { creditoFoto } from '../lib/rotulos';
+import { creditoFoto, fotoNoTamanho, srcsetFoto } from '../lib/rotulos';
 import type { PlantaResumo } from '../lib/tipos';
 
 const curadas = curadasJson as PlantaResumo[];
-const grande = (u: string) => u.replace(/\/medium\.(jpe?g|png)$/i, '/large.$1');
 const regiao = (estados: string[]) =>
   estados.length <= 6 ? [...estados].sort().join(' · ') : `em ${estados.length} estados`;
 const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.includes(b.nome));
@@ -40,9 +39,9 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
                 <span class="quadro">
                   {p.foto ? (
                     <img
-                      src={grande(p.foto.url)}
-                      srcset={`${p.foto.url} 500w, ${grande(p.foto.url)} 1024w`}
-                      sizes="(min-width: 64rem) 60rem, 100vw"
+                      src={fotoNoTamanho(p.foto.url, 'large')}
+                      srcset={srcsetFoto(p.foto.url)}
+                      sizes="(min-width: 64rem) 56rem, 100vw"
                       alt=""
                       width="1024"
                       height="768"
@@ -329,7 +328,8 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
   @media (min-width: 64rem) {
     .item {
       width: 100%;
-      max-width: 64rem;
+      /* 56rem: a maior parte das fotos originais do iNaturalist (≥ 900 px de largura) não é ampliada */
+      max-width: 56rem;
       margin-inline: 0;
     }
     .item:nth-child(even) {

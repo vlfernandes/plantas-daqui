@@ -22,11 +22,16 @@ interface Props {
   imagem?: string;
   /** false: só tinge a página, sem o rótulo "Bioma: …" no cabeçalho (planta de vários biomas). */
   rotuloBioma?: boolean;
+  /**
+   * Biomas (slugs) da planta: a página se tinge, antes da pintura, do bioma de ?b= ou do último
+   * lugar visto neste aparelho, se a planta ocorrer lá; senão fica na tinta neutra.
+   */
+  biomasTinta?: string[];
   /** Página enxuta (catálogo de ~35 mil espécies): sem fundo de curvas inline e sem roteador de transições. */
   leve?: boolean;
 }
 
-const { titulo, descricao, bioma, canonical, imagem, rotuloBioma = true, leve = false } = Astro.props;
+const { titulo, descricao, bioma, canonical, imagem, rotuloBioma = true, leve = false, biomasTinta } = Astro.props;
 const tituloCompleto = titulo === 'Plantas Daqui' ? titulo : `${titulo} · Plantas Daqui`;
 const urlCanonica =
   canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
@@ -49,6 +54,22 @@ const urlCanonica =
     {imagem && <meta property="og:image" content={imagem} />}
     <link rel="preload" href={fonteTitulo} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={fonteTexto} as="font" type="font/woff2" crossorigin />
+    {
+      biomasTinta && (
+        <script is:inline data-astro-rerun define:vars={{ biomasTinta }}>
+          (function () {
+            var b = new URLSearchParams(location.search).get('b');
+            var guardado = null;
+            try {
+              guardado = localStorage.getItem('plantasdaqui:bioma');
+            } catch (e) {}
+            var escolhido = biomasTinta.indexOf(b) >= 0 ? b : biomasTinta.indexOf(guardado) >= 0 ? guardado : null;
+            if (escolhido) document.documentElement.dataset.bioma = escolhido;
+            else delete document.documentElement.dataset.bioma;
+          })();
+        </script>
+      )
+    }
     {!leve && <ClientRouter />}
   </head>
   <body>

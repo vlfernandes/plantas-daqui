@@ -1,13 +1,14 @@
 // Início: CEP, cidade ou localização → município → mapa aproxima, alfinete cai, bioma acende,
 // legenda sobe. O estado final é escrito no DOM antes de animar: se a animação falhar ou for
 // pulada (reduzir movimento), o conteúdo já está lá.
+import { lembrarBioma } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
 import { carregarJson } from '../lib/dados';
 import { caixaMunicipio, projetar, type Projecao } from '../lib/mapa';
-import { plantasDaRegiao } from '../lib/regiao';
+import { ordenarRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
 import { fotoPequena } from '../lib/rotulos';
-import type { Municipio, PlantaInicio } from '../lib/tipos';
+import type { Bioma, Municipio, PlantaInicio } from '../lib/tipos';
 import {
   ajustarAspecto,
   escreverCaixa,
@@ -51,6 +52,7 @@ function iniciar() {
   delete document.documentElement.dataset.bioma;
 
   const proj = JSON.parse(raiz.dataset.projecao ?? '{}') as Projecao;
+  const biomasUf = JSON.parse(raiz.dataset.ufBiomas ?? '{}') as Record<string, Bioma[]>;
 
   const form = q<HTMLFormElement>(raiz, '[data-form-lugar]');
 
@@ -68,6 +70,7 @@ function iniciar() {
   const resultado = q<HTMLElement>(legenda, '[data-resultado]');
   const rLugar = q<HTMLElement>(legenda, '[data-r-lugar]');
   const rBioma = q<HTMLElement>(legenda, '[data-r-bioma]');
+  const rBiomaNome = q<HTMLElement>(legenda, '[data-r-bioma-nome]');
   const rTambem = q<HTMLElement>(legenda, '[data-r-tambem]');
   const rPlantas = q<HTMLOListElement>(legenda, '[data-r-plantas]');
   const rVazio = q<HTMLElement>(legenda, '[data-r-vazio]');
@@ -155,7 +158,8 @@ function iniciar() {
     const slug = slugBioma(bioma);
     let regiao: PlantaInicio[] | null = null;
     try {
-      regiao = plantasDaRegiao(await plantas(), m.uf, bioma);
+      // confirmadas para a região primeiro (lib/regiao.ts); o total continua sendo todas
+      regiao = ordenarRegiao(await plantas(), m.uf, bioma, biomasUf[m.uf]).lista;
     } catch {
       regiao = null;
     }
@@ -169,6 +173,7 @@ function iniciar() {
     const de = caixaAtual();
     const vinhaDeUmLugar = svg.dataset.estado === 'achado';
     pararTudo();
+    lembrarBioma(slug); // a ficha aberta depois se tinge deste bioma, se a planta for de lá
 
     // 2. Escreve o estado final.
     // (legenda e estado vêm antes da medida: no celular mudam a altura do quadro do mapa)
@@ -203,10 +208,11 @@ function iniciar() {
     const toque = matchMedia('(pointer: coarse)').matches;
     if (toque) rBioma.focus({ preventScroll: true });
     const reduzido = movimentoReduzido();
-    // Mapa e legenda precisam caber na tela para a sequência ser vista: se não cabem, sobe até o mapa.
+    // O mapa e as primeiras plantas precisam caber na tela para a sequência ser vista: se não
+    // cabem, sobe até o mapa.
     const r = figura.getBoundingClientRect();
-    const pe = legenda.getBoundingClientRect();
-    if (r.top < 0 || pe.bottom > innerHeight) {
+    const alvo = (rPlantas.children[1] ?? rPlantas.children[0] ?? rVer).getBoundingClientRect();
+    if (r.top < 0 || alvo.bottom > innerHeight) {
       window.scrollTo({ top: scrollY + r.top - 8, behavior: reduzido ? 'instant' : 'smooth' });
     }
 
@@ -307,8 +313,8 @@ function iniciar() {
   function preencherLegenda(m: Municipio, bioma: string, slug: string, regiao: PlantaInicio[] | null) {
     chave.hidden = true;
     resultado.hidden = false;
-    rLugar.textContent = `${m.n} – ${m.uf}`;
-    rBioma.textContent = bioma;
+    rBiomaNome.textContent = bioma;
+    rLugar.textContent = ` · ${m.n}-${m.uf}`;
     const outros = m.b.slice(1);
     rTambem.hidden = outros.length === 0;
     rTambem.textContent = outros.length ? `Também: ${outros.join(', ')}` : '';

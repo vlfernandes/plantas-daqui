@@ -106,6 +106,13 @@ const atual = semBarra(Astro.url.pathname);
     line-height: 1;
     text-transform: uppercase;
     letter-spacing: 0.015em;
+    /* folga lateral para o contorno de foco caber por dentro sem cobrir o alfinete e o nome */
+    padding-inline: var(--e-2);
+    margin-inline: calc(var(--e-2) * -1);
+  }
+  /* contorno por dentro: a faixa de cores do topo não encobre o lado de cima */
+  .marca:focus-visible {
+    outline-offset: -3px;
   }
 
   .alfinete {

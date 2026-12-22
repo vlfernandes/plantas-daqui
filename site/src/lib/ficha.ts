@@ -221,3 +221,14 @@ const maiuscula = (s: string) => (s ? s[0].toLocaleUpperCase('pt-BR') + s.slice(
 export const tituloFicha = (p: Pick<PlantaCompleta, 'popular' | 'cientifico'>) =>
   `${maiuscula(p.popular)} (${p.cientifico})`;
 export { maiuscula };
+
+/**
+ * Seções da ficha que ficaram inteiras sem dado com fonte viram uma só linha honesta, em vez de
+ * vários quadros dizendo "sem dados": "Ainda sem dados com fonte para: a, b e c." Nada → null.
+ */
+export function textoSemFonte(secoes: readonly string[]): string | null {
+  if (secoes.length === 0) return null;
+  const lista =
+    secoes.length === 1 ? secoes[0] : `${secoes.slice(0, -1).join(', ')} e ${secoes[secoes.length - 1]}`;
+  return `Ainda sem dados com fonte para: ${lista}.`;
+}

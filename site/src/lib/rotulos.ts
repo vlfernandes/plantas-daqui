@@ -30,3 +30,21 @@ export function creditoFoto(foto: Foto): string {
 export function fotoPequena(u: string): string {
   return u.replace(/\/medium\.(jpe?g|png)$/i, '/small.$1');
 }
+
+const TAMANHO_INAT = /\/medium\.(jpe?g|png)$/i;
+
+/** Outro tamanho da mesma foto do iNaturalist (large ≈ 1024 px, original ≈ 2048 px no lado maior). */
+export function fotoNoTamanho(u: string, tamanho: 'small' | 'medium' | 'large' | 'original'): string {
+  return u.replace(TAMANHO_INAT, `/${tamanho}.$1`);
+}
+
+/**
+ * srcset das fotos do iNaturalist para quadros com object-fit: cover. A largura declarada é o
+ * LADO MENOR de cada tamanho (medium 500 → 375, large 1024 → 768, original 2048 → 1536, supondo
+ * 4:3): assim uma foto em pé num quadro deitado (ou deitada num quadro em pé) nunca é ampliada
+ * além da fonte. Fora do padrão do iNaturalist: undefined (só o src).
+ */
+export function srcsetFoto(u: string): string | undefined {
+  if (!TAMANHO_INAT.test(u)) return undefined;
+  return `${u} 375w, ${fotoNoTamanho(u, 'large')} 768w, ${fotoNoTamanho(u, 'original')} 1536w`;
+}

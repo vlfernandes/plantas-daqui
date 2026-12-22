@@ -4,6 +4,8 @@ export type Armazenamento = Pick<Storage, 'getItem' | 'setItem'>;
 
 const CHAVE_FAVORITOS = 'plantasdaqui:favoritos';
 const CHAVE_VISTOS = 'plantasdaqui:vistos';
+/** Texto puro (o slug), lido também pelo script inline do <head> da ficha (layouts/Base.astro). */
+export const CHAVE_BIOMA = 'plantasdaqui:bioma';
 
 function armazenamentoPadrao(): Armazenamento | undefined {
   try {
@@ -59,6 +61,21 @@ export function criarAparelho(armazenamento: Armazenamento | undefined = armazen
       const atual = ler(CHAVE_VISTOS);
       if (!atual.includes(slug)) gravar(CHAVE_VISTOS, [...atual, slug]);
     },
+    /** Bioma (slug) do último lugar mostrado no início ou em /onde/; tinge a ficha aberta direto. */
+    lembrarBioma(slug: string): void {
+      try {
+        armazenamento?.setItem(CHAVE_BIOMA, slug);
+      } catch {
+        /* sem armazenamento: a ficha fica na tinta neutra */
+      }
+    },
+    biomaLembrado(): string | null {
+      try {
+        return armazenamento?.getItem(CHAVE_BIOMA) ?? null;
+      } catch {
+        return null;
+      }
+    },
   };
 }
 
@@ -67,3 +84,4 @@ export const favoritos = padrao.favoritos;
 export const vistos = padrao.vistos;
 export const alternarFavorito = padrao.alternarFavorito;
 export const marcarVisto = padrao.marcarVisto;
+export const lembrarBioma = padrao.lembrarBioma;

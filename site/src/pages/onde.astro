@@ -6,7 +6,13 @@ import Camadas from '../components/Camadas.astro';
 import FormLugar from '../components/FormLugar.astro';
 import LinhaPlanta from '../components/LinhaPlanta.astro';
 import Selos from '../components/Selos.astro';
+import { biomasPorUf, TEXTO_OUTRAS } from '../lib/regiao';
 import { url } from '../lib/rotas';
+import type { Municipio } from '../lib/tipos';
+import municipios from '../../dados/municipios.json';
+
+// biomas presentes em cada UF: separa as plantas confirmadas para a região (lib/regiao.ts)
+const ufBiomas = biomasPorUf(municipios as Municipio[]);
 ---
 
 <Base
@@ -16,7 +22,7 @@ import { url } from '../lib/rotas';
   <Selos />
   <LinhaPlanta />
 
-  <div class="onde" data-onde>
+  <div class="onde" data-onde data-uf-biomas={JSON.stringify(ufBiomas)}>
     <noscript>
       <section class="aviso">
         <h1>Esta página precisa de JavaScript</h1>
@@ -56,8 +62,9 @@ import { url } from '../lib/rotas';
           <span class="total" data-r-total></span>
         </h1>
         <p class="explica">
-          Plantas com ficha que ocorrem no seu estado e no seu bioma, segundo a Flora e Funga do
-          Brasil. As mais úteis para a fauna vêm primeiro.{' '}
+          Plantas com ficha que a Flora e Funga do Brasil registra no seu estado e no seu bioma.
+          Primeiro as que, no seu estado, só ocorrem neste bioma; em cada grupo, as mais úteis para
+          a fauna.{' '}
           <a href={url('/')}>Trocar o lugar</a>
         </p>
       </header>
@@ -72,6 +79,8 @@ import { url } from '../lib/rotas';
         <div class="lista-quadro">
           <p class="contagem rotulo" role="status" aria-live="polite" data-r-contagem></p>
           <ol class="lista" data-r-lista></ol>
+          <h2 class="divisor rotulo" data-r-divisor hidden>{TEXTO_OUTRAS}</h2>
+          <ol class="lista" data-r-lista-outras></ol>
 
           <div class="vazio" data-r-vazio-regiao hidden>
             <h2>Ainda não há fichas para esta região</h2>
@@ -278,6 +287,20 @@ import { url } from '../lib/rotas';
   .lista:empty {
     display: none;
   }
+  /* segundo grupo: estado e bioma constam na Flora, mas não necessariamente juntos */
+  .divisor {
+    margin: 0;
+    max-width: none;
+    padding: var(--e-3) var(--e-4) var(--e-2);
+    border-block: var(--fio);
+    background: var(--papel);
+    font-size: var(--t-rotulo);
+    line-height: 1.35;
+    color: var(--tinta);
+  }
+  .lista:empty + .divisor {
+    border-top: 0;
+  }
 
   .vazio {
     display: grid;
@@ -367,6 +390,15 @@ import { url } from '../lib/rotas';
     }
     .painel:has(.lateral[hidden]) {
       grid-template-columns: minmax(0, 46rem);
+    }
+    /* Camadas acompanham a lista longa, com rolagem própria se não couberem na tela */
+    .lateral {
+      position: sticky;
+      top: var(--e-4);
+      max-height: calc(100svh - 2 * var(--e-4));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
     }
   }
 </style>

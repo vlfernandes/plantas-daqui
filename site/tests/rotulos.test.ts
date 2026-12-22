@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { creditoFoto, fotoPequena, textoLuz, textoPorte } from '../src/lib/rotulos';
+import { creditoFoto, fotoNoTamanho, fotoPequena, srcsetFoto, textoLuz, textoPorte } from '../src/lib/rotulos';
 
 describe('rótulos da linha de planta', () => {
   it('porte em metros, com vírgula; null vira "sem dados"', () => {
@@ -29,5 +29,19 @@ describe('rótulos da linha de planta', () => {
     expect(fotoPequena('https://x/photos/1/medium.jpg')).toBe('https://x/photos/1/small.jpg');
     expect(fotoPequena('https://x/photos/1/medium.JPEG')).toBe('https://x/photos/1/small.JPEG');
     expect(fotoPequena('https://x/outra.png')).toBe('https://x/outra.png');
+  });
+});
+
+describe('tamanhos das fotos do iNaturalist', () => {
+  it('troca medium pelo tamanho pedido', () => {
+    expect(fotoNoTamanho('https://x/photos/1/medium.jpg', 'large')).toBe('https://x/photos/1/large.jpg');
+    expect(fotoNoTamanho('https://x/photos/1/medium.png', 'original')).toBe('https://x/photos/1/original.png');
+    expect(fotoNoTamanho('https://x/outra.jpg', 'large')).toBe('https://x/outra.jpg');
+  });
+  it('srcset declara o lado menor de cada tamanho (nunca amplia além da fonte)', () => {
+    expect(srcsetFoto('https://x/photos/1/medium.jpg')).toBe(
+      'https://x/photos/1/medium.jpg 375w, https://x/photos/1/large.jpg 768w, https://x/photos/1/original.jpg 1536w',
+    );
+    expect(srcsetFoto('https://x/outra.jpg')).toBeUndefined();
   });
 });

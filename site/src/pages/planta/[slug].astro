@@ -21,6 +21,7 @@ import {
   formatarCampo,
   maiuscula,
   rotuloAlerta,
+  textoSemFonte,
   tituloFicha,
 } from '../../lib/ficha';
 import { url } from '../../lib/rotas';
@@ -113,29 +114,35 @@ const selos = [
 const estados = [...p.estados].sort((a, b) => a.localeCompare(b));
 const fotoPrincipal = p.fotos[0] ?? p.foto;
 const outrasFotos = p.fotos.slice(1, 5);
-const biomaPadrao = p.biomas[0];
 const nome = maiuscula(p.popular);
+
+/* ----- seções inteiras sem dado com fonte: uma linha só, sem quadro de alerta vazio ----- */
+const calcadaVazia = calcada.semDados && calcada.frases.length === 0;
+const cuidadosVazios = linhasCuidado.every((l) => l.f.semDados);
+const calendarioVazio = linhasCalendario.every((l) => l.f.semDados);
+const faunaVazia = grupos.every((g) => g.f.semDados);
+const semFonte = textoSemFonte(
+  [
+    alertasSemDados && 'alertas antes de plantar',
+    calcadaVazia && 'calçada',
+    cuidadosVazios && 'como cuidar',
+    calendarioVazio && 'floração e frutos',
+    faunaVazia && 'quem ela alimenta',
+  ].filter((x): x is string => Boolean(x)),
+);
 ---
 
 <Base
   titulo={tituloFicha(p)}
   descricao={p.resumo || `${nome} (${p.cientifico}): como cuidar, quem ela alimenta e as fontes de cada dado.`}
-  bioma={biomaPadrao}
   rotuloBioma={false}
+  biomasTinta={p.biomas.map(slugBioma)}
   imagem={fotoPrincipal?.url}
 >
   <Selos />
   <SimbolosFicha />
 
   <article class="ficha" data-ficha data-biomas={p.biomas.map(slugBioma).join(' ')}>
-    <script is:inline>
-      // Veio de uma região (?b=): a página se tinge do bioma dela, se a planta for de lá.
-      (function () {
-        var el = document.querySelector('[data-ficha]');
-        var b = new URLSearchParams(location.search).get('b');
-        if (el && b && el.dataset.biomas.split(' ').indexOf(b) >= 0) document.documentElement.dataset.bioma = b;
-      })();
-    </script>
 
     <a class="voltar" href={url('onde/')} data-voltar hidden>
       <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16 10H5m4.5-4.5L5 10l4.5 4.5"></path></svg>
@@ -202,32 +209,28 @@ const nome = maiuscula(p.popular);
       <aside class="antes" aria-labelledby="titulo-antes">
         <h2 id="titulo-antes" class="visualmente-oculto">Antes de plantar</h2>
 
-        <section class:list={['quadro-legenda', 'atencao', { vazio: alertasSemDados }]} aria-labelledby="titulo-atencao">
-          <h3 id="titulo-atencao" class="titulo-quadro">
-            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#ficha-atencao"></use></svg>
-            Atenção
-          </h3>
-          {
-            alertasSemDados ? (
-              <p class="miolo sem-dados">sem dados</p>
-            ) : (
-              <>
-                <ul class="alertas">
-                  {alertas.map((a) => (
-                    <li>
-                      <p class="rotulo">{rotuloAlerta(a.tipo)}</p>
-                      <p>{a.texto}</p>
-                    </li>
-                  ))}
-                </ul>
-                <p class="fontes-alertas">
-                  Fontes dos alertas
-                  <RefNotas refs={refAlertas} confirmado={p.alertas.confianca === 'confirmado'} />
-                </p>
-              </>
-            )
-          }
-        </section>
+        {
+          !alertasSemDados && (
+            <section class="quadro-legenda atencao" aria-labelledby="titulo-atencao">
+              <h3 id="titulo-atencao" class="titulo-quadro">
+                <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#ficha-atencao"></use></svg>
+                Atenção
+              </h3>
+              <ul class="alertas">
+                {alertas.map((a) => (
+                  <li>
+                    <p class="rotulo">{rotuloAlerta(a.tipo)}</p>
+                    <p>{a.texto}</p>
+                  </li>
+                ))}
+              </ul>
+              <p class="fontes-alertas">
+                Fontes dos alertas
+                <RefNotas refs={refAlertas} confirmado={p.alertas.confianca === 'confirmado'} />
+              </p>
+            </section>
+          )
+        }
 
         <section class:list={['quadro-legenda', 'pets', { toxica }]} aria-labelledby="titulo-pets">
           <h3 id="titulo-pets" class="titulo-quadro">
@@ -248,36 +251,47 @@ const nome = maiuscula(p.popular);
           </p>
         </section>
 
-        <section class="quadro-legenda calcada" aria-labelledby="titulo-calcada">
-          <h3 id="titulo-calcada" class="titulo-quadro">
-            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-calcada"></use></svg>
-            Calçada
-          </h3>
-          <div class="miolo">
-            {calcada.semDados && <p class="sem-dados">sem dados</p>}
-            {
-              calcada.frases.map((fr) => (
-                <p>
-                  {fr.texto}
-                  <RefNotas refs={fr} />
-                </p>
-              ))
-            }
-            <div class="nota-regra">
-              <p>Regra do site para calçada, pelo porte adulto:</p>
-              <ul class="regra">
-                {regraCalcada.map((r) => <li>{r}</li>)}
-              </ul>
-              <p><a href={url('/sobre/#calcada')}>Como decidimos</a></p>
-            </div>
-          </div>
-        </section>
+        {
+          !calcadaVazia && (
+            <section class="quadro-legenda calcada" aria-labelledby="titulo-calcada">
+              <h3 id="titulo-calcada" class="titulo-quadro">
+                <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-calcada"></use></svg>
+                Calçada
+              </h3>
+              <div class="miolo">
+                {calcada.semDados && <p class="sem-dados">sem dados</p>}
+                {
+                  calcada.frases.map((fr) => (
+                    <p>
+                      {fr.texto}
+                      <RefNotas refs={fr} />
+                    </p>
+                  ))
+                }
+                <div class="nota-regra">
+                  <p>Regra do site para calçada, pelo porte adulto:</p>
+                  <ul class="regra">
+                    {regraCalcada.map((r) => <li>{r}</li>)}
+                  </ul>
+                  <p><a href={url('/sobre/#calcada')}>Como decidimos</a></p>
+                </div>
+              </div>
+            </section>
+          )
+        }
       </aside>
 
       <div class="principal">
-        <ComoCuidar linhas={linhasCuidado} />
-        <Calendario linhas={linhasCalendario} />
-        <QuemAlimenta grupos={grupos} />
+        {!cuidadosVazios && <ComoCuidar linhas={linhasCuidado} />}
+        {!calendarioVazio && <Calendario linhas={linhasCalendario} />}
+        {!faunaVazia && <QuemAlimenta grupos={grupos} />}
+        {
+          semFonte && (
+            <p class="sem-fonte">
+              {semFonte} <a href={url('/sobre/')}>Como juntamos os dados</a>
+            </p>
+          )
+        }
       </div>
     </div>
 
@@ -569,16 +583,28 @@ const nome = maiuscula(p.popular);
     text-transform: uppercase;
   }
 
-  /* Atenção: o quadro de aviso da carta, com fio grosso */
-  .atencao:not(.vazio) {
+  /* Seções inteiras sem fonte: uma linha só, sem quadro de alerta */
+  .sem-fonte {
+    padding: var(--e-3) var(--e-4);
+    border: 1px dashed color-mix(in oklab, var(--tinta) 55%, transparent);
+    color: var(--tinta-suave);
+    font-size: 0.9375rem;
+    max-width: none;
+  }
+  .sem-fonte a {
+    white-space: nowrap;
+  }
+
+  /* Atenção: o quadro de aviso da carta, com fio grosso (só existe com alerta de verdade) */
+  .atencao {
     border: var(--fio-grosso);
   }
-  .atencao:not(.vazio) .titulo-quadro {
+  .atencao .titulo-quadro {
     background: var(--bioma-forte);
     color: #fff;
     border-bottom: var(--fio-grosso);
   }
-  .atencao:not(.vazio) .titulo-quadro .selo-icone {
+  .atencao .titulo-quadro .selo-icone {
     color: #fff;
   }
   .alertas {

@@ -5,6 +5,7 @@ import {
   formatarCampo,
   rotuloAlerta,
   textoMeses,
+  textoSemFonte,
   tituloFicha,
 } from '../src/lib/ficha';
 import type { Campo, PlantaCompleta } from '../src/lib/tipos';
@@ -223,5 +224,17 @@ describe('rótulos', () => {
     expect(rotuloAlerta('invasora_fora_da_area')).toBe('Invasora fora da área natural');
     expect(rotuloAlerta('espinhos')).toBe('Espinhos');
     expect(rotuloAlerta('qualquer')).toBe('Atenção');
+  });
+});
+
+describe('textoSemFonte', () => {
+  it('junta as seções vazias numa frase só', () => {
+    expect(textoSemFonte(['alertas', 'calçada', 'quem ela alimenta'])).toBe(
+      'Ainda sem dados com fonte para: alertas, calçada e quem ela alimenta.',
+    );
+    expect(textoSemFonte(['calçada'])).toBe('Ainda sem dados com fonte para: calçada.');
+  });
+  it('sem seção vazia: null', () => {
+    expect(textoSemFonte([])).toBeNull();
   });
 });

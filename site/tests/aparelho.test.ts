@@ -64,4 +64,17 @@ describe('aparelho', () => {
     expect(Array.isArray(m.favoritos())).toBe(true);
     expect(typeof m.alternarFavorito).toBe('function');
   });
+  it('lembra o bioma do último lugar como texto puro (lido pelo script do <head>)', () => {
+    const s = memoria();
+    const a = criarAparelho(s);
+    expect(a.biomaLembrado()).toBeNull();
+    a.lembrarBioma('mata-atlantica');
+    expect(s.dados.get('plantasdaqui:bioma')).toBe('mata-atlantica');
+    expect(criarAparelho(s).biomaLembrado()).toBe('mata-atlantica');
+  });
+  it('lembrar o bioma sem armazenamento não quebra', () => {
+    const a = criarAparelho(quebrado);
+    expect(() => a.lembrarBioma('pampa')).not.toThrow();
+    expect(a.biomaLembrado()).toBeNull();
+  });
 });
