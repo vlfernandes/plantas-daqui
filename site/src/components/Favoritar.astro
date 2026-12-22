@@ -1,0 +1,99 @@
+---
+// Botão de favoritar (ilha): guarda no aparelho (lib/aparelho.ts). Sem JS ele não funciona,
+// então nasce escondido e o script o mostra. Abrir a ficha marca a planta como vista.
+interface Props {
+  slug: string;
+  popular: string;
+}
+const { slug, popular } = Astro.props;
+---
+
+<button type="button" class="favoritar" data-favoritar={slug} aria-pressed="false" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M12 2.8 9.6 8.6 3.4 9.1l4.7 4.1-1.4 6.1L12 16l5.3 3.3-1.4-6.1 4.7-4.1-6.2-.5Z"></path>
+  </svg>
+  <span data-fav-texto>Guardar nos favoritos</span>
+  <span class="visualmente-oculto">: {popular}</span>
+</button>
+<p class="fav-aviso visualmente-oculto" role="status" data-fav-aviso></p>
+
+<script>
+  import { alternarFavorito, favoritos, marcarVisto } from '../lib/aparelho';
+
+  function mostrar(botao: HTMLButtonElement, favorita: boolean) {
+    botao.setAttribute('aria-pressed', String(favorita));
+    const t = botao.querySelector<HTMLElement>('[data-fav-texto]');
+    if (t) t.textContent = favorita ? 'Nos favoritos' : 'Guardar nos favoritos';
+  }
+
+  function iniciar() {
+    const botao = document.querySelector<HTMLButtonElement>('[data-favoritar]');
+    if (!botao || botao.dataset.pronto) return;
+    botao.dataset.pronto = '1';
+    const slug = botao.dataset.favoritar ?? '';
+    const aviso = document.querySelector<HTMLElement>('[data-fav-aviso]');
+    marcarVisto(slug);
+    mostrar(botao, favoritos().includes(slug));
+    botao.hidden = false;
+    botao.addEventListener('click', () => {
+      const favorita = alternarFavorito(slug);
+      mostrar(botao, favorita);
+      if (aviso) aviso.textContent = favorita ? 'Guardada nos favoritos deste aparelho.' : 'Tirada dos favoritos.';
+    });
+  }
+
+  document.addEventListener('astro:page-load', iniciar);
+</script>
+
+<style>
+  .favoritar {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: var(--alvo);
+    padding: 0 var(--e-4) 0 var(--e-3);
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font: inherit;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      color var(--dur-curta) var(--ease-saida);
+  }
+  .favoritar[hidden] {
+    display: none;
+  }
+  .favoritar:hover {
+    background: var(--bioma-claro);
+  }
+  .favoritar svg {
+    width: 1.375rem;
+    height: 1.375rem;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linejoin: round;
+    transition: scale var(--dur-curta) var(--ease-saida);
+  }
+  .favoritar[aria-pressed='true'] {
+    background: var(--bioma-forte);
+    border-color: var(--bioma-forte);
+    color: #fff;
+  }
+  .favoritar[aria-pressed='true'] svg {
+    fill: currentColor;
+  }
+  .favoritar:active svg {
+    scale: 0.88;
+  }
+  .favoritar:focus-visible {
+    outline-color: var(--tinta);
+  }
+</style>

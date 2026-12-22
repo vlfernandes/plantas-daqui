@@ -1,0 +1,95 @@
+---
+// "Como cuidar" como quadro de legenda: símbolo, nome do dado, valor e as notas de fonte.
+// Campos sem fonte aparecem escritos "sem dados", nunca somem.
+import type { CampoFormatado } from '../lib/ficha';
+import RefNotas from './RefNotas.astro';
+
+export type LinhaCuidado = { simbolo: string; rotulo: string; f: CampoFormatado; detalhe?: string };
+
+interface Props {
+  linhas: LinhaCuidado[];
+}
+const { linhas } = Astro.props;
+---
+
+<section class="quadro-legenda como-cuidar" aria-labelledby="titulo-cuidar">
+  <h2 id="titulo-cuidar" class="titulo-quadro">Como cuidar</h2>
+  <dl>
+    {
+      linhas.map((l) => (
+        <div class:list={['item', { vazio: l.f.semDados }]}>
+          <dt>
+            <svg class="selo-icone" aria-hidden="true" focusable="false">
+              <use href={`#${l.simbolo}`} />
+            </svg>
+            {l.rotulo}
+          </dt>
+          <dd>
+            <span class="valor">{l.f.texto}</span>
+            {l.detalhe && !l.f.semDados && <span class="detalhe"> · {l.detalhe}</span>}
+            <RefNotas refs={l.f} confirmado={l.f.confirmado} />
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</section>
+
+<style>
+  dl {
+    margin: 0;
+    display: grid;
+  }
+  .item {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, 11rem) minmax(0, 1fr);
+    gap: var(--e-3);
+    align-items: baseline;
+    padding: var(--e-3) var(--e-4);
+  }
+  .item + .item {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+  }
+  dt {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    line-height: 1.2;
+    align-self: center;
+  }
+  dt .selo-icone {
+    color: var(--bioma-forte);
+  }
+  dd {
+    margin: 0;
+    line-height: 1.45;
+  }
+  .valor::first-letter {
+    text-transform: uppercase;
+  }
+  .detalhe {
+    color: var(--tinta-suave);
+  }
+  .vazio dd {
+    color: var(--tinta-suave);
+    font-style: italic;
+  }
+  .vazio dt .selo-icone {
+    color: var(--tinta-suave);
+  }
+
+  @media (max-width: 26rem) {
+    .item {
+      grid-template-columns: 1fr;
+      gap: var(--e-1);
+    }
+    dd {
+      padding-inline-start: calc(1.25rem + var(--e-2));
+    }
+  }
+</style>

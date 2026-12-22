@@ -1,0 +1,631 @@
+---
+// Ficha da planta curada. Cada dado de cuidado, fauna e segurança leva a nota da fonte; as notas
+// são numeradas aqui, na ordem em que aparecem na página (antes de plantar → como cuidar →
+// calendário → quem ela alimenta), e a mesma fonte mantém o número.
+import Base from '../../layouts/Base.astro';
+import Calendario, { type LinhaCalendario } from '../../components/Calendario.astro';
+import ComoCuidar, { type LinhaCuidado } from '../../components/ComoCuidar.astro';
+import Favoritar from '../../components/Favoritar.astro';
+import FotoComCredito from '../../components/FotoComCredito.astro';
+import NotasFonte from '../../components/NotasFonte.astro';
+import QuemAlimenta, { type GrupoFauna } from '../../components/QuemAlimenta.astro';
+import RefNotas from '../../components/RefNotas.astro';
+import Selos from '../../components/Selos.astro';
+import SimbolosFicha from '../../components/SimbolosFicha.astro';
+import fontesJson from '../../../dados/fontes.json';
+import { slugBioma } from '../../lib/biomas';
+import { textoSeloCalcada } from '../../lib/calcada';
+import {
+  criarNotas,
+  explicarCalcada,
+  formatarCampo,
+  maiuscula,
+  rotuloAlerta,
+  tituloFicha,
+} from '../../lib/ficha';
+import { url } from '../../lib/rotas';
+import type { Campo, Fonte, PlantaCompleta } from '../../lib/tipos';
+
+export function getStaticPaths() {
+  const arquivos = import.meta.glob<{ default: PlantaCompleta }>('../../../dados/plantas/*.json', { eager: true });
+  return Object.values(arquivos).map((m) => ({ params: { slug: m.default.slug }, props: { planta: m.default } }));
+}
+
+interface Props {
+  planta: PlantaCompleta;
+}
+const { planta: p } = Astro.props;
+const fontes = fontesJson as Fonte[];
+
+const vazio: Campo<unknown> = { valor: null, confianca: 'sem_dados', citacoes: [] };
+const campo = (nome: string) => p.campos[nome] ?? vazio;
+const notas = criarNotas();
+const f = (nome: string) => formatarCampo(nome, campo(nome), notas);
+
+const TIPOS: Record<string, string> = {
+  arvore: 'árvore',
+  arbusto: 'arbusto',
+  erva: 'erva',
+  palmeira: 'palmeira',
+  trepadeira: 'trepadeira',
+  cacto_suculenta: 'cacto ou suculenta',
+};
+const tipo = TIPOS[p.tipo] ?? p.tipo.replace(/_/g, ' ');
+
+/* ----- antes de plantar (ordem da página) ----- */
+const alertas = p.alertas.valor ?? [];
+const alertasSemDados = alertas.length === 0;
+const refAlertas = alertasSemDados ? { notas: [], primeiras: [] } : notas.citar(p.alertas.citacoes);
+const pets = f('pets');
+const toxica = campo('pets').valor === 'toxica';
+const calcada = explicarCalcada(p, notas);
+
+/* ----- como cuidar ----- */
+const linhasCuidado: LinhaCuidado[] = [
+  { simbolo: 'ficha-luz', rotulo: 'Luz', f: f('luz') },
+  { simbolo: 'ficha-rega', rotulo: 'Rega', f: f('rega') },
+  { simbolo: 'ficha-porte', rotulo: 'Porte', f: f('porte_m'), detalhe: tipo },
+  { simbolo: 'ficha-crescimento', rotulo: 'Crescimento', f: f('crescimento') },
+];
+if (p.tipo === 'trepadeira' || campo('suporte').valor !== null) {
+  linhasCuidado.push({ simbolo: 'ficha-suporte', rotulo: 'Suporte', f: f('suporte') });
+}
+linhasCuidado.push(
+  { simbolo: 'ficha-vaso', rotulo: 'Vaso ou chão', f: f('vaso_ou_chao') },
+  { simbolo: 'ficha-solo', rotulo: 'Solo', f: f('solo') },
+  { simbolo: 'ficha-poda', rotulo: 'Poda', f: f('poda') },
+  { simbolo: 'ficha-propagacao', rotulo: 'Propagação', f: f('propagacao') },
+);
+// sem porte com fonte, o tipo ainda vale como dado (vem da Flora do Brasil)
+const porte = linhasCuidado[2];
+if (porte.f.semDados) porte.f = { ...porte.f, texto: `sem dados (${tipo})` };
+
+/* ----- calendário ----- */
+const meses = (nome: string) => (Array.isArray(campo(nome).valor) ? (campo(nome).valor as number[]) : []);
+const linhasCalendario: LinhaCalendario[] = [
+  { rotulo: 'Floração', f: f('floracao_meses'), meses: meses('floracao_meses') },
+  { rotulo: 'Frutos', f: f('frutificacao_meses'), meses: meses('frutificacao_meses') },
+];
+
+/* ----- quem ela alimenta ----- */
+const grupos: GrupoFauna[] = [
+  { simbolo: 'selo-abelhas', rotulo: 'Abelhas', f: f('abelhas') },
+  { simbolo: 'selo-aves', rotulo: 'Aves', f: f('aves') },
+  { simbolo: 'ficha-borboletas', rotulo: 'Borboletas', f: f('borboletas') },
+  { simbolo: 'selo-fruta', rotulo: 'Pessoas', f: f('frutifera') },
+];
+
+/* ----- topo ----- */
+const outrosNomes = p.nomes.filter((n) => n.toLocaleLowerCase('pt-BR') !== p.popular.toLocaleLowerCase('pt-BR'));
+const seloCalcada = textoSeloCalcada(p);
+const selos = [
+  p.abelhas && { id: 'abelhas', curto: 'abelhas', completo: 'Atrai abelhas' },
+  p.aves && { id: 'aves', curto: 'aves', completo: 'Atrai aves' },
+  p.frutifera === true && { id: 'fruta', curto: 'fruta comestível', completo: 'Fruta comestível' },
+  p.pets_sem_relatos && {
+    id: 'pets',
+    curto: 'pets: sem relatos de toxicidade',
+    completo: 'Sem relatos de toxicidade para pets nas fontes consultadas',
+  },
+  seloCalcada && { id: 'calcada', ...seloCalcada },
+].filter((s): s is { id: string; curto: string; completo: string } => Boolean(s));
+const estados = [...p.estados].sort((a, b) => a.localeCompare(b));
+const fotoPrincipal = p.fotos[0] ?? p.foto;
+const outrasFotos = p.fotos.slice(1, 5);
+const biomaPadrao = p.biomas[0];
+const nome = maiuscula(p.popular);
+---
+
+<Base
+  titulo={tituloFicha(p)}
+  descricao={p.resumo || `${nome} (${p.cientifico}): como cuidar, quem ela alimenta e as fontes de cada dado.`}
+  bioma={biomaPadrao}
+  rotuloBioma={false}
+  imagem={fotoPrincipal?.url}
+>
+  <Selos />
+  <SimbolosFicha />
+
+  <article class="ficha" data-ficha data-biomas={p.biomas.map(slugBioma).join(' ')}>
+    <script is:inline>
+      // Veio de uma região (?b=): a página se tinge do bioma dela, se a planta for de lá.
+      (function () {
+        var el = document.querySelector('[data-ficha]');
+        var b = new URLSearchParams(location.search).get('b');
+        if (el && b && el.dataset.biomas.split(' ').indexOf(b) >= 0) document.documentElement.dataset.bioma = b;
+      })();
+    </script>
+
+    <a class="voltar" href={url('onde/')} data-voltar hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16 10H5m4.5-4.5L5 10l4.5 4.5"></path></svg>
+      Voltar à lista
+    </a>
+
+    <header class="topo">
+      <div class="foto">
+        <FotoComCredito foto={fotoPrincipal} nome={nome} cientifico={p.cientifico} slug={p.slug} principal />
+      </div>
+
+      <div class="identidade">
+        <h1>{p.popular}</h1>
+        <p class="cientifico-grande">{p.cientifico}</p>
+        {outrosNomes.length > 0 && <p class="outros">Também chamada de {outrosNomes.join(', ')}</p>}
+
+        {
+          selos.length > 0 && (
+            <ul class="selos-ficha" aria-label="Selos">
+              {selos.map((s) => (
+                <li class="selo-ficha" title={s.completo}>
+                  <svg class="selo-icone" aria-hidden="true" focusable="false">
+                    <use href={`#selo-${s.id}`} />
+                  </svg>
+                  <span aria-hidden="true">{s.curto}</span>
+                  <span class="visualmente-oculto">{s.completo}</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+
+        {p.resumo && <p class="resumo">{p.resumo}</p>}
+
+        <dl class="onde-nasce">
+          <div>
+            <dt class="rotulo">Nativa em</dt>
+            <dd>
+              <ul class="biomas">
+                {
+                  p.biomas.map((b) => (
+                    <li data-bioma={slugBioma(b)}>
+                      <span class="amostra" aria-hidden="true" />
+                      {b}
+                    </li>
+                  ))
+                }
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt class="rotulo">Estados</dt>
+            <dd class="estados">{estados.join(' · ')}</dd>
+          </div>
+        </dl>
+
+        <div class="acoes">
+          <Favoritar slug={p.slug} popular={p.popular} />
+        </div>
+      </div>
+    </header>
+
+    <div class="corpo">
+      <aside class="antes" aria-labelledby="titulo-antes">
+        <h2 id="titulo-antes" class="visualmente-oculto">Antes de plantar</h2>
+
+        <section class:list={['quadro-legenda', 'atencao', { vazio: alertasSemDados }]} aria-labelledby="titulo-atencao">
+          <h3 id="titulo-atencao" class="titulo-quadro">
+            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#ficha-atencao"></use></svg>
+            Atenção
+          </h3>
+          {
+            alertasSemDados ? (
+              <p class="miolo sem-dados">sem dados</p>
+            ) : (
+              <>
+                <ul class="alertas">
+                  {alertas.map((a) => (
+                    <li>
+                      <p class="rotulo">{rotuloAlerta(a.tipo)}</p>
+                      <p>{a.texto}</p>
+                    </li>
+                  ))}
+                </ul>
+                <p class="fontes-alertas">
+                  Fontes dos alertas
+                  <RefNotas refs={refAlertas} confirmado={p.alertas.confianca === 'confirmado'} />
+                </p>
+              </>
+            )
+          }
+        </section>
+
+        <section class:list={['quadro-legenda', 'pets', { toxica }]} aria-labelledby="titulo-pets">
+          <h3 id="titulo-pets" class="titulo-quadro">
+            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-pets"></use></svg>
+            Pets
+          </h3>
+          <p class:list={['miolo', { 'sem-dados': pets.semDados }]}>
+            <span class="valor">{pets.texto}</span>
+            <RefNotas refs={pets} confirmado={pets.confirmado} />
+          </p>
+          {
+            pets.semDados && (
+              <p class="miolo nota-regra">
+                Só dizemos "sem relatos" quando a planta não aparece nas listas de tóxicas da ASPCA e do Manual
+                Veterinário MSD, as duas conferidas.
+              </p>
+            )
+          }
+        </section>
+
+        <section class="quadro-legenda calcada" aria-labelledby="titulo-calcada">
+          <h3 id="titulo-calcada" class="titulo-quadro">
+            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-calcada"></use></svg>
+            Calçada
+          </h3>
+          <div class="miolo">
+            {calcada.semDados && <p class="sem-dados">sem dados</p>}
+            {
+              calcada.frases.map((fr) => (
+                <p>
+                  {fr.texto}
+                  <RefNotas refs={fr} />
+                </p>
+              ))
+            }
+            <p class="nota-regra">
+              Regra dos manuais de arborização urbana: o porte aceito depende de ter fio de luz em cima e da largura
+              da calçada. Com menos de 1,90 m, nenhuma árvore.
+            </p>
+          </div>
+        </section>
+      </aside>
+
+      <div class="principal">
+        <ComoCuidar linhas={linhasCuidado} />
+        <Calendario linhas={linhasCalendario} />
+        <QuemAlimenta grupos={grupos} />
+      </div>
+    </div>
+
+    {
+      outrasFotos.length > 0 && (
+        <section class="mais-fotos" aria-labelledby="titulo-fotos">
+          <h2 id="titulo-fotos" class="rotulo-secao">Mais fotos</h2>
+          <ul>
+            {outrasFotos.map((foto) => (
+              <li>
+                <FotoComCredito foto={foto} nome={nome} cientifico={p.cientifico} slug={p.slug} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <NotasFonte notas={notas.lista()} fontes={fontes} />
+  </article>
+</Base>
+
+<script>
+  import { url } from '../../lib/rotas';
+
+  // "Voltar à lista": se a pessoa veio da lista (/onde/), volta pelo histórico — a lista
+  // reabre com o mesmo lugar e as mesmas camadas. A marca é gravada por scripts/onde.ts no clique.
+  const CHAVE = 'plantasdaqui:voltar';
+
+  function iniciar() {
+    const link = document.querySelector<HTMLAnchorElement>('[data-voltar]');
+    if (!link || link.dataset.pronto) return;
+    link.dataset.pronto = '1';
+    let marca: { de?: string; para?: string } = {};
+    try {
+      marca = JSON.parse(sessionStorage.getItem(CHAVE) ?? '{}');
+    } catch {
+      /* sem sessionStorage: só o referrer */
+    }
+    const daLista = (u: string | undefined) => {
+      if (!u) return false;
+      try {
+        const x = new URL(u, location.href);
+        return x.origin === location.origin && x.pathname === new URL(url('onde/'), location.href).pathname;
+      } catch {
+        return false;
+      }
+    };
+    const veioPorMarca = marca.para === location.pathname && daLista(marca.de);
+    const veioPorReferrer = daLista(document.referrer);
+    if (!veioPorMarca && !veioPorReferrer) return;
+    link.href = veioPorMarca ? marca.de! : document.referrer;
+    link.hidden = false;
+    link.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      if (history.length > 1) {
+        e.preventDefault();
+        history.back();
+      }
+    });
+  }
+
+  document.addEventListener('astro:page-load', iniciar);
+</script>
+
+<style>
+  .ficha {
+    padding-block: var(--e-4) var(--e-8);
+    display: grid;
+    gap: var(--e-6);
+  }
+
+  .voltar {
+    justify-self: start;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: var(--alvo);
+    margin-block: calc(-1 * var(--e-3)) calc(-1 * var(--e-4));
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1.0625rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+  .voltar[hidden] {
+    display: none;
+  }
+  .voltar svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    transition: translate var(--dur-curta) var(--ease-saida);
+  }
+  .voltar path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: square;
+  }
+  .voltar:hover svg {
+    translate: -3px 0;
+  }
+
+  /* ----- topo ----- */
+  .topo {
+    display: grid;
+    gap: var(--e-5);
+  }
+  .foto {
+    min-width: 0;
+  }
+  .identidade {
+    display: grid;
+    align-content: start;
+    gap: var(--e-3);
+    min-width: 0;
+  }
+  h1 {
+    font-size: clamp(2.5rem, 1.6rem + 4.2vw, 4.75rem);
+    line-height: 0.92;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+  .cientifico-grande {
+    margin-top: calc(-1 * var(--e-1));
+    font-style: italic;
+    font-size: var(--t-lead);
+  }
+  .outros {
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+
+  .selos-ficha {
+    margin: var(--e-1) 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-2);
+  }
+  .selo-ficha {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: 2.25rem;
+    padding: 0 var(--e-3) 0 var(--e-2);
+    border: var(--fio);
+    background: var(--papel-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .resumo {
+    font-size: var(--t-lead);
+    line-height: 1.5;
+    max-width: 60ch;
+  }
+
+  .onde-nasce {
+    margin: 0;
+    display: grid;
+    gap: var(--e-3);
+    padding-top: var(--e-3);
+    border-top: var(--fio);
+  }
+  .onde-nasce > div {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: var(--e-3);
+    align-items: baseline;
+  }
+  .onde-nasce dd {
+    margin: 0;
+  }
+  .biomas {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1) var(--e-4);
+  }
+  .biomas li {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1.0625rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--bioma-forte);
+  }
+  .amostra {
+    width: 1.25rem;
+    height: 0.8125rem;
+    border: var(--fio);
+    background: color-mix(in oklab, var(--bioma) 62%, var(--papel));
+  }
+  .estados {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    letter-spacing: 0.06em;
+    font-size: 1rem;
+  }
+
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-3);
+    padding-top: var(--e-2);
+  }
+
+  /* ----- quadros de legenda ----- */
+  .corpo {
+    display: grid;
+    gap: var(--e-5);
+    align-items: start;
+  }
+  .antes,
+  .principal {
+    display: grid;
+    gap: var(--e-5);
+    min-width: 0;
+  }
+  .ficha :global(.quadro-legenda) {
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .ficha :global(.titulo-quadro) {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    background: var(--bioma-claro);
+    font-size: 1.25rem;
+    font-weight: var(--peso-titulo);
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+  }
+  .ficha :global(.titulo-quadro .selo-icone) {
+    color: var(--bioma-forte);
+  }
+  .miolo {
+    padding: var(--e-3) var(--e-4);
+  }
+  div.miolo {
+    display: grid;
+    gap: var(--e-2);
+  }
+  .miolo + .miolo {
+    padding-top: 0;
+  }
+  .sem-dados {
+    color: var(--tinta-suave);
+    font-style: italic;
+  }
+  .nota-regra {
+    font-size: 0.875rem;
+    color: var(--tinta-suave);
+  }
+  .valor {
+    display: inline-block;
+  }
+  .valor::first-letter {
+    text-transform: uppercase;
+  }
+
+  /* Atenção: o quadro de aviso da carta, com fio grosso */
+  .atencao:not(.vazio) {
+    border: var(--fio-grosso);
+  }
+  .atencao:not(.vazio) .titulo-quadro {
+    background: var(--bioma-forte);
+    color: #fff;
+    border-bottom: var(--fio-grosso);
+  }
+  .atencao:not(.vazio) .titulo-quadro .selo-icone {
+    color: #fff;
+  }
+  .alertas {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .alertas li {
+    display: grid;
+    gap: var(--e-1);
+    padding: var(--e-3) var(--e-4);
+  }
+  .alertas li + li {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+  }
+  .alertas .rotulo {
+    color: var(--bioma-forte);
+    font-size: 0.9375rem;
+  }
+  .fontes-alertas {
+    padding: 0 var(--e-4) var(--e-3);
+    font-size: 0.875rem;
+    color: var(--tinta-suave);
+  }
+
+  .pets.toxica {
+    border: var(--fio-grosso);
+  }
+  .pets.toxica .valor {
+    font-weight: 700;
+  }
+
+  /* ----- mais fotos ----- */
+  .rotulo-secao {
+    font-size: var(--t-h3);
+    letter-spacing: var(--espaco-rotulo);
+    margin-bottom: var(--e-3);
+  }
+  .mais-fotos ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--e-4);
+  }
+
+  @media (min-width: 48rem) {
+    .mais-fotos ul {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 60rem) {
+    .ficha {
+      padding-top: var(--e-6);
+      gap: var(--e-7);
+    }
+    .topo {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: var(--e-6);
+      align-items: start;
+    }
+    .corpo {
+      grid-template-columns: minmax(18rem, 22rem) minmax(0, 1fr);
+      gap: var(--e-6);
+    }
+  }
+</style>

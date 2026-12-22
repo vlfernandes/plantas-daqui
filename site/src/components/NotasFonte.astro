@@ -1,0 +1,180 @@
+---
+// Notas de fonte numeradas, como as notas de uma carta: título, autor, ano, onde na fonte
+// (página ou seção de cada citação), licença, link e a volta para o primeiro dado que a cita.
+import type { Nota } from '../lib/ficha';
+import type { Fonte } from '../lib/tipos';
+
+interface Props {
+  notas: Nota[];
+  fontes: readonly Fonte[];
+}
+const { notas, fontes } = Astro.props;
+---
+
+<section class="notas" aria-labelledby="titulo-notas">
+  <header class="cabeca">
+    <h2 id="titulo-notas">Fontes</h2>
+    <p>
+      Cada número ao lado de um dado leva à fonte de onde ele saiu. O símbolo
+      <svg class="marca" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <use href="#marca-confirmado"></use>
+      </svg>
+      <span class="visualmente-oculto">de dois tiques</span> marca um dado confirmado: duas ou mais fontes
+      independentes dizem o mesmo.
+    </p>
+  </header>
+  {
+    notas.length === 0 ? (
+      <p class="vazio">Nenhum dado desta ficha tem fonte ainda.</p>
+    ) : (
+      <ol>
+        {notas.map((n) => {
+          const f = fontes[n.fonte];
+          return (
+            <li id={`nota-${n.n}`} tabindex="-1">
+              <span class="numero-nota" aria-hidden="true">
+                {n.n}
+              </span>
+              <div class="texto">
+                {f ? (
+                  <>
+                    <p class="titulo">
+                      <a href={f.url} rel="noopener">
+                        {f.titulo}
+                      </a>
+                    </p>
+                    <p class="autoria">
+                      {f.autor}
+                      {f.ano ? `, ${f.ano}` : ''}
+                    </p>
+                  </>
+                ) : (
+                  <p class="titulo">Fonte {n.fonte}</p>
+                )}
+                {n.locais.length > 0 && (
+                  <ul class="locais">
+                    {n.locais.map((l) => (
+                      <li>{l}</li>
+                    ))}
+                  </ul>
+                )}
+                <p class="pe">
+                  {f && <span class="licenca">{f.licenca}</span>}
+                  <a class="voltar" href={`#ref-${n.n}`}>
+                    Voltar ao dado<span class="visualmente-oculto"> da fonte {n.n}</span>
+                  </a>
+                </p>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    )
+  }
+</section>
+
+<style>
+  .notas {
+    border-top: var(--fio-grosso);
+    padding-top: var(--e-4);
+  }
+  .cabeca {
+    display: grid;
+    gap: var(--e-2);
+    margin-bottom: var(--e-4);
+  }
+  h2 {
+    font-size: var(--t-h3);
+    letter-spacing: var(--espaco-rotulo);
+  }
+  .cabeca p {
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+  .marca {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.12em;
+    color: var(--bioma-forte);
+  }
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    columns: 1;
+  }
+  ol > li {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    gap: var(--e-2);
+    padding: var(--e-3) var(--e-2);
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+    break-inside: avoid;
+    scroll-margin-top: var(--e-6);
+    transition: background-color var(--dur-media) var(--ease-saida);
+  }
+  ol > li:target {
+    background: var(--bioma-claro);
+  }
+  ol > li:focus {
+    outline: none;
+  }
+  ol > li:focus-visible {
+    outline: 3px solid var(--bioma-forte);
+    outline-offset: -3px;
+  }
+  .numero-nota {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.25rem;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+    color: var(--bioma-forte);
+  }
+  .texto {
+    display: grid;
+    gap: 0.125rem;
+    font-size: var(--t-pequeno);
+    line-height: 1.4;
+  }
+  .titulo {
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+  .autoria {
+    color: var(--tinta-suave);
+  }
+  .locais {
+    margin: var(--e-1) 0 0;
+    padding-inline-start: 1.1em;
+    font-size: 0.875rem;
+  }
+  .locais li::marker {
+    color: var(--tinta-suave);
+  }
+  .pe {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: var(--e-4);
+    font-size: 0.875rem;
+    color: var(--tinta-suave);
+  }
+  .voltar {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+  }
+  .vazio {
+    color: var(--tinta-suave);
+    font-style: italic;
+  }
+
+  @media (min-width: 64rem) {
+    ol {
+      columns: 2;
+      column-gap: var(--e-6);
+    }
+  }
+</style>

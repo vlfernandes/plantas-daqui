@@ -1,0 +1,148 @@
+---
+// "Quem ela alimenta": abelhas, aves, borboletas e pessoas (fruto comestível), cada grupo com
+// as espécies registradas nas fontes. Listas longas mostram as primeiras e abrem o resto.
+import type { CampoFormatado } from '../lib/ficha';
+import RefNotas from './RefNotas.astro';
+
+export type GrupoFauna = { simbolo: string; rotulo: string; f: CampoFormatado };
+
+interface Props {
+  grupos: GrupoFauna[];
+}
+const { grupos } = Astro.props;
+
+const VISIVEIS = 6;
+/** "Turdus rufiventris (sabiá-laranjeira)" → nome popular e científico; sem parênteses, só o científico. */
+function especie(item: string): { popular?: string; cientifico: string } {
+  const m = /^(.+?)\s*\((.+)\)\s*$/.exec(item);
+  return m ? { popular: m[2], cientifico: m[1] } : { cientifico: item };
+}
+---
+
+<section class="quadro-legenda quem-alimenta" aria-labelledby="titulo-alimenta">
+  <h2 id="titulo-alimenta" class="titulo-quadro">Quem ela alimenta</h2>
+  <div class="grupos">
+    {
+      grupos.map((g) => {
+        const itens = g.f.itens ?? [];
+        const primeiras = itens.slice(0, VISIVEIS);
+        const resto = itens.slice(VISIVEIS);
+        return (
+          <div class:list={['grupo', { vazio: g.f.semDados }]}>
+            <h3 class="nome-grupo">
+              <svg class="selo-icone" aria-hidden="true" focusable="false">
+                <use href={`#${g.simbolo}`} />
+              </svg>
+              {g.rotulo}
+            </h3>
+            <p class="resumo">
+              <span class="valor">{g.f.texto}</span>
+              <RefNotas refs={g.f} confirmado={g.f.confirmado} />
+            </p>
+            {primeiras.length > 0 && (
+              <ul class="especies">
+                {primeiras.map((i) => {
+                  const e = especie(i);
+                  return (
+                    <li>
+                      {e.popular && <span class="pop">{e.popular}</span>} <i>{e.cientifico}</i>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            {resto.length > 0 && (
+              <details class="mais">
+                <summary>
+                  Ver mais {resto.length} {resto.length === 1 ? 'espécie' : 'espécies'}
+                </summary>
+                <ul class="especies">
+                  {resto.map((i) => {
+                    const e = especie(i);
+                    return (
+                      <li>
+                        {e.popular && <span class="pop">{e.popular}</span>} <i>{e.cientifico}</i>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </details>
+            )}
+          </div>
+        );
+      })
+    }
+  </div>
+</section>
+
+<style>
+  .grupos {
+    display: grid;
+  }
+  .grupo {
+    padding: var(--e-3) var(--e-4) var(--e-4);
+  }
+  .grupo + .grupo {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+  }
+  .nome-grupo {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    font-size: 1.0625rem;
+    font-weight: var(--peso-rotulo);
+    letter-spacing: 0.05em;
+  }
+  .nome-grupo .selo-icone {
+    color: var(--bioma-forte);
+  }
+  .vazio .nome-grupo .selo-icone {
+    color: var(--tinta-suave);
+  }
+  .resumo {
+    margin-top: var(--e-1);
+  }
+  .valor {
+    display: inline-block;
+  }
+  .valor::first-letter {
+    text-transform: uppercase;
+  }
+  .vazio .resumo {
+    color: var(--tinta-suave);
+    font-style: italic;
+  }
+  .especies {
+    margin: var(--e-2) 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: var(--e-1) var(--e-4);
+    font-size: var(--t-pequeno);
+    line-height: 1.35;
+  }
+  .pop {
+    font-weight: 700;
+  }
+  .especies i {
+    color: var(--tinta-suave);
+  }
+  .mais summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    margin-top: var(--e-1);
+    color: var(--bioma-forte);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  .mais summary:hover {
+    text-decoration-thickness: 2px;
+  }
+  .mais[open] summary {
+    margin-bottom: 0;
+  }
+</style>

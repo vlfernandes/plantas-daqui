@@ -1,0 +1,179 @@
+---
+// Foto da planta num quadro de mapa, sempre com crédito, licença e link para a origem.
+// A principal compartilha o nome de transição com a linha da lista (foto-<slug>).
+// Sem foto: o quadro fica, com o nome da planta como rótulo de carta, nunca imagem quebrada.
+import { gerarCurvas } from '../lib/curvas';
+import { creditoFoto } from '../lib/rotulos';
+import type { Foto } from '../lib/tipos';
+
+interface Props {
+  foto: Foto | null;
+  nome: string;
+  cientifico: string;
+  slug: string;
+  principal?: boolean;
+}
+const { foto, nome, cientifico, slug, principal = false } = Astro.props;
+
+// iNaturalist: medium ≈ 500 px, large ≈ 1024 px no lado maior
+const grande = (u: string) => u.replace(/\/medium\.(jpe?g|png)$/i, '/large.$1');
+const temGrande = foto ? grande(foto.url) !== foto.url : false;
+const nomeTransicao = principal ? `foto-${slug}` : undefined;
+// Sem foto: um relevo próprio da planta (semente pelo slug), no mesmo desenho do fundo do site
+const semente = [...slug].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
+const relevo = foto ? null : gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 5, niveis: 9, minimo: 10, semente });
+---
+
+<figure class:list={['foto-credito', { principal }]}>
+  {
+    foto ? (
+      <div class="quadro">
+        <img
+          src={foto.url}
+          srcset={temGrande ? `${foto.url} 500w, ${grande(foto.url)} 1024w` : undefined}
+          sizes={principal ? '(min-width: 60rem) 40rem, 100vw' : '(min-width: 60rem) 14rem, 45vw'}
+          alt={principal ? `${nome} (${cientifico})` : `Outra foto de ${nome}`}
+          width="500"
+          height="375"
+          loading={principal ? 'eager' : 'lazy'}
+          fetchpriority={principal ? 'high' : undefined}
+          decoding="async"
+          transition:name={nomeTransicao}
+        />
+      </div>
+    ) : (
+      <div class="quadro sem-foto" transition:name={nomeTransicao}>
+        {relevo && (
+          <svg class="relevo" viewBox={`0 0 ${relevo.largura} ${relevo.altura}`} preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <path class="fina" d={relevo.finas} />
+            <path class="mestra" d={relevo.mestras} />
+          </svg>
+        )}
+        <svg class="marcas" viewBox="0 0 100 75" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M0 8h5M8 0v5M100 8h-5M92 0v5M0 67h5M8 75v-5M100 67h-5M92 75v-5" />
+        </svg>
+        <p class="rotulo-carta">
+          <span class="nome">{nome}</span>
+          <span class="cientifico">{cientifico}</span>
+          <span class="aviso">Ainda sem foto com licença aberta</span>
+        </p>
+      </div>
+    )
+  }
+  {
+    foto && (
+      <figcaption class="credito">
+        <span>{creditoFoto(foto)}</span>
+        <a href={foto.origem} rel="noopener">
+          ver no iNaturalist<span class="visualmente-oculto"> (foto de {nome})</span>
+        </a>
+      </figcaption>
+    )
+  }
+</figure>
+
+<style>
+  .foto-credito {
+    margin: 0;
+    display: grid;
+    gap: var(--e-1);
+  }
+  .quadro {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border: var(--fio);
+    background: var(--bioma-claro);
+    overflow: hidden;
+  }
+  .principal .quadro {
+    border: var(--fio-grosso);
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .sem-foto {
+    display: grid;
+    place-items: center;
+    padding: var(--e-5);
+    background: var(--bioma-claro);
+  }
+  .relevo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .relevo path {
+    fill: none;
+    stroke: color-mix(in oklab, var(--bioma) 45%, var(--bioma-claro));
+    stroke-linejoin: round;
+    stroke-width: 0.8;
+  }
+  .relevo .mestra {
+    stroke-width: 1.4;
+  }
+  .marcas {
+    position: absolute;
+    inset: var(--e-2);
+    width: calc(100% - 2 * var(--e-2));
+    height: calc(100% - 2 * var(--e-2));
+  }
+  .marcas path {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .rotulo-carta {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: var(--e-1);
+    max-width: 24ch;
+    padding: var(--e-3) var(--e-4);
+    border: var(--fio);
+    background: var(--papel-claro);
+    text-align: center;
+  }
+  .nome {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: var(--t-h3);
+    line-height: 1;
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+  }
+  .cientifico {
+    font-size: var(--t-pequeno);
+  }
+  .aviso {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    color: var(--tinta-suave);
+  }
+
+  .credito {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: var(--e-3);
+    font-size: 0.8125rem;
+    line-height: 1.3;
+    color: var(--tinta-suave);
+  }
+  .credito a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+  }
+  .foto-credito:not(.principal) .credito a {
+    min-height: 2rem;
+  }
+</style>

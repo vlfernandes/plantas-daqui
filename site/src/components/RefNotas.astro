@@ -1,0 +1,92 @@
+---
+// Chamadas de nota de um dado: números sobrescritos que levam à fonte (#nota-N). A primeira
+// chamada de cada número leva o id ref-N, para onde a nota volta. `confirmado`: 2+ fontes
+// independentes dizem o mesmo (símbolo explicado uma vez no topo das notas).
+import type { Referencias } from '../lib/ficha';
+
+interface Props {
+  refs: Referencias;
+  confirmado?: boolean;
+}
+const { refs, confirmado = false } = Astro.props;
+---
+
+{
+  confirmado && (
+    <span class="confirmado" title="Confirmado: duas ou mais fontes independentes">
+      <svg class="marca" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <use href="#marca-confirmado" />
+      </svg>
+      <span class="visualmente-oculto">confirmado por duas ou mais fontes</span>
+    </span>
+  )
+}
+{
+  refs.notas.length > 0 && (
+    <sup class="refs">
+      {refs.notas.map((n, i) => (
+        <>
+          {i > 0 && (
+            <span class="sep" aria-hidden="true">
+              ,
+            </span>
+          )}
+          <a
+            class="ref"
+            href={`#nota-${n}`}
+            id={refs.primeiras.includes(n) ? `ref-${n}` : undefined}
+            aria-label={`Fonte ${n}`}
+          >
+            {n}
+          </a>
+        </>
+      ))}
+    </sup>
+  )
+}
+
+<style>
+  .refs {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 0.75em;
+    line-height: 0;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    margin-inline-start: 0.15em;
+  }
+  .ref {
+    position: relative;
+    /* na volta da nota, o dado aparece com contexto acima, não colado no topo */
+    scroll-margin-top: 30vh;
+    padding-inline: 0.1em;
+    color: var(--bioma-forte);
+    text-decoration: none;
+  }
+  /* alvo de toque maior que o número, sem mexer na linha */
+  .ref::after {
+    content: '';
+    position: absolute;
+    inset: -0.7rem -0.2rem;
+  }
+  .ref:hover {
+    text-decoration: underline;
+  }
+  .ref:focus-visible {
+    outline-offset: 1px;
+  }
+  .sep {
+    color: var(--tinta-suave);
+  }
+  .confirmado {
+    display: inline-block;
+    margin-inline-start: 0.3em;
+    color: var(--bioma-forte);
+    vertical-align: -0.1em;
+  }
+  .marca {
+    display: block;
+    width: 0.95em;
+    height: 0.95em;
+  }
+</style>

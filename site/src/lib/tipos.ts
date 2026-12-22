@@ -36,3 +36,23 @@ export type Municipio = { g: number; n: string; uf: string; b: Bioma[]; lat: num
 export type PlantaInicio = Pick<PlantaResumo, 'slug' | 'popular' | 'cientifico' | 'estados' | 'biomas'> & {
   foto: string | null;
 };
+
+/** Uma citação: `fonte` é o índice em dados/fontes.json; `local` a página ou seção. */
+export type Citacao = { fonte: number; local: string };
+
+export type Confianca = 'confirmado' | 'uma_fonte' | 'sem_dados';
+
+export type Campo<T> = { valor: T | null; confianca: Confianca; citacoes: Citacao[] };
+
+export type Alerta = { tipo: string; texto: string };
+
+export type PlantaCompleta = PlantaResumo & {
+  nomes: string[];
+  resumo: string;
+  fotos: Foto[];
+  campos: Record<string, Campo<unknown>>;
+  alertas: Campo<Alerta[]>;
+};
+
+/** Uma entrada de dados/fontes.json. */
+export type Fonte = { id: string; titulo: string; autor: string; ano: number | null; url: string; licenca: string };

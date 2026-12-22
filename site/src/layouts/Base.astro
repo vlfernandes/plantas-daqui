@@ -18,9 +18,13 @@ interface Props {
   descricao: string;
   bioma?: Bioma;
   canonical?: string;
+  /** URL absoluta da imagem do Open Graph (ex.: a primeira foto da planta). */
+  imagem?: string;
+  /** false: só tinge a página, sem o rótulo "Bioma: …" no cabeçalho (planta de vários biomas). */
+  rotuloBioma?: boolean;
 }
 
-const { titulo, descricao, bioma, canonical } = Astro.props;
+const { titulo, descricao, bioma, canonical, imagem, rotuloBioma = true } = Astro.props;
 const tituloCompleto = titulo === 'Plantas Daqui' ? titulo : `${titulo} · Plantas Daqui`;
 const urlCanonica =
   canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
@@ -38,6 +42,9 @@ const urlCanonica =
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descricao} />
     <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    {urlCanonica && <meta property="og:url" content={urlCanonica} />}
+    {imagem && <meta property="og:image" content={imagem} />}
     <link rel="preload" href={fonteTitulo} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={fonteTexto} as="font" type="font/woff2" crossorigin />
     <ClientRouter />
@@ -45,7 +52,7 @@ const urlCanonica =
   <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <CurvasDeNivel />
-    <Cabecalho bioma={bioma} />
+    <Cabecalho bioma={rotuloBioma ? bioma : undefined} />
     <main id="conteudo">
       <slot />
     </main>

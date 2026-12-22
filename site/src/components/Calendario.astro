@@ -1,0 +1,152 @@
+---
+// Calendário de floração e frutificação: uma faixa de 12 meses por linha, como a escala de uma
+// carta. A faixa é desenho (aria-hidden); o texto ao lado ("agosto a dezembro") é o dado lido.
+import { MESES, type CampoFormatado } from '../lib/ficha';
+import RefNotas from './RefNotas.astro';
+
+export type LinhaCalendario = { rotulo: string; f: CampoFormatado; meses: number[] };
+
+interface Props {
+  linhas: LinhaCalendario[];
+}
+const { linhas } = Astro.props;
+---
+
+<section class="quadro-legenda calendario" aria-labelledby="titulo-calendario">
+  <h2 id="titulo-calendario" class="titulo-quadro">Floração e frutos</h2>
+  <div class="corpo">
+    <div class="escala" aria-hidden="true">
+      <span></span>
+      <span class="meses">
+        {MESES.map((m) => (
+          <span>
+            <span class="inicial">{m[0]}</span>
+            <span class="abrev">{m.slice(0, 3)}</span>
+          </span>
+        ))}
+      </span>
+    </div>
+    {
+      linhas.map((l, i) => (
+        <div class:list={['linha', { vazio: l.f.semDados }]}>
+          <p class="rotulo-linha">{l.rotulo}</p>
+          {l.f.semDados ? (
+            <p class="faixa sem-dados">sem dados</p>
+          ) : (
+            <span class:list={['faixa', i === 0 ? 'flor' : 'fruto']} aria-hidden="true">
+              {MESES.map((_, m) => (
+                <span class:list={['mes', { tem: l.meses.includes(m + 1) }]} />
+              ))}
+            </span>
+          )}
+          {!l.f.semDados && (
+            <p class="texto">
+              {l.f.texto}
+              <RefNotas refs={l.f} confirmado={l.f.confirmado} />
+            </p>
+          )}
+        </div>
+      ))
+    }
+  </div>
+</section>
+
+<style>
+  .corpo {
+    padding: var(--e-3) var(--e-4) var(--e-4);
+    display: grid;
+    gap: var(--e-3);
+  }
+  .escala,
+  .linha {
+    display: grid;
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    column-gap: var(--e-3);
+    align-items: center;
+  }
+  .meses {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 0.8125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--tinta-suave);
+  }
+  .inicial {
+    display: none;
+  }
+  .rotulo-linha {
+    margin: 0;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .faixa {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    height: 1.5rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .mes + .mes {
+    border-inline-start: 1px solid color-mix(in oklab, var(--tinta) 25%, transparent);
+  }
+  .flor .tem {
+    background: var(--bioma);
+  }
+  /* frutos: a mesma cor em hachura, para as duas linhas não dependerem só de tom */
+  .fruto .tem {
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--bioma-forte) 0 2px,
+      color-mix(in oklab, var(--bioma) 45%, var(--papel-claro)) 2px 5px
+    );
+  }
+  .sem-dados {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    padding-inline: var(--e-2);
+    border-style: dashed;
+    background: transparent;
+    font-style: italic;
+    color: var(--tinta-suave);
+    font-size: var(--t-pequeno);
+  }
+  .texto {
+    grid-column: 2;
+    margin: var(--e-1) 0 0;
+    font-size: var(--t-pequeno);
+  }
+  .texto::first-letter {
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 30rem) {
+    .escala,
+    .linha {
+      grid-template-columns: 1fr;
+    }
+    .escala > span:first-child {
+      display: none;
+    }
+    .rotulo-linha {
+      margin-bottom: var(--e-1);
+    }
+    .texto {
+      grid-column: 1;
+    }
+    .abrev {
+      display: none;
+    }
+    .inicial {
+      display: inline;
+    }
+  }
+</style>

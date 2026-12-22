@@ -351,7 +351,8 @@ function iniciar() {
   function linha(p: PlantaResumo, jaVistas: Set<string>): HTMLLIElement {
     const li = modelo.cloneNode(true) as HTMLLIElement;
     const a = q<HTMLAnchorElement>(li, '[data-l-link]');
-    a.href = url(`planta/${p.slug}/`);
+    // ?b=: a ficha se tinge do bioma da região de onde a pessoa veio
+    a.href = `${url(`planta/${p.slug}/`)}?b=${slugBioma(bioma!)}`;
     const img = q<HTMLImageElement>(li, '[data-l-foto]');
     const credito = q<HTMLElement>(li, '[data-l-credito]');
     if (p.foto) {
@@ -401,6 +402,12 @@ function iniciar() {
     const img = a.querySelector<HTMLImageElement>('[data-l-foto]');
     const slug = a.pathname.replace(/\/+$/, '').split('/').pop();
     if (img && slug) img.style.viewTransitionName = `foto-${slug}`;
+    // a ficha mostra "Voltar à lista" (pelo histórico) só quando veio daqui
+    try {
+      sessionStorage.setItem('plantasdaqui:voltar', JSON.stringify({ de: location.href, para: a.pathname }));
+    } catch {
+      /* sem sessionStorage: a ficha usa o referrer */
+    }
   });
 
   // Volta do bfcache: a foto da linha clicada ainda tem o nome da transição; limpa para não repetir.
