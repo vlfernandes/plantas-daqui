@@ -146,3 +146,105 @@ def test_ordem_por_fauna_e_saida_deterministica(tmp_path):
     assert um == dois
     curadas = json.loads(um[Path("curadas.json")])
     assert [p["slug"] for p in curadas] == ["z-muita", "a-pouca", "b-pouca"]
+
+
+# ---- Task 2: catálogo, municípios e busca ----
+from nativas.catalogo import construir_catalogo  # noqa: E402
+from nativas.exportar import (blocos_busca, carregar_ameacadas, entradas_busca, especies_catalogo,  # noqa: E402
+                              exportar_catalogo, municipios_exportados, slug_cientifico)
+from nativas.ibge import Municipio as MunicipioIBGE  # noqa: E402
+
+
+def _esp(i, nome, populares=(), biomas=("Cerrado",), estados=("SP",)):
+    return Especie(id=i, nome=nome, nome_cientifico=f"{nome} L.", familia="Myrtaceae", grupo="Angiospermas",
+                   formas_vida=("Árvore",), estados=estados, biomas=biomas, endemica=False,
+                   nomes_populares=tuple(populares), url_flora=f"http://x/{i}")
+
+
+def _db(tmp_path, especies, municipios=(), **kw):
+    db = tmp_path / "c.sqlite"
+    construir_catalogo(especies, list(municipios), db, **kw)
+    return db
+
+
+def test_slug_cientifico_unico():
+    usados: set[str] = set()
+    assert slug_cientifico("Eugenia uniflora", usados, 1) == "eugenia-uniflora"
+    assert slug_cientifico("Eugenia uniflora", usados, 7) == "eugenia-uniflora-7"
+    assert slug_cientifico("Eugenia  uniflora", usados, 9) == "eugenia-uniflora-9"
+    assert usados == {"eugenia-uniflora", "eugenia-uniflora-7", "eugenia-uniflora-9"}
+
+
+def test_ameacada_vem_da_lista(tmp_path):
+    csv = tmp_path / "a.csv"
+    csv.write_text("nome_cientifico,categoria,fonte_id\nAaa bbb,EN,f\n", encoding="utf-8")
+    ameacadas = carregar_ameacadas(csv)
+    db = _db(tmp_path, [_esp(1, "Aaa bbb"), _esp(2, "Ccc ddd")])
+    por_id = {e["id"]: e for e in especies_catalogo(db, {}, ameacadas)}
+    assert por_id[1]["ameacada"] == "EN"
+    assert por_id[2]["ameacada"] is None
+
+
+def test_curada_aponta_para_ficha(tmp_path):
+    db = _db(tmp_path, [_esp(1, "Aaa bbb", ["pitanga"]), _esp(2, "Ccc ddd")])
+    por_id = {e["id"]: e for e in especies_catalogo(db, {1: "pitanga-vermelha"}, {})}
+    assert por_id[1]["curada"] == "pitanga-vermelha"
+    assert por_id[2]["curada"] is None
+    assert por_id[1]["slug"] == "aaa-bbb" and por_id[1]["cientifico"] == "Aaa bbb"
+    assert por_id[1]["populares"] == ["pitanga"] and por_id[1]["foto"] is None
+    assert set(por_id[1]) == {"id", "slug", "cientifico", "familia", "populares", "biomas", "estados",
+                              "endemica", "ameacada", "url_flora", "curada", "foto"}
+
+
+def test_foto_do_catalogo(tmp_path):
+    foto = {"url": "u", "autor": "a", "licenca": "cc0", "origem": "o"}
+    db = _db(tmp_path, [_esp(1, "Aaa bbb"), _esp(2, "Ccc ddd")])
+    por_id = {e["id"]: e for e in especies_catalogo(db, {}, {}, {1: foto, 2: None})}
+    assert por_id[1]["foto"] == foto and por_id[2]["foto"] is None
+
+
+def test_municipio_biomas_em_ordem(tmp_path):
+    muns = [MunicipioIBGE(2927408, "Salvador", "BA", ("Mata Atlântica", "Caatinga")),
+            MunicipioIBGE(3205309, "Vitória", "ES", ("Mata Atlântica",))]
+    db = _db(tmp_path, [_esp(1, "Aaa bbb")], muns)
+    r = municipios_exportados(db, {2927408: (-12.9, -38.5), 3205309: (-20.3, -40.3)})
+    assert r[0] == {"g": 2927408, "n": "Salvador", "uf": "BA", "b": ["Mata Atlântica", "Caatinga"],
+                    "lat": -12.9, "lon": -38.5}
+    with pytest.raises(ValueError, match="3205309"):
+        municipios_exportados(db, {2927408: (-12.9, -38.5)})
+
+
+def test_busca_curadas_primeiro_e_prefixo(tmp_path):
+    db = _db(tmp_path, [_esp(1, "Pxx aaa", ["pitanga-roxa"]), _esp(2, "Eugenia uniflora", ["Pitanga", "pitangueira"])],
+             sinonimos={2: ["Eugenia brasiliana"]})
+    cat = especies_catalogo(db, {2: "pitanga"}, {})
+    entradas = entradas_busca(db, cat)
+    por_t = {(e["id"], e["t"]): e for e in entradas}
+    assert por_t[(2, "pitanga")] == {"t": "pitanga", "id": 2, "s": "pitanga", "c": 1, "p": "Pitanga",
+                                     "ci": "Eugenia uniflora"}
+    assert por_t[(1, "pitanga roxa")]["s"] == "pxx-aaa" and por_t[(1, "pitanga roxa")]["c"] == 0
+    assert (2, "eugenia brasiliana") in por_t and (2, "pitangueira") in por_t
+    blocos = blocos_busca(entradas)
+    assert [e["id"] for e in blocos["pi"]][0] == 2 and {e["c"] for e in blocos["pi"][:2]} == {1}
+    assert all(e["t"][:2] == k for k, v in blocos.items() for e in v)
+    assert [e["id"] for e in blocos["pi"]] == [2, 2, 1]
+
+
+def test_blocos_busca_nome_de_arquivo_seguro():
+    b = blocos_busca([{"t": "a.b", "id": 1, "s": "x", "c": 0, "p": "", "ci": "x"},
+                      {"t": "é", "id": 2, "s": "y", "c": 0, "p": "", "ci": "y"}])
+    assert set(b) == {"a_", "_"}
+
+
+def test_exportar_catalogo_grava_arquivos(tmp_path):
+    especies = [_esp(i, f"Gen sp{i}") for i in range(1, 6)]
+    muns = [MunicipioIBGE(3205309, "Vitória", "ES", ("Mata Atlântica",))]
+    db = _db(tmp_path, especies, muns)
+    saida = tmp_path / "s"
+    n = exportar_catalogo(db, {3: "gen-tres"}, {}, {3205309: (-20.3, -40.3)}, saida, tamanho_bloco=2)
+    assert n == (5, 1)
+    assert [e["id"] for e in json.loads((saida / "catalogo" / "0.json").read_text(encoding="utf-8"))] == [1, 2]
+    indice = json.loads((saida / "catalogo" / "indice.json").read_text(encoding="utf-8"))
+    assert indice["gen-sp5"] == 2 and indice["gen-sp1"] == 0
+    assert json.loads((saida / "municipios.json").read_text(encoding="utf-8"))[0]["g"] == 3205309
+    assert (saida / "busca" / "ge.json").exists()

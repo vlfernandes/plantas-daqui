@@ -1,10 +1,15 @@
 """Fichas curadas e fontes → JSON do site (contrato em site/src/lib/tipos.ts)."""
 from __future__ import annotations
 
+import csv
 import json
+import re
+import sqlite3
+from contextlib import closing
 from pathlib import Path
 from typing import Callable
 
+from nativas.catalogo import normalizar
 from nativas.ficha import (LARGURA_GRANDE_M, LARGURA_MEDIO_M, LARGURA_MIN_CALCADA_M, Ficha, Fonte,
                            carregar_fontes, e_curada, passa_calcada, passa_filtro)
 
@@ -71,9 +76,11 @@ def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]
     }
 
 
-def _escrever(path: Path, dados) -> None:
+def _escrever(path: Path, dados, compacto: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    texto = (json.dumps(dados, ensure_ascii=False, separators=(",", ":")) if compacto
+             else json.dumps(dados, ensure_ascii=False, indent=1))
+    path.write_text(texto + "\n", encoding="utf-8")
 
 
 def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Callable[[int], object]) -> int:
@@ -108,3 +115,109 @@ def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Ca
     _escrever(saida / "curadas.json", resumos)
     _escrever(saida / "fontes.json", lista)
     return len(resumos)
+
+
+# ---- catálogo completo, municípios e busca ----
+
+def slug_cientifico(nome: str, usados: set[str], especie_id: int | None = None) -> str:
+    """'Eugenia uniflora' → 'eugenia-uniflora'; em colisão acrescenta '-<id>'. Registra em `usados`."""
+    base = re.sub(r"[^a-z0-9]+", "-", normalizar(nome)).strip("-") or "especie"
+    slug = base
+    if slug in usados:
+        slug = f"{base}-{especie_id}" if especie_id is not None else base
+        n = 2
+        while slug in usados:  # colisão residual (mesmo id repetido ou sem id)
+            slug = f"{base}-{especie_id}-{n}" if especie_id is not None else f"{base}-{n}"
+            n += 1
+    usados.add(slug)
+    return slug
+
+
+def carregar_ameacadas(csv_path: Path) -> dict[str, str]:
+    """{nome científico sem autor: categoria} de curadoria/pesquisa/ameacadas.csv."""
+    with Path(csv_path).open(encoding="utf-8", newline="") as f:
+        return {l["nome_cientifico"].strip(): l["categoria"].strip() for l in csv.DictReader(f)}
+
+
+def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[str, str],
+                      fotos: dict | None = None) -> list[dict]:
+    """EspecieCatalogo de todas as espécies do catálogo, ordenadas por id."""
+    fotos = {str(k): v for k, v in (fotos or {}).items()}
+    with closing(sqlite3.connect(str(db))) as con:
+        linhas = con.execute("SELECT id, nome, familia, biomas, estados, endemica, nomes_populares, url_flora "
+                             "FROM especie ORDER BY id").fetchall()
+    usados: set[str] = set()
+    resultado = []
+    for i, nome, familia, biomas, estados, endemica, populares, url in linhas:
+        resultado.append({
+            "id": i, "slug": slug_cientifico(nome, usados, i), "cientifico": nome, "familia": familia,
+            "populares": json.loads(populares), "biomas": json.loads(biomas), "estados": json.loads(estados),
+            "endemica": bool(endemica), "ameacada": ameacadas.get(nome), "url_flora": url,
+            "curada": curadas_por_id.get(i), "foto": fotos.get(str(i)),
+        })
+    return resultado
+
+
+def municipios_exportados(db: Path, centroides: dict[int, tuple[float, float]]) -> list[dict]:
+    """Municipio (g, n, uf, b, lat, lon) por geocódigo; biomas na ordem de `municipio_bioma.ordem`."""
+    with closing(sqlite3.connect(str(db))) as con:
+        muns = con.execute("SELECT geocodigo, nome, uf FROM municipio ORDER BY geocodigo").fetchall()
+        biomas: dict[int, list[str]] = {}
+        for g, b in con.execute("SELECT geocodigo, bioma FROM municipio_bioma ORDER BY geocodigo, ordem"):
+            biomas.setdefault(g, []).append(b)
+    faltam = [g for g, _, _ in muns if g not in centroides]
+    if faltam:
+        raise ValueError(f"{len(faltam)} municípios sem centroide: {', '.join(map(str, faltam[:20]))}"
+                         + (" ..." if len(faltam) > 20 else ""))
+    return [{"g": g, "n": n, "uf": uf, "b": biomas.get(g, []), "lat": centroides[g][0], "lon": centroides[g][1]}
+            for g, n, uf in muns]
+
+
+def entradas_busca(db: Path, catalogo: list[dict]) -> list[dict]:
+    """EntradaBusca a partir de `nome_busca` (aceito, ficha, popular, sinônimo, nessa ordem de peso)."""
+    por_id = {e["id"]: e for e in catalogo}
+    with closing(sqlite3.connect(str(db))) as con:
+        linhas = con.execute("SELECT especie_id, texto FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
+    entradas = []
+    for i, texto in linhas:
+        e = por_id[i]
+        entradas.append({"t": texto, "id": i, "s": e["curada"] or e["slug"], "c": int(e["curada"] is not None),
+                         "p": e["populares"][0] if e["populares"] else "", "ci": e["cientifico"]})
+    return entradas
+
+
+def chave_prefixo(texto: str, tamanho: int = 2) -> str:
+    """Nome do bloco de busca: os primeiros caracteres, com tudo fora de a-z0-9 trocado por '_'."""
+    return re.sub(r"[^a-z0-9]", "_", texto[:tamanho])
+
+
+def blocos_busca(entradas: list[dict], tamanho_prefixo: int = 2) -> dict[str, list[dict]]:
+    """Agrupa por prefixo do texto normalizado; curadas primeiro em cada bloco (ordem estável)."""
+    blocos: dict[str, list[dict]] = {}
+    for e in entradas:
+        blocos.setdefault(chave_prefixo(e["t"], tamanho_prefixo), []).append(e)
+    return {k: sorted(v, key=lambda e: -e["c"]) for k, v in sorted(blocos.items())}
+
+
+def exportar_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[str, str],
+                      centroides: dict[int, tuple[float, float]], saida: Path, fotos: dict | None = None,
+                      tamanho_bloco: int = 1000, tamanho_prefixo: int = 2) -> tuple[int, int]:
+    """Grava catalogo/<n>.json, catalogo/indice.json, municipios.json e busca/<prefixo>.json.
+    Devolve (nº de espécies, nº de municípios)."""
+    saida = Path(saida)
+    catalogo = especies_catalogo(db, curadas_por_id, ameacadas, fotos)
+    municipios = municipios_exportados(db, centroides)
+    entradas = entradas_busca(db, catalogo)
+    for pasta in ("catalogo", "busca"):
+        for velho in (saida / pasta).glob("*.json"):
+            velho.unlink()
+    indice = {}
+    for n, ini in enumerate(range(0, len(catalogo), tamanho_bloco)):
+        bloco = catalogo[ini:ini + tamanho_bloco]
+        _escrever(saida / "catalogo" / f"{n}.json", bloco, compacto=True)
+        indice.update({e["slug"]: n for e in bloco})
+    _escrever(saida / "catalogo" / "indice.json", indice, compacto=True)
+    _escrever(saida / "municipios.json", municipios, compacto=True)
+    for chave, bloco in blocos_busca(entradas, tamanho_prefixo).items():
+        _escrever(saida / "busca" / f"{chave}.json", bloco, compacto=True)
+    return len(catalogo), len(municipios)
