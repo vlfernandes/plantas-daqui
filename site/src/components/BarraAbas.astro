@@ -8,7 +8,7 @@ const atual = abaAtual(Astro.url.pathname, import.meta.env.BASE_URL);
 const abas = ABAS.map((a) => ({ ...a, href: url(a.caminho) }));
 ---
 
-<nav class="barra-abas" aria-label="Principal" transition:name="barra-abas">
+<nav class="barra-abas" aria-label="Principal">
   <ul>
     {
       abas.map((a) => (
@@ -59,6 +59,9 @@ const abas = ABAS.map((a) => ({ ...a, href: url(a.caminho) }));
     padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
     background: var(--papel);
     border-top: var(--fio);
+    /* nome da transição no CSS, não em transition:name: a diretiva escreve ~2,3 KB de <style> em
+       cada página, e o catálogo tem 35 mil páginas */
+    view-transition-name: barra-abas;
   }
 
   ul {
