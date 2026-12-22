@@ -230,6 +230,16 @@ def test_busca_curadas_primeiro_e_prefixo(tmp_path):
     assert [e["id"] for e in blocos["pi"]] == [2, 2, 1]
 
 
+def test_busca_guarda_o_nome_com_acento_so_quando_difere(tmp_path):
+    db = _db(tmp_path, [_esp(1, "Aaa bbb", ["Pitanga-sem-espinho", "Jabuticaba de folha grande", "Ipê", "pitanga"])])
+    entradas = {e["t"]: e for e in entradas_busca(db, especies_catalogo(db, {}, {}))}
+    assert entradas["ipe"]["n"] == "ipê"
+    assert entradas["jabuticaba de folha grande"]["t"] == "jabuticaba de folha grande"
+    assert "n" not in entradas["jabuticaba de folha grande"] and "n" not in entradas["pitanga"]
+    assert entradas["pitanga sem espinho"]["n"] == "pitanga-sem-espinho"
+    assert "n" not in entradas["aaa bbb"]
+
+
 def test_blocos_busca_nome_de_arquivo_seguro():
     b = blocos_busca([{"t": "a.b", "id": 1, "s": "x", "c": 0, "p": "", "ci": "x"},
                       {"t": "é", "id": 2, "s": "y", "c": 0, "p": "", "ci": "y"}])

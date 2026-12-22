@@ -212,11 +212,18 @@ def entradas_busca(db: Path, catalogo: list[dict]) -> list[dict]:
     por_id = {e["id"]: e for e in catalogo}
     with closing(sqlite3.connect(str(db))) as con:
         linhas = con.execute("SELECT especie_id, texto FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
+        fonte = {(i, nb): nome for i, nome, nb in con.execute(
+            "SELECT especie_id, nome, nome_busca FROM nome_popular ORDER BY rowid DESC")}  # o primeiro da lista vence
     entradas = []
     for i, texto in linhas:
         e = por_id[i]
-        entradas.append({"t": texto, "id": i, "s": e["curada"] or e["slug"], "c": int(e["curada"] is not None),
-                         "p": e["populares"][0] if e["populares"] else "", "ci": e["cientifico"]})
+        entrada = {"t": texto, "id": i, "s": e["curada"] or e["slug"], "c": int(e["curada"] is not None),
+                   "p": e["populares"][0] if e["populares"] else "", "ci": e["cientifico"]}
+        # `n`: o nome como está na fonte (acentos, hífens), para mostrar ao leitor; só quando difere de `t`.
+        n = fonte.get((i, texto), "").strip().lower()
+        if n and n != texto:
+            entrada["n"] = n
+        entradas.append(entrada)
     return entradas
 
 

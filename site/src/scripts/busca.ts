@@ -8,12 +8,13 @@ import {
   decodificarIds,
   LIMITE_PADRAO,
   MIN_TERMO,
+  nomeExibido,
   normalizar,
   rotaEntrada,
 } from '../lib/busca';
 import { carregarJson } from '../lib/dados';
 import { url } from '../lib/rotas';
-import type { EntradaBusca } from '../lib/tipos';
+import type { EntradaBusca, ResultadoBusca } from '../lib/tipos';
 import { q } from './lugar';
 
 type Manifesto = {
@@ -95,7 +96,7 @@ function iniciar() {
   }
 
   /* ---------- desenho ---------- */
-  function linha(e: EntradaBusca): HTMLLIElement {
+  function linha(e: ResultadoBusca): HTMLLIElement {
     const li = modelo.cloneNode(true) as HTMLLIElement;
     const a = q<HTMLAnchorElement>(li, '[data-r-link]');
     a.href = url(rotaEntrada(e)) + (bioma && e.c ? `?b=${bioma.slug}` : '');
@@ -110,8 +111,12 @@ function iniciar() {
       cientifico.remove();
     }
     // Casou por outro nome (sinônimo, outro nome popular): diz qual, para o resultado fazer sentido.
-    if (e.t !== normalizar(e.p) && e.t !== normalizar(e.ci)) {
-      q<HTMLElement>(li, '[data-r-tambem]').textContent = `achada por “${e.t}”`;
+    // Se o mesmo nome já é de outra espécie acima, o aviso é esse (para não parecer duplicata).
+    const tambem = q<HTMLElement>(li, '[data-r-tambem]');
+    if (e.mesmoNome) {
+      tambem.textContent = `outra espécie também chamada ${e.mesmoNome}`;
+    } else if (e.t !== normalizar(e.p) && e.t !== normalizar(e.ci)) {
+      tambem.textContent = `achada por “${nomeExibido(e)}”`;
     }
     const tipo = q<HTMLElement>(li, '[data-r-tipo]');
     tipo.textContent = e.c ? 'com ficha' : 'catálogo';

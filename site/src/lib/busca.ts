@@ -1,7 +1,7 @@
 // Busca por nome popular ou científico nas ~35 mil espécies, no aparelho, por blocos de prefixo
 // (dados/busca/<prefixo>.json, gerados por nativas/exportar.py). Só casa começo de nome: exato
 // antes de prefixo, com ficha antes de sem ficha, nome mais curto antes.
-import type { EntradaBusca } from './tipos';
+import type { EntradaBusca, ResultadoBusca } from './tipos';
 
 export const MIN_TERMO = 2;
 export const LIMITE_PADRAO = 30;
@@ -85,10 +85,26 @@ export function ranquear(entradas: readonly EntradaBusca[], t: string, opcoes: O
 export type CarregarBloco = (t: string) => Promise<readonly EntradaBusca[]>;
 
 /** Busca um termo (≥ 2 caracteres depois de normalizado; senão, nada e nenhum download). */
-export async function buscar(termo: string, carregarBloco: CarregarBloco, opcoes: OpcoesBusca = {}): Promise<EntradaBusca[]> {
+export async function buscar(termo: string, carregarBloco: CarregarBloco, opcoes: OpcoesBusca = {}): Promise<ResultadoBusca[]> {
   const t = normalizar(termo);
   if (t.length < MIN_TERMO) return [];
-  return ranquear(await carregarBloco(t), t, opcoes);
+  return marcarMesmoNome(ranquear(await carregarBloco(t), t, opcoes));
+}
+
+/** Nome como mostrado ao leitor: o da fonte (com acentos) quando o índice o guardou, senão o normalizado. */
+export const nomeExibido = (e: Pick<EntradaBusca, 't' | 'n'>): string => e.n ?? e.t;
+
+/**
+ * Resultado cujo nome casado já é de outra espécie, mais acima na lista, leva esse nome em `mesmoNome`
+ * (ex.: "pitanga" é a pitangueira e também um cipó). O primeiro a ter o nome não é marcado.
+ */
+export function marcarMesmoNome(resultados: readonly EntradaBusca[]): ResultadoBusca[] {
+  const dono = new Map<string, number>();
+  return resultados.map((e) => {
+    const primeiro = dono.get(e.t);
+    if (primeiro === undefined) dono.set(e.t, e.id);
+    return { ...e, mesmoNome: primeiro !== undefined && primeiro !== e.id ? nomeExibido(e) : null };
+  });
 }
 
 /** Rota de um resultado: ficha (curada) ou página do catálogo. */

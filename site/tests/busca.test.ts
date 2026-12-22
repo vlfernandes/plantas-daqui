@@ -8,6 +8,7 @@ import {
   decodificarIds,
   dividirBloco,
   MIN_TERMO,
+  nomeExibido,
   normalizar,
   ranquear,
   rotaEntrada,
@@ -53,6 +54,26 @@ describe('buscar', () => {
     expect((await buscar('PITANGA', carregarPi)).map((x) => x.id)).toEqual(
       (await buscar('pitanga', carregarPi)).map((x) => x.id),
     );
+  });
+
+  it('"pitanga": a pitangueira vem primeiro e o cipó que também se chama pitanga é marcado', async () => {
+    const r = await buscar('pitanga', carregarPi);
+    expect(r[0].s).toBe('pitangueira');
+    expect(r[0].mesmoNome).toBeNull();
+    const cipo = r.find((x) => x.s === 'smilax-lutescens');
+    expect(cipo?.mesmoNome).toBe('pitanga');
+  });
+
+  it('"jabuticabeira" não marca nada', async () => {
+    const ja = ler<EntradaBusca[]>('../dados/busca/ja.json');
+    const r = await buscar('jabuticabeira', async () => ja);
+    expect(r.length).toBeGreaterThan(0);
+    expect(r.every((x) => x.mesmoNome === null)).toBe(true);
+  });
+
+  it('nomeExibido usa n (com acento) quando existe', () => {
+    expect(nomeExibido({ t: 'ipe', n: 'ipê' })).toBe('ipê');
+    expect(nomeExibido({ t: 'pitanga' })).toBe('pitanga');
   });
 
   it(`termo com menos de ${MIN_TERMO} caracteres não busca`, async () => {
