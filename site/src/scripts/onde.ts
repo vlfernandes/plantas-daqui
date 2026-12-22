@@ -2,6 +2,7 @@
 // Também aceita ?cep= (formulário do início sem JS): resolve aqui e troca a URL por ?m=&b=.
 import { vistos } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
+import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros, textoSeloCalcada } from '../lib/calcada';
 import { carregarJson } from '../lib/dados';
 import {
   camadasLigadas,
@@ -22,9 +23,6 @@ import { ligarFormLugar, municipios, q } from './lugar';
 
 const curadas = () => carregarJson<PlantaResumo[]>('dados/curadas.json');
 
-const metros = (m: number) => m.toLocaleString('pt-BR', { minimumFractionDigits: m % 1 ? 2 : 0 });
-/** As faixas perguntadas no formulário (components/Camadas.astro), pelo valor representativo. */
-const FAIXAS: Record<string, string> = { '1.9': '1,90 a 3 m', '3': '3 a 5 m', '5': '5 m ou mais' };
 const plantas = (n: number) => (n === 1 ? '1 planta' : `${n} plantas`);
 
 function iniciar() {
@@ -340,10 +338,10 @@ function iniciar() {
     calcadaTexto.toggleAttribute('data-ligada', Boolean(calcada));
     if (!calcada) {
       calcadaTexto.textContent = 'Responda as duas perguntas para ligar esta camada.';
-    } else if (calcada.largura < 1.9) {
+    } else if (calcada.largura < LARGURA_MIN_CALCADA_M) {
       calcadaTexto.textContent = 'Com menos de 1,90 m, nenhuma árvore: a calçada precisa ficar livre para quem anda.';
     } else {
-      const faixa = FAIXAS[String(calcada.largura)] ?? `${metros(calcada.largura)} m`;
+      const faixa = FAIXAS_LARGURA[calcada.largura] ?? `${metros(calcada.largura)} m`;
       calcadaTexto.textContent = `${calcada.temFio ? 'Com fio' : 'Sem fio'}, calçada de ${faixa}: ${plantas(visiveis)} com as camadas ligadas.`;
     }
   }
@@ -370,20 +368,20 @@ function iniciar() {
       aves: p.aves,
       fruta: p.frutifera === true,
       pets: p.pets_sem_relatos,
-      calcada: p.calcada_fio_ok || p.calcada_largura_min !== null,
     };
+    // Calçada: sempre com a condição escrita; com a camada ligada, só quem cabe na calçada da pessoa.
+    const seloCalcada = textoSeloCalcada(p, filtro.camadas.calcada);
+    vale.calcada = seloCalcada !== null;
     for (const selo of li.querySelectorAll<HTMLElement>('[data-selo]')) {
       const id = selo.dataset.selo ?? '';
       if (!vale[id]) {
         selo.remove();
         continue;
       }
-      if (id === 'calcada') {
-        const t = p.calcada_fio_ok
-          ? 'Pode ir na calçada, mesmo com fio'
-          : `Pode ir na calçada sem fio, a partir de ${metros(p.calcada_largura_min!)} m de largura`;
-        selo.title = t;
-        q<HTMLElement>(selo, '[data-selo-texto]').textContent = t;
+      if (id === 'calcada' && seloCalcada) {
+        selo.title = seloCalcada.completo;
+        q<HTMLElement>(selo, '[data-selo-texto]').textContent = seloCalcada.completo;
+        q<HTMLElement>(selo, '[data-selo-rotulo]').textContent = seloCalcada.curto;
       }
     }
     q<HTMLElement>(li, '[data-l-porte]').textContent = textoPorte(p.porte_m);
@@ -403,6 +401,12 @@ function iniciar() {
     const img = a.querySelector<HTMLImageElement>('[data-l-foto]');
     const slug = a.pathname.replace(/\/+$/, '').split('/').pop();
     if (img && slug) img.style.viewTransitionName = `foto-${slug}`;
+  });
+
+  // Volta do bfcache: a foto da linha clicada ainda tem o nome da transição; limpa para não repetir.
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted || !raiz.isConnected) return;
+    for (const img of lista.querySelectorAll<HTMLImageElement>('img[style]')) img.style.viewTransitionName = '';
   });
 
   function desenhar() {

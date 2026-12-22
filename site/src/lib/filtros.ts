@@ -1,10 +1,12 @@
 // Camadas (filtros) dos resultados. Regra de ouro: "sem dados" (null) nunca passa.
 // A calçada não reimplementa a regra dos manuais: usa só o que o exportador pré-calculou com
 // nativas/ficha.py::passa_calcada (calcada_fio_ok e calcada_largura_min).
+import { LARGURAS, passaCalcada, type Calcada } from './calcada';
 import type { PlantaResumo } from './tipos';
 
+export { LARGURA_MIN_CALCADA_M, LARGURAS, passaCalcada, type Calcada } from './calcada';
+
 export type Porte = 'pequeno' | 'medio' | 'grande';
-export type Calcada = { temFio: boolean; largura: number };
 
 export type Camadas = {
   porte?: Porte;
@@ -22,29 +24,15 @@ export type Camadas = {
 /** Limites do porte (m): pequeno ≤ 5, médio > 5 e ≤ 10, grande > 10 (os mesmos dos manuais). */
 export const PORTE_PEQUENO_M = 5;
 export const PORTE_MEDIO_M = 10;
-/** Menor largura de calçada em que alguma árvore cabe (m). */
-export const LARGURA_MIN_CALCADA_M = 1.9;
 
 export const PORTES: readonly Porte[] = ['pequeno', 'medio', 'grande'];
 export const LUZES: readonly string[] = ['sol_pleno', 'meia_sombra', 'sombra'];
-/** Faixas de largura perguntadas, pelo valor que representa cada uma (m). */
-export const LARGURAS: readonly number[] = [1.5, 1.9, 3, 5];
 
 function passaPorte(porte: number | null, faixa: Porte): boolean {
   if (porte === null) return false;
   if (faixa === 'pequeno') return porte <= PORTE_PEQUENO_M;
   if (faixa === 'medio') return porte > PORTE_PEQUENO_M && porte <= PORTE_MEDIO_M;
   return porte > PORTE_MEDIO_M;
-}
-
-/** largura ≥ 1,90 e (com fio: calcada_fio_ok; sem fio: largura ≥ calcada_largura_min). */
-export function passaCalcada(
-  p: Pick<PlantaResumo, 'calcada_fio_ok' | 'calcada_largura_min'>,
-  c: Calcada,
-): boolean {
-  if (c.largura < LARGURA_MIN_CALCADA_M) return false;
-  if (c.temFio) return p.calcada_fio_ok;
-  return p.calcada_largura_min !== null && c.largura >= p.calcada_largura_min;
 }
 
 function passa(p: PlantaResumo, c: Camadas): boolean {

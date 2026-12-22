@@ -7,7 +7,7 @@ const selos = [
   { id: 'aves', texto: 'Atrai aves' },
   { id: 'fruta', texto: 'Frutífera' },
   { id: 'pets', texto: 'Sem relatos de toxicidade para pets nas fontes consultadas' },
-  { id: 'calcada', texto: 'Pode ir na calçada' },
+  { id: 'calcada', texto: '' }, // texto com a condição: lib/calcada.ts textoSeloCalcada
 ];
 ---
 
@@ -25,10 +25,11 @@ const selos = [
         <span class="selos" data-l-selos>
           {
             selos.map((s) => (
-              <span class="selo" data-selo={s.id} title={s.texto}>
+              <span class={s.id === 'calcada' ? 'selo selo-largo' : 'selo'} data-selo={s.id} title={s.texto}>
                 <svg class="selo-icone" aria-hidden="true" focusable="false">
                   <use href={`#selo-${s.id}`} />
                 </svg>
+                {s.id === 'calcada' && <span class="selo-rotulo" aria-hidden="true" data-selo-rotulo />}
                 <span class="visualmente-oculto" data-selo-texto>
                   {s.texto}
                 </span>
@@ -133,6 +134,22 @@ const selos = [
   .selos:empty {
     display: none;
   }
+  /* Selo de calçada: o ícone e a condição por escrito (fio, largura mínima) */
+  .selo-largo {
+    width: auto;
+    gap: var(--e-1);
+    grid-auto-flow: column;
+    padding-inline: var(--e-1) var(--e-2);
+  }
+  .selo-rotulo {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 0.9375rem;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
   .medidas {
     font-family: var(--fonte-titulo);
     font-weight: var(--peso-rotulo);
