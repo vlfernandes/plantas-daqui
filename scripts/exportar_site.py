@@ -29,7 +29,7 @@ URL_MALHA_UF = ("https://servicodados.ibge.gov.br/api/v3/malhas/estados/{uf}"
                 "?intrarregiao=municipio&qualidade=intermediaria&formato=application/vnd.geo%2Bjson")
 URL_MALHA_ESTADOS = ("https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR"
                      "?intrarregiao=UF&qualidade=intermediaria&formato=application/vnd.geo%2Bjson")
-PCT_MALHA_ESTADOS = "2%"
+PCT_MALHA_ESTADOS = "5%"  # divisas desenhadas no início; 2% abria serrilhado visível
 PCT_MALHA_UF = "8%"
 
 
@@ -106,11 +106,20 @@ def gerar_malhas(raw: Path, saida: Path, baixar=_baixar) -> dict[str, int]:
         subprocess.run(cmd, check=True, env=env, capture_output=True)
         return json.loads((simp / f"{nome}.geojson").read_text(encoding="utf-8"))
 
+    def divisas(nome: str) -> dict:
+        # Linhas entre dois polígonos da malha já simplificada (mesmos vértices, sem simplificar de novo).
+        saida_linhas = simp / f"{nome}-divisas.geojson"
+        cmd = [str(mapshaper), str(simp / f"{nome}.geojson"), "-innerlines",
+               "-o", str(saida_linhas), "format=geojson", "precision=0.0001", "force"]
+        subprocess.run(cmd, check=True, env=env, capture_output=True)
+        return json.loads(saida_linhas.read_text(encoding="utf-8"))
+
     def gravar(nome: str, dados: dict) -> None:
         (destino / f"{nome}.json").write_text(json.dumps(dados, ensure_ascii=False, separators=(",", ":")) + "\n",
                                               encoding="utf-8")
 
-    gravar("estados", montar_malha_estados(simplificar("estados-intermediaria", PCT_MALHA_ESTADOS)))
+    estados = simplificar("estados-intermediaria", PCT_MALHA_ESTADOS)
+    gravar("estados", montar_malha_estados(estados, divisas("estados-intermediaria")))
     for uf in UF_POR_CODIGO.values():
         gravar(uf, montar_malha_uf(uf, simplificar(uf, PCT_MALHA_UF)))
     return {p.name: len(p.read_bytes()) for p in sorted(destino.glob("*.json"))}

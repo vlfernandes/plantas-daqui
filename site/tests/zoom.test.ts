@@ -4,6 +4,8 @@ import {
   escreverCaixa,
   interpolarCaixa,
   lerCaixa,
+  centralizarEm,
+  pontoNaTela,
   posicionar,
   suavizar,
   type Caixa,
@@ -98,5 +100,23 @@ describe('suavizar', () => {
     expect(suavizar(0.5)).toBeCloseTo(0.5, 9);
     expect(suavizar(0.1)).toBeLessThan(0.1);
     expect(suavizar(0.9)).toBeGreaterThan(0.9);
+  });
+});
+
+describe('pontoNaTela', () => {
+  it('converte um ponto do mapa em pixels do quadro', () => {
+    const c: Caixa = { x: 100, y: 200, w: 50, h: 100 };
+    expect(pontoNaTela(c, [125, 250], { w: 400, h: 800 })).toEqual([200, 400]);
+    expect(pontoNaTela(c, [100, 200], { w: 400, h: 800 })).toEqual([0, 0]);
+  });
+});
+
+describe('centralizarEm', () => {
+  it('ajusta a caixa ao quadro com folga e mantém o centro', () => {
+    const c = centralizarEm({ x: 0, y: 0, w: 100, h: 50 }, 1, 0.1);
+    expect(c.w).toBeCloseTo(120);
+    expect(c.h).toBeCloseTo(120);
+    expect(c.x + c.w / 2).toBeCloseTo(50);
+    expect(c.y + c.h / 2).toBeCloseTo(25);
   });
 });

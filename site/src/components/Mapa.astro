@@ -1,10 +1,15 @@
 ---
 // Mapa dos biomas do início: os seis biomas do IBGE em SVG, com o alfinete e o rótulo do
-// lugar por cima (HTML, para não escalar com o zoom). Sem JS fica o Brasil inteiro, colorido.
+// lugar por cima (HTML, para não escalar com o zoom). Sem JS fica o Brasil inteiro, colorido, com as
+// divisas dos estados. Com JS (scripts/mapaInterativo.ts, que também cria os botões, o rótulo e os avisos
+// estilizados aqui): roda, pinça, arrasto, botões; tocar num estado
+// aproxima e carrega os municípios dele (dados/malhas/<UF>.json); tocar num município escolhe a cidade.
 import mapa from '../../dados/mapa.json';
+import malhaEstados from '../../dados/malhas/estados.json';
 import { BIOMAS } from '../lib/biomas';
 
 const caminhos = mapa.biomas as Record<string, string>;
+const estados = Object.entries(malhaEstados.estados as Record<string, string>);
 ---
 
 <figure class="mapa" data-mapa>
@@ -21,7 +26,19 @@ const caminhos = mapa.biomas as Record<string, string>;
         <path class="bioma" data-bioma={b.slug} data-nome={b.nome} d={caminhos[b.nome]} />
       ))
     }
-    <path class="contorno" d={mapa.contorno}></path>
+    <defs>
+      <clipPath id="mapa-brasil"><use href="#mapa-contorno"></use></clipPath>
+      <clipPath id="mapa-fora-do-foco"><path clip-rule="evenodd" data-fora-do-foco></path></clipPath>
+    </defs>
+    <path class="veu" fill-rule="evenodd" data-veu></path>
+    <path class="divisas" d={malhaEstados.divisas} data-divisas></path>
+    <g class="municipios" data-municipios></g>
+    <path class="realce" data-realce></path>
+    <path class="escolhido" data-escolhido></path>
+    <path class="contorno" id="mapa-contorno" d={mapa.contorno}></path>
+    <g class="estados" clip-path="url(#mapa-brasil)" data-estados>
+      {estados.map(([uf, d]) => <path data-uf={uf} d={d} />)}
+    </g>
   </svg>
 
   <div class="marcador" data-marcador hidden>
@@ -152,8 +169,9 @@ const caminhos = mapa.biomas as Record<string, string>;
 
   .coordenadas {
     position: absolute;
-    top: var(--e-3);
-    right: var(--e-3);
+    /* pé esquerdo: o canto de cima à direita é dos botões de zoom, o de baixo à direita da legenda */
+    bottom: var(--e-3);
+    left: var(--e-3);
     margin: 0;
     padding: 0.125rem 0.5rem;
     background: color-mix(in oklab, var(--papel-claro) 85%, transparent);
@@ -166,6 +184,257 @@ const caminhos = mapa.biomas as Record<string, string>;
   }
   .coordenadas[hidden] {
     display: none;
+  }
+
+
+  /* ---------- Divisas e zoom (scripts/mapaInterativo.ts) ---------- */
+
+  /* Divisas dos estados: só as linhas entre estados; o litoral é o contorno dos biomas */
+  .divisas {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 0.75;
+    stroke-opacity: 0.6;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+    pointer-events: none;
+  }
+  /* Estados: áreas de toque invisíveis, recortadas no contorno do Brasil */
+  .estados path {
+    fill: transparent;
+    stroke: none;
+  }
+  .veu,
+  .realce,
+  .escolhido {
+    pointer-events: none;
+    vector-effect: non-scaling-stroke;
+    stroke-linejoin: round;
+  }
+
+  /* Estado em foco: os outros ficam sob um véu de papel e as divisas param na borda dele */
+  .veu {
+    fill: var(--papel-claro);
+    opacity: 0;
+    transition: opacity var(--dur-media) var(--ease-saida);
+  }
+  [data-foco][data-nivel='estado'] .veu {
+    opacity: 0.6;
+  }
+  [data-foco][data-nivel='estado'] .divisas {
+    clip-path: url(#mapa-fora-do-foco);
+  }
+  [data-foco][data-nivel='estado'] .estados path[data-foco-uf] {
+    pointer-events: none;
+  }
+  /* No Brasil inteiro os municípios somem (ficam guardados para quando o mapa voltar a aproximar) */
+  [data-nivel='brasil'] .municipios {
+    opacity: 0;
+    pointer-events: none;
+  }
+  [data-nivel='brasil'] .realce,
+  [data-nivel='brasil'] .escolhido {
+    display: none;
+  }
+
+  /* Municípios: fio que fica mais firme conforme o mapa aproxima (--opacidade-municipios) */
+  .municipios {
+    transition: opacity var(--dur-media) var(--ease-saida);
+  }
+  .municipios[data-entrando] {
+    opacity: 0;
+    transition: none;
+  }
+  .municipios :global(path) {
+    fill: transparent;
+    stroke: var(--tinta);
+    stroke-width: 0.6;
+    stroke-opacity: var(--opacidade-municipios, 0.3);
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+    cursor: pointer;
+  }
+  .realce {
+    fill: color-mix(in oklab, var(--papel-claro) 70%, transparent);
+    stroke: var(--tinta);
+    stroke-width: 1.5;
+  }
+  .escolhido {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 2.5;
+  }
+
+  [data-interativo] [data-mapa-svg] {
+    /* um dedo rola a página; a pinça (dois dedos) fica com o mapa */
+    touch-action: pan-x pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    cursor: grab;
+  }
+  [data-interativo][data-arrastando] [data-mapa-svg],
+  [data-interativo][data-arrastando] .municipios :global(path) {
+    cursor: grabbing;
+  }
+  [data-interativo] .estados path {
+    cursor: zoom-in;
+  }
+  @media (hover: hover) {
+    [data-interativo]:not([data-arrastando]) .estados path:hover {
+      fill: rgb(20 25 31 / 0.08);
+    }
+  }
+
+  /* Rótulo do estado ou município sob o mouse/dedo: como o nome do lugar, menor */
+  .mapa :global(.rotulo-mapa) {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    width: max-content;
+    max-width: min(14rem, calc(100% - var(--alvo) - 2.5rem));
+    padding: 0.125rem 0.5rem 0.1875rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+    transform: translate(-50%, calc(-100% - 0.375rem));
+    pointer-events: none;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+    text-transform: uppercase;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .mapa :global(.rotulo-mapa[hidden]) {
+    display: none;
+  }
+  .mapa :global(.dica-toque) {
+    font-family: var(--fonte-texto);
+    font-weight: 400;
+    font-size: 0.8125rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--tinta-suave);
+  }
+  .mapa :global(.dica-toque:empty) {
+    display: none;
+  }
+
+  /* Botões de zoom: uma coluna de quadrinhos no canto de cima à direita; no celular o Brasil inteiro
+     ocupa a altura do quadro e a coluna cabe no mar ao lado do Nordeste */
+  .mapa :global(.controles) {
+    position: absolute;
+    z-index: 2;
+    top: var(--e-3);
+    right: var(--e-3);
+    display: flex;
+    flex-direction: column;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .mapa :global(.controles button) {
+    display: grid;
+    place-items: center;
+    min-width: var(--alvo);
+    height: var(--alvo);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--tinta);
+    cursor: pointer;
+  }
+  .mapa :global(.controles button + button) {
+    border-top: var(--fio);
+  }
+  .mapa :global(.controles svg) {
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: square;
+  }
+  .mapa :global(.controles .brasil svg) {
+    width: 1.375rem;
+    height: 1.375rem;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  @media (hover: hover) {
+    .mapa :global(.controles button:hover:not([aria-disabled='true'])) {
+      background: var(--tinta);
+      color: var(--papel-claro);
+    }
+  }
+  .mapa :global(.controles button:active:not([aria-disabled='true'])) {
+    background: var(--tinta);
+    color: var(--papel-claro);
+  }
+  .mapa :global(.controles button[aria-disabled='true']) {
+    color: color-mix(in oklab, var(--tinta) 35%, var(--papel-claro));
+    cursor: default;
+  }
+  .mapa :global(.controles button:focus-visible) {
+    position: relative;
+    z-index: 1;
+    outline-offset: 0;
+  }
+
+  .mapa :global(.aviso-mapa) {
+    position: absolute;
+    z-index: 2;
+    top: var(--e-3);
+    left: var(--e-3);
+    max-width: min(20rem, calc(100% - var(--alvo) - 2 * var(--e-3) - var(--e-2)));
+    margin: 0;
+    padding: 0.25rem 0.5rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+    font-size: var(--t-pequeno);
+    line-height: 1.35;
+  }
+  .mapa :global(.aviso-mapa:empty) {
+    display: none;
+  }
+  .mapa :global(.aviso-mapa[data-tipo='erro']) {
+    border-width: 2px;
+  }
+
+  .mapa :global(.dica-gesto) {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    top: 50%;
+    margin: 0;
+    padding: 0.375rem 0.75rem;
+    background: var(--tinta);
+    color: var(--papel-claro);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    white-space: nowrap;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    transition: opacity var(--dur-curta) ease-out;
+  }
+  .mapa :global(.dica-gesto[hidden]) {
+    display: block;
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .veu,
+    .municipios,
+    .mapa :global(.dica-gesto) {
+      transition: none;
+    }
   }
 
   @media (min-width: 60rem) {

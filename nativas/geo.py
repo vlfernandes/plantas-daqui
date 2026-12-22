@@ -59,6 +59,20 @@ def caminho_svg(geometria: dict, casas: int = 1) -> str:
     return "".join(partes)
 
 
+def caminho_linhas(colecao: dict, casas: int = 1) -> str:
+    """GeometryCollection de LineString/MultiLineString (saída do `-innerlines` do mapshaper) -> `d` aberto."""
+    linhas = []
+    for g in colecao["geometries"]:
+        if g["type"] == "LineString":
+            linhas.append(g["coordinates"])
+        elif g["type"] == "MultiLineString":
+            linhas.extend(g["coordinates"])
+        else:
+            raise ValueError(f"geometria não suportada: {g['type']}")
+    return "".join("M" + "L".join(f"{x:.{casas}f},{y:.{casas}f}" for x, y in (projetar(lon, lat) for lon, lat in l))
+                   for l in linhas)
+
+
 # Atributo `Bioma` do shapefile do IBGE (Biomas_250mil, UTF-8) -> nome usado no site.
 BIOMAS = ("Amazônia", "Caatinga", "Cerrado", "Mata Atlântica", "Pampa", "Pantanal")
 
@@ -90,8 +104,11 @@ def _pontos(geometria: dict):
                 yield projetar(lon, lat)
 
 
-def montar_malha_estados(geojson: dict) -> dict:
-    """{viewBox, estados: {UF: d}} a partir da malha de estados do IBGE (`codarea` = código numérico da UF)."""
+def montar_malha_estados(geojson: dict, divisas: dict | None = None) -> dict:
+    """{viewBox, estados: {UF: d}[, divisas: d]} a partir da malha de estados do IBGE (`codarea` = código da UF).
+
+    `divisas`: só as linhas entre dois estados (`-innerlines` sobre a mesma malha simplificada), para o mapa
+    desenhar as divisas sem repetir o litoral, que já vem mais fino no contorno dos biomas."""
     from nativas.ibge import UF_POR_CODIGO
 
     estados = {}
@@ -100,7 +117,10 @@ def montar_malha_estados(geojson: dict) -> dict:
     faltam = set(UF_POR_CODIGO.values()) - set(estados)
     if faltam:
         raise ValueError(f"estados ausentes na malha: {sorted(faltam)}")
-    return {"viewBox": PROJECAO["viewBox"], "estados": {u: estados[u] for u in sorted(estados)}}
+    malha = {"viewBox": PROJECAO["viewBox"], "estados": {u: estados[u] for u in sorted(estados)}}
+    if divisas is not None:
+        malha["divisas"] = caminho_linhas(divisas)
+    return malha
 
 
 def montar_malha_uf(uf: str, geojson: dict) -> dict:

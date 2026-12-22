@@ -55,3 +55,19 @@ export function suavizar(t: number): number {
   const u = Math.min(1, Math.max(0, t));
   return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
 }
+
+/** Ponto do mapa → pixels do quadro (o viewBox sempre tem a proporção do quadro, então a escala é direta). */
+export function pontoNaTela(
+  c: Caixa,
+  ponto: readonly [number, number],
+  tela: { w: number; h: number },
+): [number, number] {
+  return [((ponto[0] - c.x) / c.w) * tela.w, ((ponto[1] - c.y) / c.h) * tela.h];
+}
+
+/** Caixa com folga (fração de cada lado) e na proporção do quadro, com o mesmo centro. */
+export function centralizarEm(c: Caixa, aspecto: number, folga = 0.08): Caixa {
+  const w = c.w * (1 + 2 * folga);
+  const h = c.h * (1 + 2 * folga);
+  return ajustarAspecto({ x: c.x - c.w * folga, y: c.y - c.h * folga, w, h }, aspecto);
+}

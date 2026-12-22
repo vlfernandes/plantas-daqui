@@ -115,11 +115,20 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     .inicio[data-estado='achado'] .carta :global(.coordenadas) {
       display: none;
     }
+    /* quadro baixo: os botões de zoom em linha */
+    .inicio[data-estado='achado'] .carta :global(.controles) {
+      flex-direction: row;
+    }
+    .inicio[data-estado='achado'] .carta :global(.controles button + button) {
+      border-top: 0;
+      border-left: var(--fio);
+    }
     .inicio[data-estado='achado'] .carta :global(.mapa) {
       min-height: 0;
-      /* ponta do alfinete acima do quadro de legenda e à esquerda, para o nome do lugar caber */
+      /* ponta do alfinete acima do quadro de legenda e à esquerda, para o nome do lugar caber
+         entre ela e os botões de zoom (canto de cima à direita) */
       --pin-x: 0.22;
-      --pin-y: 0.52;
+      --pin-y: 0.64;
     }
     /* nomes longos ("Vila Bela da Santíssima Trindade · MT") quebram em vez de sair do quadro */
     .inicio[data-estado='achado'] .carta :global(.nome-lugar) {

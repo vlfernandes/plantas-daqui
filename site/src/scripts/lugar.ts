@@ -25,6 +25,8 @@ export type ControleLugar = {
   dizer: (texto: string, tipo?: 'info' | 'erro') => void;
   /** Resolve um CEP como se a pessoa tivesse enviado o formulário. */
   enviarCep: (valor: string) => Promise<void>;
+  /** Mostra um município escolhido fora do formulário (no mapa), pelo mesmo caminho. */
+  escolher: (m: Municipio) => void;
 };
 
 let indice: IndiceCidades | null = null;
@@ -305,5 +307,14 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
     mostrarCidade(true, true);
   });
 
-  return { dizer, enviarCep };
+  function escolherFora(m: Municipio) {
+    cep.value = ''; // o CEP e a cidade digitados não descrevem mais o lugar mostrado
+    cep.removeAttribute('aria-invalid');
+    cidade.value = '';
+    mostrarCidade(false);
+    confirmacao.hidden = true;
+    void opcoes.mostrar(m, atualDe(++pedido));
+  }
+
+  return { dizer, enviarCep, escolher: escolherFora };
 }

@@ -1,6 +1,7 @@
 // Início: CEP, cidade ou localização → município → mapa aproxima, alfinete cai, bioma acende,
 // legenda sobe. O estado final é escrito no DOM antes de animar: se a animação falhar ou for
-// pulada (reduzir movimento), o conteúdo já está lá.
+// pulada (reduzir movimento), o conteúdo já está lá. O mapa (zoom, gestos, municípios) é de
+// scripts/mapaInterativo.ts; escolher a cidade no mapa passa pelo mesmo caminho do formulário.
 import { lembrarBioma } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
 import { carregarJson } from '../lib/dados';
@@ -9,18 +10,12 @@ import { ordenarRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
 import { creditoFoto, fotoPequena } from '../lib/rotulos';
 import type { Bioma, Municipio, PlantaInicio } from '../lib/tipos';
-import {
-  ajustarAspecto,
-  escreverCaixa,
-  interpolarCaixa,
-  lerCaixa,
-  posicionar,
-  suavizar,
-  type Caixa,
-} from '../lib/zoom';
-import { ligarFormLugar, q } from './lugar';
+import { ajustarAspecto, lerCaixa, posicionar, type Caixa } from '../lib/zoom';
+import { ligarFormLugar, municipios, q } from './lugar';
+import { ligarMapa } from './mapaInterativo';
 
 const RAIO_KM = 260; // meia largura do quadro final: o município e o entorno do bioma
+const MENOR_KM = 25; // o mapa aproxima até um quadro de ~25 km de largura
 
 /* Tempos da sequência (ms) */
 const T = {
@@ -77,7 +72,6 @@ function iniciar() {
   const rVer = q<HTMLAnchorElement>(legenda, '[data-r-ver]');
   const rVerTexto = q<HTMLElement>(legenda, '[data-r-ver-texto]');
 
-  const caixaBrasil = lerCaixa(svg.getAttribute('viewBox') ?? '0 0 800 800');
   /** Onde a ponta do alfinete fica no quadro (frações), lido do CSS (--pin-x/--pin-y por layout). */
   const pin = (): [number, number] => {
     const s = getComputedStyle(figura);
@@ -86,34 +80,47 @@ function iniciar() {
     return [Number.isFinite(x) ? x : 0.5, Number.isFinite(y) ? y : 0.45];
   };
 
-  const { dizer } = ligarFormLugar(form, {
+  const controle = ligarFormLugar(form, {
     preaquecer: () => void plantas().catch(() => {}),
     mostrar: (m, atual) => mostrar(m, atual),
   });
+  const { dizer } = controle;
 
   /* ----- mapa ----- */
 
   let caixaFinal: Caixa | null = null; // caixa do lugar (antes de ajustar ao quadro)
   let pontoFinal: [number, number] | null = null;
-  let quadro = 0; // requestAnimationFrame em curso
   let animacoes: Animation[] = [];
   let tingir = 0;
+  let porMapa = false; // a próxima chamada de mostrar() veio de um toque no mapa
 
-  const aspecto = () => {
-    const r = svg.getBoundingClientRect();
-    return r.width > 0 && r.height > 0 ? r.width / r.height : 1;
-  };
-  const caixaAtual = (): Caixa => lerCaixa(svg.getAttribute('viewBox') ?? escreverCaixa(caixaBrasil));
-  // o SVG usa xMidYMin: sem lugar, o Brasil fica no alto e a legenda ocupa o pé
-  const brasilNoQuadro = () => ajustarAspecto(caixaBrasil, aspecto(), 0);
+  const mapa = ligarMapa(figura, {
+    minW: (MENOR_KM / 111.32) * proj.k,
+    municipios,
+    escolher: (m) => {
+      porMapa = true;
+      controle.escolher(m);
+    },
+    // Se o quadro mudar de forma (girar o celular), o lugar continua no alfinete, a não ser que a
+    // pessoa já tenha mexido no mapa.
+    reenquadrar: () =>
+      svg.dataset.estado === 'achado' &&
+      caixaFinal &&
+      pontoFinal &&
+      !mapa.mexido &&
+      !animacoes.some((a) => a.playState === 'running')
+        ? destinoNoQuadro()
+        : null,
+  });
+
   function destinoNoQuadro(): Caixa {
-    const c = ajustarAspecto(caixaFinal!, aspecto());
+    const c = ajustarAspecto(caixaFinal!, mapa.aspecto());
     const [fx, fy] = pin();
     return posicionar(c, pontoFinal!, fx, fy);
   }
 
   function pararTudo() {
-    cancelAnimationFrame(quadro);
+    mapa.parar();
     clearTimeout(tingir);
     for (const a of animacoes) a.cancel();
     animacoes = [];
@@ -125,31 +132,14 @@ function iniciar() {
     return a;
   }
 
-  /** Percorre as caixas em sequência com requestAnimationFrame (o viewBox não é animável por CSS). */
-  function viajar(trechos: { de: Caixa; para: Caixa; dur: number }[]) {
-    let i = 0;
-    let inicio = performance.now();
-    const passo = (agora: number) => {
-      if (!svg.isConnected) return;
-      const t = trechos[i];
-      const u = Math.min(1, (agora - inicio) / t.dur);
-      svg.setAttribute('viewBox', escreverCaixa(interpolarCaixa(t.de, t.para, suavizar(u))));
-      if (u < 1) {
-        quadro = requestAnimationFrame(passo);
-      } else if (++i < trechos.length) {
-        inicio = agora;
-        quadro = requestAnimationFrame(passo);
-      }
-    };
-    quadro = requestAnimationFrame(passo);
-  }
-
   function formatarCoord(v: number, pos: string, neg: string) {
     return `${Math.abs(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}° ${v < 0 ? neg : pos}`;
   }
 
   /** Mostra o lugar; devolve false se não mostrou (erro ou busca mais nova no caminho). */
   async function mostrar(m: Municipio, atual: () => boolean): Promise<boolean> {
+    const doMapa = porMapa;
+    porMapa = false;
     const bioma = m.b[0];
     if (!bioma) {
       dizer('Não sabemos o bioma desse município. Tente outro lugar.', 'erro');
@@ -170,7 +160,7 @@ function iniciar() {
       const s = getComputedStyle(p);
       return { fill: s.fill, opacity: s.opacity };
     });
-    const de = caixaAtual();
+    const de = mapa.caixa();
     const vinhaDeUmLugar = svg.dataset.estado === 'achado';
     pararTudo();
     lembrarBioma(slug); // a ficha aberta depois se tinge deste bioma, se a planta for de lá
@@ -182,9 +172,16 @@ function iniciar() {
     raiz.dataset.estado = 'achado';
     caixaFinal = lerCaixa(caixaMunicipio(m, proj, RAIO_KM));
     pontoFinal = projetar(m.lon, m.lat, proj);
-    const para = destinoNoQuadro(); // mede o quadro já com a legenda e o estado novos
+    let para = destinoNoQuadro(); // mede o quadro já com a legenda e o estado novos
+    if (doMapa && de.w < para.w) {
+      // escolhida no mapa já aproximado: só leva a cidade ao alfinete, sem afastar
+      caixaFinal = { ...de };
+      para = destinoNoQuadro();
+    }
     for (const p of biomas) p.classList.toggle('ativo', p.dataset.bioma === slug);
-    svg.setAttribute('viewBox', escreverCaixa(para));
+    mapa.aplicar(para);
+    mapa.marcar(pontoFinal);
+    mapa.destacar(m);
     svg.setAttribute('aria-label', `Mapa dos biomas do Brasil, aproximado em ${m.n}-${m.uf}, no bioma ${bioma}`);
     nomeLugar.textContent = `${m.n} · ${m.uf}`;
     marcador.hidden = false;
@@ -221,17 +218,21 @@ function iniciar() {
       return true;
     }
 
-    // 3. Anima do que estava na tela até o estado final.
-    const brasil = brasilNoQuadro();
-    const trechos = vinhaDeUmLugar
+    // 3. Anima do que estava na tela até o estado final. Se o lugar novo está fora do quadro de
+    // um lugar anterior, a câmera recua ao Brasil antes de mergulhar.
+    const brasil = mapa.casa();
+    const [px, py] = pontoFinal;
+    const fora = px < de.x || px > de.x + de.w || py < de.y || py > de.y + de.h;
+    const recua = vinhaDeUmLugar && fora;
+    const trechos = recua
       ? [
           { de, para: brasil, dur: T.volta },
           { de: brasil, para, dur: T.zoom },
         ]
-      : [{ de: ajustarAspecto(de, aspecto(), 0), para, dur: T.zoom }];
-    svg.setAttribute('viewBox', escreverCaixa(trechos[0].de));
-    viajar(trechos);
-    const extra = vinhaDeUmLugar ? T.volta : 0;
+      : [{ de: ajustarAspecto(de, mapa.aspecto(), 0), para, dur: T.zoom }];
+    mapa.aplicar(trechos[0].de);
+    mapa.viajar(trechos);
+    const extra = recua ? T.volta : 0;
 
     tingir = window.setTimeout(() => {
       if (raiz.isConnected) document.documentElement.dataset.bioma = slug; // a pessoa pode ter saído
@@ -372,13 +373,6 @@ function iniciar() {
           ? 'Ver a planta'
           : `Ver as ${total} plantas`;
   }
-
-  // Se o quadro mudar de forma (girar o celular), o lugar continua centrado no alfinete.
-  new ResizeObserver(() => {
-    if (svg.dataset.estado !== 'achado' || !caixaFinal || !pontoFinal) return;
-    if (animacoes.some((a) => a.playState === 'running')) return;
-    svg.setAttribute('viewBox', escreverCaixa(destinoNoQuadro()));
-  }).observe(figura);
 }
 
 document.addEventListener('astro:page-load', iniciar);

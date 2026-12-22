@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from nativas.geo import montar_malha_estados, montar_malha_uf, projetar
+from nativas.geo import caminho_linhas, montar_malha_estados, montar_malha_uf, projetar
 from nativas.ibge import UF_POR_CODIGO
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -40,6 +40,27 @@ def test_montar_malha_estados_siglas():
         montar_malha_estados({"type": "FeatureCollection", "features": feicoes[:5]})
 
 
+def test_caminho_linhas_line_e_multiline():
+    x0, y0 = projetar(-50, -10)
+    x1, y1 = projetar(-49, -10)
+    linhas = {"type": "GeometryCollection", "geometries": [
+        {"type": "LineString", "coordinates": [[-50, -10], [-49, -10]]},
+        {"type": "MultiLineString", "coordinates": [[[-50, -10], [-49, -10]], [[-50, -10], [-49, -10]]]}]}
+    d = caminho_linhas(linhas)
+    seg = f"M{x0:.1f},{y0:.1f}L{x1:.1f},{y1:.1f}"
+    assert d == seg * 3
+    assert "Z" not in d
+
+
+def test_montar_malha_estados_com_divisas():
+    feicoes = [{"properties": {"codarea": str(c)}, "geometry": _quad(-50, -10)} for c in UF_POR_CODIGO]
+    linhas = {"type": "GeometryCollection", "geometries": [
+        {"type": "LineString", "coordinates": [[-50, -10], [-49, -10]]}]}
+    m = montar_malha_estados({"type": "FeatureCollection", "features": feicoes}, linhas)
+    assert m["divisas"].startswith("M") and "Z" not in m["divisas"]
+    assert "divisas" not in montar_malha_estados({"type": "FeatureCollection", "features": feicoes})
+
+
 @pytest.mark.skipif(not MALHAS.exists(), reason="malhas ainda não geradas")
 def test_malhas_geradas_cobrem_exatamente_os_municipios_do_site():
     site = {m["g"] for m in json.loads((RAIZ / "site" / "dados" / "municipios.json").read_text(encoding="utf-8"))}
@@ -52,4 +73,7 @@ def test_malhas_geradas_cobrem_exatamente_os_municipios_do_site():
     assert len(ids) == len(set(ids))
     assert set(ids) == site
     assert not {4300001, 4300002} & set(ids)
-    assert len(json.loads((MALHAS / "estados.json").read_text(encoding="utf-8"))["estados"]) == 27
+    estados = json.loads((MALHAS / "estados.json").read_text(encoding="utf-8"))
+    assert len(estados["estados"]) == 27
+    # divisas: só as linhas entre estados (o litoral vem do contorno dos biomas, em mapa.json)
+    assert estados["divisas"].startswith("M") and "Z" not in estados["divisas"]
