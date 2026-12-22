@@ -18,7 +18,7 @@ import {
   REGRA_CURADA,
   REGRA_PETS,
   regraCalcada,
-  mesAno,
+  rotuloData,
   type Frase,
   type Versao,
 } from '../lib/sobre';
@@ -114,13 +114,13 @@ const n = (x: number) => x.toLocaleString('pt-BR');
 
     <section class="secao" id="dados" aria-labelledby="titulo-dados">
       <h2 id="titulo-dados">De quando são os dados</h2>
-      <p>Cada base entrou no site na data abaixo. Se algo mudou depois, ainda não está aqui.</p>
+      <p>Estas são as bases que o site usa, com a data de cada uma. O que mudou depois delas ainda não está aqui.</p>
       <ul class="versoes">
         {versoes.map((v) => (
           <li>
             <a href={v.url}>{v.nome}</a>
             <span class="versao-data">
-              <time datetime={v.data}>{mesAno(v.data)}</time>{v.detalhe ? ` · ${v.detalhe}` : ''}
+              <time datetime={v.data}>{rotuloData(v.tipo, v.data)}</time>{v.detalhe ? ` · ${v.detalhe}` : ''}
             </span>
           </li>
         ))}

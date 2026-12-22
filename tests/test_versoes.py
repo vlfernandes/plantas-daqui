@@ -5,23 +5,39 @@ import subprocess
 import pytest
 
 from nativas.versoes import (data_biomas, data_malhas, data_primeira_aparicao, montar_versoes,
-                             versao_flora)
+                             sem_data, versao_flora)
 
 
 def _e(id, data, **kw):
-    return {"id": id, "nome": id.upper(), "data": data, "url": f"https://x/{id}", **kw}
+    return {"id": id, "nome": id.upper(), "tipo": "baixada", "data": data, "url": f"https://x/{id}", **kw}
 
 
 def test_montar_versoes_descarta_item_sem_data_e_mantem_ordem():
     saida = montar_versoes([_e("b", "2026-12-20"), _e("sem", None), _e("a", "2026-01-02", detalhe="v1")])
     assert [v["id"] for v in saida] == ["b", "a"]
-    assert saida[1] == {"id": "a", "nome": "A", "data": "2026-01-02", "detalhe": "v1", "url": "https://x/a"}
+    assert saida[1] == {"id": "a", "nome": "A", "tipo": "baixada", "data": "2026-01-02", "detalhe": "v1",
+                        "url": "https://x/a"}
     assert "detalhe" not in saida[0]
 
 
 def test_montar_versoes_data_deve_ser_iso():
     with pytest.raises(ValueError):
         montar_versoes([_e("a", "20/12/2026")])
+
+
+@pytest.mark.parametrize("ruim", ["2026-12-20 lixo", "2026-12-2", "x2026-12-20", "2026-12-20T11:28"])
+def test_montar_versoes_iso_vale_para_a_string_toda(ruim):
+    with pytest.raises(ValueError):
+        montar_versoes([_e("a", ruim)])
+
+
+def test_montar_versoes_exige_tipo_conhecido():
+    with pytest.raises(ValueError):
+        montar_versoes([{**_e("a", "2026-12-20"), "tipo": "inventada"}])
+
+
+def test_sem_data_lista_o_que_foi_descartado():
+    assert sem_data([_e("a", "2026-12-20"), _e("b", None)]) == ["b"]
 
 
 def test_montar_versoes_aceita_data_hora_e_corta_no_dia():
@@ -69,3 +85,18 @@ def test_data_primeira_aparicao_usa_historico_do_git(tmp_path):
     assert data_primeira_aparicao(tmp_path, "novo", ["f.yaml"]) == "2026-12-21"
     assert data_primeira_aparicao(tmp_path, "velho", ["f.yaml"]) is not None
     assert data_primeira_aparicao(tmp_path, "nunca", ["f.yaml"]) is None
+
+
+def test_data_primeira_aparicao_nao_confunde_ids_com_o_mesmo_prefixo(tmp_path):
+    def git(*a):
+        subprocess.run(["git", "-C", str(tmp_path), *a], check=True, capture_output=True)
+    git("init", "-q")
+    arq = tmp_path / "f.yaml"
+    arq.write_text("- id: aspca-plantas-2\n", encoding="utf-8")
+    git("add", ".")
+    git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "a", "--date=2026-12-20T10:00:00")
+    arq.write_text("- id: aspca-plantas-2\n- id: aspca-plantas\n", encoding="utf-8")
+    git("add", ".")
+    git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "b", "--date=2026-12-21T10:00:00")
+    assert data_primeira_aparicao(tmp_path, "aspca-plantas", ["f.yaml"]) == "2026-12-21"
+    assert data_primeira_aparicao(tmp_path, "aspca-plantas-2", ["f.yaml"]) == "2026-12-20"

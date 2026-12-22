@@ -13,7 +13,9 @@ import subprocess
 from contextlib import closing
 from pathlib import Path
 
-ISO = re.compile(r"^\d{4}-\d{2}-\d{2}")
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}(\.\d+)?)?$")
+# O que a data significa (o site escreve o rótulo): baixada, edicao, consultada, revisada, atualizada.
+TIPOS = ("baixada", "edicao", "consultada", "revisada", "atualizada")
 
 
 def montar_versoes(entradas: list[dict]) -> list[dict]:
@@ -24,12 +26,19 @@ def montar_versoes(entradas: list[dict]) -> list[dict]:
             continue
         if not ISO.match(e["data"]):
             raise ValueError(f"data fora do formato ISO em {e['id']}: {e['data']}")
-        item = {"id": e["id"], "nome": e["nome"], "data": e["data"][:10]}
+        if e.get("tipo") not in TIPOS:
+            raise ValueError(f"tipo de data desconhecido em {e['id']}: {e.get('tipo')}")
+        item = {"id": e["id"], "nome": e["nome"], "tipo": e["tipo"], "data": e["data"][:10]}
         if e.get("detalhe"):
             item["detalhe"] = e["detalhe"]
         item["url"] = e["url"]
         saida.append(item)
     return saida
+
+
+def sem_data(entradas: list[dict]) -> list[str]:
+    """Ids das entradas que `montar_versoes` vai descartar por falta de data."""
+    return [e["id"] for e in entradas if not e.get("data")]
 
 
 def versao_flora(db: Path, eml: Path) -> dict:
@@ -69,7 +78,8 @@ def _git(raiz: Path, *args: str) -> str:
 
 def data_primeira_aparicao(raiz: Path, id_fonte: str, arquivos: list[str]) -> str | None:
     """Data do commit que primeiro trouxe `id: <id_fonte>` a algum dos `arquivos` (histórico do git)."""
-    saida = _git(raiz, "log", "--reverse", "--format=%as", f"-Sid: {id_fonte}", "--", *arquivos).split()
+    saida = _git(raiz, "log", "--reverse", "--format=%as", "-E", f'-G^(- id: {re.escape(id_fonte)}|\\s*"id": "{re.escape(id_fonte)}",?)$',
+                  "--", *arquivos).split()
     return saida[0] if saida else None
 
 

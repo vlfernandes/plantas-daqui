@@ -135,29 +135,31 @@ def gerar_versoes(raiz: Path, catalogo: Path, raw: Path, curadoria: Path, saida:
     """site/dados/versoes.json: de quando é cada base. Lê o que está em data/ (fora do git) na hora da exportação."""
     from nativas.ficha import carregar_fontes
     from nativas.versoes import (data_arquivo, data_biomas, data_malhas, data_primeira_aparicao,
-                                 data_ultimo_commit, montar_versoes, versao_flora)
+                                 data_ultimo_commit, montar_versoes, sem_data, versao_flora)
 
     flora = versao_flora(catalogo, raw / "flora" / "eml.xml")
     fontes = carregar_fontes(curadoria / "fontes.yaml")
 
     def consultada(id_fonte: str, nome: str) -> dict:
-        return {"id": id_fonte, "nome": nome, "url": fontes[id_fonte].url,
+        return {"id": id_fonte, "nome": nome, "tipo": "consultada", "url": fontes[id_fonte].url,
                 "data": data_primeira_aparicao(raiz, id_fonte, FONTES_ARQUIVOS)}
 
     entradas = [
-        {"id": "flora", "nome": "Flora e Funga do Brasil (lista de espécies)", **flora},
-        {"id": "biomas", "nome": "Mapa de biomas do IBGE (1:250.000)", "data": data_biomas(raw / "biomas_250mil"),
-         "url": URL_IBGE_BIOMAS},
-        {"id": "malhas", "nome": "Malhas de estados e municípios do IBGE", "data": data_malhas(raw / "malhas"),
-         "url": URL_IBGE_MALHAS},
-        {"id": "fotos", "nome": "Fotos do iNaturalist (última atualização)",
+        {"id": "flora", "nome": "Flora e Funga do Brasil (lista de espécies)", "tipo": "baixada", **flora},
+        {"id": "biomas", "nome": "Mapa de biomas do IBGE (1:250.000)", "tipo": "edicao",
+         "data": data_biomas(raw / "biomas_250mil"), "url": URL_IBGE_BIOMAS},
+        {"id": "malhas", "nome": "Malhas de estados e municípios do IBGE", "tipo": "baixada",
+         "data": data_malhas(raw / "malhas"), "url": URL_IBGE_MALHAS},
+        {"id": "fotos", "nome": "Fotos do iNaturalist", "tipo": "atualizada",
          "data": data_arquivo(raw / "fotos_catalogo.json"), "url": URL_FOTOS},
-        {"id": "fichas", "nome": "Fichas de cultivo (última revisão)",
+        {"id": "fichas", "nome": "Fichas de cultivo", "tipo": "revisada",
          "data": data_ultimo_commit(raiz, "curadoria/fichas"), "url": "#curada"},
-        consultada("aspca-plantas", "ASPCA: plantas tóxicas e não tóxicas (consultada em)"),
-        consultada("msd-vet-plantas", "Manual Veterinário MSD: plantas tóxicas (consultada em)"),
-        consultada("mma-portaria-1783-2026", "Portaria MMA 1.783/2026: espécies ameaçadas (consultada em)"),
+        consultada("aspca-plantas", "ASPCA: plantas tóxicas e não tóxicas"),
+        consultada("msd-vet-plantas", "Manual Veterinário MSD: plantas tóxicas"),
+        consultada("mma-portaria-1783-2026", "Portaria MMA 1.783/2026: espécies ameaçadas"),
     ]
+    for id_ in sem_data(entradas):
+        print(f"AVISO: versoes.json sem data para '{id_}'; a entrada foi omitida", file=sys.stderr)
     versoes = montar_versoes(entradas)
     (saida / "versoes.json").write_text(json.dumps(versoes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return versoes

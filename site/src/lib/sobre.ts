@@ -137,7 +137,8 @@ export function agruparFontes(fontes: readonly Fonte[]): { letra: string; fontes
   return [...grupos].map(([letra, fontes]) => ({ letra, fontes })).sort((a, b) => (a.letra === '#' ? 1 : b.letra === '#' ? -1 : a.letra.localeCompare(b.letra)));
 }
 
-export type Versao = { id: string; nome: string; data: string; detalhe?: string; url: string };
+export type TipoData = 'baixada' | 'edicao' | 'consultada' | 'revisada' | 'atualizada';
+export type Versao = { id: string; nome: string; tipo: TipoData; data: string; detalhe?: string; url: string };
 
 const MESES = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
 
@@ -145,4 +146,17 @@ const MESES = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', '
 export function mesAno(iso: string): string {
   const [ano, mes] = iso.split('-');
   return `${MESES[Number(mes) - 1]} ${ano}`;
+}
+
+const ROTULO_DATA: Record<TipoData, string> = {
+  baixada: 'download em',
+  edicao: 'edição de',
+  consultada: 'consulta em',
+  revisada: 'revisão em',
+  atualizada: 'atualização em',
+};
+
+/** "download em dez. 2026", "edição de out. 2019"... */
+export function rotuloData(tipo: TipoData, iso: string): string {
+  return `${ROTULO_DATA[tipo]} ${mesAno(iso)}`;
 }

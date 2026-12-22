@@ -2,6 +2,7 @@
  {
   "id": "flora",
   "nome": "Flora e Funga do Brasil (lista de espécies)",
+  "tipo": "baixada",
   "data": "2026-12-20",
   "detalhe": "versão 393.434 do recurso",
   "url": "https://ipt.jbrj.gov.br/jbrj/archive.do?r=lista_especies_flora_brasil"
@@ -9,42 +10,49 @@
  {
   "id": "biomas",
   "nome": "Mapa de biomas do IBGE (1:250.000)",
+  "tipo": "edicao",
   "data": "2019-10-01",
   "url": "https://www.ibge.gov.br/geociencias/informacoes-ambientais/vegetacao/15842-biomas.html"
  },
  {
   "id": "malhas",
   "nome": "Malhas de estados e municípios do IBGE",
+  "tipo": "baixada",
   "data": "2026-12-22",
   "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3"
  },
  {
   "id": "fotos",
-  "nome": "Fotos do iNaturalist (última atualização)",
+  "nome": "Fotos do iNaturalist",
+  "tipo": "atualizada",
   "data": "2026-12-22",
   "url": "https://www.inaturalist.org/"
  },
  {
   "id": "fichas",
-  "nome": "Fichas de cultivo (última revisão)",
+  "nome": "Fichas de cultivo",
+  "tipo": "revisada",
   "data": "2026-12-21",
   "url": "#curada"
  },
  {
   "id": "aspca-plantas",
-  "nome": "ASPCA: plantas tóxicas e não tóxicas (consultada em)",
+  "nome": "ASPCA: plantas tóxicas e não tóxicas",
+  "tipo": "consultada",
   "data": "2026-12-20",
   "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants"
  },
  {
   "id": "msd-vet-plantas",
-  "nome": "Manual Veterinário MSD: plantas tóxicas (consultada em)",
+  "nome": "Manual Veterinário MSD: plantas tóxicas",
+  "tipo": "consultada",
   "data": "2026-12-20",
   "url": "https://www.msdvetmanual.com/pt/toxicology/plantas-venenosas/plantas-dom%C3%A9sticas-e-ornamentais-t%C3%B3xicas-para-animais"
  },
  {
   "id": "mma-portaria-1783-2026",
-  "nome": "Portaria MMA 1.783/2026: espécies ameaçadas (consultada em)",
+  "nome": "Portaria MMA 1.783/2026: espécies ameaçadas",
+  "tipo": "consultada",
   "data": "2026-12-20",
   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/mma-n-1.783-de-26-de-outubro-de-2026-740664196"
  }
