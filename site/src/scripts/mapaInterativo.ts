@@ -17,6 +17,8 @@ import {
   areasLivres,
   arrastar,
   encaixar,
+  LIMIAR_ESTADO,
+  limiarDoEstado,
   limitar,
   nivelDaCaixa,
   textosMapa,
@@ -74,6 +76,8 @@ export type ControleMapa = {
   marcar(ponto: readonly [number, number] | null): void;
   /** Carrega a UF do município e desenha o contorno dele. */
   destacar(m: Municipio): void;
+  /** Esquece a cidade escolhida: tira o contorno dela (o alfinete sai com marcar(null)). */
+  esquecer(): void;
   /** Sai do modo de explorar (o início chama ao mostrar um lugar). */
   encerrarExploracao(): void;
   /** A pessoa mexeu no mapa desde a última viagem do início. */
@@ -162,7 +166,24 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   };
   medir();
   const aspecto = () => tela.w / tela.h;
-  const casa = () => ajustarAspecto(caixaBrasil, aspecto(), 0);
+  /** Retângulo de um elemento em px do quadro, com folga de 8 px. */
+  const noQuadro = (e: Element): Retangulo => {
+    const r = svg.getBoundingClientRect();
+    const b = e.getBoundingClientRect();
+    return { x: b.left - r.left - 8, y: b.top - r.top - 8, w: b.width + 16, h: b.height + 16 };
+  };
+  // O Brasil inteiro, fora do que pousa sobre o mapa (a legenda no computador): numa tela baixa a
+  // legenda cobriria o Sul e PR, SC e RS não dariam para clicar.
+  const casa = () => {
+    const base = ajustarAspecto(caixaBrasil, aspecto(), 0);
+    const sobre = (op.obstaculos?.() ?? []).map(noQuadro);
+    if (!sobre.length) return base;
+    const livre = encaixar(caixaBrasil, tela, areasLivres(tela, sobre), 0.01);
+    return livre.w > base.w ? livre : base;
+  };
+  // limiar do nível estado: sobe ao entrar num estado grande e volta ao padrão no nível Brasil
+  let limiar = LIMIAR_ESTADO;
+  const nivel = (c: Caixa) => nivelDaCaixa(c, limiar);
 
   let regioes: Caixa[] | null = null; // caixas dos estados (getBBox), medidas uma vez
   const lim = (): Limites => {
@@ -197,7 +218,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
           ? tela.w - controles.offsetWidth - 18
           : tela.w;
       rotulo.style.left = `${Math.min(direita - meia, Math.max(meia, x))}px`;
-      const teto = trilha.hidden || nivelDaCaixa(atual) !== 'estado' ? 0 : trilha.offsetTop + trilha.offsetHeight;
+      const teto = trilha.hidden || nivel(atual) !== 'estado' ? 0 : trilha.offsetTop + trilha.offsetHeight;
       rotulo.style.top = `${Math.max(teto + rotulo.offsetHeight + 12, y)}px`;
     }
   }
@@ -213,10 +234,11 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   function aplicar(c: Caixa) {
     atual = c;
     svg.setAttribute('viewBox', escreverCaixa(c));
-    const nivel = nivelDaCaixa(c);
-    if (figura.dataset.nivel !== nivel) {
-      figura.dataset.nivel = nivel;
-      if (nivel === 'brasil' && !viajando) explorar(false); // afastou com a pinça ou o botão −
+    const n = nivel(c);
+    if (n === 'brasil' && !viajando) limiar = LIMIAR_ESTADO; // no meio de uma viagem, só no fim
+    if (figura.dataset.nivel !== n) {
+      figura.dataset.nivel = n;
+      if (n === 'brasil' && !viajando) explorar(false); // afastou com a pinça ou o botão −
     }
     // fio dos municípios: mais leve com o estado inteiro na tela, mais firme bem perto
     const escala = caixaBrasil.w / Math.min(c.w, c.h);
@@ -245,7 +267,10 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     if (!trechos.length) return;
     const terminar = () => {
       viajando = false;
-      if (nivelDaCaixa(atual) === 'brasil') explorar(false); // chegou ao Brasil pelo botão −
+      if (nivel(atual) === 'brasil') {
+        limiar = LIMIAR_ESTADO;
+        explorar(false); // chegou ao Brasil pelo botão −
+      }
       aoTerminar?.();
     };
     if (movimentoReduzido()) {
@@ -296,11 +321,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
 
   /** Retângulos (px do quadro) cobertos por botões, trilha e legenda. */
   function obstaculos(): Retangulo[] {
-    const r = svg.getBoundingClientRect();
-    const rel = (e: Element) => {
-      const b = e.getBoundingClientRect();
-      return { x: b.left - r.left - 8, y: b.top - r.top - 8, w: b.width + 16, h: b.height + 16 };
-    };
+    const rel = noQuadro;
     // a trilha ainda pode estar escondida (o estado carrega depois): reserva o lugar dela
     const reservaTrilha = { x: 0, y: 0, w: Math.min(260, tela.w * 0.6), h: 12 + 44 + 8 };
     return [rel(controles), reservaTrilha, ...(op.obstaculos?.() ?? []).map(rel)];
@@ -402,9 +423,19 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
 
   /** Depois de um gesto: com o mapa perto, o foco segue o estado sob o centro do quadro. */
   function revisarFoco() {
-    if (nivelDaCaixa(atual) !== 'estado') return;
+    if (nivel(atual) !== 'estado') return;
     const cx = atual.x + atual.w / 2;
     const cy = atual.y + atual.h / 2;
+    // o estado que a pessoa escolheu (ou que está carregando) segura o foco enquanto o meio dele
+    // estiver no quadro: encaixado ao lado da legenda, o centro do quadro pode cair no vizinho
+    const segura = focoUf ?? carregandoUf;
+    const pSegura = segura ? estados.find((p) => p.dataset.uf === segura) : undefined;
+    if (pSegura) {
+      const b = pSegura.getBBox();
+      const mx = b.x + b.width / 2;
+      const my = b.y + b.height / 2;
+      if (mx > atual.x && mx < atual.x + atual.w && my > atual.y && my < atual.y + atual.h) return;
+    }
     const focado = focoUf ? estados.find((p) => p.dataset.uf === focoUf) : undefined;
     if (focado) {
       const pt = new DOMPoint(cx, cy);
@@ -425,7 +456,18 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     const b = p.getBBox();
     const alvo = { x: b.x, y: b.y, w: b.width, h: b.height };
     // o estado cabe na parte do quadro que não está sob a legenda, os botões ou a trilha
-    const destino = limitar(encaixar(alvo, tela, areasLivres(tela, obstaculos()), 0.04), lim());
+    let destino = limitar(encaixar(alvo, tela, areasLivres(tela, obstaculos()), 0.04), lim());
+    // estado grande (Amazonas): o limiar sobe até o enquadramento dele; se nem assim couber,
+    // aproxima no centro do estado até o limiar, para os municípios aparecerem
+    const brasil = Math.min(casa().w, casa().h);
+    limiar = limiarDoEstado(destino, brasil);
+    const menor = Math.min(destino.w, destino.h);
+    if (menor > limiar) {
+      const f = (limiar * 0.98) / menor;
+      const cx = alvo.x + alvo.w / 2;
+      const cy = alvo.y + alvo.h / 2;
+      destino = limitar({ x: cx - (destino.w * f) / 2, y: cy - (destino.h * f) / 2, w: destino.w * f, h: destino.h * f }, lim());
+    }
     // perto de um estado vizinho, tocar nele só troca o foco (nunca afasta)
     if (destino.w < atual.w * 0.98) irPara(destino, T_ESTADO);
     else mexido = true;
@@ -493,7 +535,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   function tocar(alvo: EventTarget | null, tipo: string, onde?: Ponto) {
     const el = alvo instanceof Element ? alvo : null;
     const muni = el?.closest<SVGPathElement>('[data-id]');
-    if (muni && nivelDaCaixa(atual) === 'estado') {
+    if (muni && nivel(atual) === 'estado') {
       const id = Number(muni.dataset.id);
       if (tipo !== 'touch' || realceId === id) {
         escolherId(id);
@@ -605,7 +647,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   function pairar(alvo: EventTarget | null) {
     const el = alvo instanceof Element ? alvo : null;
     const muni = el?.closest<SVGPathElement>('[data-id]');
-    if (muni && nivelDaCaixa(atual) === 'estado') {
+    if (muni && nivel(atual) === 'estado') {
       realcar(Number(muni.dataset.id));
       return;
     }
@@ -823,6 +865,11 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       posicionar();
     },
     encerrarExploracao: () => explorar(false),
+    esquecer() {
+      escolhidoId = null;
+      escolhido.removeAttribute('d');
+      atualizarTrilha();
+    },
     destacar(m) {
       escolhidoId = m.g;
       atualizarTrilha(); // o início acabou de mostrar o lugar

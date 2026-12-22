@@ -6,6 +6,7 @@ import {
   arrastar,
   encaixar,
   LIMIAR_ESTADO,
+  limiarDoEstado,
   limitar,
   nivelDaCaixa,
   zoomNoPonto,
@@ -139,6 +140,15 @@ describe('nivelDaCaixa', () => {
   it('vale a menor dimensão (quadro baixo e largo do celular)', () => {
     expect(nivelDaCaixa({ x: 0, y: 0, w: 900, h: LIMIAR_ESTADO })).toBe('estado');
     expect(nivelDaCaixa({ x: 0, y: 0, w: 900, h: LIMIAR_ESTADO + 1 })).toBe('brasil');
+  });
+  it('estado grande (Amazonas): o limiar sobe até o enquadramento do estado', () => {
+    const am = { x: 60, y: 120, w: 470, h: 470 };
+    expect(nivelDaCaixa(am)).toBe('brasil');
+    expect(nivelDaCaixa(am, limiarDoEstado(am, 800))).toBe('estado');
+  });
+  it('o limiar do estado nunca passa de 90% do Brasil e nunca desce do padrão', () => {
+    expect(limiarDoEstado({ x: 0, y: 0, w: 900, h: 900 }, 800)).toBe(720);
+    expect(limiarDoEstado({ x: 0, y: 0, w: 100, h: 100 }, 800)).toBe(LIMIAR_ESTADO);
   });
 });
 

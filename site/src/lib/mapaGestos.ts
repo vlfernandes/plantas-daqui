@@ -14,8 +14,17 @@ export type Limites = {
 /** Abaixo desta menor dimensão (unidades do mapa; o Brasil tem 800) o mapa mostra os municípios. */
 export const LIMIAR_ESTADO = 400;
 
-export function nivelDaCaixa(c: Caixa): 'brasil' | 'estado' {
-  return Math.min(c.w, c.h) <= LIMIAR_ESTADO ? 'estado' : 'brasil';
+export function nivelDaCaixa(c: Caixa, limiar = LIMIAR_ESTADO): 'brasil' | 'estado' {
+  return Math.min(c.w, c.h) <= limiar ? 'estado' : 'brasil';
+}
+
+/**
+ * Limiar para o estado escolhido: um estado grande (Amazonas, Pará) enquadrado inteiro passa do
+ * limiar padrão e esconderia os municípios. Sobe até o enquadramento dele (com folga), sem passar
+ * de 90% do Brasil (`brasil`: menor dimensão da caixa do Brasil inteiro).
+ */
+export function limiarDoEstado(destino: Caixa, brasil: number): number {
+  return Math.min(brasil * 0.9, Math.max(LIMIAR_ESTADO, Math.min(destino.w, destino.h) * 1.02));
 }
 
 const entre = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
