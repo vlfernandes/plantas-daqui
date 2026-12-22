@@ -155,14 +155,17 @@ svg {
   outline-color: var(--tinta);
 }
 
-/* Reduzir movimento: animações e transições viram cortes */
+/* Reduzir movimento: animações e transições viram cortes.
+   Transição 0s (não 1ms): com 1ms toda propriedade, até as de layout, muda um quadro
+   depois, e quem mede o layout logo após a mudança lê o valor velho. */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 1ms !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
   html {

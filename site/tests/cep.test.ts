@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { buscarCep } from '../src/lib/cep';
+import { buscarCep, mascararCep } from '../src/lib/cep';
 
 const resp = (corpo: unknown, ok = true) =>
   ({ ok, status: ok ? 200 : 500, json: async () => corpo }) as unknown as Response;
@@ -30,5 +30,17 @@ describe('buscarCep', () => {
     expect(await buscarCep('80010000', vi.fn().mockResolvedValue(resp({}, false)))).toEqual({ ok: false, motivo: 'rede' });
     const ruim = { ok: true, status: 200, json: async () => { throw new SyntaxError('x'); } } as unknown as Response;
     expect(await buscarCep('80010000', vi.fn().mockResolvedValue(ruim))).toEqual({ ok: false, motivo: 'rede' });
+  });
+});
+
+describe('mascararCep', () => {
+  it('formata enquanto digita e corta em 8 dígitos', () => {
+    expect(mascararCep('')).toBe('');
+    expect(mascararCep('8001')).toBe('8001');
+    expect(mascararCep('80010')).toBe('80010');
+    expect(mascararCep('800100')).toBe('80010-0');
+    expect(mascararCep('80010000')).toBe('80010-000');
+    expect(mascararCep('80.010-0009')).toBe('80010-000');
+    expect(mascararCep('abc')).toBe('');
   });
 });

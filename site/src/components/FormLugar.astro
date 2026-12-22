@@ -1,0 +1,291 @@
+---
+// Onde a pessoa mora: CEP (ação principal), cidade e localização como alternativas.
+// Sem JS o formulário envia o CEP para /onde/; cidade e localização só aparecem com JS.
+import { url } from '../lib/rotas';
+---
+
+<form class="lugar" action={url('onde/')} method="get" novalidate data-form-lugar>
+  <label class="rotulo" for="cep">Seu CEP</label>
+  <div class="campo-cep">
+    <input
+      id="cep"
+      name="cep"
+      type="text"
+      inputmode="numeric"
+      autocomplete="postal-code"
+      placeholder="00000-000"
+      maxlength="9"
+      enterkeyhint="search"
+      aria-describedby="lugar-estado"
+      data-cep
+    />
+    <button type="submit" data-enviar>
+      <span data-enviar-texto>Ver plantas</span>
+    </button>
+  </div>
+
+  <div class="alternativas" data-alternativas hidden>
+    <button
+      type="button"
+      class="alt"
+      aria-expanded="false"
+      aria-controls="bloco-cidade"
+      data-abrir-cidade
+    >
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <circle cx="8.5" cy="8.5" r="5.5"></circle>
+        <path d="m12.6 12.6 4.4 4.4"></path>
+      </svg>
+      Buscar pela cidade
+    </button>
+    <button type="button" class="alt" data-gps>
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <circle cx="10" cy="10" r="5.5"></circle>
+        <circle cx="10" cy="10" r="1.6" class="cheio"></circle>
+        <path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3"></path>
+      </svg>
+      Usar localização
+    </button>
+  </div>
+
+  <div class="cidade" id="bloco-cidade" hidden data-bloco-cidade>
+    <label class="rotulo" for="cidade">Cidade</label>
+    <div class="combo">
+      <input
+        id="cidade"
+        type="text"
+        role="combobox"
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="cidade-opcoes"
+        autocomplete="off"
+        autocapitalize="words"
+        spellcheck="false"
+        placeholder="Comece a digitar o nome"
+        enterkeyhint="go"
+        data-cidade
+      />
+      <ul id="cidade-opcoes" role="listbox" aria-label="Municípios" hidden data-opcoes></ul>
+    </div>
+  </div>
+
+  <p class="confirmacao" hidden data-confirmacao>
+    <span data-confirmacao-texto></span>
+    <button type="button" class="trocar" data-trocar>Trocar</button>
+    <span class="nota">A localização fica só no seu aparelho.</span>
+  </p>
+
+  <p class="estado" id="lugar-estado" role="status" aria-live="polite" data-estado-texto></p>
+</form>
+
+<style>
+  .lugar {
+    display: grid;
+    gap: var(--e-2);
+  }
+  .rotulo {
+    display: block;
+  }
+
+  .campo-cep {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    transition: box-shadow var(--dur-curta) var(--ease-saida);
+  }
+  .campo-cep:focus-within {
+    box-shadow: 0 0 0 3px var(--bioma-claro);
+  }
+
+  input {
+    width: 100%;
+    min-height: 3.5rem;
+    padding: 0 var(--e-4);
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--tinta);
+    font: inherit;
+    font-size: 1.5rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+  }
+  input::placeholder {
+    color: var(--tinta-suave);
+    opacity: 1;
+  }
+  input:focus-visible {
+    outline: none;
+  }
+  input[aria-invalid='true'] {
+    background: #fff2ef;
+  }
+
+  .campo-cep button {
+    min-width: var(--alvo);
+    padding-inline: var(--e-5);
+    border: 0;
+    border-left: var(--fio-grosso);
+    border-radius: 0;
+    background: var(--bioma-forte);
+    color: #fff;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .campo-cep button:hover {
+    background: var(--tinta);
+  }
+  .campo-cep button:focus-visible {
+    outline: 3px solid var(--tinta);
+    outline-offset: -6px;
+    box-shadow: inset 0 0 0 6px #fff;
+  }
+  [aria-busy='true'] .campo-cep button {
+    cursor: progress;
+  }
+
+  .alternativas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--e-5);
+    font-size: var(--t-pequeno);
+  }
+  .alternativas[hidden],
+  .cidade[hidden],
+  .confirmacao[hidden] {
+    display: none;
+  }
+  .alt,
+  .trocar {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: var(--alvo);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bioma-forte);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  .alt:hover,
+  .trocar:hover {
+    text-decoration-thickness: 2px;
+  }
+  .alt[aria-expanded='true'] {
+    text-decoration: none;
+    color: var(--tinta);
+  }
+  .alt svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex: none;
+  }
+  .alt svg :is(circle, path) {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+  }
+  .alt svg .cheio {
+    fill: currentColor;
+    stroke: none;
+  }
+
+  .cidade {
+    display: grid;
+    gap: var(--e-2);
+    margin-top: var(--e-1);
+  }
+  .combo {
+    position: relative;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+  }
+  .combo:focus-within {
+    box-shadow: 0 0 0 3px var(--bioma-claro);
+  }
+  .combo input {
+    font-size: 1.1875rem;
+    letter-spacing: 0;
+  }
+  [role='listbox'] {
+    position: absolute;
+    z-index: 5;
+    left: -2px;
+    right: -2px;
+    top: 100%;
+    max-height: 18rem;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    box-shadow: 0 10px 24px -8px rgb(20 25 31 / 0.3);
+  }
+  [role='listbox'][hidden] {
+    display: none;
+  }
+  [role='listbox'] :global([role='option']) {
+    display: flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding-inline: var(--e-4);
+    cursor: pointer;
+  }
+  [role='listbox'] :global([role='option'] + [role='option']) {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 20%, transparent);
+  }
+  [role='listbox'] :global([role='option']:hover) {
+    background: var(--bioma-claro);
+  }
+  [role='listbox'] :global([role='option'][aria-selected='true']) {
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  [role='listbox'] :global(.uf) {
+    margin-left: auto;
+    padding-left: var(--e-3);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+  }
+
+  .confirmacao {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--e-3);
+    margin: 0;
+    font-weight: 700;
+  }
+  .confirmacao .nota {
+    flex-basis: 100%;
+    font-weight: 400;
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+
+  .estado {
+    min-height: 1.55em;
+    margin: 0;
+    font-size: var(--t-pequeno);
+  }
+  .estado:empty {
+    min-height: 0;
+  }
+  .estado[data-tipo='erro'] {
+    color: #8f1d00;
+    font-weight: 700;
+  }
+</style>

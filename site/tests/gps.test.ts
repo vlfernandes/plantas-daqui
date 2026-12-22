@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { municipioMaisProximo } from '../src/lib/gps';
+import { coordenadasValidas, municipioMaisProximo } from '../src/lib/gps';
 import type { Municipio } from '../src/lib/tipos';
 import municipios from '../dados/municipios.json';
 
@@ -24,5 +24,19 @@ describe('municipioMaisProximo', () => {
   });
   it('lista vazia lança erro claro', () => {
     expect(() => municipioMaisProximo(0, 0, [])).toThrow();
+  });
+});
+
+describe('coordenadasValidas', () => {
+  it('aceita números finitos dentro da faixa', () => {
+    expect(coordenadasValidas(-25.4, -49.2)).toBe(true);
+    expect(coordenadasValidas(0, 0)).toBe(true);
+  });
+  it('recusa NaN, infinito, não-número e fora da faixa', () => {
+    expect(coordenadasValidas(NaN, -49)).toBe(false);
+    expect(coordenadasValidas(-25, Infinity)).toBe(false);
+    expect(coordenadasValidas('-25' as unknown as number, -49)).toBe(false);
+    expect(coordenadasValidas(91, 0)).toBe(false);
+    expect(coordenadasValidas(0, -181)).toBe(false);
   });
 });

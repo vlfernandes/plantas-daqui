@@ -19,3 +19,9 @@ export async function buscarCep(cep: string, fetchFn: typeof fetch = (...a) => f
   if (!Number.isInteger(g) || g <= 0) return { ok: false, motivo: 'inexistente' };
   return { ok: true, geocodigo: g };
 }
+
+/** Máscara 00000-000 enquanto a pessoa digita; ignora o que não for dígito. */
+export function mascararCep(texto: string): string {
+  const d = texto.replace(/\D/g, '').slice(0, 8);
+  return d.length > 5 ? `${d.slice(0, 5)}-${d.slice(5)}` : d;
+}

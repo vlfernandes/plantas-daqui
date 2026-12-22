@@ -1,86 +1,138 @@
 ---
-// Início provisório: só mostra o mundo visual (cabeçalho, papel, tinta de um bioma, rodapé).
-// O início de verdade (CEP, mapa, legenda) chega no Task 6.
+// Início: título, onde a pessoa mora (CEP, cidade ou localização) e o mapa dos biomas.
+// Sem bioma: tinta neutra e as seis cores no mapa; o bioma achado tinge a página (scripts/inicio.ts).
 import Base from '../layouts/Base.astro';
-import { BIOMAS } from '../lib/biomas';
+import FormLugar from '../components/FormLugar.astro';
+import Legenda from '../components/Legenda.astro';
+import Mapa from '../components/Mapa.astro';
+import projecao from '../../dados/projecao.json';
 ---
 
 <Base
   titulo="Plantas Daqui"
   descricao="Plantas nativas do Brasil para o seu quintal, varanda ou calçada, escolhidas pelo bioma de onde você mora, com a fonte de cada dado."
-  bioma="Cerrado"
 >
-  <section class="abertura">
-    <h1>Veja as plantas que são daqui.</h1>
-    <p class="lead">
-      Diga onde você mora e veja as plantas nativas do seu bioma, com fotos, cuidados e a fonte de
-      cada dado.
-    </p>
-  </section>
-
-  <section class="legenda" aria-labelledby="legenda-titulo">
-    <h2 id="legenda-titulo" class="rotulo">Biomas do Brasil</h2>
-    <ul>
-      {
-        BIOMAS.map((b) => (
-          <li data-bioma={b.slug}>
-            <span class="amostra" aria-hidden="true" />
-            {b.nome}
-          </li>
-        ))
-      }
-    </ul>
-  </section>
+  <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)}>
+    <div class="texto">
+      <h1>Veja as plantas que são daqui.</h1>
+      <div class="acao">
+        <FormLugar />
+      </div>
+      <p class="lead">
+        Diga onde você mora e veja as plantas nativas do seu bioma, com fotos, cuidados e a fonte
+        de cada dado.
+      </p>
+    </div>
+    <div class="carta">
+      <Mapa />
+      <div class="pe">
+        <Legenda />
+      </div>
+    </div>
+  </div>
 </Base>
 
+<script>
+  import '../scripts/inicio';
+</script>
+
 <style>
-  .abertura {
-    padding-block: var(--e-7) var(--e-6);
-  }
-  h1 {
-    max-width: 12ch;
-    color: var(--tinta);
-  }
-  .lead {
-    margin-top: var(--e-5);
-    font-size: var(--t-lead);
-    max-width: 40ch;
+  .inicio {
+    display: grid;
+    gap: var(--e-5);
+    padding-block: var(--e-5) var(--e-6);
   }
 
-  .legenda {
-    max-width: 30rem;
-    border: var(--fio);
-    background: var(--papel-claro);
+  h1 {
+    max-width: 11ch;
+    font-size: clamp(2.5rem, 1rem + 6.4vw, 5.75rem);
   }
-  .legenda h2 {
-    padding: var(--e-2) var(--e-4);
-    border-bottom: var(--fio);
-  }
-  .legenda ul {
-    margin: 0;
-    padding: var(--e-2) 0;
-    list-style: none;
+
+  .texto {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+    gap: var(--e-5);
+    align-content: start;
   }
-  .legenda li {
-    display: flex;
-    align-items: center;
-    gap: var(--e-3);
-    min-height: var(--alvo);
-    padding-inline: var(--e-4);
-    font-family: var(--fonte-titulo);
-    font-weight: var(--peso-rotulo);
-    font-size: 1.0625rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--bioma-forte);
+  .lead {
+    font-size: var(--t-lead);
+    max-width: 38ch;
   }
-  .amostra {
-    flex: none;
-    width: 1.5rem;
-    height: 1rem;
-    background: var(--bioma);
-    border: var(--fio);
+
+  .carta {
+    display: grid;
+    gap: 0;
+  }
+  .pe {
+    margin-top: -1px;
+  }
+
+  /* Celular: título, CEP, mapa no meio e a legenda no pé da primeira tela;
+     o texto de apoio desce para depois do mapa */
+  @media (max-width: 59.99rem) {
+    .texto {
+      display: contents;
+    }
+    .inicio {
+      display: flex;
+      flex-direction: column;
+      gap: var(--e-4);
+      min-height: calc(100svh - 7rem);
+    }
+    .carta {
+      flex: 1 0 auto;
+      grid-template-rows: minmax(15rem, 1fr) auto;
+    }
+    /* Com o lugar achado a legenda cresce; o mapa ganha altura para a aproximação aparecer */
+    .inicio[data-estado='achado'] .carta {
+      grid-template-rows: minmax(min(22rem, 46svh), 1fr) auto;
+    }
+    h1 {
+      order: 1;
+    }
+    .acao {
+      order: 2;
+    }
+    .carta {
+      order: 3;
+    }
+    .lead {
+      order: 4;
+      margin-top: var(--e-4);
+    }
+  }
+
+  @media (min-width: 60rem) {
+    .inicio {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: var(--e-7);
+      align-items: stretch;
+      min-height: calc(100svh - 4.35rem);
+      padding-block: var(--e-6);
+    }
+    .texto {
+      gap: var(--e-6);
+      padding-top: var(--e-4);
+    }
+    .lead {
+      order: -1;
+      margin-top: calc(var(--e-2) * -1);
+    }
+    h1 {
+      order: -2;
+    }
+    .carta {
+      position: relative;
+      grid-template-rows: minmax(0, 1fr);
+      min-height: 34rem;
+    }
+    .pe {
+      /* canto de baixo à direita: no Brasil inteiro é mar, e perto do litoral também */
+      position: absolute;
+      right: var(--e-4);
+      bottom: var(--e-4);
+      width: min(23rem, calc(100% - 2rem));
+      margin: 0;
+      box-shadow: 0 12px 28px -12px rgb(20 25 31 / 0.35);
+    }
   }
 </style>

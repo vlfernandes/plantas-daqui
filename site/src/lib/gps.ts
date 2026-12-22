@@ -17,3 +17,15 @@ export function municipioMaisProximo(lat: number, lon: number, municipios: reado
   }
   return melhor;
 }
+
+/** Latitude e longitude são números finitos dentro da faixa (o GPS às vezes devolve lixo). */
+export function coordenadasValidas(lat: unknown, lon: unknown): lat is number {
+  return (
+    typeof lat === 'number' &&
+    typeof lon === 'number' &&
+    Number.isFinite(lat) &&
+    Number.isFinite(lon) &&
+    Math.abs(lat) <= 90 &&
+    Math.abs(lon) <= 180
+  );
+}

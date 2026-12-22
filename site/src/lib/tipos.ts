@@ -31,3 +31,8 @@ export type PlantaResumo = {
 };
 
 export type Municipio = { g: number; n: string; uf: string; b: Bioma[]; lat: number; lon: number };
+
+/** Resumo enxuto servido em /dados/plantas-inicio.json para a legenda do início. */
+export type PlantaInicio = Pick<PlantaResumo, 'slug' | 'popular' | 'cientifico' | 'estados' | 'biomas'> & {
+  foto: string | null;
+};

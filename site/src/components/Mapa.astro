@@ -1,0 +1,188 @@
+---
+// Mapa dos biomas do início: os seis biomas do IBGE em SVG, com o alfinete e o rótulo do
+// lugar por cima (HTML, para não escalar com o zoom). Sem JS fica o Brasil inteiro, colorido.
+import mapa from '../../dados/mapa.json';
+import { BIOMAS } from '../lib/biomas';
+
+const caminhos = mapa.biomas as Record<string, string>;
+---
+
+<figure class="mapa" data-mapa>
+  <svg
+    viewBox={mapa.viewBox}
+    preserveAspectRatio="xMidYMin meet"
+    role="img"
+    aria-label="Mapa dos seis biomas do Brasil"
+    focusable="false"
+    data-mapa-svg
+  >
+    {
+      BIOMAS.map((b) => (
+        <path class="bioma" data-bioma={b.slug} data-nome={b.nome} d={caminhos[b.nome]} />
+      ))
+    }
+    <path class="contorno" d={mapa.contorno}></path>
+  </svg>
+
+  <div class="marcador" data-marcador hidden>
+    <span class="onda" aria-hidden="true" data-onda></span>
+    <svg class="alfinete" viewBox="0 0 24 32" aria-hidden="true" focusable="false" data-alfinete>
+      <path
+        d="M12 1.5C6.2 1.5 1.5 6.1 1.5 11.9c0 7.6 8.6 16.3 9.8 18.3.3.5 1.1.5 1.4 0 1.2-2 9.8-10.7 9.8-18.3C22.5 6.1 17.8 1.5 12 1.5Z"
+      ></path>
+      <circle cx="12" cy="11.6" r="3.6"></circle>
+    </svg>
+    <span class="nome-lugar" data-nome-lugar></span>
+  </div>
+
+  <p class="coordenadas" data-coordenadas hidden></p>
+  <figcaption class="visualmente-oculto">
+    Mapa do Brasil com a Amazônia, a Caatinga, o Cerrado, a Mata Atlântica, o Pampa e o Pantanal.
+  </figcaption>
+</figure>
+
+<style>
+  .mapa {
+    position: relative;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 15rem;
+    /* ponta do alfinete no quadro (lida também por scripts/inicio.ts) */
+    --pin-x: 0.5;
+    --pin-y: 0.42;
+    border: var(--fio);
+    background: color-mix(in oklab, var(--papel-claro) 55%, transparent);
+    overflow: hidden;
+    contain: paint;
+  }
+
+  /* absoluto: o tamanho do quadro vem do layout, nunca do desenho */
+  [data-mapa-svg] {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .bioma {
+    /* sem bioma escolhido: as seis cores, mais calmas que a cor cheia */
+    fill: color-mix(in oklab, var(--bioma) 62%, var(--papel));
+    stroke: var(--papel-claro);
+    stroke-width: 0.75;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+  .contorno {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 1;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  /* Bioma achado: ele ganha a cor cheia, os outros esmaecem */
+  [data-estado='achado'] .bioma {
+    opacity: 0.2;
+  }
+  [data-estado='achado'] .bioma.ativo {
+    fill: var(--bioma);
+    opacity: 1;
+  }
+
+  /* Alfinete: a ponta fica exatamente sobre o município (--pin-x, --pin-y do quadro) */
+  .marcador {
+    position: absolute;
+    left: calc(var(--pin-x) * 100%);
+    top: calc(var(--pin-y) * 100%);
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+  .marcador[hidden] {
+    display: none;
+  }
+  .alfinete {
+    position: absolute;
+    left: -1.125rem;
+    bottom: 0;
+    width: 2.25rem;
+    max-width: none;
+    height: auto;
+    transform-origin: 50% 100%;
+    filter: drop-shadow(0 3px 2px rgb(20 25 31 / 0.28));
+  }
+  .alfinete path {
+    fill: var(--bioma-forte);
+    stroke: var(--tinta);
+    stroke-width: 1.25;
+  }
+  .alfinete circle {
+    fill: var(--papel-claro);
+    stroke: var(--tinta);
+    stroke-width: 1.25;
+  }
+  .onda {
+    position: absolute;
+    left: -1.5rem;
+    top: -0.75rem;
+    width: 3rem;
+    height: 1.5rem;
+    border: 2px solid var(--bioma-forte);
+    border-radius: 50%;
+    opacity: 0;
+  }
+  .nome-lugar {
+    position: absolute;
+    left: 1.5rem;
+    bottom: 1.4rem;
+    padding: 0.125rem 0.5rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+    white-space: nowrap;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+
+  .coordenadas {
+    position: absolute;
+    top: var(--e-3);
+    right: var(--e-3);
+    margin: 0;
+    padding: 0.125rem 0.5rem;
+    background: color-mix(in oklab, var(--papel-claro) 85%, transparent);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    font-variant-numeric: tabular-nums;
+    color: var(--tinta-suave);
+  }
+  .coordenadas[hidden] {
+    display: none;
+  }
+
+  @media (min-width: 60rem) {
+    .mapa {
+      /* a legenda fica no canto de baixo à direita: o alfinete vai para cima e à esquerda dela */
+      --pin-x: 0.36;
+      --pin-y: 0.4;
+      min-height: 34rem;
+    }
+    .alfinete {
+      left: -1.375rem;
+      width: 2.75rem;
+    }
+    .nome-lugar {
+      left: 1.75rem;
+      bottom: 1.75rem;
+      font-size: 1.375rem;
+    }
+  }
+</style>

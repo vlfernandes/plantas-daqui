@@ -1,0 +1,227 @@
+---
+// Quadro de legenda do mapa. Sem lugar: a chave das seis cores. Com lugar: o bioma, as três
+// primeiras plantas da região e o caminho para a lista inteira (preenchido por scripts/inicio.ts).
+import { BIOMAS } from '../lib/biomas';
+---
+
+<section class="legenda" aria-label="Legenda do mapa" data-legenda>
+  <div class="chave" data-chave>
+    <h2 class="titulo-quadro">Biomas do Brasil</h2>
+    <ul class="biomas">
+      {
+        BIOMAS.map((b) => (
+          <li data-bioma={b.slug}>
+            <span class="amostra" aria-hidden="true" />
+            {b.nome}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <div class="resultado" data-resultado hidden>
+    <div class="cabeca">
+      <p class="lugar" data-r-lugar></p>
+      <h2 class="bioma-nome" tabindex="-1" data-r-bioma></h2>
+      <p class="tambem" data-r-tambem hidden></p>
+    </div>
+    <ol class="plantas" data-r-plantas></ol>
+    <p class="vazio" data-r-vazio hidden></p>
+    <a class="ver" data-r-ver href="#">
+      <span data-r-ver-texto></span>
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5"></path>
+      </svg>
+    </a>
+  </div>
+
+  <p class="fonte-mapa">Biomas: IBGE, 1:250.000</p>
+</section>
+
+<style>
+  .legenda {
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+
+  .titulo-quadro {
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    line-height: 1.2;
+  }
+
+  .biomas {
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--e-1) var(--e-4);
+  }
+  .biomas li {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: 1.75rem;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--bioma-forte);
+  }
+  .amostra {
+    flex: none;
+    width: 1.375rem;
+    height: 0.875rem;
+    background: color-mix(in oklab, var(--bioma) 62%, var(--papel));
+    border: var(--fio);
+  }
+
+  .resultado[hidden],
+  .chave[hidden] {
+    display: none;
+  }
+
+  .cabeca {
+    padding: var(--e-3) var(--e-4) var(--e-3);
+    border-bottom: var(--fio);
+    background: var(--bioma-claro);
+  }
+  .lugar {
+    margin: 0;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .bioma-nome {
+    margin-top: var(--e-1);
+    font-size: var(--t-h2);
+    color: var(--bioma-forte);
+  }
+  /* recebe o foco por script (celular) só para fechar o teclado e situar o leitor de tela */
+  .bioma-nome:focus {
+    outline: none;
+  }
+  .tambem {
+    margin-top: var(--e-1);
+    font-size: var(--t-pequeno);
+  }
+  .tambem[hidden],
+  .vazio[hidden] {
+    display: none;
+  }
+
+  .plantas {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .plantas :global(li + li) {
+    border-top: var(--fio);
+  }
+  .plantas :global(a) {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    align-items: center;
+    gap: var(--e-3);
+    min-height: 4.25rem;
+    padding: var(--e-2) var(--e-4);
+    color: var(--tinta);
+    text-decoration: none;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .plantas :global(a:hover) {
+    background: var(--bioma-claro);
+  }
+  .plantas :global(a:focus-visible) {
+    outline-offset: -4px;
+  }
+  .plantas :global(.foto) {
+    width: 3.5rem;
+    height: 3.5rem;
+    border: var(--fio);
+    background: var(--bioma-claro);
+    object-fit: cover;
+    display: block;
+  }
+  .plantas :global(.popular) {
+    display: block;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .plantas :global(.cientifico) {
+    display: block;
+    font-size: var(--t-pequeno);
+    line-height: 1.3;
+    color: var(--tinta-suave);
+  }
+
+  .vazio {
+    margin: 0;
+    padding: var(--e-4);
+    max-width: 40ch;
+  }
+
+  .ver {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--e-3);
+    min-height: 3.25rem;
+    padding-inline: var(--e-4);
+    border-top: var(--fio);
+    background: var(--bioma-forte);
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .ver svg {
+    width: 1.375rem;
+    height: 1.375rem;
+    flex: none;
+    transition: translate var(--dur-curta) var(--ease-saida);
+  }
+  .ver path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: square;
+  }
+  .ver:hover svg {
+    translate: 3px 0;
+  }
+  .ver:focus-visible {
+    outline-color: var(--tinta);
+  }
+
+  .fonte-mapa {
+    margin: 0;
+    padding: var(--e-1) var(--e-4);
+    border-top: var(--fio);
+    font-size: 0.8125rem;
+    color: var(--tinta-suave);
+  }
+
+  @media (min-width: 30rem) {
+    .biomas {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 60rem) {
+    .biomas {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+</style>
