@@ -48,8 +48,10 @@ def construir_catalogo(
     meta: dict[str, str] | None = None,
     sinonimos: dict[int, list[str]] | None = None,
     nomes_extra: dict[int, list[str]] | None = None,
+    variedades: dict[int, list[str]] | None = None,
 ) -> None:
-    """Grava o catálogo. `sinonimos` e `nomes_extra` (ex.: nome popular das fichas) só entram na busca."""
+    """Grava o catálogo. `sinonimos`, `nomes_extra` (ex.: nome popular das fichas) e `variedades` só entram
+    na busca; cada variedade vira apelido com cada nome popular da espécie (ficha e Flora) e sozinha."""
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
     tmp = db_path.with_suffix(".tmp")
@@ -70,12 +72,21 @@ def construir_catalogo(
                 [(e.id, n, normalizar(n)) for n in e.nomes_populares],
             )
             pesos: dict[str, int] = {}
-            exibicao: dict[str, str] = {}  # nome das fichas como escrito (com acento), para mostrar ao leitor
-            exibicao.update({normalizar(n): n for n in (nomes_extra or {}).get(e.id, [])})
+            extras = list((nomes_extra or {}).get(e.id, []))
+            if (variedades or {}).get(e.id):
+                from nativas.ficha import apelidos_de_variedades  # aqui para não importar em ciclo
+
+                extras += apelidos_de_variedades([*extras, *e.nomes_populares], variedades[e.id])
+            exibicao: dict[str, str] = {}  # nomes das fichas como escritos (com acento), para mostrar ao leitor
+            for n in extras:
+                exibicao.setdefault(normalizar(n), n)
             for peso, nomes in ((3, (sinonimos or {}).get(e.id, [])), (2, e.nomes_populares),
-                                (1, (nomes_extra or {}).get(e.id, [])), (0, [e.nome])):
+                                (1, extras), (0, [e.nome])):
                 pesos.update({normalizar(n): peso for n in nomes})  # o menor peso vence
-            con.executemany("INSERT INTO nome_busca VALUES (?,?,?,?)", [(e.id, t, p, exibicao.get(t) if p == 1 else None) for t, p in pesos.items()])
+            con.executemany(
+                "INSERT INTO nome_busca VALUES (?,?,?,?)",
+                [(e.id, t, p, exibicao.get(t) if p == 1 else None) for t, p in pesos.items()],
+            )
         for m in municipios:
             con.execute("INSERT INTO municipio VALUES (?,?,?)", (m.geocodigo, m.nome, m.uf))
             con.executemany(

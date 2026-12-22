@@ -56,16 +56,6 @@ def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]) 
     }
 
 
-def _campo(campo, fontes_idx: dict[str, int], slug: str) -> dict:
-    d = campo.model_dump(mode="json")
-    cits = []
-    for c in campo.citacoes:
-        if c.fonte_id not in fontes_idx:
-            raise ValueError(f"ficha {slug}: citação para fonte desconhecida: {c.fonte_id}")
-        cits.append({"fonte": fontes_idx[c.fonte_id], "local": c.local})
-    return {"valor": d["valor"], "confianca": d["confianca"], "citacoes": cits}
-
-
 def _citacoes(citacoes, fontes_idx: dict[str, int], slug: str) -> list[dict]:
     cits = []
     for c in citacoes:
@@ -73,6 +63,11 @@ def _citacoes(citacoes, fontes_idx: dict[str, int], slug: str) -> list[dict]:
             raise ValueError(f"ficha {slug}: citação para fonte desconhecida: {c.fonte_id}")
         cits.append({"fonte": fontes_idx[c.fonte_id], "local": c.local})
     return cits
+
+
+def _campo(campo, fontes_idx: dict[str, int], slug: str) -> dict:
+    d = campo.model_dump(mode="json")
+    return {"valor": d["valor"], "confianca": d["confianca"], "citacoes": _citacoes(campo.citacoes, fontes_idx, slug)}
 
 
 def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]) -> dict:
@@ -223,7 +218,11 @@ def entradas_busca(db: Path, catalogo: list[dict]) -> list[dict]:
     """EntradaBusca a partir de `nome_busca` (aceito, ficha, popular, sinônimo, nessa ordem de peso)."""
     por_id = {e["id"]: e for e in catalogo}
     with closing(sqlite3.connect(str(db))) as con:
-        linhas = con.execute("SELECT especie_id, texto, nome FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
+        try:
+            linhas = con.execute("SELECT especie_id, texto, nome FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
+        except sqlite3.OperationalError as erro:
+            raise RuntimeError("o catálogo é de uma versão antiga (sem nome_busca.nome); "
+                               "reconstrua com scripts/construir_catalogo.py") from erro
         fonte = {(i, nb): nome for i, nome, nb in con.execute(
             "SELECT especie_id, nome, nome_busca FROM nome_popular ORDER BY rowid DESC")}  # o primeiro da lista vence
     entradas = []

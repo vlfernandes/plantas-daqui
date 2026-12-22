@@ -348,10 +348,25 @@ def test_sem_variedades_nada_muda_na_planta():
 
 def test_busca_acha_a_especie_pelo_nome_da_variedade(tmp_path):
     db = _db(tmp_path, [_esp(1, "Plinia cauliflora", ["jabuticaba"])],
-             nomes_extra={1: ["jabuticabeira", "jabuticabeira sabará", "sabará"]})
+             nomes_extra={1: ["jabuticabeira"]}, variedades={1: ["sabará"]})
     entradas = entradas_busca(db, especies_catalogo(db, {1: "jabuticabeira"}, {}))
     por_t = {e["t"]: e for e in entradas}
     assert por_t["sabara"]["id"] == 1 and por_t["sabara"]["n"] == "sabará" and por_t["sabara"]["s"] == "jabuticabeira"
+    # o nome popular da Flora ("jabuticaba") também forma apelido, não só o da ficha
+    assert por_t["jabuticaba sabara"]["n"] == "jabuticaba sabará" and por_t["jabuticaba sabara"]["id"] == 1
     assert por_t["jabuticabeira sabara"]["n"] == "jabuticabeira sabará"
     assert "n" not in por_t["jabuticabeira"]
     assert "sa" in blocos_busca(entradas)
+
+
+def test_catalogo_antigo_pede_para_reconstruir(tmp_path):
+    import sqlite3
+
+    db = _db(tmp_path, [_esp(1, "Aaa bbb")])
+    cat = especies_catalogo(db, {}, {})
+    con = sqlite3.connect(str(db))
+    con.executescript("ALTER TABLE nome_busca RENAME TO x; CREATE TABLE nome_busca AS SELECT especie_id, texto, peso FROM x;")
+    con.commit()
+    con.close()
+    with pytest.raises(RuntimeError, match="construir_catalogo"):
+        entradas_busca(db, cat)

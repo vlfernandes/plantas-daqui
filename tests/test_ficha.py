@@ -323,12 +323,29 @@ def test_aviso_de_fonte_indisponivel_vale_para_variedade():
     assert "fonte indisponível citada: t2" in avisos_ficha(f, fontes)
 
 
-def test_apelidos_das_variedades_na_busca(tmp_path):
-    from nativas.ficha import nomes_populares_das_fichas
+def test_variedades_repetidas_sao_recusadas():
+    cit = [{"fonte_id": "t1", "local": "p. 3"}]
+    with pytest.raises(ValidationError, match="repetida"):
+        Ficha.model_validate(_com_variedades([{"nome": "Sabará", "citacoes": cit}, {"nome": " sabara ", "citacoes": cit}]))
 
-    d = _com_variedades([{"nome": "Sabará", "citacoes": [{"fonte_id": "t1", "local": "p. 3"}]},
-                         {"nome": "pitangueira roxa", "citacoes": [{"fonte_id": "t1", "local": "p. 3"}]}])
-    (tmp_path / "pitangueira.json").write_text(__import__("json").dumps(d), encoding="utf-8")
-    # nome popular "pitangueira"; apelidos: "<popular> <variedade>" e a variedade sozinha; sem repetir o popular
-    assert nomes_populares_das_fichas(tmp_path) == {
-        10560: ["pitangueira", "pitangueira Sabará", "Sabará", "pitangueira roxa"]}
+
+def test_variedades_das_fichas(tmp_path):
+    import json
+
+    from nativas.ficha import variedades_das_fichas
+
+    d = _com_variedades([{"nome": "Sabará", "citacoes": [{"fonte_id": "t1", "local": "p. 3"}]}])
+    (tmp_path / "pitangueira.json").write_text(json.dumps(d), encoding="utf-8")
+    (tmp_path / "quebrada.json").write_text("{", encoding="utf-8")
+    assert variedades_das_fichas(tmp_path) == {10560: ["Sabará"]}
+
+
+def test_apelidos_de_variedades():
+    from nativas.ficha import apelidos_de_variedades
+
+    # de cada popular (ficha + Flora): "<popular> <variedade>"; e a variedade sozinha; sem duplicar por texto normalizado
+    assert apelidos_de_variedades(["jabuticabeira", "Jabuticaba", "jabuticabeira"], ["sabará"]) == [
+        "jabuticabeira sabará", "Jabuticaba sabará", "sabará"]
+    # variedade que já começa com um popular vale como está
+    assert apelidos_de_variedades(["jabuticabeira", "jabuticaba"], ["Jabuticaba paulista", "sabará"]) == [
+        "Jabuticaba paulista", "jabuticabeira sabará", "jabuticaba sabará", "sabará"]

@@ -8,6 +8,8 @@ from typing import Annotated, Generic, Literal, TypeVar
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from nativas.catalogo import normalizar
+
 T = TypeVar("T")
 
 Confianca = Literal["confirmado", "uma_fonte", "sem_dados"]
@@ -150,6 +152,17 @@ class Ficha(BaseModel):
     revisado_em: dt.date
     revisao_notas: str = ""
 
+    @field_validator("variedades")
+    @classmethod
+    def _variedades_sem_repeticao(cls, v):
+        vistos: set[str] = set()
+        for x in v or []:
+            chave = normalizar(x.nome)
+            if chave in vistos:
+                raise ValueError(f"variedade repetida: {x.nome}")
+            vistos.add(chave)
+        return v
+
     def campos(self) -> dict[str, Campo]:
         return {nome: v for nome in type(self).model_fields if isinstance(v := getattr(self, nome), Campo)}
 
@@ -243,19 +256,39 @@ def passa_calcada(ficha: Ficha, *, tem_fio: bool, largura_m: float) -> bool:
 
 
 def nomes_populares_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
-    """Nomes de cada ficha válida que entram na busca do catálogo: `nome_popular_principal` e os apelidos
-    das variedades. De cada variedade saem dois: "<popular> <variedade>" e a variedade sozinha (o popular
-    não se repete se a variedade já o contém)."""
+    """`nome_popular_principal` de cada ficha válida, para entrar na busca do catálogo."""
     nomes: dict[int, list[str]] = {}
+    for f in _fichas_validas(fichas_dir):
+        nomes.setdefault(f.especie_id, []).append(f.nome_popular_principal)
+    return nomes
+
+
+def variedades_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
+    """Nomes das variedades de cada ficha válida que tem variedades."""
+    nomes: dict[int, list[str]] = {}
+    for f in _fichas_validas(fichas_dir):
+        if f.variedades:
+            nomes.setdefault(f.especie_id, []).extend(v.nome for v in f.variedades)
+    return nomes
+
+
+def _fichas_validas(fichas_dir: Path):
     for arq in sorted(Path(fichas_dir).glob("*.json")):
         try:
-            f = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
+            yield Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
         except ValueError:
             continue
-        lista = nomes.setdefault(f.especie_id, [])
-        lista.append(f.nome_popular_principal)
-        for v in f.variedades or []:
-            if f.nome_popular_principal.casefold() not in v.nome.casefold():
-                lista.append(f"{f.nome_popular_principal} {v.nome}")
-            lista.append(v.nome)
-    return nomes
+
+
+def apelidos_de_variedades(populares: list[str], variedades: list[str]) -> list[str]:
+    """Apelidos de busca das variedades: "<popular> <variedade>" para cada nome popular (da ficha e da Flora)
+    e a variedade sozinha. Variedade que já começa com um nome popular vale como está. Sem repetir texto
+    normalizado; vale a primeira grafia."""
+    saida: dict[str, str] = {}
+    for v in variedades:
+        nv = normalizar(v)
+        if not any(nv == (np := normalizar(p)) or nv.startswith(np + " ") for p in populares):
+            for p in populares:
+                saida.setdefault(normalizar(f"{p} {v}"), f"{p} {v}")
+        saida.setdefault(nv, v)
+    return list(saida.values())

@@ -164,3 +164,29 @@ describe('rotaEntrada e ids de bioma', () => {
     expect([...decodificarIds(codificarIds(ids))].sort((a, b) => a - b)).toEqual([264, 10560, 10561, 643172]);
   });
 });
+
+describe('variedades como apelido da espécie', () => {
+  const jabuticabeira = (t: string, n?: string): EntradaBusca => ({
+    t, id: 1, s: 'jabuticabeira', c: 1, p: 'jabuticabeira', ci: 'Plinia cauliflora', ...(n ? { n } : {}),
+  });
+  const entradas = [
+    jabuticabeira('jabuticabeira'),
+    jabuticabeira('jabuticaba'),
+    jabuticabeira('sabara', 'sabará'),
+    jabuticabeira('jabuticaba sabara', 'jabuticaba sabará'),
+    jabuticabeira('jabuticabeira sabara', 'jabuticabeira sabará'),
+  ];
+  const carregar = async () => entradas;
+
+  it('"jabuticaba sabara" acha a jabuticabeira, mostrando "jabuticaba sabará"', async () => {
+    const r = await buscar('jabuticaba sabara', carregar);
+    expect(r[0].id).toBe(1);
+    expect(nomeExibido(r[0])).toBe('jabuticaba sabará');
+  });
+
+  it('"sabara" acha a jabuticabeira', async () => {
+    const r = await buscar('sabara', carregar);
+    expect(r[0].id).toBe(1);
+    expect(nomeExibido(r[0])).toBe('sabará');
+  });
+});
