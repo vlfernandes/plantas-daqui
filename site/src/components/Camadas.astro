@@ -1,0 +1,409 @@
+---
+// Camadas do mapa: os filtros como uma legenda ligável. Cada opção mostra quantas plantas
+// ficariam com ela ligada (scripts/onde.ts preenche os contadores e guarda o estado em ?f=).
+// "Sem dados" nunca passa em camada nenhuma (regra em lib/filtros.ts).
+import { url } from '../lib/rotas';
+
+type Opcao = { valor: string; texto: string };
+const grupos: { nome: string; titulo: string; opcoes: Opcao[] }[] = [
+  {
+    nome: 'porte',
+    titulo: 'Porte',
+    opcoes: [
+      { valor: 'pequeno', texto: 'Pequeno, até 5 m' },
+      { valor: 'medio', texto: 'Médio, 5 a 10 m' },
+      { valor: 'grande', texto: 'Grande, mais de 10 m' },
+    ],
+  },
+  {
+    nome: 'luz',
+    titulo: 'Luz',
+    opcoes: [
+      { valor: 'sol_pleno', texto: 'Sol pleno' },
+      { valor: 'meia_sombra', texto: 'Meia-sombra' },
+      { valor: 'sombra', texto: 'Sombra' },
+    ],
+  },
+  {
+    nome: 'vaso',
+    titulo: 'Vaso ou chão',
+    opcoes: [
+      { valor: 'vaso', texto: 'Em vaso' },
+      { valor: 'chao', texto: 'No chão' },
+    ],
+  },
+];
+const ligaveis = [
+  { nome: 'frutifera', selo: 'fruta', texto: 'Frutífera' },
+  { nome: 'abelhas', selo: 'abelhas', texto: 'Atrai abelhas' },
+  { nome: 'aves', selo: 'aves', texto: 'Atrai aves' },
+  { nome: 'pets', selo: 'pets', texto: 'Sem relatos de toxicidade para pets', ajuda: 'nas fontes consultadas' },
+];
+const larguras = [
+  { valor: '1.5', texto: 'Menos de 1,90 m' },
+  { valor: '1.9', texto: '1,90 a 3 m' },
+  { valor: '3', texto: '3 a 5 m' },
+  { valor: '5', texto: '5 m ou mais' },
+];
+---
+
+<details class="camadas" data-camadas>
+  <summary>
+    <span class="titulo-quadro">Camadas</span>
+    <span class="ligadas" data-c-ligadas></span>
+    <svg class="seta" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m5 8 5 5 5-5"></path></svg>
+  </summary>
+
+  <form class="corpo" data-form-camadas>
+    <fieldset class="grupo">
+      <legend>Bichos, fruta e pets</legend>
+      {
+        ligaveis.map((l) => (
+          <label class="opcao">
+            <input type="checkbox" name={l.nome} value="1" />
+            <span class="marca" aria-hidden="true" />
+            <svg class="selo-icone" aria-hidden="true" focusable="false">
+              <use href={`#selo-${l.selo}`} />
+            </svg>
+            <span class="texto">
+              {l.texto}
+              {l.ajuda && <span class="ajuda">{l.ajuda}</span>}
+            </span>
+            <span class="n" data-n={`${l.nome}`} />
+          </label>
+        ))
+      }
+    </fieldset>
+
+    {
+      grupos.map((g) => (
+        <fieldset class="grupo">
+          <legend>{g.titulo}</legend>
+          <label class="opcao">
+            <input type="radio" name={g.nome} value="" checked />
+            <span class="marca redonda" aria-hidden="true" />
+            <span class="texto">Qualquer</span>
+            <span class="n" data-n={`${g.nome}=`} />
+          </label>
+          {g.opcoes.map((o) => (
+            <label class="opcao">
+              <input type="radio" name={g.nome} value={o.valor} />
+              <span class="marca redonda" aria-hidden="true" />
+              <span class="texto">{o.texto}</span>
+              <span class="n" data-n={`${g.nome}=${o.valor}`} />
+            </label>
+          ))}
+        </fieldset>
+      ))
+    }
+
+    <fieldset class="grupo calcada" aria-describedby="calcada-regra">
+      <legend>
+        <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-calcada"></use></svg>
+        Calçada
+      </legend>
+      <p class="regra" id="calcada-regra">
+        Com fio em cima ou calçada com menos de 3&nbsp;m, só árvore pequena (até 5&nbsp;m); abaixo de
+        1,90&nbsp;m, nenhuma. <a href={url('sobre/#calcada')}>Por que essa regra</a>
+      </p>
+      <fieldset class="pergunta">
+        <legend>Tem fio elétrico na calçada?</legend>
+        <div class="lado-a-lado">
+          <label class="opcao">
+            <input type="radio" name="fio" value="sim" />
+            <span class="marca redonda" aria-hidden="true" />
+            <span class="texto">Sim</span>
+          </label>
+          <label class="opcao">
+            <input type="radio" name="fio" value="nao" />
+            <span class="marca redonda" aria-hidden="true" />
+            <span class="texto">Não</span>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset class="pergunta">
+        <legend>Largura da calçada</legend>
+        {
+          larguras.map((w) => (
+            <label class="opcao">
+              <input type="radio" name="largura" value={w.valor} />
+              <span class="marca redonda" aria-hidden="true" />
+              <span class="texto">{w.texto}</span>
+            </label>
+          ))
+        }
+      </fieldset>
+      <p class="resultado-calcada" data-c-calcada>Responda as duas perguntas para ligar esta camada.</p>
+      <button type="button" class="link" data-c-desligar-calcada hidden>Desligar a calçada</button>
+    </fieldset>
+
+    <div class="pe">
+      <button type="button" class="limpar" data-c-limpar>Limpar camadas</button>
+    </div>
+  </form>
+</details>
+
+<style>
+  .camadas {
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: var(--e-3);
+    min-height: 3rem;
+    padding: 0 var(--e-4);
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:focus-visible {
+    outline-offset: -5px;
+  }
+  .titulo-quadro {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .ligadas {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+  }
+  .ligadas:not(:empty) {
+    padding: 0.125rem var(--e-2);
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  .seta {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-left: auto;
+    transition: rotate var(--dur-curta) var(--ease-saida);
+  }
+  .seta path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+  .camadas[open] .seta {
+    rotate: 180deg;
+  }
+
+  .corpo {
+    border-top: var(--fio);
+  }
+
+  fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  .grupo {
+    padding: var(--e-3) var(--e-4) var(--e-4);
+  }
+  .grupo + .grupo {
+    border-top: var(--fio);
+  }
+  .grupo > legend {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    float: left; /* legend dentro do fluxo: o padding do fieldset vale para ela */
+    width: 100%;
+    margin-bottom: var(--e-1);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.2;
+    color: var(--bioma-forte);
+  }
+  .grupo > legend + * {
+    clear: both;
+  }
+
+  .opcao {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--e-3);
+    min-height: var(--alvo);
+    cursor: pointer;
+    line-height: 1.25;
+  }
+  .opcao input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+  }
+  .marca {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 1.375rem;
+    height: 1.375rem;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      border-color var(--dur-curta) var(--ease-saida);
+  }
+  .marca.redonda {
+    border-radius: 50%;
+  }
+  .marca::after {
+    content: '';
+    width: 0.4rem;
+    height: 0.7rem;
+    border: solid #fff;
+    border-width: 0 2.5px 2.5px 0;
+    rotate: 45deg;
+    translate: 0 -0.1rem;
+    opacity: 0;
+  }
+  .marca.redonda::after {
+    width: 0.5rem;
+    height: 0.5rem;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    rotate: none;
+    translate: none;
+  }
+  .opcao input:checked + .marca {
+    background: var(--bioma-forte);
+    border-color: var(--bioma-forte);
+  }
+  .opcao input:checked + .marca::after {
+    opacity: 1;
+  }
+  .opcao input:focus-visible + .marca {
+    outline: 3px solid var(--bioma-forte);
+    outline-offset: 3px;
+  }
+  .opcao:hover .marca {
+    border-color: var(--bioma-forte);
+  }
+  .opcao:has(input:checked) .texto {
+    font-weight: 700;
+  }
+  .texto {
+    flex: 1;
+    min-width: 0;
+  }
+  .ajuda {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--tinta-suave);
+  }
+  .n {
+    flex: none;
+    min-width: 2.25rem;
+    text-align: right;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--tinta-suave);
+  }
+  .n[data-zero] {
+    color: #8f1d00;
+  }
+
+  .regra {
+    margin-bottom: var(--e-2);
+    font-size: var(--t-pequeno);
+    line-height: 1.45;
+  }
+  .regra a {
+    display: inline-block;
+    padding-block: 0.6rem; /* alvo de toque ≥ 44 px sem mudar a linha */
+    margin-block: -0.6rem;
+    font-weight: 700;
+  }
+  .pergunta {
+    margin-top: var(--e-2);
+  }
+  .pergunta legend {
+    padding: 0;
+    font-weight: 700;
+    font-size: var(--t-pequeno);
+  }
+  .lado-a-lado {
+    display: flex;
+    gap: var(--e-6);
+  }
+  .resultado-calcada {
+    margin-top: var(--e-2);
+    padding: var(--e-2) var(--e-3);
+    border: var(--fio);
+    background: var(--papel);
+    font-size: var(--t-pequeno);
+  }
+  .resultado-calcada[data-ligada] {
+    background: var(--bioma-claro);
+    font-weight: 700;
+  }
+
+  .link {
+    min-height: var(--alvo);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bioma-forte);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  .link[hidden] {
+    display: none;
+  }
+
+  .pe {
+    padding: var(--e-3) var(--e-4);
+    border-top: var(--fio);
+  }
+  .limpar {
+    width: 100%;
+    min-height: var(--alvo);
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.0625rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      color var(--dur-curta) var(--ease-saida);
+  }
+  .limpar:hover:not([aria-disabled='true']) {
+    background: var(--tinta);
+    color: #fff;
+  }
+  .limpar[aria-disabled='true'] {
+    cursor: default;
+    color: var(--tinta-suave);
+    border-color: color-mix(in oklab, var(--tinta) 45%, transparent);
+  }
+</style>

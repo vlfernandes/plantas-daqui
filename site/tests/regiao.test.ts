@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { plantasDaRegiao } from '../src/lib/regiao';
+import { biomaEscolhido, plantasDaRegiao } from '../src/lib/regiao';
 import type { PlantaResumo } from '../src/lib/tipos';
 import curadas from '../dados/curadas.json';
 
@@ -32,5 +32,19 @@ describe('plantasDaRegiao', () => {
       expect(x.estados).toContain('PR');
       expect(x.biomas).toContain('Mata Atlântica');
     }
+  });
+});
+
+describe('biomaEscolhido', () => {
+  it('usa o bioma do parâmetro se for do município', () => {
+    expect(biomaEscolhido(['Pantanal', 'Cerrado'], 'cerrado')).toBe('Cerrado');
+  });
+  it('senão, o predominante (primeiro)', () => {
+    expect(biomaEscolhido(['Pantanal', 'Cerrado'], 'pampa')).toBe('Pantanal');
+    expect(biomaEscolhido(['Pantanal', 'Cerrado'], null)).toBe('Pantanal');
+    expect(biomaEscolhido(['Pantanal'], 'nada')).toBe('Pantanal');
+  });
+  it('município sem bioma: null', () => {
+    expect(biomaEscolhido([], 'cerrado')).toBeNull();
   });
 });

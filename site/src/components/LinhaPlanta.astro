@@ -1,0 +1,224 @@
+---
+// Linha de legenda de uma planta: foto, nome popular, científico, selos, porte e luz.
+// É um <template>: scripts/onde.ts clona e preenche uma linha por planta (os selos que não
+// valem para a planta são removidos). Sem foto: quadro de mapa vazio, nunca imagem quebrada.
+const selos = [
+  { id: 'abelhas', texto: 'Atrai abelhas' },
+  { id: 'aves', texto: 'Atrai aves' },
+  { id: 'fruta', texto: 'Frutífera' },
+  { id: 'pets', texto: 'Sem relatos de toxicidade para pets nas fontes consultadas' },
+  { id: 'calcada', texto: 'Pode ir na calçada' },
+];
+---
+
+<template data-tpl-linha>
+  <li class="linha">
+    <a class="ligacao" data-l-link>
+      <span class="quadro-foto">
+        <img class="foto" alt="" width="72" height="72" loading="lazy" decoding="async" data-l-foto />
+      </span>
+      <span class="nomes">
+        <span class="popular" data-l-popular></span>
+        <span class="cientifico" data-l-cientifico></span>
+      </span>
+      <span class="dados">
+        <span class="selos" data-l-selos>
+          {
+            selos.map((s) => (
+              <span class="selo" data-selo={s.id} title={s.texto}>
+                <svg class="selo-icone" aria-hidden="true" focusable="false">
+                  <use href={`#selo-${s.id}`} />
+                </svg>
+                <span class="visualmente-oculto" data-selo-texto>
+                  {s.texto}
+                </span>
+              </span>
+            ))
+          }
+        </span>
+        <span class="medidas">
+          <span data-l-porte></span>
+          <span class="ponto" aria-hidden="true">·</span>
+          <span data-l-luz></span>
+        </span>
+      </span>
+      <span class="vista" data-l-vista hidden>
+        <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-vista"></use></svg>
+        Já vista
+      </span>
+      <span class="credito" data-l-credito></span>
+    </a>
+  </li>
+</template>
+
+<style>
+  .linha + .linha {
+    border-top: var(--fio);
+  }
+
+  .ligacao {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    grid-template-areas:
+      'foto nomes'
+      'foto dados'
+      'foto vista'
+      'credito credito';
+    column-gap: var(--e-4);
+    row-gap: var(--e-2);
+    align-items: start;
+    padding: var(--e-4);
+    color: var(--tinta);
+    text-decoration: none;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .ligacao:hover {
+    background: var(--bioma-claro);
+  }
+  .ligacao:focus-visible {
+    outline-offset: -5px;
+  }
+
+  .quadro-foto {
+    grid-area: foto;
+    display: block;
+    width: 4.5rem;
+    height: 4.5rem;
+    border: var(--fio);
+    background: var(--bioma-claro);
+  }
+  .foto {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .foto[hidden] {
+    display: none;
+  }
+
+  .nomes {
+    grid-area: nomes;
+    display: grid;
+    gap: 0.125rem;
+    min-width: 0;
+  }
+  .popular {
+    font-weight: 700;
+    font-size: 1.1875rem;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .popular::first-letter {
+    text-transform: uppercase;
+  }
+  .cientifico {
+    font-size: var(--t-pequeno);
+    line-height: 1.3;
+    color: var(--tinta-suave);
+  }
+
+  .dados {
+    grid-area: dados;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-2) var(--e-3);
+  }
+  .selos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1);
+  }
+  .selos:empty {
+    display: none;
+  }
+  .medidas {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+  .ponto {
+    margin-inline: 0.3em;
+  }
+
+  .vista {
+    grid-area: vista;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-1);
+    justify-self: start;
+    padding: 0.125rem var(--e-2);
+    border: var(--fio);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .vista[hidden] {
+    display: none;
+  }
+  .vista .selo-icone {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .credito {
+    grid-area: credito;
+    font-size: 0.8125rem;
+    line-height: 1.3;
+    color: var(--tinta-suave);
+  }
+  .credito:empty {
+    display: none;
+  }
+
+  /* Já vista: a segunda cor da legenda — papel mais escuro, nome em tinta suave e o rótulo */
+  .linha[data-vista] .ligacao {
+    background: var(--papel);
+  }
+  .linha[data-vista] .ligacao:hover {
+    background: var(--bioma-claro);
+  }
+  .linha[data-vista] .popular {
+    color: var(--tinta-suave);
+  }
+  .linha[data-vista] .quadro-foto {
+    opacity: 0.82;
+  }
+
+  @media (min-width: 48rem) {
+    .ligacao {
+      grid-template-columns: 5.5rem minmax(0, 1.2fr) minmax(0, 1fr);
+      grid-template-areas:
+        'foto nomes dados'
+        'foto vista dados'
+        'foto credito dados';
+      grid-template-rows: auto auto 1fr;
+      column-gap: var(--e-5);
+      row-gap: var(--e-1);
+      padding: var(--e-4) var(--e-5);
+    }
+    .quadro-foto {
+      width: 5.5rem;
+      height: 5.5rem;
+    }
+    .dados {
+      align-self: center;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .credito {
+      align-self: end;
+    }
+    .popular {
+      font-size: 1.25rem;
+    }
+  }
+</style>

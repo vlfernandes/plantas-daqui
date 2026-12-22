@@ -1,0 +1,372 @@
+---
+// Resultados por região: casca estática + ilha (scripts/onde.ts). Entradas: ?m=<geocódigo>&b=<bioma>
+// (vindo do início) ou ?cep= (formulário do início sem JS). Sem JS, um aviso e o caminho da busca.
+import Base from '../layouts/Base.astro';
+import Camadas from '../components/Camadas.astro';
+import FormLugar from '../components/FormLugar.astro';
+import LinhaPlanta from '../components/LinhaPlanta.astro';
+import Selos from '../components/Selos.astro';
+import { url } from '../lib/rotas';
+---
+
+<Base
+  titulo="Plantas da sua região"
+  descricao="As plantas nativas do bioma e do estado onde você mora, com camadas para porte, luz, vaso, fauna, pets e calçada."
+>
+  <Selos />
+  <LinhaPlanta />
+
+  <div class="onde" data-onde>
+    <noscript>
+      <section class="aviso">
+        <h1>Esta página precisa de JavaScript</h1>
+        <p>
+          A lista das plantas da sua região é montada no seu aparelho. Sem JavaScript, procure as
+          plantas pelo nome.
+        </p>
+        <p><a class="acao" href={url('busca/')}>Buscar plantas pelo nome</a></p>
+      </section>
+    </noscript>
+
+    <section class="aviso" data-e="carregando" hidden>
+      <p class="rotulo carregando" role="status">Carregando as plantas da região…</p>
+    </section>
+
+    <section class="aviso" data-e="sem-lugar" hidden>
+      <h1 tabindex="-1" data-sl-titulo>Onde você mora?</h1>
+      <p data-sl-texto>Diga o seu CEP para ver as plantas nativas do seu bioma.</p>
+      <div class="form">
+        <FormLugar />
+      </div>
+    </section>
+
+    <section class="aviso" data-e="erro" hidden>
+      <h1 tabindex="-1">Não conseguimos carregar as plantas</h1>
+      <p>Pode ser a conexão. Os dados são do próprio site; tente de novo em instantes.</p>
+      <p><button type="button" class="acao" data-tentar>Tentar de novo</button></p>
+    </section>
+
+    <section class="regiao" data-e="regiao" hidden>
+      <header class="topo">
+        <h1 tabindex="-1" data-r-titulo>
+          <span class="bioma" data-r-bioma></span>
+          <span class="sep" aria-hidden="true"> · </span>
+          <span class="lugar" data-r-lugar></span>
+          <span class="sep" aria-hidden="true"> — </span>
+          <span class="total" data-r-total></span>
+        </h1>
+        <p class="explica">
+          Plantas com ficha que ocorrem no seu estado e no seu bioma, segundo a Flora e Funga do
+          Brasil. As mais úteis para a fauna vêm primeiro.{' '}
+          <a href={url('/')}>Trocar o lugar</a>
+        </p>
+      </header>
+
+      <div class="abas" role="tablist" aria-label="Biomas do município" data-r-abas hidden></div>
+
+      <div class="painel" id="painel-bioma" data-r-painel>
+        <aside class="lateral">
+          <Camadas />
+        </aside>
+
+        <div class="lista-quadro">
+          <p class="contagem rotulo" role="status" aria-live="polite" data-r-contagem></p>
+          <ol class="lista" data-r-lista></ol>
+
+          <div class="vazio" data-r-vazio-regiao hidden>
+            <h2>Ainda não há fichas para esta região</h2>
+            <p data-r-vazio-regiao-texto></p>
+            <ul class="saidas" data-r-vazio-regiao-saidas></ul>
+          </div>
+
+          <div class="vazio" data-r-vazio-camadas hidden>
+            <h2>Nenhuma planta passa em todas as camadas</h2>
+            <p data-r-vazio-camadas-texto></p>
+            <ul class="saidas">
+              <li><button type="button" class="acao" data-r-limpar>Limpar camadas</button></li>
+              <li><a data-r-catalogo-2 href={url('busca/')}>Ver as nativas do bioma no catálogo</a></li>
+            </ul>
+          </div>
+
+          <a class="catalogo" data-r-catalogo href={url('busca/')}>
+            <span>Outras nativas do seu bioma no catálogo <span class="nota">(ficha em construção)</span></span>
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import '../scripts/onde';
+</script>
+
+<style>
+  .onde {
+    padding-block: var(--e-5) var(--e-6);
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  /* ----- estados de aviso (sem JS, carregando, sem lugar, erro) ----- */
+  .aviso {
+    display: grid;
+    gap: var(--e-4);
+    max-width: 40rem;
+  }
+  .aviso h1 {
+    font-size: var(--t-h2);
+  }
+  .aviso h1:focus,
+  .topo h1:focus {
+    outline: none;
+  }
+  .aviso .form {
+    margin-top: var(--e-2);
+  }
+  .carregando {
+    padding: var(--e-4);
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .acao {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0 var(--e-5);
+    border: var(--fio-grosso);
+    background: var(--bioma-forte);
+    border-color: var(--tinta);
+    color: #fff;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .acao:hover {
+    background: var(--tinta);
+  }
+  .acao:focus-visible {
+    outline: 3px solid var(--tinta);
+    outline-offset: -6px;
+    box-shadow: inset 0 0 0 6px #fff;
+  }
+
+  /* ----- região ----- */
+  .topo {
+    display: grid;
+    gap: var(--e-3);
+    margin-bottom: var(--e-5);
+  }
+  .topo h1 {
+    font-size: clamp(2rem, 1.2rem + 3.6vw, 4rem);
+    line-height: 0.95;
+    max-width: 22ch;
+  }
+  .bioma {
+    color: var(--bioma-forte);
+  }
+  .sep {
+    color: var(--tinta-suave);
+  }
+  .lugar,
+  .total {
+    white-space: nowrap;
+  }
+  .total {
+    font-variant-numeric: tabular-nums;
+  }
+  .explica {
+    font-size: var(--t-pequeno);
+    max-width: 60ch;
+  }
+  .explica a {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  /* Abas de bioma: rótulos de mapa sobre um fio; a ativa ganha o traço da cor do bioma */
+  .abas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--e-2);
+    margin-bottom: var(--e-4);
+    border-bottom: var(--fio);
+  }
+  .abas :global([role='tab']) {
+    display: inline-grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    justify-items: start;
+    column-gap: var(--e-2);
+    min-height: 3.25rem;
+    padding: var(--e-2) var(--e-4);
+    border: 0;
+    background: none;
+    box-shadow: inset 0 -4px 0 transparent;
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.1875rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      box-shadow var(--dur-curta) var(--ease-saida);
+  }
+  .abas :global([role='tab']:hover) {
+    background: var(--bioma-claro);
+  }
+  .abas :global([role='tab'][aria-selected='true']) {
+    color: var(--bioma-forte);
+    box-shadow: inset 0 -5px 0 var(--bioma);
+  }
+  .abas :global([role='tab']:focus-visible) {
+    outline-offset: -4px;
+  }
+  .abas :global(.amostra) {
+    width: 0.875rem;
+    height: 0.875rem;
+    border: var(--fio);
+    background: var(--bioma); /* cada aba tem o próprio data-bioma */
+  }
+  .abas :global(.predominante) {
+    grid-column: 2;
+    margin-top: -0.2rem;
+    padding-bottom: var(--e-1);
+    font-family: var(--fonte-texto);
+    font-weight: 400;
+    font-size: 0.8125rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--tinta-suave);
+  }
+
+  .painel {
+    display: grid;
+    gap: var(--e-4);
+    align-items: start;
+  }
+
+  .lista-quadro {
+    border: var(--fio);
+    background: var(--papel-claro);
+    min-width: 0;
+  }
+  .contagem {
+    max-width: none;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    background: var(--bioma-claro);
+  }
+  .contagem:empty {
+    display: none;
+  }
+  .lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .lista:empty {
+    display: none;
+  }
+
+  .vazio {
+    display: grid;
+    gap: var(--e-3);
+    padding: var(--e-5) var(--e-4);
+  }
+  .vazio h2 {
+    font-size: var(--t-h3);
+  }
+  .saidas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-3) var(--e-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .saidas :global(a),
+  .saidas :global(.link) {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    font-weight: 700;
+  }
+  .saidas :global(.link) {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bioma-forte);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+
+  .catalogo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--e-3);
+    min-height: 3.5rem;
+    padding: var(--e-3) var(--e-4);
+    border-top: var(--fio);
+    color: var(--tinta);
+    text-decoration: none;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.1875rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    line-height: 1.15;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .catalogo .nota {
+    font-weight: var(--peso-rotulo);
+    color: var(--tinta-suave);
+  }
+  .catalogo:hover {
+    background: var(--bioma-claro);
+  }
+  .catalogo:focus-visible {
+    outline-offset: -5px;
+  }
+  .catalogo svg {
+    width: 1.375rem;
+    height: 1.375rem;
+    flex: none;
+    transition: translate var(--dur-curta) var(--ease-saida);
+  }
+  .catalogo path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: square;
+  }
+  .catalogo:hover svg {
+    translate: 3px 0;
+  }
+
+  @media (min-width: 60rem) {
+    .painel {
+      grid-template-columns: 20rem minmax(0, 1fr);
+      gap: var(--e-5);
+    }
+    .painel:has(.lateral[hidden]) {
+      grid-template-columns: minmax(0, 46rem);
+    }
+  }
+</style>
