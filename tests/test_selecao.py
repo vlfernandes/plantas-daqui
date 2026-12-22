@@ -17,6 +17,16 @@ def test_carrega_yaml_por_bioma_com_rank(tmp_path):
     assert [(c.id, c.bioma, c.rank, c.tipo) for c in cs] == [(1, "Cerrado", 0, "arvore"), (2, "Cerrado", 1, "erva")]
 
 
+def test_arquivo_de_tema_usa_o_bioma_de_cada_candidata(tmp_path):
+    (tmp_path / "calcada.yaml").write_text(yaml.safe_dump({"bioma": "tema", "candidatas": [
+        {"id": 1, "nome": "A a", "tipo": "arvore", "bioma": "Pampa"},
+        {"id": 2, "nome": "B b", "tipo": "arvore", "bioma": "Cerrado"},
+    ]}), encoding="utf-8")
+    (tmp_path / "lotes.yaml").write_text(yaml.safe_dump({"lotes": []}), encoding="utf-8")
+    cs = carregar_candidatas(tmp_path)
+    assert [(c.id, c.bioma, c.rank) for c in cs] == [(1, "Pampa", 0), (2, "Cerrado", 1)]
+
+
 def test_conferir_rejeita_inexistente_nome_errado_e_bioma_errado():
     catalogo = {1: ("A a", ("Cerrado",)), 2: ("B b", ("Pampa",)), 3: ("C c", ("Cerrado",))}
     ok, rej = conferir([_c(1, "Cerrado", 0, "A a"), _c(2, "Cerrado", 1, "B b"), _c(3, "Cerrado", 2, "X x"), _c(9, "Cerrado", 3)],

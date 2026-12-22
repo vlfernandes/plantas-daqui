@@ -21,7 +21,7 @@ class Candidata:
 
 
 def carregar_candidatas(pasta: Path) -> list[Candidata]:
-    """Lê `<bioma>.yaml` (ignora `final.yaml`)."""
+    """Lê `<bioma>.yaml` (ignora `final.yaml`). Num arquivo de tema (`bioma: tema`), vale o bioma de cada candidata."""
     saida: list[Candidata] = []
     for arq in sorted(Path(pasta).glob("*.yaml")):
         if arq.name == "final.yaml":
@@ -29,7 +29,8 @@ def carregar_candidatas(pasta: Path) -> list[Candidata]:
         d = yaml.safe_load(arq.read_text(encoding="utf-8")) or {}
         for rank, c in enumerate(d.get("candidatas", [])):
             saida.append(Candidata(id=int(c["id"]), nome=c["nome"], nome_popular=c.get("nome_popular", ""),
-                                   tipo=c.get("tipo", ""), bioma=d["bioma"], rank=rank, dados=c))
+                                   tipo=c.get("tipo", ""), bioma=c.get("bioma") or d["bioma"], rank=rank,
+                                   dados=c))
     return saida
 
 

@@ -18,16 +18,21 @@ from nativas.catalogo import get_especie  # noqa: E402
 from nativas.ficha import Ficha  # noqa: E402
 from nativas.selecao import carregar_candidatas, conferir, escolher  # noqa: E402
 
-# Meta de espécies curadas por bioma (plano da etapa 2, Global Constraints).
+# Meta de espécies curadas por bioma (plano da etapa 2, Global Constraints). Com --pasta curadoria/selecao3
+# (rodada 3) valem as METAS_R3: o total do site depois da rodada, puxando os biomas com menos plantas.
 METAS = {"Mata Atlântica": 50, "Cerrado": 45, "Amazônia": 30, "Caatinga": 30, "Pampa": 20, "Pantanal": 20}
+METAS_R3 = {"Mata Atlântica": 175, "Cerrado": 165, "Amazônia": 125, "Caatinga": 120, "Pampa": 100, "Pantanal": 90}
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--total", type=int, default=190)
     ap.add_argument("--catalogo", type=Path, default=RAIZ / "data" / "catalogo.sqlite")
+    ap.add_argument("--pasta", type=Path, default=RAIZ / "curadoria" / "selecao")
+    ap.add_argument("--rodada3", action="store_true", help="usa METAS_R3")
     args = ap.parse_args()
-    pasta = RAIZ / "curadoria" / "selecao"
+    pasta = args.pasta
+    metas = METAS_R3 if args.rodada3 else METAS
 
     cache: dict[int, object] = {}
 
@@ -44,7 +49,7 @@ def main() -> int:
     feitas = [Ficha.model_validate_json(p.read_text(encoding="utf-8")) for p in sorted((RAIZ / "curadoria" / "fichas").glob("*.json"))]
     ids_feitos = {f.especie_id for f in feitas}
     biomas = {c.id: especie(c.id).biomas for c in ok}
-    escolha = escolher(ok, biomas, METAS, args.total, excluir=ids_feitos,
+    escolha = escolher(ok, biomas, metas, args.total, excluir=ids_feitos,
                        ja_feitas=[especie(f.especie_id).biomas for f in feitas])
 
     por_id: dict[int, list] = {}
@@ -71,7 +76,7 @@ def main() -> int:
 
     cobertura = Counter(b for e in saida for b in e["biomas"]) + Counter(b for f in feitas for b in especie(f.especie_id).biomas)
     print(f"candidatas aceitas: {len(ok)} · rejeitadas: {len(rejeitadas)} · escolhidas: {len(saida)} (+{len(feitas)} do piloto)")
-    for b, meta in METAS.items():
+    for b, meta in metas.items():
         print(f"  {b}: {cobertura[b]} (meta {meta}){'' if cobertura[b] >= meta else '  ← abaixo da meta'}")
     print("tipos:", dict(Counter(e["tipo"] for e in saida)))
     for c, motivo in rejeitadas:
