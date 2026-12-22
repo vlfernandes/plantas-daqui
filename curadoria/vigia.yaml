@@ -1,0 +1,84 @@
+# Fontes vigiadas por scripts/vigiar_fontes.py (só HTTP, sem modelo de linguagem).
+# id     : nome único aqui (chave de curadoria/vigia-estado.json)
+# fonte  : id em fontes.yaml que as fichas citam, quando for outro (padrão: o próprio id)
+# metodo : ipt        lê a versão do recurso no EML do IPT
+#          cabecalhos HEAD: ETag / Last-Modified; sem eles, hash do arquivo (PDFs, ZIPs)
+#          pagina     hash do texto normalizado (sem script, estilo, menu, rodapé, datas e horas)
+#          json       hash do JSON da API
+# nota   : por que a fonte está na lista
+fontes:
+  - id: flora-brasil
+    nome: Flora e Funga do Brasil (DwC-A no IPT do JBRJ)
+    url: https://ipt.jbrj.gov.br/jbrj/eml.do?r=lista_especies_flora_brasil
+    metodo: ipt
+    nota: Base do catálogo. O arquivo DwC-A (archive.do) não é baixado só para conferir; vale a versão do EML.
+
+  - id: ibge-malhas-municipios
+    nome: IBGE, API de malhas (metadados dos municípios)
+    url: https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR/metadados?intrarregiao=municipio
+    metodo: json
+    nota: Centroides e áreas dos municípios; mudou, regerar os dados do site (scripts/exportar_site.py). Nenhuma ficha cita.
+  - id: ibge-biomas
+    nome: IBGE, biomas do Brasil 1:250 000 (shapefile)
+    url: https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/vetores/Biomas_250mil.zip
+    metodo: cabecalhos
+    nota: Mapa de biomas do site; mudou, regerar os dados do site. Nenhuma ficha cita.
+
+  - id: aspca-caes
+    fonte: aspca-plantas
+    nome: ASPCA, plantas tóxicas e não tóxicas para cães
+    url: https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list
+    metodo: pagina
+    nota: As fichas citam as duas listas (cães e gatos) de aspca-plantas.
+  - id: aspca-gatos
+    fonte: aspca-plantas
+    nome: ASPCA, plantas tóxicas e não tóxicas para gatos
+    url: https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+    metodo: pagina
+  - id: msd-vet-plantas
+    nome: Manual Veterinário MSD, plantas domésticas e ornamentais tóxicas
+    url: https://www.msdvetmanual.com/pt/toxicology/plantas-venenosas/plantas-dom%C3%A9sticas-e-ornamentais-t%C3%B3xicas-para-animais
+    metodo: pagina
+
+  - id: mma-portaria-1783-2026
+    nome: Portaria MMA nº 1.783/2026 (espécies ameaçadas), no DOU
+    url: https://www.in.gov.br/web/dou/-/portaria-gm/mma-n-1.783-de-26-de-outubro-de-2026-740664196
+    metodo: pagina
+
+  # Manuais de calçada e fiação (curadoria/pesquisa/calcada.md) que as fichas citam em calcada/sob_fiacao.
+  - id: sp-arborizacao
+    nome: Manual Técnico de Arborização Urbana, São Paulo
+    url: https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/meio_ambiente/MANUALARBORURBrev.pdf
+    metodo: cabecalhos
+  - id: curitiba-pmau-2026
+    nome: Plano Municipal de Arborização Urbana, Curitiba 2026
+    url: https://mid.curitiba.pr.gov.br/2026/00464172.pdf
+    metodo: cabecalhos
+  - id: curitiba-caderno-encargos
+    nome: Caderno de Encargos MAAPV4, Curitiba 2025
+    url: https://mid.curitiba.pr.gov.br/2025/00460203.pdf
+    metodo: cabecalhos
+  - id: rio-fpj-norma-plantio
+    nome: Portaria FPJ 003/2025, Rio (texto atualizado)
+    url: https://parquesejardins.prefeitura.rio/wp-content/uploads/sites/76/2026/04/Portaria-FPJ-03_2025-Norma-tecnica-para-plantio-Atualizacao-07_04_26.pdf
+    metodo: cabecalhos
+  - id: rio-fpj-norma-plantio-anexos
+    nome: Portaria FPJ 003/2025, Rio (anexos)
+    url: https://parquesejardins.prefeitura.rio/wp-content/uploads/sites/76/2025/10/ANEXOS-Portaria_FPJ_N_-03_2025-Revoga-112.pdf
+    metodo: cabecalhos
+  - id: bh-dn-comam-69-2010
+    nome: DN COMAM 69/2010, Belo Horizonte
+    url: https://prefeitura.pbh.gov.br/sites/default/files/imagens/authenticated%2C%20editor_a_meio_ambiente/deliberacoes/comam/DN69_10.pdf
+    metodo: cabecalhos
+  - id: cemig-arborizacao-2022
+    nome: Livro Cemig 2022, Arborização Urbana
+    url: https://www.cemig.com.br/wp-content/uploads/2025/07/arborizacao-urbana-2022.pdf
+    metodo: cabecalhos
+  - id: cemig-arborizacao-2011
+    nome: Manual de Arborização Cemig 2011
+    url: https://biodiversitas.org.br/wp-content/uploads/2023/02/Manual-de-Arborizacao_2011-Cemig.pdf
+    metodo: cabecalhos
+  - id: cpfl-guia-arborizacao
+    nome: Guia CPFL, Arborização Urbana Viária
+    url: https://www.grupocpfl.com.br/sites/default/files/GUIA_ARBORIZACAO_DIGITAL_FINAL%20(1)%20(2).pdf
+    metodo: cabecalhos

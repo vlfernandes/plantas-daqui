@@ -1,0 +1,52 @@
+name: Vigia de fontes
+
+# Só olha: roda scripts/vigiar_fontes.py (HTTP puro, sem modelo de linguagem) e, se alguma fonte mudou,
+# abre uma issue com o relatório. Nunca faz commit nem push. Segunda 12:00 UTC = 9h de Brasília.
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+    inputs:
+      links:
+        description: "Também conferir se as URLs de fontes.json ainda respondem (--links)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install httpx pyyaml
+      - name: Vigiar as fontes
+        id: vigia
+        env:
+          LINKS: ${{ inputs.links && '--links' || '' }}
+        run: |
+          set +e
+          python scripts/vigiar_fontes.py --saida relatorio.md $LINKS
+          codigo=$?
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+          # 0 = sem mudança, 10 = mudou (abre issue), qualquer outro = falha do vigia
+          if [ "$codigo" -ne 0 ] && [ "$codigo" -ne 10 ]; then exit "$codigo"; fi
+      - name: Abrir issue se algo mudou
+        if: steps.vigia.outputs.codigo == '10'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create vigia --description "Vigia de fontes" --color 0b6e4f || true
+          if [ -n "$(gh issue list --label vigia --state open --json number --jq '.[0].number')" ]; then
+            echo "Já existe uma issue aberta do vigia; não abro outra."
+            exit 0
+          fi
+          gh issue create --label vigia \
+            --title "Vigia: fontes mudaram ($(date -u +%F))" \
+            --body-file relatorio.md
