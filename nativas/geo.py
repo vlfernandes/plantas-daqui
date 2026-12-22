@@ -41,8 +41,8 @@ def projetar(lon: float, lat: float) -> tuple[float, float]:
     return ((lon - p["lon0"]) * math.cos(math.radians(p["lat_ref"])) * p["k"], (p["lat0"] - lat) * p["k"])
 
 
-def caminho_svg(geometria: dict) -> str:
-    """Polygon/MultiPolygon GeoJSON (lon, lat) -> string `d` de SVG; anéis fechados com Z, 1 casa decimal."""
+def caminho_svg(geometria: dict, casas: int = 1) -> str:
+    """Polygon/MultiPolygon GeoJSON (lon, lat) -> string `d` de SVG; anéis fechados com Z, `casas` casas decimais."""
     if geometria["type"] == "Polygon":
         poligonos = [geometria["coordinates"]]
     elif geometria["type"] == "MultiPolygon":
@@ -55,7 +55,7 @@ def caminho_svg(geometria: dict) -> str:
             pts = [projetar(lon, lat) for lon, lat in anel]
             if len(pts) > 1 and pts[0] == pts[-1]:
                 pts = pts[:-1]
-            partes.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "Z")
+            partes.append("M" + "L".join(f"{x:.{casas}f},{y:.{casas}f}" for x, y in pts) + "Z")
     return "".join(partes)
 
 
@@ -79,3 +79,45 @@ def montar_mapa(biomas_geojson: dict, contorno_geojson: dict) -> dict:
         geometrias = [f["geometry"] for f in contorno_geojson["features"]]
     contorno = "".join(caminho_svg(g) for g in geometrias)
     return {"viewBox": PROJECAO["viewBox"], "biomas": {b: biomas[b] for b in BIOMAS}, "contorno": contorno}
+
+
+# ---- malhas de estados e municípios ----------------------------------------
+def _pontos(geometria: dict):
+    poligonos = [geometria["coordinates"]] if geometria["type"] == "Polygon" else geometria["coordinates"]
+    for poligono in poligonos:
+        for anel in poligono:
+            for lon, lat in anel:
+                yield projetar(lon, lat)
+
+
+def montar_malha_estados(geojson: dict) -> dict:
+    """{viewBox, estados: {UF: d}} a partir da malha de estados do IBGE (`codarea` = código numérico da UF)."""
+    from nativas.ibge import UF_POR_CODIGO
+
+    estados = {}
+    for f in geojson["features"]:
+        estados[UF_POR_CODIGO[int(f["properties"]["codarea"])]] = caminho_svg(f["geometry"])
+    faltam = set(UF_POR_CODIGO.values()) - set(estados)
+    if faltam:
+        raise ValueError(f"estados ausentes na malha: {sorted(faltam)}")
+    return {"viewBox": PROJECAO["viewBox"], "estados": {u: estados[u] for u in sorted(estados)}}
+
+
+def montar_malha_uf(uf: str, geojson: dict) -> dict:
+    """{uf, caixa: [x, y, w, h], municipios: [{id, d}]}; municípios com 2 casas; lagoas ficam de fora."""
+    from nativas.exportar import AREAS_NAO_MUNICIPAIS
+
+    municipios, xs, ys = [], [], []
+    for f in geojson["features"]:
+        g = int(f["properties"]["codarea"])
+        if g in AREAS_NAO_MUNICIPAIS:
+            continue
+        municipios.append({"id": g, "d": caminho_svg(f["geometry"], 2)})
+        for x, y in _pontos(f["geometry"]):
+            xs.append(x)
+            ys.append(y)
+    x0, y0 = math.floor(min(xs) * 10) / 10, math.floor(min(ys) * 10) / 10
+    x1, y1 = math.ceil(max(xs) * 10) / 10, math.ceil(max(ys) * 10) / 10
+    municipios.sort(key=lambda m: m["id"])
+    return {"uf": uf, "caixa": [round(x0, 1), round(y0, 1), round(x1 - x0, 1), round(y1 - y0, 1)],
+            "municipios": municipios}

@@ -86,3 +86,10 @@ def test_montar_mapa_ignora_nao_bioma_e_aceita_colecao():
                        {"type": "GeometryCollection", "geometries": [quad]})
     assert list(mapa["biomas"]) == list(BIOMAS)
     assert mapa["contorno"].startswith("M") and mapa["contorno"].endswith("Z")
+
+
+def test_caminho_svg_casas():
+    x, y = projetar(-50.123456, -10.654321)
+    tri = {"type": "Polygon", "coordinates": [[[-50.123456, -10.654321], [-49, -10], [-49, -11], [-50.123456, -10.654321]]]}
+    assert caminho_svg(tri, casas=2).startswith(f"M{x:.2f},{y:.2f}")
+    assert caminho_svg(tri).startswith(f"M{x:.1f},{y:.1f}")
