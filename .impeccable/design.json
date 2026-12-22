@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T05:15:26.573971+00:00",
+  "title": "Design System: Plantas Daqui",
+  "extensions": {
+    "colorMeta": {
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel de Carta",
+        "canonical": "#e2ebf0",
+        "tonalRamp": [
+          "#1f282e",
+          "#2e4a59",
+          "#42697f",
+          "#5689a6",
+          "#7ba4bb",
+          "#a1becf",
+          "#c8d9e2",
+          "#f0f3f5"
+        ]
+      },
+      "papel-claro": {
+        "role": "neutral",
+        "displayName": "Papel Claro",
+        "canonical": "#f1f5f7",
+        "tonalRamp": [
+          "#20282d",
+          "#314a56",
+          "#46697b",
+          "#5b89a0",
+          "#7fa4b6",
+          "#a5becb",
+          "#cad9e1",
+          "#f0f3f4"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta de Impressão",
+        "canonical": "#14191f",
+        "tonalRamp": [
+          "#21262b",
+          "#354252",
+          "#4c5f75",
+          "#637b99",
+          "#8599b0",
+          "#a9b7c7",
+          "#ccd4de",
+          "#f1f2f4"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Tinta Suave",
+        "canonical": "#4a5866",
+        "tonalRamp": [
+          "#23262a",
+          "#39434e",
+          "#516170",
+          "#6a7e92",
+          "#8b9bab",
+          "#adb8c3",
+          "#ced5dc",
+          "#f1f2f3"
+        ]
+      },
+      "ardosia": {
+        "role": "neutral",
+        "displayName": "Ardósia",
+        "canonical": "#3d4f60",
+        "tonalRamp": [
+          "#21262b",
+          "#344452",
+          "#4b6176",
+          "#627e9a",
+          "#849bb1",
+          "#a8b8c8",
+          "#ccd5de",
+          "#f1f2f4"
+        ]
+      },
+      "amazonia": {
+        "role": "biome",
+        "displayName": "Amazônia",
+        "canonical": "#00952b",
+        "tonalRamp": [
+          "#0f3d1d",
+          "#008727",
+          "#00c138",
+          "#00fb49",
+          "#37ff70",
+          "#71ff9a",
+          "#abffc3",
+          "#ebfaef"
+        ]
+      },
+      "caatinga": {
+        "role": "biome",
+        "displayName": "Caatinga",
+        "canonical": "#d84b00",
+        "tonalRamp": [
+          "#3d1f0f",
+          "#872f00",
+          "#c14300",
+          "#fb5700",
+          "#ff7c37",
+          "#ffa271",
+          "#ffc8ab",
+          "#faf0eb"
+        ]
+      },
+      "cerrado": {
+        "role": "biome",
+        "displayName": "Cerrado",
+        "canonical": "#b96c00",
+        "tonalRamp": [
+          "#3d2a0f",
+          "#874f00",
+          "#c17100",
+          "#fb9300",
+          "#ffac37",
+          "#ffc471",
+          "#ffdcab",
+          "#faf4eb"
+        ]
+      },
+      "mata-atlantica": {
+        "role": "biome",
+        "displayName": "Mata Atlântica",
+        "canonical": "#009389",
+        "tonalRamp": [
+          "#0f3d3a",
+          "#00877e",
+          "#00c1b4",
+          "#00fbea",
+          "#37fff1",
+          "#71fff5",
+          "#abfff9",
+          "#ebfaf9"
+        ]
+      },
+      "pampa": {
+        "role": "biome",
+        "displayName": "Pampa",
+        "canonical": "#7d8b00",
+        "tonalRamp": [
+          "#393d0f",
+          "#798700",
+          "#aec100",
+          "#e2fb00",
+          "#ebff37",
+          "#f1ff71",
+          "#f7ffab",
+          "#f8faeb"
+        ]
+      },
+      "pantanal": {
+        "role": "biome",
+        "displayName": "Pantanal",
+        "canonical": "#0084df",
+        "tonalRamp": [
+          "#0f2a3d",
+          "#005087",
+          "#0072c1",
+          "#0095fb",
+          "#37adff",
+          "#71c5ff",
+          "#abddff",
+          "#ebf4fa"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "h1": {
+        "displayName": "H1",
+        "purpose": "Uma por página: o lugar ou a promessa."
+      },
+      "h2": {
+        "displayName": "H2",
+        "purpose": "Nome do bioma e seções."
+      },
+      "h3": {
+        "displayName": "H3",
+        "purpose": "Subseções de ficha."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Frase de apoio ao título."
+      },
+      "body": {
+        "displayName": "Corpo",
+        "purpose": "Texto corrido, medida 66ch."
+      },
+      "small": {
+        "displayName": "Pequeno",
+        "purpose": "Científico, alternativas e créditos."
+      },
+      "label": {
+        "displayName": "Rótulo",
+        "purpose": "Legendas, campos e metadados em caixa alta."
+      }
+    },
+    "shadows": [
+      {
+        "name": "painel-suspenso",
+        "value": "0 12px 28px -12px rgb(20 25 31 / 0.35)",
+        "purpose": "Quadro que pousa sobre o mapa na página inicial."
+      },
+      {
+        "name": "lista-sugestoes",
+        "value": "0 10px 24px -8px rgb(20 25 31 / 0.3)",
+        "purpose": "Lista de cidades abaixo do campo."
+      },
+      {
+        "name": "alfinete",
+        "value": "drop-shadow(0 3px 2px rgb(20 25 31 / 0.28))",
+        "purpose": "Só o alfinete do mapa."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-saida",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing único do sistema."
+      },
+      {
+        "name": "dur-curta",
+        "value": "160ms",
+        "purpose": "Hover e foco."
+      },
+      {
+        "name": "dur-media",
+        "value": "420ms",
+        "purpose": "Transições de estado de layout."
+      },
+      {
+        "name": "dur-tinta",
+        "value": "700ms",
+        "purpose": "A página acende na cor do bioma."
+      },
+      {
+        "name": "deriva",
+        "value": "150s ease-in-out infinite alternate",
+        "purpose": "Curvas de nível ao fundo; desligada em reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "30rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "60rem"
+      },
+      {
+        "name": "xl",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Campo de CEP",
+      "kind": "input",
+      "refersTo": "campo-cep",
+      "description": "Campo grande de CEP com botão colado.",
+      "html": "<div class=\"ds-campo\"><input class=\"ds-in\" placeholder=\"00000-000\" aria-label=\"CEP\"><button class=\"ds-btn\">Ver plantas</button></div>",
+      "css": ".ds-campo{display:grid;grid-template-columns:1fr auto;border:2px solid #14191f;background:#f1f5f7;width:360px}.ds-in{min-height:56px;padding:0 16px;border:0;background:transparent;font:inherit;font-size:24px;letter-spacing:.04em;font-variant-numeric:tabular-nums;color:#14191f}.ds-in:focus-visible{outline:none}.ds-campo:has(.ds-in:focus-visible){outline:3px solid #24384a;outline-offset:3px}.ds-btn{padding:0 24px;border:0;border-left:2px solid #14191f;background:#24384a;color:#fff;font-family:'Sofia Sans Condensed Variable','Arial Narrow',sans-serif;font-weight:820;font-size:20px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:background-color 160ms cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:#14191f}.ds-btn:focus-visible{outline:3px solid #14191f;outline-offset:-6px;box-shadow:inset 0 0 0 6px #fff}"
+    },
+    {
+      "name": "Botão de ação",
+      "kind": "button",
+      "refersTo": "botao-cep",
+      "description": "Ação principal em bioma forte.",
+      "html": "<button class=\"ds-b\">Ver plantas</button>",
+      "css": ".ds-b{min-height:44px;padding:0 24px;border:0;background:#24384a;color:#fff;font-family:'Sofia Sans Condensed Variable','Arial Narrow',sans-serif;font-weight:820;font-size:20px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:background-color 160ms}.ds-b:hover{background:#14191f}.ds-b:focus-visible{outline:3px solid #14191f;outline-offset:3px}.ds-b:active{background:#14191f}"
+    },
+    {
+      "name": "Link de ação",
+      "kind": "custom",
+      "refersTo": "botao-cep",
+      "description": "Ação secundária em texto sublinhado.",
+      "html": "<a class=\"ds-a\" href=\"#\">Usar minha localização</a>",
+      "css": ".ds-a{display:inline-flex;align-items:center;min-height:44px;color:#24384a;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.ds-a:hover{text-decoration-thickness:2px}.ds-a:focus-visible{outline:3px solid #24384a;outline-offset:3px}"
+    },
+    {
+      "name": "Chip de bioma",
+      "kind": "chip",
+      "refersTo": "chip-bioma",
+      "description": "Bioma ativo no cabeçalho.",
+      "html": "<p class=\"ds-chip\"><span class=\"ds-am\"></span>Mata Atlântica</p>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:8px;margin:0;padding:4px 12px;border:1px solid #14191f;background:#ccf3ee;font-family:'Sofia Sans Condensed Variable','Arial Narrow',sans-serif;font-weight:650;font-size:14px;letter-spacing:.09em;text-transform:uppercase;color:#14191f}.ds-am{width:22px;height:14px;border:1px solid #14191f;background:#009389}"
+    },
+    {
+      "name": "Selo",
+      "kind": "custom",
+      "refersTo": "selo",
+      "description": "Quadrinho de legenda com ícone de traço único.",
+      "html": "<span class=\"ds-selo\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 3v14M4 8c0-3 3-5 6-5 3 0 6 2 6 5\"/></svg></span>",
+      "css": ".ds-selo{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid #14191f;background:#f1f5f7;color:#14191f}"
+    },
+    {
+      "name": "Linha de planta",
+      "kind": "card",
+      "refersTo": "linha-planta",
+      "description": "Linha de legenda: foto, nomes, selos e medidas.",
+      "html": "<a class=\"ds-l\" href=\"#\"><span class=\"ds-f\"></span><span class=\"ds-n\"><span class=\"ds-p\">Pitangueira</span><span class=\"ds-c\">Eugenia uniflora</span><span class=\"ds-m\">Arbusto · Sol pleno</span></span></a>",
+      "css": ".ds-l{display:grid;grid-template-columns:72px 1fr;column-gap:16px;padding:16px;width:340px;background:#f1f5f7;color:#14191f;text-decoration:none;transition:background-color 160ms}.ds-l:hover{background:#ccf3ee}.ds-l:focus-visible{outline:3px solid #007069;outline-offset:-5px}.ds-f{width:72px;height:72px;border:1px solid #14191f;background:#ccf3ee}.ds-n{display:grid;gap:2px}.ds-p{font-weight:700;font-size:19px;line-height:1.2}.ds-c{font-style:italic;font-size:15px;color:#4a5866}.ds-m{font-family:'Sofia Sans Condensed Variable','Arial Narrow',sans-serif;font-weight:650;font-size:16px;letter-spacing:.04em;text-transform:uppercase}"
+    },
+    {
+      "name": "Legenda (quadro)",
+      "kind": "card",
+      "refersTo": "legenda",
+      "description": "Quadro com cabeça tingida do bioma.",
+      "html": "<section class=\"ds-q\"><div class=\"ds-h\"><h2 class=\"ds-t\">Mata Atlântica</h2></div><p class=\"ds-x\">Plantas nativas do seu lugar</p></section>",
+      "css": ".ds-q{width:340px;border:1px solid #14191f;background:#f1f5f7;color:#14191f}.ds-h{padding:12px 16px;border-bottom:1px solid #14191f;background:#ccf3ee}.ds-t{margin:0;font-family:'Sofia Sans Condensed Variable','Arial Narrow',sans-serif;font-weight:820;font-size:28px;line-height:1.05;text-transform:uppercase;color:#007069}.ds-x{margin:0;padding:12px 16px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "O Mapa dos Biomas",
+    "overview": "O site é uma carta de cartografia: papel azul-acinzentado com curvas de nível quase invisíveis, tinta quase preta, fios finos de legenda e rótulos condensados em caixa alta. O lugar da pessoa é um alfinete; as plantas são a legenda do chão onde ela pisa. Nada aqui é cartão de loja de planta, nem verde-sálvia, nem vaso recortado em fundo branco.\n\nA cor é um sinal, não um enfeite. Em repouso a página é neutra (ardósia sobre papel). Quando o CEP resolve um bioma, o `<html>` recebe `data-bioma` e a página inteira se tinge, em 700 ms, com os três tons daquele bioma. Os seis biomas são as únicas cores fortes do sistema. Cantos retos, caixas desenhadas com fio, densidade de legenda: o sistema lê como documento de referência, com a ficha e as fontes sempre à mão.",
+    "keyCharacteristics": [
+      "Papel e tinta como base; cor vem só do bioma ativo.",
+      "Fios pretos de 1 px (legenda) e 2 px (campo, ação) em vez de sombras e cantos arredondados.",
+      "Títulos condensados em caixa alta; texto corrido em grotesca hiperlegível.",
+      "Alvos de toque de 44 px, anel de foco de 3 px na cor do bioma, movimento que respeita `prefers-reduced-motion`.",
+      "Fonte e crédito de foto visíveis em cada dado."
+    ],
+    "rules": [
+      {
+        "name": "The Um-Bioma-por-Vez Rule",
+        "body": "Só um conjunto de bioma vale por tela; nenhuma tela mistura duas cores de bioma fora do mapa e da legenda de biomas.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cor-é-Sinal Rule",
+        "body": "Cor forte só aparece como bioma ativo. Sem acento decorativo; o resto é papel e tinta.",
+        "section": "colors"
+      },
+      {
+        "name": "The Popular-na-Frente Rule",
+        "body": "O nome popular vem primeiro, em peso 700; o científico vem abaixo, em itálico suave.",
+        "section": "typography"
+      },
+      {
+        "name": "The Números-Alinhados Rule",
+        "body": "CEP, medidas e larguras usam `font-variant-numeric: tabular-nums`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fio-Antes-da-Sombra Rule",
+        "body": "Separar com fio; sombra só para o que flutua e sempre difusa e baixa, nunca deslocada e dura.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** deixar a página neutra até haver bioma, e tingir tudo via `data-bioma` no `<html>`.",
+      "**Do** usar fio de 1 px para separar e 2 px para campo e ação; cantos em 0.",
+      "**Do** usar texto em `--bioma-forte` ou tinta; `--bioma` só em áreas, alfinete e faixas.",
+      "**Do** dar 44 px (`--alvo`) a todo alvo de toque e anel de foco de 3 px.",
+      "**Do** manter nome popular em 700 na frente e científico em itálico, com `--tinta-suave`.",
+      "**Do** citar a fonte e o crédito da foto junto de cada dado.",
+      "**Do** transformar movimento em corte sob `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** usar verde-sálvia, vaso recortado em fundo branco ou grade de cartões de loja de planta.",
+      "**Don't** misturar dois biomas como acento na mesma tela, nem usar cor forte fora do bioma.",
+      "**Don't** arredondar cantos de campos, botões, quadros ou selos.",
+      "**Don't** usar sombra dura e deslocada; sombras são difusas e raras.",
+      "**Don't** afirmar \"seguro\" sem fonte; \"sem dados\" vale mais que um selo errado.",
+      "**Don't** dar à cor o único trabalho de comunicar erro ou estado."
+    ]
+  }
+}
