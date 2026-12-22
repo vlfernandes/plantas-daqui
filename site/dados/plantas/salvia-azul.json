@@ -1,0 +1,356 @@
+{
+ "id": 8322,
+ "slug": "salvia-azul",
+ "popular": "sálvia-azul",
+ "cientifico": "Salvia guaranitica",
+ "tipo": "arbusto",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170936471/medium.jpg",
+  "autor": "(c) Tomás Carranza Perales, some rights reserved (CC BY), uploaded by Tomás Carranza Perales",
+  "licenca": "cc-by",
+  "origem": "https://www.inaturalist.org/photos/170936471"
+ },
+ "estados": [
+  "RJ",
+  "SC",
+  "MG",
+  "PR",
+  "SP",
+  "RS",
+  "MS"
+ ],
+ "biomas": [
+  "Mata Atlântica",
+  "Pampa"
+ ],
+ "luz": [
+  "sol_pleno",
+  "meia_sombra"
+ ],
+ "porte_m": 1.5,
+ "vaso_ou_chao": "ambos",
+ "frutifera": null,
+ "abelhas": true,
+ "aves": true,
+ "borboletas": true,
+ "pets_sem_relatos": true,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 5,
+ "nomes": [
+  "Sálvia-azul",
+  "Hummingbird Sage",
+  "Anise-scented Sage"
+ ],
+ "resumo": "Arbusto baixo e macio do Sul do Brasil, com cachos de flores azul-escuras em forma de tubo que aparecem por vários meses no calor. É muito procurado por beija-flores e também recebe abelhas e borboletas; cresce rápido, vai bem no sol ou meia-sombra e também em vaso grande.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170936471/medium.jpg",
+   "autor": "(c) Tomás Carranza Perales, some rights reserved (CC BY), uploaded by Tomás Carranza Perales",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/170936471"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72390849/medium.jpeg",
+   "autor": "(c) Rafael Tosi, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/72390849"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72390875/medium.jpeg",
+   "autor": "(c) Rafael Tosi, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/72390875"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288285292/medium.jpg",
+   "autor": "(c) Emma Walker, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/288285292"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352392793/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/352392793"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 319,
+     "local": "Describe Your Garden / Description: Full Sun (6+ h) e Partial Shade (2–6 h)"
+    },
+    {
+     "fonte": 205,
+     "local": "p. 1, Requerimientos ('sol pleno') e Tolerancias ('tolera ... la semisombra')"
+    },
+    {
+     "fonte": 531,
+     "local": "Landscape Use, §1: 'grow ... in full sun'; em meia-sombra fica estiolada e floresce menos"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "media",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 205,
+     "local": "p. 2, Riego y calidad agua: rega moderada, solo úmido mas bem drenado; p. 1, Requerimientos: rega regular nos meses quentes"
+    },
+    {
+     "fonte": 238,
+     "local": "cabeçalho do fact sheet: Water: Medium"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 1.5,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 205,
+     "local": "p. 1, Descripción: 1–2 m de altura"
+    },
+    {
+     "fonte": 319,
+     "local": "Attributes: Height 2–5 ft (0,6–1,5 m)"
+    },
+    {
+     "fonte": 238,
+     "local": "cabeçalho e Culture: 2–5 ft, tipicamente 3–5 ft"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "rapido",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 319,
+     "local": "Whole Plant Traits: Growth Rate: Rapid"
+    },
+    {
+     "fonte": 205,
+     "local": "p. 2, Control de malezas: 'Rápido crecimiento'"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 319,
+     "local": "Landscape: Container: Yes (vaso grande, proteger do frio); Border, Mass Planting, Small groups"
+    },
+    {
+     "fonte": 531,
+     "local": "Landscape Use, §1 e §3: canteiros e 'does well in containers'"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "bem drenado",
+    "fértil",
+    "rico em matéria orgânica"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 319,
+     "local": "Description e Describe Your Garden: humus-rich, well-drained; High Organic Matter, Loam, Sand"
+    },
+    {
+     "fonte": 205,
+     "local": "p. 1, Requerimientos: suelos drenados y fértiles"
+    },
+    {
+     "fonte": 531,
+     "local": "Landscape Use, §1: fertile, well-drained soil"
+    }
+   ]
+  },
+  "poda": {
+   "valor": "leve",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 205,
+     "local": "p. 2, Conducción y poda: cortar as hastes florais passadas para prolongar a floração"
+    },
+    {
+     "fonte": 531,
+     "local": "Landscape Use, §1–2: tirar flores passadas e despontar para manter compacta"
+    },
+    {
+     "fonte": 238,
+     "local": "Culture: cortar hastes no fim da primavera para reduzir altura; remover flores passadas"
+    }
+   ]
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "estaquia",
+    "divisao"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 205,
+     "local": "p. 2, Reproducción: semillas, esquejes basales, semileñosos y de madera blanda"
+    },
+    {
+     "fonte": 319,
+     "local": "Attributes: Propagation: Division, Stem Cutting"
+    },
+    {
+     "fonte": 531,
+     "local": "Propagating, §1–2: sementes; estacas herbáceas na primavera e semilenhosas no fim do verão/outono; divisão na primavera"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "frutificacao_meses": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": "sem_relatos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 16,
+     "local": "listas Plants Toxic / Non-Toxic to Dogs e to Cats (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Salvia guaranitica ausente; o gênero Salvia não aparece como tóxico (S. officinalis e S. coccinea constam como não tóxicas)"
+    },
+    {
+     "fonte": 304,
+     "local": "página Plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Salvia e Lamiaceae ausentes"
+    }
+   ]
+  },
+  "abelhas": {
+   "valor": [
+    "Bombus spp. (mamangavas)",
+    "Xylocopa spp. (mamangavas)",
+    "Apis mellifera (abelha-europeia/africanizada)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 531,
+     "local": "Overview, §4: atrai abelhas; mamangavas (bumblebees) furam o cálice para roubar néctar e abelhas-melíferas usam os furos"
+    },
+    {
+     "fonte": 319,
+     "local": "Attributes / Landscape: Attracts Bees; carpenter bees roubam néctar furando o tubo da flor"
+    }
+   ]
+  },
+  "aves": {
+   "valor": [
+    "Trochilidae (beija-flores)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 319,
+     "local": "Attributes (Attracts: Hummingbirds) e Description: fonte de néctar para beija-flores"
+    },
+    {
+     "fonte": 205,
+     "local": "p. 1, Usos: 'Atrae colibríes'"
+    },
+    {
+     "fonte": 531,
+     "local": "Overview, §4: flores ricas em néctar atraem beija-flores"
+    }
+   ]
+  },
+  "borboletas": {
+   "valor": [
+    "Lepidoptera (borboletas)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 319,
+     "local": "Description: fonte confiável de néctar para borboletas; Landscape: Butterfly Garden"
+    },
+    {
+     "fonte": 531,
+     "local": "Overview, §4: atrai borboletas"
+    },
+    {
+     "fonte": 238,
+     "local": "Noteworthy Characteristics / cabeçalho: Attracts Butterflies"
+    }
+   ]
+  }
+ },
+ "alertas": {
+  "valor": [
+   {
+    "tipo": "invasora_fora_da_area",
+    "texto": "Fora da sua região natural já escapou de jardins (Nova Zelândia e Chile) e foi avaliada como de alto risco de invasão no Havaí."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Espalha-se por raízes e brotos subterrâneos; há relatos de jardineiros em que tomou conta do canteiro."
+   }
+  ],
+  "confianca": "uma_fonte",
+  "citacoes": [
+   {
+    "fonte": 375,
+    "local": "p. 1 (WRA score 9.0, High Risk); p. 4, Qsn 301 (naturalizada na Nova Zelândia — 'casual' — e no Chile, citando Howell & Sawyer 2006 e Randall 2017); p. 5 e p. 10, Qsn 302 e 606 (relatos de jardineiros no Texas: espalha-se por rizomas e domina o canteiro)"
+   },
+   {
+    "fonte": 319,
+    "local": "Description: raízes tuberosas permitem reprodução vegetativa; 'gently spreads and fills a space'"
+   },
+   {
+    "fonte": 205,
+    "local": "p. 1, Descripción: hierba perenne rizomatosa"
+   },
+   {
+    "fonte": 531,
+    "local": "Overview: 'Plants sucker lightly and may form tubers'"
+   }
+  ]
+ }
+}
