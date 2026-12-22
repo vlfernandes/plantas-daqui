@@ -26,3 +26,56 @@ def carregar_centroides(cache: Path, get_json: Callable[[str], list] = _ibge_get
     cache.parent.mkdir(parents=True, exist_ok=True)
     cache.write_text(json.dumps({str(g): list(v) for g, v in sorted(resultado.items())}) + "\n", encoding="utf-8")
     return resultado
+
+
+# ---- mapa dos biomas -------------------------------------------------------
+import math  # noqa: E402
+
+# Projeção equiretangular compartilhada com o site (site/dados/projecao.json).
+# x = (lon - lon0) * cos(lat_ref) * k ; y = (lat0 - lat) * k   (y cresce para o sul, como no SVG)
+PROJECAO = {"lon0": -74.5, "lat0": 5.5, "k": 20.0, "lat_ref": -15.0, "viewBox": "0 0 800 800"}
+
+
+def projetar(lon: float, lat: float) -> tuple[float, float]:
+    p = PROJECAO
+    return ((lon - p["lon0"]) * math.cos(math.radians(p["lat_ref"])) * p["k"], (p["lat0"] - lat) * p["k"])
+
+
+def caminho_svg(geometria: dict) -> str:
+    """Polygon/MultiPolygon GeoJSON (lon, lat) -> string `d` de SVG; anéis fechados com Z, 1 casa decimal."""
+    if geometria["type"] == "Polygon":
+        poligonos = [geometria["coordinates"]]
+    elif geometria["type"] == "MultiPolygon":
+        poligonos = geometria["coordinates"]
+    else:
+        raise ValueError(f"geometria não suportada: {geometria['type']}")
+    partes = []
+    for poligono in poligonos:
+        for anel in poligono:
+            pts = [projetar(lon, lat) for lon, lat in anel]
+            if len(pts) > 1 and pts[0] == pts[-1]:
+                pts = pts[:-1]
+            partes.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "Z")
+    return "".join(partes)
+
+
+# Atributo `Bioma` do shapefile do IBGE (Biomas_250mil, UTF-8) -> nome usado no site.
+BIOMAS = ("Amazônia", "Caatinga", "Cerrado", "Mata Atlântica", "Pampa", "Pantanal")
+
+
+def montar_mapa(biomas_geojson: dict, contorno_geojson: dict) -> dict:
+    """{viewBox, biomas: {Bioma: d}, contorno: d}. Ignora feições que não sejam um dos seis biomas."""
+    biomas = {}
+    for f in biomas_geojson["features"]:
+        nome = (f["properties"].get("Bioma") or "").strip()
+        if nome in BIOMAS:
+            biomas[nome] = caminho_svg(f["geometry"])
+    faltam = set(BIOMAS) - set(biomas)
+    if faltam:
+        raise ValueError(f"biomas ausentes na malha: {sorted(faltam)}")
+    if contorno_geojson["type"] == "GeometryCollection":  # saída do mapshaper para uma única feição
+        geometrias = contorno_geojson["geometries"]
+    else:
+        geometrias = [f["geometry"] for f in contorno_geojson["features"]]
+    contorno = "".join(caminho_svg(g) for g in geometrias)
+    return {"viewBox": PROJECAO["viewBox"], "biomas": {b: biomas[b] for b in BIOMAS}, "contorno": contorno}

@@ -6,6 +6,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import subprocess
 import sys
 from functools import partial
 from pathlib import Path
@@ -15,7 +17,44 @@ sys.path.insert(0, str(RAIZ))
 
 from nativas.catalogo import get_especie  # noqa: E402
 from nativas.exportar import carregar_ameacadas, exportar, exportar_catalogo  # noqa: E402
-from nativas.geo import carregar_centroides  # noqa: E402
+from nativas.geo import PROJECAO, carregar_centroides, montar_mapa  # noqa: E402
+
+
+URL_BIOMAS = "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/vetores/Biomas_250mil.zip"
+NODE_BIN = "/opt/homebrew/opt/node@24/bin"
+
+
+def gerar_mapa(raw: Path, saida: Path) -> int:
+    """Malha de biomas do IBGE -> mapshaper (simplifica mantendo topologia, dissolve o contorno) -> mapa.json."""
+    import urllib.request
+    import zipfile
+
+    pasta = raw / "biomas_250mil"
+    shp = pasta / "lm_bioma_250.shp"
+    if not shp.exists():
+        pasta.mkdir(parents=True, exist_ok=True)
+        zip_path = raw / "Biomas_250mil.zip"
+        if not zip_path.exists():
+            urllib.request.urlretrieve(URL_BIOMAS, zip_path)
+        zipfile.ZipFile(zip_path).extractall(pasta)
+    simp = raw / "biomas_simplificado"
+    simp.mkdir(exist_ok=True)
+    mapshaper = RAIZ / "site" / "node_modules" / ".bin" / "mapshaper"
+    env = {**os.environ, "PATH": f"{NODE_BIN}:{os.environ['PATH']}"}
+    # Comando registrado: simplifica a 0,2% dos vértices (Visvalingam, keep-shapes, topologia compartilhada),
+    # grava os biomas, dissolve tudo no contorno do Brasil e grava. Coordenadas com 4 casas (~11 m).
+    cmd = [str(mapshaper), str(shp), "encoding=utf8",
+           "-simplify", "0.2%", "keep-shapes",
+           "-o", str(simp / "biomas.geojson"), "format=geojson", "precision=0.0001", "force",
+           "-dissolve",
+           "-o", str(simp / "contorno.geojson"), "format=geojson", "precision=0.0001", "force"]
+    subprocess.run(cmd, check=True, env=env)
+    mapa = montar_mapa(json.loads((simp / "biomas.geojson").read_text(encoding="utf-8")),
+                       json.loads((simp / "contorno.geojson").read_text(encoding="utf-8")))
+    (saida / "mapa.json").write_text(json.dumps(mapa, ensure_ascii=False, separators=(",", ":")) + "\n",
+                                     encoding="utf-8")
+    (saida / "projecao.json").write_text(json.dumps(PROJECAO, indent=1) + "\n", encoding="utf-8")
+    return len((saida / "mapa.json").read_bytes())
 
 
 def main() -> int:
@@ -37,6 +76,7 @@ def main() -> int:
                                carregar_ameacadas(args.curadoria / "pesquisa" / "ameacadas.csv"),
                                centroides, args.saida, fotos)
     print(f"{ne} espécies e {nm} municípios exportados")
+    print(f"mapa.json: {gerar_mapa(args.raw, args.saida)} bytes")
     return 0
 
 
