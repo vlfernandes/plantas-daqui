@@ -11,19 +11,29 @@ API = "https://api.inaturalist.org/v1"
 LICENCAS_OK = {"cc0", "cc-by", "cc-by-sa"}
 USER_AGENT = "nativas-catalogo/0.1 (catalogo aberto de plantas nativas do Brasil)"
 
-_ultima_chamada = 0.0
+def criar_get_limitado(get_raw: Callable[[str], dict], intervalo: float = 1.0,
+                       relogio: Callable[[], float] = time.monotonic,
+                       dormir: Callable[[float], None] = time.sleep) -> Callable[[str], dict]:
+    """Envolve `get_raw` para no máximo uma requisição por `intervalo` segundos."""
+    ultima = [float("-inf")]
+
+    def get(url: str) -> dict:
+        espera = intervalo - (relogio() - ultima[0])
+        if espera > 0:
+            dormir(espera)
+        ultima[0] = relogio()
+        return get_raw(url)
+
+    return get
 
 
-def _inat_get(url: str) -> dict:
-    """GET com no máximo ~1 requisição por segundo."""
+def _http_get(url: str) -> dict:
     import httpx
 
-    global _ultima_chamada
-    espera = 1.0 - (time.monotonic() - _ultima_chamada)
-    if espera > 0:
-        time.sleep(espera)
-    _ultima_chamada = time.monotonic()
     return httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=20).json()
+
+
+_inat_get = criar_get_limitado(_http_get)
 
 
 def _medio(url: str) -> str:
