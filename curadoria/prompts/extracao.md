@@ -40,6 +40,10 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
   `.venv/bin/python -c "from nativas.fotos import fotos_licenciadas; from nativas.flora import load_synonyms; import json; sin=load_synonyms('data/raw/flora').get(ID, []); print(json.dumps([f.model_dump() for f in fotos_licenciadas('NOME CIENTÍFICO', maximo=5, sinonimos=sin)], ensure_ascii=False))"`
   (troque ID pelo especie_id; se as fotos vierem de um sinônimo, anote em `revisao_notas`)
   e use o resultado tal como vier (não troque licenças, não adicione fotos de outros lugares).
+- `variedades` (opcional; omita a chave se não achar): variedades, cultivares ou tipos conhecidos desta espécie, `[{"nome": "sabará", "nota": "frase curta, opcional", "citacoes": [{"fonte_id": "...", "local": "..."}]}]`.
+  - Cada variedade exige **ao menos uma citação** de fonte que a nomeie para esta espécie. Fontes preferidas: Registro Nacional de Cultivares (MAPA), Embrapa, IAC, universidades. Sem fonte, não entra — nunca por memória.
+  - `nome` curto, em minúsculas e com acento, como a fonte escreve (ex.: "sabará", "paulista"). Ele vira apelido na busca: "sabará" e "<nome popular> sabará" acham a espécie.
+  - `nota`: só o que a fonte diz (ex.: sabor, região, porte), com suas palavras. Se a fonte trata a variedade como outra espécie, diga isso na nota (ex.: a Flora do Brasil trata jabuticaba sabará/paulista como *Plinia peruviana*). Híbrida só com fonte que diga o que ela é.
 - `videos`: opcional — só links do YouTube de canais institucionais ou técnicos (Embrapa, universidades, viveiros institucionais).
 - `revisado_em`: data de hoje. `revisao_notas`: `"extração inicial — aguardando revisão"`.
 

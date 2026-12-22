@@ -12,6 +12,7 @@ import QuemAlimenta, { type GrupoFauna } from '../../components/QuemAlimenta.ast
 import RefNotas from '../../components/RefNotas.astro';
 import Selos from '../../components/Selos.astro';
 import SimbolosFicha from '../../components/SimbolosFicha.astro';
+import Variedades from '../../components/Variedades.astro';
 import fontesJson from '../../../dados/fontes.json';
 import { slugBioma } from '../../lib/biomas';
 import { textoRegraCalcada, textoSeloCalcada } from '../../lib/calcada';
@@ -23,6 +24,7 @@ import {
   rotuloAlerta,
   textoSemFonte,
   tituloFicha,
+  variedadesDaFicha,
 } from '../../lib/ficha';
 import { url } from '../../lib/rotas';
 import type { Campo, Fonte, PlantaCompleta } from '../../lib/tipos';
@@ -96,6 +98,9 @@ const grupos: GrupoFauna[] = [
   { simbolo: 'ficha-borboletas', rotulo: 'Borboletas', f: f('borboletas') },
   { simbolo: 'selo-fruta', rotulo: 'Pessoas', f: f('frutifera') },
 ];
+
+/* ----- variedades conhecidas (só se a ficha tiver) ----- */
+const variedades = variedadesDaFicha(p, notas);
 
 /* ----- topo ----- */
 const outrosNomes = p.nomes.filter((n) => n.toLocaleLowerCase('pt-BR') !== p.popular.toLocaleLowerCase('pt-BR'));
@@ -285,6 +290,7 @@ const semFonte = textoSemFonte(
         {!cuidadosVazios && <ComoCuidar linhas={linhasCuidado} />}
         {!calendarioVazio && <Calendario linhas={linhasCalendario} />}
         {!faunaVazia && <QuemAlimenta grupos={grupos} />}
+        {variedades.length > 0 && <Variedades variedades={variedades} />}
         {
           semFonte && (
             <p class="sem-fonte">

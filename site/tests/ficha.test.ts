@@ -7,6 +7,7 @@ import {
   textoMeses,
   textoSemFonte,
   tituloFicha,
+  variedadesDaFicha,
 } from '../src/lib/ficha';
 import type { Campo, PlantaCompleta } from '../src/lib/tipos';
 
@@ -236,5 +237,34 @@ describe('textoSemFonte', () => {
   });
   it('sem seção vazia: null', () => {
     expect(textoSemFonte([])).toBeNull();
+  });
+});
+
+describe('variedadesDaFicha', () => {
+  const base = { slug: 'x' } as unknown as PlantaCompleta;
+
+  it('sem variedades: lista vazia (a seção não aparece)', () => {
+    expect(variedadesDaFicha(base, criarNotas())).toEqual([]);
+    expect(variedadesDaFicha({ ...base, variedades: [] }, criarNotas())).toEqual([]);
+  });
+
+  it('cada variedade leva nome, nota e as chamadas de fonte, numeradas junto com o resto da ficha', () => {
+    const notas = criarNotas();
+    notas.citar([{ fonte: 7, local: 'p. 1' }]); // já citada antes na página: mantém o número 1
+    const r = variedadesDaFicha(
+      {
+        ...base,
+        variedades: [
+          { nome: 'sabará', nota: 'fruta doce', citacoes: [{ fonte: 9, local: 'cap. 2' }, { fonte: 7, local: 'p. 5' }] },
+          { nome: 'paulista', nota: null, citacoes: [{ fonte: 9, local: 'cap. 3' }] },
+        ],
+      },
+      notas,
+    );
+    expect(r.map((v) => [v.nome, v.nota])).toEqual([['sabará', 'fruta doce'], ['paulista', null]]);
+    expect(r[0].notas).toEqual([1, 2]);
+    expect(r[0].primeiras).toEqual([2]);
+    expect(r[1].notas).toEqual([2]);
+    expect(notas.lista().find((n) => n.fonte === 9)?.locais).toEqual(['cap. 2', 'cap. 3']);
   });
 });

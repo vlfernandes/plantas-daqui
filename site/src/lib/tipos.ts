@@ -47,12 +47,16 @@ export type Campo<T> = { valor: T | null; confianca: Confianca; citacoes: Citaca
 
 export type Alerta = { tipo: string; texto: string };
 
+/** Variedade ou cultivar conhecida (só existe na planta quando a ficha tem). */
+export type Variedade = { nome: string; nota: string | null; citacoes: Citacao[] };
+
 export type PlantaCompleta = PlantaResumo & {
   nomes: string[];
   resumo: string;
   fotos: Foto[];
   campos: Record<string, Campo<unknown>>;
   alertas: Campo<Alerta[]>;
+  variedades?: Variedade[];
 };
 
 /** Uma entrada de dados/fontes.json. */

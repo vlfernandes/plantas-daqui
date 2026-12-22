@@ -66,13 +66,26 @@ def _campo(campo, fontes_idx: dict[str, int], slug: str) -> dict:
     return {"valor": d["valor"], "confianca": d["confianca"], "citacoes": cits}
 
 
+def _citacoes(citacoes, fontes_idx: dict[str, int], slug: str) -> list[dict]:
+    cits = []
+    for c in citacoes:
+        if c.fonte_id not in fontes_idx:
+            raise ValueError(f"ficha {slug}: citação para fonte desconhecida: {c.fonte_id}")
+        cits.append({"fonte": fontes_idx[c.fonte_id], "local": c.local})
+    return cits
+
+
 def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]) -> dict:
     campos = {n: _campo(c, fontes_idx, slug) for n, c in ficha.campos().items() if n != "alertas"}
+    extras = {}
+    if ficha.variedades:  # só existe na planta quando a ficha tem variedades
+        extras["variedades"] = [{"nome": v.nome, "nota": v.nota, "citacoes": _citacoes(v.citacoes, fontes_idx, slug)}
+                                for v in ficha.variedades]
     return {
         **resumo_planta(ficha, especie, slug, fontes_idx),
         "nomes": list(especie.nomes_populares), "resumo": ficha.resumo,
         "fotos": [f.model_dump() for f in ficha.fotos],
-        "campos": campos, "alertas": _campo(ficha.alertas, fontes_idx, slug),
+        "campos": campos, "alertas": _campo(ficha.alertas, fontes_idx, slug), **extras,
     }
 
 
@@ -94,13 +107,12 @@ def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Ca
         especie = obter_especie(ficha.especie_id)
         if especie is None:
             raise ValueError(f"ficha {arq.stem}: especie_id {ficha.especie_id} não existe no catálogo")
-        for campo in ficha.campos().values():
-            for c in campo.citacoes:
-                if c.fonte_id not in registro:
-                    raise ValueError(f"ficha {arq.stem}: citação para fonte desconhecida: {c.fonte_id}")
+        for c in ficha.citacoes():
+            if c.fonte_id not in registro:
+                raise ValueError(f"ficha {arq.stem}: citação para fonte desconhecida: {c.fonte_id}")
         curadas.append((arq.stem, ficha, especie))
 
-    citadas = {c.fonte_id for _, f, _ in curadas for campo in f.campos().values() for c in campo.citacoes}
+    citadas = {c.fonte_id for _, f, _ in curadas for c in f.citacoes()}
     lista, idx = indice_fontes({i: registro[i] for i in citadas})
 
     saida = Path(saida)
@@ -211,16 +223,16 @@ def entradas_busca(db: Path, catalogo: list[dict]) -> list[dict]:
     """EntradaBusca a partir de `nome_busca` (aceito, ficha, popular, sinônimo, nessa ordem de peso)."""
     por_id = {e["id"]: e for e in catalogo}
     with closing(sqlite3.connect(str(db))) as con:
-        linhas = con.execute("SELECT especie_id, texto FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
+        linhas = con.execute("SELECT especie_id, texto, nome FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
         fonte = {(i, nb): nome for i, nome, nb in con.execute(
             "SELECT especie_id, nome, nome_busca FROM nome_popular ORDER BY rowid DESC")}  # o primeiro da lista vence
     entradas = []
-    for i, texto in linhas:
+    for i, texto, exibicao in linhas:
         e = por_id[i]
         entrada = {"t": texto, "id": i, "s": e["curada"] or e["slug"], "c": int(e["curada"] is not None),
                    "p": e["populares"][0] if e["populares"] else "", "ci": e["cientifico"]}
         # `n`: o nome como está na fonte (acentos, hífens), para mostrar ao leitor; só quando difere de `t`.
-        n = fonte.get((i, texto), "").strip().lower()
+        n = (exibicao or fonte.get((i, texto), "")).strip().lower()
         if n and n != texto:
             entrada["n"] = n
         entradas.append(entrada)

@@ -19,7 +19,7 @@ CREATE TABLE especie (
 CREATE TABLE especie_estado (especie_id INTEGER, uf TEXT);
 CREATE TABLE especie_bioma (especie_id INTEGER, bioma TEXT);
 CREATE TABLE nome_popular (especie_id INTEGER, nome TEXT, nome_busca TEXT);
-CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT, peso INTEGER);  -- peso: 0 aceito, 1 ficha, 2 popular, 3 sinônimo
+CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT, peso INTEGER, nome TEXT);  -- peso: 0 aceito, 1 ficha, 2 popular, 3 sinônimo
 CREATE TABLE municipio (geocodigo INTEGER PRIMARY KEY, nome TEXT, uf TEXT);
 CREATE TABLE municipio_bioma (geocodigo INTEGER, bioma TEXT, ordem INTEGER);
 CREATE TABLE meta (chave TEXT PRIMARY KEY, valor TEXT);
@@ -70,10 +70,12 @@ def construir_catalogo(
                 [(e.id, n, normalizar(n)) for n in e.nomes_populares],
             )
             pesos: dict[str, int] = {}
+            exibicao: dict[str, str] = {}  # nome das fichas como escrito (com acento), para mostrar ao leitor
+            exibicao.update({normalizar(n): n for n in (nomes_extra or {}).get(e.id, [])})
             for peso, nomes in ((3, (sinonimos or {}).get(e.id, [])), (2, e.nomes_populares),
                                 (1, (nomes_extra or {}).get(e.id, [])), (0, [e.nome])):
                 pesos.update({normalizar(n): peso for n in nomes})  # o menor peso vence
-            con.executemany("INSERT INTO nome_busca VALUES (?,?,?)", [(e.id, t, p) for t, p in pesos.items()])
+            con.executemany("INSERT INTO nome_busca VALUES (?,?,?,?)", [(e.id, t, p, exibicao.get(t) if p == 1 else None) for t, p in pesos.items()])
         for m in municipios:
             con.execute("INSERT INTO municipio VALUES (?,?,?)", (m.geocodigo, m.nome, m.uf))
             con.executemany(

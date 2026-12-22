@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Annotated, Generic, Literal, TypeVar
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 T = TypeVar("T")
 
@@ -79,6 +79,23 @@ class Campo(BaseModel, Generic[T]):
         return self.confianca != "sem_dados"
 
 
+class Variedade(BaseModel):
+    """Variedade ou cultivar conhecida da espécie (ex.: jabuticaba sabará). Sempre com fonte."""
+    model_config = ConfigDict(extra="forbid")
+
+    nome: str
+    nota: str | None = None
+    citacoes: list[Citacao] = Field(min_length=1)
+
+    @field_validator("nome")
+    @classmethod
+    def _nome_nao_vazio(cls, v: str) -> str:
+        v = v.strip()
+        if not v:
+            raise ValueError("variedade sem nome")
+        return v
+
+
 class Foto(BaseModel):
     url: str
     autor: str
@@ -128,12 +145,18 @@ class Ficha(BaseModel):
     aves: Campo[list[str]]
     borboletas: Campo[list[str]]
     alertas: Campo[list[Alerta]] = Campo(confianca="sem_dados")
+    variedades: list[Variedade] | None = None
     videos: list[str] = []
     revisado_em: dt.date
     revisao_notas: str = ""
 
     def campos(self) -> dict[str, Campo]:
         return {nome: v for nome in type(self).model_fields if isinstance(v := getattr(self, nome), Campo)}
+
+    def citacoes(self) -> list[Citacao]:
+        """Todas as citações da ficha: dos campos e das variedades."""
+        return [c for campo in self.campos().values() for c in campo.citacoes] + \
+               [c for v in self.variedades or [] for c in v.citacoes]
 
     def contar_sem_dados(self) -> int:
         """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
@@ -160,21 +183,19 @@ def carregar_fontes(path: Path) -> dict[str, Fonte]:
 
 def validar_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
     desconhecidas: list[str] = []
-    for campo in ficha.campos().values():
-        for c in campo.citacoes:
-            if c.fonte_id not in fontes and c.fonte_id not in desconhecidas:
-                desconhecidas.append(c.fonte_id)
+    for c in ficha.citacoes():
+        if c.fonte_id not in fontes and c.fonte_id not in desconhecidas:
+            desconhecidas.append(c.fonte_id)
     return [f"citação para fonte desconhecida: {f}" for f in desconhecidas]
 
 
 def avisos_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
     """Problemas que não invalidam a ficha, mas pedem conferência (ex.: fonte fora do ar)."""
     vistas: list[str] = []
-    for campo in ficha.campos().values():
-        for c in campo.citacoes:
-            f = fontes.get(c.fonte_id)
-            if f is not None and f.status == "indisponivel" and c.fonte_id not in vistas:
-                vistas.append(c.fonte_id)
+    for c in ficha.citacoes():
+        f = fontes.get(c.fonte_id)
+        if f is not None and f.status == "indisponivel" and c.fonte_id not in vistas:
+            vistas.append(c.fonte_id)
     return [f"fonte indisponível citada: {f}" for f in vistas]
 
 
@@ -222,12 +243,19 @@ def passa_calcada(ficha: Ficha, *, tem_fio: bool, largura_m: float) -> bool:
 
 
 def nomes_populares_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
-    """`nome_popular_principal` de cada ficha válida, para entrar na busca do catálogo."""
+    """Nomes de cada ficha válida que entram na busca do catálogo: `nome_popular_principal` e os apelidos
+    das variedades. De cada variedade saem dois: "<popular> <variedade>" e a variedade sozinha (o popular
+    não se repete se a variedade já o contém)."""
     nomes: dict[int, list[str]] = {}
     for arq in sorted(Path(fichas_dir).glob("*.json")):
         try:
             f = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
         except ValueError:
             continue
-        nomes.setdefault(f.especie_id, []).append(f.nome_popular_principal)
+        lista = nomes.setdefault(f.especie_id, [])
+        lista.append(f.nome_popular_principal)
+        for v in f.variedades or []:
+            if f.nome_popular_principal.casefold() not in v.nome.casefold():
+                lista.append(f"{f.nome_popular_principal} {v.nome}")
+            lista.append(v.nome)
     return nomes

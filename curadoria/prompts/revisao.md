@@ -24,6 +24,7 @@ Raiz do projeto: o diretório que contém `nativas/`, `curadoria/` e `scripts/`.
 - `tipo`: bate com a forma de vida da Flora do Brasil.
 - `porte_m`: siga a regra de porte em cultivo da extração (manual de arborização urbana tem prioridade sobre altura máxima na natureza). Para `porte_m`, qualquer lista do manual vale (é altura em cultivo, ex.: SP Anexo II de áreas internas); mas `calcada: apta` só vale se a espécie estiver na lista de **calçada** (ex.: SP Anexo I), nunca na de áreas internas.
 - `alertas`: cada um sustentado pela fonte; confira o nome em `curadoria/pesquisa/ameacadas.csv` — se a espécie for ameaçada e o alerta faltar, acrescente-o.
+- `variedades` (se houver): cada uma tem de aparecer na fonte citada, para esta espécie; sem isso, remova a variedade. A nota diz só o que a fonte diz. Nome curto, minúsculo, com acento.
 - `fotos`: todas com `licenca` em cc0/cc-by/cc-by-sa e `origem` no iNaturalist; se uma foto claramente não mostrar a planta (ex.: só um inseto), remova-a.
 - Nenhuma fonte citada com `status: indisponivel` sem que você tenha conseguido conferir.
 

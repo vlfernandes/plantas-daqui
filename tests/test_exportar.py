@@ -6,7 +6,7 @@ import pytest
 
 from nativas.exportar import (calcada_exportada, exportar, indice_fontes, planta_completa, resumo_planta,
                               valor_fauna)
-from nativas.ficha import Campo, Ficha, carregar_fontes, passa_calcada
+from nativas.ficha import Campo, Ficha, Variedade, carregar_fontes, passa_calcada
 from nativas.flora import Especie
 from tests.conftest import FIX
 
@@ -298,3 +298,60 @@ def test_fontes_das_regras_existem_no_registro_real():
     real = carregar_fontes(Path(__file__).resolve().parent.parent / "curadoria" / "fontes.yaml")
     ids = {f["id"] for f in fontes_regras(real, FONTES_REGRAS)}
     assert {"aspca-plantas", "msd-vet-plantas", "sp-arborizacao", "curitiba-pmau-2026"} <= ids
+
+
+# ---- variedades conhecidas ----
+
+def _com_variedades():
+    return _com(variedades=[Variedade(**v) for v in [
+        {"nome": "sabará", "nota": "fruta doce", "citacoes": [{"fonte_id": "t2", "local": "p. 9"}]},
+        {"nome": "paulista", "citacoes": [{"fonte_id": "t1", "local": "p. 2"}, {"fonte_id": "t2", "local": "p. 3"}]},
+    ]])
+
+
+def test_variedades_exportadas_com_indices_de_fonte(tmp_path):
+    _escrever(tmp_path, "a", _com_variedades())
+    exportar(tmp_path / "fichas", FIX / "fontes.yaml", tmp_path / "s", lambda i: ESPECIE)
+    ids = [f["id"] for f in json.loads((tmp_path / "s" / "fontes.json").read_text(encoding="utf-8"))]
+    p = json.loads((tmp_path / "s" / "plantas" / "a.json").read_text(encoding="utf-8"))
+    assert p["variedades"][0]["nome"] == "sabará" and p["variedades"][0]["nota"] == "fruta doce"
+    assert p["variedades"][1]["nota"] is None
+    assert [[ids[c["fonte"]], c["local"]] for c in p["variedades"][1]["citacoes"]] == [["t1", "p. 2"], ["t2", "p. 3"]]
+
+
+def test_fonte_so_de_variedade_entra_em_fontes_json(tmp_path):
+    d = _boa().model_dump(mode="json")
+    for nome, campo in d.items():  # todos os campos citam só t1
+        if isinstance(campo, dict) and "citacoes" in campo and campo["citacoes"]:
+            campo["citacoes"] = [{"fonte_id": "t1", "local": "p. 1"}]
+            campo["confianca"] = "uma_fonte"
+    d["variedades"] = [{"nome": "sabará", "citacoes": [{"fonte_id": "t2", "local": "p. 9"}]}]
+    f = Ficha.model_validate(d)
+    assert {c.fonte_id for campo in f.campos().values() for c in campo.citacoes} == {"t1"}
+    _escrever(tmp_path, "a", f)
+    exportar(tmp_path / "fichas", FIX / "fontes.yaml", tmp_path / "s", lambda i: ESPECIE)
+    ids = [x["id"] for x in json.loads((tmp_path / "s" / "fontes.json").read_text(encoding="utf-8"))]
+    assert ids == ["t1", "t2"]
+
+
+def test_variedade_com_fonte_inexistente_cita_a_ficha(tmp_path):
+    f = _com(variedades=[Variedade(nome="x", citacoes=[{"fonte_id": "nao-existe", "local": "p. 1"}])])
+    _escrever(tmp_path, "ficha-ruim", f)
+    with pytest.raises(ValueError, match="ficha-ruim.*nao-existe"):
+        exportar(tmp_path / "fichas", FIX / "fontes.yaml", tmp_path / "s", lambda i: ESPECIE)
+
+
+def test_sem_variedades_nada_muda_na_planta():
+    p = planta_completa(_boa(), ESPECIE, "a", {"t1": 0, "t2": 1})
+    assert "variedades" not in p
+
+
+def test_busca_acha_a_especie_pelo_nome_da_variedade(tmp_path):
+    db = _db(tmp_path, [_esp(1, "Plinia cauliflora", ["jabuticaba"])],
+             nomes_extra={1: ["jabuticabeira", "jabuticabeira sabará", "sabará"]})
+    entradas = entradas_busca(db, especies_catalogo(db, {1: "jabuticabeira"}, {}))
+    por_t = {e["t"]: e for e in entradas}
+    assert por_t["sabara"]["id"] == 1 and por_t["sabara"]["n"] == "sabará" and por_t["sabara"]["s"] == "jabuticabeira"
+    assert por_t["jabuticabeira sabara"]["n"] == "jabuticabeira sabará"
+    assert "n" not in por_t["jabuticabeira"]
+    assert "sa" in blocos_busca(entradas)

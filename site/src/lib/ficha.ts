@@ -201,6 +201,15 @@ export function explicarCalcada(p: PlantaCompleta, notas: Notas): { semDados: bo
   return { semDados, frases };
 }
 
+/* ---------- variedades ---------- */
+
+export type VariedadeFormatada = Referencias & { nome: string; nota: string | null };
+
+/** As variedades da ficha com as chamadas de nota; vazio quando não há (a seção não aparece). */
+export function variedadesDaFicha(p: PlantaCompleta, notas: Notas): VariedadeFormatada[] {
+  return (p.variedades ?? []).map((v) => ({ nome: v.nome, nota: v.nota, ...notas.citar(v.citacoes) }));
+}
+
 /* ---------- rótulos ---------- */
 
 const ALERTAS: Record<string, string> = {

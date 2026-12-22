@@ -272,3 +272,63 @@ def test_alerta_invasora_no_brasil():
     d["alertas"] = {"valor": [{"tipo": "invasora_no_brasil", "texto": "invade a Mata Atlântica"}],
                     "citacoes": [{"fonte_id": "t1", "local": "p. 1"}], "confianca": "uma_fonte"}
     assert Ficha.model_validate(d).alertas.valor[0].tipo == "invasora_no_brasil"
+
+
+# ---- variedades conhecidas ----
+
+def _com_variedades(variedades):
+    d = _ficha("boa.json").model_dump(mode="json")
+    d["variedades"] = variedades
+    return d
+
+
+def test_variedades_sao_opcionais():
+    assert _ficha("boa.json").variedades is None
+
+
+def test_variedade_com_citacao_vale():
+    d = _com_variedades([{"nome": "sabará", "nota": "fruta doce", "citacoes": [{"fonte_id": "t1", "local": "p. 3"}]},
+                         {"nome": "paulista", "citacoes": [{"fonte_id": "t2", "local": "p. 4"}]}])
+    f = Ficha.model_validate(d)
+    assert [v.nome for v in f.variedades] == ["sabará", "paulista"]
+    assert f.variedades[1].nota is None
+    assert validar_ficha(f, FONTES) == []
+
+
+def test_variedade_sem_citacao_e_recusada():
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(_com_variedades([{"nome": "sabará", "citacoes": []}]))
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(_com_variedades([{"nome": "sabará"}]))
+
+
+def test_variedade_sem_nome_ou_chave_estranha_e_recusada():
+    cit = [{"fonte_id": "t1", "local": "p. 3"}]
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(_com_variedades([{"nome": " ", "citacoes": cit}]))
+    with pytest.raises(ValidationError):
+        Ficha.model_validate(_com_variedades([{"nome": "x", "citacoes": cit, "extra": 1}]))
+
+
+def test_citacao_de_variedade_com_fonte_desconhecida_e_apontada():
+    f = Ficha.model_validate(_com_variedades([{"nome": "sabará", "citacoes": [{"fonte_id": "zzz", "local": "p. 1"}]}]))
+    assert validar_ficha(f, FONTES) == ["citação para fonte desconhecida: zzz"]
+
+
+def test_aviso_de_fonte_indisponivel_vale_para_variedade():
+    from nativas.ficha import avisos_ficha
+
+    f = Ficha.model_validate(_com_variedades([{"nome": "sabará", "citacoes": [{"fonte_id": "t2", "local": "p. 1"}]}]))
+    fontes = {**FONTES, "t2": FONTES["t2"].model_copy(update={"status": "indisponivel"})}
+    assert "fonte indisponível citada: t2" in avisos_ficha(f, fontes)
+
+
+def test_apelidos_das_variedades_na_busca(tmp_path):
+    from nativas.ficha import nomes_populares_das_fichas
+
+    d = _com_variedades([{"nome": "Sabará", "citacoes": [{"fonte_id": "t1", "local": "p. 3"}]},
+                         {"nome": "pitangueira roxa", "citacoes": [{"fonte_id": "t1", "local": "p. 3"}]}])
+    (tmp_path / "pitangueira.json").write_text(__import__("json").dumps(d), encoding="utf-8")
+    # nome popular "pitangueira"; apelidos: "<popular> <variedade>" e a variedade sozinha; sem repetir o popular
+    assert nomes_populares_das_fichas(tmp_path) == {
+        10560: ["pitangueira", "pitangueira Sabará", "Sabará", "pitangueira roxa"]}

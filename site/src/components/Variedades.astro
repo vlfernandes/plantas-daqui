@@ -1,0 +1,56 @@
+---
+// "Variedades conhecidas": nome, uma nota curta e as chamadas de fonte de cada uma.
+// A ficha só mostra o quadro quando há variedades com fonte.
+import type { VariedadeFormatada } from '../lib/ficha';
+import RefNotas from './RefNotas.astro';
+
+interface Props {
+  variedades: VariedadeFormatada[];
+}
+const { variedades } = Astro.props;
+---
+
+<section class="quadro-legenda variedades" aria-labelledby="titulo-variedades">
+  <h2 id="titulo-variedades" class="titulo-quadro">Variedades conhecidas</h2>
+  <ul class="lista">
+    {
+      variedades.map((v) => (
+        <li>
+          <p class="nome">
+            {v.nome}
+            <RefNotas refs={v} />
+          </p>
+          {v.nota && <p class="nota">{v.nota}</p>}
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  .lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    display: grid;
+    gap: var(--e-1);
+    padding: var(--e-3) var(--e-4);
+  }
+  li + li {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+  }
+  .nome {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.03em;
+  }
+  .nome::first-letter {
+    text-transform: uppercase;
+  }
+  .nota {
+    font-size: 0.9375rem;
+  }
+</style>
