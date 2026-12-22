@@ -12,6 +12,7 @@ import {
   normalizar,
   ranquear,
   rotaEntrada,
+  rotuloTambem,
 } from '../src/lib/busca';
 import type { EntradaBusca } from '../src/lib/tipos';
 
@@ -188,5 +189,42 @@ describe('variedades como apelido da espécie', () => {
     const r = await buscar('sabara', carregar);
     expect(r[0].id).toBe(1);
     expect(nomeExibido(r[0])).toBe('sabará');
+  });
+});
+
+describe('variedade na linha do resultado', () => {
+  const caju = (t: string, extra: Partial<EntradaBusca> = {}): EntradaBusca => ({
+    t, id: 7, s: 'cajueiro', c: 1, p: 'cajueiro', ci: 'Anacardium occidentale', ...extra,
+  });
+
+  it('ranquear: no mesmo empate (exato e ficha), apelido de variedade vem depois', () => {
+    const entradas = [caju('brs 189', { v: 'BRS 189' }), e('bromelia tocha', 2, 1), e('bromelia balansae', 3, 1)];
+    expect(ranquear(entradas, 'br').map((x) => x.id)).toEqual([2, 3, 7]);
+    // exato continua na frente
+    expect(ranquear([caju('brs 189', { v: 'BRS 189' }), e('brs 1890', 2, 1)], 'brs 189').map((x) => x.id)).toEqual([7, 2]);
+  });
+
+  it('rótulo: variedade “BRS 189”, com a grafia da ficha', async () => {
+    const [r] = await buscar('brs 189', async () => [caju('brs 189', { v: 'BRS 189' })]);
+    expect(rotuloTambem(r)).toBe('variedade “BRS 189”');
+  });
+
+  it('rótulo dos outros casos não muda', async () => {
+    const [r] = await buscar('caju', async () => [caju('caju')]);
+    expect(rotuloTambem(r)).toBe('também conhecida como caju');
+    const [p] = await buscar('cajueiro', async () => [caju('cajueiro')]);
+    expect(rotuloTambem(p)).toBeNull();
+    const rs = await buscar('pitanga', async () => [e('pitanga', 1, 1, 'pitangueira'), e('pitanga', 2, 0, 'cipó')]);
+    expect(rotuloTambem(rs[1])).toBe('outra espécie chamada pitanga');
+  });
+
+  it('"jabuticaba sabara" acha a jabuticabeira com rótulo de variedade', async () => {
+    const jab = (t: string, extra: Partial<EntradaBusca> = {}): EntradaBusca =>
+      ({ t, id: 1, s: 'jabuticabeira', c: 1, p: 'jabuticabeira', ci: 'Plinia peruviana', ...extra });
+    const r = await buscar('jabuticaba sabara', async () => [
+      jab('jabuticaba'), jab('jabuticaba sabara', { n: 'jabuticaba sabará', v: 'sabará' }),
+    ]);
+    expect(r[0].id).toBe(1);
+    expect(rotuloTambem(r[0])).toBe('variedade “sabará”');
   });
 });

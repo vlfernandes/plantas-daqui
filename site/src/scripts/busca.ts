@@ -8,9 +8,9 @@ import {
   decodificarIds,
   LIMITE_PADRAO,
   MIN_TERMO,
-  nomeExibido,
   normalizar,
   rotaEntrada,
+  rotuloTambem,
 } from '../lib/busca';
 import { carregarJson } from '../lib/dados';
 import { url } from '../lib/rotas';
@@ -110,14 +110,10 @@ function iniciar() {
       popular.classList.add('so-cientifico');
       cientifico.remove();
     }
-    // Casou por outro nome (sinônimo, outro nome popular): diz qual, para o resultado fazer sentido.
+    // Casou por outro nome (sinônimo, outro popular, variedade): diz qual, para o resultado fazer sentido.
     // Se o mesmo nome já é de outra espécie acima, o aviso é esse (para não parecer duplicata).
-    const tambem = q<HTMLElement>(li, '[data-r-tambem]');
-    if (e.mesmoNome) {
-      tambem.textContent = `outra espécie chamada ${e.mesmoNome}`;
-    } else if (e.t !== normalizar(e.p) && e.t !== normalizar(e.ci)) {
-      tambem.textContent = `também conhecida como ${nomeExibido(e)}`;
-    }
+    const tambem = rotuloTambem(e);
+    if (tambem) q<HTMLElement>(li, '[data-r-tambem]').textContent = tambem;
     const tipo = q<HTMLElement>(li, '[data-r-tipo]');
     tipo.textContent = e.c ? 'com ficha' : 'catálogo';
     if (e.c) tipo.classList.add('com-ficha');

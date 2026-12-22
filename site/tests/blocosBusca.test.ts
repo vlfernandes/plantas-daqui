@@ -41,6 +41,33 @@ describe('blocos de busca publicados', () => {
     expect(r.map((e) => e.id)).toEqual(ranquear(original('pi'), 'pitanga').map((e) => e.id));
   });
 
+  const carregarPublicado = async (t: string) =>
+    pub.arquivos.get(caminhoBloco(t, new Set(Object.keys(pub.divididos))).replace(/^dados\/busca\/|\.json$/g, '')) ?? [];
+
+  it('"br" pelos arquivos publicados: bromélias com ficha antes das frutíferas que só casam por variedade', async () => {
+    const r = await buscar('br', carregarPublicado);
+    const ultimaBromelia = r.map((e) => e.t.startsWith('bromelia') && e.c === 1).lastIndexOf(true);
+    expect(ultimaBromelia).toBeGreaterThanOrEqual(0);
+    expect(r.findIndex((e) => e.s === 'cajueiro')).toBeGreaterThan(ultimaBromelia);
+  });
+
+  it('"jabuticaba" e "caju" pelos arquivos publicados: a curada primeiro, com o nome da ficha', async () => {
+    const jab = await buscar('jabuticaba', carregarPublicado);
+    expect(jab[0].s).toBe('jabuticabeira');
+    expect(jab[0].p).toBe('jabuticabeira');
+    expect(jab[0].t).toBe('jabuticaba'); // pelo popular do sinônimo, não por uma variedade
+    expect(jab[0].v).toBeUndefined();
+    const caju = await buscar('caju', carregarPublicado);
+    expect(caju[0].s).toBe('cajueiro');
+    expect(caju[0].p).toBe('cajueiro');
+  });
+
+  it('"jabuticaba sabara" pelos arquivos publicados: a jabuticabeira, como variedade', async () => {
+    const r = await buscar('jabuticaba sabara', carregarPublicado);
+    expect(r[0].s).toBe('jabuticabeira');
+    expect(r[0].v).toBe('sabará');
+  });
+
   it('a lista do topo de 2 letras é o ranking do bloco inteiro', () => {
     expect(pub.arquivos.get('ca')!.map((e) => e.id)).toEqual(ranquear(original('ca'), 'ca').map((e) => e.id));
   });

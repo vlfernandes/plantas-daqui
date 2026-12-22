@@ -19,7 +19,9 @@ CREATE TABLE especie (
 CREATE TABLE especie_estado (especie_id INTEGER, uf TEXT);
 CREATE TABLE especie_bioma (especie_id INTEGER, bioma TEXT);
 CREATE TABLE nome_popular (especie_id INTEGER, nome TEXT, nome_busca TEXT);
-CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT, peso INTEGER, nome TEXT);  -- peso: 0 aceito, 1 ficha, 2 popular, 3 sinônimo
+CREATE TABLE nome_busca (especie_id INTEGER, texto TEXT, peso INTEGER, nome TEXT, variedade TEXT);
+-- peso: 0 aceito, 1 ficha, 2 popular, 3 sinônimo (científico ou popular do sinônimo); variedade: o nome da
+-- variedade quando o texto é só apelido dela (ex.: "caju brs 189" → "BRS 189")
 CREATE TABLE municipio (geocodigo INTEGER PRIMARY KEY, nome TEXT, uf TEXT);
 CREATE TABLE municipio_bioma (geocodigo INTEGER, bioma TEXT, ordem INTEGER);
 CREATE TABLE meta (chave TEXT PRIMARY KEY, valor TEXT);
@@ -75,20 +77,30 @@ def construir_catalogo(
             )
             pesos: dict[str, int] = {}
             extras = list((nomes_extra or {}).get(e.id, []))
+            pop_sin = list((populares_de_sinonimos or {}).get(e.id, []))
+            de_variedade: dict[str, str] = {}  # texto normalizado do apelido → nome da variedade
             if (variedades or {}).get(e.id):
                 from nativas.ficha import apelidos_de_variedades  # aqui para não importar em ciclo
 
-                extras += apelidos_de_variedades(
-                    [*extras, *e.nomes_populares, *(populares_de_sinonimos or {}).get(e.id, [])], variedades[e.id])
-            exibicao: dict[str, str] = {}  # nomes das fichas como escritos (com acento), para mostrar ao leitor
-            for n in extras:
+                populares = [*extras, *e.nomes_populares, *pop_sin]
+                for v in variedades[e.id]:
+                    for apelido in apelidos_de_variedades(populares, [v]):
+                        if normalizar(apelido) not in de_variedade:
+                            de_variedade[normalizar(apelido)] = v
+                            extras.append(apelido)
+            exibicao: dict[str, str] = {}  # nomes das fichas e dos sinônimos como escritos (com acento)
+            for n in [*extras, *pop_sin]:
                 exibicao.setdefault(normalizar(n), n)
-            for peso, nomes in ((3, (sinonimos or {}).get(e.id, [])), (2, e.nomes_populares),
+            for peso, nomes in ((3, [*(sinonimos or {}).get(e.id, []), *pop_sin]), (2, e.nomes_populares),
                                 (1, extras), (0, [e.nome])):
                 pesos.update({normalizar(n): peso for n in nomes})  # o menor peso vence
+            # é variedade só se o texto não for também um nome de verdade (popular, ficha, sinônimo, aceito)
+            nomes_reais = {normalizar(n) for n in [*(sinonimos or {}).get(e.id, []), *pop_sin, *e.nomes_populares,
+                                                  *(nomes_extra or {}).get(e.id, []), e.nome]}
             con.executemany(
-                "INSERT INTO nome_busca VALUES (?,?,?,?)",
-                [(e.id, t, p, exibicao.get(t) if p == 1 else None) for t, p in pesos.items()],
+                "INSERT INTO nome_busca VALUES (?,?,?,?,?)",
+                [(e.id, t, p, exibicao.get(t) if p in (1, 3) else None,
+                  de_variedade.get(t) if t not in nomes_reais else None) for t, p in pesos.items()],
             )
         for m in municipios:
             con.execute("INSERT INTO municipio VALUES (?,?,?)", (m.geocodigo, m.nome, m.uf))

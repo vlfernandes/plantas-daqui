@@ -214,26 +214,33 @@ def municipios_exportados(db: Path, centroides: dict[int, tuple[float, float]]) 
             for g, n, uf in muns]
 
 
-def entradas_busca(db: Path, catalogo: list[dict]) -> list[dict]:
-    """EntradaBusca a partir de `nome_busca` (aceito, ficha, popular, sinônimo, nessa ordem de peso)."""
+def entradas_busca(db: Path, catalogo: list[dict], populares_curadas: dict[int, str] | None = None) -> list[dict]:
+    """EntradaBusca a partir de `nome_busca` (aceito, ficha, popular, sinônimo, nessa ordem de peso).
+    `p` é o nome popular da ficha para as curadas (`populares_curadas`, id → popular), senão o 1º da Flora.
+    `v` (só em apelido de variedade) é o nome da variedade, para a linha dizer de onde veio o resultado."""
+    populares_curadas = populares_curadas or {}
     por_id = {e["id"]: e for e in catalogo}
     with closing(sqlite3.connect(str(db))) as con:
         try:
-            linhas = con.execute("SELECT especie_id, texto, nome FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
+            linhas = con.execute("SELECT especie_id, texto, nome, variedade FROM nome_busca ORDER BY peso, especie_id, texto").fetchall()
         except sqlite3.OperationalError as erro:
-            raise RuntimeError("o catálogo é de uma versão antiga (sem nome_busca.nome); "
+            raise RuntimeError("o catálogo é de uma versão antiga (sem nome_busca.nome/variedade); "
                                "reconstrua com scripts/construir_catalogo.py") from erro
         fonte = {(i, nb): nome for i, nome, nb in con.execute(
             "SELECT especie_id, nome, nome_busca FROM nome_popular ORDER BY rowid DESC")}  # o primeiro da lista vence
     entradas = []
-    for i, texto, exibicao in linhas:
+    for i, texto, exibicao, variedade in linhas:
         e = por_id[i]
+        popular = (populares_curadas.get(i) if e["curada"] is not None else None) \
+            or (e["populares"][0] if e["populares"] else "")
         entrada = {"t": texto, "id": i, "s": e["curada"] or e["slug"], "c": int(e["curada"] is not None),
-                   "p": e["populares"][0] if e["populares"] else "", "ci": e["cientifico"]}
+                   "p": popular, "ci": e["cientifico"]}
         # `n`: o nome como está na fonte (acentos, hífens), para mostrar ao leitor; só quando difere de `t`.
         n = (exibicao or fonte.get((i, texto), "")).strip().lower()
         if n and n != texto:
             entrada["n"] = n
+        if variedade:
+            entrada["v"] = variedade
         entradas.append(entrada)
     return entradas
 
@@ -253,13 +260,14 @@ def blocos_busca(entradas: list[dict], tamanho_prefixo: int = 2) -> dict[str, li
 
 def exportar_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[str, str],
                       centroides: dict[int, tuple[float, float]], saida: Path, fotos: dict | None = None,
-                      tamanho_bloco: int = 1000, tamanho_prefixo: int = 2) -> tuple[int, int]:
+                      tamanho_bloco: int = 1000, tamanho_prefixo: int = 2,
+                      populares_curadas: dict[int, str] | None = None) -> tuple[int, int]:
     """Grava catalogo/<n>.json, catalogo/indice.json, municipios.json e busca/<prefixo>.json.
     Devolve (nº de espécies, nº de municípios)."""
     saida = Path(saida)
     catalogo = especies_catalogo(db, curadas_por_id, ameacadas, fotos)
     municipios = municipios_exportados(db, centroides)
-    entradas = entradas_busca(db, catalogo)
+    entradas = entradas_busca(db, catalogo, populares_curadas)
     for pasta in ("catalogo", "busca"):
         for velho in (saida / pasta).glob("*.json"):
             velho.unlink()

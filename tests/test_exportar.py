@@ -367,6 +367,46 @@ def test_popular_so_do_sinonimo_acha_pela_variedade(tmp_path):
     assert por_t["jabuticaba sabara"]["id"] == 1 and por_t["jabuticaba sabara"]["n"] == "jabuticaba sabará"
 
 
+def test_apelido_de_variedade_leva_o_nome_da_variedade(tmp_path):
+    db = _db(tmp_path, [_esp(1, "Anacardium occidentale", ["caju"])], nomes_extra={1: ["cajueiro"]},
+             variedades={1: ["BRS 189", "sabará"]})
+    por_t = {e["t"]: e for e in entradas_busca(db, especies_catalogo(db, {1: "cajueiro"}, {}))}
+    assert por_t["brs 189"]["v"] == "BRS 189" and por_t["caju brs 189"]["v"] == "BRS 189"
+    assert por_t["cajueiro sabara"]["v"] == "sabará"
+    assert all("v" not in por_t[t] for t in ("cajueiro", "caju", "anacardium occidentale"))
+
+
+def test_variedade_com_nome_de_popular_nao_vira_variedade(tmp_path):
+    # se o texto também é nome popular, ele vale como nome, não como variedade
+    db = _db(tmp_path, [_esp(1, "Aaa bbb", ["pitanga roxa"])], nomes_extra={1: ["pitangueira"]},
+             variedades={1: ["pitanga roxa"]})
+    por_t = {e["t"]: e for e in entradas_busca(db, especies_catalogo(db, {1: "pitangueira"}, {}))}
+    assert "v" not in por_t["pitanga roxa"]
+
+
+def test_curada_mostra_o_popular_da_ficha(tmp_path):
+    db = _db(tmp_path, [_esp(1, "Plinia peruviana", ["Plinia peruviana", "jaboticaba"]), _esp(2, "Ccc ddd", ["xixi"])],
+             nomes_extra={1: ["jabuticabeira"]})
+    cat = especies_catalogo(db, {1: "jabuticabeira"}, {})
+    entradas = entradas_busca(db, cat, populares_curadas={1: "jabuticabeira"})
+    assert {e["p"] for e in entradas if e["id"] == 1} == {"jabuticabeira"}
+    assert {e["p"] for e in entradas if e["id"] == 2} == {"xixi"}  # sem ficha: o 1º popular da Flora
+    # sem o mapa, continua o da Flora (compatível)
+    assert {e["p"] for e in entradas_busca(db, cat) if e["id"] == 1} == {"Plinia peruviana"}
+
+
+def test_popular_de_sinonimo_entra_na_busca_como_sinonimo(tmp_path):
+    import sqlite3
+
+    db = _db(tmp_path, [_esp(1, "Plinia peruviana", [])], nomes_extra={1: ["jabuticabeira"]},
+             populares_de_sinonimos={1: ["jabuticaba", "Jabuticaba-açu"]})
+    por_t = {e["t"]: e for e in entradas_busca(db, especies_catalogo(db, {1: "jabuticabeira"}, {}))}
+    assert por_t["jabuticaba"]["id"] == 1 and "v" not in por_t["jabuticaba"]
+    assert por_t["jabuticaba acu"]["n"] == "jabuticaba-açu"
+    with sqlite3.connect(str(db)) as con:
+        assert con.execute("SELECT peso FROM nome_busca WHERE texto = 'jabuticaba'").fetchone() == (3,)
+
+
 def test_catalogo_antigo_pede_para_reconstruir(tmp_path):
     import sqlite3
 

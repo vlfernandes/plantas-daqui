@@ -1,6 +1,7 @@
 // Busca por nome popular ou científico nas ~35 mil espécies, no aparelho, por blocos de prefixo
 // (dados/busca/<prefixo>.json, gerados por nativas/exportar.py). Só casa começo de nome: exato
-// antes de prefixo, com ficha antes de sem ficha, nome mais curto antes.
+// antes de prefixo, com ficha antes de sem ficha, nome de verdade antes de apelido de variedade,
+// nome mais curto antes.
 import type { EntradaBusca, ResultadoBusca } from './tipos';
 
 export const MIN_TERMO = 2;
@@ -66,6 +67,7 @@ export function ranquear(entradas: readonly EntradaBusca[], t: string, opcoes: O
     (a, b) =>
       a.exato - b.exato ||
       b.e.c - a.e.c ||
+      Number(!!a.e.v) - Number(!!b.e.v) ||
       a.e.t.length - b.e.t.length ||
       (a.e.t < b.e.t ? -1 : a.e.t > b.e.t ? 1 : 0) ||
       a.e.id - b.e.id,
@@ -105,6 +107,17 @@ export function marcarMesmoNome(resultados: readonly EntradaBusca[]): ResultadoB
     if (primeiro === undefined) dono.set(e.t, e.id);
     return { ...e, mesmoNome: primeiro !== undefined && primeiro !== e.id ? nomeExibido(e) : null };
   });
+}
+
+/**
+ * O que a linha diz quando o resultado casou por outro nome: o nome que já é de outra espécie acima,
+ * a variedade, ou o outro nome (sinônimo, outro popular). Null quando casou pelo próprio título.
+ */
+export function rotuloTambem(e: ResultadoBusca): string | null {
+  if (e.mesmoNome) return `outra espécie chamada ${e.mesmoNome}`;
+  if (e.v) return `variedade “${e.v}”`;
+  if (e.t !== normalizar(e.p) && e.t !== normalizar(e.ci)) return `também conhecida como ${nomeExibido(e)}`;
+  return null;
 }
 
 /** Rota de um resultado: ficha (curada) ou página do catálogo. */

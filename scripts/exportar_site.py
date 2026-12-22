@@ -193,7 +193,8 @@ def main() -> int:
     centroides = carregar_centroides(args.raw / "centroides.json")
     ne, nm = exportar_catalogo(args.catalogo, {c["id"]: c["slug"] for c in curadas},
                                carregar_ameacadas(args.curadoria / "pesquisa" / "ameacadas.csv"),
-                               centroides, args.saida, fotos)
+                               centroides, args.saida, fotos,
+                               populares_curadas={c["id"]: c["popular"] for c in curadas})
     print(f"{ne} espécies e {nm} municípios exportados")
     print(f"mapa.json: {gerar_mapa(args.raw, args.saida)} bytes")
     print(f"versoes.json: {len(gerar_versoes(RAIZ, args.catalogo, args.raw, args.curadoria, args.saida))} bases")
