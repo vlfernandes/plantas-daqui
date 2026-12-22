@@ -95,3 +95,48 @@ def _fotos_do_nome(nome: str, get_json: Callable[[str], dict], maximo: int) -> l
             for p in o.get("photos", []):
                 adicionar(p)
     return fotos
+
+
+BRASIL = 6878  # place_id do Brasil no iNaturalist
+FLORIDA, FRUTIFICANDO = 13, 14  # valores do termo 12 (fenologia) das anotações do iNaturalist
+
+
+def _taxon_id(nome: str, get_json: Callable[[str], dict]) -> int | None:
+    busca = get_json(f"{API}/taxa?q={quote(nome)}&rank=species&locale=pt-BR&per_page=10")
+    taxon = next((r for r in busca.get("results", []) if r.get("name") == nome), None)
+    return taxon["id"] if taxon else None
+
+
+def candidatas_principal(
+    nome: str,
+    get_json: Callable[[str], dict] = _inat_get,
+    sinonimos: list[str] = (),
+    frutifera: bool = False,
+    maximo: int = 3,
+) -> list[Foto]:
+    """Candidatas a foto principal: a primeira foto das observações do Brasil (grau de pesquisa) mais
+    votadas, anotadas com flor (ou fruto antes, se frutífera), depois sem anotação. Uma por autor,
+    só com licença livre na própria foto. A escolha final é conferida a olho."""
+    taxon = next((t for t in (_taxon_id(n, get_json) for n in (nome, *sinonimos)) if t), None)
+    if taxon is None:
+        return []
+    fases = [FRUTIFICANDO, FLORIDA] if frutifera else [FLORIDA]
+    filtros = [f"&term_id=12&term_value_id={v}" for v in fases] + [""]
+    fotos: list[Foto] = []
+    autores: set = set()
+    for filtro in filtros:
+        obs = get_json(
+            f"{API}/observations?taxon_id={taxon}&place_id={BRASIL}&quality_grade=research"
+            f"&photo_license=cc0,cc-by,cc-by-sa{filtro}&order_by=votes&per_page=20"
+        )
+        for o in obs.get("results", []):
+            autor = (o.get("user") or {}).get("id")
+            primeira = (o.get("photos") or [None])[0]
+            f = _foto(primeira) if primeira else None
+            if not f or autor in autores or any(x.origem == f.origem for x in fotos):
+                continue
+            autores.add(autor)
+            fotos.append(f)
+            if len(fotos) >= maximo:
+                return fotos
+    return fotos
