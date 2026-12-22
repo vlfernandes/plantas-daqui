@@ -20,13 +20,13 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
 >
   <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-uf-biomas={JSON.stringify(ufBiomas)}>
     <div class="texto">
-      <h1>Veja as plantas que são daqui.</h1>
+      <h1>Plante o que é daqui.</h1>
       <div class="acao">
         <FormLugar />
       </div>
       <p class="lead">
-        Diga onde você mora e veja as nativas do seu bioma: como cuidar e quem elas alimentam, com a
-        fonte de cada dado.
+        Coloque seu CEP e veja as plantas nativas da sua região, como cuidar delas e que bichos elas
+        alimentam. Tudo com fonte.
       </p>
     </div>
     <div class="carta">
@@ -70,6 +70,15 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
   }
   .pe {
     margin-top: -1px;
+  }
+
+  /* Explorando o mapa com um lugar achado: o quadro da legenda encolhe para o bioma, o lugar e o
+     botão da lista, e o mapa fica livre para navegar */
+  .inicio[data-explorando] .pe :global(.plantas),
+  .inicio[data-explorando] .pe :global(.vazio),
+  .inicio[data-explorando] .pe :global(.tambem),
+  .inicio[data-explorando] .pe :global(.fonte-mapa) {
+    display: none;
   }
 
   /* Lugar achado: a linha de estado do formulário só fala ao leitor de tela (aria-live); o que

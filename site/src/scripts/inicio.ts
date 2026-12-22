@@ -71,6 +71,8 @@ function iniciar() {
   const rVazio = q<HTMLElement>(legenda, '[data-r-vazio]');
   const rVer = q<HTMLAnchorElement>(legenda, '[data-r-ver]');
   const rVerTexto = q<HTMLElement>(legenda, '[data-r-ver-texto]');
+  const rFechar = q<HTMLButtonElement>(legenda, '[data-r-fechar]');
+  const rotuloMapa = svg.getAttribute('aria-label') ?? '';
 
   /** Onde a ponta do alfinete fica no quadro (frações), lido do CSS (--pin-x/--pin-y por layout). */
   const pin = (): [number, number] => {
@@ -322,6 +324,28 @@ function iniciar() {
     });
     return true;
   }
+
+  /** O X da legenda: volta ao começo (chave das cores, sem alfinete), com o mapa onde está. */
+  function esquecerLugar() {
+    pararTudo();
+    caixaFinal = null;
+    pontoFinal = null;
+    chave.hidden = false;
+    resultado.hidden = true;
+    delete svg.dataset.estado;
+    delete raiz.dataset.estado;
+    delete document.documentElement.dataset.bioma;
+    for (const p of biomas) p.classList.remove('ativo');
+    marcador.hidden = true;
+    coordenadas.hidden = true;
+    mapa.marcar(null);
+    mapa.esquecer();
+    svg.setAttribute('aria-label', rotuloMapa);
+    dizer('');
+    // no celular o foco no campo abriria o teclado
+    if (!matchMedia('(pointer: coarse)').matches) form.querySelector<HTMLInputElement>('[data-cep]')?.focus({ preventScroll: true });
+  }
+  rFechar.addEventListener('click', esquecerLugar);
 
   function preencherLegenda(m: Municipio, bioma: string, slug: string, regiao: PlantaInicio[] | null) {
     chave.hidden = true;
