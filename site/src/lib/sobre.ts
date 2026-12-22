@@ -99,7 +99,7 @@ export const CALCADA_RESSALVAS: Frase[] = [
   },
   {
     texto:
-      'São Paulo e a Cemig aceitam árvore grande sob a fiação se um técnico fizer a poda de condução desde a muda. Quem planta em casa não tem como garantir isso, então fica fora da regra.',
+      'São Paulo e a Cemig aceitam árvore grande sob a fiação só se um técnico fizer a poda de condução desde a muda. Quem planta em casa não tem como garantir isso, então fica fora da regra.',
     citacoes: [
       { id: 'sp-arborizacao', local: 'Tab. 02, p. 25 do PDF (27 impressa)' },
       { id: 'cemig-arborizacao-2022', local: 'p. 150 do PDF (151 impressa)' },

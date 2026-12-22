@@ -15,6 +15,7 @@ from pathlib import Path
 
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}(\.\d+)?)?$")
 # O que a data significa (o site escreve o rótulo): baixada, edicao, consultada, revisada, atualizada.
+# baixada/consultada/revisada/atualizada são ações do próprio site ("baixamos em", "consultamos em"…).
 TIPOS = ("baixada", "edicao", "consultada", "revisada", "atualizada")
 
 
