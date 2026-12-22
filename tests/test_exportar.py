@@ -248,3 +248,14 @@ def test_exportar_catalogo_grava_arquivos(tmp_path):
     assert indice["gen-sp5"] == 2 and indice["gen-sp1"] == 0
     assert json.loads((saida / "municipios.json").read_text(encoding="utf-8"))[0]["g"] == 3205309
     assert (saida / "busca" / "ge.json").exists()
+
+
+def test_area_nao_municipal_e_descartada_e_outro_faltante_erra(tmp_path):
+    muns = [MunicipioIBGE(3205309, "Vitória", "ES", ("Mata Atlântica",)),
+            MunicipioIBGE(4300001, "Lagoa Mirim", "RS", ("Pampa",)),
+            MunicipioIBGE(1100015, "Alta Floresta D'Oeste", "RO", ("Amazônia",))]
+    db = _db(tmp_path, [_esp(1, "Aaa bbb")], muns)
+    r = municipios_exportados(db, {3205309: (-20.3, -40.3), 1100015: (-11.9, -62.0)})
+    assert [m["g"] for m in r] == [1100015, 3205309]
+    with pytest.raises(ValueError, match="1100015"):
+        municipios_exportados(db, {3205309: (-20.3, -40.3)})

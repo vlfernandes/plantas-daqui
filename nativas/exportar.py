@@ -158,10 +158,15 @@ def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[
     return resultado
 
 
+# O IBGE lista estas duas lagoas na tabela de municípios, mas são áreas de água sem centroide na API de malhas.
+AREAS_NAO_MUNICIPAIS = {4300001: "Lagoa Mirim", 4300002: "Lagoa dos Patos"}
+
+
 def municipios_exportados(db: Path, centroides: dict[int, tuple[float, float]]) -> list[dict]:
     """Municipio (g, n, uf, b, lat, lon) por geocódigo; biomas na ordem de `municipio_bioma.ordem`."""
     with closing(sqlite3.connect(str(db))) as con:
-        muns = con.execute("SELECT geocodigo, nome, uf FROM municipio ORDER BY geocodigo").fetchall()
+        muns = [m for m in con.execute("SELECT geocodigo, nome, uf FROM municipio ORDER BY geocodigo")
+                if m[0] not in AREAS_NAO_MUNICIPAIS]
         biomas: dict[int, list[str]] = {}
         for g, b in con.execute("SELECT geocodigo, bioma FROM municipio_bioma ORDER BY geocodigo, ordem"):
             biomas.setdefault(g, []).append(b)

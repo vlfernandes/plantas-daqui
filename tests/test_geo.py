@@ -29,7 +29,3 @@ def test_centroides_cache(tmp_path):
 
     assert carregar_centroides(cache, get_json)[4106902] == (-25.4779, -49.2882)
 
-
-def test_lagoas_do_rs_tem_centroide(tmp_path):
-    c = carregar_centroides(tmp_path / "c.json", lambda url: API)
-    assert 4300001 in c and 4300002 in c
