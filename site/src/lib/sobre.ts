@@ -56,10 +56,10 @@ export function regraCalcada(): Frase[] {
       citacoes: [
         { id: 'bh-dn-comam-69-2010', local: `art. 2º, p. 1: pequeno porte até ${metros(PORTE_PEQUENO_M)} m` },
         { id: 'rio-fpj-norma-plantio', local: `art. 14, p. 5: pequeno porte até ${metros(PORTE_PEQUENO_M)} m` },
-        { id: 'curitiba-pmau-2026', local: `${CURITIBA_TAB31}: com fiação, só pequeno porte; médio só a partir de 3,0 m` },
-        { id: 'pr-manual-pmau', local: 'p. 12: sob a rede, só pequeno porte' },
-        { id: 'neoenergia-guia-arborizacao', local: 'p. 4 e p. 6–7: sob a rede, só pequeno porte' },
-        { id: 'cpfl-guia-arborizacao', local: 'p. 13 e p. 17: de preferência não plantar sob a rede; se plantar, porte baixo' },
+        { id: 'curitiba-pmau-2026', local: `${CURITIBA_TAB31}: com fiação, só pequeno porte (médio e grande não são admitidos); sem fiação, médio só a partir de 3,0 m` },
+        { id: 'pr-manual-pmau', local: 'p. 12: sob a rede, só pequeno porte (até 6 m), fora do alinhamento' },
+        { id: 'neoenergia-guia-arborizacao', local: 'p. 4 e p. 6–7: evitar plantar sob a rede; se não for possível, só pequeno porte' },
+        { id: 'cpfl-guia-arborizacao', local: 'p. 13 e p. 17: de preferência não plantar sob a rede; se plantar, porte baixo, de até 3 m' },
         { id: 'cemig-arborizacao-2011', local: 'p. 44 do PDF (43 impressa): onde há rede, priorizar espécies de menor porte' },
         {
           id: 'cemig-arborizacao-2022',

@@ -58,12 +58,16 @@ function iniciar() {
   }
   escreverContagem();
 
-  // Vista: a foto ficou ao menos 60 % visível (a foto, não o item, que pode ser mais alto que a tela).
+  // Vista: a foto ficou ao menos 60 % visível, ou ocupa ao menos 60 % da altura da tela (foto mais
+  // alta que a tela nunca chega a 60 % de si mesma). Limiares finos para o callback acompanhar.
   if ('IntersectionObserver' in window) {
+    const limiares = Array.from({ length: 21 }, (_, i) => i / 20);
     const observador = new IntersectionObserver(
       (entradas) => {
         for (const e of entradas) {
           if (!e.isIntersecting) continue;
+          const alturaTela = e.rootBounds?.height ?? window.innerHeight;
+          if (e.intersectionRatio < 0.6 && e.intersectionRect.height < 0.6 * alturaTela) continue;
           const slug = (e.target.closest('li[data-slug]') as HTMLElement | null)?.dataset.slug;
           if (!slug) continue;
           observador.unobserve(e.target);
@@ -73,7 +77,7 @@ function iniciar() {
           escreverContagem();
         }
       },
-      { threshold: 0.6 },
+      { threshold: limiares },
     );
     for (const { li } of itens) observador.observe(q(li, '.quadro'));
     document.addEventListener('astro:before-swap', () => observador.disconnect(), { once: true });
