@@ -72,3 +72,7 @@ export type EspecieCatalogo = {
   curada: string | null;
   foto: Foto | null;
 };
+
+/** Entrada do índice de busca (dados/busca/<prefixo>.json): t = texto normalizado, id da espécie,
+ *  s = slug da ficha (curada) ou do catálogo, c = 1 se curada, p = 1º nome popular, ci = científico. */
+export type EntradaBusca = { t: string; id: number; s: string; c: 0 | 1; p: string; ci: string };

@@ -1,4 +1,4 @@
-"""Exporta para o site: curadas.json, plantas/, fontes.json, catalogo/, municipios.json, busca/.
+"""Exporta para o site: curadas.json, plantas/, fontes.json, fontes-regras.json, catalogo/, municipios.json, busca/.
 
 Uso: python scripts/exportar_site.py [--saida site/dados]
 """
@@ -16,7 +16,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
 from nativas.catalogo import get_especie  # noqa: E402
-from nativas.exportar import carregar_ameacadas, exportar, exportar_catalogo  # noqa: E402
+from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  # noqa: E402
+                              exportar_fontes_regras)
 from nativas.geo import PROJECAO, carregar_centroides, montar_mapa  # noqa: E402
 
 
@@ -67,6 +68,7 @@ def main() -> int:
     n = exportar(args.curadoria / "fichas", args.curadoria / "fontes.yaml", args.saida,
                  partial(get_especie, args.catalogo))
     print(f"{n} fichas curadas exportadas para {args.saida}")
+    print(f"{exportar_fontes_regras(args.curadoria / 'fontes.yaml', args.saida)} fontes das regras (Sobre)")
     curadas = json.loads((args.saida / "curadas.json").read_text(encoding="utf-8"))
     fotos_path = args.raw / "fotos_catalogo.json"
     fotos = ({k: v for k, v in json.loads(fotos_path.read_text(encoding="utf-8")).items() if not k.startswith("_")}

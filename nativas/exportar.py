@@ -117,6 +117,35 @@ def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Ca
     return len(resumos)
 
 
+# ---- fontes das regras do site (página Sobre) ----
+
+# Fontes que a página Sobre cita nas regras (curada, pets, calçada). Muitas não são citadas por
+# nenhuma ficha e por isso não entram em fontes.json; vão num arquivo à parte para não mudar os
+# índices de fontes.json. Calçada: os manuais de curadoria/pesquisa/calcada.md.
+FONTES_REGRAS = (
+    "flora-brasil", "inaturalist",
+    "aspca-plantas", "msd-vet-plantas",
+    "sp-arborizacao", "rio-fpj-norma-plantio", "rio-fpj-norma-plantio-anexos", "bh-dn-comam-69-2010",
+    "curitiba-pmau-2026", "cemig-arborizacao-2022", "cemig-arborizacao-2011", "pr-manual-pmau",
+    "cpfl-guia-arborizacao", "neoenergia-guia-arborizacao",
+)
+
+
+def fontes_regras(registro: dict[str, Fonte], ids) -> list[dict]:
+    """As fontes `ids` resolvidas no registro, ordenadas por id (sem repetir)."""
+    faltam = [i for i in ids if i not in registro]
+    if faltam:
+        raise ValueError(f"fontes das regras fora do registro: {', '.join(faltam)}")
+    return indice_fontes({i: registro[i] for i in ids})[0]
+
+
+def exportar_fontes_regras(fontes_path: Path, saida: Path, ids=FONTES_REGRAS) -> int:
+    """Grava fontes-regras.json em `saida`. Devolve o nº de fontes."""
+    lista = fontes_regras(carregar_fontes(fontes_path), ids)
+    _escrever(Path(saida) / "fontes-regras.json", lista)
+    return len(lista)
+
+
 # ---- catálogo completo, municípios e busca ----
 
 def slug_cientifico(nome: str, usados: set[str], especie_id: int | None = None) -> str:

@@ -7,21 +7,24 @@ import type { Fonte } from '../lib/tipos';
 interface Props {
   notas: Nota[];
   fontes: readonly Fonte[];
+  /** Título da seção (padrão: "Fontes"). Com conteúdo no slot, ele troca o texto de abertura. */
+  titulo?: string;
 }
-const { notas, fontes } = Astro.props;
+const { notas, fontes, titulo = 'Fontes' } = Astro.props;
+const abertura = Astro.slots.has('default');
 ---
 
 <section class="notas" aria-labelledby="titulo-notas">
   <header class="cabeca">
-    <h2 id="titulo-notas">Fontes</h2>
-    <p>
+    <h2 id="titulo-notas">{titulo}</h2>
+    {abertura ? <slot /> : <p>
       Cada número ao lado de um dado leva à fonte de onde ele saiu. O símbolo
       <svg class="marca" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
         <use href="#marca-confirmado"></use>
       </svg>
       <span class="visualmente-oculto">de dois tiques</span> marca um dado confirmado: duas ou mais fontes
       independentes dizem o mesmo.
-    </p>
+    </p>}
   </header>
   {
     notas.length === 0 ? (
@@ -87,7 +90,7 @@ const { notas, fontes } = Astro.props;
     font-size: var(--t-h3);
     letter-spacing: var(--espaco-rotulo);
   }
-  .cabeca p {
+  .cabeca :global(p) {
     font-size: var(--t-pequeno);
     color: var(--tinta-suave);
   }

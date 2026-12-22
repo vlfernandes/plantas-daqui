@@ -17,3 +17,20 @@ export function slugBioma(nome: Bioma): SlugBioma {
   if (!b) throw new Error(`bioma desconhecido: ${nome}`);
   return b.slug;
 }
+
+const FEMININOS: readonly Bioma[] = ['Amazônia', 'Caatinga', 'Mata Atlântica'];
+
+/** "da Amazônia", "do Cerrado": o bioma com a preposição certa. */
+export function doBioma(nome: Bioma): string {
+  return `${FEMININOS.includes(nome) ? 'da' : 'do'} ${nome}`;
+}
+
+/** "na Amazônia", "no Cerrado". */
+export function noBioma(nome: Bioma): string {
+  return `${FEMININOS.includes(nome) ? 'na' : 'no'} ${nome}`;
+}
+
+/** Slug de ?b= → bioma, ou null se não for um dos seis. */
+export function biomaPorSlug(slug: string | null | undefined): (typeof BIOMAS)[number] | null {
+  return BIOMAS.find((b) => b.slug === slug) ?? null;
+}

@@ -1,0 +1,667 @@
+---
+// Sobre / Fontes: como o site funciona, as regras (âncoras estáveis #curada, #pets e #calcada,
+// ligadas pela ficha) com notas numeradas para as fontes reais, e a lista completa de fontes.
+import Base from '../layouts/Base.astro';
+import NotasFonte from '../components/NotasFonte.astro';
+import RefNotas from '../components/RefNotas.astro';
+import Selos from '../components/Selos.astro';
+import fontesJson from '../../dados/fontes.json';
+import fontesRegrasJson from '../../dados/fontes-regras.json';
+import { criarNotas } from '../lib/ficha';
+import { url } from '../lib/rotas';
+import {
+  agruparFontes,
+  CALCADA_RESSALVAS,
+  juntarFontes,
+  MINIMOS_POR_TIPO,
+  REGRA_CURADA,
+  REGRA_PETS,
+  regraCalcada,
+  type Frase,
+} from '../lib/sobre';
+import type { Fonte } from '../lib/tipos';
+
+const fontes = juntarFontes(fontesJson as Fonte[], fontesRegrasJson as Fonte[]);
+const indice = new Map(fontes.map((f, i) => [f.id, i]));
+const notas = criarNotas();
+// Numera na ordem da página: curada → pets → calçada
+const citar = (frases: Frase[]) =>
+  frases.map((f) => ({
+    texto: f.texto,
+    refs: notas.citar(f.citacoes.map((c) => ({ fonte: indice.get(c.id)!, local: c.local }))),
+  }));
+const curada = citar(REGRA_CURADA);
+const pets = citar(REGRA_PETS);
+const calcada = citar(regraCalcada());
+const ressalvas = citar(CALCADA_RESSALVAS);
+const listaNotas = notas.lista();
+
+const grupos = agruparFontes(fontes);
+const n = (x: number) => x.toLocaleString('pt-BR');
+---
+
+<Base
+  titulo="Como funciona e fontes"
+  descricao="Como o Plantas Daqui escolhe as plantas da sua região, as regras de ficha, pets e calçada com as fontes de cada uma, e a lista completa das fontes."
+>
+  <Selos />
+
+  <div class="sobre">
+    <header class="topo">
+      <h1>Como funciona</h1>
+      <p class="explica">
+        O Plantas Daqui mostra as plantas nativas do lugar onde você mora, com o que cada uma precisa e
+        quem ela alimenta. Cada dado tem fonte; quando não há fonte, está escrito “sem dados”.
+      </p>
+      <nav class="indice" aria-label="Nesta página">
+        <ul>
+          <li><a href="#como">Do CEP às plantas</a></li>
+          <li><a href="#curada">O que é uma ficha</a></li>
+          <li><a href="#pets">Pets</a></li>
+          <li><a href="#calcada">Calçada</a></li>
+          <li><a href="#fontes">Todas as fontes</a></li>
+          <li><a href="#creditos">Créditos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="secao" id="como" aria-labelledby="titulo-como">
+      <h2 id="titulo-como">Do CEP às plantas</h2>
+      <ol class="rota">
+        <li>
+          <span class="marco" aria-hidden="true"></span>
+          <h3>Seu lugar</h3>
+          <p>
+            Você diz o CEP, o nome da cidade ou usa a localização do aparelho. O CEP vira município pelo
+            ViaCEP. A localização é comparada com os municípios no próprio aparelho e não sai dele.
+          </p>
+        </li>
+        <li>
+          <span class="marco" aria-hidden="true"></span>
+          <h3>O bioma</h3>
+          <p>
+            Cada município cai em um ou mais dos seis biomas, pela malha de biomas do IBGE (1:250.000).
+            Quando são vários, o predominante vem primeiro e dá para trocar.
+          </p>
+        </li>
+        <li>
+          <span class="marco" aria-hidden="true"></span>
+          <h3>As plantas</h3>
+          <p>
+            A lista traz as plantas com ficha que ocorrem no seu estado e no seu bioma, segundo a Flora e
+            Funga do Brasil. As mais úteis para a fauna (abelhas, aves, borboletas, fruta) vêm primeiro.
+          </p>
+        </li>
+        <li>
+          <span class="marco" aria-hidden="true"></span>
+          <h3>O resto do catálogo</h3>
+          <p>
+            As outras nativas do Brasil estão na <a href={url('busca/')}>busca</a>, com nome, família e
+            onde ocorrem, mas ainda sem ficha de cultivo.
+          </p>
+        </li>
+      </ol>
+      <p class="aparelho">
+        Favoritos e plantas já vistas ficam guardados só neste aparelho. Não há conta, e o site não
+        recebe nada disso.
+      </p>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-regras">
+      <h2 id="titulo-regras">As regras</h2>
+      <p class="explica-secao">
+        Três regras decidem o que o site afirma. Os números ao lado de cada frase levam à fonte e à
+        página de onde ela saiu.
+      </p>
+
+      <div class="regras">
+        <section class="quadro-legenda" id="curada" aria-labelledby="titulo-curada">
+          <h3 id="titulo-curada" class="titulo-quadro">
+            <svg class="selo-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M6 3.5h9l3 3v14H6Z"></path>
+              <path d="M9 11h6M9 14.5h6M9 18h3.5"></path>
+            </svg>
+            O que é uma ficha
+          </h3>
+          <div class="miolo">
+            {
+              curada.map((f) => (
+                <p>
+                  {f.texto}
+                  <RefNotas refs={f.refs} />
+                </p>
+              ))
+            }
+            <dl class="minimos">
+              {
+                MINIMOS_POR_TIPO.map((m) => (
+                  <div>
+                    <dt>{m.tipo}</dt>
+                    <dd>{m.minimo}</dd>
+                  </div>
+                ))
+              }
+            </dl>
+            <p>
+              Os outros campos podem ficar “sem dados”, e isso aparece escrito na ficha. Sem foto com licença
+              aberta, a espécie fica só no catálogo até aparecer uma.
+            </p>
+            <p>
+              Uma planta só passa numa camada da lista (pets, calçada, abelhas…) se o campo tiver valor com
+              fonte. “Sem dados” nunca passa.
+            </p>
+            <p class="nota-regra">
+              Cada ficha foi montada lendo as fontes com ajuda de um agente de IA, que guarda a fonte e a
+              página de cada dado. Um segundo agente, que não viu a primeira leitura, confere cada dado contra
+              o trecho citado e corrige ou rebaixa para “sem dados”. Pets e calçada só ficam com valor se a
+              fonte disser isso com todas as letras. Um agente não é um botânico: por isso cada dado mostra a
+              fonte, para você conferir.
+            </p>
+          </div>
+        </section>
+
+        <section class="quadro-legenda" id="pets" aria-labelledby="titulo-pets">
+          <h3 id="titulo-pets" class="titulo-quadro">
+            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-pets"></use></svg>
+            Pets
+          </h3>
+          <div class="miolo">
+            {
+              pets.map((f) => (
+                <p>
+                  {f.texto}
+                  <RefNotas refs={f.refs} />
+                </p>
+              ))
+            }
+            <p>
+              Se só uma das listas pôde ser consultada, a ficha diz “sem dados”. Se alguma traz a planta como
+              tóxica, a ficha diz “tóxica para pets”, com a fonte.
+            </p>
+            <p>
+              O site nunca diz que uma planta é “segura”: não haver relato não prova que ela não faz mal. Se
+              um animal comeu uma planta e você desconfia de intoxicação, procure um veterinário.
+            </p>
+          </div>
+        </section>
+
+        <section class="quadro-legenda" id="calcada" aria-labelledby="titulo-calcada">
+          <h3 id="titulo-calcada" class="titulo-quadro">
+            <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-calcada"></use></svg>
+            Calçada
+          </h3>
+          <div class="miolo duas">
+            <div class="coluna">
+              <p>
+                Árvore grande dá mais sombra, mas a maioria das ruas tem fio de luz em cima. O site não toma
+                partido: segue os manuais de arborização urbana, em que o porte aceito depende de ter fio e da
+                largura da calçada. Pelo porte adulto da planta:
+              </p>
+              <ul class="regra">
+                {
+                  calcada.map((f) => (
+                    <li>
+                      {f.texto}
+                      <RefNotas refs={f.refs} />
+                    </li>
+                  ))
+                }
+              </ul>
+            </div>
+            <div class="coluna">
+              <p>
+                Só entra na regra a planta que uma fonte de arborização urbana indica para calçada e que tem
+                porte conhecido. Se um manual diz para não plantar uma espécie sob a fiação, ela não aparece
+                para calçada com fio.
+              </p>
+              {
+                ressalvas.map((f) => (
+                  <p class="nota-regra">
+                    {f.texto}
+                    <RefNotas refs={f.refs} />
+                  </p>
+                ))
+              }
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="notas-regras">
+        <NotasFonte notas={listaNotas} fontes={fontes} titulo="Fontes das regras">
+          <p>Cada número nas regras acima leva aqui: a fonte e as páginas de onde a regra saiu.</p>
+        </NotasFonte>
+      </div>
+    </section>
+
+    <section class="secao" id="fontes" aria-labelledby="titulo-fontes">
+      <h2 id="titulo-fontes">Todas as fontes <span class="numero total">({n(fontes.length)})</span></h2>
+      <p class="explica-secao">
+        Tudo o que as fichas e as regras citam, em ordem alfabética do título. Em cada ficha, o número ao
+        lado de um dado diz qual destas fontes o sustenta e em que página.
+      </p>
+      <nav class="letras" aria-label="Fontes por letra">
+        <ul>
+          {
+            grupos.map((g) => (
+              <li>
+                <a href={`#fontes-${g.letra === '#' ? 'numeros' : g.letra.toLowerCase()}`}>
+                  {g.letra === '#' ? <span aria-label="números">0–9</span> : g.letra}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+      <div class="grupos">
+        {
+          grupos.map((g) => (
+            <section class="grupo" id={`fontes-${g.letra === '#' ? 'numeros' : g.letra.toLowerCase()}`} aria-labelledby={`letra-${g.letra === '#' ? 'numeros' : g.letra}`}>
+              <h3 class="letra" id={`letra-${g.letra === '#' ? 'numeros' : g.letra}`}>
+                {g.letra === '#' ? '0–9' : g.letra}
+              </h3>
+              <ul class="fontes">
+                {g.fontes.map((f) => (
+                  <li>
+                    <a href={f.url} rel="noopener">
+                      {f.titulo}
+                    </a>
+                    <span class="autoria">
+                      {f.autor}
+                      {f.ano ? `, ${f.ano}` : ''}
+                    </span>
+                    <span class="licenca">{f.licenca}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="secao" id="creditos" aria-labelledby="titulo-creditos">
+      <h2 id="titulo-creditos">Créditos</h2>
+      <ul class="creditos">
+        <li>
+          <a href="https://floradobrasil.jbrj.gov.br/">Flora e Funga do Brasil</a>, do Jardim Botânico do Rio
+          de Janeiro: a lista das espécies nativas, onde cada uma ocorre e os nomes. Licença
+          <span class="sem-quebra">CC-BY 4.0</span>.
+        </li>
+        <li>
+          <a href="https://www.ibge.gov.br/">IBGE</a>: malha de biomas (1:250.000) e malha de municípios,
+          usadas no mapa e para achar o bioma de cada cidade.
+        </li>
+        <li>
+          <a href="https://www.inaturalist.org/">iNaturalist</a>: as fotos, só com licença CC0,
+          <span class="sem-quebra">CC BY</span> ou <span class="sem-quebra">CC BY-SA</span>. O nome de quem
+          fotografou, a licença e o link para a foto original aparecem junto de cada uma.
+        </li>
+        <li><a href="https://viacep.com.br/">ViaCEP</a>: a consulta do CEP.</li>
+        <li>
+          Fontes tipográficas Sofia Sans Condensed e Atkinson Hyperlegible Next, com licença
+          <span class="sem-quebra">SIL Open Font License</span>.
+        </li>
+      </ul>
+      <p class="sem-venda">O site não vende nada, e não há anúncios.</p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .sobre {
+    display: grid;
+    gap: var(--e-8);
+    padding-block: var(--e-6) 0;
+  }
+
+  .topo {
+    display: grid;
+    gap: var(--e-4);
+  }
+  .topo h1 {
+    font-size: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  }
+  .explica {
+    font-size: var(--t-lead);
+    line-height: 1.45;
+  }
+
+  /* Índice da página: rótulos de mapa num quadro de legenda */
+  .indice ul {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .indice li {
+    border-right: var(--fio);
+    border-bottom: var(--fio);
+    margin: 0 -1px -1px 0;
+  }
+  .indice a {
+    display: flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0 var(--e-4);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .indice a:hover {
+    background: var(--bioma-claro);
+  }
+  .indice a:focus-visible {
+    outline-offset: -4px;
+  }
+
+  .secao {
+    display: grid;
+    gap: var(--e-4);
+    scroll-margin-top: var(--e-4);
+  }
+  .secao > h2 {
+    font-size: var(--t-h2);
+  }
+  .explica-secao {
+    color: var(--tinta-suave);
+  }
+  .total {
+    color: var(--tinta-suave);
+  }
+
+  /* Do CEP às plantas: uma rota com marcos, como um trajeto no mapa */
+  .rota {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: marco;
+  }
+  .rota li {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: var(--e-1);
+    padding: 0 0 var(--e-5) 2.75rem;
+    counter-increment: marco;
+  }
+  /* o traço da rota liga os marcos */
+  .rota li::before {
+    content: '';
+    position: absolute;
+    left: 0.875rem;
+    top: 1.75rem;
+    bottom: 0;
+    border-left: 2px dashed var(--tinta);
+  }
+  .rota li:last-child::before {
+    display: none;
+  }
+  .marco {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+  }
+  .marco::after {
+    content: counter(marco);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 0.9375rem;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .rota li:last-child .marco {
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  .rota h3 {
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    line-height: 1.75rem;
+  }
+  .rota p {
+    max-width: 52ch;
+  }
+  .aparelho {
+    padding: var(--e-3) var(--e-4);
+    border: var(--fio);
+    background: var(--papel-claro);
+    max-width: none;
+  }
+
+  /* Regras: quadros de legenda, como os da ficha */
+  .regras {
+    display: grid;
+    gap: var(--e-5);
+    align-items: start;
+  }
+  .quadro-legenda {
+    border: var(--fio);
+    background: var(--papel-claro);
+    scroll-margin-top: var(--e-4);
+  }
+  .quadro-legenda:target {
+    border: var(--fio-grosso);
+  }
+  .quadro-legenda:target .titulo-quadro {
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  .quadro-legenda:target .titulo-quadro .selo-icone {
+    color: #fff;
+  }
+  .titulo-quadro {
+    display: flex;
+    align-items: center;
+    gap: var(--e-2);
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    background: var(--bioma-claro);
+    font-size: 1.25rem;
+    font-weight: var(--peso-titulo);
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    transition:
+      background-color var(--dur-media) var(--ease-saida),
+      color var(--dur-media) var(--ease-saida);
+  }
+  .titulo-quadro .selo-icone {
+    color: var(--bioma-forte);
+  }
+  .miolo {
+    display: grid;
+    gap: var(--e-3);
+    padding: var(--e-4);
+  }
+  .coluna {
+    display: grid;
+    gap: var(--e-3);
+  }
+  .regra {
+    display: grid;
+    gap: var(--e-2);
+    margin: 0;
+    padding-inline-start: 1.1em;
+  }
+  .regra li::marker {
+    color: var(--bioma-forte);
+  }
+  .nota-regra {
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+  .minimos {
+    display: grid;
+    margin: 0;
+    border: var(--fio);
+  }
+  .minimos div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--e-3);
+    padding: var(--e-2) var(--e-3);
+  }
+  .minimos div + div {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 25%, transparent);
+  }
+  .minimos dt {
+    font-weight: 700;
+  }
+  .minimos dd {
+    margin: 0;
+  }
+
+  .notas-regras {
+    margin-top: var(--e-4);
+  }
+
+  /* Todas as fontes */
+  .letras ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: var(--fio);
+    border-left: var(--fio);
+  }
+  .letras li {
+    border-right: var(--fio);
+    border-bottom: var(--fio);
+  }
+  .letras a {
+    display: grid;
+    place-items: center;
+    min-width: var(--alvo);
+    min-height: var(--alvo);
+    padding-inline: var(--e-2);
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+  }
+  .letras a:hover {
+    background: var(--bioma-claro);
+  }
+  .letras a:focus-visible {
+    outline-offset: -4px;
+  }
+  .grupos {
+    display: grid;
+    gap: var(--e-5);
+  }
+  .grupo {
+    display: grid;
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: var(--e-3);
+    padding-top: var(--e-3);
+    border-top: var(--fio-grosso);
+    scroll-margin-top: var(--e-4);
+  }
+  .letra {
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--bioma-forte);
+  }
+  .fontes {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .fontes li {
+    display: grid;
+    gap: 0.125rem;
+    padding: var(--e-2) 0;
+    font-size: var(--t-pequeno);
+    line-height: 1.4;
+    max-width: 75ch;
+  }
+  .fontes li + li {
+    border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
+  }
+  .fontes a {
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+  .autoria {
+    color: var(--tinta);
+  }
+  .licenca {
+    font-size: 0.875rem;
+    color: var(--tinta-suave);
+  }
+
+  /* Créditos: as mesmas notas de carta do rodapé */
+  .creditos {
+    display: grid;
+    gap: var(--e-3);
+    margin: 0;
+    padding: var(--e-4);
+    list-style: none;
+    border: var(--fio);
+    background: var(--papel-claro);
+    max-width: 52rem;
+  }
+  .creditos li {
+    max-width: var(--medida);
+  }
+  .sem-venda {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: var(--t-h3);
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 64rem) {
+    .rota {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--e-5);
+    }
+    .rota li {
+      padding: 2.75rem 0 0;
+    }
+    .rota li::before {
+      left: 2.25rem;
+      right: calc(var(--e-5) * -1);
+      top: 0.875rem;
+      bottom: auto;
+      border-left: 0;
+      border-top: 2px dashed var(--tinta);
+    }
+    .regras {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    #calcada {
+      grid-column: 1 / -1;
+    }
+    .duas {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: var(--e-6);
+      align-items: start;
+    }
+  }
+</style>

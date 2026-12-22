@@ -259,3 +259,32 @@ def test_area_nao_municipal_e_descartada_e_outro_faltante_erra(tmp_path):
     assert [m["g"] for m in r] == [1100015, 3205309]
     with pytest.raises(ValueError, match="1100015"):
         municipios_exportados(db, {3205309: (-20.3, -40.3)})
+
+
+# ---- fontes das regras do site (página Sobre) ----
+
+def test_fontes_regras_resolve_ids_na_ordem_de_id():
+    from nativas.exportar import fontes_regras
+    lista = fontes_regras(FONTES, ["t2", "t1", "t2"])
+    assert [f["id"] for f in lista] == ["t1", "t2"]
+    assert set(lista[0]) == {"id", "titulo", "autor", "ano", "url", "licenca"}
+
+
+def test_fontes_regras_id_desconhecido_e_erro():
+    from nativas.exportar import fontes_regras
+    with pytest.raises(ValueError, match="nao-existe"):
+        fontes_regras(FONTES, ["t1", "nao-existe"])
+
+
+def test_exportar_fontes_regras_grava_arquivo(tmp_path):
+    from nativas.exportar import exportar_fontes_regras
+    n = exportar_fontes_regras(FIX / "fontes.yaml", tmp_path, ["t1"])
+    assert n == 1
+    assert [f["id"] for f in json.loads((tmp_path / "fontes-regras.json").read_text(encoding="utf-8"))] == ["t1"]
+
+
+def test_fontes_das_regras_existem_no_registro_real():
+    from nativas.exportar import FONTES_REGRAS, fontes_regras
+    real = carregar_fontes(Path(__file__).resolve().parent.parent / "curadoria" / "fontes.yaml")
+    ids = {f["id"] for f in fontes_regras(real, FONTES_REGRAS)}
+    assert {"aspca-plantas", "msd-vet-plantas", "sp-arborizacao", "curitiba-pmau-2026"} <= ids

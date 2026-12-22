@@ -1,0 +1,211 @@
+---
+// Favoritos: as fichas guardadas neste aparelho (lib/aparelho.ts), em linhas de legenda.
+// Casca estática + ilha (scripts/favoritos.ts). Sem JS, um aviso: a lista mora no aparelho.
+import Base from '../layouts/Base.astro';
+import LinhaPlanta from '../components/LinhaPlanta.astro';
+import Selos from '../components/Selos.astro';
+import { url } from '../lib/rotas';
+---
+
+<Base titulo="Favoritos" descricao="As plantas que você guardou, só neste aparelho.">
+  <Selos />
+  <LinhaPlanta />
+
+  <div class="favoritos" data-favoritos>
+    <header class="topo">
+      <h1 tabindex="-1" data-f-titulo>Favoritos</h1>
+      <p class="explica">Guardados só neste aparelho: não há conta, e nada sai daqui.</p>
+    </header>
+
+    <noscript>
+      <section class="quadro vazio">
+        <h2>Os favoritos precisam de JavaScript</h2>
+        <p>A lista fica guardada no seu aparelho e é lida por ele. Sem JavaScript, explore as plantas com ficha.</p>
+        <p><a class="acao" href={url('explorar/')}>Explorar as plantas</a></p>
+      </section>
+    </noscript>
+
+    <p class="quadro carregando rotulo" role="status" data-f-e="carregando" hidden>Carregando os favoritos…</p>
+
+    <section class="quadro vazio" data-f-e="vazio" hidden>
+      <h2>Nenhuma planta guardada ainda</h2>
+      <p>
+        Na ficha de uma planta, toque em <strong>Guardar nos favoritos</strong>. Ela aparece aqui, para
+        você voltar quando quiser.
+      </p>
+      <p><a class="acao" href={url('explorar/')}>Explorar as plantas</a></p>
+    </section>
+
+    <section class="quadro vazio" data-f-e="erro" hidden>
+      <h2>Não conseguimos carregar as plantas</h2>
+      <p>Pode ser a conexão. Os dados são do próprio site; tente de novo em instantes.</p>
+      <p><button type="button" class="acao" data-f-tentar>Tentar de novo</button></p>
+    </section>
+
+    <section class="quadro lista-quadro" data-f-e="lista" aria-labelledby="f-contagem" hidden>
+      <p class="contagem rotulo" id="f-contagem" data-f-contagem></p>
+      <ol class="lista" data-f-lista></ol>
+    </section>
+
+    <p class="aviso" role="status" aria-live="polite" data-f-aviso>
+      <span data-f-aviso-texto></span>
+      <button type="button" class="desfazer" data-f-desfazer hidden>Desfazer</button>
+    </p>
+  </div>
+</Base>
+
+<script>
+  import '../scripts/favoritos';
+</script>
+
+<style>
+  .favoritos {
+    display: grid;
+    gap: var(--e-5);
+    max-width: 52rem;
+    padding-block: var(--e-6);
+  }
+  [hidden] {
+    display: none !important;
+  }
+
+  .topo {
+    display: grid;
+    gap: var(--e-3);
+  }
+  .topo h1 {
+    font-size: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  }
+  .topo h1:focus {
+    outline: none;
+  }
+  .explica {
+    font-size: var(--t-lead);
+    line-height: 1.45;
+  }
+
+  .quadro {
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .carregando {
+    max-width: none;
+    padding: var(--e-4);
+  }
+  .vazio {
+    display: grid;
+    gap: var(--e-3);
+    padding: var(--e-5) var(--e-4);
+  }
+  .vazio h2 {
+    font-size: var(--t-h3);
+  }
+  .acao {
+    justify-self: start;
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0 var(--e-5);
+    border: var(--fio-grosso);
+    border-color: var(--tinta);
+    background: var(--bioma-forte);
+    color: #fff;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .acao:hover {
+    background: var(--tinta);
+  }
+  .acao:focus-visible {
+    outline: 3px solid var(--tinta);
+    outline-offset: -6px;
+    box-shadow: inset 0 0 0 6px #fff;
+  }
+
+  .contagem {
+    max-width: none;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    background: var(--bioma-claro);
+  }
+  .lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  /* Linha de legenda + botão de tirar, lado a lado; o fio entre linhas vem de LinhaPlanta */
+  .lista :global(.linha) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: stretch;
+  }
+  .lista :global(.tirar) {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--e-1);
+    min-width: 4.5rem;
+    padding: var(--e-2);
+    border: 0;
+    border-left: 1px solid color-mix(in oklab, var(--tinta) 30%, transparent);
+    background: none;
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .lista :global(.tirar:hover) {
+    background: var(--bioma-claro);
+  }
+  .lista :global(.tirar:focus-visible) {
+    outline-offset: -5px;
+  }
+  .lista :global(.tirar svg) {
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: square;
+  }
+
+  .aviso {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-2) var(--e-4);
+    font-size: var(--t-pequeno);
+  }
+  .aviso:has([data-f-aviso-texto]:empty) {
+    display: none;
+  }
+  .desfazer {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bioma-forte);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  .desfazer:hover {
+    text-decoration-thickness: 2px;
+  }
+</style>

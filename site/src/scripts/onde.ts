@@ -2,7 +2,7 @@
 // Também aceita ?cep= (formulário do início sem JS): resolve aqui e troca a URL por ?m=&b=.
 import { vistos } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
-import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros, textoSeloCalcada } from '../lib/calcada';
+import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros } from '../lib/calcada';
 import { carregarJson } from '../lib/dados';
 import {
   camadasLigadas,
@@ -17,8 +17,8 @@ import {
 } from '../lib/filtros';
 import { biomaEscolhido, plantasDaRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
-import { creditoFoto, fotoPequena, textoLuz, textoPorte } from '../lib/rotulos';
 import type { Bioma, Municipio, PlantaResumo } from '../lib/tipos';
+import { preencherLinha } from './linhaPlanta';
 import { ligarFormLugar, municipios, q } from './lugar';
 
 const curadas = () => carregarJson<PlantaResumo[]>('dados/curadas.json');
@@ -349,49 +349,13 @@ function iniciar() {
   /* ---------- lista ---------- */
 
   function linha(p: PlantaResumo, jaVistas: Set<string>): HTMLLIElement {
-    const li = modelo.cloneNode(true) as HTMLLIElement;
-    const a = q<HTMLAnchorElement>(li, '[data-l-link]');
     // ?b=: a ficha se tinge do bioma da região de onde a pessoa veio
-    a.href = `${url(`planta/${p.slug}/`)}?b=${slugBioma(bioma!)}`;
-    const img = q<HTMLImageElement>(li, '[data-l-foto]');
-    const credito = q<HTMLElement>(li, '[data-l-credito]');
-    if (p.foto) {
-      img.src = fotoPequena(p.foto.url);
-      credito.textContent = creditoFoto(p.foto);
-    } else {
-      img.remove();
-    }
-    q<HTMLElement>(li, '[data-l-popular]').textContent = p.popular;
-    q<HTMLElement>(li, '[data-l-cientifico]').textContent = p.cientifico;
-
-    const vale: Record<string, boolean> = {
-      abelhas: p.abelhas,
-      aves: p.aves,
-      fruta: p.frutifera === true,
-      pets: p.pets_sem_relatos,
-    };
-    // Calçada: sempre com a condição escrita; com a camada ligada, só quem cabe na calçada da pessoa.
-    const seloCalcada = textoSeloCalcada(p, filtro.camadas.calcada);
-    vale.calcada = seloCalcada !== null;
-    for (const selo of li.querySelectorAll<HTMLElement>('[data-selo]')) {
-      const id = selo.dataset.selo ?? '';
-      if (!vale[id]) {
-        selo.remove();
-        continue;
-      }
-      if (id === 'calcada' && seloCalcada) {
-        selo.title = seloCalcada.completo;
-        q<HTMLElement>(selo, '[data-selo-texto]').textContent = seloCalcada.completo;
-        q<HTMLElement>(selo, '[data-selo-rotulo]').textContent = seloCalcada.curto;
-      }
-    }
-    q<HTMLElement>(li, '[data-l-porte]').textContent = textoPorte(p.porte_m);
-    q<HTMLElement>(li, '[data-l-luz]').textContent = textoLuz(p.luz);
-    if (jaVistas.has(p.slug)) {
-      li.dataset.vista = '';
-      q<HTMLElement>(li, '[data-l-vista]').hidden = false;
-    }
-    return li;
+    return preencherLinha(modelo, p, {
+      href: `${url(`planta/${p.slug}/`)}?b=${slugBioma(bioma!)}`,
+      // Calçada: com a camada ligada, só quem cabe na calçada da pessoa.
+      calcada: filtro.camadas.calcada,
+      vista: jaVistas.has(p.slug),
+    });
   }
 
   // A foto ganha o nome da transição só na linha clicada: nomes únicos e captura leve.

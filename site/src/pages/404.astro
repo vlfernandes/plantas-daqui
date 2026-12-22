@@ -1,0 +1,206 @@
+---
+// Página não encontrada, no mesmo mundo: um recorte de carta com o alfinete caído fora da borda.
+import Base from '../layouts/Base.astro';
+import { gerarCurvas } from '../lib/curvas';
+import { url } from '../lib/rotas';
+
+const relevo = gerarCurvas({ largura: 400, altura: 300, passo: 8, morros: 6, niveis: 9, minimo: 10, semente: 404 });
+---
+
+<Base titulo="Página não encontrada" descricao="Este endereço não existe no Plantas Daqui.">
+  <div class="perdido">
+    <div class="texto">
+      <p class="codigo rotulo">Erro 404 · fora da área mapeada</p>
+      <h1>Você saiu do mapa</h1>
+      <p class="explica">
+        Esta página não existe ou mudou de lugar. Se você digitou o endereço, vale conferir se não ficou
+        uma letra trocada.
+      </p>
+      <ul class="saidas">
+        <li><a class="acao" href={url('/')}>Voltar ao início</a></li>
+        <li><a href={url('busca/')}>Buscar uma planta pelo nome</a></li>
+        <li><a href={url('explorar/')}>Explorar as plantas</a></li>
+      </ul>
+    </div>
+
+    <figure class="carta" aria-hidden="true">
+      <div class="quadro">
+        <svg class="relevo" viewBox={`0 0 ${relevo.largura} ${relevo.altura}`} preserveAspectRatio="xMidYMid slice" focusable="false">
+          <path class="fina" d={relevo.finas}></path>
+          <path class="mestra" d={relevo.mestras}></path>
+        </svg>
+        <svg class="marcas" viewBox="0 0 100 75" preserveAspectRatio="none" focusable="false">
+          <path d="M0 8h5M8 0v5M100 8h-5M92 0v5M0 67h5M8 75v-5M100 67h-5M92 75v-5"></path>
+        </svg>
+        <span class="rotulo-borda">Limite da carta</span>
+      </div>
+      <!-- trajeto tracejado saindo do quadro até o alfinete, do lado de fora -->
+      <svg class="trajeto" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+        <path d="M30 70 C 55 66, 70 52, 96 30"></path>
+      </svg>
+      <svg class="alfinete" viewBox="0 0 24 32" focusable="false">
+        <path d="M12 1.5C6.2 1.5 1.5 6.1 1.5 11.9c0 7.6 8.6 16.3 9.8 18.3.3.5 1.1.5 1.4 0 1.2-2 9.8-10.7 9.8-18.3C22.5 6.1 17.8 1.5 12 1.5Z"></path>
+        <circle cx="12" cy="11.6" r="3.6"></circle>
+      </svg>
+    </figure>
+  </div>
+</Base>
+
+<style>
+  .perdido {
+    display: grid;
+    gap: var(--e-7);
+    align-items: center;
+    padding-block: var(--e-7) var(--e-6);
+  }
+  .texto {
+    display: grid;
+    gap: var(--e-4);
+  }
+  .codigo {
+    color: var(--tinta-suave);
+  }
+  h1 {
+    font-size: clamp(2.75rem, 1.6rem + 5vw, 5.25rem);
+  }
+  .explica {
+    font-size: var(--t-lead);
+    line-height: 1.45;
+    max-width: 44ch;
+  }
+  .saidas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-3) var(--e-5);
+    margin: var(--e-2) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .saidas a:not(.acao) {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    font-weight: 700;
+  }
+  .acao {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0 var(--e-5);
+    border: var(--fio-grosso);
+    border-color: var(--tinta);
+    background: var(--bioma-forte);
+    color: #fff;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color var(--dur-curta) var(--ease-saida);
+  }
+  .acao:hover {
+    background: var(--tinta);
+  }
+  .acao:focus-visible {
+    outline: 3px solid var(--tinta);
+    outline-offset: -6px;
+    box-shadow: inset 0 0 0 6px #fff;
+  }
+
+  /* Carta recortada; o alfinete fica do lado de fora, à direita e acima */
+  .carta {
+    position: relative;
+    margin: 0;
+    padding: 3.5rem 3.5rem 0 0;
+  }
+  .quadro {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    overflow: hidden;
+  }
+  .relevo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .relevo path {
+    fill: none;
+    stroke: var(--curva);
+    stroke-linejoin: round;
+    stroke-width: 0.8;
+  }
+  .relevo .mestra {
+    stroke: var(--curva-mestra);
+    stroke-width: 1.4;
+  }
+  .marcas {
+    position: absolute;
+    inset: var(--e-2);
+    width: calc(100% - 2 * var(--e-2));
+    height: calc(100% - 2 * var(--e-2));
+  }
+  .marcas path {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .rotulo-borda {
+    position: absolute;
+    right: var(--e-3);
+    bottom: var(--e-3);
+    padding: 0.125rem var(--e-2);
+    border: var(--fio);
+    background: var(--papel-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+  }
+  .trajeto {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .trajeto path {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 2;
+    stroke-dasharray: 6 6;
+    vector-effect: non-scaling-stroke;
+  }
+  .alfinete {
+    position: absolute;
+    top: 0;
+    right: 0.5rem;
+    width: 2.5rem;
+    height: auto;
+    rotate: 18deg;
+  }
+  .alfinete path {
+    fill: var(--bioma);
+    stroke: var(--tinta);
+    stroke-width: 1.25;
+  }
+  .alfinete circle {
+    fill: var(--papel-claro);
+    stroke: var(--tinta);
+    stroke-width: 1.25;
+  }
+
+  @media (min-width: 60rem) {
+    .perdido {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--e-8);
+      padding-block: var(--e-8);
+    }
+  }
+</style>
