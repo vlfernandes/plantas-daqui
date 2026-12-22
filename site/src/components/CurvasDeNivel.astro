@@ -1,0 +1,69 @@
+---
+// Fundo de curvas de nível: gerado no build, tingido pelo bioma ativo (--curva),
+// com deriva lenta. Persistido entre páginas para a deriva não recomeçar.
+import { gerarCurvas } from '../lib/curvas';
+
+const c = gerarCurvas();
+---
+
+<div class="curvas" aria-hidden="true" transition:persist="curvas-de-nivel">
+  <svg
+    viewBox={`0 0 ${c.largura} ${c.altura}`}
+    preserveAspectRatio="xMidYMid slice"
+    focusable="false"
+  >
+    <path class="fina" d={c.finas}></path>
+    <path class="mestra" d={c.mestras}></path>
+  </svg>
+</div>
+
+<style>
+  .curvas {
+    position: fixed;
+    inset: -6vmax;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    animation: deriva 150s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  path {
+    fill: none;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .fina {
+    stroke: var(--curva);
+    stroke-width: 0.9;
+  }
+
+  /* Curva mestra a cada cinco, como nas cartas topográficas */
+  .mestra {
+    stroke: var(--curva-mestra);
+    stroke-width: 1.5;
+  }
+
+  @keyframes deriva {
+    from {
+      transform: translate3d(-2.5vmax, -1.5vmax, 0) rotate(-1.5deg) scale(1.03);
+    }
+    to {
+      transform: translate3d(2.5vmax, 1.5vmax, 0) rotate(1.5deg) scale(1.08);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    svg {
+      animation: none;
+    }
+  }
+</style>

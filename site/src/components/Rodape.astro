@@ -1,0 +1,111 @@
+---
+import { url } from '../lib/rotas';
+---
+
+<footer class="rodape">
+  <div class="dentro">
+    <section class="quadro" aria-labelledby="rodape-fontes">
+      <h2 id="rodape-fontes" class="rotulo">Fontes dos dados</h2>
+      <ol class="notas">
+        <li>
+          <a href="https://floradobrasil.jbrj.gov.br/">Flora e Funga do Brasil</a> (Jardim Botânico
+          do Rio de Janeiro): quais espécies são nativas e onde ocorrem. Licença <span class="sem-quebra">CC-BY 4.0</span>.
+        </li>
+        <li>
+          <a href="https://www.ibge.gov.br/">IBGE</a>: malha de biomas (1:250.000) e malha de
+          municípios, usadas no mapa e para achar o bioma de cada cidade.
+        </li>
+        <li>
+          <a href="https://www.inaturalist.org/">iNaturalist</a>: fotos com licença CC0, <span class="sem-quebra">CC-BY</span> ou
+          <span class="sem-quebra">CC-BY-SA</span>. O nome de quem fotografou e a licença aparecem junto de cada foto.
+        </li>
+      </ol>
+    </section>
+
+    <p class="assinatura">
+      <span class="marca">Plantas Daqui</span>
+      <a href={url('sobre/')}>Como funciona e todas as fontes</a>
+    </p>
+  </div>
+</footer>
+
+<style>
+  .rodape {
+    margin-top: var(--e-9);
+    border-top: var(--fio);
+    background: var(--papel);
+  }
+
+  .dentro {
+    max-width: var(--largura);
+    margin-inline: auto;
+    padding: var(--e-6) var(--margem) var(--e-7);
+  }
+
+  .quadro {
+    max-width: 52rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+
+  .rotulo {
+    margin: 0;
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+    font-size: var(--t-rotulo);
+  }
+
+  .notas {
+    margin: 0;
+    padding: var(--e-4);
+    list-style: none;
+    counter-reset: nota;
+    display: grid;
+    gap: var(--e-3);
+    font-size: var(--t-pequeno);
+    line-height: 1.5;
+  }
+  .notas li {
+    counter-increment: nota;
+    position: relative;
+    padding-left: 2.5rem;
+    max-width: var(--medida);
+  }
+  .notas li::before {
+    content: counter(nota);
+    position: absolute;
+    left: 0;
+    top: 0.05em;
+    display: grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border: var(--fio);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+
+  .assinatura {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-2) var(--e-5);
+    margin: var(--e-5) 0 0;
+    font-size: var(--t-pequeno);
+  }
+  .assinatura .marca {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.015em;
+  }
+  .assinatura a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+  }
+</style>

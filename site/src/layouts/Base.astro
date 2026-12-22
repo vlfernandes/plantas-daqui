@@ -1,0 +1,54 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '@fontsource-variable/sofia-sans-condensed/wght.css';
+import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
+import '@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css';
+import fonteTitulo from '@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-wght-normal.woff2?url';
+import fonteTexto from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
+import '../styles/tokens.css';
+import '../styles/base.css';
+import Cabecalho from '../components/Cabecalho.astro';
+import CurvasDeNivel from '../components/CurvasDeNivel.astro';
+import Rodape from '../components/Rodape.astro';
+import { slugBioma } from '../lib/biomas';
+import type { Bioma } from '../lib/tipos';
+
+interface Props {
+  titulo: string;
+  descricao: string;
+  bioma?: Bioma;
+  canonical?: string;
+}
+
+const { titulo, descricao, bioma, canonical } = Astro.props;
+const tituloCompleto = titulo === 'Plantas Daqui' ? titulo : `${titulo} · Plantas Daqui`;
+const urlCanonica =
+  canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
+---
+
+<html lang="pt-BR" data-bioma={bioma ? slugBioma(bioma) : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descricao} />
+    {urlCanonica && <link rel="canonical" href={urlCanonica} />}
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#e2ebf0" />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:locale" content="pt_BR" />
+    <link rel="preload" href={fonteTitulo} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={fonteTexto} as="font" type="font/woff2" crossorigin />
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <CurvasDeNivel />
+    <Cabecalho bioma={bioma} />
+    <main id="conteudo">
+      <slot />
+    </main>
+    <Rodape />
+  </body>
+</html>

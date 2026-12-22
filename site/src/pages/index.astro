@@ -1,12 +1,86 @@
 ---
+// Início provisório: só mostra o mundo visual (cabeçalho, papel, tinta de um bioma, rodapé).
+// O início de verdade (CEP, mapa, legenda) chega no Task 6.
+import Base from '../layouts/Base.astro';
+import { BIOMAS } from '../lib/biomas';
 ---
-<html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plantas Daqui</title>
-  </head>
-  <body>
-    <h1>Plantas Daqui</h1>
-  </body>
-</html>
+
+<Base
+  titulo="Plantas Daqui"
+  descricao="Plantas nativas do Brasil para o seu quintal, varanda ou calçada, escolhidas pelo bioma de onde você mora, com a fonte de cada dado."
+  bioma="Cerrado"
+>
+  <section class="abertura">
+    <h1>Veja as plantas que são daqui.</h1>
+    <p class="lead">
+      Diga onde você mora e veja as plantas nativas do seu bioma, com fotos, cuidados e a fonte de
+      cada dado.
+    </p>
+  </section>
+
+  <section class="legenda" aria-labelledby="legenda-titulo">
+    <h2 id="legenda-titulo" class="rotulo">Biomas do Brasil</h2>
+    <ul>
+      {
+        BIOMAS.map((b) => (
+          <li data-bioma={b.slug}>
+            <span class="amostra" aria-hidden="true" />
+            {b.nome}
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .abertura {
+    padding-block: var(--e-7) var(--e-6);
+  }
+  h1 {
+    max-width: 12ch;
+    color: var(--tinta);
+  }
+  .lead {
+    margin-top: var(--e-5);
+    font-size: var(--t-lead);
+    max-width: 40ch;
+  }
+
+  .legenda {
+    max-width: 30rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .legenda h2 {
+    padding: var(--e-2) var(--e-4);
+    border-bottom: var(--fio);
+  }
+  .legenda ul {
+    margin: 0;
+    padding: var(--e-2) 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
+  }
+  .legenda li {
+    display: flex;
+    align-items: center;
+    gap: var(--e-3);
+    min-height: var(--alvo);
+    padding-inline: var(--e-4);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1.0625rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--bioma-forte);
+  }
+  .amostra {
+    flex: none;
+    width: 1.5rem;
+    height: 1rem;
+    background: var(--bioma);
+    border: var(--fio);
+  }
+</style>

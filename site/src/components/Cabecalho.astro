@@ -1,0 +1,229 @@
+---
+import { BIOMAS } from '../lib/biomas';
+import { url } from '../lib/rotas';
+import type { Bioma } from '../lib/tipos';
+
+interface Props {
+  bioma?: Bioma;
+}
+const { bioma } = Astro.props;
+
+const itens = [
+  { rotulo: 'Explorar', href: url('explorar/') },
+  { rotulo: 'Favoritos', href: url('favoritos/') },
+  { rotulo: 'Buscar', href: url('busca/') },
+];
+const semBarra = (p: string) => p.replace(/\/+$/, '');
+const atual = semBarra(Astro.url.pathname);
+---
+
+<header class="cabecalho">
+  <!-- Faixa de legenda: as seis cores sem bioma; só a do bioma ativo quando há um -->
+  <div class="faixa" aria-hidden="true">
+    {BIOMAS.map((b) => <span data-bioma={b.slug} />)}
+  </div>
+
+  <div class="linha">
+    <a class="marca" href={url('/')}>
+      <svg class="alfinete" viewBox="0 0 24 32" aria-hidden="true" focusable="false">
+        <path
+          d="M12 1.5C6.2 1.5 1.5 6.1 1.5 11.9c0 7.6 8.6 16.3 9.8 18.3.3.5 1.1.5 1.4 0 1.2-2 9.8-10.7 9.8-18.3C22.5 6.1 17.8 1.5 12 1.5Z"
+        ></path>
+        <circle cx="12" cy="11.6" r="3.6"></circle>
+      </svg>
+      <span>Plantas Daqui</span>
+    </a>
+
+    {
+      bioma && (
+        <p class="bioma-ativo">
+          <span class="amostra" aria-hidden="true" />
+          <span class="visualmente-oculto">Bioma: </span>
+          {bioma}
+        </p>
+      )
+    }
+
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        {
+          itens.map((i) => (
+            <li>
+              <a href={i.href} aria-current={semBarra(i.href) === atual ? 'page' : undefined}>
+                {i.rotulo}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .cabecalho {
+    border-bottom: var(--fio);
+    background: var(--papel);
+  }
+
+  .faixa {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    height: 6px;
+    background: var(--bioma);
+  }
+  .faixa span {
+    background: var(--bioma);
+  }
+  :global(html[data-bioma]) .faixa span {
+    display: none;
+  }
+
+  .linha {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      'marca bioma'
+      'nav nav';
+    align-items: center;
+    column-gap: var(--e-4);
+    max-width: var(--largura);
+    margin-inline: auto;
+    padding-inline: var(--margem);
+  }
+
+  .marca {
+    grid-area: marca;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: 3.5rem;
+    color: var(--tinta);
+    text-decoration: none;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.5rem;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.015em;
+  }
+
+  .alfinete {
+    width: 1.25rem;
+    height: auto;
+    flex: none;
+    translate: 0 -0.06em;
+  }
+  .alfinete path {
+    fill: var(--bioma);
+    stroke: var(--tinta);
+    stroke-width: 1.25;
+  }
+  .alfinete circle {
+    fill: var(--papel-claro);
+    stroke: var(--tinta);
+    stroke-width: 1.25;
+  }
+
+  .bioma-ativo {
+    grid-area: bioma;
+    justify-self: end;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    margin: 0;
+    padding: var(--e-1) var(--e-3);
+    border: var(--fio);
+    background: var(--bioma-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .amostra {
+    width: 0.875rem;
+    height: 0.875rem;
+    background: var(--bioma);
+    border: var(--fio);
+  }
+
+  .nav {
+    grid-area: nav;
+    margin-inline: calc(var(--margem) * -1);
+    border-top: var(--fio);
+  }
+  .nav ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .nav li + li {
+    border-left: var(--fio);
+  }
+  .nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    padding-inline: var(--e-4);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    text-decoration: none;
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      color var(--dur-curta) var(--ease-saida);
+  }
+  .nav a:hover {
+    background: var(--bioma-claro);
+    color: var(--bioma-forte);
+  }
+  .nav a[aria-current='page'] {
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  .nav a:focus-visible {
+    outline-offset: -5px;
+  }
+  .nav a[aria-current='page']:focus-visible {
+    outline-color: #fff;
+  }
+
+  @media (min-width: 48rem) {
+    .linha {
+      grid-template-columns: auto auto 1fr;
+      grid-template-areas: 'marca bioma nav';
+    }
+    .marca {
+      min-height: 4.25rem;
+      font-size: 1.75rem;
+    }
+    .alfinete {
+      width: 1.4rem;
+    }
+    .bioma-ativo {
+      justify-self: start;
+    }
+    .nav {
+      justify-self: end;
+      align-self: stretch;
+      margin-inline: 0 calc(var(--margem) * -1);
+      border-top: 0;
+      border-left: var(--fio);
+    }
+    .nav ul {
+      height: 100%;
+    }
+    .nav a {
+      height: 100%;
+      padding-inline: var(--e-5);
+    }
+  }
+</style>
