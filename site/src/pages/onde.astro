@@ -394,8 +394,12 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     /* Camadas acompanham a lista longa, com rolagem própria se não couberem na tela */
     .lateral {
       position: sticky;
-      top: var(--e-4);
-      max-height: calc(100svh - 2 * var(--e-4));
+      /* abaixo do cabeçalho grudado; sobe junto quando ele some */
+      top: calc(var(--topo-livre) + var(--e-4));
+      max-height: calc(100svh - var(--topo-livre) - 2 * var(--e-4));
+      transition:
+        top var(--dur-media) var(--ease-saida),
+        max-height var(--dur-media) var(--ease-saida);
       overflow-y: auto;
       overscroll-behavior: contain;
       scrollbar-width: thin;

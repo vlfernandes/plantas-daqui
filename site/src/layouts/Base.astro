@@ -7,6 +7,7 @@ import fonteTitulo from '@fontsource-variable/sofia-sans-condensed/files/sofia-s
 import fonteTexto from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
 import '../styles/tokens.css';
 import '../styles/base.css';
+import BarraAbas from '../components/BarraAbas.astro';
 import Cabecalho from '../components/Cabecalho.astro';
 import CurvasDeNivel from '../components/CurvasDeNivel.astro';
 import Rodape from '../components/Rodape.astro';
@@ -40,7 +41,7 @@ const urlCanonica =
 <html lang="pt-BR" data-bioma={bioma ? slugBioma(bioma) : undefined}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descricao} />
     {urlCanonica && <link rel="canonical" href={urlCanonica} />}
@@ -76,6 +77,7 @@ const urlCanonica =
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     {!leve && <CurvasDeNivel />}
     <Cabecalho bioma={rotuloBioma ? bioma : undefined} />
+    <BarraAbas />
     <main id="conteudo">
       <slot />
     </main>

@@ -74,8 +74,21 @@
 
   --largura: 76rem;
   --medida: 66ch;
-  --margem: clamp(1rem, 0.6rem + 2vw, 2.5rem);
+  /* nunca menor que a área segura dos lados (iPhone deitado, com viewport-fit=cover) */
+  --margem: max(
+    clamp(1rem, 0.6rem + 2vw, 2.5rem),
+    env(safe-area-inset-left, 0px),
+    env(safe-area-inset-right, 0px)
+  );
   --alvo: 2.75rem; /* 44 px */
+
+  /* Navegação. Celular (< 48rem): barra de abas fixa no pé; --barra é o que ela ocupa da tela
+     (alvos + área segura), e é a folga que o conteúdo deixa embaixo. Computador: sem barra, e o
+     cabeçalho grudado no topo cobre --topo-livre (0 quando ele some ao descer). */
+  --barra-alvo: 3.75rem;
+  --barra: calc(var(--barra-alvo) + 1px + env(safe-area-inset-bottom, 0px)); /* + fio de cima */
+  --cabecalho: calc(3.5rem + 7px); /* linha da marca + faixa de 6 px + fio */
+  --topo-livre: 0px;
 
   /* Movimento */
   --ease-saida: cubic-bezier(0.16, 1, 0.3, 1);
@@ -118,6 +131,17 @@
   --bioma: #0084df;
   --bioma-forte: #005fa6;
   --bioma-claro: #d5edff;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --barra: 0px;
+    --cabecalho: calc(4.25rem + 7px);
+    --topo-livre: var(--cabecalho);
+  }
+  :root[data-cabecalho='escondido'] {
+    --topo-livre: 0px;
+  }
 }
 
 /* Tons derivados: recalculados em cada escopo de bioma */

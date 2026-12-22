@@ -94,7 +94,8 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
       display: flex;
       flex-direction: column;
       gap: var(--e-4);
-      min-height: calc(100svh - 7rem);
+      /* a primeira tela entre o cabeçalho e a barra de abas (no celular) */
+      min-height: calc(100svh - var(--cabecalho) - var(--barra));
     }
     .carta {
       flex: 1 0 auto;
@@ -159,7 +160,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
       grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
       gap: var(--e-7);
       align-items: stretch;
-      min-height: calc(100svh - 4.35rem);
+      min-height: calc(100svh - var(--cabecalho));
       padding-block: var(--e-6);
     }
     .texto {

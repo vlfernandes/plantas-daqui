@@ -19,11 +19,21 @@ html {
     --bioma var(--dur-tinta) var(--ease-saida),
     --bioma-forte var(--dur-tinta) var(--ease-saida),
     --bioma-claro var(--dur-tinta) var(--ease-saida);
+  /* foco, âncoras e assentos de rolagem param fora da barra de abas (celular) e do cabeçalho
+     grudado (computador) */
+  scroll-padding-bottom: var(--barra);
+}
+@media (min-width: 48rem) {
+  html {
+    scroll-padding-top: var(--cabecalho);
+  }
 }
 
 body {
   margin: 0;
   min-height: 100dvh;
+  /* folga da barra de abas do celular: nada do fim da página fica atrás dela */
+  padding-bottom: var(--barra);
   display: flex;
   flex-direction: column;
   font-family: var(--fonte-texto);

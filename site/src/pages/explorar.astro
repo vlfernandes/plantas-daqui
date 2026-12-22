@@ -178,7 +178,8 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
 
   .quadro {
     display: block;
-    height: min(76svh, 125vw);
+    /* a foto e a legenda cabem acima da barra de abas do celular */
+    height: min(calc(76svh - var(--barra)), 125vw);
     border-block: var(--fio);
     background: var(--bioma-claro);
     overflow: hidden;

@@ -1,0 +1,146 @@
+---
+// Barra de abas do celular (< 48rem): fixa no pé da tela, como a régua de legenda de uma carta.
+// São links comuns: funciona sem JS. No computador some, e a navegação fica no cabeçalho.
+import { abaAtual, type Aba } from '../lib/navegacao';
+import { url } from '../lib/rotas';
+
+const atual = abaAtual(Astro.url.pathname, import.meta.env.BASE_URL);
+
+const abas: { id: Aba; rotulo: string; href: string }[] = [
+  { id: 'inicio', rotulo: 'Início', href: url('/') },
+  { id: 'explorar', rotulo: 'Explorar', href: url('explorar/') },
+  { id: 'favoritos', rotulo: 'Favoritos', href: url('favoritos/') },
+  { id: 'buscar', rotulo: 'Buscar', href: url('busca/') },
+];
+---
+
+<nav class="barra-abas" aria-label="Abas" transition:name="barra-abas">
+  <ul>
+    {
+      abas.map((a) => (
+        <li>
+          <a href={a.href} aria-current={a.id === atual ? 'page' : undefined}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              {a.id === 'inicio' && (
+                <>
+                  {/* carta dobrada em três */}
+                  <path d="M2.8 6 8.6 3.6l6.8 2.6 5.8-2.4v14.2l-5.8 2.4-6.8-2.6-5.8 2.4Z" />
+                  <path d="M8.6 3.6v14.2M15.4 6.2v14.2" />
+                </>
+              )}
+              {a.id === 'explorar' && (
+                <>
+                  {/* bússola */}
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1Z" />
+                </>
+              )}
+              {a.id === 'favoritos' && (
+                /* a mesma estrela do botão de favoritar */
+                <path d="M12 2.8 9.6 8.6 3.4 9.1l4.7 4.1-1.4 6.1L12 16l5.3 3.3-1.4-6.1 4.7-4.1-6.2-.5Z" />
+              )}
+              {a.id === 'buscar' && (
+                <>
+                  {/* lupa, o mesmo desenho do "Buscar pela cidade" */}
+                  <circle cx="10.2" cy="10.2" r="6.6" />
+                  <path d="m15.1 15.1 5.4 5.4" />
+                </>
+              )}
+            </svg>
+            <span>{a.rotulo}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .barra-abas {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 20;
+    /* a área segura do iPhone fica dentro do papel, abaixo dos alvos */
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+    background: var(--papel);
+    border-top: var(--fio);
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    height: var(--barra-alvo);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li + li {
+    border-left: var(--fio);
+  }
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.1875rem;
+    height: 100%;
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 0.8125rem;
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      color var(--dur-curta) var(--ease-saida);
+  }
+
+  svg {
+    width: 1.375rem;
+    height: 1.375rem;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    overflow: visible;
+  }
+
+  @media (hover: hover) {
+    a:hover {
+      background: var(--bioma-claro);
+      color: var(--bioma-forte);
+    }
+  }
+  a:active {
+    background: var(--bioma-claro);
+  }
+
+  /* aba atual: a mesma marca da navegação do cabeçalho, quadro cheio na cor do bioma */
+  a[aria-current='page'] {
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  a[aria-current='page'] svg {
+    stroke-width: 2;
+  }
+
+  a:focus-visible {
+    outline-offset: -5px;
+  }
+  a[aria-current='page']:focus-visible {
+    outline-color: #fff;
+  }
+
+  @media (min-width: 48rem) {
+    .barra-abas {
+      display: none;
+    }
+  }
+</style>

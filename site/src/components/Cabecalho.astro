@@ -17,7 +17,7 @@ const semBarra = (p: string) => p.replace(/\/+$/, '');
 const atual = semBarra(Astro.url.pathname);
 ---
 
-<header class="cabecalho">
+<header class="cabecalho" data-cabecalho>
   <!-- Faixa de legenda: as seis cores sem bioma; só a do bioma ativo quando há um -->
   <div class="faixa" aria-hidden="true">
     {BIOMAS.map((b) => <span data-bioma={b.slug} />)}
@@ -60,6 +60,10 @@ const atual = semBarra(Astro.url.pathname);
   </div>
 </header>
 
+<script>
+  import '../scripts/cabecalho';
+</script>
+
 <style>
   .cabecalho {
     border-bottom: var(--fio);
@@ -79,12 +83,11 @@ const atual = semBarra(Astro.url.pathname);
     display: none;
   }
 
+  /* Celular: só a marca (e o bioma), rolando com a página; a navegação fica na barra de abas */
   .linha {
     display: grid;
     grid-template-columns: auto 1fr;
-    grid-template-areas:
-      'marca bioma'
-      'nav nav';
+    grid-template-areas: 'marca bioma';
     align-items: center;
     column-gap: var(--e-4);
     max-width: var(--largura);
@@ -157,9 +160,7 @@ const atual = semBarra(Astro.url.pathname);
   }
 
   .nav {
-    grid-area: nav;
-    margin-inline: calc(var(--margem) * -1);
-    border-top: var(--fio);
+    display: none;
   }
   .nav ul {
     display: grid;
@@ -203,7 +204,19 @@ const atual = semBarra(Astro.url.pathname);
     outline-color: #fff;
   }
 
+  /* Computador: grudado no topo; desliza para cima ao descer e volta ao subir
+     (scripts/cabecalho.ts marca o <html> com data-cabecalho="escondido"). Com "reduzir
+     movimento" o script não esconde: fica sempre visível. */
   @media (min-width: 48rem) {
+    .cabecalho {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      transition: translate var(--dur-media) var(--ease-saida);
+    }
+    :global(html[data-cabecalho='escondido']) .cabecalho {
+      translate: 0 -100%;
+    }
     .linha {
       grid-template-columns: auto auto 1fr;
       grid-template-areas: 'marca bioma nav';
@@ -219,10 +232,11 @@ const atual = semBarra(Astro.url.pathname);
       justify-self: start;
     }
     .nav {
+      display: block;
+      grid-area: nav;
       justify-self: end;
       align-self: stretch;
       margin-inline: 0 calc(var(--margem) * -1);
-      border-top: 0;
       border-left: var(--fio);
     }
     .nav ul {
