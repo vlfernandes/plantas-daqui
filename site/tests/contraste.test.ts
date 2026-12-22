@@ -76,3 +76,29 @@ describe('paleta dos biomas (AA, ≥ 4,5:1)', () => {
     });
   }
 });
+
+// Anel de foco (3 px de --bioma-forte, como em base.css) e opção ativa do combobox:
+// contraste de componente de interface ≥ 3:1 contra todas as cores vizinhas.
+describe('indicadores de foco (≥ 3:1)', () => {
+  const raiz = bloco(':root');
+  const papel = variavel(raiz, 'papel');
+  const papelClaro = variavel(raiz, 'papel-claro');
+  const escopos: [string, string][] = [
+    ['neutro', raiz],
+    ...BIOMAS.map((b): [string, string] => [b, bloco(`[data-bioma="${b}"]`)]),
+  ];
+  for (const [nome, corpo] of escopos) {
+    const forte = variavel(corpo, 'bioma-forte');
+    const claro = variavel(corpo, 'bioma-claro');
+    it(`${nome}: --bioma-forte contra papel, papel claro e --bioma-claro`, () => {
+      expect(contraste(forte, papel)).toBeGreaterThanOrEqual(3);
+      expect(contraste(forte, papelClaro)).toBeGreaterThanOrEqual(3);
+      expect(contraste(forte, claro)).toBeGreaterThanOrEqual(3);
+    });
+  }
+  it('o halo antigo (--bioma-claro sobre papel claro) não serve de foco', () => {
+    for (const [, corpo] of escopos) {
+      expect(contraste(variavel(corpo, 'bioma-claro'), papelClaro)).toBeLessThan(3);
+    }
+  });
+});

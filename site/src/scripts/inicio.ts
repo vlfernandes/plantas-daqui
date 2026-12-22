@@ -360,9 +360,11 @@ function iniciar() {
           return;
         }
         cep.value = '';
-        confirmacaoTexto.textContent = `Parece que você está em ${m.n}-${m.uf}.`;
-        confirmacao.hidden = false;
-        await mostrar(m, meu);
+        // a confirmação só aparece se o lugar foi mesmo mostrado
+        if (await mostrar(m, meu)) {
+          confirmacaoTexto.textContent = `Parece que você está em ${m.n}-${m.uf}.`;
+          confirmacao.hidden = false;
+        }
       },
       (err) => {
         if (meu !== pedido) return;
@@ -438,11 +440,12 @@ function iniciar() {
     return `${Math.abs(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}° ${v < 0 ? neg : pos}`;
   }
 
-  async function mostrar(m: Municipio, meu: number) {
+  /** Mostra o lugar; devolve false se não mostrou (erro ou busca mais nova no caminho). */
+  async function mostrar(m: Municipio, meu: number): Promise<boolean> {
     const bioma = m.b[0];
     if (!bioma) {
       dizer('Não sabemos o bioma desse município. Tente outro lugar.', 'erro');
-      return;
+      return false;
     }
     const slug = slugBioma(bioma);
     let regiao: PlantaInicio[] | null = null;
@@ -451,7 +454,7 @@ function iniciar() {
     } catch {
       regiao = null;
     }
-    if (meu !== pedido) return;
+    if (meu !== pedido) return false;
 
     // 1. Lê o que está na tela agora (inclusive no meio de uma animação anterior).
     const antes = biomas.map((p) => {
@@ -504,7 +507,7 @@ function iniciar() {
 
     if (reduzido) {
       document.documentElement.dataset.bioma = slug;
-      return;
+      return true;
     }
 
     // 3. Anima do que estava na tela até o estado final.
@@ -593,6 +596,7 @@ function iniciar() {
         extra + T.linha.atraso + i * T.linha.passo,
       );
     });
+    return true;
   }
 
   function preencherLegenda(m: Municipio, bioma: string, slug: string, regiao: PlantaInicio[] | null) {

@@ -92,10 +92,13 @@ import { url } from '../lib/rotas';
     grid-template-columns: minmax(0, 1fr) auto;
     border: var(--fio-grosso);
     background: var(--papel-claro);
-    transition: box-shadow var(--dur-curta) var(--ease-saida);
   }
-  .campo-cep:focus-within {
-    box-shadow: 0 0 0 3px var(--bioma-claro);
+  /* Foco do campo: o mesmo anel de base.css (3 px de --bioma-forte, ≥ 3:1 contra o papel e o
+     papel claro — tests/contraste.test.ts), desenhado no quadro inteiro do campo. O botão tem anel próprio. */
+  .campo-cep:has(input:focus-visible),
+  .combo:has(input:focus-visible) {
+    outline: 3px solid var(--bioma-forte);
+    outline-offset: 3px;
   }
 
   input {
@@ -210,9 +213,6 @@ import { url } from '../lib/rotas';
     position: relative;
     border: var(--fio-grosso);
     background: var(--papel-claro);
-  }
-  .combo:focus-within {
-    box-shadow: 0 0 0 3px var(--bioma-claro);
   }
   .combo input {
     font-size: 1.1875rem;
