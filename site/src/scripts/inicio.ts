@@ -314,7 +314,7 @@ function iniciar() {
     chave.hidden = true;
     resultado.hidden = false;
     rBiomaNome.textContent = bioma;
-    rLugar.textContent = ` · ${m.n}-${m.uf}`;
+    rLugar.textContent = `· ${m.n}-${m.uf}`; // o espaço antes fica fora do span: ponto de quebra
     const outros = m.b.slice(1);
     rTambem.hidden = outros.length === 0;
     rTambem.textContent = outros.length ? `Também: ${outros.join(', ')}` : '';
