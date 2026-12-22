@@ -115,3 +115,21 @@ def load_synonyms(dwca_dir: Path) -> dict[int, list[str]]:
         if aceito.isdigit() and nome and nome not in sinonimos[int(aceito)]:
             sinonimos[int(aceito)].append(nome)
     return dict(sinonimos)
+
+
+def load_synonym_vernaculars(dwca_dir: Path) -> dict[int, list[str]]:
+    """Nomes populares que a Flora dá a sinônimos (ex.: "jabuticaba" no sinônimo Plinia cauliflora),
+    agrupados pelo id do nome aceito a que o sinônimo leva."""
+    dwca_dir = Path(dwca_dir)
+    aceito_de: dict[int, int] = {}
+    for r in _linhas(dwca_dir / "taxon.txt"):
+        a = (r["acceptedNameUsageID"] or "").strip()
+        if r["taxonRank"] == "ESPECIE" and r["taxonomicStatus"] == "SINONIMO" and a.isdigit():
+            aceito_de[int(r["id"])] = int(a)
+    nomes: dict[int, list[str]] = defaultdict(list)
+    for r in _linhas(dwca_dir / "vernacularname.txt"):
+        a = aceito_de.get(int(r["id"]))
+        nome = (r["vernacularName"] or "").strip()
+        if a is not None and nome and nome not in nomes[a]:
+            nomes[a].append(nome)
+    return dict(nomes)

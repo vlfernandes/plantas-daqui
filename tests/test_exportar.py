@@ -359,6 +359,14 @@ def test_busca_acha_a_especie_pelo_nome_da_variedade(tmp_path):
     assert "sa" in blocos_busca(entradas)
 
 
+def test_popular_so_do_sinonimo_acha_pela_variedade(tmp_path):
+    # o "jabuticaba" da Flora está no sinônimo (como Plinia cauliflora), não na espécie aceita
+    db = _db(tmp_path, [_esp(1, "Plinia peruviana", [])], nomes_extra={1: ["jabuticabeira"]},
+             variedades={1: ["sabará"]}, populares_de_sinonimos={1: ["jabuticaba"]})
+    por_t = {e["t"]: e for e in entradas_busca(db, especies_catalogo(db, {1: "jabuticabeira"}, {}))}
+    assert por_t["jabuticaba sabara"]["id"] == 1 and por_t["jabuticaba sabara"]["n"] == "jabuticaba sabará"
+
+
 def test_catalogo_antigo_pede_para_reconstruir(tmp_path):
     import sqlite3
 

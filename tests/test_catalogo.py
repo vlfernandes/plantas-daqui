@@ -128,3 +128,14 @@ def test_sinonimo_com_lixo_ignorado(tmp_path):
     from nativas.flora import load_synonyms
 
     assert all("_" not in n for ns in load_synonyms(FIX / "flora").values() for n in ns)
+
+
+def test_popular_de_sinonimo_forma_apelido_de_variedade(tmp_path):
+    from nativas.flora import load_synonym_vernaculars
+
+    assert load_synonym_vernaculars(FIX / "flora") == {10560: ["pitanga-do-mato"]}
+    db = tmp_path / "c.sqlite"
+    construir_catalogo(load_native_species(FIX / "flora"), [], db, variedades={10560: ["tropicana"]},
+                       populares_de_sinonimos=load_synonym_vernaculars(FIX / "flora"))
+    assert [e.id for e in buscar_por_nome(db, "pitanga do mato tropicana")] == [10560]
+    assert [e.id for e in buscar_por_nome(db, "pitanga tropicana")] == [10560]

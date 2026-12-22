@@ -49,9 +49,11 @@ def construir_catalogo(
     sinonimos: dict[int, list[str]] | None = None,
     nomes_extra: dict[int, list[str]] | None = None,
     variedades: dict[int, list[str]] | None = None,
+    populares_de_sinonimos: dict[int, list[str]] | None = None,
 ) -> None:
     """Grava o catálogo. `sinonimos`, `nomes_extra` (ex.: nome popular das fichas) e `variedades` só entram
-    na busca; cada variedade vira apelido com cada nome popular da espécie (ficha e Flora) e sozinha."""
+    na busca; cada variedade vira apelido com cada nome popular da espécie (ficha, Flora e Flora dos sinônimos,
+    em `populares_de_sinonimos`) e sozinha."""
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
     tmp = db_path.with_suffix(".tmp")
@@ -76,7 +78,8 @@ def construir_catalogo(
             if (variedades or {}).get(e.id):
                 from nativas.ficha import apelidos_de_variedades  # aqui para não importar em ciclo
 
-                extras += apelidos_de_variedades([*extras, *e.nomes_populares], variedades[e.id])
+                extras += apelidos_de_variedades(
+                    [*extras, *e.nomes_populares, *(populares_de_sinonimos or {}).get(e.id, [])], variedades[e.id])
             exibicao: dict[str, str] = {}  # nomes das fichas como escritos (com acento), para mostrar ao leitor
             for n in extras:
                 exibicao.setdefault(normalizar(n), n)

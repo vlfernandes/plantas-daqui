@@ -18,3 +18,7 @@ uvaia, cerejeira-do-rio-grande, cambuci, butiazeiro, juçara, guabirobeira (só 
 - Grumixama "roxa" e "amarela": são cor do fruto, e a fonte diz que a definição de variedades em Myrtaceae não é amplamente aceita. A fonte (Moreno 2007) também não foi cadastrada.
 - Fontes duplicadas ou substituídas: o capítulo de açaí (já existia), o capítulo de variedades do abacaxi (é do livro já cadastrado) e a notícia da Revista Cultivar, trocada pelo folder da Embrapa Cerrados para o maracujá-doce.
 - Pérola do Cerrado (P. setacea) e as ornamentais, que são de outras espécies.
+
+## Ajustes depois da revisão
+- Fonte duplicada: `silva-2019-avancos-propagacao-jabuticabeira` era o mesmo artigo (RBF 41(3), doi 10.1590/0100-29452019024) de `silva-2019-propagacao-jabuticabeira`, que já existia e está correta. As citações passaram para o id existente e a entrada nova saiu de `fontes.yaml` e do `-revisado.json`. Ficam 11 fontes novas.
+- Grafia dos nomes: códigos e nomes de cultivar seguem a grafia da fonte ("CCP 76", "BRS Pará", "TSH 1188", "Tropicana"); nomes comuns de tipo ou grupo ficam em minúsculas ("sabará", "pingo de mel", "criollo", "comum", "catongo"). Ajustado nas fichas e nos `-revisado.json`.

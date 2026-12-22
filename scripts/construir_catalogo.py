@@ -17,7 +17,7 @@ sys.path.insert(0, str(RAIZ))
 
 from nativas.catalogo import construir_catalogo  # noqa: E402
 from nativas.ficha import nomes_populares_das_fichas, variedades_das_fichas  # noqa: E402
-from nativas.flora import load_native_species, load_synonyms  # noqa: E402
+from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
 
 RAW = RAIZ / "data" / "raw"
@@ -71,7 +71,7 @@ def main() -> None:
     nomes_extra = nomes_populares_das_fichas(RAIZ / "curadoria" / "fichas")
     variedades = variedades_das_fichas(RAIZ / "curadoria" / "fichas")
     construir_catalogo(especies, municipios.values(), db, meta, sinonimos=sinonimos, nomes_extra=nomes_extra,
-                       variedades=variedades)
+                       variedades=variedades, populares_de_sinonimos=load_synonym_vernaculars(flora_dir))
     print(f"espécies nativas: {len(especies)}")
     print(f"municípios: {len(municipios)}")
     print(f"sinônimos indexados: {sum(map(len, sinonimos.values()))} · nomes de fichas: {len(nomes_extra)}")
