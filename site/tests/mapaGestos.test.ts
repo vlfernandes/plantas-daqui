@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
   areasLivres,
+  textosMapa,
+  trilhaVisivel,
   arrastar,
   encaixar,
   LIMIAR_ESTADO,
@@ -189,5 +191,30 @@ describe('encaixar', () => {
     const escala = tela.w / c.w;
     expect(escala).toBeCloseTo(800 / 300);
     expect((25 - c.x) * escala).toBeCloseTo(125);
+  });
+});
+
+describe('textosMapa (toque ou mouse)', () => {
+  it('erro dos municípios fala em tocar ou clicar, conforme o aparelho', () => {
+    expect(textosMapa(true).falhaMunicipios).toBe('Não deu para carregar os municípios. Toque no estado para tentar de novo.');
+    expect(textosMapa(false).falhaMunicipios).toBe('Não deu para carregar os municípios. Clique no estado para tentar de novo.');
+  });
+
+  it('dica do município não muda', () => {
+    expect(textosMapa(true).dicaMunicipio).toBe('Toque de novo para ver as plantas');
+    expect(textosMapa(false).dicaMunicipio).toBe('Clique para ver as plantas');
+  });
+});
+
+describe('trilhaVisivel (a trilha "Brasil › Estado")', () => {
+  const base = { foco: true, achado: false, explorando: false, celular: false };
+  it('aparece com um estado em foco', () => {
+    expect(trilhaVisivel(base)).toBe(true);
+    expect(trilhaVisivel({ ...base, foco: false })).toBe(false);
+  });
+  it('no celular com lugar achado, fora do modo de explorar, some (o quadro é baixo)', () => {
+    expect(trilhaVisivel({ ...base, achado: true, celular: true })).toBe(false);
+    expect(trilhaVisivel({ ...base, achado: true, celular: true, explorando: true })).toBe(true);
+    expect(trilhaVisivel({ ...base, achado: true, celular: false })).toBe(true);
   });
 });

@@ -1,5 +1,6 @@
 ---
 import { BIOMAS } from '../lib/biomas';
+import { linksCabecalho } from '../lib/navegacao';
 import { url } from '../lib/rotas';
 import type { Bioma } from '../lib/tipos';
 
@@ -8,13 +9,8 @@ interface Props {
 }
 const { bioma } = Astro.props;
 
-const itens = [
-  { rotulo: 'Explorar', href: url('explorar/') },
-  { rotulo: 'Favoritos', href: url('favoritos/') },
-  { rotulo: 'Buscar', href: url('busca/') },
-];
-const semBarra = (p: string) => p.replace(/\/+$/, '');
-const atual = semBarra(Astro.url.pathname);
+// as mesmas abas da barra do celular (lib/navegacao.ts), com a mesma regra de aba atual
+const itens = linksCabecalho(Astro.url.pathname, import.meta.env.BASE_URL);
 ---
 
 <header class="cabecalho" data-cabecalho>
@@ -49,7 +45,7 @@ const atual = semBarra(Astro.url.pathname);
         {
           itens.map((i) => (
             <li>
-              <a href={i.href} aria-current={semBarra(i.href) === atual ? 'page' : undefined}>
+              <a href={url(i.caminho)} aria-current={i.atual ? 'page' : undefined}>
                 {i.rotulo}
               </a>
             </li>
@@ -204,19 +200,8 @@ const atual = semBarra(Astro.url.pathname);
     outline-color: #fff;
   }
 
-  /* Computador: grudado no topo; desliza para cima ao descer e volta ao subir
-     (scripts/cabecalho.ts marca o <html> com data-cabecalho="escondido"). Com "reduzir
-     movimento" o script não esconde: fica sempre visível. */
+  /* A partir de 48rem: o menu entra no cabeçalho (e a barra de abas sai); no tablet ele rola com a página */
   @media (min-width: 48rem) {
-    .cabecalho {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      transition: translate var(--dur-media) var(--ease-saida);
-    }
-    :global(html[data-cabecalho='escondido']) .cabecalho {
-      translate: 0 -100%;
-    }
     .linha {
       grid-template-columns: auto auto 1fr;
       grid-template-areas: 'marca bioma nav';
@@ -245,6 +230,21 @@ const atual = semBarra(Astro.url.pathname);
     .nav a {
       height: 100%;
       padding-inline: var(--e-5);
+    }
+  }
+
+  /* Computador (lib/navegacao.ts::MEDIA_CABECALHO_GRUDADO): grudado no topo; desliza para cima ao
+     descer e volta ao subir (scripts/cabecalho.ts marca o <html> com data-cabecalho="escondido").
+     Com "reduzir movimento" o script não esconde: fica sempre visível. */
+  @media (min-width: 64rem) {
+    .cabecalho {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      transition: translate var(--dur-media) var(--ease-saida);
+    }
+    :global(html[data-cabecalho='escondido']) .cabecalho {
+      translate: 0 -100%;
     }
   }
 </style>

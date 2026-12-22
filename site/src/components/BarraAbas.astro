@@ -1,20 +1,14 @@
 ---
 // Barra de abas do celular (< 48rem): fixa no pé da tela, como a régua de legenda de uma carta.
 // São links comuns: funciona sem JS. No computador some, e a navegação fica no cabeçalho.
-import { abaAtual, type Aba } from '../lib/navegacao';
+import { ABAS, abaAtual } from '../lib/navegacao';
 import { url } from '../lib/rotas';
 
 const atual = abaAtual(Astro.url.pathname, import.meta.env.BASE_URL);
-
-const abas: { id: Aba; rotulo: string; href: string }[] = [
-  { id: 'inicio', rotulo: 'Início', href: url('/') },
-  { id: 'explorar', rotulo: 'Explorar', href: url('explorar/') },
-  { id: 'favoritos', rotulo: 'Favoritos', href: url('favoritos/') },
-  { id: 'buscar', rotulo: 'Buscar', href: url('busca/') },
-];
+const abas = ABAS.map((a) => ({ ...a, href: url(a.caminho) }));
 ---
 
-<nav class="barra-abas" aria-label="Abas" transition:name="barra-abas">
+<nav class="barra-abas" aria-label="Principal" transition:name="barra-abas">
   <ul>
     {
       abas.map((a) => (

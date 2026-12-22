@@ -113,6 +113,7 @@ function iniciar() {
         window.scrollTo({ top: scrollY + topo - 8, behavior: movimentoReduzido() ? 'instant' : 'smooth' });
       }
     },
+    situacao: () => ({ achado: svg.dataset.estado === 'achado', celular: matchMedia('(max-width: 59.99rem)').matches }),
     reenquadrar: () =>
       svg.dataset.estado === 'achado' &&
       caixaFinal &&

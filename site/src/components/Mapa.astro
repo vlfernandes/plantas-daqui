@@ -97,6 +97,7 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
   .contorno {
     fill: none;
     stroke: var(--tinta);
+    pointer-events: none; /* o toque passa para o estado por baixo */
     stroke-width: 1;
     stroke-linejoin: round;
     vector-effect: non-scaling-stroke;

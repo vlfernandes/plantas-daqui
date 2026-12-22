@@ -31,3 +31,11 @@ describe('caixaMunicipio', () => {
     expect(w / 2).toBeCloseTo(fx.projecao.k, 3);
   });
 });
+
+describe('Mapa.astro', () => {
+  const fonte = readFileSync(new URL('../src/components/Mapa.astro', import.meta.url), 'utf-8');
+  it('o contorno do Brasil não pega toque nem clique (quem pega são os estados por baixo)', () => {
+    const bloco = /\n  \.contorno \{([^}]*)\}/.exec(fonte)?.[1] ?? '';
+    expect(bloco).toMatch(/pointer-events:\s*none/);
+  });
+});

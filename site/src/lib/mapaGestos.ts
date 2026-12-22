@@ -125,3 +125,20 @@ export function encaixar(alvo: Caixa, tela: { w: number; h: number }, livres: Re
   const cy = alvo.y + alvo.h / 2;
   return { x: cx - (melhor.x + melhor.w / 2) / escala, y: cy - (melhor.y + melhor.h / 2) / escala, w, h };
 }
+
+/** Textos do mapa que mudam com o aparelho: "toque" no celular, "clique" com mouse. */
+export function textosMapa(toque: boolean): { dicaMunicipio: string; falhaMunicipios: string } {
+  return {
+    dicaMunicipio: toque ? 'Toque de novo para ver as plantas' : 'Clique para ver as plantas',
+    falhaMunicipios: `Não deu para carregar os municípios. ${toque ? 'Toque' : 'Clique'} no estado para tentar de novo.`,
+  };
+}
+
+/**
+ * A trilha "Brasil › Estado" aparece com um estado em foco, menos no celular com o lugar achado fora do
+ * modo de explorar: ali o quadro é baixo e a legenda logo abaixo já diz o lugar. Escondida com `hidden`
+ * (não só por CSS), para não empurrar o aviso do mapa para baixo.
+ */
+export function trilhaVisivel(s: { foco: boolean; achado: boolean; explorando: boolean; celular: boolean }): boolean {
+  return s.foco && !(s.achado && s.celular && !s.explorando);
+}

@@ -115,11 +115,8 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     .inicio[data-estado='achado'] .carta :global(.coordenadas) {
       display: none;
     }
-    /* quadro baixo (lugar achado): a trilha sai, a legenda logo abaixo já diz o lugar e o botão do
-       Brasil continua no canto */
-    .inicio[data-estado='achado']:not([data-explorando]) .carta :global(.trilha) {
-      display: none;
-    }
+    /* quadro baixo (lugar achado): a trilha sai (com hidden, em lib/mapaGestos.ts::trilhaVisivel), a
+       legenda logo abaixo já diz o lugar e o botão do Brasil continua no canto */
     /* quadro baixo: os botões de zoom em linha */
     .inicio[data-estado='achado'] .carta :global(.controles) {
       flex-direction: row;

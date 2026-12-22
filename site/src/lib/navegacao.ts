@@ -3,6 +3,21 @@
 export type Aba = 'inicio' | 'explorar' | 'favoritos' | 'buscar';
 
 /**
+ * Onde o cabeçalho do computador gruda no topo e some ao descer. Entre 48rem e 64rem (tablet) ele já
+ * mostra o menu, mas rola com a página: grudado, roubava altura do Explorar e do mapa crescido.
+ * O mesmo valor está em tokens.css, base.css e Cabecalho.astro (conferido em tests/navegacao.test.ts).
+ */
+export const MEDIA_CABECALHO_GRUDADO = '(min-width: 64rem)';
+
+/** As abas do site, na ordem da barra do celular; `caminho` vai por `url()` de lib/rotas.ts. */
+export const ABAS: readonly { id: Aba; rotulo: string; caminho: string }[] = [
+  { id: 'inicio', rotulo: 'Início', caminho: '/' },
+  { id: 'explorar', rotulo: 'Explorar', caminho: 'explorar/' },
+  { id: 'favoritos', rotulo: 'Favoritos', caminho: 'favoritos/' },
+  { id: 'buscar', rotulo: 'Buscar', caminho: 'busca/' },
+];
+
+/**
  * Aba da barra que corresponde ao caminho. `/onde/` e `/planta/…` pertencem ao Início (vêm do
  * lugar da pessoa); `/especie/…` pertence à Busca (o catálogo só se alcança por ela).
  * Rotas sem aba (Sobre, 404) e caminhos fora da base → null.
@@ -28,6 +43,15 @@ export function abaAtual(pathname: string, base: string): Aba | null {
     default:
       return null;
   }
+}
+
+/**
+ * Links do menu do cabeçalho do computador: as abas menos o Início (a marca leva para lá), com
+ * `atual` pela mesma regra da barra (ex.: `/especie/…` marca Buscar).
+ */
+export function linksCabecalho(pathname: string, base: string) {
+  const atual = abaAtual(pathname, base);
+  return ABAS.filter((a) => a.id !== 'inicio').map((a) => ({ ...a, atual: a.id === atual }));
 }
 
 /**

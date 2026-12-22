@@ -1,12 +1,12 @@
-// Cabeçalho do computador (≥ 48rem): some ao descer e volta ao subir. O estado fica no <html>
+// Cabeçalho do computador (≥ 64rem; no tablet ele rola com a página): some ao descer e volta ao subir. O estado fica no <html>
 // (data-cabecalho="escondido"), para quem gruda abaixo dele (camadas de /onde/) subir junto.
 // Ouvintes registrados uma vez por carregamento do módulo (o roteador não reexecuta módulos):
 // valem para todas as páginas, sem acumular a cada navegação. Sem JS, o cabeçalho só gruda.
-import { direcaoCabecalho } from '../lib/navegacao';
+import { direcaoCabecalho, MEDIA_CABECALHO_GRUDADO } from '../lib/navegacao';
 
 const LIMIAR = 12;
 const raiz = document.documentElement;
-const largo = matchMedia('(min-width: 48rem)');
+const largo = matchMedia(MEDIA_CABECALHO_GRUDADO);
 const semMovimento = matchMedia('(prefers-reduced-motion: reduce)');
 
 let ancora = scrollY;

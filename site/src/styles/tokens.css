@@ -83,8 +83,9 @@
   --alvo: 2.75rem; /* 44 px */
 
   /* Navegação. Celular (< 48rem): barra de abas fixa no pé; --barra é o que ela ocupa da tela
-     (alvos + área segura), e é a folga que o conteúdo deixa embaixo. Computador: sem barra, e o
-     cabeçalho grudado no topo cobre --topo-livre (0 quando ele some ao descer). */
+     (alvos + área segura), e é a folga que o conteúdo deixa embaixo. A partir de 48rem: sem barra,
+     menu no cabeçalho. A partir de 64rem o cabeçalho gruda no topo e cobre --topo-livre (0 quando
+     ele some ao descer); no tablet (48rem a 64rem) ele rola com a página e --topo-livre fica 0. */
   --barra-alvo: 3.75rem;
   --barra: calc(var(--barra-alvo) + 1px + env(safe-area-inset-bottom, 0px)); /* + fio de cima */
   --cabecalho: calc(3.5rem + 7px); /* linha da marca + faixa de 6 px + fio */
@@ -137,6 +138,11 @@
   :root {
     --barra: 0px;
     --cabecalho: calc(4.25rem + 7px);
+  }
+}
+/* cabeçalho grudado: o mesmo valor de lib/navegacao.ts::MEDIA_CABECALHO_GRUDADO */
+@media (min-width: 64rem) {
+  :root {
     --topo-livre: var(--cabecalho);
   }
   :root[data-cabecalho='escondido'] {

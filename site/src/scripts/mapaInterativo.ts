@@ -19,6 +19,8 @@ import {
   encaixar,
   limitar,
   nivelDaCaixa,
+  textosMapa,
+  trilhaVisivel,
   zoomNoPonto,
   type Limites,
   type Retangulo,
@@ -56,6 +58,8 @@ export type OpcoesMapa = {
   obstaculos?: () => Element[];
   /** A pessoa entrou num estado (true) ou voltou ao Brasil / escolheu a cidade (false). */
   aoExplorar?: (sim: boolean) => void;
+  /** Para a trilha: há lugar achado? É o layout do celular? (sem isso, a trilha segue o foco) */
+  situacao?: () => { achado: boolean; celular: boolean };
 };
 
 export type ControleMapa = {
@@ -275,7 +279,13 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     if (sim === explorando) return;
     explorando = sim;
     op.aoExplorar?.(sim);
+    atualizarTrilha();
     medir(); // o quadro pode ter mudado de altura (celular)
+  }
+
+  function atualizarTrilha() {
+    const { achado, celular } = op.situacao?.() ?? { achado: false, celular: false };
+    trilha.hidden = !trilhaVisivel({ foco: focoUf !== null, achado, explorando, celular });
   }
 
   function voltarAoBrasil() {
@@ -338,7 +348,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       if (meu === pedidoFoco) {
         carregandoUf = null;
         soltarFoco(); // o véu do estado anterior não pode cobrir o estado que a pessoa pediu
-        avisar('Não deu para carregar os municípios. Toque no estado para tentar de novo.', 'erro');
+        avisar(textosMapa(toqueAgora()).falhaMunicipios, 'erro');
       }
       return false;
     }
@@ -357,7 +367,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     veu.removeAttribute('d');
     foraDoFoco.removeAttribute('d');
     for (const p of estados) p.removeAttribute('data-foco-uf');
-    trilha.hidden = true;
+    atualizarTrilha();
     limparRealce();
   }
 
@@ -380,7 +390,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     focoUf = uf;
     figura.dataset.foco = uf;
     trilhaUf.textContent = NOME_UF[uf] ?? uf;
-    trilha.hidden = false;
+    atualizarTrilha();
     if (!reduzido) requestAnimationFrame(() => requestAnimationFrame(() => delete grupoMunicipios.dataset.entrando));
     if (escolhidoId !== null && caminhos.has(escolhidoId)) escolhido.setAttribute('d', caminhos.get(escolhidoId)!);
   }
@@ -453,7 +463,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     const b = alvo?.getBBox();
     mostrarRotulo(
       m.n,
-      toqueAgora() ? 'Toque de novo para ver as plantas' : 'Clique para ver as plantas',
+      textosMapa(toqueAgora()).dicaMunicipio,
       b ? [b.x + b.width / 2, b.y] : [atual.x + atual.w / 2, atual.y + atual.h / 2],
     );
   }
@@ -774,6 +784,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   /* ---------- quadro muda de forma ---------- */
 
   const observador = new ResizeObserver(() => {
+    atualizarTrilha(); // girar o celular ou mudar a largura pode trocar o layout
     const eraCasa = naCasa(atual);
     medir();
     if (viajando) return;
@@ -814,6 +825,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     encerrarExploracao: () => explorar(false),
     destacar(m) {
       escolhidoId = m.g;
+      atualizarTrilha(); // o início acabou de mostrar o lugar
       limparRealce();
       const d = caminhos.get(m.g);
       if (d) escolhido.setAttribute('d', d);
