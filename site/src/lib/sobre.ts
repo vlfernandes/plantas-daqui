@@ -136,3 +136,13 @@ export function agruparFontes(fontes: readonly Fonte[]): { letra: string; fontes
   }
   return [...grupos].map(([letra, fontes]) => ({ letra, fontes })).sort((a, b) => (a.letra === '#' ? 1 : b.letra === '#' ? -1 : a.letra.localeCompare(b.letra)));
 }
+
+export type Versao = { id: string; nome: string; data: string; detalhe?: string; url: string };
+
+const MESES = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
+
+/** "2026-12-22" -> "dez. 2026" (sem fuso: lê só o texto). */
+export function mesAno(iso: string): string {
+  const [ano, mes] = iso.split('-');
+  return `${MESES[Number(mes) - 1]} ${ano}`;
+}

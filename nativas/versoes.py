@@ -1,0 +1,85 @@
+"""De quando são os dados: monta site/dados/versoes.json (mostrado só na página Sobre).
+
+Cada data vem de algo registrado (meta do catálogo, metadado do shapefile, arquivo de download das malhas,
+histórico do git). Item sem data derivável fica de fora; nada é inventado.
+"""
+from __future__ import annotations
+
+import datetime
+import json
+import re
+import sqlite3
+import subprocess
+from contextlib import closing
+from pathlib import Path
+
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}")
+
+
+def montar_versoes(entradas: list[dict]) -> list[dict]:
+    """Mantém a ordem recebida, descarta entradas sem data e grava a data como AAAA-MM-DD."""
+    saida = []
+    for e in entradas:
+        if not e.get("data"):
+            continue
+        if not ISO.match(e["data"]):
+            raise ValueError(f"data fora do formato ISO em {e['id']}: {e['data']}")
+        item = {"id": e["id"], "nome": e["nome"], "data": e["data"][:10]}
+        if e.get("detalhe"):
+            item["detalhe"] = e["detalhe"]
+        item["url"] = e["url"]
+        saida.append(item)
+    return saida
+
+
+def versao_flora(db: Path, eml: Path) -> dict:
+    """Data do download (meta do catálogo) e versão do recurso IPT (packageId do eml.xml), se houver."""
+    with closing(sqlite3.connect(db)) as con:
+        meta = dict(con.execute("select chave, valor from meta"))
+    detalhe = None
+    if Path(eml).exists():
+        m = re.search(r'packageId="[^"/]*/v([\d.]+)"', Path(eml).read_text(encoding="utf-8"))
+        if m:
+            detalhe = f"versão {m.group(1)} do recurso"
+    return {"data": (meta.get("flora_baixada_em") or "")[:10] or None, "detalhe": detalhe,
+            "url": meta.get("flora_fonte")}
+
+
+def data_malhas(pasta: Path) -> str | None:
+    """Data do download mais antiga entre as malhas registradas em baixado_em.json."""
+    arq = Path(pasta) / "baixado_em.json"
+    if not arq.exists():
+        return None
+    datas = [v["baixado_em"] for v in json.loads(arq.read_text(encoding="utf-8")).values() if v.get("baixado_em")]
+    return min(datas) if datas else None
+
+
+def data_biomas(pasta: Path) -> str | None:
+    """Data de criação gravada no metadado do shapefile de biomas do IBGE (AAAAMMDD)."""
+    xml = Path(pasta) / "lm_bioma_250.shp.xml"
+    if not xml.exists():
+        return None
+    m = re.search(r"<CreaDate>(\d{4})(\d{2})(\d{2})</CreaDate>", xml.read_text(encoding="utf-8"))
+    return "-".join(m.groups()) if m else None
+
+
+def _git(raiz: Path, *args: str) -> str:
+    return subprocess.run(["git", "-C", str(raiz), *args], check=True, capture_output=True, text=True).stdout
+
+
+def data_primeira_aparicao(raiz: Path, id_fonte: str, arquivos: list[str]) -> str | None:
+    """Data do commit que primeiro trouxe `id: <id_fonte>` a algum dos `arquivos` (histórico do git)."""
+    saida = _git(raiz, "log", "--reverse", "--format=%as", f"-Sid: {id_fonte}", "--", *arquivos).split()
+    return saida[0] if saida else None
+
+
+def data_ultimo_commit(raiz: Path, caminho: str) -> str | None:
+    saida = _git(raiz, "log", "-1", "--format=%as", "--", caminho).strip()
+    return saida or None
+
+
+def data_arquivo(path: Path) -> str | None:
+    path = Path(path)
+    if not path.exists():
+        return None
+    return datetime.date.fromtimestamp(path.stat().st_mtime).isoformat()

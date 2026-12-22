@@ -7,6 +7,7 @@ import RefNotas from '../components/RefNotas.astro';
 import Selos from '../components/Selos.astro';
 import fontesJson from '../../dados/fontes.json';
 import fontesRegrasJson from '../../dados/fontes-regras.json';
+import versoesJson from '../../dados/versoes.json';
 import { criarNotas } from '../lib/ficha';
 import { url } from '../lib/rotas';
 import {
@@ -17,10 +18,13 @@ import {
   REGRA_CURADA,
   REGRA_PETS,
   regraCalcada,
+  mesAno,
   type Frase,
+  type Versao,
 } from '../lib/sobre';
 import type { Fonte } from '../lib/tipos';
 
+const versoes = versoesJson as Versao[];
 const fontes = juntarFontes(fontesJson as Fonte[], fontesRegrasJson as Fonte[]);
 const indice = new Map(fontes.map((f, i) => [f.id, i]));
 const notas = criarNotas();
@@ -56,6 +60,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
       <nav class="indice" aria-label="Nesta página">
         <ul>
           <li><a href="#como">Do CEP às plantas</a></li>
+          <li><a href="#dados">De quando são os dados</a></li>
           <li><a href="#curada">O que é uma ficha</a></li>
           <li><a href="#pets">Pets</a></li>
           <li><a href="#calcada">Calçada</a></li>
@@ -105,6 +110,21 @@ const n = (x: number) => x.toLocaleString('pt-BR');
         Favoritos e plantas já vistas ficam guardados só neste aparelho. Não há conta, e o site não
         recebe nada disso.
       </p>
+    </section>
+
+    <section class="secao" id="dados" aria-labelledby="titulo-dados">
+      <h2 id="titulo-dados">De quando são os dados</h2>
+      <p>Cada base entrou no site na data abaixo. Se algo mudou depois, ainda não está aqui.</p>
+      <ul class="versoes">
+        {versoes.map((v) => (
+          <li>
+            <a href={v.url}>{v.nome}</a>
+            <span class="versao-data">
+              <time datetime={v.data}>{mesAno(v.data)}</time>{v.detalhe ? ` · ${v.detalhe}` : ''}
+            </span>
+          </li>
+        ))}
+      </ul>
     </section>
 
     <section class="secao" aria-labelledby="titulo-regras">
@@ -445,6 +465,25 @@ const n = (x: number) => x.toLocaleString('pt-BR');
     border: var(--fio);
     background: var(--papel-claro);
     max-width: none;
+  }
+
+  .versoes {
+    list-style: none;
+    margin: var(--e-3) 0 0;
+    padding: 0;
+    max-width: 44rem;
+    border-top: var(--fio);
+  }
+  .versoes li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 var(--e-4);
+    padding: var(--e-2) 0;
+    border-bottom: var(--fio);
+  }
+  .versao-data {
+    color: var(--tinta-suave);
   }
 
   /* Regras: quadros de legenda, como os da ficha */
