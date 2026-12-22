@@ -3,6 +3,9 @@ import json
 import sqlite3
 from pathlib import Path
 
+import httpx
+import pytest
+
 from nativas.fotos import criar_get_limitado
 
 _spec = importlib.util.spec_from_file_location(
@@ -44,6 +47,7 @@ class FakeInat:
 
 
 def rodar(tmp_path, db, saida, **kw):
+    kw.setdefault("dormir", lambda s: None)
     return fc.processar(db, saida, curadas=kw.pop("curadas", set()), sinonimos={}, **kw)
 
 
@@ -69,7 +73,7 @@ def test_retoma_sem_refazer_ids_feitos(tmp_path):
     assert "s1" not in consultados and "s2" not in consultados and n1 > 0
 
 
-def test_grava_a_cada_lote(tmp_path):
+def test_interrupcao_mantem_o_trabalho_feito(tmp_path):
     db = banco(tmp_path, [(i, f"G s{i}", ["p"]) for i in range(1, 6)])
     saida = tmp_path / "f.json"
     inat = FakeInat()
@@ -83,7 +87,7 @@ def test_grava_a_cada_lote(tmp_path):
         rodar(tmp_path, db, saida, get_json=explode, limite=5, lote=2)
     except KeyboardInterrupt:
         pass
-    assert json.loads(saida.read_text())["_feitos"] == [1, 2]
+    assert json.loads(saida.read_text())["_feitos"] == [1, 2, 3]
 
 
 def test_so_licencas_permitidas_e_sem_foto_vira_null(tmp_path):
@@ -111,4 +115,74 @@ def test_limitador_respeita_um_por_segundo():
     get("a")
     t[0] += 0.3
     get("b")
-    assert dormidos == [0.7] or abs(dormidos[-1] - 0.7) < 1e-9
+    assert dormidos == [pytest.approx(0.7)]
+
+
+def erro_429(url):
+    req = httpx.Request("GET", url)
+    raise httpx.HTTPStatusError("429", request=req, response=httpx.Response(429, request=req))
+
+
+def test_erro_http_nao_vira_sem_foto_e_para_a_rodada(tmp_path):
+    db = banco(tmp_path, [(i, f"G s{i}", ["p"]) for i in range(1, 5)])
+    saida = tmp_path / "f.json"
+    inat = FakeInat()
+    dormidos = []
+
+    def get(url):
+        if "s3" in url:
+            erro_429(url)
+        return inat(url)
+
+    com, completa = rodar(tmp_path, db, saida, get_json=get, limite=10, lote=10, dormir=dormidos.append)
+    dados = json.loads(saida.read_text())
+    assert completa is False
+    assert dados["_feitos"] == [1, 2] and "3" not in dados and "4" not in dados
+    assert dormidos == [30.0, 120.0]
+
+
+def test_erro_transitorio_e_repetido_com_sucesso(tmp_path):
+    db = banco(tmp_path, [(1, "G s1", ["p"])])
+    saida = tmp_path / "f.json"
+    inat = FakeInat()
+    falhas = [2]
+
+    def get(url):
+        if falhas[0]:
+            falhas[0] -= 1
+            raise httpx.ConnectTimeout("timeout")
+        return inat(url)
+
+    com, completa = rodar(tmp_path, db, saida, get_json=get, limite=1, lote=10)
+    assert completa and com == 1 and json.loads(saida.read_text())["_feitos"] == [1]
+
+
+def test_ctrl_c_mantem_o_que_foi_feito(tmp_path):
+    db = banco(tmp_path, [(i, f"G s{i}", ["p"]) for i in range(1, 4)])
+    saida = tmp_path / "f.json"
+    inat = FakeInat()
+
+    def get(url):
+        if "s3" in url:
+            raise KeyboardInterrupt
+        return inat(url)
+
+    with pytest.raises(KeyboardInterrupt):
+        rodar(tmp_path, db, saida, get_json=get, limite=3, lote=100)
+    assert json.loads(saida.read_text())["_feitos"] == [1, 2]
+
+
+def test_refazer_sem_foto_so_reprocessa_nulos(tmp_path):
+    db = banco(tmp_path, [(1, "G s1", ["p"]), (2, "G s2", ["p"]), (3, "G s3", ["p"])])
+    saida = tmp_path / "f.json"
+    saida.write_text(json.dumps({"1": foto_dict(), "2": None, "_feitos": [1, 2]}))
+    inat = FakeInat()
+    com, completa = rodar(tmp_path, db, saida, get_json=inat, refazer_sem_foto=True)
+    dados = json.loads(saida.read_text())
+    assert com == 1 and dados["2"]["licenca"] == "cc-by" and "3" not in dados
+    assert dados["_feitos"] == [1, 2]
+    assert "s1" not in " ".join(inat.urls) and "s3" not in " ".join(inat.urls)
+
+
+def foto_dict():
+    return {"url": "u", "autor": "a", "licenca": "cc0", "origem": "o"}

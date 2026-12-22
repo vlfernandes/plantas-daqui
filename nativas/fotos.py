@@ -30,7 +30,9 @@ def criar_get_limitado(get_raw: Callable[[str], dict], intervalo: float = 1.0,
 def _http_get(url: str) -> dict:
     import httpx
 
-    return httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=20).json()
+    r = httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=20)
+    r.raise_for_status()  # 429/5xx viram exceção: nunca podem passar por "sem foto"
+    return r.json()
 
 
 _inat_get = criar_get_limitado(_http_get)
