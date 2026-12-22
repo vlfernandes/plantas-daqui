@@ -1,10 +1,14 @@
 ---
 // Explorar: as plantas com ficha em fotos grandes, uma depois da outra. O HTML já traz todas
 // (funciona sem JS, na ordem da fauna); a ilha (scripts/explorar.ts) põe as não vistas primeiro,
-// num embaralhamento estável na sessão, e marca como vista a foto que passou pela tela.
+// num embaralhamento novo a cada abertura, e marca como vista a foto que passou pela tela.
+// Cada cartão traz os selos verdadeiros da planta (lib/explorar.ts selosExplorar), com os ícones da ficha.
 import Base from '../layouts/Base.astro';
+import Selos from '../components/Selos.astro';
+import SimbolosFicha from '../components/SimbolosFicha.astro';
 import curadasJson from '../../dados/curadas.json';
 import { BIOMAS, slugBioma } from '../lib/biomas';
+import { selosExplorar } from '../lib/explorar';
 import { url } from '../lib/rotas';
 import { creditoFoto, fotoNoTamanho, srcsetFoto } from '../lib/rotulos';
 import type { PlantaResumo } from '../lib/tipos';
@@ -19,13 +23,12 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
   titulo="Explorar"
   descricao={`As ${curadas.length} plantas nativas com ficha de cultivo, em fotos grandes, com o bioma e a região de cada uma.`}
 >
+  <Selos />
+  <SimbolosFicha />
   <div class="explorar" data-explorar>
     <header class="topo">
       <h1>Explorar</h1>
-      <p class="explica">
-        As <span class="numero">{curadas.length}</span> plantas com ficha, uma foto de cada vez. As que você ainda
-        não viu vêm primeiro; ao passar por uma foto, ela fica marcada como vista neste aparelho.
-      </p>
+      <p class="explica">As <span class="numero">{curadas.length}</span> plantas nativas com ficha de cultivo.</p>
       <p class="contagem rotulo" data-x-contagem hidden></p>
     </header>
 
@@ -33,6 +36,7 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
       {
         curadas.map((p) => {
           const bs = ordemBiomas(p.biomas);
+          const selos = selosExplorar(p);
           return (
             <li class="item" data-slug={p.slug} data-bioma={bs[0]?.slug}>
               <a class="ligacao" href={url(`planta/${p.slug}/`)}>
@@ -67,6 +71,19 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
                     </span>
                     <span class="estados">{regiao(p.estados)}</span>
                   </span>
+                  {selos.length > 0 && (
+                    <span class="selos">
+                      {selos.map((s) => (
+                        <span class="selo-cartao" title={s.completo}>
+                          <svg class="selo-icone" aria-hidden="true" focusable="false">
+                            <use href={`#${s.simbolo}`} />
+                          </svg>
+                          <span aria-hidden="true">{s.curto}</span>
+                          <span class="visualmente-oculto">{s.completo}</span>
+                        </span>
+                      ))}
+                    </span>
+                  )}
                   <span class="vista" data-x-vista hidden>
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                       <path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z" />
@@ -246,6 +263,28 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
     letter-spacing: 0.06em;
     color: var(--tinta-suave);
   }
+  /* Selos verdadeiros da planta, no desenho dos selos da ficha (quadrinho de legenda com fio) */
+  .selos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1) var(--e-2);
+    margin-top: var(--e-2);
+  }
+  .selo-cartao {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-1);
+    min-height: 2rem;
+    padding: 0 var(--e-2) 0 var(--e-1);
+    border: var(--fio);
+    background: var(--papel-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
   .vista {
     display: inline-flex;
     align-items: center;
@@ -312,16 +351,24 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
     font-weight: 700;
   }
 
-  /* Rolagem que assenta em cada foto; com "reduzir movimento", rolagem livre. Só depois que a ilha
-     reordena a lista (data-ordenado): com o snap ligado antes, o navegador seguiria a foto que estava
-     assentada até o novo lugar dela. O topo da página também é um ponto de assento. */
-  @media (prefers-reduced-motion: no-preference) {
+  /* Rolagem que assenta em cada foto, só no toque (celular e tablet em pé). Com "proximity" o
+     navegador puxava para a foto mais próxima qualquer rolagem que parasse a até ~150 px dela
+     (as fotos ficam a ~780 px uma da outra): parar logo depois de uma foto puxava de volta, parar
+     no meio deixava fora de foto, e cada clique da roda do mouse (100 px) voltava para a mesma foto.
+     "mandatory" só no toque: todo gesto termina numa foto, no topo ou no fim da página. Com mouse,
+     trackpad ou "reduzir movimento", rolagem livre. Só liga depois que a ilha reordena a lista
+     (data-ordenado): ligado antes, o navegador seguiria a foto assentada até o novo lugar dela. */
+  @media (prefers-reduced-motion: no-preference) and (pointer: coarse) and (max-width: 63.99rem) {
     :global(html:has([data-explorar][data-ordenado])) {
-      scroll-snap-type: y proximity;
+      scroll-snap-type: y mandatory;
     }
     :global(html:has([data-explorar][data-ordenado]) .cabecalho),
     [data-ordenado] .item {
       scroll-snap-align: start;
+    }
+    /* o fim da página também é ponto de assento: sem ele o rodapé ficaria fora de alcance */
+    :global(html:has([data-explorar][data-ordenado]) .rodape) {
+      scroll-snap-align: end;
     }
   }
 

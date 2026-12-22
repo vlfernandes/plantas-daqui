@@ -1,28 +1,48 @@
-// /explorar/: põe as não vistas primeiro (ordem fixa durante a sessão) e marca como vista a foto
-// que ficou ao menos 60 % na tela. A ordem da sessão guarda a semente e os vistos do começo dela:
-// assim, voltar de uma ficha não embaralha a sequência nem tira a pessoa do lugar.
+// /explorar/: põe as não vistas primeiro e marca como vista a foto que ficou ao menos 60 % na tela.
+// A ordem (semente + vistos do começo) fica guardada na entrada do histórico (history.state, ao lado
+// do que o roteador do Astro guarda ali): voltar de uma ficha repete a ordem e o lugar; abrir de novo
+// pelo link, pelo endereço ou recarregando cria uma entrada sem ordem guardada e sorteia outra.
 import { marcarVisto, vistos } from '../lib/aparelho';
-import { novaSemente, ordemExplorar } from '../lib/explorar';
+import { ordemExplorar, sessaoExplorar } from '../lib/explorar';
 import { q } from './lugar';
 
-const CHAVE_SESSAO = 'plantasdaqui:explorar';
-type Sessao = { semente: number; vistos: string[] };
+const CHAVE_ESTADO = 'explorar';
 
-let sessaoMemoria: Sessao | null = null;
+// Recarregar mantém o history.state da entrada; a recarga tem de sortear outra ordem. Vale só para a
+// primeira montagem neste documento, e só se ela for na página que foi recarregada.
+let primeiraMontagem = true;
+function foiRecarga(): boolean {
+  if (!primeiraMontagem) return false;
+  primeiraMontagem = false;
+  const nav = performance.getEntriesByType?.('navigation')[0] as PerformanceNavigationTiming | undefined;
+  return nav?.type === 'reload' && nav.name === location.href;
+}
 
-function sessao(): Sessao {
-  try {
-    const bruto = sessionStorage.getItem(CHAVE_SESSAO);
-    if (bruto) {
-      const s = JSON.parse(bruto) as Partial<Sessao>;
-      if (typeof s.semente === 'number' && Array.isArray(s.vistos)) return { semente: s.semente, vistos: s.vistos };
+// Navegação do roteador que não é voltar/avançar (link, inclusive para a própria /explorar/, que o
+// roteador refaz sem criar entrada nova): a próxima montagem sorteia outra ordem.
+let navegacaoNova = false;
+document.addEventListener('astro:before-swap', (e) => {
+  navegacaoNova = (e as Event & { navigationType?: string }).navigationType !== 'traverse';
+});
+
+function sessao() {
+  const estado: unknown = history.state;
+  const roteador = estado !== null && typeof estado === 'object' && 'index' in estado;
+  const recarga = foiRecarga();
+  const nova = navegacaoNova || recarga;
+  navegacaoNova = false;
+  const guardada = roteador && !nova ? (estado as Record<string, unknown>)[CHAVE_ESTADO] : undefined;
+  const s = sessaoExplorar(guardada, vistos());
+  // Só escreve numa entrada do roteador (com índice): uma entrada sem ele confundiria o roteador
+  // ao recarregar. Sem roteador, cada abertura sorteia de novo.
+  if (s.nova && roteador) {
+    try {
+      history.replaceState({ ...(estado as object), [CHAVE_ESTADO]: { semente: s.semente, vistos: s.vistos } }, '');
+    } catch {
+      /* estado grande demais ou bloqueado: segue sem guardar */
     }
-    const nova = { semente: novaSemente(), vistos: vistos() };
-    sessionStorage.setItem(CHAVE_SESSAO, JSON.stringify(nova));
-    return nova;
-  } catch {
-    return (sessaoMemoria ??= { semente: novaSemente(), vistos: vistos() });
   }
+  return s;
 }
 
 function iniciar() {
