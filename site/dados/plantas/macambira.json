@@ -1,0 +1,336 @@
+{
+ "id": 16578,
+ "slug": "macambira",
+ "popular": "macambira",
+ "cientifico": "Bromelia laciniosa",
+ "tipo": "erva",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348479376/medium.jpeg",
+  "autor": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY)",
+  "licenca": "cc-by",
+  "origem": "https://www.inaturalist.org/photos/348479376"
+ },
+ "estados": [
+  "PI",
+  "RN",
+  "AL",
+  "SE",
+  "PB",
+  "BA",
+  "CE",
+  "PE"
+ ],
+ "biomas": [
+  "Caatinga"
+ ],
+ "luz": [
+  "sol_pleno",
+  "meia_sombra"
+ ],
+ "porte_m": 0.6,
+ "vaso_ou_chao": "chao",
+ "frutifera": true,
+ "abelhas": true,
+ "aves": true,
+ "borboletas": true,
+ "pets_sem_relatos": true,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 6,
+ "nomes": [],
+ "resumo": "Bromélia de chão que só existe no Brasil, típica da Caatinga, com rosetas de folhas espinhosas que ficam vermelhas no centro quando ela floresce. Aguenta seca e solo pobre, forma touceiras que servem de cerca viva e abrigo para a fauna, e suas flores rosa-arroxeadas atraem beija-flores.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348479376/medium.jpeg",
+   "autor": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/348479376"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250440237/medium.jpeg",
+   "autor": "(c) Ericson Cernawsky Igual, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/250440237"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404812154/medium.jpeg",
+   "autor": "(c) Fabricio Carvalho da Silva, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/404812154"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250440255/medium.jpeg",
+   "autor": "(c) Ericson Cernawsky Igual, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/250440255"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348479392/medium.jpeg",
+   "autor": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/348479392"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 33,
+     "local": "p. 1065, Introdução: cresce debaixo de outras árvores ou nas clareiras (hábitat natural, não ensaio de cultivo)"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "pouca",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1247,
+     "local": "PDF p. 11 (Resumo): espécie de alta resistência à seca; PDF p. 18-19: plantio de 10 meses com 395 mm de chuva no período, tratos culturais restritos a duas limpas"
+    },
+    {
+     "fonte": 33,
+     "local": "p. 1066, Discussão: parece bem adaptada a condições adversas como falta de água"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 0.6,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 351,
+     "local": "p. 115 do PDF (p. 114 impressa): porte herbáceo, aproximadamente 60 cm de altura (na natureza)"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "calcada": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1247,
+     "local": "PDF p. 18-19: plantio em campo, em covas, no espaçamento de 2 m x 1 m"
+    },
+    {
+     "fonte": 1122,
+     "local": "p. 3 (Introduction) e p. 9 (Potentials and Uses): usada como planta ornamental e cerca viva"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "pobre em nutrientes"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1247,
+     "local": "PDF p. 11 (Resumo) e p. 14: lavoura de baixa exigência nutricional, para áreas degradadas ou de baixa fertilidade"
+    },
+    {
+     "fonte": 33,
+     "local": "p. 1066, Discussão: adaptada à baixa concentração de matéria orgânica e de nutrientes no solo"
+    }
+   ]
+  },
+  "poda": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "divisao"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 33,
+     "local": "p. 1065-1066: mudas obtidas de sementes, com germinação a partir de 33 dias; lixar a semente impediu a germinação"
+    },
+    {
+     "fonte": 214,
+     "local": "p. 12, Resumo: germinação de sementes em laboratório; só germinam com luz"
+    },
+    {
+     "fonte": 1247,
+     "local": "PDF p. 25: a principal forma de propagação são os perfilhos (brotações) do rizoma"
+    },
+    {
+     "fonte": 1122,
+     "local": "p. 6 e p. 8: propaga-se por estolões longos"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 402,
+     "local": "p. 145, Resultados: floresce entre novembro e janeiro (Afrânio-PE)"
+    },
+    {
+     "fonte": 599,
+     "local": "p. 383, figura 1: floresce de novembro a janeiro, com pico em dezembro (Floresta-PE)"
+    },
+    {
+     "fonte": 1122,
+     "local": "p. 8, Phenology: floração principalmente entre fevereiro e abril (observações mensais na região de Milagres-BA, p. 4)"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 402,
+     "local": "p. 145, Resultados: frutifica entre janeiro e março (Afrânio-PE)"
+    },
+    {
+     "fonte": 1122,
+     "local": "p. 8, Phenology: frutificação entre março e setembro (observações mensais na região de Milagres-BA, p. 4)"
+    }
+   ]
+  },
+  "frutifera": {
+   "valor": true,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1091,
+     "local": "p. 1, Resumo: planta comestível; p. 5: o fruto é avaliado como alimento (8 a 9 frutos dão 100 g de polpa, cerca de 10% da energia diária de uma dieta de 2000 kcal)"
+    }
+   ]
+  },
+  "pets": {
+   "valor": "sem_relatos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 51,
+     "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 23/12/2026: Bromelia laciniosa, o gênero Bromelia e Bromeliaceae ausentes da seção de tóxicas (outras bromélias só como não tóxicas)"
+    },
+    {
+     "fonte": 685,
+     "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Bromelia, macambira e Bromeliaceae ausentes"
+    }
+   ]
+  },
+  "abelhas": {
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 402,
+     "local": "p. 146, Discussão: beija-flores, borboletas e abelhas usam os recursos florais (observação pessoal dos autores)"
+    }
+   ]
+  },
+  "aves": {
+   "valor": [
+    "Chlorostilbon aureoventris (besourinho-de-bico-vermelho)",
+    "Chrysolampis mosquitus (beija-flor-vermelho)",
+    "Eupetomena macroura (beija-flor-tesoura)",
+    "Heliomaster squamosus (bico-reto-de-banda-branca)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 599,
+     "local": "p. 383 (texto) e p. 384 (tabela 2): quatro beija-flores visitam as flores; Chlorostilbon aureoventris é o polinizador frequente e efetivo, os outros três são visitantes ocasionais (Floresta-PE)"
+    }
+   ]
+  },
+  "borboletas": {
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 402,
+     "local": "p. 146, Discussão: beija-flores, borboletas e abelhas usam os recursos florais (observação pessoal dos autores)"
+    }
+   ]
+  }
+ },
+ "alertas": {
+  "valor": [
+   {
+    "tipo": "espinhos",
+    "texto": "As folhas têm espinhos curvos e fortes nas duas bordas. Use luvas ao mexer e plante longe de passagens."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Solta brotos que podem nascer a até 1 m da planta-mãe e forma touceiras densas; reserve espaço."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Cada roseta morre cerca de um ano depois de florescer e frutificar, mas deixa brotos novos no lugar."
+   }
+  ],
+  "confianca": "confirmado",
+  "citacoes": [
+   {
+    "fonte": 351,
+    "local": "p. 115 do PDF (p. 114 impressa): espinhos nos dois bordos das folhas; forma densas manchas"
+   },
+   {
+    "fonte": 1247,
+    "local": "PDF p. 25: brotações do rizoma a até 1 m da base; PDF p. 27 (citando Bessa 1982): a planta morre cerca de um ano após florescer e frutificar e deixa ao menos quatro novas; PDF p. 30-31: espinhos recurvos nas duas bordas, citados como o maior entrave ao manejo"
+   },
+   {
+    "fonte": 1122,
+    "local": "p. 6: espinhos de 4,5 a 8 mm ao longo da folha"
+   }
+  ]
+ }
+}

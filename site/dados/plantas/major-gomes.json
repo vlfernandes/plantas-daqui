@@ -1,0 +1,361 @@
+{
+ "id": 20629,
+ "slug": "major-gomes",
+ "popular": "major-gomes",
+ "cientifico": "Talinum paniculatum",
+ "tipo": "erva",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45204174/medium.jpeg",
+  "autor": "no rights reserved, uploaded by 葉子",
+  "licenca": "cc0",
+  "origem": "https://www.inaturalist.org/photos/45204174"
+ },
+ "estados": [
+  "AC",
+  "PI",
+  "PE",
+  "MT",
+  "PA",
+  "PR",
+  "MG",
+  "RO",
+  "RN",
+  "RS",
+  "RJ",
+  "CE",
+  "MS",
+  "SE",
+  "AL",
+  "SP",
+  "PB",
+  "GO",
+  "MA",
+  "BA",
+  "AM",
+  "SC",
+  "ES"
+ ],
+ "biomas": [
+  "Amazônia",
+  "Caatinga",
+  "Cerrado",
+  "Mata Atlântica",
+  "Pampa",
+  "Pantanal"
+ ],
+ "luz": [
+  "sol_pleno",
+  "meia_sombra"
+ ],
+ "porte_m": 0.6,
+ "vaso_ou_chao": "ambos",
+ "frutifera": null,
+ "abelhas": true,
+ "aves": false,
+ "borboletas": false,
+ "pets_sem_relatos": false,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 2,
+ "nomes": [],
+ "resumo": "Erva nativa de quase todo o Brasil, com folhas carnudas que vão bem refogadas como espinafre. Hastes finas com florzinhas cor-de-rosa se erguem acima das folhas e enfeitam vasos e canteiros. É rústica: guarda reserva na raiz, aguenta a seca e rebrota com as chuvas.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45204174/medium.jpeg",
+   "autor": "no rights reserved, uploaded by 葉子",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/45204174"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45204210/medium.jpeg",
+   "autor": "no rights reserved, uploaded by 葉子",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/45204210"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50784220/medium.jpeg",
+   "autor": "(c) Oscar C. González Martínez, some rights reserved (CC BY-SA), uploaded by Oscar C. González Martínez",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/50784220"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628473581/medium.jpg",
+   "autor": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/628473581"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 939,
+     "local": "seção 'Ecology': em cultivo prefere pleno sol; tolera sombra"
+    },
+    {
+     "fonte": 796,
+     "local": "'Light Preference': Full Sun"
+    },
+    {
+     "fonte": 219,
+     "local": "p. 1, 'Cultivation' (Light): prefere pleno sol, mas cresce em sombra parcial"
+    },
+    {
+     "fonte": 429,
+     "local": "PDF p. 12 (artigo publicado na Hoehnea), T. paniculatum: na Paraíba, encontrada sobretudo em locais sombreados da Mata Atlântica e na Caatinga"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "media",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 796,
+     "local": "'Water Preference': Moderate Water, Little Water (rega moderada a pouca); 'Rootzone Tolerance': tolera seca"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 0.6,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 328,
+     "local": "p. 1 (face externa do folder): porte de 30 a 60 cm de altura"
+    },
+    {
+     "fonte": 429,
+     "local": "PDF p. 12 (artigo publicado na Hoehnea), T. paniculatum: erva de 60 cm de altura (descrição botânica)"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "medio",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 796,
+     "local": "'Plant Growth Rate': Moderate"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 796,
+     "local": "'Landscape Uses': canteiro/bordadura (Flowerbed / Border) e vaso (Container Planting)"
+    },
+    {
+     "fonte": 219,
+     "local": "p. 1, 'Harvesting and Seed Production': plantar em recipientes ajuda a conter o espalhamento"
+    },
+    {
+     "fonte": 328,
+     "local": "p. 2, 'Plantio': cultivo em canteiros como os de hortaliças folhosas"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "bem drenado",
+    "rico em matéria orgânica"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 875,
+     "local": "p. 348 impressa (PDF p. 349), 'Aspectos ecológicos...': canteiros com solo bem drenado e rico em matéria orgânica"
+    },
+    {
+     "fonte": 939,
+     "local": "seção 'Ecology': solo bem drenado, úmido e rico em matéria orgânica"
+    },
+    {
+     "fonte": 328,
+     "local": "p. 2, 'Plantio': canteiros ricos em matéria orgânica; adapta-se também a solos de baixa fertilidade"
+    }
+   ]
+  },
+  "poda": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "estaquia"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 328,
+     "local": "p. 2, 'Plantio': por sementes, estacas ou transplante do órgão subterrâneo de reserva"
+    },
+    {
+     "fonte": 939,
+     "local": "seção 'Propagation and planting': por sementes ou estacas de ramos levemente lenhosos"
+    },
+    {
+     "fonte": 876,
+     "local": "p. 331 impressa (PDF p. 332), 'Propagação' (capítulo de T. paniculatum e T. triangulare): sementes ou mudas de porções do caule"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 432,
+     "local": "PDF p. 6, T. paniculatum: coletada com flores e frutos de janeiro a dezembro (estado de São Paulo)"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 432,
+     "local": "PDF p. 6, T. paniculatum: coletada com flores e frutos de janeiro a dezembro (estado de São Paulo)"
+    }
+   ]
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "abelhas": {
+   "valor": [
+    "Nannotrigona testaceicornis (iraí)",
+    "Plebeia sp. (mirim)",
+    "Trigona angustulata",
+    "Hypanthidium sp."
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1307,
+     "local": "Tabla 1 (PDF p. 8) e 'Polinización' (PDF p. 7): abelhas registradas como polinizadoras em Caracas, Venezuela (Plebeia aparece como 'Trigona (Plebia) sp.')"
+    }
+   ]
+  },
+  "aves": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "borboletas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  }
+ },
+ "alertas": {
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "Solta muitas sementes, espalha-se sozinha e pode virar mato em hortas e quintais. Em vaso é mais fácil controlar."
+   },
+   {
+    "tipo": "invasora_fora_da_area",
+    "texto": "Fora da área natural, virou planta invasora no Havaí e em Brisbane, na Austrália: espalha-se depressa e compete com as plantas de lá."
+   },
+   {
+    "tipo": "outro",
+    "texto": "As folhas têm ácido oxálico: não coma muita folha crua."
+   }
+  ],
+  "confianca": "uma_fonte",
+  "citacoes": [
+   {
+    "fonte": 875,
+    "local": "p. 349 impressa (PDF p. 350), 'Situação de conservação': considerada infestante em lavouras e quintais"
+   },
+   {
+    "fonte": 432,
+    "local": "PDF p. 6, T. paniculatum: referida como invasora em hortas e terrenos baldios (Kissmann & Groth 1995)"
+   },
+   {
+    "fonte": 906,
+    "local": "'Risks & Threats' e 'High Risk Traits': naturalizada em quatro ilhas do Havaí; alto risco (nota 16); produz muitas sementes"
+   },
+   {
+    "fonte": 106,
+    "local": "seção 'Impact': espalha-se depressa e forma tapete denso que supera nativas mais delicadas"
+   },
+   {
+    "fonte": 219,
+    "local": "p. 1, 'Harvesting and Seed Production': vasos e colheita regular reduzem o risco de virar mato; p. 2, 'Cooking and Nutrition': não comer grande quantidade de folhas cruas, pois as espécies de Talinum têm ácido oxálico"
+   }
+  ]
+ },
+ "variedades": [
+  {
+   "nome": "Variegata",
+   "nota": "Folhas verde-claras com borda creme.",
+   "citacoes": [
+    {
+     "fonte": 797,
+     "local": "'Mature Foliage Colour(s) Remarks'"
+    }
+   ]
+  }
+ ]
+}

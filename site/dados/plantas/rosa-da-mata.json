@@ -1,0 +1,259 @@
+{
+ "id": 82699,
+ "slug": "rosa-da-mata",
+ "popular": "rosa-da-mata",
+ "cientifico": "Brownea grandiceps",
+ "tipo": "arvore",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725440938/medium.jpg",
+  "autor": "(c) Willard Basilio, some rights reserved (CC BY-SA)",
+  "licenca": "cc-by-sa",
+  "origem": "https://www.inaturalist.org/photos/725440938"
+ },
+ "estados": [
+  "PA",
+  "AM"
+ ],
+ "biomas": [
+  "Amazônia"
+ ],
+ "luz": [
+  "sol_pleno",
+  "meia_sombra"
+ ],
+ "porte_m": 10.0,
+ "vaso_ou_chao": "chao",
+ "frutifera": false,
+ "abelhas": false,
+ "aves": true,
+ "borboletas": false,
+ "pets_sem_relatos": true,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": 3.0,
+ "fauna": 2,
+ "nomes": [],
+ "resumo": "Árvore da Amazônia, de crescimento lento, com grandes bolas de flores vermelhas penduradas entre as folhas. Adulta, vai bem no sol ou na meia-sombra; quando nova, prefere um pouco de sombra. As flores são visitadas por beija-flor.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725440938/medium.jpg",
+   "autor": "(c) Willard Basilio, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/725440938"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572081703/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/572081703"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723565540/medium.jpg",
+   "autor": "(c) fmunoz, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/723565540"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723565595/medium.jpg",
+   "autor": "(c) fmunoz, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/723565595"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 752,
+     "local": "seção Plant Care and Propagation, Light Preference: meia-sombra e sol pleno"
+    },
+    {
+     "fonte": 668,
+     "local": "texto, parágrafo sobre cultivo: adulta vai bem a pleno sol; jovem prefere sombra leve"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "media",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 752,
+     "local": "seção Plant Care and Propagation, Water Preference: água moderada"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 10.0,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1027,
+     "local": "PDF p. 10, Anexo VII, Tabela 1: porte médio (acima de 5 a 10 m de altura); usado o limite superior"
+    },
+    {
+     "fonte": 668,
+     "local": "texto, descrição: árvore média, até cerca de 10 m"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "lento",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 468,
+     "local": "p. 72 do PDF, item b (Incremento anual em altura): crescimento lento é apontado como seu único inconveniente"
+    },
+    {
+     "fonte": 668,
+     "local": "texto, descrição: árvore de crescimento lento"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": "apta",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1027,
+     "local": "PDF p. 10, Anexo VII, Tabela 1: espécies para plantio em calçadas de logradouros públicos, porte médio"
+    },
+    {
+     "fonte": 468,
+     "local": "PDF p. 101, Tabela 18: espécies com potencial para uso urbano em vias públicas e áreas verdes; PDF p. 60 (Tabela 3) e p. 106, item c: no grupo de pequeno porte, a preferir em vias estreitas com calçada de pelo menos 1,9 m"
+    }
+   ]
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1027,
+     "local": "PDF p. 10, Anexo VII, Tabela 1: plantio no chão, em calçadas"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "bem drenado",
+    "rico em matéria orgânica",
+    "úmido"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 668,
+     "local": "texto, parágrafo sobre cultivo: substrato permeável, rico em húmus e úmido no período de crescimento"
+    }
+   ]
+  },
+  "poda": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "alporquia"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 668,
+     "local": "texto, parágrafo sobre reprodução: por semente (semear em 1 a 3 semanas após a colheita) e por alporquia"
+    },
+    {
+     "fonte": 888,
+     "local": "p. 10 do PDF, questão 602: reprodução por sementes (citando Roth & Lindorf 2002)"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    9,
+    10,
+    11
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1027,
+     "local": "PDF p. 10, Anexo VII, Tabela 1, coluna Floração: Set/Nov (Rio de Janeiro)"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "frutifera": {
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 468,
+     "local": "PDF p. 71-72, item a: a lista das espécies avaliadas com fruto comestível pelo homem não inclui esta; PDF p. 88, Tabela 15: nota 1 em fruto comestível (alternativa fauna, não homem)"
+    }
+   ]
+  },
+  "pets": {
+   "valor": "sem_relatos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 51,
+     "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 23/12/2026: espécie e gênero Brownea ausentes"
+    },
+    {
+     "fonte": 685,
+     "local": "página de plantas domésticas e ornamentais tóxicas, consultada em 23/12/2026: espécie e gênero Brownea ausentes"
+    }
+   ]
+  },
+  "abelhas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "aves": {
+   "valor": [
+    "Phaethornis malaris (beija-flor)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 888,
+     "local": "p. 11 do PDF, trecho citado de Melo Burbano 2018 (Amazônia do Equador): visita as flores e é possível polinizador"
+    }
+   ]
+  },
+  "borboletas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  }
+ },
+ "alertas": {
+  "valor": null,
+  "confianca": "sem_dados",
+  "citacoes": []
+ }
+}
