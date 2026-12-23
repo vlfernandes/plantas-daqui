@@ -147,14 +147,25 @@ describe('cartaoExplorar', () => {
     const c = cartaoExplorar(resumo({ biomas: ['Pampa', 'Amazônia'], estados: ['SP', 'AM'] }));
     expect(c.biomas).toEqual(['amazonia', 'pampa']);
     expect(c.estados).toBe('AM · SP');
-    expect(c.foto).toBeNull();
+    expect(c.fotos).toEqual([]);
   });
 
   it('muitos estados viram contagem, e a foto leva crédito e origem', () => {
     const foto = { url: 'https://x/medium.jpg', autor: '(c) Ana, some rights reserved (CC BY)', licenca: 'cc-by', origem: 'https://o' } as const;
     const c = cartaoExplorar(resumo({ estados: ['AC', 'AM', 'BA', 'CE', 'ES', 'GO', 'MA'], foto }));
     expect(c.estados).toBe('em 7 estados');
-    expect(c.foto).toEqual({ url: 'https://x/medium.jpg', credito: 'Foto: Ana · CC BY', origem: 'https://o' });
+    expect(c.fotos).toEqual([{ url: 'https://x/medium.jpg', credito: 'Foto: Ana · CC BY', origem: 'https://o' }]);
+  });
+
+  it('com as fotos da ficha, leva todas, a principal primeiro', () => {
+    const foto = (n: number) =>
+      ({
+        url: `https://inaturalist-open-data.s3.amazonaws.com/photos/${n}/medium.jpg`,
+        autor: '(c) Ana, some rights reserved (CC BY)',
+        licenca: 'cc-by',
+        origem: `https://www.inaturalist.org/photos/${n}`,
+      }) as const;
+    expect(cartaoExplorar(resumo({ foto: foto(1) }), [foto(1), foto(2)]).fotos).toEqual(['1.jpg Ana · CC BY', '2.jpg Ana · CC BY']);
   });
 });
 

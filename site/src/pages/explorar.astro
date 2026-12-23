@@ -10,11 +10,13 @@ import SimbolosFicha from '../components/SimbolosFicha.astro';
 import curadasJson from '../../dados/curadas.json';
 import { cartaoExplorar } from '../lib/explorar';
 import { url } from '../lib/rotas';
-import type { PlantaResumo } from '../lib/tipos';
+import type { PlantaCompleta, PlantaResumo } from '../lib/tipos';
 
 const curadas = curadasJson as PlantaResumo[];
 // "<" escapado: o texto não pode fechar o <script>
-const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003c');
+const fichas = Object.values(import.meta.glob<{ default: PlantaCompleta }>('../../dados/plantas/*.json', { eager: true }));
+const fotos = new Map(fichas.map((m) => [m.default.slug, m.default.fotos]));
+const dados = JSON.stringify(curadas.map((p) => cartaoExplorar(p, fotos.get(p.slug)))).replaceAll('<', '\u003c');
 ---
 
 <Base
@@ -36,7 +38,7 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
     <template data-x-molde>
       <li class="item">
         <a class="ligacao">
-          <span class="quadro">
+          <span class="quadro" tabindex="-1">
             <img
               sizes="(min-width: 64rem) 56rem, 100vw"
               alt=""
@@ -73,6 +75,7 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
             </span>
           </span>
         </a>
+        <p class="conta rotulo" data-x-conta aria-live="polite"></p>
         <p class="credito" data-x-credito>
           <span data-x-autor></span>
           <a rel="noopener">
@@ -80,6 +83,15 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
           </a>
         </p>
       </li>
+    </template>
+
+    <template data-x-setas>
+      <button class="seta antes" type="button" data-x-passo="-1" aria-label="Foto anterior">
+        <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4.5 7 10l5.5 5.5"></path></svg>
+      </button>
+      <button class="seta depois" type="button" data-x-passo="1" aria-label="Próxima foto">
+        <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5"></path></svg>
+      </button>
     </template>
 
     <noscript>
@@ -147,6 +159,9 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
   }
 
   .item {
+    /* a foto e a legenda cabem acima da barra de abas do celular */
+    --alto: min(calc(76svh - var(--barra)), 125vw);
+    position: relative;
     display: grid;
     gap: var(--e-1);
     /* foto de ponta a ponta no celular */
@@ -163,25 +178,81 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
     outline-offset: -3px;
   }
 
+  /* O quadro é o trilho das fotos da planta: de lado passa a foto, para baixo rola a página. */
   .quadro {
-    display: block;
-    /* a foto e a legenda cabem acima da barra de abas do celular */
-    height: min(calc(76svh - var(--barra)), 125vw);
+    display: flex;
+    height: var(--alto);
     border-block: var(--fio);
     background: var(--bioma-claro);
-    overflow: hidden;
+    overflow: auto hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
   }
-  .quadro img {
+  .quadro::-webkit-scrollbar {
+    display: none;
+  }
+  /* uma foto, ou o lugar vazio de uma que ainda não foi pedida */
+  .quadro > :global(*) {
     display: block;
+    flex: 0 0 100%;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: scale var(--dur-media) var(--ease-saida);
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
   }
-  .ligacao:hover .quadro img {
-    scale: 1.015;
+  .conta {
+    position: absolute;
+    top: var(--e-3);
+    right: var(--margem);
+    padding: var(--e-1) var(--e-2);
+    border: var(--fio);
+    background: var(--papel-claro);
+    font-variant-numeric: tabular-nums;
+    pointer-events: none;
   }
-  .sem-foto {
+  /* só com mouse (scripts/explorar.ts) */
+  .seta {
+    position: absolute;
+    top: calc((var(--alto) - var(--alvo)) / 2);
+    display: grid;
+    place-items: center;
+    width: var(--alvo);
+    height: var(--alvo);
+    padding: 0;
+    border: var(--fio);
+    border-radius: 0;
+    background: var(--papel-claro);
+    color: var(--tinta);
+    cursor: pointer;
+  }
+  .seta.antes {
+    left: var(--e-3);
+  }
+  .seta.depois {
+    right: var(--e-3);
+  }
+  .seta:hover {
+    background: var(--bioma-claro);
+  }
+  .seta[aria-disabled='true'] {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .seta[aria-disabled='true']:focus-visible {
+    opacity: 1;
+  }
+  .seta svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: square;
+  }
+
+  .quadro > .sem-foto {
     display: grid;
     place-items: center;
     height: 100%;
@@ -297,8 +368,8 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
   }
 
   .credito {
+    /* sem quebra: passar de foto não muda a altura do cartão */
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     column-gap: var(--e-3);
     max-width: none;
@@ -308,6 +379,7 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
     color: var(--tinta-suave);
   }
   .credito a {
+    flex: none;
     display: inline-flex;
     align-items: center;
     min-height: var(--alvo);
@@ -372,12 +444,15 @@ const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003
       /* 56rem: a maior parte das fotos originais do iNaturalist (≥ 900 px de largura) não é ampliada */
       max-width: 56rem;
       margin-inline: 0;
+      --alto: min(78vh, 46rem);
+    }
+    .conta {
+      right: var(--e-3);
     }
     .item:nth-child(even) {
       justify-self: end;
     }
     .quadro {
-      height: min(78vh, 46rem);
       border: var(--fio-grosso);
     }
     .legenda {

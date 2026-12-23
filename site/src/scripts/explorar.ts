@@ -3,10 +3,13 @@
 // A ordem (semente + vistos do começo) fica guardada na entrada do histórico (history.state, ao lado
 // do que o roteador do Astro guarda ali): voltar de uma ficha repete a ordem e o lugar; abrir de novo
 // pelo link, pelo endereço ou recarregando cria uma entrada sem ordem guardada e sorteia outra.
+// As outras fotos de uma planta só entram na página com o cartão na tela, e só são baixadas quando a pessoa
+// para nele ou mexe nele (lamina/carregar); o cartão que sai da tela volta a ter uma foto só.
 // Junto vai quantos cartões estavam montados, para a rolagem de antes caber na página de novo.
 import { marcarVisto, vistos } from '../lib/aparelho';
 import { BIOMAS } from '../lib/biomas';
 import { LOTE_EXPLORAR, ordemExplorar, quantosMontar, sessaoExplorar, type CartaoExplorar } from '../lib/explorar';
+import { abrirFoto, indiceVisivel, passar, textoContador, vizinhas } from '../lib/galeria';
 import { fotoNoTamanho, srcsetFoto } from '../lib/rotulos';
 import { q } from './lugar';
 
@@ -29,7 +32,8 @@ document.addEventListener('astro:before-swap', (e) => {
   navegacaoNova = (e as Event & { navigationType?: string }).navigationType !== 'traverse';
 });
 
-type Guardado = { semente: number; vistos: string[]; montados: number; y: number };
+/** `foto`: [slug, índice] do cartão da tela, se a pessoa passou da primeira foto. */
+type Guardado = { semente: number; vistos: string[]; montados: number; y: number; foto?: [string, number] };
 
 /** O que está guardado nesta entrada do histórico; null fora do roteador. */
 function entrada(): Record<string, unknown> | null {
@@ -57,10 +61,22 @@ function sessao() {
   const guardada = estado && !nova ? estado[CHAVE_ESTADO] : undefined;
   const s = sessaoExplorar(guardada, vistos());
   const g = s.nova ? {} : (guardada as Partial<Guardado>);
-  return { ...s, montados: g.montados, y: typeof g.y === 'number' ? g.y : 0, indice: estado?.index };
+  return { ...s, montados: g.montados, y: typeof g.y === 'number' ? g.y : 0, foto: g.foto, indice: estado?.index };
 }
 
 const nomeBioma = new Map(BIOMAS.map((b) => [b.slug as string, b.nome]));
+
+/** Contador e crédito da foto que está à vista no cartão. */
+function legendar(li: HTMLElement, c: CartaoExplorar, i: number) {
+  const { credito, origem } = abrirFoto(c.fotos[i]);
+  q(li, '[data-x-autor]').textContent = credito;
+  q<HTMLAnchorElement>(li, '[data-x-credito] a').href = origem;
+  const conta = li.querySelector('[data-x-conta]');
+  if (conta) conta.textContent = textoContador(i, c.fotos.length);
+  for (const b of li.querySelectorAll<HTMLElement>('[data-x-passo]')) {
+    b.setAttribute('aria-disabled', String(passar(i, Number(b.dataset.xPasso), c.fotos.length) === i));
+  }
+}
 
 function montar(molde: HTMLTemplateElement, c: CartaoExplorar, fichas: string): HTMLLIElement {
   const li = (molde.content.cloneNode(true) as DocumentFragment).querySelector('li')!;
@@ -73,17 +89,18 @@ function montar(molde: HTMLTemplateElement, c: CartaoExplorar, fichas: string): 
   e('[data-x-estados]').textContent = c.estados;
 
   const img = e<HTMLImageElement>('[data-x-foto]');
-  if (c.foto) {
-    img.srcset = srcsetFoto(c.foto.url) ?? '';
-    img.src = fotoNoTamanho(c.foto.url, 'large');
+  if (c.fotos.length) {
+    const { url } = abrirFoto(c.fotos[0]);
+    img.srcset = srcsetFoto(url) ?? '';
+    img.src = fotoNoTamanho(url, 'large');
     e('[data-x-sem-foto]').remove();
-    e('[data-x-autor]').textContent = c.foto.credito;
     e('[data-x-foto-de]').textContent = ` (foto de ${c.nome})`;
-    e<HTMLAnchorElement>('[data-x-credito] a').href = c.foto.origem;
+    legendar(li, c, 0);
   } else {
     img.remove();
     e('[data-x-credito]').remove();
   }
+  if (c.fotos.length < 2) e('[data-x-conta]').remove();
 
   const biomas = e('[data-x-biomas]');
   const bioma = biomas.firstElementChild as HTMLElement;
@@ -124,7 +141,7 @@ function iniciar() {
   const itens = JSON.parse(q<HTMLElement>(raiz, '[data-x-dados]').textContent ?? '[]') as CartaoExplorar[];
   const total = itens.length;
 
-  const { semente, vistos: vistosAntes, montados: guardados, y, indice } = sessao();
+  const { semente, vistos: vistosAntes, montados: guardados, y, foto: fotoGuardada, indice } = sessao();
   const ordem = ordemExplorar(itens, vistosAntes, semente);
   const antes = new Set(vistosAntes);
   let montados = 0;
@@ -166,6 +183,128 @@ function iniciar() {
     { rootMargin: '0px 0px 300% 0px' },
   );
 
+  /* ----- as fotos de cada planta, de lado ----- */
+  const porSlug = new Map(itens.map((c) => [c.slug, c]));
+  const setas = q<HTMLTemplateElement>(raiz, '[data-x-setas]');
+  const comMouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const poupar = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true;
+  type Aberto = { c: CartaoExplorar; trilho: HTMLElement; indice: number; alvo: number; espera: number };
+  /** Só os cartões na tela, mais os que ficaram fora da primeira foto. */
+  const abertos = new Map<HTMLElement, Aberto>();
+  let naTela: HTMLElement | undefined;
+
+  /** Abre lugar para as outras fotos, vazio: sem isso não há para onde deslizar. */
+  function abrir(li: HTMLElement): Aberto | undefined {
+    const ja = abertos.get(li);
+    const c = porSlug.get(li.dataset.slug ?? '');
+    if (ja || !c || c.fotos.length < 2) return ja;
+    const a: Aberto = { c, trilho: q(li, '.quadro'), indice: 0, alvo: 0, espera: 0 };
+    a.trilho.append(...c.fotos.slice(1).map(() => document.createElement('span')));
+    if (comMouse) {
+      q(li, 'a.ligacao').after(setas.content.cloneNode(true));
+      legendar(li, c, 0);
+    }
+    abertos.set(li, a);
+    return a;
+  }
+
+  function fechar(li: HTMLElement) {
+    const a = abertos.get(li);
+    if (!a) return;
+    clearTimeout(a.espera);
+    // fora da primeira foto, ou com o foco numa seta: fica como está
+    if (a.indice > 0 || a.trilho.scrollLeft > 0 || li.contains(document.activeElement)) return;
+    a.trilho.replaceChildren(a.trilho.children[0]);
+    for (const b of li.querySelectorAll('[data-x-passo]')) b.remove();
+    abertos.delete(li);
+  }
+
+  /** Troca os lugares vazios em volta de `i` pelas fotos. */
+  function carregar(a: Aberto, i: number) {
+    for (const v of vizinhas(i, a.c.fotos.length)) {
+      const lugar = a.trilho.children[v];
+      if (!lugar || lugar instanceof HTMLImageElement) continue;
+      const img = new Image();
+      img.alt = '';
+      img.decoding = 'async';
+      if (v !== i) img.fetchPriority = 'low';
+      img.src = fotoNoTamanho(abrirFoto(a.c.fotos[v]).url, 'large');
+      lugar.replaceWith(img);
+    }
+  }
+
+  function irPara(a: Aberto, i: number, comportamento?: ScrollBehavior) {
+    a.alvo = i;
+    carregar(a, i);
+    const suave = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    a.trilho.scrollTo({ left: i * a.trilho.clientWidth, behavior: comportamento ?? (suave ? 'smooth' : 'instant') });
+  }
+
+  function aoPassar(li: HTMLElement, a: Aberto) {
+    const i = indiceVisivel(a.trilho.scrollLeft, a.trilho.clientWidth, a.c.fotos.length);
+    if (i === a.indice) return;
+    a.indice = i;
+    carregar(a, i);
+    legendar(li, a.c, i);
+  }
+
+  const cartaoDe = (e: Event) => (e.target as Element).closest<HTMLElement>('li[data-slug]');
+
+  const focos = new IntersectionObserver(
+    (entradas) => {
+      for (const e of entradas) {
+        const li = e.target.closest<HTMLElement>('li[data-slug]');
+        if (!li) continue;
+        if (!e.isIntersecting) {
+          fechar(li);
+        } else if (e.intersectionRatio >= 0.5) {
+          naTela = li;
+          const a = abrir(li);
+          if (!a || poupar) continue;
+          clearTimeout(a.espera);
+          a.espera = window.setTimeout(() => carregar(a, a.indice), 600);
+        }
+      }
+    },
+    { threshold: [0, 0.5] },
+  );
+
+  // O dedo encostou ou o mouse chegou: a foto seguinte já vem, sem esperar a pausa.
+  const chamar = (e: Event) => {
+    const li = cartaoDe(e);
+    const a = li && abrir(li);
+    if (a) carregar(a, a.indice);
+  };
+  lista.addEventListener('pointerdown', chamar, { passive: true });
+  lista.addEventListener('pointerover', chamar, { passive: true });
+  // "scroll" não sobe na árvore; na captura, um ouvinte serve para todos os cartões
+  lista.addEventListener(
+    'scroll',
+    (e) => {
+      const li = cartaoDe(e);
+      const a = li && abertos.get(li);
+      if (!a || e.target !== a.trilho) return;
+      aoPassar(li, a);
+      aoRolar();
+    },
+    { capture: true, passive: true },
+  );
+  lista.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLElement>('[data-x-passo]');
+    const li = cartaoDe(e);
+    const a = b && li && abrir(li);
+    if (a) irPara(a, passar(a.alvo, Number(b.dataset.xPasso), a.c.fotos.length));
+  });
+  lista.addEventListener('keydown', (e) => {
+    const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!d || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const li = cartaoDe(e);
+    const a = li && abrir(li);
+    if (!a) return;
+    e.preventDefault();
+    irPara(a, passar(a.alvo, d, a.c.fotos.length));
+  });
+
   function acrescentar(n: number) {
     const novos = ordem.slice(montados, montados + n).map((c) => {
       const li = montar(molde, c, lista.dataset.ficha ?? '');
@@ -183,21 +322,40 @@ function iniciar() {
     lista.append(...novos);
     montados += novos.length;
     raiz.toggleAttribute('data-falta', montados < total);
-    for (const li of novos) observador.observe(q(li, '.quadro'));
+    for (const li of novos) {
+      observador.observe(q(li, '.quadro'));
+      focos.observe(q(li, '.quadro'));
+    }
     chegando.disconnect();
     if (montados < total && novos.length) chegando.observe(novos[novos.length - 1]);
   }
   acrescentar(quantosMontar(guardados, total));
+  // voltando de uma ficha: a foto em que a pessoa estava
+  if (Array.isArray(fotoGuardada)) {
+    const li = [...lista.children].find((x) => (x as HTMLElement).dataset.slug === fotoGuardada[0]) as HTMLElement | undefined;
+    const a = li && abrir(li);
+    const i = Number(fotoGuardada[1]);
+    if (a && Number.isInteger(i) && i > 0 && i < a.c.fotos.length) {
+      irPara(a, i, 'instant');
+      aoPassar(li, a);
+      naTela = li;
+    }
+  }
   // o roteador já tentou voltar ao lugar, com a lista ainda vazia; ordem nova (recarga) começa do topo
   window.scrollTo({ top: y, behavior: 'instant' });
 
   // Guarda o lugar quando a rolagem para, e antes de abrir uma ficha.
-  const lembrar = () => guardar({ semente, vistos: vistosAntes, montados, y: Math.round(scrollY) }, indice);
+  function lembrar() {
+    for (const a of abertos.values()) a.alvo = a.indice;
+    const a = naTela && abertos.get(naTela);
+    const foto: Guardado['foto'] = a && a.indice > 0 ? [a.c.slug, a.indice] : undefined;
+    guardar({ semente, vistos: vistosAntes, montados, y: Math.round(scrollY), foto }, indice);
+  }
   let parou = 0;
-  const aoRolar = () => {
+  function aoRolar() {
     clearTimeout(parou);
     parou = window.setTimeout(lembrar, 150);
-  };
+  }
   lembrar();
   addEventListener('scroll', aoRolar, { passive: true });
   // o assento da rolagem (CSS) só liga com os cartões no lugar
@@ -207,6 +365,8 @@ function iniciar() {
     () => {
       observador.disconnect();
       chegando.disconnect();
+      focos.disconnect();
+      for (const a of abertos.values()) clearTimeout(a.espera);
       clearTimeout(parou);
       removeEventListener('scroll', aoRolar);
     },
@@ -217,10 +377,13 @@ function iniciar() {
   lista.addEventListener('click', (e) => {
     const a = (e.target as Element).closest<HTMLAnchorElement>('a.ligacao');
     if (!a) return;
+    const li = a.closest<HTMLElement>('li[data-slug]');
+    if (li) naTela = li;
     lembrar();
     for (const img of lista.querySelectorAll<HTMLImageElement>('img[style]')) img.style.viewTransitionName = '';
-    const li = a.closest<HTMLElement>('li[data-slug]');
-    const img = a.querySelector<HTMLImageElement>('[data-x-foto]');
+    // a que está à vista; se ainda não chegou, a principal
+    const vista = a.querySelector('.quadro')?.children[(li && abertos.get(li)?.indice) || 0];
+    const img = vista instanceof HTMLImageElement ? vista : a.querySelector<HTMLImageElement>('[data-x-foto]');
     if (img && li) img.style.viewTransitionName = `foto-${li.dataset.slug}`;
   });
   window.addEventListener('pageshow', (e) => {

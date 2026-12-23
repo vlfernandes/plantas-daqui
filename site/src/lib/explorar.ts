@@ -2,8 +2,9 @@
 // semente. A semente e os vistos do começo ficam guardados na entrada do histórico: voltar a ela
 // repete a ordem; abrir de novo (link, endereço, recarregar) sorteia outra.
 import { BIOMAS } from './biomas';
-import { creditoFoto, textoLuz, textoPorte } from './rotulos';
-import type { PlantaResumo } from './tipos';
+import { compactarFoto, type FotoVista } from './galeria';
+import { textoLuz, textoPorte } from './rotulos';
+import type { Foto, PlantaResumo } from './tipos';
 
 /** Gerador pseudoaleatório pequeno e determinístico (mulberry32). */
 function aleatorio(semente: number): () => number {
@@ -85,19 +86,21 @@ export type CartaoExplorar = {
   slug: string;
   nome: string;
   cientifico: string;
-  foto: { url: string; credito: string; origem: string } | null;
+  /** A principal primeiro; vazio sem foto. Cada uma em uma linha (lib/galeria.ts::abrirFoto). */
+  fotos: (string | FotoVista)[];
   /** Slugs, na ordem dos biomas do site. */
   biomas: string[];
   estados: string;
   selos: SeloExplorar[];
 };
 
-export function cartaoExplorar(p: PlantaResumo): CartaoExplorar {
+export function cartaoExplorar(p: PlantaResumo, fotos: readonly Foto[] = []): CartaoExplorar {
+  const todas = fotos.length ? fotos : p.foto ? [p.foto] : [];
   return {
     slug: p.slug,
     nome: p.popular,
     cientifico: p.cientifico,
-    foto: p.foto && { url: p.foto.url, credito: creditoFoto(p.foto), origem: p.foto.origem },
+    fotos: todas.map(compactarFoto),
     biomas: BIOMAS.filter((b) => p.biomas.includes(b.nome)).map((b) => b.slug),
     estados: p.estados.length <= 6 ? [...p.estados].sort().join(' · ') : `em ${p.estados.length} estados`,
     selos: selosExplorar(p),
