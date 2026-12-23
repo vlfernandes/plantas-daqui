@@ -1,0 +1,24 @@
+---
+// Prévia de link (Open Graph e X). O título vai sem o nome do site, que já está em og:site_name.
+import { imagemPadrao, NOME_SITE, type ImagemPrevia } from '../lib/seo';
+
+interface Props {
+  titulo: string;
+  descricao: string;
+  endereco?: string;
+  imagem?: ImagemPrevia;
+}
+const { titulo, descricao, endereco, imagem = imagemPadrao() } = Astro.props;
+---
+
+<meta property="og:site_name" content={NOME_SITE} />
+<meta property="og:title" content={titulo} />
+<meta property="og:description" content={descricao} />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:type" content="website" />
+{endereco && <meta property="og:url" content={endereco} />}
+{imagem && <meta property="og:image" content={imagem.url} />}
+{imagem?.largura && <meta property="og:image:width" content={String(imagem.largura)} />}
+{imagem?.altura && <meta property="og:image:height" content={String(imagem.altura)} />}
+{imagem && <meta property="og:image:alt" content={imagem.alt} />}
+<meta name="twitter:card" content="summary_large_image" />

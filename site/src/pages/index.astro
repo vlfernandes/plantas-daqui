@@ -8,16 +8,20 @@ import Mapa from '../components/Mapa.astro';
 import curadas from '../../dados/curadas.json';
 import projecao from '../../dados/projecao.json';
 import municipios from '../../dados/municipios.json';
+import { dadosSite } from '../lib/dadosEstruturados';
+import { absoluta } from '../lib/seo';
 import { biomasPorUf, contagensPorRegiao } from '../lib/regiao';
 import type { Municipio, PlantaResumo } from '../lib/tipos';
 
 // quantas plantas cada UF + bioma tem: o número do botão "Ver as N plantas"
 const contagens = contagensPorRegiao(curadas as PlantaResumo[], biomasPorUf(municipios as Municipio[]));
+const inicio = absoluta('');
 ---
 
 <Base
-  titulo="Plantas Daqui"
+  titulo="Plantas Daqui: nativas do Brasil para o seu quintal"
   descricao="Plantas nativas do Brasil para o quintal, a varanda e a calçada, pelo bioma de onde você mora. Cada dado com a fonte."
+  dados={inicio ? dadosSite(inicio) : undefined}
 >
   <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-contagens={JSON.stringify(contagens)}>
     <div class="texto">

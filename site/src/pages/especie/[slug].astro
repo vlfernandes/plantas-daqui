@@ -3,9 +3,12 @@
 // (curada) vira só um redirecionamento para /planta/<slug>/, sem duplicar conteúdo.
 import Base from '../../layouts/Base.astro';
 import FotoComCredito from '../../components/FotoComCredito.astro';
+import MetaSocial from '../../components/MetaSocial.astro';
 import { BIOMAS, slugBioma } from '../../lib/biomas';
 import { lerCatalogo, textoAmeaca } from '../../lib/catalogo';
+import { dadosImagem } from '../../lib/dadosEstruturados';
 import { url } from '../../lib/rotas';
+import { absoluta, descricaoEspecie, imagemDaFoto, tituloEspecie } from '../../lib/seo';
 import fontes from '../../../dados/fontes.json';
 import type { EspecieCatalogo, Fonte } from '../../lib/tipos';
 
@@ -26,9 +29,11 @@ const fichaAbsoluta = ficha ? (Astro.site ? new URL(ficha, Astro.site).href : fi
 const biomas = BIOMAS.filter((b) => e.biomas.includes(b.nome));
 const estados = [...e.estados].sort((a, b) => a.localeCompare(b));
 const popular = e.populares[0];
-const descricao = `${e.cientifico}, ${e.familia}: planta nativa do Brasil${
-  biomas.length ? ` (${biomas.map((b) => b.nome).join(', ')})` : ''
-}. Dados da Flora e Funga do Brasil.`;
+const titulo = tituloEspecie(e);
+const descricao = descricaoEspecie(e);
+const imagem = e.foto ? imagemDaFoto(e.foto, titulo) : undefined;
+// só a licença da foto: a página é enxuta, e o resto já está no título e no texto
+const dados = e.foto && absoluta('') ? { '@context': 'https://schema.org', ...dadosImagem(e.foto) } : undefined;
 ---
 
 {
@@ -40,6 +45,7 @@ const descricao = `${e.cientifico}, ${e.familia}: planta nativa do Brasil${
         <meta http-equiv="refresh" content={`0; url=${ficha}`} />
         <link rel="canonical" href={fichaAbsoluta} />
         <meta name="robots" content="noindex" />
+        <MetaSocial titulo={titulo} descricao={descricao} endereco={Astro.site && fichaAbsoluta} imagem={imagem} />
       </head>
       <body>
         <p>
@@ -48,7 +54,7 @@ const descricao = `${e.cientifico}, ${e.familia}: planta nativa do Brasil${
       </body>
     </html>
   ) : (
-    <Base titulo={e.cientifico} descricao={descricao} bioma={e.biomas[0]} rotuloBioma={false} leve>
+    <Base titulo={titulo} descricao={descricao} imagem={imagem} dados={dados} bioma={e.biomas[0]} rotuloBioma={false} leve>
       <article class="especie">
         <header class="topo">
           <h1>{popular ?? e.cientifico}</h1>

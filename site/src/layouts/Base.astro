@@ -10,8 +10,11 @@ import '../styles/base.css';
 import BarraAbas from '../components/BarraAbas.astro';
 import Cabecalho from '../components/Cabecalho.astro';
 import CurvasDeNivel from '../components/CurvasDeNivel.astro';
+import MetaSocial from '../components/MetaSocial.astro';
 import Rodape from '../components/Rodape.astro';
 import { slugBioma } from '../lib/biomas';
+import { serializar, type JsonLd } from '../lib/dadosEstruturados';
+import { NOME_SITE, type ImagemPrevia } from '../lib/seo';
 import type { Bioma } from '../lib/tipos';
 
 interface Props {
@@ -19,8 +22,12 @@ interface Props {
   descricao: string;
   bioma?: Bioma;
   canonical?: string;
-  /** URL absoluta da imagem do Open Graph (ex.: a primeira foto da planta). */
-  imagem?: string;
+  /** Imagem da prévia de link (ex.: a foto da planta); sem ela, a imagem padrão do site. */
+  imagem?: ImagemPrevia;
+  /** JSON-LD da página (lib/dadosEstruturados.ts). */
+  dados?: JsonLd;
+  /** Página fora dos buscadores (favoritos, 404): noindex e sem canônica. */
+  semIndice?: boolean;
   /** false: só tinge a página, sem o rótulo "Bioma: …" no cabeçalho (planta de vários biomas). */
   rotuloBioma?: boolean;
   /**
@@ -32,8 +39,8 @@ interface Props {
   leve?: boolean;
 }
 
-const { titulo, descricao, bioma, canonical, imagem, rotuloBioma = true, leve = false, biomasTinta } = Astro.props;
-const tituloCompleto = titulo === 'Plantas Daqui' ? titulo : `${titulo} · Plantas Daqui`;
+const { titulo, descricao, bioma, canonical, imagem, dados, semIndice = false, rotuloBioma = true, leve = false, biomasTinta } = Astro.props;
+const tituloCompleto = titulo.startsWith(NOME_SITE) ? titulo : `${titulo} · ${NOME_SITE}`;
 const urlCanonica =
   canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
 ---
@@ -44,15 +51,12 @@ const urlCanonica =
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descricao} />
-    {urlCanonica && <link rel="canonical" href={urlCanonica} />}
+    {semIndice && <meta name="robots" content="noindex" />}
+    {urlCanonica && !semIndice && <link rel="canonical" href={urlCanonica} />}
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#e2ebf0" />
-    <meta property="og:title" content={tituloCompleto} />
-    <meta property="og:description" content={descricao} />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:type" content="website" />
-    {urlCanonica && <meta property="og:url" content={urlCanonica} />}
-    {imagem && <meta property="og:image" content={imagem} />}
+    <MetaSocial titulo={titulo} descricao={descricao} endereco={urlCanonica} imagem={imagem} />
+    {dados && <script is:inline type="application/ld+json" set:html={serializar(dados)} />}
     <link rel="preload" href={fonteTitulo} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={fonteTexto} as="font" type="font/woff2" crossorigin />
     {

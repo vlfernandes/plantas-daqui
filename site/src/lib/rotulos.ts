@@ -20,16 +20,19 @@ export function textoVerPlantas(n: number): string {
   return n === 1 ? 'Ver a planta' : `Ver as ${n} plantas`;
 }
 
+/** Quem fotografou (ou enviou), a partir do texto de atribuição do iNaturalist; '' se não disser. */
+export function nomeFotografo(foto: Foto): string {
+  const partes = foto.autor.replace(/^\(c\)\s*/i, '').split(',').map((x) => x.trim());
+  const nome = partes[0] ?? '';
+  if (!/rights reserved/i.test(nome)) return nome;
+  // "no rights reserved, uploaded by Fulana": o nome que existe é o de quem enviou
+  const enviou = partes.find((x) => /^uploaded by /i.test(x));
+  return enviou ? enviou.replace(/^uploaded by /i, '') : '';
+}
+
 /** "Foto: Nome · CC BY" a partir do texto de atribuição do iNaturalist. */
 export function creditoFoto(foto: Foto): string {
-  const partes = foto.autor.replace(/^\(c\)\s*/i, '').split(',').map((x) => x.trim());
-  let nome = partes[0] ?? '';
-  if (/rights reserved/i.test(nome)) {
-    // "no rights reserved, uploaded by Fulana": o nome que existe é o de quem enviou
-    const enviou = partes.find((x) => /^uploaded by /i.test(x));
-    nome = enviou ? enviou.replace(/^uploaded by /i, '') : '';
-  }
-  return `Foto: ${nome || 'autoria no iNaturalist'} · ${LICENCA[foto.licenca]}`;
+  return `Foto: ${nomeFotografo(foto) || 'autoria no iNaturalist'} · ${LICENCA[foto.licenca]}`;
 }
 
 /** Versão pequena (240 px) das fotos do iNaturalist, para miniaturas. */

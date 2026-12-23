@@ -26,6 +26,8 @@ import {
   tituloFicha,
   variedadesDaFicha,
 } from '../../lib/ficha';
+import { dadosFicha } from '../../lib/dadosEstruturados';
+import { absoluta, descricaoFicha, imagemDaFoto } from '../../lib/seo';
 import { url } from '../../lib/rotas';
 import type { Campo, Fonte, PlantaCompleta } from '../../lib/tipos';
 
@@ -135,14 +137,26 @@ const semFonte = textoSemFonte(
     faunaVazia && 'quem ela alimenta',
   ].filter((x): x is string => Boolean(x)),
 );
+
+/* ----- busca e prévia de link (depois de todas as notas citadas) ----- */
+const pagina = absoluta(`planta/${p.slug}/`);
+const dados = pagina
+  ? dadosFicha({
+      planta: p,
+      fotos: [fotoPrincipal, ...outrasFotos].filter((x) => x !== null),
+      fontes: notas.lista().flatMap((n) => fontes[n.fonte] ?? []),
+      urls: { pagina, inicio: absoluta('')!, explorar: absoluta('explorar/')! },
+    })
+  : undefined;
 ---
 
 <Base
   titulo={tituloFicha(p)}
-  descricao={p.resumo || `${nome} (${p.cientifico}): como cuidar, quem ela alimenta e as fontes de cada dado.`}
+  descricao={descricaoFicha(p)}
+  dados={dados}
   rotuloBioma={false}
   biomasTinta={p.biomas.map(slugBioma)}
-  imagem={fotoPrincipal?.url}
+  imagem={fotoPrincipal ? imagemDaFoto(fotoPrincipal, tituloFicha(p)) : undefined}
 >
   <Selos />
   <SimbolosFicha />
