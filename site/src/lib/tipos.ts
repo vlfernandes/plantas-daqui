@@ -72,9 +72,7 @@ export type EspecieCatalogo = {
   foto: Foto | null;
 };
 
-/** Entrada do índice de busca (dados/busca/<prefixo>.json): t = texto normalizado, id da espécie,
+/** Um nome de busca exportado em site/dados/busca/ (o build remonta em lib/blocosBusca.ts): t = texto normalizado, id da espécie,
  *  s = slug da ficha (curada) ou do catálogo, c = 1 se curada, p = 1º nome popular, ci = científico. */
 /** `v`: nome da variedade (como na ficha) quando `t` é só apelido dela, ex.: "caju brs 189" → "BRS 189". */
 export type EntradaBusca = { t: string; id: number; s: string; c: 0 | 1; p: string; ci: string; n?: string; v?: string };
-/** Resultado de busca: `mesmoNome` é o nome (com acentos) que também é de outra espécie acima dele, ou null. */
-export type ResultadoBusca = EntradaBusca & { mesmoNome: string | null };

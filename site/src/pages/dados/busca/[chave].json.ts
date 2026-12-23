@@ -1,14 +1,9 @@
-// Blocos de busca (dados/busca/<chave>.json): um por prefixo de 2 caracteres; os blocos grandes
-// saem divididos em sub-blocos de 3 (manifesto na própria página de busca). Ver lib/blocosBusca.ts.
+// Arquivos da busca (dados/busca/<chave>.json): as curadas, os blocos do catálogo e as palavras para
+// corrigir erros de digitação. Ver lib/blocosBusca.ts.
 import type { APIRoute } from 'astro';
-import { blocosPublicados } from '../../../lib/blocosBusca';
-import type { EntradaBusca } from '../../../lib/tipos';
+import { rotasBusca } from '../../../lib/blocosBusca';
 
-export function getStaticPaths() {
-  return [...blocosPublicados().arquivos].map(([chave, entradas]) => ({ params: { chave }, props: { entradas } }));
-}
+export const getStaticPaths = () => rotasBusca('busca/');
 
-export const GET: APIRoute<{ entradas: EntradaBusca[] }> = ({ props }) =>
-  new Response(JSON.stringify(props.entradas), {
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  });
+export const GET: APIRoute<{ conteudo: unknown }> = ({ props }) =>
+  new Response(JSON.stringify(props.conteudo), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });

@@ -1,33 +1,32 @@
-// /busca/: resultado enquanto a pessoa digita (espera 120 ms), só com os blocos do prefixo.
-// ?q= preenche e é atualizado (link compartilhável); ?b=<bioma> filtra pelas espécies do bioma.
-import { biomaPorSlug, doBioma, noBioma } from '../lib/biomas';
+// /busca/: a cada letra, as plantas com ficha na hora (já estão no aparelho); depois de 120 ms sem digitar,
+// o resto do catálogo, em blocos. ?q= preenche e é atualizado (link compartilhável); ?b=<bioma> filtra.
+import { BIOMAS, biomaPorSlug, doBioma, noBioma } from '../lib/biomas';
 import {
-  buscar,
-  caminhoBloco,
-  chavePrefixo,
-  decodificarIds,
-  LIMITE_PADRAO,
-  MIN_TERMO,
-  normalizar,
-  rotaEntrada,
-  rotuloTambem,
+  criarBusca, MIN_TERMO, preparar, rotaResultado, rotuloTambem, trechos,
+  type Busca, type Consulta, type Resposta, type Resultado,
 } from '../lib/busca';
 import { carregarJson } from '../lib/dados';
 import { url } from '../lib/rotas';
-import type { EntradaBusca, ResultadoBusca } from '../lib/tipos';
 import { q } from './lugar';
-
-type Manifesto = {
-  blocos: string[];
-  divididos: Record<string, string[]>;
-  biomas: Record<string, { nome: string; n: number }>;
-  total: number;
-};
 
 const ESPERA_MS = 120;
 const AVISO_CARREGANDO_MS = 200;
+/** Espera o fim da digitação para falar o resultado ao leitor de tela. */
+const ANUNCIO_MS = 700;
+const POR_VEZ = 30;
 const n = (x: number) => x.toLocaleString('pt-BR');
-const caminhoChave = (k: string) => `dados/busca/${k}.json`;
+const especies = (x: number) => (x === 1 ? '1\u00a0espécie' : `${n(x)}\u00a0espécies`);
+
+// Fica entre navegações: ao voltar de uma ficha, a lista sai sem baixar nada.
+let motor: Busca | null = null;
+let abrindo: Promise<Busca> | null = null;
+const abrirMotor = () =>
+  (abrindo ??= criarBusca((c) => carregarJson(`dados/${c}.json`))
+    .then((m) => (motor = m))
+    .catch((e) => {
+      abrindo = null;
+      throw e;
+    }));
 
 function iniciar() {
   const el = document.querySelector<HTMLElement>('[data-busca]');
@@ -35,9 +34,7 @@ function iniciar() {
   const raiz: HTMLElement = el;
   raiz.dataset.pronto = '1';
 
-  const manifesto = JSON.parse(raiz.dataset.manifesto ?? '{}') as Manifesto;
-  const existentes = new Set(manifesto.blocos);
-  const divididos = new Set(Object.keys(manifesto.divididos));
+  const nPorBioma = JSON.parse(raiz.dataset.biomas ?? '{}') as Record<string, number>;
 
   const form = q<HTMLFormElement>(raiz, '[data-b-form]');
   const termo = q<HTMLInputElement>(raiz, '[data-b-termo]');
@@ -49,6 +46,7 @@ function iniciar() {
   const tirar = q<HTMLAnchorElement>(raiz, '[data-b-tirar]');
   const resultados = q<HTMLElement>(raiz, '[data-b-resultados]');
   const status = q<HTMLElement>(raiz, '[data-b-status]');
+  const anuncio = q<HTMLElement>(raiz, '[data-b-anuncio]');
   const lista = q<HTMLOListElement>(raiz, '[data-b-lista]');
   const saida = q<HTMLElement>(raiz, '[data-b-saida]');
   const tpl = document.querySelector<HTMLTemplateElement>('template[data-tpl-resultado]');
@@ -58,70 +56,51 @@ function iniciar() {
   /* ---------- bioma (?b=) ---------- */
   const params = new URLSearchParams(location.search);
   const bioma = biomaPorSlug(params.get('b'));
-  const infoBioma = bioma ? manifesto.biomas[bioma.slug] : null;
-  let idsBioma: Promise<Set<number>> | null = null;
-  const idsDoBioma = () =>
-    (idsBioma ??= carregarJson<number[]>(`dados/bioma/${bioma!.slug}.json`).then(decodificarIds)).catch((e) => {
-      idsBioma = null;
-      throw e;
-    });
-
-  if (bioma && infoBioma) {
+  const indiceBioma = bioma ? BIOMAS.indexOf(bioma) : undefined;
+  if (bioma) {
     document.documentElement.dataset.bioma = bioma.slug;
     titulo.textContent = `Nativas ${doBioma(bioma.nome)}`;
-    explica.textContent = `As ${n(infoBioma.n)} espécies nativas que a Flora e Funga do Brasil registra ${noBioma(bioma.nome)}. A maioria ainda não tem ficha de cultivo.`;
+    explica.textContent = `As ${n(nPorBioma[bioma.slug])} espécies nativas que a Flora e Funga do Brasil registra ${noBioma(bioma.nome)}. A maioria ainda não tem ficha de cultivo.`;
     filtroNome.textContent = doBioma(bioma.nome);
     filtro.hidden = false;
     campoBioma.value = bioma.slug;
     campoBioma.disabled = false;
-    void idsDoBioma().catch(() => {}); // já baixa os ids enquanto a pessoa pensa no nome
   } else if (params.has('b')) {
     // bioma desconhecido no link: busca em todos, sem fingir um filtro
     delete document.documentElement.dataset.bioma;
   }
 
-  /* ---------- blocos ---------- */
-  async function carregarBloco(t: string): Promise<readonly EntradaBusca[]> {
-    const p = chavePrefixo(t);
-    // Termo de 2 letras num prefixo dividido: a lista do topo já vem ranqueada para todos os biomas;
-    // com filtro de bioma, ela não basta, então junta os sub-blocos.
-    if (bioma && t.length < 3 && divididos.has(p)) {
-      const partes = await Promise.all(manifesto.divididos[p].map((k) => carregarJson<EntradaBusca[]>(caminhoChave(k))));
-      return partes.flat();
-    }
-    const caminho = caminhoBloco(t, divididos);
-    const chave = caminho.replace(/^dados\/busca\/|\.json$/g, '');
-    if (!existentes.has(chave)) return [];
-    return carregarJson<EntradaBusca[]>(caminho);
+  /* ---------- desenho ---------- */
+  function escrever(el: HTMLElement, nome: string, consulta: Consulta) {
+    el.replaceChildren(
+      ...trechos(nome, consulta).map(({ t, m }) => (m ? Object.assign(document.createElement('mark'), { textContent: t }) : t)),
+    );
   }
 
-  /* ---------- desenho ---------- */
-  function linha(e: ResultadoBusca): HTMLLIElement {
+  function linha(e: Resultado, consulta: Consulta, familia: string | null): HTMLLIElement {
     const li = modelo.cloneNode(true) as HTMLLIElement;
     const a = q<HTMLAnchorElement>(li, '[data-r-link]');
-    a.href = url(rotaEntrada(e)) + (bioma && e.c ? `?b=${bioma.slug}` : '');
+    a.href = url(rotaResultado(e)) + (bioma && e.c ? `?b=${bioma.slug}` : '');
     const popular = q<HTMLElement>(li, '[data-r-popular]');
-    const cientifico = q<HTMLElement>(li, '[data-r-cientifico]');
-    if (e.p) {
-      popular.textContent = e.p;
-      cientifico.textContent = e.ci;
-    } else {
-      popular.textContent = e.ci;
-      popular.classList.add('so-cientifico');
-      cientifico.remove();
-    }
+    escrever(popular, e.p || e.ci, consulta);
+    if (e.p) escrever(q<HTMLElement>(li, '[data-r-cientifico]'), e.ci, consulta);
+    else popular.classList.add('so-cientifico');
+    const daFamilia = Object.assign(document.createElement(e.f === familia ? 'mark' : 'span'), { textContent: e.f });
+    q<HTMLElement>(li, '[data-r-familia]').append(daFamilia);
     // Casou por outro nome (sinônimo, outro popular, variedade): diz qual, para o resultado fazer sentido.
-    // Se o mesmo nome já é de outra espécie acima, o aviso é esse (para não parecer duplicata).
-    const tambem = rotuloTambem(e);
-    if (tambem) q<HTMLElement>(li, '[data-r-tambem]').textContent = tambem;
+    const tambem = rotuloTambem(e, consulta);
+    if (tambem) escrever(q<HTMLElement>(li, '[data-r-tambem]'), tambem, consulta);
     const tipo = q<HTMLElement>(li, '[data-r-tipo]');
     tipo.textContent = e.c ? 'com ficha' : 'catálogo';
     if (e.c) tipo.classList.add('com-ficha');
     return li;
   }
 
-  function dizer(html: string) {
+  let falar: ReturnType<typeof setTimeout> | undefined;
+  function dizer(html: string, anunciar = true) {
     status.innerHTML = html;
+    clearTimeout(falar);
+    if (anunciar) falar = setTimeout(() => (anuncio.textContent = status.textContent), ANUNCIO_MS);
   }
   const citar = (s: string) => {
     const q = document.createElement('q');
@@ -152,9 +131,9 @@ function iniciar() {
   function estadoInicial() {
     lista.replaceChildren();
     mostrarSaida([]);
-    if (bioma && infoBioma) {
+    if (bioma) {
       resultados.hidden = false;
-      dizer(`${n(infoBioma.n)} espécies nativas ${doBioma(bioma.nome)} · digite um nome`);
+      dizer(`${n(nPorBioma[bioma.slug])} espécies nativas ${doBioma(bioma.nome)} · digite um nome`);
     } else {
       resultados.hidden = true;
       dizer('');
@@ -164,61 +143,115 @@ function iniciar() {
   /* ---------- busca ---------- */
   let pedido = 0;
   let espera: ReturnType<typeof setTimeout> | undefined;
+  /** O que está na tela: a resposta, o termo dela e quantas linhas já foram desenhadas. */
+  let atual: { r: Resposta; consulta: Consulta; quantas: number } | null = null;
 
-  async function executar() {
-    const texto = termo.value;
-    const t = normalizar(texto);
+  function desenharMais(quantas = POR_VEZ) {
+    if (!atual) return;
+    const { r, consulta, quantas: ja } = atual;
+    // Só destaca a família quando a lista também tem plantas achadas pelo nome
+    const familia = r.itens.every((e) => e.f === r.familia) ? null : r.familia;
+    lista.append(...r.itens.slice(ja, ja + quantas).map((e) => linha(e, consulta, familia)));
+    atual.quantas = Math.min(ja + quantas, r.itens.length);
+  }
+
+  function resumo(r: Resposta, texto: string): string {
+    const fichas = r.itens.filter((e) => e.c).length;
+    const conta = r.completa || r.falhou
+      ? `${especies(r.itens.length)}${fichas ? ` · ${n(fichas)}\u00a0com\u00a0ficha` : ''}`
+      : `as primeiras${fichas ? ` · ${n(fichas)}\u00a0com\u00a0ficha` : ''}`;
+    if (r.familia) {
+      const soFamilia = r.itens.every((e) => e.f === r.familia);
+      return `${soFamilia ? '' : `${citar(texto)} e `}${soFamilia ? 'Família' : 'família'} ${r.familia} · ${conta}`;
+    }
+    return r.aproximado ? `Mostrando ${citar(r.aproximado)} · ${conta}` : `${citar(texto)} · ${conta}`;
+  }
+
+  function mostrar(r: Resposta, texto: string, quantas = POR_VEZ) {
+    atual = { r, consulta: preparar(r.aproximado ?? texto), quantas: 0 };
+    lista.replaceChildren();
+    desenharMais(quantas);
+    if (r.itens.length) dizer(resumo(r, texto));
+    else dizer(`Nenhuma planta para ${citar(texto)}${bioma ? ` entre as nativas ${doBioma(bioma.nome)}` : ''}`);
+    rodape(r, texto);
+  }
+
+  function rodape(r: Resposta, texto: string) {
+    const itens: (HTMLElement | string)[] = [];
+    if (r.falhou) itens.push('O resto do catálogo não carregou. Confira a conexão.', botao('Tentar de novo', tentarDeNovo));
+    if (atual && atual.quantas < r.itens.length) {
+      itens.push(
+        botao('Mostrar mais', () => {
+          const primeira = atual!.quantas;
+          desenharMais();
+          rodape(r, texto);
+          links()[primeira]?.focus();
+        }),
+      );
+    } else if (!r.completa && !r.falhou) itens.push('Escreva mais do nome para ver o resto.');
+    if (!r.itens.length && !r.falhou) {
+      itens.push('Confira a grafia ou tente só uma parte do nome.');
+      if (bioma) itens.push(linkTodosBiomas(texto));
+    }
+    mostrarSaida(itens);
+  }
+
+  function botao(texto: string, aoTocar: () => void): HTMLButtonElement {
+    const b = Object.assign(document.createElement('button'), { type: 'button', textContent: texto });
+    b.addEventListener('click', aoTocar);
+    return b;
+  }
+  function tentarDeNovo() {
+    void executar();
+    termo.focus();
+  }
+
+  /** Enquanto o catálogo não chega: as plantas com ficha, que já estão no aparelho. */
+  function adiantar(texto: string) {
+    if (!motor || preparar(texto).junto.length < MIN_TERMO) return;
+    const r = motor.imediata(texto, indiceBioma);
+    if (!r.itens.length) return;
+    resultados.hidden = false;
+    atual = { r, consulta: preparar(texto), quantas: 0 };
+    lista.replaceChildren();
+    desenharMais();
+    mostrarSaida([]);
+    dizer(`${citar(texto)} · procurando…`, false);
+  }
+
+  async function executar(quantas = POR_VEZ) {
+    if (!raiz.isConnected) return; // já saiu da página: não mexe no endereço da outra
+    const texto = termo.value.trim();
     const meu = ++pedido;
     escreverUrl(texto);
-    if (t.length === 0) return estadoInicial();
-    resultados.hidden = false;
-    if (t.length < MIN_TERMO) {
+    const letras = preparar(texto).junto.length;
+    if (letras < MIN_TERMO) {
+      atual = null;
+      if (letras === 0 && !texto) return estadoInicial();
+      resultados.hidden = false;
       lista.replaceChildren();
       mostrarSaida([]);
-      dizer(`Digite pelo menos ${MIN_TERMO} letras`);
-      return;
+      return dizer(`Digite pelo menos ${MIN_TERMO} letras`);
     }
+    resultados.hidden = false;
+    resultados.setAttribute('aria-busy', 'true');
     const aviso = setTimeout(() => {
-      if (meu === pedido) {
-        resultados.setAttribute('aria-busy', 'true');
-        dizer('Procurando…');
-      }
+      if (meu === pedido) dizer(`${citar(texto)} · procurando…`, false);
     }, AVISO_CARREGANDO_MS);
     try {
-      const ids = bioma ? await idsDoBioma() : null;
-      const r = await buscar(texto, carregarBloco, ids ? { filtro: (e) => ids.has(e.id) } : {});
-      if (meu !== pedido) return;
-      lista.replaceChildren(...r.map(linha));
-      const ondeBusca = bioma ? ` entre as nativas ${doBioma(bioma.nome)}` : '';
-      if (r.length === 0) {
-        dizer(`Nenhum nome começa com ${citar(texto.trim())}${ondeBusca}`);
-        const dicas: (HTMLElement | string)[] = [
-          'Confira a grafia ou tente o começo do nome científico (por exemplo, Eugenia).',
-        ];
-        if (bioma) dicas.push(linkTodosBiomas(texto.trim()));
-        mostrarSaida(dicas);
-      } else {
-        const fichas = r.filter((e) => e.c).length;
-        const comFicha = fichas ? ` · ${fichas} com ficha` : '';
-        dizer(
-          r.length >= LIMITE_PADRAO
-            ? `Os ${r.length} primeiros para ${citar(texto.trim())}${comFicha}`
-            : `${r.length === 1 ? '1 espécie' : `${r.length} espécies`} para ${citar(texto.trim())}${comFicha}`,
-        );
-        mostrarSaida(r.length >= LIMITE_PADRAO ? ['Escreva mais do nome para afinar a lista.'] : []);
+      if (!motor) {
+        await abrirMotor();
+        if (meu !== pedido) return;
+        if (quantas === POR_VEZ) adiantar(texto);
       }
+      const r = await motor!.buscar(texto, indiceBioma);
+      if (meu === pedido) mostrar(r, texto, quantas);
     } catch {
       if (meu !== pedido) return;
+      atual = null;
       lista.replaceChildren();
       dizer('Não conseguimos carregar a busca');
-      const tentar = document.createElement('button');
-      tentar.type = 'button';
-      tentar.textContent = 'Tentar de novo';
-      tentar.addEventListener('click', () => {
-        void executar();
-        termo.focus();
-      });
-      mostrarSaida(['Confira a conexão e tente de novo.', tentar]);
+      mostrarSaida(['Confira a conexão e tente de novo.', botao('Tentar de novo', tentarDeNovo)]);
     } finally {
       clearTimeout(aviso);
       if (meu === pedido) resultados.removeAttribute('aria-busy');
@@ -227,11 +260,14 @@ function iniciar() {
 
   termo.addEventListener('input', () => {
     clearTimeout(espera);
+    pedido++; // o que ainda estiver a caminho é de um termo antigo
+    adiantar(termo.value.trim());
     espera = setTimeout(() => void executar(), ESPERA_MS);
   });
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     clearTimeout(espera);
+    if (matchMedia('(pointer: coarse)').matches) termo.blur(); // recolhe o teclado, que cobre a lista
     void executar();
   });
 
@@ -265,10 +301,19 @@ function iniciar() {
     tirar.href = `${url('busca/')}${t ? `?q=${encodeURIComponent(t)}` : ''}`;
   });
 
-  const inicial = params.get('q') ?? '';
-  termo.value = inicial;
-  if (normalizar(inicial)) void executar();
-  else estadoInicial();
+  // Ao abrir um resultado, a entrada do histórico guarda onde a lista estava; ao voltar, ela volta igual.
+  lista.addEventListener('click', () => {
+    history.replaceState({ ...history.state, busca: { quantas: atual?.quantas ?? POR_VEZ, y: scrollY } }, '');
+  });
+
+  termo.value = params.get('q') ?? '';
+  void abrirMotor().catch(() => {}); // já baixa as curadas enquanto a pessoa pensa no nome
+  if (termo.value.trim()) {
+    const volta = history.state?.busca as { quantas: number; y: number } | undefined;
+    void executar(volta?.quantas).then(() => {
+      if (volta) scrollTo({ top: volta.y, behavior: 'instant' });
+    });
+  } else estadoInicial();
 }
 
 document.addEventListener('astro:page-load', iniciar);
