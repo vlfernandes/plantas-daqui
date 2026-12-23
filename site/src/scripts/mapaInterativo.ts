@@ -4,10 +4,11 @@
 // - Computador: a roda rola a página; Ctrl/⌘ + roda (e a pinça do trackpad, que chega com ctrlKey)
 //   aproxima no ponto do cursor. Arrastar move; passar o mouse mostra o nome; clicar num estado
 //   aproxima até ele; clicar num município escolhe a cidade.
-// - Celular: um dedo continua rolando a página (touch-action: pan-x pan-y); dois dedos aproximam e
-//   movem o mapa (pinça). Tocar num estado aproxima até ele (e o quadro cresce, ver index.astro);
-//   tocar num município mostra o nome (e aproxima no ponto se ele for pequeno demais) e tocar de novo
-//   escolhe. Um arrasto de um dedo que não rolou a página ensina a pinça (uma vez por sessão).
+// - Celular: no Brasil inteiro um dedo rola a página; aproximado (data-perto), um dedo move o mapa,
+//   que desliza ao soltar. Dois dedos aproximam e movem (pinça). Tocar num estado aproxima até ele
+//   (e o quadro cresce, ver index.astro); tocar num município mostra o nome (e aproxima no ponto se
+//   ele for pequeno demais) e tocar de novo escolhe.
+// - Os municípios só são desenhados com a câmera parada: no meio do zoom travavam o celular.
 // - Botões +, − e "Brasil" no canto; trilha "Brasil › Estado" no nível estado; Esc volta um nível.
 //
 // Toda escrita do viewBox passa por aplicar(): ela também decide o nível (brasil/estado), posiciona o
@@ -16,6 +17,7 @@ import { carregarJson } from '../lib/dados';
 import {
   areasLivres,
   arrastar,
+  deslize,
   encaixar,
   LIMIAR_ESTADO,
   limiarDoEstado,
@@ -23,7 +25,9 @@ import {
   nivelDaCaixa,
   textosMapa,
   trilhaVisivel,
+  velocidadeFinal,
   zoomNoPonto,
+  type Amostra,
   type Limites,
   type Retangulo,
 } from '../lib/mapaGestos';
@@ -160,9 +164,11 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   /* ---------- quadro e limites ---------- */
 
   let tela = { w: 1, h: 1 };
+  let casaGuardada: { t: number; c: Caixa } | null = null;
   const medir = () => {
     const r = svg.getBoundingClientRect();
     tela = { w: Math.max(1, r.width), h: Math.max(1, r.height) };
+    casaGuardada = null;
   };
   medir();
   const aspecto = () => tela.w / tela.h;
@@ -174,12 +180,18 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   };
   // O Brasil inteiro, fora do que pousa sobre o mapa (a legenda no computador): numa tela baixa a
   // legenda cobriria o Sul e PR, SC e RS não dariam para clicar.
-  const casa = () => {
+  const calcularCasa = () => {
     const base = ajustarAspecto(caixaBrasil, aspecto(), 0);
     const sobre = (op.obstaculos?.() ?? []).map(noQuadro);
     if (!sobre.length) return base;
     const livre = encaixar(caixaBrasil, tela, areasLivres(tela, sobre), 0.01);
     return livre.w > base.w ? livre : base;
+  };
+  // medir a legenda força o layout: durante um gesto ou uma viagem basta de vez em quando
+  const casa = () => {
+    const t = performance.now();
+    if (!casaGuardada || t - casaGuardada.t > 250) casaGuardada = { t, c: calcularCasa() };
+    return casaGuardada.c;
   };
   // limiar do nível estado: sobe ao entrar num estado grande e volta ao padrão no nível Brasil
   let limiar = LIMIAR_ESTADO;
@@ -226,9 +238,14 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   function atualizarBotoes() {
     const longe = naCasa(atual);
     const perto = atual.w <= op.minW * 1.01;
-    btnMais.setAttribute('aria-disabled', String(perto));
-    btnMenos.setAttribute('aria-disabled', String(longe));
-    btnBrasil.setAttribute('aria-disabled', String(longe));
+    const marcar = (b: Element, sim: boolean) => {
+      if (b.getAttribute('aria-disabled') !== String(sim)) b.setAttribute('aria-disabled', String(sim));
+    };
+    marcar(btnMais, perto);
+    marcar(btnMenos, longe);
+    marcar(btnBrasil, longe);
+    // aproximado, um dedo move o mapa (touch-action em Mapa.astro); no Brasil inteiro, rola a página
+    if ('perto' in figura.dataset === longe) figura.toggleAttribute('data-perto', !longe);
   }
 
   function aplicar(c: Caixa) {
@@ -254,10 +271,22 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   let viajando = false;
   let fimViagem: Caixa | null = null; // fim da viagem em curso
 
+  // quem espera a câmera parar (desenhar os municípios no meio do zoom trava o celular)
+  let aoPousar: (() => void)[] = [];
+  function pousar() {
+    viajando = false;
+    const fila = aoPousar;
+    aoPousar = [];
+    for (const f of fila) f();
+  }
+  async function cameraParada() {
+    while (viajando) await new Promise<void>((ok) => aoPousar.push(ok));
+  }
+
   function parar() {
     cancelAnimationFrame(quadroViagem);
     cancelAnimationFrame(quadroRoda);
-    viajando = false;
+    pousar();
     alvoRoda = null;
   }
 
@@ -266,7 +295,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     parar();
     if (!trechos.length) return;
     const terminar = () => {
-      viajando = false;
+      pousar();
       if (nivel(atual) === 'brasil') {
         limiar = LIMIAR_ESTADO;
         explorar(false); // chegou ao Brasil pelo botão −
@@ -373,6 +402,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       }
       return false;
     }
+    await cameraParada();
     clearTimeout(espera);
     if (meu !== pedidoFoco || !svg.isConnected) return false;
     carregandoUf = null;
@@ -579,18 +609,47 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
   let toqueIni: { id: number; p: Ponto; alvo: EventTarget | null } | null = null;
   let pinca: { c0: Caixa; a0: Ponto; b0: Ponto } | null = null;
   let pincou = false;
+  /** Um dedo movendo o mapa aproximado. */
+  let dedo: { id: number; ini: Ponto; c0: Caixa; moveu: boolean; amostras: Amostra[] } | null = null;
+  const pegar = (id: number, p: Ponto, moveu: boolean) => {
+    dedo = naCasa(atual) ? null : { id, ini: p, c0: atual, moveu, amostras: [] };
+  };
+
+  /** Solto em movimento, o mapa desliza e para aos poucos. */
+  function deslizar(v: { x: number; y: number }) {
+    if (movimentoReduzido() || Math.hypot(v.x, v.y) < 0.15) return revisarFoco();
+    const c0 = atual;
+    const inicio = performance.now();
+    viajando = true;
+    fimViagem = null;
+    const passo = (agora: number) => {
+      if (!svg.isConnected) return;
+      const t = Math.max(0, agora - inicio);
+      const d = deslize(v, t);
+      aplicar(arrastar(c0, d.x / tela.w, d.y / tela.h, lim()));
+      if (t < 1100) quadroViagem = requestAnimationFrame(passo);
+      else {
+        pousar();
+        revisarFoco();
+      }
+    };
+    quadroViagem = requestAnimationFrame(passo);
+  }
 
   svg.addEventListener('pointerdown', (e) => {
     ultimoTipo = e.pointerType;
     if (e.pointerType === 'touch') {
       toques.set(e.pointerId, ponto(e));
       if (toques.size === 1) {
+        if (!naCasa(atual)) parar(); // o dedo segura o mapa que vinha deslizando
+        pegar(e.pointerId, ponto(e), false);
         toqueIni = { id: e.pointerId, p: ponto(e), alvo: e.target };
       } else if (toques.size === 2) {
         parar();
         const [a, b] = [...toques.values()];
         pinca = { c0: atual, a0: a, b0: b };
         pincou = true;
+        dedo = null;
         toqueIni = null;
         mexido = true;
       }
@@ -623,6 +682,19 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
         const m1 = { x: (a.x + b.x) / 2 / tela.w, y: (a.y + b.y) / 2 / tela.h };
         const z = zoomNoPonto(pinca.c0, f, m0.x, m0.y, lim());
         aplicar(arrastar(z, m1.x - m0.x, m1.y - m0.y, lim()));
+      } else if (dedo && e.pointerId === dedo.id) {
+        const p = ponto(e);
+        if (!dedo.moveu) {
+          if (distancia(p, dedo.ini) < 8) return;
+          dedo.moveu = true;
+          dedo.ini = p; // começa daqui: sem o pulo dos 8 px
+          toqueIni = null;
+          mexido = true;
+          limparRealce();
+        }
+        dedo.amostras.push({ ...p, t: performance.now() });
+        if (dedo.amostras.length > 12) dedo.amostras.shift();
+        aplicar(arrastar(dedo.c0, (p.x - dedo.ini.x) / tela.w, (p.y - dedo.ini.y) / tela.h, lim()));
       }
       return;
     }
@@ -664,7 +736,13 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       toques.delete(e.pointerId);
       if (pinca && toques.size < 2) {
         pinca = null;
-        revisarFoco();
+        const [resto] = toques; // tirou um dedo da pinça: o outro continua movendo o mapa
+        if (resto) pegar(resto[0], resto[1], true);
+        else revisarFoco();
+      } else if (dedo && dedo.id === e.pointerId) {
+        const { moveu, amostras } = dedo;
+        dedo = null;
+        if (moveu) deslizar(cancelado ? { x: 0, y: 0 } : velocidadeFinal(amostras, performance.now()));
       }
       if (!cancelado && toqueIni && toqueIni.id === e.pointerId && !pincou) {
         if (distancia(ponto(e), toqueIni.p) < 10) tocar(toqueIni.alvo, 'touch', toqueIni.p);
@@ -716,7 +794,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
     'touchstart',
     (e) => {
       const t = e.touches[0];
-      arrastoDedo = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, rolagem: scrollY } : null;
+      arrastoDedo = e.touches.length === 1 && naCasa(atual) ? { x: t.clientX, y: t.clientY, rolagem: scrollY } : null;
     },
     { passive: true },
   );
@@ -736,7 +814,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       if (!a || !t || e.touches.length) return;
       const andou = Math.hypot(t.clientX - a.x, t.clientY - a.y);
       if (andou > 30 && Math.abs(scrollY - a.rolagem) < 4)
-        mostrarDica('dois-dedos', 'Use dois dedos para mover o mapa');
+        mostrarDica('toque-estado', 'Toque num estado para aproximar');
     },
     { passive: true },
   );
@@ -760,7 +838,7 @@ export function ligarMapa(figura: HTMLElement, op: OpcoesMapa): ControleMapa {
       const fator = Math.exp(-dy * (Math.abs(dy) < 40 ? 0.01 : 0.0025));
       const base = alvoRoda ?? atual;
       cancelAnimationFrame(quadroViagem);
-      viajando = false;
+      pousar();
       mexido = true;
       const r = svg.getBoundingClientRect();
       alvoRoda = zoomNoPonto(base, fator, (e.clientX - r.left) / tela.w, (e.clientY - r.top) / tela.h, lim());

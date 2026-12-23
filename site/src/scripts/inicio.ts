@@ -187,7 +187,10 @@ function iniciar() {
     caixaFinal = lerCaixa(caixaMunicipio(m, proj, RAIO_KM));
     pontoFinal = projetar(m.lon, m.lat, proj);
     let para = destinoNoQuadro(); // mede o quadro já com a legenda e o estado novos
-    if (doMapa && de.w < para.w) {
+    // (no celular o quadro alto encolhe ao escolher: aí a caixa antiga ficaria larga demais, e vale
+    // o enquadramento comum do lugar)
+    const mesmoQuadro = Math.abs(de.w / de.h / mapa.aspecto() - 1) < 0.05;
+    if (doMapa && mesmoQuadro && de.w < para.w) {
       // escolhida no mapa já aproximado: só leva a cidade ao alfinete, sem afastar
       caixaFinal = { ...de };
       para = destinoNoQuadro();
@@ -247,12 +250,16 @@ function iniciar() {
     mapa.aplicar(trechos[0].de);
     mapa.viajar(trechos);
     const extra = recua ? T.volta : 0;
+    // Celular: cor da página, biomas e legenda animando junto com o zoom derrubavam os quadros
+    // (medido num Android). Lá os biomas já entram na cor final e a página acende quando o alfinete encosta.
+    const leve = matchMedia('(pointer: coarse)').matches;
 
     tingir = window.setTimeout(() => {
       if (raiz.isConnected) document.documentElement.dataset.bioma = slug; // a pessoa pode ter saído
-    }, extra + T.biomas.atraso);
+    }, extra + (leve ? T.pino.atraso + 350 : T.biomas.atraso));
 
     biomas.forEach((p, i) => {
+      if (leve) return;
       const depois = getComputedStyle(p);
       animar(
         p,
@@ -303,10 +310,15 @@ function iniciar() {
     // Legenda sobe do pé do quadro; as linhas entram uma a uma.
     animar(
       legenda.parentElement ?? legenda,
-      [
-        { clipPath: 'inset(100% -2rem 0 -2rem)', transform: 'translateY(1.5rem)' },
-        { clipPath: 'inset(-2rem -2rem -2rem -2rem)', transform: 'none' },
-      ],
+      leve
+        ? [
+            { opacity: 0, transform: 'translateY(1.5rem)' },
+            { opacity: 1, transform: 'none' },
+          ]
+        : [
+            { clipPath: 'inset(100% -2rem 0 -2rem)', transform: 'translateY(1.5rem)' },
+            { clipPath: 'inset(-2rem -2rem -2rem -2rem)', transform: 'none' },
+          ],
       T.legenda.dur,
       extra + T.legenda.atraso,
     );

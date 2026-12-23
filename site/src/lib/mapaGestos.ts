@@ -78,6 +78,25 @@ export function arrastar(c: Caixa, dx: number, dy: number, lim: Limites): Caixa 
   return limitar({ x: c.x - dx * c.w, y: c.y - dy * c.h, w: c.w, h: c.h }, lim);
 }
 
+export type Amostra = { x: number; y: number; t: number };
+const JANELA = 80; // ms finais do gesto que dizem a velocidade
+const FREIO = 260; // ms: constante de tempo do deslize
+
+/** Velocidade do dedo ao soltar (px/ms); zero se ele parou antes de soltar. */
+export function velocidadeFinal(amostras: Amostra[], agora: number): { x: number; y: number } {
+  const ult = amostras.at(-1);
+  const recentes = ult ? amostras.filter((a) => ult.t - a.t <= JANELA) : [];
+  const pri = recentes[0];
+  if (!ult || !pri || ult.t <= pri.t || agora - ult.t > 60) return { x: 0, y: 0 };
+  return { x: (ult.x - pri.x) / (ult.t - pri.t), y: (ult.y - pri.y) / (ult.t - pri.t) };
+}
+
+/** Quanto o mapa já deslizou (px) `t` ms depois de o dedo soltar com velocidade `v`. */
+export function deslize(v: { x: number; y: number }, t: number): { x: number; y: number } {
+  const k = FREIO * (1 - Math.exp(-t / FREIO));
+  return { x: v.x * k, y: v.y * k };
+}
+
 /** Retângulo em pixels do quadro. */
 export type Retangulo = { x: number; y: number; w: number; h: number };
 

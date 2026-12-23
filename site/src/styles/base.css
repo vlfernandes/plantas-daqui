@@ -23,6 +23,12 @@ html {
      grudado (computador) */
   scroll-padding-bottom: var(--barra);
 }
+/* celular: refazer a página inteira a cada quadro da troca de cor trava; a cor entra de uma vez */
+@media (pointer: coarse) {
+  html {
+    transition: none;
+  }
+}
 @media (min-width: 64rem) {
   html {
     scroll-padding-top: var(--cabecalho);

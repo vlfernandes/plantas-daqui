@@ -7,6 +7,8 @@ import {
   encaixar,
   LIMIAR_ESTADO,
   limiarDoEstado,
+  deslize,
+  velocidadeFinal,
   limitar,
   nivelDaCaixa,
   zoomNoPonto,
@@ -226,5 +228,33 @@ describe('trilhaVisivel (a trilha "Brasil › Estado")', () => {
     expect(trilhaVisivel({ ...base, achado: true, celular: true })).toBe(false);
     expect(trilhaVisivel({ ...base, achado: true, celular: true, explorando: true })).toBe(true);
     expect(trilhaVisivel({ ...base, achado: true, celular: false })).toBe(true);
+  });
+});
+
+describe('inércia do arrasto com um dedo', () => {
+  it('velocidade pelas amostras dos últimos 80 ms, em px/ms', () => {
+    const v = velocidadeFinal(
+      [
+        { x: 0, y: 0, t: 0 },
+        { x: 500, y: 0, t: 100 }, // antiga: não conta
+        { x: 520, y: 10, t: 140 },
+        { x: 540, y: 20, t: 180 },
+      ],
+      185,
+    );
+    expect(v.x).toBeCloseTo(0.5);
+    expect(v.y).toBeCloseTo(0.25);
+  });
+  it('dedo parado antes de soltar, ou só uma amostra: sem deslize', () => {
+    expect(velocidadeFinal([{ x: 0, y: 0, t: 0 }, { x: 50, y: 0, t: 40 }], 200)).toEqual({ x: 0, y: 0 });
+    expect(velocidadeFinal([{ x: 0, y: 0, t: 0 }], 5)).toEqual({ x: 0, y: 0 });
+  });
+  it('desliza cada vez mais devagar e para', () => {
+    const v = { x: 1, y: 0 };
+    const [a, b, c] = [100, 200, 300].map((t) => deslize(v, t).x);
+    expect(a).toBeGreaterThan(0);
+    expect(b - a).toBeLessThan(a);
+    expect(c - b).toBeLessThan(b - a);
+    expect(deslize(v, 5000).x).toBeCloseTo(deslize(v, 9000).x, 3);
   });
 });

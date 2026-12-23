@@ -276,6 +276,10 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     -webkit-tap-highlight-color: transparent;
     cursor: grab;
   }
+  /* aproximado, um dedo move o mapa; a página rola por fora dele */
+  [data-interativo][data-perto] [data-mapa-svg] {
+    touch-action: none;
+  }
   [data-interativo][data-arrastando] [data-mapa-svg],
   [data-interativo][data-arrastando] .municipios :global(path) {
     cursor: grabbing;
