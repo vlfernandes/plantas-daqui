@@ -118,6 +118,11 @@ def test_endemica_do_catalogo():
     assert resumo_planta(_boa(), replace(ESPECIE, endemica=True), "x", {})["endemica"] is True
 
 
+def test_endemica_contestada_fica_sem_o_selo():
+    f = _boa().model_copy(update={"nome": "Jacaranda micrantha"})
+    assert resumo_planta(f, replace(ESPECIE, endemica=True), "x", {})["endemica"] is False
+
+
 def test_ameacada_vem_da_portaria_e_nao_do_alerta():
     f = _com(alertas=_alertas("ameacada"))
     assert resumo_planta(f, ESPECIE, "x", {})["ameacada"] is None

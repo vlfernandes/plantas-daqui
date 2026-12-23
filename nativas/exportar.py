@@ -32,6 +32,13 @@ def valor_fauna(ficha: Ficha) -> int:
 # Categorias da portaria que são "ameaçada de extinção" (extinta, quase ameaçada etc. não são)
 CATEGORIAS_AMEACADA = frozenset({"VU", "EN", "CR"})
 
+# A Flora dá como endêmicas do Brasil, mas há registro fora dele: ficam sem o selo "só existe no Brasil".
+ENDEMISMO_CONTESTADO = frozenset({
+    "Alstroemeria psittacina",  # Assis 2012: Argentina, Uruguai e Paraguai
+    "Heliconia farinosa",  # iNaturalist, grau de pesquisa: Misiones, Argentina
+    "Jacaranda micrantha",  # iNaturalist, grau de pesquisa: Misiones, Argentina
+})
+
 
 def tem_espinhos(ficha: Ficha) -> bool:
     """Só com alerta de espinhos (sempre citado). False é "não sabemos", nunca "não tem espinhos"."""
@@ -66,7 +73,7 @@ def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
         "calcada_fio_ok": fio_ok, "calcada_largura_min": largura_min,
         "fauna": valor_fauna(ficha),
         "ameacada": categoria if categoria in CATEGORIAS_AMEACADA else None,
-        "endemica": especie.endemica, "espinhos": tem_espinhos(ficha),
+        "endemica": especie.endemica and ficha.nome not in ENDEMISMO_CONTESTADO, "espinhos": tem_espinhos(ficha),
         "cresce_rapido": ficha.crescimento.tem_valor and ficha.crescimento.valor == "rapido",
     }
 
