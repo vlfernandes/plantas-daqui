@@ -3,6 +3,7 @@
 // (developers.facebook.com, "Link previews"); há relatos de prévia que some acima de 300 KB.
 // Por isso: "large" (1024 px) se couber em 300 KB; senão "medium" (500 px). Foto em pé cujo
 // "medium" tem menos de 300 px de largura: "large" até 600 KB.
+// Se nem assim a principal chega a 300 px, mede as outras fotos da ficha até achar uma que chegue.
 // Só baixa o começo de cada arquivo. Foto já medida não é pedida de novo.
 // Uso: node scripts/medir_fotos.mjs   → site/dados/fotos-previa.json { "<id>": ["large", largura, altura] }
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -74,26 +75,38 @@ async function principal() {
     if (!/^\d+\.json$/.test(f)) continue;
     for (const e of ler(join(dados, 'catalogo', f))) if (e.foto) urls.add(e.foto.url);
   }
+  const principais = readdirSync(join(dados, 'plantas')).map((f) => ler(join(dados, 'plantas', f)).fotos);
   const antes = existsSync(saida) ? ler(saida) : {};
   const depois = {};
   const fila = [...urls].filter((u) => PADRAO.test(u));
   let falhas = 0;
-  async function trabalhar() {
-    for (let u = fila.pop(); u; u = fila.pop()) {
-      const id = PADRAO.exec(u)[1];
-      if (antes[id]) { depois[id] = antes[id]; continue; }
-      try {
-        const grande = await medir(u.replace('/medium.', '/large.'));
-        if (grande.bytes <= FOLGA) { depois[id] = ['large', ...grande.d]; continue; }
-        const media = await medir(u);
-        depois[id] = media.d[0] < LARGURA_MIN && grande.bytes < MAXIMO ? ['large', ...grande.d] : ['medium', ...media.d];
-      } catch (e) {
-        falhas += 1;
-        console.error(String(e));
-      }
+  async function escolher(u) {
+    const id = PADRAO.exec(u)[1];
+    if (depois[id]) return;
+    if (antes[id]) { depois[id] = antes[id]; return; }
+    try {
+      const grande = await medir(u.replace('/medium.', '/large.'));
+      if (grande.bytes <= FOLGA) { depois[id] = ['large', ...grande.d]; return; }
+      const media = await medir(u);
+      depois[id] = media.d[0] < LARGURA_MIN && grande.bytes < MAXIMO ? ['large', ...grande.d] : ['medium', ...media.d];
+    } catch (e) {
+      falhas += 1;
+      console.error(String(e));
     }
   }
+  async function trabalhar() {
+    for (let u = fila.pop(); u; u = fila.pop()) await escolher(u);
+  }
   await Promise.all(Array.from({ length: 12 }, trabalhar));
+  // Principal ainda estreita: mede as outras da ficha até achar uma que sirva (lib/seo.ts::fotoDaPrevia).
+  const estreita = (f) => (depois[PADRAO.exec(f.url)?.[1]]?.[1] ?? 0) < LARGURA_MIN;
+  for (const [principal, ...outras] of principais) {
+    if (!principal || !PADRAO.test(principal.url) || !estreita(principal)) continue;
+    for (const f of outras.filter((x) => PADRAO.test(x.url))) {
+      await escolher(f.url);
+      if (!estreita(f)) break;
+    }
+  }
   const linhas = Object.keys(depois).sort((a, b) => a - b).map((id) => `"${id}":${JSON.stringify(depois[id])}`);
   writeFileSync(saida, `{\n${linhas.join(',\n')}\n}\n`);
   console.log(`${linhas.length} fotos medidas, ${falhas} falhas`);

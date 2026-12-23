@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerCatalogo } from '../src/lib/catalogo';
 import { dadosFicha, dadosImagem, dadosSite, serializar } from '../src/lib/dadosEstruturados';
-import { absoluta, descricaoEspecie, descricaoFicha, imagemDaFoto, listaE, noSitemap, tituloEspecie } from '../src/lib/seo';
+import { absoluta, descricaoEspecie, descricaoFicha, fotoDaPrevia, imagemDaFoto, listaE, noSitemap, tituloEspecie } from '../src/lib/seo';
 import { gerarSitemaps } from '../src/lib/sitemap';
 import type { EspecieCatalogo, Foto, PlantaCompleta } from '../src/lib/tipos';
 
@@ -83,6 +83,28 @@ describe('imagem da prévia', () => {
   });
   it('foto não medida: medium, sem dimensões', () => {
     expect(imagemDaFoto(foto, 'Ipê', {})).toEqual({ url: foto.url, alt: 'Ipê. Foto: Ana Silva · CC BY' });
+  });
+});
+
+describe('foto da prévia', () => {
+  const n = (i: number) => ({ ...foto, url: foto.url.replace(/photos\/\d+/, `photos/${i}`) });
+  const fotos = [n(1), n(2), n(3)];
+  it('a principal, se tem largura ou ainda não foi medida', () => {
+    expect(fotoDaPrevia(fotos, { 1: ['medium', 300, 500] })).toBe(fotos[0]);
+    expect(fotoDaPrevia(fotos, {})).toBe(fotos[0]);
+    expect(fotoDaPrevia([], {})).toBeUndefined();
+  });
+  it('principal estreita: a primeira das outras com 300 px; sem nenhuma, ela mesma', () => {
+    expect(fotoDaPrevia(fotos, { 1: ['medium', 281, 500], 2: ['medium', 290, 500], 3: ['large', 768, 1024] })).toBe(fotos[2]);
+    expect(fotoDaPrevia(fotos, { 1: ['medium', 281, 500] })).toBe(fotos[0]);
+  });
+  it('nenhuma ficha fica com prévia estreita', () => {
+    const pasta = join(__dirname, '../dados/plantas');
+    for (const f of readdirSync(pasta)) {
+      const p = JSON.parse(readFileSync(join(pasta, f), 'utf-8'));
+      const previa = fotoDaPrevia(p.fotos);
+      if (previa) expect(imagemDaFoto(previa, p.popular).largura ?? 300, p.slug).toBeGreaterThanOrEqual(300);
+    }
   });
 });
 

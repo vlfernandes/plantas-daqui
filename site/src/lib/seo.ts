@@ -106,6 +106,9 @@ export const noSitemap = (e: Pick<EspecieCatalogo, 'curada' | 'populares' | 'bio
 
 /* ---------- imagem da prévia ---------- */
 
+/** Mínimo do WhatsApp; o mesmo de scripts/medir_fotos.mjs. */
+const LARGURA_MIN_PREVIA = 300;
+
 export type ImagemPrevia = { url: string; alt: string; largura?: number; altura?: number };
 
 const medidas = medidasJson as unknown as Record<string, ['large' | 'medium', number, number]>;
@@ -120,6 +123,17 @@ export function imagemDaFoto(foto: Foto, nome: string, tabela = medidas): Imagem
   const medida = tabela[/\/photos\/(\d+)\//.exec(foto.url)?.[1] ?? ''];
   if (!medida) return { url: foto.url, alt };
   return { url: fotoNoTamanho(foto.url, medida[0]), alt, largura: medida[1], altura: medida[2] };
+}
+
+/**
+ * A foto da ficha que vai para a prévia: a principal, ou, se ela for estreita demais para o WhatsApp,
+ * a primeira das outras que serve (scripts/medir_fotos.mjs mede as candidatas nesse caso).
+ */
+export function fotoDaPrevia(fotos: readonly Foto[], tabela = medidas): Foto | undefined {
+  const largura = (f: Foto) => tabela[/\/photos\/(\d+)\//.exec(f.url)?.[1] ?? '']?.[1];
+  const [principal, ...outras] = fotos;
+  if (!principal || (largura(principal) ?? LARGURA_MIN_PREVIA) >= LARGURA_MIN_PREVIA) return principal;
+  return outras.find((f) => (largura(f) ?? 0) >= LARGURA_MIN_PREVIA) ?? principal;
 }
 
 /** site/public/previa.png, desenhada por scripts/gerar_imagem_previa.mjs. Sem SITE_URL não há URL completa. */
