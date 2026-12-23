@@ -222,6 +222,12 @@ Com a cidade escolhida, a ação forte da tela é só a do cartão (o botão do 
 ### Linha de planta
 Foto quadrada de 4.5rem com fio (quadro vazio de mapa quando falta foto), nome popular, científico, selos, porte e luz, crédito. Fio entre linhas; hover em `--bioma-claro`; foco com contorno interno.
 
+### Fotos da planta
+Na ficha, a principal leva a etiqueta "Ver as 10 fotos"; as outras ficam em "Mais fotos", numa fileira que desliza de lado (grade a partir de 60rem), cada uma com o crédito. No Explorar, o quadro da foto desliza de lado, com o contador "3 de 10" no canto e setas só com mouse.
+
+### Visualizador
+Tela cheia em tinta, a única superfície escura do site: contador e X em cima, foto inteira no meio, crédito e link embaixo (deitado, tudo na faixa de cima). Setas só com mouse; no toque, desliza-se. Voltar, Esc e X fecham.
+
 ### Selos
 Quadrinho de 1.875rem, fio de 1 px, ícone de traço único de 1.75 na cor do texto, com texto oculto para leitor de tela e `title`. O selo de calçada alarga para mostrar a condição escrita.
 

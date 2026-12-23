@@ -12,6 +12,7 @@ import QuemAlimenta, { type GrupoFauna } from '../../components/QuemAlimenta.ast
 import RefNotas from '../../components/RefNotas.astro';
 import Selos from '../../components/Selos.astro';
 import SimbolosFicha from '../../components/SimbolosFicha.astro';
+import Visualizador from '../../components/Visualizador.astro';
 import Variedades from '../../components/Variedades.astro';
 import fontesJson from '../../../dados/fontes.json';
 import { slugBioma } from '../../lib/biomas';
@@ -27,7 +28,8 @@ import {
   variedadesDaFicha,
 } from '../../lib/ficha';
 import { dadosFicha } from '../../lib/dadosEstruturados';
-import { absoluta, descricaoFicha, imagemDaFoto } from '../../lib/seo';
+import { linkGoogleImagens } from '../../lib/galeria';
+import { absoluta, descricaoFicha, fotoDaPrevia, imagemDaFoto } from '../../lib/seo';
 import { url } from '../../lib/rotas';
 import type { Campo, Fonte, PlantaCompleta } from '../../lib/tipos';
 
@@ -120,7 +122,8 @@ const selos = [
 ].filter((s): s is { id: string; curto: string; completo: string } => Boolean(s));
 const estados = [...p.estados].sort((a, b) => a.localeCompare(b));
 const fotoPrincipal = p.fotos[0] ?? p.foto;
-const outrasFotos = p.fotos.slice(1, 5);
+const outrasFotos = p.fotos.slice(1);
+const previa = fotoDaPrevia(p.fotos) ?? fotoPrincipal;
 const nome = maiuscula(p.popular);
 
 /* ----- seções inteiras sem dado com fonte: uma linha só, sem quadro de alerta vazio ----- */
@@ -156,7 +159,7 @@ const dados = pagina
   dados={dados}
   rotuloBioma={false}
   biomasTinta={p.biomas.map(slugBioma)}
-  imagem={fotoPrincipal ? imagemDaFoto(fotoPrincipal, tituloFicha(p)) : undefined}
+  imagem={previa ? imagemDaFoto(previa, tituloFicha(p)) : undefined}
 >
   <Selos />
   <SimbolosFicha />
@@ -170,7 +173,15 @@ const dados = pagina
 
     <header class="topo">
       <div class="foto">
-        <FotoComCredito foto={fotoPrincipal} nome={nome} cientifico={p.cientifico} slug={p.slug} principal />
+        <FotoComCredito
+          foto={fotoPrincipal}
+          nome={nome}
+          cientifico={p.cientifico}
+          slug={p.slug}
+          principal
+          ampliar
+          convite={outrasFotos.length > 0 ? `Ver as ${p.fotos.length} fotos` : undefined}
+        />
       </div>
 
       <div class="identidade">
@@ -311,23 +322,28 @@ const dados = pagina
       </div>
     </div>
 
-    {
-      outrasFotos.length > 0 && (
-        <section class="mais-fotos" aria-labelledby="titulo-fotos">
-          <h2 id="titulo-fotos" class="rotulo-secao">Mais fotos</h2>
+    <section class="mais-fotos" aria-labelledby="titulo-fotos">
+      <h2 id="titulo-fotos" class="rotulo-secao">Mais fotos</h2>
+      {
+        outrasFotos.length > 0 && (
           <ul>
             {outrasFotos.map((foto) => (
               <li>
-                <FotoComCredito foto={foto} nome={nome} cientifico={p.cientifico} slug={p.slug} />
+                <FotoComCredito foto={foto} nome={nome} cientifico={p.cientifico} slug={p.slug} ampliar />
               </li>
             ))}
           </ul>
-        </section>
-      )
-    }
+        )
+      }
+      <p class="fora">
+        <a href={linkGoogleImagens(p.cientifico)} target="_blank" rel="noopener">Ver mais no Google Imagens</a>
+        <span>Abre outro site. Lá ninguém conferiu se a planta da foto é esta.</span>
+      </p>
+    </section>
 
     <NotasFonte notas={notas.lista()} fontes={fontes} />
   </article>
+  {fotoPrincipal && <Visualizador />}
 </Base>
 
 <script>
@@ -659,22 +675,59 @@ const dados = pagina
     letter-spacing: var(--espaco-rotulo);
     margin-bottom: var(--e-3);
   }
+  .mais-fotos {
+    min-width: 0;
+  }
+  /* celular e tablet: uma fileira que desliza de lado, de ponta a ponta da tela */
   .mais-fotos ul {
-    margin: 0;
-    padding: 0;
+    /* prende os textos ocultos (absolutos) à fileira: soltos, alargavam a página */
+    position: relative;
+    margin: 0 calc(var(--margem) * -1);
+    padding: 0 var(--margem);
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: min(66vw, 17rem);
     gap: var(--e-4);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: var(--margem);
+    scrollbar-width: none;
   }
-
-  @media (min-width: 48rem) {
-    .mais-fotos ul {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
+  .mais-fotos li {
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+  .mais-fotos :global(a.quadro:focus-visible) {
+    outline-offset: -3px;
+  }
+  .fora {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: var(--e-4);
+    max-width: none;
+    margin-top: var(--e-2);
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+  .fora a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    font-size: var(--t-corpo);
+    font-weight: 700;
   }
 
   @media (min-width: 60rem) {
+    .mais-fotos ul {
+      margin: 0;
+      padding: 0;
+      grid-auto-flow: row;
+      grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+      overflow: visible;
+    }
     .ficha {
       padding-top: var(--e-6);
       gap: var(--e-7);

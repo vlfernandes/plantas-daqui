@@ -76,6 +76,20 @@ const urlCanonica =
         </script>
       )
     }
+    {
+      !leve && (
+        // Antes do roteador, na mesma ordem em que o navegador avisa: quem cancelar "voltar-local" trata o
+        // voltar sozinho, e o roteador não refaz a página (scripts/visualizador.ts).
+        <script is:inline>
+          if (!window.voltarLocal) {
+            window.voltarLocal = true;
+            addEventListener('popstate', function (e) {
+              if (!dispatchEvent(new Event('voltar-local', { cancelable: true }))) e.stopImmediatePropagation();
+            });
+          }
+        </script>
+      )
+    }
     {!leve && <ClientRouter />}
   </head>
   <body>

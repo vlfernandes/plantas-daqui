@@ -1,0 +1,194 @@
+---
+// Visualizador de fotos da ficha: tela cheia, uma foto por vez, com o crédito embaixo. As fotos vêm dos
+// links [data-foto] da página (scripts/visualizador.ts). Sem JS, esses links abrem a foto grande.
+---
+
+<dialog class="visualizador" data-visualizador aria-label="Fotos">
+  <p class="conta rotulo" data-v-conta aria-live="polite"></p>
+  <button class="fechar" type="button" data-v-fechar aria-label="Fechar" autofocus>
+    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m4.5 4.5 11 11m0-11-11 11"></path></svg>
+  </button>
+  <div class="palco">
+    <div class="trilho" data-v-trilho tabindex="-1"></div>
+    <button class="seta antes" type="button" data-v-passo="-1" aria-label="Foto anterior">
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4.5 7 10l5.5 5.5"></path></svg>
+    </button>
+    <button class="seta depois" type="button" data-v-passo="1" aria-label="Próxima foto">
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5"></path></svg>
+    </button>
+  </div>
+  <p class="credito">
+    <span data-v-credito></span>
+    <a data-v-origem rel="noopener">ver no iNaturalist</a>
+  </p>
+</dialog>
+
+<script>
+  import '../scripts/visualizador';
+</script>
+
+<style>
+  .visualizador {
+    --fio-claro: 1px solid color-mix(in oklab, var(--papel-claro) 38%, var(--tinta));
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px)
+      env(safe-area-inset-left, 0px);
+    border: 0;
+    background: var(--tinta);
+    color: var(--papel-claro);
+    overflow: hidden;
+  }
+  .visualizador[open] {
+    display: grid;
+    grid-template: 'conta fechar' auto 'palco palco' minmax(0, 1fr) 'credito credito' auto / minmax(0, 1fr) auto;
+    align-items: center;
+    animation: surgir var(--dur-curta) var(--ease-saida);
+  }
+  .visualizador::backdrop {
+    background: var(--tinta);
+  }
+  @keyframes surgir {
+    from {
+      opacity: 0;
+    }
+  }
+  /* a página de trás não rola */
+  :global(html:has(.visualizador[open])) {
+    overflow: hidden;
+  }
+  .visualizador :focus-visible {
+    outline-color: var(--papel-claro);
+    outline-offset: -5px;
+  }
+
+  .conta {
+    grid-area: conta;
+    padding-inline: var(--e-4);
+    font-size: 1rem;
+    font-variant-numeric: tabular-nums;
+  }
+  button {
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: var(--tinta);
+    color: inherit;
+    cursor: pointer;
+  }
+  .fechar {
+    grid-area: fechar;
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+  button:hover {
+    background: var(--papel-claro);
+    color: var(--tinta);
+  }
+  svg {
+    width: 1.75rem;
+    height: 1.75rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: square;
+  }
+
+  .palco {
+    grid-area: palco;
+    position: relative;
+    height: 100%;
+    min-height: 0;
+  }
+  .trilho {
+    display: flex;
+    height: 100%;
+    overflow: auto hidden;
+    overscroll-behavior: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .trilho::-webkit-scrollbar {
+    display: none;
+  }
+  /* foto ampliada com os dedos: o arrasto anda pela foto, não troca de foto */
+  .trilho[data-ampliado] {
+    overflow: hidden;
+    overscroll-behavior: auto;
+  }
+  .trilho > :global(div) {
+    flex: 0 0 100%;
+    display: grid;
+    place-items: center;
+    height: 100%;
+    /* a miniatura, já baixada, segura o lugar até a grande chegar */
+    background: center / contain no-repeat;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  .trilho :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+  }
+
+  .seta {
+    position: absolute;
+    top: calc(50% - 1.75rem);
+    width: 3.5rem;
+    height: 3.5rem;
+    border: var(--fio-claro);
+  }
+  .seta.antes {
+    left: var(--e-4);
+  }
+  .seta.depois {
+    right: var(--e-4);
+  }
+  .seta[aria-disabled='true'] {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .seta[aria-disabled='true']:focus-visible {
+    opacity: 0.5;
+  }
+  /* no toque, desliza-se */
+  @media (pointer: coarse) {
+    .seta {
+      display: none;
+    }
+  }
+
+  .credito {
+    grid-area: credito;
+    /* sem quebra entre os dois: a altura da faixa não muda de uma foto para outra */
+    display: flex;
+    align-items: center;
+    column-gap: var(--e-4);
+    max-width: none;
+    padding: var(--e-1) var(--e-4);
+    font-size: var(--t-pequeno);
+    line-height: 1.3;
+  }
+  .credito a {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    color: inherit;
+  }
+
+  /* deitado: tudo numa faixa só, a altura fica para a foto */
+  @media (max-height: 30rem) and (orientation: landscape) {
+    .visualizador[open] {
+      grid-template: 'conta credito fechar' auto 'palco palco palco' minmax(0, 1fr) / auto minmax(0, 1fr) auto;
+    }
+  }
+</style>
