@@ -1,22 +1,20 @@
 ---
-// Explorar: as plantas com ficha em fotos grandes, uma depois da outra. O HTML já traz todas
-// (funciona sem JS, na ordem da fauna); a ilha (scripts/explorar.ts) põe as não vistas primeiro,
-// num embaralhamento novo a cada abertura, e marca como vista a foto que passou pela tela.
-// Cada cartão traz os selos verdadeiros da planta (lib/explorar.ts selosExplorar), com os ícones da ficha.
+// Explorar: as plantas com ficha em fotos grandes, uma depois da outra. A página traz os dados de todas
+// e um molde de cartão; a ilha (scripts/explorar.ts) monta aos poucos, conforme a pessoa desce, com as não
+// vistas primeiro, num embaralhamento novo a cada abertura, e marca como vista a foto que passou pela tela.
+// Os 348 cartões prontos no HTML (15 mil elementos) travavam o celular ao entrar e ao sair da aba.
+// Sem JS, a lista simples de links. Cada cartão traz os selos verdadeiros da planta, com os ícones da ficha.
 import Base from '../layouts/Base.astro';
 import Selos from '../components/Selos.astro';
 import SimbolosFicha from '../components/SimbolosFicha.astro';
 import curadasJson from '../../dados/curadas.json';
-import { BIOMAS, slugBioma } from '../lib/biomas';
-import { selosExplorar } from '../lib/explorar';
+import { cartaoExplorar } from '../lib/explorar';
 import { url } from '../lib/rotas';
-import { creditoFoto, fotoNoTamanho, srcsetFoto } from '../lib/rotulos';
 import type { PlantaResumo } from '../lib/tipos';
 
 const curadas = curadasJson as PlantaResumo[];
-const regiao = (estados: string[]) =>
-  estados.length <= 6 ? [...estados].sort().join(' · ') : `em ${estados.length} estados`;
-const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.includes(b.nome));
+// "<" escapado: o texto não pode fechar o <script>
+const dados = JSON.stringify(curadas.map(cartaoExplorar)).replaceAll('<', '\u003c');
 ---
 
 <Base
@@ -32,80 +30,63 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
       <p class="contagem rotulo" data-x-contagem hidden></p>
     </header>
 
-    <ol class="sequencia" data-x-lista>
-      {
-        curadas.map((p) => {
-          const bs = ordemBiomas(p.biomas);
-          const selos = selosExplorar(p);
-          return (
-            <li class="item" data-slug={p.slug} data-bioma={bs[0]?.slug}>
-              <a class="ligacao" href={url(`planta/${p.slug}/`)}>
-                <span class="quadro">
-                  {p.foto ? (
-                    <img
-                      src={fotoNoTamanho(p.foto.url, 'large')}
-                      srcset={srcsetFoto(p.foto.url)}
-                      sizes="(min-width: 64rem) 56rem, 100vw"
-                      alt=""
-                      width="1024"
-                      height="768"
-                      loading="lazy"
-                      decoding="async"
-                      data-x-foto
-                    />
-                  ) : (
-                    <span class="sem-foto rotulo">Ainda sem foto com licença aberta</span>
-                  )}
-                </span>
-                <span class="legenda">
-                  <span class="nome">{p.popular}</span>
-                  <span class="cientifico">{p.cientifico}</span>
-                  <span class="lugar">
-                    <span class="biomas">
-                      {bs.map((b) => (
-                        <span class="bioma" data-bioma={b.slug}>
-                          <span class="amostra" aria-hidden="true" />
-                          {b.nome}
-                        </span>
-                      ))}
-                    </span>
-                    <span class="estados">{regiao(p.estados)}</span>
-                  </span>
-                  {selos.length > 0 && (
-                    <span class="selos">
-                      {selos.map((s) => (
-                        <span class="selo-cartao" title={s.completo}>
-                          <svg class="selo-icone" aria-hidden="true" focusable="false">
-                            <use href={`#${s.simbolo}`} />
-                          </svg>
-                          <span aria-hidden="true">{s.curto}</span>
-                          <span class="visualmente-oculto">{s.completo}</span>
-                        </span>
-                      ))}
-                    </span>
-                  )}
-                  <span class="vista" data-x-vista hidden>
-                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                      <path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z" />
-                      <circle cx="12" cy="12" r="2.8" />
-                    </svg>
-                    Já vista
-                  </span>
-                </span>
-              </a>
-              {p.foto && (
-                <p class="credito">
-                  <span>{creditoFoto(p.foto)}</span>
-                  <a href={p.foto.origem} rel="noopener">
-                    ver no iNaturalist<span class="visualmente-oculto"> (foto de {p.popular})</span>
-                  </a>
-                </p>
-              )}
-            </li>
-          );
-        })
-      }
-    </ol>
+    <ol class="sequencia" data-x-lista data-ficha={url('planta/')}></ol>
+    <script is:inline type="application/json" data-x-dados set:html={dados} />
+
+    <template data-x-molde>
+      <li class="item">
+        <a class="ligacao">
+          <span class="quadro">
+            <img
+              sizes="(min-width: 64rem) 56rem, 100vw"
+              alt=""
+              width="1024"
+              height="768"
+              loading="lazy"
+              decoding="async"
+              data-x-foto
+            />
+            <span class="sem-foto rotulo" data-x-sem-foto>Ainda sem foto com licença aberta</span>
+          </span>
+          <span class="legenda">
+            <span class="nome" data-x-nome></span>
+            <span class="cientifico" data-x-cientifico></span>
+            <span class="lugar">
+              <span class="biomas" data-x-biomas>
+                <span class="bioma"><span class="amostra" aria-hidden="true"></span><span data-x-texto></span></span>
+              </span>
+              <span class="estados" data-x-estados></span>
+            </span>
+            <span class="selos" data-x-selos>
+              <span class="selo-cartao">
+                <svg class="selo-icone" aria-hidden="true" focusable="false"><use></use></svg>
+                <span aria-hidden="true" data-x-curto></span>
+                <span class="visualmente-oculto" data-x-completo></span>
+              </span>
+            </span>
+            <span class="vista" data-x-vista hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z"></path>
+                <circle cx="12" cy="12" r="2.8"></circle>
+              </svg>
+              Já vista
+            </span>
+          </span>
+        </a>
+        <p class="credito" data-x-credito>
+          <span data-x-autor></span>
+          <a rel="noopener">
+            ver no iNaturalist<span class="visualmente-oculto" data-x-foto-de></span>
+          </a>
+        </p>
+      </li>
+    </template>
+
+    <noscript>
+      <ul class="simples">
+        {curadas.map((p) => <li><a href={url(`planta/${p.slug}/`)}>{p.popular}</a></li>)}
+      </ul>
+    </noscript>
 
     <section class="fim" aria-labelledby="titulo-fim">
       <h2 id="titulo-fim">Fim do mapa</h2>
@@ -156,6 +137,13 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+  /* antes de a ilha montar os cartões, o fim da página não aparece no lugar deles */
+  .sequencia:empty {
+    min-height: 100svh;
+  }
+  .simples {
+    columns: 16rem;
   }
 
   .item {
@@ -332,6 +320,12 @@ const ordemBiomas = (bs: PlantaResumo['biomas']) => BIOMAS.filter((b) => bs.incl
     padding: var(--e-5) var(--e-4);
     border: var(--fio);
     background: var(--papel-claro);
+  }
+  /* Com cartões por montar, nada vem depois da lista: a rolagem que assenta grudaria no rodapé e o
+     seguiria para baixo a cada lote. */
+  [data-falta] .fim,
+  :global(html:has([data-explorar][data-falta]) .rodape) {
+    display: none;
   }
   .fim h2 {
     font-size: var(--t-h2);

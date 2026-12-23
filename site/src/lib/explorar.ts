@@ -1,7 +1,8 @@
 // Ordem do explorar: as não vistas primeiro, cada grupo embaralhado de um jeito estável pela
 // semente. A semente e os vistos do começo ficam guardados na entrada do histórico: voltar a ela
 // repete a ordem; abrir de novo (link, endereço, recarregar) sorteia outra.
-import { textoLuz, textoPorte } from './rotulos';
+import { BIOMAS } from './biomas';
+import { creditoFoto, textoLuz, textoPorte } from './rotulos';
 import type { PlantaResumo } from './tipos';
 
 /** Gerador pseudoaleatório pequeno e determinístico (mulberry32). */
@@ -77,4 +78,37 @@ export function selosExplorar(p: PlantaResumo): SeloExplorar[] {
     },
   ];
   return s.filter((x): x is SeloExplorar => Boolean(x));
+}
+
+/** O que um cartão do explorar mostra, já em texto: vai dentro da página e a ilha monta o cartão. */
+export type CartaoExplorar = {
+  slug: string;
+  nome: string;
+  cientifico: string;
+  foto: { url: string; credito: string; origem: string } | null;
+  /** Slugs, na ordem dos biomas do site. */
+  biomas: string[];
+  estados: string;
+  selos: SeloExplorar[];
+};
+
+export function cartaoExplorar(p: PlantaResumo): CartaoExplorar {
+  return {
+    slug: p.slug,
+    nome: p.popular,
+    cientifico: p.cientifico,
+    foto: p.foto && { url: p.foto.url, credito: creditoFoto(p.foto), origem: p.foto.origem },
+    biomas: BIOMAS.filter((b) => p.biomas.includes(b.nome)).map((b) => b.slug),
+    estados: p.estados.length <= 6 ? [...p.estados].sort().join(' · ') : `em ${p.estados.length} estados`,
+    selos: selosExplorar(p),
+  };
+}
+
+/** Quantos cartões entram de cada vez: a página inteira (348 plantas) travava o celular ao trocar de aba. */
+export const LOTE_EXPLORAR = 6;
+
+/** Quantos cartões montar ao abrir: um lote, ou os que já estavam montados quando se volta à página. */
+export function quantosMontar(guardado: unknown, total: number): number {
+  const n = typeof guardado === 'number' && Number.isInteger(guardado) ? guardado : 0;
+  return Math.min(total, Math.max(LOTE_EXPLORAR, n));
 }

@@ -11,6 +11,7 @@ import BarraAbas from '../components/BarraAbas.astro';
 import Cabecalho from '../components/Cabecalho.astro';
 import CurvasDeNivel from '../components/CurvasDeNivel.astro';
 import Rodape from '../components/Rodape.astro';
+import TrocaDeAbas from '../components/TrocaDeAbas.astro';
 import { slugBioma } from '../lib/biomas';
 import type { Bioma } from '../lib/tipos';
 
@@ -82,5 +83,6 @@ const urlCanonica =
       <slot />
     </main>
     <Rodape />
+    {!leve && <TrocaDeAbas />}
   </body>
 </html>
