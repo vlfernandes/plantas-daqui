@@ -48,7 +48,7 @@ const relevo = foto || semRelevo ? null : gerarCurvas({ largura: 400, altura: 30
           height="375"
           loading={principal ? 'eager' : 'lazy'}
           fetchpriority={principal ? 'high' : undefined}
-          decoding="async"
+          decoding={principal ? 'sync' : 'async'}
           transition:name={nomeTransicao}
         />
         {convite && <span class="convite rotulo">{convite}</span>}
