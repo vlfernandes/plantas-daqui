@@ -8,7 +8,7 @@
 // Junto vai quantos cartões estavam montados, para a rolagem de antes caber na página de novo.
 import { marcarVisto, vistos } from '../lib/aparelho';
 import { BIOMAS } from '../lib/biomas';
-import { LOTE_EXPLORAR, ordemExplorar, quantosMontar, sessaoExplorar, type CartaoExplorar } from '../lib/explorar';
+import { abrirSelos, LOTE_EXPLORAR, ordemExplorar, quantosMontar, sessaoExplorar, type CartaoExplorar } from '../lib/explorar';
 import { abrirFoto, indiceVisivel, passar, textoContador, vizinhas } from '../lib/galeria';
 import { fotoNoTamanho, srcsetFoto } from '../lib/rotulos';
 import { q } from './lugar';
@@ -113,11 +113,16 @@ function montar(molde: HTMLTemplateElement, c: CartaoExplorar, fichas: string): 
     }),
   );
 
+  const { ameaca, selos: lista } = abrirSelos(c.selos);
+  const faixa = e('[data-x-ameaca]');
+  if (ameaca) q(faixa, '[data-x-completo]').textContent = ameaca.completo;
+  else faixa.remove();
+
   const selos = e('[data-x-selos]');
   const selo = selos.firstElementChild as HTMLElement;
-  if (c.selos.length === 0) selos.remove();
+  if (lista.length === 0) selos.remove();
   selos.replaceChildren(
-    ...c.selos.map((s) => {
+    ...lista.map((s) => {
       const el = selo.cloneNode(true) as HTMLElement;
       el.title = s.completo;
       q<SVGUseElement>(el, 'use').setAttribute('href', `#${s.simbolo}`);

@@ -4,6 +4,7 @@
 import { BIOMAS } from './biomas';
 import { compactarFoto, type FotoVista } from './galeria';
 import { textoLuz, textoPorte } from './rotulos';
+import { SELO_BRASIL, SELO_ESPINHOS, SELO_RAPIDO, seloAmeacada, type SeloTexto } from './selos';
 import type { Foto, PlantaResumo } from './tipos';
 
 /** Gerador pseudoaleatório pequeno e determinístico (mulberry32). */
@@ -60,25 +61,60 @@ export function sessaoExplorar(guardada: unknown, vistosAgora: string[], rand: (
   return { semente: novaSemente(rand), vistos: [...vistosAgora], nova: true };
 }
 
-/** Selo do cartão: id do <symbol> (Selos.astro / SimbolosFicha.astro), texto curto e por extenso. */
-export type SeloExplorar = { simbolo: string; curto: string; completo: string };
+/** Quantos selos cabem no cartão sem encolher a foto em 360x640; o resto está na ficha. */
+export const LIMITE_SELOS = 4;
 
-/** Selos do cartão do explorar: só o que é verdadeiro no resumo (nada de "sem dados" aqui). */
-export function selosExplorar(p: PlantaResumo): SeloExplorar[] {
-  const s: (SeloExplorar | false)[] = [
-    p.frutifera === true && { simbolo: 'selo-fruta', curto: 'fruta comestível', completo: 'Fruta comestível' },
-    p.abelhas && { simbolo: 'selo-abelhas', curto: 'abelhas', completo: 'Atrai abelhas' },
-    p.aves && { simbolo: 'selo-aves', curto: 'aves', completo: 'Atrai aves' },
-    p.borboletas && { simbolo: 'ficha-borboletas', curto: 'borboletas', completo: 'Atrai borboletas' },
-    p.porte_m !== null && { simbolo: 'ficha-porte', curto: textoPorte(p.porte_m), completo: `Porte: ${textoPorte(p.porte_m)}` },
-    !!p.luz?.length && { simbolo: 'ficha-luz', curto: textoLuz(p.luz), completo: `Luz: ${textoLuz(p.luz)}` },
-    (p.vaso_ou_chao === 'vaso' || p.vaso_ou_chao === 'ambos') && {
-      simbolo: 'ficha-vaso',
-      curto: 'vaso',
-      completo: 'Pode ir em vaso',
-    },
-  ];
-  return s.filter((x): x is SeloExplorar => Boolean(x));
+/** Selos fixos do cartão, pelo código de uma letra. Porte e luz levam o valor junto: "p3.5", "lsm". */
+const FIXOS: Record<string, SeloTexto> = {
+  e: SELO_ESPINHOS,
+  b: { ...SELO_BRASIL, curto: 'só no Brasil' },
+  r: SELO_RAPIDO,
+  f: { simbolo: 'selo-fruta', curto: 'fruta comestível', completo: 'Fruta comestível' },
+  m: { simbolo: 'selo-abelhas', curto: 'abelhas', completo: 'Atrai abelhas' },
+  a: { simbolo: 'selo-aves', curto: 'aves', completo: 'Atrai aves' },
+  v: { simbolo: 'ficha-vaso', curto: 'vaso', completo: 'Pode ir em vaso' },
+  o: { simbolo: 'ficha-borboletas', curto: 'borboletas', completo: 'Atrai borboletas' },
+};
+const LUZ: Record<string, string> = { s: 'sol_pleno', m: 'meia_sombra', o: 'sombra' };
+const letraLuz = (luz: string) => Object.keys(LUZ).find((k) => LUZ[k] === luz) ?? '';
+
+/**
+ * Selos do cartão em códigos ("VU b r f m"), só o que é verdadeiro no resumo. Vão os primeiros
+ * LIMITE_SELOS, nesta ordem; a categoria de ameaça tem lugar próprio no cartão e não conta.
+ */
+export function selosExplorar(p: PlantaResumo): string {
+  const s = [
+    p.espinhos && 'e',
+    p.endemica && 'b',
+    p.cresce_rapido && 'r',
+    p.frutifera === true && 'f',
+    p.abelhas && 'm',
+    p.aves && 'a',
+    p.porte_m !== null && `p${p.porte_m}`,
+    !!p.luz?.length && `l${p.luz.map(letraLuz).join('')}`,
+    (p.vaso_ou_chao === 'vaso' || p.vaso_ou_chao === 'ambos') && 'v',
+    p.borboletas && 'o',
+  ].filter((x): x is string => Boolean(x));
+  return [...(p.ameacada ? [p.ameacada] : []), ...s.slice(0, LIMITE_SELOS)].join(' ');
+}
+
+function abrirSelo(codigo: string): SeloTexto {
+  if (codigo[0] === 'p') {
+    const curto = textoPorte(Number(codigo.slice(1)));
+    return { simbolo: 'ficha-porte', curto, completo: `Porte: ${curto}` };
+  }
+  if (codigo[0] === 'l') {
+    const curto = textoLuz([...codigo.slice(1)].map((k) => LUZ[k]));
+    return { simbolo: 'ficha-luz', curto, completo: `Luz: ${curto}` };
+  }
+  return FIXOS[codigo];
+}
+
+/** Os códigos de `selosExplorar` de volta em ícone e texto. */
+export function abrirSelos(codigos: string): { ameaca: SeloTexto | null; selos: SeloTexto[] } {
+  const lista = codigos ? codigos.split(' ') : [];
+  const ameacada = /^[A-Z]/.test(lista[0] ?? '');
+  return { ameaca: ameacada ? seloAmeacada(lista[0]) : null, selos: lista.slice(ameacada ? 1 : 0).map(abrirSelo) };
 }
 
 /** O que um cartão do explorar mostra, já em texto: vai dentro da página e a ilha monta o cartão. */
@@ -91,7 +127,8 @@ export type CartaoExplorar = {
   /** Slugs, na ordem dos biomas do site. */
   biomas: string[];
   estados: string;
-  selos: SeloExplorar[];
+  /** Códigos: ver selosExplorar e abrirSelos. */
+  selos: string;
 };
 
 export function cartaoExplorar(p: PlantaResumo, fotos: readonly Foto[] = []): CartaoExplorar {

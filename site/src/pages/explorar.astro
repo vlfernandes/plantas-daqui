@@ -51,6 +51,11 @@ const dados = JSON.stringify(curadas.map((p) => cartaoExplorar(p, fotos.get(p.sl
             <span class="sem-foto rotulo" data-x-sem-foto>Ainda sem foto com licença aberta</span>
           </span>
           <span class="legenda">
+            <span class="ameaca" data-x-ameaca>
+              <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-ameacada"></use></svg>
+              <span aria-hidden="true">Ameaçada de extinção</span>
+              <span class="visualmente-oculto" data-x-completo></span>
+            </span>
             <span class="nome" data-x-nome></span>
             <span class="cientifico" data-x-cientifico></span>
             <span class="lugar">
@@ -272,6 +277,25 @@ const dados = JSON.stringify(curadas.map((p) => cartaoExplorar(p, fotos.get(p.sl
   .ligacao:hover .legenda {
     background: var(--bioma-claro);
   }
+  /* Ameaçada: aba de tinta sobre a foto, presa à legenda; não gasta altura do cartão */
+  .ameaca {
+    position: absolute;
+    bottom: 100%;
+    left: -1px;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--e-2);
+    min-height: 2rem;
+    padding: 0 var(--e-3) 0 var(--e-2);
+    background: var(--tinta);
+    color: var(--papel-claro);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.0625rem;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
   .nome {
     font-family: var(--fonte-titulo);
     font-weight: var(--peso-titulo);
@@ -460,6 +484,9 @@ const dados = JSON.stringify(curadas.map((p) => cartaoExplorar(p, fotos.get(p.sl
       margin: calc(var(--e-8) * -1) 0 0 var(--e-6);
       padding: var(--e-4) var(--e-5) var(--e-5);
       border: var(--fio-grosso);
+    }
+    .ameaca {
+      left: -2px;
     }
     .item:nth-child(even) .legenda {
       justify-self: end;
