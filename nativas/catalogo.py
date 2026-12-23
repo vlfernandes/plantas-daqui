@@ -5,6 +5,7 @@ import json
 import sqlite3
 import unicodedata
 from contextlib import closing
+from dataclasses import replace
 from pathlib import Path
 from typing import Iterable, Sequence
 
@@ -37,6 +38,28 @@ def normalizar(texto: str) -> str:
     decomposto = unicodedata.normalize("NFKD", texto or "")
     sem_acento = "".join(c for c in decomposto if not unicodedata.combining(c))
     return " ".join(sem_acento.lower().replace("-", " ").split())
+
+
+
+def carregar_nomes_populares(path: Path) -> dict[str, dict]:
+    """curadoria/nomes-populares.json: nome científico → {populares, fonte {titulo, url}}, para espécies a que a
+    Flora não dá nome popular."""
+    dados = json.loads(Path(path).read_text(encoding="utf-8"))
+    for nome, d in dados.items():
+        if not d["populares"] or not d["fonte"]["titulo"] or not d["fonte"]["url"].startswith("https://"):
+            raise ValueError(f"nome popular sem fonte: {nome}")
+    return dados
+
+
+def com_nomes_populares(especies: list[Especie], nomes: dict[str, dict]) -> list[Especie]:
+    """Põe os nomes de `carregar_nomes_populares`; erro se a espécie não existe ou se a Flora já lhe dá nome."""
+    por_nome = {e.nome: e for e in especies}
+    for nome in nomes:
+        if nome not in por_nome:
+            raise ValueError(f"não está entre as nativas: {nome}")
+        if por_nome[nome].nomes_populares:
+            raise ValueError(f"a Flora já tem nome popular: {nome}")
+    return [replace(e, nomes_populares=tuple(nomes[e.nome]["populares"])) if e.nome in nomes else e for e in especies]
 
 
 def _conectar(db_path: Path) -> sqlite3.Connection:

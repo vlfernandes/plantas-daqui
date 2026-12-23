@@ -10,6 +10,8 @@ from pathlib import Path
 
 GRUPOS_VASCULARES = ("Angiospermas", "Gimnospermas", "Samambaias e Licófitas")
 
+INFRAESPECIFICOS = ("SUB_ESPECIE", "VARIEDADE", "FORMA")
+
 csv.field_size_limit(sys.maxsize)
 
 
@@ -42,7 +44,11 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
     dwca_dir = Path(dwca_dir)
 
     candidatos: dict[int, dict] = {}
+    pai: dict[int, int] = {}  # subespécie, variedade ou forma aceita → espécie
     for r in _linhas(dwca_dir / "taxon.txt"):
+        if r["taxonRank"] in INFRAESPECIFICOS and r["taxonomicStatus"] == "NOME_ACEITO" \
+                and (r["parentNameUsageID"] or "").isdigit():
+            pai[int(r["id"])] = int(r["parentNameUsageID"])
         if r["kingdom"] != "Plantae" or r["taxonRank"] != "ESPECIE" or r["taxonomicStatus"] != "NOME_ACEITO":
             continue
         partes = r["higherClassification"].split(";")
@@ -61,8 +67,11 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
     biomas: dict[int, set[str]] = defaultdict(set)
     endemica: dict[int, bool] = defaultdict(bool)
     nativas: set[int] = set()
+    biomas_dos_filhos: dict[int, set[str]] = defaultdict(set)
     for r in _linhas(dwca_dir / "distribution.txt"):
         i = int(r["id"])
+        if i in pai and r["establishmentMeans"] == "Nativa":
+            biomas_dos_filhos[pai[i]].update(_json(r["occurrenceRemarks"]).get("phytogeographicDomain", []))
         if i not in candidatos or r["establishmentMeans"] != "Nativa":
             continue
         nativas.add(i)
@@ -73,6 +82,11 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
         biomas[i].update(obs.get("phytogeographicDomain", []))
         if obs.get("endemism") == "Endemica":
             endemica[i] = True
+
+    # A Flora às vezes só dá o bioma nas subespécies e variedades (pata-de-vaca): a espécie fica com a soma delas
+    for i in nativas:
+        if not biomas[i]:
+            biomas[i] = biomas_dos_filhos[i]
 
     formas: dict[int, tuple[str, ...]] = {}
     for r in _linhas(dwca_dir / "speciesprofile.txt"):

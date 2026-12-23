@@ -200,7 +200,7 @@ def carregar_ameacadas(csv_path: Path) -> dict[str, str]:
 
 
 def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[str, str],
-                      fotos: dict | None = None) -> list[dict]:
+                      fotos: dict | None = None, fontes_nomes: dict[str, dict] | None = None) -> list[dict]:
     """EspecieCatalogo de todas as espécies do catálogo, ordenadas por id."""
     fotos = {str(k): v for k, v in (fotos or {}).items()}
     with closing(sqlite3.connect(str(db))) as con:
@@ -214,6 +214,7 @@ def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[
             "populares": json.loads(populares), "biomas": json.loads(biomas), "estados": json.loads(estados),
             "endemica": bool(endemica), "ameacada": ameacadas.get(nome), "url_flora": url,
             "curada": curadas_por_id.get(i), "foto": fotos.get(str(i)),
+            **({"fonte_nomes": fontes_nomes[nome]["fonte"]} if fontes_nomes and nome in fontes_nomes else {}),
         })
     return resultado
 
@@ -285,11 +286,12 @@ def blocos_busca(entradas: list[dict], tamanho_prefixo: int = 2) -> dict[str, li
 def exportar_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[str, str],
                       centroides: dict[int, tuple[float, float]], saida: Path, fotos: dict | None = None,
                       tamanho_bloco: int = 1000, tamanho_prefixo: int = 2,
-                      populares_curadas: dict[int, str] | None = None) -> tuple[int, int]:
+                      populares_curadas: dict[int, str] | None = None,
+                      fontes_nomes: dict[str, dict] | None = None) -> tuple[int, int]:
     """Grava catalogo/<n>.json, catalogo/indice.json, municipios.json e busca/<prefixo>.json.
     Devolve (nº de espécies, nº de municípios)."""
     saida = Path(saida)
-    catalogo = especies_catalogo(db, curadas_por_id, ameacadas, fotos)
+    catalogo = especies_catalogo(db, curadas_por_id, ameacadas, fotos, fontes_nomes)
     municipios = municipios_exportados(db, centroides)
     entradas = entradas_busca(db, catalogo, populares_curadas)
     for pasta in ("catalogo", "busca"):

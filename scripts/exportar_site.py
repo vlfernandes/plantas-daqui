@@ -15,7 +15,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nativas.catalogo import get_especie  # noqa: E402
+from nativas.catalogo import carregar_nomes_populares, get_especie  # noqa: E402
 from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  # noqa: E402
                               exportar_fontes_regras)
 from nativas.geo import (PROJECAO, carregar_centroides, montar_malha_estados,  # noqa: E402
@@ -194,7 +194,8 @@ def main() -> int:
     centroides = carregar_centroides(args.raw / "centroides.json")
     ne, nm = exportar_catalogo(args.catalogo, {c["id"]: c["slug"] for c in curadas},
                                ameacadas, centroides, args.saida, fotos,
-                               populares_curadas={c["id"]: c["popular"] for c in curadas})
+                               populares_curadas={c["id"]: c["popular"] for c in curadas},
+                               fontes_nomes=carregar_nomes_populares(args.curadoria / "nomes-populares.json"))
     print(f"{ne} espécies e {nm} municípios exportados")
     print(f"mapa.json: {gerar_mapa(args.raw, args.saida)} bytes")
     print(f"versoes.json: {len(gerar_versoes(RAIZ, args.catalogo, args.raw, args.curadoria, args.saida))} bases")

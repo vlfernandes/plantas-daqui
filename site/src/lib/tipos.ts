@@ -75,6 +75,8 @@ export type EspecieCatalogo = {
   estados: string[];
   endemica: boolean;
   ameacada: string | null;
+  /** De onde vem o nome popular, quando a Flora não traz. */
+  fonte_nomes?: { titulo: string; url: string };
   url_flora: string;
   curada: string | null;
   foto: Foto | null;

@@ -15,7 +15,7 @@ import httpx
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nativas.catalogo import construir_catalogo  # noqa: E402
+from nativas.catalogo import carregar_nomes_populares, com_nomes_populares, construir_catalogo  # noqa: E402
 from nativas.ficha import nomes_populares_das_fichas, variedades_das_fichas  # noqa: E402
 from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
@@ -55,7 +55,8 @@ def main() -> None:
     with zipfile.ZipFile(arquivos["flora.zip"]) as z:
         z.extractall(flora_dir)
 
-    especies = load_native_species(flora_dir)
+    especies = com_nomes_populares(load_native_species(flora_dir),
+                                   carregar_nomes_populares(RAIZ / "curadoria" / "nomes-populares.json"))
     municipios = load_municipios(
         arquivos["Lista_Municipio_Bioma_250mil.xls"],
         arquivos["Bioma_Predominante_por_Municipio_2024.csv"],
