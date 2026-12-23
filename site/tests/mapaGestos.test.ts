@@ -7,6 +7,8 @@ import {
   encaixar,
   LIMIAR_ESTADO,
   limiarDoEstado,
+  lugarDoAlfinete,
+  mesmoDesenho,
   deslize,
   velocidadeFinal,
   limitar,
@@ -219,15 +221,87 @@ describe('textosMapa (toque ou mouse)', () => {
 });
 
 describe('trilhaVisivel (a trilha "Brasil › Estado")', () => {
-  const base = { foco: true, achado: false, explorando: false, celular: false };
   it('aparece com um estado em foco', () => {
-    expect(trilhaVisivel(base)).toBe(true);
-    expect(trilhaVisivel({ ...base, foco: false })).toBe(false);
+    expect(trilhaVisivel({ foco: 'BA', cidade: null, celular: true })).toBe(true);
+    expect(trilhaVisivel({ foco: null, cidade: null, celular: true })).toBe(false);
   });
-  it('no celular com lugar achado, fora do modo de explorar, some (o quadro é baixo)', () => {
-    expect(trilhaVisivel({ ...base, achado: true, celular: true })).toBe(false);
-    expect(trilhaVisivel({ ...base, achado: true, celular: true, explorando: true })).toBe(true);
-    expect(trilhaVisivel({ ...base, achado: true, celular: false })).toBe(true);
+  it('no celular some no estado da cidade escolhida (o cartão no pé do mapa já diz) e volta em outro estado', () => {
+    expect(trilhaVisivel({ foco: 'SP', cidade: 'SP', celular: true })).toBe(false);
+    expect(trilhaVisivel({ foco: 'MG', cidade: 'SP', celular: true })).toBe(true);
+  });
+  it('no computador aparece sempre que há estado em foco', () => {
+    expect(trilhaVisivel({ foco: 'SP', cidade: 'SP', celular: false })).toBe(true);
+  });
+});
+
+describe('lugarDoAlfinete', () => {
+  // em volta da ponta: 20 px à esquerda, 130 à direita (o nome), 50 acima, 10 abaixo
+  const volta = { esquerda: 20, direita: 130, acima: 50, abaixo: 10 };
+  const inteiro = (p: { x: number; y: number }, a: { x: number; y: number; w: number; h: number }, v = volta) =>
+    p.x - v.esquerda >= a.x && p.x + v.direita <= a.x + a.w && p.y - v.acima >= a.y && p.y + v.abaixo <= a.y + a.h;
+
+  it('quadro livre: a ponta no meio da largura, e o conjunto no meio da altura', () => {
+    expect(lugarDoAlfinete([{ x: 0, y: 0, w: 400, h: 300 }], volta)).toEqual({ x: 200, y: 170 });
+  });
+  it('nome comprido: anda para a esquerda só o bastante para o nome caber inteiro', () => {
+    const p = lugarDoAlfinete([{ x: 0, y: 0, w: 400, h: 300 }], { ...volta, direita: 260 });
+    expect(p.x).toBe(140);
+  });
+  it('fica na maior área onde o conjunto cabe, longe do cartão e dos botões', () => {
+    const tela = { w: 640, h: 580 };
+    const cartao = { x: 304, y: 430, w: 336, h: 150 };
+    const botoes = { x: 574, y: 0, w: 66, h: 156 };
+    const trilha = { x: 0, y: 0, w: 270, h: 64 };
+    const p = lugarDoAlfinete(areasLivres(tela, [cartao, botoes, trilha]), volta);
+    for (const o of [cartao, botoes, trilha]) {
+      const cruza =
+        p.x - volta.esquerda < o.x + o.w && p.x + volta.direita > o.x && p.y - volta.acima < o.y + o.h && p.y + volta.abaixo > o.y;
+      expect(cruza).toBe(false);
+    }
+    expect(inteiro(p, { x: 0, y: 0, ...tela })).toBe(true);
+  });
+  it('prefere uma área menor onde cabe a uma maior onde o nome sairia', () => {
+    const fina = { x: 0, y: 0, w: 100, h: 900 }; // maior, mas estreita demais
+    const larga = { x: 0, y: 0, w: 300, h: 100 };
+    expect(inteiro(lugarDoAlfinete([fina, larga], volta), larga)).toBe(true);
+  });
+  it('não cabe em lugar nenhum: o alfinete fica dentro, o nome é que passa', () => {
+    const p = lugarDoAlfinete([{ x: 10, y: 10, w: 90, h: 40 }], volta);
+    expect(p.x).toBe(30);
+    expect(p.y).toBe(60);
+  });
+  it('sem área livre nenhuma, não quebra', () => {
+    const p = lugarDoAlfinete([], volta);
+    expect(Number.isFinite(p.x) && Number.isFinite(p.y)).toBe(true);
+  });
+});
+
+describe('mesmoDesenho (o quadro muda de lugar ou de tamanho, o desenho não)', () => {
+  const naTela = (c: Caixa, q: Caixa, x: number, y: number) => [
+    q.x + ((x - c.x) / c.w) * q.w,
+    q.y + ((y - c.y) / c.h) * q.h,
+  ];
+  it('cada ponto do mapa continua no mesmo pixel', () => {
+    const c = { x: -200, y: 0, w: 1200, h: 800 };
+    const antes = { x: 18, y: 461, w: 390, h: 260 };
+    const depois = { x: 18, y: 75, w: 390, h: 498 };
+    const d = mesmoDesenho(c, antes, depois);
+    for (const [x, y] of [
+      [0, 0],
+      [413, 505],
+      [800, 800],
+    ]) {
+      const a = naTela(c, antes, x, y);
+      const b = naTela(d, depois, x, y);
+      expect(b[0]).toBeCloseTo(a[0], 6);
+      expect(b[1]).toBeCloseTo(a[1], 6);
+    }
+    expect(d.w / d.h).toBeCloseTo(depois.w / depois.h, 6); // já na proporção do quadro novo
+  });
+  it('quadro igual: a mesma caixa', () => {
+    const c = { x: 10, y: 20, w: 300, h: 200 };
+    const q = { x: 5, y: 7, w: 600, h: 400 };
+    perto(mesmoDesenho(c, q, q), c);
   });
 });
 

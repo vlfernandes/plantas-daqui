@@ -83,11 +83,14 @@
   --alvo: 2.75rem; /* 44 px */
 
   /* Navegação. Celular (< 48rem): barra de abas fixa no pé; --barra é o que ela ocupa da tela
-     (alvos + área segura), e é a folga que o conteúdo deixa embaixo. A partir de 48rem: sem barra,
+     (alvos + área segura), e é a folga que o conteúdo deixa embaixo. --barra-svh é a parte fixa, para as
+     contas com 100svh: a área segura só aparece quando a barra do navegador some, e quem medisse por
+     ela mudaria de tamanho no meio da rolagem. A partir de 48rem: sem barra,
      menu no cabeçalho. A partir de 64rem o cabeçalho gruda no topo e cobre --topo-livre (0 quando
      ele some ao descer); no tablet (48rem a 64rem) ele rola com a página e --topo-livre fica 0. */
   --barra-alvo: 3.75rem;
-  --barra: calc(var(--barra-alvo) + 1px + env(safe-area-inset-bottom, 0px)); /* + fio de cima */
+  --barra-svh: calc(var(--barra-alvo) + 1px); /* + fio de cima */
+  --barra: calc(var(--barra-svh) + env(safe-area-inset-bottom, 0px));
   --cabecalho: calc(3.5rem + 7px); /* linha da marca + faixa de 6 px + fio */
   --topo-livre: 0px;
 
@@ -136,6 +139,7 @@
 
 @media (min-width: 48rem) {
   :root {
+    --barra-svh: 0px;
     --barra: 0px;
     --cabecalho: calc(4.25rem + 7px);
   }

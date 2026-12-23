@@ -212,7 +212,12 @@ Retângulo reto em `--bioma-forte`, texto branco em Sofia Sans 820, 1.25rem, cai
 Texto em `--bioma-forte`, peso 700, sublinhado de 1 px que engrossa para 2 px no hover, altura de toque de 44 px.
 
 ### Legenda (quadro)
-Papel claro com fio de 1 px. Cabeça em `--bioma-claro` com o nome do bioma em H2 na cor forte e o lugar mais leve embaixo. Antes de resolver o bioma mostra a chave dos seis biomas em duas colunas, com amostras de 1.375 por 0.875rem.
+Papel claro com fio de 1 px, no pé do mapa. Até a pessoa escolher a cidade, mostra a chave dos seis biomas em duas colunas, com amostras de 1.375 por 0.875rem.
+
+### Cartão da cidade
+Toma o lugar da legenda quando há cidade escolhida. Cabeça em `--bioma-claro` com o bioma em 1.75rem na cor forte, o X de 44 px no canto, a cidade-UF mais leve embaixo e, se houver, "Também:" e o outro bioma. Fecha com o botão de ação "Ver as N plantas" na largura toda. Fica preso ao pé do mapa; entre 36 e 60rem vira uma faixa, com o botão ao lado; a partir de 60rem pousa no canto de baixo à direita, com 20rem. É grudado (`sticky`): o botão nunca sai da tela por baixo.
+
+Com a cidade escolhida, a ação forte da tela é só a do cartão (o botão do CEP fica em papel). No celular o mapa toma o lugar do título e do formulário, que voltam com o X.
 
 ### Linha de planta
 Foto quadrada de 4.5rem com fio (quadro vazio de mapa quando falta foto), nome popular, científico, selos, porte e luz, crédito. Fio entre linhas; hover em `--bioma-claro`; foco com contorno interno.

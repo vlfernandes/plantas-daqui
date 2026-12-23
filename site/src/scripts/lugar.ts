@@ -15,8 +15,13 @@ export function q<T extends Element>(raiz: ParentNode, sel: string): T {
 }
 
 export type OpcoesLugar = {
-  /** Mostra o lugar; `atual()` diz se esta ainda é a busca mais nova. Devolve false se não mostrou. */
-  mostrar: (m: Municipio, atual: () => boolean) => Promise<boolean>;
+  /**
+   * Mostra o lugar; `atual()` diz se esta ainda é a busca mais nova. Devolve false se não mostrou.
+   * `aoMostrar` acerta o formulário: quem muda a tela junto chama no mesmo instante.
+   */
+  mostrar: (m: Municipio, atual: () => boolean, aoMostrar?: () => void) => boolean | Promise<boolean>;
+  /** "Trocar", na confirmação da localização, antes de o campo da cidade abrir. */
+  aoTrocar?: () => void;
   /** Chamado na primeira interação, para baixar dados antes da pessoa terminar de digitar. */
   preaquecer?: () => void;
 };
@@ -27,6 +32,8 @@ export type ControleLugar = {
   enviarCep: (valor: string) => Promise<void>;
   /** Mostra um município escolhido fora do formulário (no mapa), pelo mesmo caminho. */
   escolher: (m: Municipio) => void;
+  /** Volta ao começo: campos vazios, sem mensagem, e o que ainda estava sendo procurado não vale mais. */
+  limpar: () => void;
 };
 
 let indice: IndiceCidades | null = null;
@@ -114,7 +121,7 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
       mostrarCidade(true);
       return;
     }
-    await opcoes.mostrar(m, atualDe(meu));
+    await opcoes.mostrar(m, atualDe(meu), () => (cidade.value = ''));
   }
 
   form.addEventListener('submit', (ev) => {
@@ -246,8 +253,7 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
     cep.value = ''; // o CEP antigo não descreve mais o lugar mostrado
     cep.removeAttribute('aria-invalid');
     fecharOpcoes();
-    confirmacao.hidden = true;
-    void opcoes.mostrar(m, atualDe(++pedido));
+    void opcoes.mostrar(m, atualDe(++pedido), () => (confirmacao.hidden = true));
   }
 
   /* ----- localização ----- */
@@ -259,7 +265,7 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
     }
     const meu = ++pedido;
     confirmacao.hidden = true;
-    dizer('Procurando sua localização…');
+    dizer('Procurando sua localização… Ela fica só no seu aparelho.');
     navigator.geolocation.getCurrentPosition(
       async (pos) => {
         if (meu !== pedido) return;
@@ -284,11 +290,13 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
           return;
         }
         cep.value = '';
+        cidade.value = '';
         // a confirmação só aparece se o lugar foi mesmo mostrado
-        if (await opcoes.mostrar(m, atualDe(meu))) {
+        const confirmar = () => {
           confirmacaoTexto.textContent = `Parece que você está em ${m.n}-${m.uf}.`;
           confirmacao.hidden = false;
-        }
+        };
+        if (await opcoes.mostrar(m, atualDe(meu), confirmar)) confirmar();
       },
       (err) => {
         if (meu !== pedido) return;
@@ -304,17 +312,28 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
   });
   trocar.addEventListener('click', () => {
     confirmacao.hidden = true;
+    opcoes.aoTrocar?.();
     mostrarCidade(true, true);
   });
 
-  function escolherFora(m: Municipio) {
-    cep.value = ''; // o CEP e a cidade digitados não descrevem mais o lugar mostrado
+  /** O CEP e a cidade digitados não descrevem mais o lugar mostrado. */
+  function limparCampos() {
+    cep.value = '';
     cep.removeAttribute('aria-invalid');
     cidade.value = '';
     mostrarCidade(false);
     confirmacao.hidden = true;
-    void opcoes.mostrar(m, atualDe(++pedido));
   }
 
-  return { dizer, enviarCep, escolher: escolherFora };
+  return {
+    dizer,
+    enviarCep,
+    escolher: (m) => void opcoes.mostrar(m, atualDe(++pedido), limparCampos),
+    limpar() {
+      pedido++;
+      ocupado(false);
+      limparCampos();
+      dizer('');
+    },
+  };
 }

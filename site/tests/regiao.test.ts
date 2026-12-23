@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { biomaEscolhido, biomasPorUf, ordenarRegiao, plantasDaRegiao, separarConfirmadas } from '../src/lib/regiao';
+import {
+  biomaEscolhido,
+  biomasPorUf,
+  contagensPorRegiao,
+  ordenarRegiao,
+  plantasDaRegiao,
+  separarConfirmadas,
+} from '../src/lib/regiao';
 import type { PlantaResumo } from '../src/lib/tipos';
 import curadas from '../dados/curadas.json';
 import municipios from '../dados/municipios.json';
@@ -108,5 +115,22 @@ describe('ordenarRegiao', () => {
     const pos = r.lista.findIndex((x) => x.slug === 'pequizeiro');
     expect(pos).toBeGreaterThanOrEqual(r.confirmadas);
     expect(r.confirmadas).toBeGreaterThan(0);
+  });
+});
+
+describe('contagensPorRegiao (o número do botão do início, calculado no build)', () => {
+  const ufs = biomasPorUf(municipios as Municipio[]);
+  const contagens = contagensPorRegiao(curadas as PlantaResumo[], ufs);
+
+  it('é o mesmo total da lista de /onde/, em todas as UFs e biomas', () => {
+    for (const [uf, biomas] of Object.entries(ufs)) {
+      for (const b of biomas) {
+        expect(contagens[uf][b], `${uf} ${b}`).toBe(ordenarRegiao(curadas as PlantaResumo[], uf, b, biomas).lista.length);
+      }
+      expect(Object.keys(contagens[uf])).toHaveLength(biomas.length);
+    }
+  });
+  it('todo município acha a sua contagem', () => {
+    for (const m of municipios as Municipio[]) for (const b of m.b) expect(contagens[m.uf][b], `${m.n}-${m.uf}`).toBeGreaterThan(0);
   });
 });

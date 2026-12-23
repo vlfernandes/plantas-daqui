@@ -67,9 +67,6 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     width: 100%;
     height: 100%;
     min-height: 15rem;
-    /* ponta do alfinete no quadro (lida também por scripts/inicio.ts) */
-    --pin-x: 0.5;
-    --pin-y: 0.42;
     border: var(--fio);
     background: color-mix(in oklab, var(--papel-claro) 55%, transparent);
     overflow: hidden;
@@ -112,11 +109,11 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     opacity: 1;
   }
 
-  /* Alfinete: a ponta fica exatamente sobre o município (--pin-x, --pin-y do quadro) */
+  /* Alfinete: a ponta fica exatamente sobre o município (scripts/mapaInterativo.ts::posicionar) */
   .marcador {
     position: absolute;
-    left: calc(var(--pin-x) * 100%);
-    top: calc(var(--pin-y) * 100%);
+    left: 0;
+    top: 0;
     width: 0;
     height: 0;
     pointer-events: none;
@@ -154,20 +151,28 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     border-radius: 50%;
     opacity: 0;
   }
+  /* Nome do lugar ao lado do alfinete; os mais compridos quebram em duas linhas */
   .nome-lugar {
     position: absolute;
     left: 1.5rem;
     bottom: 1.4rem;
+    box-sizing: content-box;
+    width: max-content;
+    max-width: 11rem;
     padding: 0.125rem 0.5rem;
     border: var(--fio);
     background: var(--papel-claro);
-    white-space: nowrap;
+    text-wrap: balance;
     font-family: var(--fonte-titulo);
     font-weight: var(--peso-titulo);
     font-size: 1.125rem;
     letter-spacing: 0.04em;
     line-height: 1.2;
     text-transform: uppercase;
+  }
+  [data-lado='esquerda'] .nome-lugar {
+    left: auto;
+    right: 1.5rem;
   }
 
   .coordenadas {
@@ -510,6 +515,14 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     opacity: 0;
   }
 
+  /* celular: esmaecer centenas de municípios redesenha o mapa inteiro a cada quadro (medido: quadros de
+     130 ms no pouso da câmera); lá eles entram de uma vez, com a câmera já parada */
+  @media (pointer: coarse) {
+    .veu,
+    .municipios {
+      transition: none;
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
     .veu,
     .municipios,
@@ -519,12 +532,6 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
   }
 
   @media (min-width: 60rem) {
-    .mapa {
-      /* a legenda fica no canto de baixo à direita: o alfinete vai para cima e à esquerda dela */
-      --pin-x: 0.36;
-      --pin-y: 0.4;
-      min-height: 34rem;
-    }
     .alfinete {
       left: -1.375rem;
       width: 2.75rem;
@@ -532,7 +539,11 @@ const estados = Object.entries(malhaEstados.estados as Record<string, string>);
     .nome-lugar {
       left: 1.75rem;
       bottom: 1.75rem;
+      max-width: 15rem;
       font-size: 1.375rem;
+    }
+    [data-lado='esquerda'] .nome-lugar {
+      right: 1.75rem;
     }
   }
 </style>

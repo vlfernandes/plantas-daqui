@@ -67,5 +67,21 @@ export function ordenarRegiao<T extends Pick<PlantaResumo, 'estados' | 'biomas'>
   return { lista: [...s.confirmadas, ...s.outras], confirmadas: s.confirmadas.length };
 }
 
+/**
+ * Quantas plantas cada região tem, por UF e bioma, calculado no build: o número do botão do início é o
+ * mesmo total da lista de /onde/, sem o celular baixar as plantas para contar (50 pares, ~1 KB).
+ */
+export function contagensPorRegiao<T extends Pick<PlantaResumo, 'estados' | 'biomas'>>(
+  curadas: readonly T[],
+  ufBiomas: Record<string, Bioma[]>,
+): Record<string, Partial<Record<Bioma, number>>> {
+  return Object.fromEntries(
+    Object.entries(ufBiomas).map(([uf, biomas]) => [
+      uf,
+      Object.fromEntries(biomas.map((b) => [b, ordenarRegiao(curadas, uf, b, biomas).lista.length])),
+    ]),
+  );
+}
+
 /** Título honesto do segundo grupo da lista. */
 export const TEXTO_OUTRAS = 'Também ocorrem no seu estado e neste bioma, mas a Flora não diz se no mesmo lugar';

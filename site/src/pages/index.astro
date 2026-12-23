@@ -5,22 +5,23 @@ import Base from '../layouts/Base.astro';
 import FormLugar from '../components/FormLugar.astro';
 import Legenda from '../components/Legenda.astro';
 import Mapa from '../components/Mapa.astro';
+import curadas from '../../dados/curadas.json';
 import projecao from '../../dados/projecao.json';
 import municipios from '../../dados/municipios.json';
-import { biomasPorUf } from '../lib/regiao';
-import type { Municipio } from '../lib/tipos';
+import { biomasPorUf, contagensPorRegiao } from '../lib/regiao';
+import type { Municipio, PlantaResumo } from '../lib/tipos';
 
-// biomas presentes em cada UF (27 linhas): separa as plantas confirmadas para a região
-const ufBiomas = biomasPorUf(municipios as Municipio[]);
+// quantas plantas cada UF + bioma tem: o número do botão "Ver as N plantas"
+const contagens = contagensPorRegiao(curadas as PlantaResumo[], biomasPorUf(municipios as Municipio[]));
 ---
 
 <Base
   titulo="Plantas Daqui"
   descricao="Plantas nativas do Brasil para o quintal, a varanda e a calçada, pelo bioma de onde você mora. Cada dado com a fonte."
 >
-  <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-uf-biomas={JSON.stringify(ufBiomas)}>
+  <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-contagens={JSON.stringify(contagens)}>
     <div class="texto">
-      <h1>Plante o que é daqui.</h1>
+      <h1 tabindex="-1">Plante o que é daqui.</h1>
       <div class="acao">
         <FormLugar />
       </div>
@@ -53,6 +54,10 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     max-width: 11ch;
     font-size: clamp(2.5rem, 1rem + 6.4vw, 5.75rem);
   }
+  /* recebe o foco por script ao tirar a cidade no celular (o campo abriria o teclado) */
+  h1:focus {
+    outline: none;
+  }
 
   .texto {
     display: grid;
@@ -64,25 +69,8 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     max-width: 38ch;
   }
 
-  .carta {
-    display: grid;
-    gap: 0;
-  }
-  .pe {
-    margin-top: -1px;
-  }
-
-  /* Explorando o mapa com um lugar achado: o quadro da legenda encolhe para o bioma, o lugar e o
-     botão da lista, e o mapa fica livre para navegar */
-  .inicio[data-explorando] .pe :global(.plantas),
-  .inicio[data-explorando] .pe :global(.vazio),
-  .inicio[data-explorando] .pe :global(.tambem),
-  .inicio[data-explorando] .pe :global(.fonte-mapa) {
-    display: none;
-  }
-
-  /* Lugar achado: a linha de estado do formulário só fala ao leitor de tela (aria-live); o que
-     ela diz já está na legenda. Erros continuam visíveis. */
+  /* Cidade escolhida: a linha de estado do formulário só fala ao leitor de tela (aria-live); o que
+     ela diz já está no cartão. Erros continuam visíveis. */
   .inicio[data-estado='achado'] :global(.estado:not([data-tipo='erro'])) {
     position: absolute;
     width: 1px;
@@ -92,8 +80,20 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     clip-path: inset(50%);
     white-space: nowrap;
   }
+  /* e a ação forte da tela passa a ser uma só, a do cartão: a do CEP fica em papel */
+  .inicio[data-estado='achado'] .acao :global(.campo-cep button) {
+    background: var(--papel-claro);
+    color: var(--tinta);
+    transition: none; /* a letra troca de cor na hora: o fundo tem de ir junto */
+  }
+  @media (hover: hover) {
+    .inicio[data-estado='achado'] .acao :global(.campo-cep button:hover) {
+      background: var(--tinta);
+      color: var(--papel-claro);
+    }
+  }
 
-  /* Celular: título, CEP, mapa no meio e a legenda no pé da primeira tela;
+  /* Celular e tablet: título, CEP, mapa no meio e a legenda no pé da primeira tela;
      o texto de apoio desce para depois do mapa */
   @media (max-width: 59.99rem) {
     .texto {
@@ -104,76 +104,8 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
       flex-direction: column;
       gap: var(--e-4);
       /* a primeira tela entre o cabeçalho e a barra de abas (no celular) */
-      min-height: calc(100svh - var(--cabecalho) - var(--barra));
-    }
-    .carta {
-      flex: 1 0 auto;
-      grid-template-rows: minmax(15rem, 1fr) auto;
-    }
-    /* Lugar achado: mapa mais baixo e a legenda subindo sobre o pé dele, como um quadro de
-       legenda de carta, para as primeiras plantas caberem na primeira tela */
-    .inicio[data-estado='achado'] {
-      min-height: 0;
-    }
-    .inicio[data-estado='achado'] .carta {
-      flex: none;
-      grid-template-rows: clamp(9.5rem, 20svh, 13rem) auto;
-    }
-    /* quadro baixo (~160 px): sem espaço livre para as coordenadas sem colidir com o nome do
-       lugar (o pé fica sob a legenda); o nome do lugar basta para situar */
-    .inicio[data-estado='achado'] .carta :global(.coordenadas) {
-      display: none;
-    }
-    /* quadro baixo (lugar achado): a trilha sai (com hidden, em lib/mapaGestos.ts::trilhaVisivel), a
-       legenda logo abaixo já diz o lugar e o botão do Brasil continua no canto */
-    /* quadro baixo: os botões de zoom em linha */
-    .inicio[data-estado='achado'] .carta :global(.controles) {
-      flex-direction: row;
-    }
-    .inicio[data-estado='achado'] .carta :global(.controles button + button) {
-      border-top: 0;
-      border-left: var(--fio);
-    }
-    .inicio[data-estado='achado'] .carta :global(.mapa) {
-      min-height: 0;
-      /* ponta do alfinete acima do quadro de legenda e à esquerda, para o nome do lugar caber
-         entre ela e os botões de zoom (canto de cima à direita) */
-      --pin-x: 0.22;
-      --pin-y: 0.64;
-    }
-    /* nomes longos ("Vila Bela da Santíssima Trindade · MT") quebram em vez de sair do quadro */
-    .inicio[data-estado='achado'] .carta :global(.nome-lugar) {
-      width: max-content;
-      max-width: 15rem;
-      white-space: normal;
-    }
-    .inicio[data-estado='achado'] .pe {
-      position: relative;
-      z-index: 1;
-      margin: -2.75rem var(--e-3) 0;
-      box-shadow: 0 12px 28px -12px rgb(20 25 31 / 0.35);
-    }
-    /* Explorando um estado: o quadro do mapa cresce até quase a tela útil (acima da barra de abas)
-       para os municípios caberem no dedo; volta ao normal ao sair do estado ou escolher a cidade */
-    .inicio[data-explorando] .carta,
-    .inicio[data-explorando][data-estado='achado'] .carta {
-      flex: none;
-      grid-template-rows: calc(100svh - var(--barra) - var(--e-4)) auto;
-    }
-    .inicio[data-explorando][data-estado='achado'] .carta :global(.mapa) {
-      /* quadro alto: o nome do lugar volta a ter espaço; as coordenadas continuam fora */
-      --pin-y: 0.42;
-    }
-    /* quadro alto: os botões voltam a ser coluna */
-    .inicio[data-explorando][data-estado='achado'] .carta :global(.controles) {
-      flex-direction: column;
-    }
-    .inicio[data-explorando][data-estado='achado'] .carta :global(.controles button + button) {
-      border-left: 0;
-      border-top: var(--fio);
-    }
-    /* o texto de apoio já foi lido antes do CEP: sem vão até o rodapé */
-    .inicio {
+      min-height: calc(100svh - var(--cabecalho) - var(--barra-svh));
+      /* o texto de apoio já foi lido antes do CEP: sem vão até o rodapé */
       padding-bottom: 0;
     }
     :global(body:has([data-inicio]) .rodape) {
@@ -187,10 +119,102 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     }
     .carta {
       order: 3;
+      flex: 1 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .carta :global(.mapa) {
+      flex: 1 0 auto;
+      height: auto;
+    }
+    .pe {
+      margin-top: -1px;
     }
     .lead {
       order: 4;
       margin-top: var(--e-4);
+    }
+
+    /* Explorando um estado antes de escolher a cidade: o mapa cresce até quase a tela útil (acima da
+       barra de abas) para os municípios caberem no dedo; volta ao normal ao sair do estado */
+    .inicio[data-explorando] .carta :global(.mapa) {
+      flex: none;
+      height: calc(100svh - var(--barra-svh) - var(--e-4));
+    }
+
+    /* Cidade escolhida: o cartão fica no pé do mapa e nunca sai da tela por baixo. Se algo não
+       couber (letra maior, celular deitado), ele sobe por cima do mapa e para acima da barra de abas. */
+    .inicio[data-estado='achado'] {
+      padding-bottom: var(--e-3);
+    }
+    .inicio[data-estado='achado'] .pe {
+      position: sticky;
+      z-index: 1;
+      bottom: calc(var(--barra) + var(--e-3));
+    }
+    .inicio[data-estado='achado'] .lead {
+      display: none;
+    }
+    .inicio[data-estado='achado'] .carta :global(.coordenadas) {
+      display: none;
+    }
+  }
+
+  /* Celular (em pé ou deitado) com a cidade escolhida: o título e o CEP já fizeram a parte deles, e a
+     primeira tela é do mapa e do cartão. O X do cartão traz os dois de volta. */
+  @media (max-width: 47.99rem), (max-width: 59.99rem) and (max-height: 37.5rem) {
+    .inicio[data-estado='achado'] {
+      gap: 0;
+      padding-top: var(--e-3);
+    }
+    .inicio[data-estado='achado'] h1 {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .inicio[data-estado='achado'] .acao :global(:is(.rotulo, .campo-cep, .alternativas, .cidade)) {
+      display: none;
+    }
+    .inicio[data-estado='achado'] .carta :global(.mapa) {
+      min-height: 11rem;
+    }
+    /* a localização pode errar a cidade por pouco: a confirmação fica, como uma faixa presa no mapa */
+    .inicio[data-estado='achado'] .acao :global(.confirmacao:not([hidden])) {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: stretch;
+      gap: 0;
+      max-width: none;
+      margin-bottom: -1px;
+      border: var(--fio);
+      background: var(--papel-claro);
+      font-size: var(--t-pequeno);
+      line-height: 1.3;
+    }
+    .inicio[data-estado='achado'] .acao :global(.confirmacao > [data-confirmacao-texto]) {
+      align-self: center;
+      padding: var(--e-2) var(--e-4);
+    }
+    .inicio[data-estado='achado'] .acao :global(.confirmacao .trocar) {
+      padding-inline: var(--e-4);
+      border-left: var(--fio);
+    }
+    .inicio[data-estado='achado'] .acao :global(.confirmacao .nota) {
+      display: none;
+    }
+  }
+  /* celular pequeno deitado: os botões de zoom em linha, para o cartão não cobrir o de baixo */
+  @media (max-width: 59.99rem) and (max-height: 22.5rem) {
+    .inicio[data-estado='achado'] .carta :global(.controles) {
+      flex-direction: row;
+    }
+    .inicio[data-estado='achado'] .carta :global(.controles button + button) {
+      border-top: 0;
+      border-left: var(--fio);
     }
   }
 
@@ -214,18 +238,24 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
       order: -2;
     }
     .carta {
-      position: relative;
-      grid-template-rows: minmax(0, 1fr);
+      display: grid;
       min-height: 34rem;
+    }
+    .carta > :global(*) {
+      grid-area: 1 / 1;
     }
     .pe {
       /* canto de baixo à direita: no Brasil inteiro é mar, e perto do litoral também */
-      position: absolute;
-      right: var(--e-4);
-      bottom: var(--e-4);
-      width: min(23rem, calc(100% - 2rem));
-      margin: 0;
+      align-self: end;
+      justify-self: end;
+      width: min(20rem, calc(100% - 2rem));
+      margin: var(--e-4);
       box-shadow: 0 12px 28px -12px rgb(20 25 31 / 0.35);
+    }
+    /* o cartão gruda: numa tela baixa o quadro passa do pé dela, e o botão não pode ir junto */
+    .inicio[data-estado='achado'] .pe {
+      position: sticky;
+      bottom: var(--e-4);
     }
   }
 </style>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { creditoFoto, fotoNoTamanho, fotoPequena, srcsetFoto, textoLuz, textoPorte } from '../src/lib/rotulos';
+import { creditoFoto, fotoNoTamanho, fotoPequena, srcsetFoto, textoLuz, textoPorte, textoVerPlantas } from '../src/lib/rotulos';
 
 describe('rótulos da linha de planta', () => {
   it('porte em metros, com vírgula; null vira "sem dados"', () => {
@@ -43,5 +43,13 @@ describe('tamanhos das fotos do iNaturalist', () => {
       'https://x/photos/1/medium.jpg 375w, https://x/photos/1/large.jpg 768w, https://x/photos/1/original.jpg 1536w',
     );
     expect(srcsetFoto('https://x/outra.jpg')).toBeUndefined();
+  });
+});
+
+describe('textoVerPlantas', () => {
+  it('diz quantas são; sem nenhuma, leva à região', () => {
+    expect(textoVerPlantas(215)).toBe('Ver as 215 plantas');
+    expect(textoVerPlantas(1)).toBe('Ver a planta');
+    expect(textoVerPlantas(0)).toBe('Ver a região');
   });
 });

@@ -14,6 +14,12 @@ export function textoLuz(luz: readonly string[] | null): string {
   return luz.map((l) => LUZ[l] ?? l.replace(/_/g, ' ')).join(' ou ');
 }
 
+/** Botão do cartão da cidade (início): quantas plantas a lista da região tem. */
+export function textoVerPlantas(n: number): string {
+  if (n === 0) return 'Ver a região';
+  return n === 1 ? 'Ver a planta' : `Ver as ${n} plantas`;
+}
+
 /** "Foto: Nome · CC BY" a partir do texto de atribuição do iNaturalist. */
 export function creditoFoto(foto: Foto): string {
   const partes = foto.autor.replace(/^\(c\)\s*/i, '').split(',').map((x) => x.trim());

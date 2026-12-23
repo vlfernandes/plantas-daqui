@@ -154,6 +154,33 @@ export function encaixar(alvo: Caixa, tela: { w: number; h: number }, livres: Re
   return { x: cx - (melhor.x + melhor.w / 2) / escala, y: cy - (melhor.y + melhor.h / 2) / escala, w, h };
 }
 
+/** Quanto o alfinete e o nome do lugar ocupam em volta da ponta (px, já com respiro). */
+export type Volta = { esquerda: number; direita: number; acima: number; abaixo: number };
+
+/**
+ * Onde fica a ponta do alfinete (px do quadro) para ele e o nome aparecerem inteiros: na maior área
+ * livre em que os dois cabem, com a ponta no meio dela; um nome comprido a leva para a esquerda.
+ */
+export function lugarDoAlfinete(livres: Retangulo[], v: Volta): { x: number; y: number } {
+  const w = v.esquerda + v.direita;
+  const h = v.acima + v.abaixo;
+  const cabem = livres.filter((a) => a.w >= w && a.h >= h);
+  const a = (cabem.length ? cabem : livres).reduce((m, x) => (x.w * x.h > m.w * m.h ? x : m), { x: 0, y: 0, w: 0, h: 0 });
+  return {
+    x: Math.max(a.x + v.esquerda, Math.min(a.x + a.w / 2, a.x + a.w - v.direita)),
+    y: a.y + v.acima + Math.max(0, (a.h - h) / 2),
+  };
+}
+
+/**
+ * O quadro do mapa mudou de lugar ou de tamanho na tela (`antes` → `depois`, em px): a caixa que deixa
+ * o desenho nos mesmos pixels. A câmera parte do que a pessoa estava vendo, sem pulo.
+ */
+export function mesmoDesenho(c: Caixa, antes: Retangulo, depois: Retangulo): Caixa {
+  const u = c.w / antes.w; // unidades do mapa por pixel
+  return { x: c.x + (depois.x - antes.x) * u, y: c.y + (depois.y - antes.y) * u, w: depois.w * u, h: depois.h * u };
+}
+
 /** Textos do mapa que mudam com o aparelho: "toque" no celular, "clique" com mouse. */
 export function textosMapa(toque: boolean): { dicaMunicipio: string; falhaMunicipios: string } {
   return {
@@ -163,10 +190,10 @@ export function textosMapa(toque: boolean): { dicaMunicipio: string; falhaMunici
 }
 
 /**
- * A trilha "Brasil › Estado" aparece com um estado em foco, menos no celular com o lugar achado fora do
- * modo de explorar: ali o quadro é baixo e a legenda logo abaixo já diz o lugar. Escondida com `hidden`
- * (não só por CSS), para não empurrar o aviso do mapa para baixo.
+ * A trilha "Brasil › Estado" aparece com um estado em foco. No celular, menos no estado da cidade
+ * escolhida: o cartão no pé do mapa já diz qual é. Escondida com `hidden` (não só por CSS), para não
+ * empurrar o aviso do mapa para baixo.
  */
-export function trilhaVisivel(s: { foco: boolean; achado: boolean; explorando: boolean; celular: boolean }): boolean {
-  return s.foco && !(s.achado && s.celular && !s.explorando);
+export function trilhaVisivel(s: { foco: string | null; cidade: string | null; celular: boolean }): boolean {
+  return s.foco !== null && !(s.celular && s.foco === s.cidade);
 }
