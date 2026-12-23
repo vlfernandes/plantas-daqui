@@ -57,6 +57,10 @@ describe('paleta dos biomas (AA, ≥ 4,5:1)', () => {
     expect(contraste(variavel(raiz, 'tinta-suave'), papel)).toBeGreaterThanOrEqual(4.5);
   });
 
+  it('selo de ameaçada: papel claro sobre tinta', () => {
+    expect(contraste(variavel(raiz, 'papel-claro'), tinta)).toBeGreaterThanOrEqual(4.5);
+  });
+
   for (const b of BIOMAS) {
     describe(b, () => {
       const corpo = bloco(`[data-bioma="${b}"]`);

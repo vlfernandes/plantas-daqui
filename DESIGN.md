@@ -231,6 +231,11 @@ Tela cheia em tinta, a única superfície escura do site: contador e X em cima, 
 ### Selos
 Quadrinho de 1.875rem, fio de 1 px, ícone de traço único de 1.75 na cor do texto, com texto oculto para leitor de tela e `title`. O selo de calçada alarga para mostrar a condição escrita.
 
+Quatro dizem algo sobre a planta em si, sempre com ícone e texto: ameaçada de extinção, espinhos, só existe no Brasil, cresce rápido. **Ameaçada** é o único em tinta cheia com texto claro, para se destacar em qualquer bioma sem cor nova; os outros seguem o quadrinho comum. Só há selo com dado de fonte, e a falta dele nunca é lida como "não tem espinhos" (por isso não existe filtro "sem espinhos").
+- Explorar: ameaçada é uma aba sobre a foto, presa à legenda. Embaixo, no máximo quatro selos, nesta ordem: espinhos, só no Brasil, cresce rápido, fruta, abelhas, aves, porte, luz, vaso, borboletas.
+- Ficha: todos os que valem, e cada um leva ao dado ou à nota da fonte.
+- Linha de planta: só ameaçada e espinhos. Cresce rápido, só no Brasil e ameaçada são camadas.
+
 ### Chip de bioma
 Fio de 1 px, fundo `--bioma-claro`, rótulo em caixa alta, amostra de cor ao lado.
 
