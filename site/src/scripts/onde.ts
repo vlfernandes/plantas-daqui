@@ -4,6 +4,7 @@ import { lembrarBioma, vistos } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
 import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros } from '../lib/calcada';
 import { carregarJson } from '../lib/dados';
+import { lembrarCidade } from '../lib/lugarLembrado';
 import {
   camadasLigadas,
   contar,
@@ -164,6 +165,7 @@ function iniciar() {
     }
     municipio = m;
     bioma = b;
+    lembrarCidade(m); // o início abre nela
     desenharAbas();
     escreverFormCamadas();
     desenhar();

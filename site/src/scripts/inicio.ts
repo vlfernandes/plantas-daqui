@@ -4,6 +4,7 @@
 // scripts/mapaInterativo.ts; escolher a cidade no mapa passa pelo mesmo caminho do formulário.
 import { lembrarBioma } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
+import { cidadeLembrada, esquecerCidade, lembrarCidade } from '../lib/lugarLembrado';
 import { caixaMunicipio, projetar, type Projecao } from '../lib/mapa';
 import { mesmoDesenho } from '../lib/mapaGestos';
 import { url } from '../lib/rotas';
@@ -153,8 +154,11 @@ function iniciar() {
     return `${Math.abs(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}° ${v < 0 ? neg : pos}`;
   }
 
-  /** Mostra o lugar; devolve false se não mostrou. `aoMostrar` acerta o formulário junto com a tela. */
-  function mostrar(m: Municipio, aoMostrar?: () => void): boolean {
+  /**
+   * Mostra o lugar; devolve false se não mostrou. `aoMostrar` acerta o formulário junto com a tela.
+   * `pronto`: a pessoa voltou ao início, e o lugar já entra no estado final, sem animar nem mexer no foco.
+   */
+  function mostrar(m: Municipio, aoMostrar?: () => void, pronto = false): boolean {
     const doMapa = porMapa;
     porMapa = false;
     const bioma = m.b[0];
@@ -164,7 +168,7 @@ function iniciar() {
     }
     const slug = slugBioma(bioma);
     const total = contagens[m.uf]?.[bioma] ?? 0;
-    const reduzido = movimentoReduzido();
+    const reduzido = pronto || movimentoReduzido();
     // Celular: cor da página, biomas e cartão animando junto com o zoom derrubavam os quadros (medido num
     // Android). Lá os biomas e o cartão já entram prontos, e a página acende quando o alfinete encosta.
     const leve = telaDeToque();
@@ -182,6 +186,7 @@ function iniciar() {
     const vinhaDeUmLugar = svg.dataset.estado === 'achado';
     pararTudo();
     lembrarBioma(slug); // a ficha aberta depois se tinge deste bioma, se a planta for de lá
+    lembrarCidade(m);
 
     // 2. Escreve o estado final. Tudo o que muda o tamanho do quadro do mapa vem antes das medidas.
     mapa.encerrarExploracao();
@@ -194,7 +199,7 @@ function iniciar() {
       `${m.n}-${m.uf}: ${bioma}${outros.length ? ` (também ${outros.join(', ')})` : ''}. ` +
         (total === 1 ? '1 planta nativa da região.' : total ? `${total} plantas nativas da região.` : ''),
     );
-    if (leve) rBioma.focus({ preventScroll: true }); // o teclado fecha
+    if (leve && !pronto) rBioma.focus({ preventScroll: true }); // o teclado fecha
     if (formEscondido()) subirAteOMapa();
 
     for (const p of biomas) p.classList.toggle('ativo', p.dataset.bioma === slug);
@@ -218,7 +223,7 @@ function iniciar() {
 
     // O mapa e o botão precisam caber na tela para a sequência ser vista: se não cabem, sobe até o mapa.
     const topo = mapa.quadro().y;
-    if (topo < 0 || rVer.getBoundingClientRect().bottom > innerHeight) {
+    if (!pronto && (topo < 0 || rVer.getBoundingClientRect().bottom > innerHeight)) {
       window.scrollTo({ top: scrollY + topo - 8, behavior: reduzido ? 'instant' : 'smooth' });
     }
 
@@ -303,6 +308,7 @@ function iniciar() {
 
   /** O X do cartão: volta ao começo (título, CEP e chave das cores, sem alfinete), com o mapa onde está. */
   function esquecerLugar() {
+    esquecerCidade();
     const formVolta = formEscondido();
     pararTudo();
     caixaFinal = null;
@@ -338,6 +344,11 @@ function iniciar() {
     rVer.href = url(`onde/?m=${m.g}&b=${slug}`);
     rVerTexto.textContent = textoVerPlantas(total);
   }
+
+  const lembrada = cidadeLembrada();
+  if (lembrada) mostrar(lembrada, undefined, true);
 }
 
+// after-swap: na volta ao início, a cidade já está no mapa antes de a página nova aparecer
+document.addEventListener('astro:after-swap', iniciar);
 document.addEventListener('astro:page-load', iniciar);
