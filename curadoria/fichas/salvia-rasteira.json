@@ -166,18 +166,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 22/12/2026: Salvia procurrens ausente; o gênero Salvia só aparece entre as não tóxicas (S. officinalis, S. coccinea)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (completa, de Abrus a Zamia), conferida em 22/12/2026: Salvia e Lamiaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -200,5 +191,5 @@
     "confianca": "sem_dados"
   },
   "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026. Confirmado no texto: embrapa-pampa-ornamentais p. 157 do PDF (nome sálvia-rasteira, meia-sombra, vasos suspensos/floreiras e forração, floração set–nov, habitat bordas de mata úmidas) e a página da RHS (full sun, tolera light partial shade; moist but well-drained; altura 0,1–0,5 m; solo leve, moderadamente fértil, rico em húmus, calcário/franco/arenoso; poda no início da primavera e retirada das espigas passadas; semente a 15–18 °C, divisão, estacas semilenhosas). pets: conferido de novo nas listas ASPCA de cães e de gatos (Salvia só entre as não tóxicas: S. officinalis, S. coccinea) e na tabela MSD (sem Salvia/Lamiaceae) → sem_relatos mantido. luz: meia_sombra nas duas fontes, sol_pleno só na RHS (cultivo no Reino Unido) → uma_fonte mantido. Mudança: resumo — tirado 'flores pequenas' (nenhuma fonte dá o tamanho da flor) e 'Sul do Brasil' ampliado para incluir SP (Flora do Brasil: SC, SP, RS, PR). DIVERGENTE: porte_m — RHS dá 0,1–0,5 m em cultivo (valor 0,5 = limite superior); a Embrapa descreve planta rasteira com inflorescências de até 10 cm; mantido 0,5 (fonte de cultivo), mas a planta tende a ficar bem baixa. Invasora: o Bishop Museum (bishop-plants-of-hawaii-salvia-procurrens) a lista como naturalizada no Havaí (Maui, registro de 2012 num jardim botânico de Kula); não a classifica como invasora e não achei avaliação de risco de invasão → sem alerta. Não consta em ameacadas.csv (só S. benthamiana, S. longibracteolata e S. rivularis). abelhas: RHS só a põe em 'Plants for Pollinators', sem espécies → sem_dados. Fotos: as 5 conferidas a olho, todas mostram a planta; licenças cc-by do iNaturalist."
+  "revisao_notas": "revisão 22/12/2026. Confirmado no texto: embrapa-pampa-ornamentais p. 157 do PDF (nome sálvia-rasteira, meia-sombra, vasos suspensos/floreiras e forração, floração set–nov, habitat bordas de mata úmidas) e a página da RHS (full sun, tolera light partial shade; moist but well-drained; altura 0,1–0,5 m; solo leve, moderadamente fértil, rico em húmus, calcário/franco/arenoso; poda no início da primavera e retirada das espigas passadas; semente a 15–18 °C, divisão, estacas semilenhosas). pets: conferido de novo nas listas ASPCA de cães e de gatos (Salvia só entre as não tóxicas: S. officinalis, S. coccinea) e na tabela MSD (sem Salvia/Lamiaceae) → sem_relatos mantido. luz: meia_sombra nas duas fontes, sol_pleno só na RHS (cultivo no Reino Unido) → uma_fonte mantido. Mudança: resumo — tirado 'flores pequenas' (nenhuma fonte dá o tamanho da flor) e 'Sul do Brasil' ampliado para incluir SP (Flora do Brasil: SC, SP, RS, PR). DIVERGENTE: porte_m — RHS dá 0,1–0,5 m em cultivo (valor 0,5 = limite superior); a Embrapa descreve planta rasteira com inflorescências de até 10 cm; mantido 0,5 (fonte de cultivo), mas a planta tende a ficar bem baixa. Invasora: o Bishop Museum (bishop-plants-of-hawaii-salvia-procurrens) a lista como naturalizada no Havaí (Maui, registro de 2012 num jardim botânico de Kula); não a classifica como invasora e não achei avaliação de risco de invasão → sem alerta. Não consta em ameacadas.csv (só S. benthamiana, S. longibracteolata e S. rivularis). abelhas: RHS só a põe em 'Plants for Pollinators', sem espécies → sem_dados. Fotos: as 5 conferidas a olho, todas mostram a planta; licenças cc-by do iNaturalist.\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: Salvia reflexa, do mesmo gênero, é tóxica para animais de pasto (Plant Pono). Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados."
 }

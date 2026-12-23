@@ -1,39 +1,39 @@
 {
-  "especie_id": 5867,
-  "nome": "Aechmea recurvata",
-  "nome_popular_principal": "bromélia",
+  "especie_id": 5847,
+  "nome": "Aechmea nudicaulis",
+  "nome_popular_principal": "gravatá",
   "tipo": "erva",
-  "resumo": "Bromélia pequena do Sul do Brasil e de São Paulo, que forma uma roseta de folhas rígidas, com espinhos na margem e curvadas na ponta, e vive presa a troncos de árvores ou sobre pedras. Na floração, o centro ganha brácteas vermelhas que ficam coloridas por muito tempo e flores cor-de-rosa, seguidas de frutos roxos; pode ser cultivada em vaso, em jardim de pedras ou amarrada a uma árvore já crescida.",
+  "resumo": "Bromélia de folhas espinhosas em forma de tubo, que guarda água da chuva no centro. Vive em árvores, pedras e na areia das restingas da Mata Atlântica. A haste vermelha com flores amarelas atrai beija-flores, abelhas e borboletas, e a planta vai bem em vaso ou presa a um tronco.",
   "fotos": [
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71884815/medium.jpg",
-      "autor": "(c) Nico Nelson, some rights reserved (CC BY)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60816749/medium.jpeg",
+      "autor": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY), uploaded by Carlos Otávio Gussoni",
       "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/71884815"
+      "origem": "https://www.inaturalist.org/photos/60816749"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233578455/medium.jpeg",
-      "autor": "(c) Agustina Medina, some rights reserved (CC BY)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584440158/medium.jpg",
+      "autor": "(c) Pablo Cauã da Silva Toledo, some rights reserved (CC BY), uploaded by Pablo Cauã da Silva Toledo",
       "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/233578455"
+      "origem": "https://www.inaturalist.org/photos/584440158"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233578465/medium.jpeg",
-      "autor": "(c) Agustina Medina, some rights reserved (CC BY)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594689862/medium.jpg",
+      "autor": "(c) Henrique Nogueira, some rights reserved (CC BY), uploaded by Henrique Nogueira",
       "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/233578465"
+      "origem": "https://www.inaturalist.org/photos/594689862"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177352501/medium.jpeg",
-      "autor": "(c) Agustina Medina, some rights reserved (CC BY)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666443849/medium.jpg",
+      "autor": "(c) Diogo Luiz, some rights reserved (CC BY)",
       "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/177352501"
+      "origem": "https://www.inaturalist.org/photos/666443849"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177352474/medium.jpeg",
-      "autor": "(c) Agustina Medina, some rights reserved (CC BY)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666443870/medium.jpg",
+      "autor": "(c) Diogo Luiz, some rights reserved (CC BY)",
       "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/177352474"
+      "origem": "https://www.inaturalist.org/photos/666443870"
     }
   ],
   "luz": {
@@ -43,33 +43,69 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "zimolong-krupek-2019-aechmea-recurvata",
-        "local": "p. 46 (e resumo, p. 42): na natureza (PR), 50% das plantas em locais de alta luminosidade (bordas, clareiras); a espécie ocupa ambientes abertos com muita luz, embora seja comum também em locais sombreados dentro da mata"
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "seção 'Position': sol pleno ou meia-sombra; em 'Cultivation', luz forte filtrada quando em estufa ou dentro de casa (Reino Unido)"
+      },
+      {
+        "fonte_id": "anacleto-2005-aechmea-nudicaulis",
+        "local": "parte II do PDF, p. 14: planta de sol, em geral em locais de franca exposição solar e mais raramente em luz difusa (citando Reitz 1983)"
+      },
+      {
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campo 'Light needs': luz indireta ou filtrada por árvores (Flórida)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "rega": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
-  },
-  "porte_m": {
-    "valor": 0.3,
+    "valor": "media",
     "citacoes": [
       {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 117 (numerada 116), ficha Aechmea recurvata: atinge até 30 cm de altura"
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "seções 'Moisture' (úmido, mas bem drenado) e 'Cultivation': regar bem na época de crescimento e manter o copo central com água"
       }
     ],
     "confianca": "uma_fonte"
   },
-  "crescimento": {
+  "porte_m": {
+    "valor": 0.6,
+    "citacoes": [
+      {
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campo 'Height': 1 a 2 pés (0,3 a 0,6 m)"
+      },
+      {
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "seção 'Size': altura máxima na faixa de 0,5 a 1 m; hastes de flor de até 70 cm"
+      },
+      {
+        "fonte_id": "anacleto-2005-aechmea-nudicaulis",
+        "local": "parte II do PDF, p. 14: 35 a 90 cm de altura (citando Wendt 1997)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "suporte": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados"
   },
+  "crescimento": {
+    "valor": "lento",
+    "citacoes": [
+      {
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campo 'Growth': lento"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
   "calcada": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "sob_fiacao": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados"
@@ -78,24 +114,33 @@
     "valor": "ambos",
     "citacoes": [
       {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 117 (numerada 116): indicada para vasos, canteiros (sobretudo jardins rupestres) ou como epífita sobre árvores já estabelecidas"
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "'Suggested planting locations' (vaso e pátio) e 'Cultivation': ao ar livre, presa a árvores ou em solo úmido, com areia grossa e rico em húmus"
+      },
+      {
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campos 'Soil' e 'Growing conditions': em vaso com substrato bem drenado, ou sobre árvores e pedras (só apoia o vaso)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
-      "jardim de pedras (rupestre)",
+      "bem drenado",
+      "substrato para orquídeas ou bromélias (com casca de árvore)",
       "sem terra: presa ao tronco de árvores"
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 117 (numerada 116): ocorre sobre troncos de árvores ou afloramentos rochosos; cultivo em canteiros de jardins rupestres ou como epífita sobre árvores estabelecidas"
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campos 'Soil' e 'Growing conditions': dispensa solo, vai em casca, galhos ou pedras; em vaso, mistura para orquídeas à base de casca, muito bem drenada"
+      },
+      {
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "seções 'Moisture' (bem drenado) e 'Cultivation': composto para bromélias epífitas, ou epífita ao ar livre em lugar quente e úmido"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "poda": {
     "valor": null,
@@ -103,24 +148,45 @@
     "confianca": "sem_dados"
   },
   "propagacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
-  },
-  "floracao_meses": {
     "valor": [
-      11,
-      12,
-      1,
-      2,
-      3,
-      4,
-      5
+      "divisao",
+      "semente"
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 117 (numerada 116), Bioma Pampa/RS: floresce e frutifica de novembro a maio"
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "seção 'Propagation': enraizar brotos laterais no início do verão"
+      },
+      {
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campo 'Propagation': por brotos laterais"
+      },
+      {
+        "fonte_id": "anacleto-negrelle-2009-aechmea-nudicaulis",
+        "local": "p. 85 e 87-88: brotos com mais de 1/3 do tamanho da planta-mãe, plantados em vaso, são a melhor opção para cultivo"
+      },
+      {
+        "fonte_id": "anacleto-2005-aechmea-nudicaulis",
+        "local": "parte II do PDF, p. 27-30: sementes de frutos maduros, lavadas e postas na superfície do substrato; cerca de 79% germinaram em serapilheira"
+      },
+      {
+        "fonte_id": "gomes-2008-aves-restinga-sementes",
+        "local": "p. 209, Tabela 1: 95,3% das sementes tiradas dos frutos germinaram"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "floracao_meses": {
+    "valor": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "schmid-2011-aechmea-nudicaulis-polinizacao",
+        "local": "resumo: Ilha de Santa Catarina (SC), do meio de setembro ao fim de dezembro"
       }
     ],
     "confianca": "uma_fonte"
@@ -129,70 +195,150 @@
     "valor": [
       11,
       12,
-      1,
-      2,
-      3,
-      4,
-      5
+      1
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 117 (numerada 116), Bioma Pampa/RS: floresce e frutifica de novembro a maio"
+        "fonte_id": "anacleto-2005-aechmea-nudicaulis",
+        "local": "parte II do PDF, p. 30: Matinhos, litoral do PR, do fim de novembro a janeiro"
       }
     ],
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "anacleto-2005-aechmea-nudicaulis",
+        "local": "parte II do PDF, p. 15 e 17: polpa em volta das sementes doce e comestível; frutos gelatinosos muito procurados por crianças, daí o nome 'chupa-chupa' (citando Reitz 1983)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "pets": {
     "valor": "sem_relatos",
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para gatos e para cães (cats-plant-list, dogs-plant-list), conferidas em 22/12/2026: gênero Aechmea ausente; as Bromeliaceae listadas (Neoregelia, Cryptanthus, Guzmania etc.) aparecem só na seção de não tóxicas"
+        "local": "listas completas para gatos e para cães (cats-plant-list, dogs-plant-list), consultadas em 23/12/2026: gênero Aechmea ausente; bromélias como Neoregelia aparecem só entre as não tóxicas"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), conferida em 22/12/2026: Aechmea e Bromeliaceae ausentes"
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Aechmea e Bromeliaceae ausentes"
       }
     ],
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Bombus brasiliensis (mamangava)",
+      "Xylocopa brasilianorum (mamangava)",
+      "Xylocopa artifex (mamangava)",
+      "Euglossa annectans (abelha-das-orquídeas)",
+      "Plebeia droryana (mirim)",
+      "Trigona spinipes (irapuá)",
+      "Augochlorella ephyra",
+      "Augochlora spp.",
+      "Ceratina spp."
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "schmid-2011-aechmea-nudicaulis-visitantes",
+        "local": "material suplementar, Tabela S9: visitantes das flores em SC e PR"
+      },
+      {
+        "fonte_id": "schmid-2011-aechmea-nudicaulis-polinizacao",
+        "local": "resumo: abelhas também polinizam, com visitas muito frequentes (SC)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Thalurania glaucopis (beija-flor-de-fronte-violeta)",
+      "Amazilia fimbriata (beija-flor-de-garganta-verde)",
+      "Amazilia versicolor (beija-flor-de-banda-branca)",
+      "Anthracothorax nigricollis",
+      "Ramphodon naevius",
+      "Phaethornis eurynome (rabo-branco-de-garganta-rajada)",
+      "Hylocharis cyanus",
+      "Florisuga fusca",
+      "Leucochloris albicollis (beija-flor-de-papo-branco)",
+      "Clytolaema rubricauda",
+      "Coereba flaveola (cambacica)",
+      "Tangara seledon (saíra-sete-cores)",
+      "Tachyphonus coronatus (tiê-preto)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cestari-2009-aves-epifitas",
+        "local": "p. 694, Tabela I: 15 aves registradas em Aechmea nudicaulis; beija-flores no néctar e Tangara seledon no fruto"
+      },
+      {
+        "fonte_id": "schmid-2011-aechmea-nudicaulis-visitantes",
+        "local": "material suplementar, Tabela S9: Thalurania glaucopis, Amazilia fimbriata, A. versicolor, Anthracothorax nigricollis e Coereba flaveola nas flores (SC e PR)"
+      },
+      {
+        "fonte_id": "schmid-2011-aechmea-nudicaulis-polinizacao",
+        "local": "resumo: Thalurania glaucopis é o polinizador mais eficiente (SC)"
+      },
+      {
+        "fonte_id": "gomes-2008-aves-restinga-sementes",
+        "local": "p. 207 e 209, Tabela 1: sementes eliminadas por Tachyphonus coronatus (restinga de Jurubatiba, RJ)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Heliconius ethilla",
+      "Strymon ziba",
+      "Phoebis sp."
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "schmid-2011-aechmea-nudicaulis-visitantes",
+        "local": "material suplementar, Tabela S9: visitantes das flores em SC e PR"
+      },
+      {
+        "fonte_id": "schmid-2010-strymon-bromelias",
+        "local": "resumo e texto: lagartas de Strymon ziba comem os frutos; adultos tomam o néctar das inflorescências (SC)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Folhas com espinhos na margem."
+        "texto": "As folhas têm espinhos na borda. Use luvas e plante longe de onde as pessoas passam."
+      },
+      {
+        "tipo": "outro",
+        "texto": "É uma das bromélias mais retiradas da mata para venda no litoral do Paraná. Compre só muda de viveiro."
       }
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-pampa-ornamentais",
-        "local": "p. 117 (numerada 116): folhas rígidas, rosetadas, com espinhos nas margens"
+        "fonte_id": "rhs-aechmea-nudicaulis",
+        "local": "descrição: folhas com borda espinhosa"
+      },
+      {
+        "fonte_id": "anacleto-2005-aechmea-nudicaulis",
+        "local": "parte II do PDF, p. 14: margem da folha com espinhos de até 5 mm; outro arquivo da dissertação (parte inicial), resumo, p. 14 do PDF: entre as dez bromélias mais extraídas e vendidas no litoral do PR"
+      },
+      {
+        "fonte_id": "pslbg-aechmea-nudicaulis",
+        "local": "campos 'Characteristics' e 'Designer considerations': margem dentada; não indicada para forração ou bordadura por causa das folhas cortantes"
+      },
+      {
+        "fonte_id": "anacleto-negrelle-2009-aechmea-nudicaulis",
+        "local": "p. 85-86: entre as espécies mais extraídas no litoral do Paraná"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "revisão independente (23/12/2026). Conferidos na fonte: Embrapa Pampa ornamentais p. 117 (numerada 116): 'cravo-do-mato', epífita ou rupícola, até 30 cm, folhas com espinhos nas margens, brácteas vermelhas de cor duradoura, flores rosa, frutos roxo-escuros, floresce e frutifica de novembro a maio, cultivo em vaso, canteiro/jardim rupestre ou como epífita — sustenta porte, vaso_ou_chao, solo, floração, frutificação e alerta de espinhos. Zimolong & Krupek 2019 (PDF baixado e lido): p. 46, 50% das plantas em locais de alta luz, ocupa ambientes abertos mas é comum à sombra dentro da mata — sustenta luz (observação na natureza, PR, não cultivo); Tabela 1: altura 12–25 cm; p. 44: coletas de fevereiro a maio, 'período em que a planta se apresenta em estágio reprodutivo (presença de flores)' — dentro da faixa da Embrapa, mas não dá o ciclo completo, por isso floração segue uma_fonte. pets: listas completas da ASPCA (cães e gatos) baixadas e conferidas em 23/12/2026: Aechmea ausente; todas as Bromeliaceae citadas (Neoregelia, Cryptanthus, Guzmania) estão só depois do título 'Plants Non-Toxic to Cats/Dogs'; tabela do Manual MSD Veterinário (Abrus a Zamia) baixada e conferida: Aechmea e Bromeliaceae ausentes. Aechmea não é gênero de planta tóxica conhecida — sem_relatos mantido, confirmado. Mudança: resumo corrigido — a Flora do Brasil (catálogo) inclui SP além de PR, SC e RS, e a Embrapa diz que são as brácteas (não as flores) que mantêm a cor por longo período; acrescentados os espinhos. Nome popular: mantido 'bromélia' (genérico). Única ficha com esse nome principal; é o nome dado à espécie pela Flora Digital do RS e SC (flora-digital-aechmea-recurvata, UFSC/UFRGS), pela notícia da UFSM ('popularmente conhecida como bromélia') e por Deus & Bourscheid 2016 (não reconferido). 'cravo-do-mato' (Embrapa) já é o principal de Tillandsia aeranthos (cravo-do-mato.json); buscas por 'gravatá', 'gravatazinho', 'bromélia-de-pedra' para esta espécie não acharam fonte confiável; 'carandá' aparece só em registro cidadão uruguaio (EcoRegistros), não usado. Slug (gravata) mantido. Rega: segue sem_dados — RHS (var. recurvata e 'Paraguay') sem dados de cultivo; ficha do Jardín Botánico de Montevideo (Escuela de Jardinería, cg_aechmea_recurvata) devolve 403 'Acceso Restringido' e não tem cópia no Internet Archive; demais páginas de cultivo achadas são lojas/sites de baixa qualidade. Ficha não fica 'curada'. Ameaça: não consta em ameacadas.csv (Portaria MMA); a Flora Digital do RS e SC (flora-digital-aechmea-recurvata) a marca como Vulnerável (VU) no Rio Grande do Sul (lista estadual) e a UFSM (ufsm-2014-planta-rara-rs) a chama de rara no estado — sem alerta 'ameacada' por não ser ameaçada na lista nacional. Não achei registro como invasora. Aves/abelhas/borboletas: ausente de ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE segundo a extração; sem outra fonte. 5 fotos conferidas a olho: todas mostram a planta (uma em close, quatro epífitas em tronco, uma de longe numa árvore coberta). Tipo erva = Flora do Brasil."
+  "revisao_notas": "Revisão independente em 23/12/2026: fontes reabertas (RHS, Port St. Lucie, UFPR 2005, Gomes 2008, Cestari 2009, Schmid 2010 e 2011; do artigo de polinização, só o resumo; o PDF de Anacleto e Negrelle 2009 não baixou de novo e foi lido na cópia obtida na extração). Mudou: crescimento passou de confirmado para uma_fonte, sem a citação da RHS, que só dá 5 a 10 anos até a maturidade e não diz que é lento; nos alertas, corrigido o local do resumo da UFPR. Os outros valores foram mantidos. PETS: nas listas da ASPCA (gatos e cães), a espécie, os sinônimos, o gênero e os nomes gravatá e caraguatá não aparecem; outras bromélias (ex.: Neoregelia) só entre as não tóxicas. Na tabela do MSD, nada de Aechmea nem de bromélias. DIVERGENTE: rega — RHS: regar bem no crescimento, solo úmido e bem drenado; Port St. Lucie: molhar o substrato só quando secar por completo (risco de apodrecer a raiz), tolerância média à seca, copo central com 1/4 de água; 'media' é a leitura intermediária. DIVERGENTE: porte_m — 0,3-0,6 m (Port St. Lucie), 0,5-1 m (RHS), 0,35-0,9 m (UFPR, citando Wendt); 0,6 cabe nas três faixas. DIVERGENTE: luz — Port St. Lucie indica só luz filtrada; RHS e UFPR aceitam sol pleno. NOME: gravatá é nome desta espécie na UFPR (p. 14, citando Reitz 1983), mas serve a várias bromélias; o Manual Cidade Amiga da Fauna (p. 96) usa gravatá-do-campo, também dado a Bromelia antiacantha. O slug tem o complemento 'nudicaulis'. FRUTIFICAÇÃO: varia por região; em Jurubatiba (RJ) havia frutos em agosto (Gomes et al. 2008). PODA: a RHS diz que não precisa, sem valor correspondente. AMEAÇA: não consta em ameacadas.csv. INVASORA: busca rápida não achou registro; o Departamento de Conservação da Nova Zelândia (weeds.doc.govt.nz) não a classifica como erva daninha."
 }
