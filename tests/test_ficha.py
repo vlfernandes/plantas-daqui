@@ -31,6 +31,14 @@ def test_boa_e_valida_e_curada():
     assert e_curada(f)
 
 
+def test_ate_dez_fotos_sem_repetir():
+    f = _ficha("boa.json")
+    f.fotos = [Foto(url=f"u{i}", autor="a", licenca="cc0", origem=f"o{i}") for i in range(10)]
+    assert validar_ficha(f, FONTES) == []
+    f.fotos.append(f.fotos[0])
+    assert validar_ficha(f, FONTES) == ["fotos demais: 11 (máximo 10)", "foto repetida"]
+
+
 def test_sem_foto_nao_e_curada():
     f = _ficha("boa.json")
     f.fotos = []
