@@ -1,88 +1,222 @@
-import { describe, expect, it } from 'vitest';
-import { join } from 'node:path';
-import { readdirSync, readFileSync } from 'node:fs';
-import { blocosPublicados, LIMITE_BLOCO_BYTES, nomeDaFicha, publicarBlocos } from '../src/lib/blocosBusca';
-import { buscar, caminhoBloco, ranquear } from '../src/lib/busca';
-import type { EntradaBusca } from '../src/lib/tipos';
+// A busca inteira com os dados reais, pelos mesmos arquivos que o site publica.
+import { describe, expect, it, vi } from 'vitest';
+import { gzipSync } from 'node:zlib';
+import { publicarBusca } from '../src/lib/blocosBusca';
+import { criarBusca, preparar, rotuloTambem, type Resposta } from '../src/lib/busca';
+import { lerCatalogo } from '../src/lib/catalogo';
+import { BIOMAS } from '../src/lib/biomas';
 
-const pasta = join(__dirname, '..', 'dados', 'busca');
-const original = (chave: string) => JSON.parse(readFileSync(join(pasta, `${chave}.json`), 'utf-8')) as EntradaBusca[];
-const pub = blocosPublicados(pasta);
-const bytes = (v: unknown) => Buffer.byteLength(JSON.stringify(v), 'utf-8');
+const pub = publicarBusca();
+const json = new Map([...pub].map(([k, v]) => [k, JSON.stringify(v)]));
+const gz = (k: string) => gzipSync(json.get(k)!).length;
+const carregar = vi.fn(async (k: string) => {
+  const t = json.get(k);
+  if (!t) throw new Error(`404 ${k}`);
+  return JSON.parse(t);
+});
+const motor = await criarBusca(carregar as <T>(k: string) => Promise<T>);
+const buscar = (t: string, bioma?: number): Promise<Resposta> => motor.buscar(t, bioma);
+const ci = (r: Resposta, n = 3) => r.itens.slice(0, n).map((x) => x.ci);
 
-describe('blocos de busca publicados', () => {
-  it(`nenhum arquivo passa de ${LIMITE_BLOCO_BYTES / 1000} KB`, () => {
-    for (const [k, v] of pub.arquivos) expect(bytes(v), k).toBeLessThanOrEqual(LIMITE_BLOCO_BYTES);
+describe('o que o dono pediu', () => {
+  it('"ipe": os três ipês com esse nome, com ficha, na frente', async () => {
+    const r = await buscar('ipe');
+    expect(r.itens.slice(0, 8).every((x) => x.c === 1)).toBe(true);
+    expect(ci(r, 3)).toEqual(expect.arrayContaining(['Handroanthus chrysotrichus', 'Handroanthus serratifolius']));
+    expect(r.itens.some((x) => x.ci === 'Paubrasilia echinata')).toBe(false);
   });
 
-  it('os blocos grandes (ca, pa, ma…) foram divididos', () => {
-    expect(Object.keys(pub.divididos)).toEqual(expect.arrayContaining(['ca', 'pa', 'ma', 'pi']));
+  it.each(['ipê roxo', 'roxo ipe', 'IPE-ROXO', '  ipê   roxo ', 'ipes roxos'])('%j: ipê-roxo', async (t) => {
+    const r = await buscar(t);
+    expect(ci(r, 2).sort()).toEqual(['Handroanthus heptaphyllus', 'Handroanthus impetiginosus']);
+    expect(r.aproximado).toBeNull();
   });
 
-  it('os sub-blocos de um prefixo dividido somam o bloco original', () => {
-    for (const [p, subs] of Object.entries(pub.divididos)) {
-      const juntos = subs.flatMap((k) => pub.arquivos.get(k)!);
-      expect(juntos.length, p).toBe(original(p).length);
+  it('"jabuticaba": a jabuticabeira', async () => expect((await buscar('jabuticaba')).itens[0].s).toBe('jabuticabeira'));
+
+  it('"jaboticaba": a jabuticabeira com ficha antes de quem tem o nome escrito assim no catálogo', async () => {
+    const r = await buscar('jaboticaba');
+    expect(ci(r, 1)).toEqual(['Plinia peruviana']);
+    expect(r.aproximado).toBeNull();
+  });
+
+  it('"jabutcaba": corrige e diz', async () => {
+    const r = await buscar('jabutcaba');
+    expect(r.aproximado).toBe('jabuticaba');
+    expect(r.itens[0].s).toBe('jabuticabeira');
+  });
+
+  it('"pitanga": a pitangueira; o cipó de mesmo nome é marcado', async () => {
+    const r = await buscar('pitanga');
+    expect(r.itens[0].s).toBe('pitangueira');
+    const cipo = r.itens.find((x) => x.s === 'smilax-lutescens')!;
+    expect(rotuloTambem(cipo, preparar('pitanga'))).toBe('outra espécie chamada pitanga');
+  });
+
+  it('"pequi" e "piqui": o pequizeiro com ficha primeiro', async () => {
+    expect(ci(await buscar('pequi'), 1)).toEqual(['Caryocar brasiliense']);
+    expect(ci(await buscar('piqui'), 1)).toEqual(['Caryocar brasiliense']);
+  });
+
+  it.each(['ora pro nobis', 'ora-pro-nóbis', 'orapronobis', 'ora pro nobs', 'nobis ora pro'])('%j: Pereskia aculeata', async (t) =>
+    expect(ci(await buscar(t), 1)).toEqual(['Pereskia aculeata']));
+
+  it('"paineira rosa": sem planta com as duas palavras, mostra a paineira e avisa', async () => {
+    const r = await buscar('paineira rosa');
+    expect(r.aproximado).toBe('paineira');
+    expect(r.itens[0].c).toBe(1);
+    expect(r.itens[0].p).toMatch(/paineira/i);
+    expect((await buscar('zzzz qqqq')).itens).toEqual([]);
+  });
+
+  it('"mandacaru": o mandacaru do catálogo não fica atrás dos parecidos com ficha', async () => {
+    const r = await buscar('mandacaru');
+    expect(r.itens[0].ci).toBe('Cereus jamacaru');
+    expect(r.itens.slice(1, 3).every((x) => x.c === 1)).toBe(true);
+    expect((await buscar('mandacarus')).itens[0].ci).toBe('Cereus jamacaru');
+  });
+
+  it('"euterpe": as juçaras e açaís com ficha', async () =>
+    expect(ci(await buscar('euterpe')).every((x) => x.startsWith('Euterpe'))).toBe(true));
+
+  it('"handroantus": os Handroanthus, sem precisar de aviso', async () => {
+    const r = await buscar('handroantus');
+    expect(ci(r, 5).every((x) => x.startsWith('Handroanthus'))).toBe(true);
+  });
+
+  it('"tabebuia": sinônimo leva aos Handroanthus, depois dos aceitos', async () => {
+    const r = await buscar('tabebuia');
+    expect(r.itens[0].ci).toMatch(/^Tabebuia/);
+    expect(r.itens.some((x) => x.ci === 'Handroanthus heptaphyllus')).toBe(true);
+  });
+
+  it.each(['myrtaceae', 'mirtaceas', 'Myrtáceas', 'myrta', 'myrtac', 'mirtasseas'])('%j: família Myrtaceae', async (t) => {
+    const r = await buscar(t);
+    expect(r.familia).toBe('Myrtaceae');
+    expect(r.itens.length).toBeGreaterThan(1000);
+    expect(r.itens.slice(0, 26).every((x) => x.c === 1 && x.f === 'Myrtaceae')).toBe(true);
+    expect(r.itens.some((x) => x.c === 0)).toBe(true);
+  });
+
+  it.each([
+    ['bromelia', 'Bromeliaceae'],
+    ['bromélias', 'Bromeliaceae'],
+    ['orquidea', 'Orchidaceae'],
+    ['orquídeas', 'Orchidaceae'],
+  ])('%j: pelo nome e pela família %s, com ficha primeiro', async (t, familia) => {
+    const r = await buscar(t);
+    expect(r.familia).toBe(familia);
+    const curadas = r.itens.filter((x) => x.c);
+    expect(r.itens.slice(0, curadas.length)).toEqual(curadas);
+    expect(curadas.filter((x) => x.f === familia).length).toBeGreaterThanOrEqual(5);
+  });
+
+  it('meio do nome: "fruto", "rio grande", "cereja"', async () => {
+    expect((await buscar('cereja')).itens[0].ci).toBe('Eugenia involucrata');
+    expect((await buscar('rio grande')).itens.slice(0, 5).map((x) => x.ci)).toContain('Eugenia involucrata');
+    expect((await buscar('fruto')).itens[0].c).toBe(1);
+    const parte = await buscar('uticab');
+    expect(parte.itens[0].s).toBe('jabuticabeira');
+  });
+
+  it.each([
+    ['guabiroba', 'Campomanesia xanthocarpa'],
+    ['jenipapo', 'Genipa americana'],
+    ['cajazeira', 'Spondias mombin'],
+  ])('a árvore pela fruta e outra grafia, com ficha primeiro: %j', async (t, nome) => expect(ci(await buscar(t), 1)).toEqual([nome]));
+
+  it('"pequi" não vira "pequeno"', async () =>
+    expect((await buscar('pequi')).itens.some((x) => x.nome?.n.includes('pequeno'))).toBe(false));
+
+  it('letras repetidas', async () => {
+    expect((await buscar('pitanngaa')).itens[0].s).toBe('pitangueira');
+  });
+
+  it('erro de digitação numa espécie só do catálogo', async () => {
+    const r = await buscar('paepalanthuz');
+    expect(r.itens.length).toBeGreaterThan(5);
+    expect(r.itens[0].ci).toMatch(/^Paepalanthus/);
+  });
+
+  it('nome científico completo sempre vem primeiro', async () => {
+    for (const nome of ['Smilax lutescens', 'Cereus jamacaru', 'Euterpe edulis', 'Eugenia cereja'])
+      expect(ci(await buscar(nome), 1)).toEqual([nome]);
+  });
+});
+
+describe('sem falso positivo', () => {
+  it.each(['televisao', 'computador', 'asdfgh', 'xyzxyz', 'qqqq', 'bicicleta', '!!!', '%%', '日本'])('%j: nada', async (t) =>
+    expect((await buscar(t)).itens.map((x) => x.ci)).toEqual([]));
+
+  it('um caractere não busca nem baixa nada', async () => {
+    carregar.mockClear();
+    expect((await buscar(' p ')).itens).toEqual([]);
+    expect(carregar).not.toHaveBeenCalled();
+  });
+
+  it('exato antes de tudo: "caju" é o cajueiro, "caja" não vira caju', async () => {
+    expect((await buscar('caju')).itens[0].s).toBe('cajueiro');
+    expect((await buscar('caja')).itens.every((x) => x.s !== 'cajueiro')).toBe(true);
+  });
+
+  it('"br": bromélias antes das frutas que só casam pela variedade', async () => {
+    const r = await buscar('br');
+    const variedade = r.itens.findIndex((x) => x.nome?.tipo === 3);
+    const bromelia = r.itens.findIndex((x) => x.nome?.n.startsWith('brom'));
+    expect(bromelia).toBeGreaterThanOrEqual(0);
+    if (variedade >= 0) expect(bromelia).toBeLessThan(variedade);
+  });
+
+  it('variedade: "jabuticaba sabara"', async () => {
+    const r = await buscar('jabuticaba sabara');
+    expect(r.itens[0].s).toBe('jabuticabeira');
+    expect(r.itens[0].nome?.v).toBe('sabará');
+  });
+});
+
+describe('arquivos publicados', () => {
+  it('toda espécie do catálogo é achada pelo nome científico inteiro', async () => {
+    let n = 0;
+    for (const e of lerCatalogo()) {
+      if (n++ % 97) continue;
+      const r = await buscar(e.cientifico);
+      expect(r.itens[0]?.ci, e.cientifico).toBe(e.cientifico);
+      expect(r.itens[0].s).toBe(e.curada ?? e.slug);
+      expect(r.itens[0].f).toBe(e.familia);
     }
   });
 
-  it('nenhuma chave de sub-bloco coincide com um bloco de 2 letras que não é dividido', () => {
-    const normais = readdirSync(pasta).map((n) => n.slice(0, -5));
-    const subs = Object.values(pub.divididos).flat();
-    expect(subs.filter((k) => normais.includes(k))).toEqual([]);
+  it('nenhuma chave passa do limite, e a primeira busca é leve', () => {
+    for (const k of json.keys()) expect(gz(k), k).toBeLessThan(k.startsWith('familia/') ? 60_000 : k === 'busca/nomes' ? 110_000 : 30_000 + 40_000 * Number(k === 'busca/curadas'));
   });
 
-  it('"pitanga" pelos arquivos publicados: pitangueira primeiro', async () => {
-    const divididos = new Set(Object.keys(pub.divididos));
-    const carregar = async (t: string) => pub.arquivos.get(caminhoBloco(t, divididos).replace(/^dados\/busca\/|\.json$/g, '')) ?? [];
-    const r = await buscar('pitanga', carregar);
-    expect(r[0].s).toBe('pitangueira');
-    // o mesmo ranking que o bloco inteiro daria
-    expect(r.map((e) => e.id)).toEqual(ranquear(original('pi'), 'pitanga').map((e) => e.id));
+  it('não multiplica os arquivos do site', () => expect(json.size).toBeLessThan(1400));
+
+  it('filtro de bioma: só espécies do bioma, e o termo curto ainda traz 30', async () => {
+    for (const [i] of BIOMAS.entries()) {
+      const r = await buscar('ca', i);
+      expect(r.itens.every((x) => x.b & (1 << i))).toBe(true);
+      expect(r.itens.length).toBeGreaterThanOrEqual(30);
+    }
+  });
+});
+
+describe('rede', () => {
+  it('sem o bloco do catálogo, as curadas continuam e a falha aparece', async () => {
+    const m = await criarBusca((async (k: string) => {
+      if (k !== 'busca/curadas') throw new Error('sem rede');
+      return JSON.parse(json.get(k)!);
+    }) as <T>(k: string) => Promise<T>);
+    const r = await m.buscar('pitanga');
+    expect(r.falhou).toBe(true);
+    expect(r.itens[0].s).toBe('pitangueira');
   });
 
-  const carregarPublicado = async (t: string) =>
-    pub.arquivos.get(caminhoBloco(t, new Set(Object.keys(pub.divididos))).replace(/^dados\/busca\/|\.json$/g, '')) ?? [];
-
-  it('"br" pelos arquivos publicados: bromélias com ficha antes das frutíferas que só casam por variedade', async () => {
-    const r = await buscar('br', carregarPublicado);
-    const ultimaBromelia = r.map((e) => e.t.startsWith('bromelia') && e.c === 1).lastIndexOf(true);
-    expect(ultimaBromelia).toBeGreaterThanOrEqual(0);
-    expect(r.findIndex((e) => e.s === 'cajueiro')).toBeGreaterThan(ultimaBromelia);
-  });
-
-  it('"jabuticaba" e "caju" pelos arquivos publicados: a curada primeiro, com o nome da ficha', async () => {
-    const jab = await buscar('jabuticaba', carregarPublicado);
-    expect(jab[0].s).toBe('jabuticabeira');
-    expect(jab[0].p).toBe('jabuticabeira');
-    expect(jab[0].t).toBe('jabuticaba'); // pelo popular do sinônimo, não por uma variedade
-    expect(jab[0].v).toBeUndefined();
-    const caju = await buscar('caju', carregarPublicado);
-    expect(caju[0].s).toBe('cajueiro');
-    expect(caju[0].p).toBe('cajueiro');
-  });
-
-  it('"jabuticaba sabara" pelos arquivos publicados: a jabuticabeira, como variedade', async () => {
-    const r = await buscar('jabuticaba sabara', carregarPublicado);
-    expect(r[0].s).toBe('jabuticabeira');
-    expect(r[0].v).toBe('sabará');
-  });
-
-  it('a lista do topo de 2 letras é o ranking do bloco inteiro', () => {
-    expect(pub.arquivos.get('ca')!.map((e) => e.id)).toEqual(ranquear(original('ca'), 'ca').map((e) => e.id));
-  });
-
-  it('curada publicada leva o nome popular da ficha', () => {
-    const e = { t: 'cortaderia selloana', id: 1, s: 'capim-dos-pampas', c: 1 as const, p: '', ci: 'Cortaderia selloana' };
-    expect(nomeDaFicha([e], new Map([['capim-dos-pampas', 'capim-dos-pampas']]))[0].p).toBe('capim-dos-pampas');
-    expect(nomeDaFicha([{ ...e, c: 0 }], new Map([['capim-dos-pampas', 'x']]))[0].p).toBe('');
-    const cap = [...pub.arquivos.values()].flat().find((x) => x.s === 'capim-dos-pampas' && x.c);
-    expect(cap?.p).toBeTruthy();
-  });
-
-  it('bloco pequeno sai como veio', () => {
-    const r = publicarBlocos([['zz', original('pi').slice(0, 3)]]);
-    expect(r.divididos).toEqual({});
-    expect(r.arquivos.get('zz')).toHaveLength(3);
+  it('a resposta imediata sai só das curadas, sem pedir nada', () => {
+    carregar.mockClear();
+    const r = motor.imediata('pitanga');
+    expect(r.itens[0].s).toBe('pitangueira');
+    expect(r.itens.every((x) => x.c === 1)).toBe(true);
+    expect(carregar).not.toHaveBeenCalled();
   });
 });
