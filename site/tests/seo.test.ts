@@ -61,9 +61,10 @@ describe('catálogo', () => {
     expect(tituloEspecie(e)).toBe('Ipê (Xus yus)');
     expect(descricaoEspecie(e)).toBe('Ipê (Xus yus), planta nativa do Brasil, da família Xaceae. Também chamada de pau.');
   });
-  it('no sitemap: sem ficha, com nome popular e lugar ou foto', () => {
+  it('no sitemap: sem ficha, com foto ou com nome popular e lugar', () => {
     expect(noSitemap({ ...especie, populares: ['ipê'] })).toBe(true);
     expect(noSitemap(especie)).toBe(false);
+    expect(noSitemap({ ...especie, foto })).toBe(true);
     expect(noSitemap({ ...especie, populares: ['ipê'], curada: 'ipe' })).toBe(false);
     expect(noSitemap({ ...especie, populares: ['ipê'], biomas: [], estados: [] })).toBe(false);
   });

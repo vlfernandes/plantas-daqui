@@ -97,12 +97,12 @@ export function descricaoEspecie(
 }
 
 /**
- * O que do catálogo entra no sitemap: espécie sem ficha (a que tem aponta para a ficha), com nome
- * popular e com lugar de ocorrência ou foto. As outras páginas só têm nome científico, família e estados: existem
+ * O que do catálogo entra no sitemap: espécie sem ficha (a que tem aponta para a ficha), com foto
+ * ou com nome popular e lugar de ocorrência. As outras páginas só têm nome científico, família e estados: existem
  * para quem chega pela busca do site, mas não são o que se quer mostrar primeiro a um buscador.
  */
 export const noSitemap = (e: Pick<EspecieCatalogo, 'curada' | 'populares' | 'biomas' | 'estados' | 'foto'>): boolean =>
-  !e.curada && e.populares.length > 0 && (e.biomas.length > 0 || e.estados.length > 0 || e.foto !== null);
+  !e.curada && (e.foto !== null || (e.populares.length > 0 && (e.biomas.length > 0 || e.estados.length > 0)));
 
 /* ---------- imagem da prévia ---------- */
 
