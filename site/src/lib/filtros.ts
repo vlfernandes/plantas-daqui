@@ -18,6 +18,10 @@ export type Camadas = {
   aves?: boolean;
   /** Sem relatos de toxicidade para pets nas fontes consultadas. */
   pets?: boolean;
+  rapido?: boolean;
+  /** Só existe no Brasil. */
+  endemica?: boolean;
+  ameacada?: boolean;
   calcada?: Calcada;
 };
 
@@ -44,6 +48,9 @@ function passa(p: PlantaResumo, c: Camadas): boolean {
   if (c.abelhas && !p.abelhas) return false;
   if (c.aves && !p.aves) return false;
   if (c.pets && !p.pets_sem_relatos) return false;
+  if (c.rapido && !p.cresce_rapido) return false;
+  if (c.endemica && !p.endemica) return false;
+  if (c.ameacada && p.ameacada === null) return false;
   if (c.calcada && !passaCalcada(p, c.calcada)) return false;
   return true;
 }
@@ -71,6 +78,9 @@ export function camadasLigadas(c: Camadas): number {
     c.abelhas || undefined,
     c.aves || undefined,
     c.pets || undefined,
+    c.rapido || undefined,
+    c.endemica || undefined,
+    c.ameacada || undefined,
     c.calcada,
   ].filter((x) => x !== undefined).length;
 }
@@ -80,7 +90,7 @@ export function camadasLigadas(c: Camadas): number {
 /** Camadas + as respostas da calçada, que podem estar pela metade (aí não filtram). */
 export type EstadoFiltro = { camadas: Camadas; fio?: boolean; largura?: number };
 
-const BOOLEANAS = ['frutifera', 'abelhas', 'aves', 'pets'] as const;
+export const BOOLEANAS = ['frutifera', 'abelhas', 'aves', 'pets', 'rapido', 'endemica', 'ameacada'] as const;
 
 export function escreverFiltro(e: EstadoFiltro): string {
   const c = e.camadas;

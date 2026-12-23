@@ -31,6 +31,10 @@ const base: PlantaResumo = {
   calcada_fio_ok: true,
   calcada_largura_min: 1.9,
   fauna: 5,
+  ameacada: 'VU',
+  endemica: true,
+  espinhos: true,
+  cresce_rapido: true,
 };
 const p = (slug: string, campos: Partial<PlantaResumo> = {}): PlantaResumo => ({ ...base, slug, ...campos });
 const slugs = (l: PlantaResumo[]) => l.map((x) => x.slug);
@@ -45,6 +49,9 @@ const TODAS: Camadas[] = [
   { abelhas: true },
   { aves: true },
   { pets: true },
+  { rapido: true },
+  { endemica: true },
+  { ameacada: true },
   { calcada: { temFio: true, largura: 3 } },
 ];
 
@@ -82,6 +89,14 @@ describe('filtrar', () => {
     expect(filtrar([p('x', { aves: false })], { aves: true })).toEqual([]);
     expect(filtrar([p('x', { pets_sem_relatos: false })], { pets: true })).toEqual([]);
     expect(filtrar([p('x', { frutifera: false })], { frutifera: true })).toEqual([]);
+  });
+
+  it('cresce rápido, só no Brasil e ameaçada só passam com o dado', () => {
+    expect(filtrar([p('x', { cresce_rapido: false })], { rapido: true })).toEqual([]);
+    expect(filtrar([p('x', { endemica: false })], { endemica: true })).toEqual([]);
+    expect(filtrar([p('x', { ameacada: null })], { ameacada: true })).toEqual([]);
+    expect(camadasLigadas({ rapido: true, endemica: true, ameacada: true })).toBe(3);
+    expect(lerFiltro(escreverFiltro({ camadas: { rapido: true, ameacada: true } })).camadas).toEqual({ rapido: true, ameacada: true });
   });
 
   it('porte: pequeno até 5 m, médio acima de 5 até 10 m, grande acima de 10 m', () => {
