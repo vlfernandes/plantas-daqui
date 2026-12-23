@@ -30,7 +30,7 @@ def main() -> int:
     citadas: set[str] = set(args.manter)
     for arq in sorted((cur / "fichas").glob("*.json")):
         ficha = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
-        citadas |= {c.fonte_id for campo in ficha.campos().values() for c in campo.citacoes}
+        citadas |= {c.fonte_id for c in ficha.citacoes()}
 
     # fontes citadas pelas pesquisas (calcada.md, ameacadas.csv…) também ficam
     textos = " ".join(p.read_text(encoding="utf-8", errors="ignore") for p in (cur / "pesquisa").glob("**/*") if p.is_file()) \

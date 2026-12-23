@@ -1,3 +1,4 @@
+import json
 import shutil
 import subprocess
 import sys
@@ -42,3 +43,19 @@ def test_mantem_fontes_citadas_nas_pesquisas(tmp_path):
     assert r.returncode == 0, r.stdout + r.stderr
     ids = [f["id"] for f in yaml.safe_load((cur / "fontes.yaml").read_text(encoding="utf-8"))]
     assert "rio-norma" in ids
+
+
+def test_mantem_fonte_citada_so_numa_variedade(tmp_path):
+    cur = tmp_path / "curadoria"
+    (cur / "fichas").mkdir(parents=True)
+    (cur / "fontes.d").mkdir()
+    ficha = json.loads((FIX / "fichas" / "boa.json").read_text(encoding="utf-8"))
+    ficha["variedades"] = [{"nome": "roxa", "citacoes": [{"fonte_id": "so-variedade", "local": "p. 1"}]}]
+    (cur / "fichas" / "pitangueira.json").write_text(json.dumps(ficha), encoding="utf-8")
+    shutil.copy(FIX / "fontes.yaml", cur / "fontes.yaml")
+    (cur / "fontes.d" / "a.yaml").write_text(
+        "- id: so-variedade\n  titulo: V\n  autor: C\n  ano: 2025\n  url: https://exemplo.org/v\n  licenca: x\n", encoding="utf-8")
+    r = subprocess.run([sys.executable, str(SCRIPT), "--curadoria", str(cur)], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    ids = [f["id"] for f in yaml.safe_load((cur / "fontes.yaml").read_text(encoding="utf-8"))]
+    assert "so-variedade" in ids
