@@ -34,9 +34,9 @@ describe('o que o dono pediu', () => {
 
   it('"jabuticaba": a jabuticabeira', async () => expect((await buscar('jabuticaba')).itens[0].s).toBe('jabuticabeira'));
 
-  it('"jaboticaba": quem tem o nome escrito assim e, logo depois, a jabuticabeira', async () => {
+  it('"jaboticaba": a jabuticabeira com ficha antes de quem tem o nome escrito assim no catálogo', async () => {
     const r = await buscar('jaboticaba');
-    expect(ci(r, 2)).toEqual(['Plinia grandifolia', 'Plinia peruviana']);
+    expect(ci(r, 1)).toEqual(['Plinia peruviana']);
     expect(r.aproximado).toBeNull();
   });
 
@@ -53,13 +53,21 @@ describe('o que o dono pediu', () => {
     expect(rotuloTambem(cipo, preparar('pitanga'))).toBe('outra espécie chamada pitanga');
   });
 
-  it('"pequi" e "piqui": o pequizeiro entre os dois primeiros', async () => {
+  it('"pequi" e "piqui": o pequizeiro com ficha primeiro', async () => {
     expect(ci(await buscar('pequi'), 1)).toEqual(['Caryocar brasiliense']);
-    expect(ci(await buscar('piqui'), 2)).toEqual(['Caryocar edule', 'Caryocar brasiliense']);
+    expect(ci(await buscar('piqui'), 1)).toEqual(['Caryocar brasiliense']);
   });
 
   it.each(['ora pro nobis', 'ora-pro-nóbis', 'orapronobis', 'ora pro nobs', 'nobis ora pro'])('%j: Pereskia aculeata', async (t) =>
     expect(ci(await buscar(t), 1)).toEqual(['Pereskia aculeata']));
+
+  it('"paineira rosa": sem planta com as duas palavras, mostra a paineira e avisa', async () => {
+    const r = await buscar('paineira rosa');
+    expect(r.aproximado).toBe('paineira');
+    expect(r.itens[0].c).toBe(1);
+    expect(r.itens[0].p).toMatch(/paineira/i);
+    expect((await buscar('zzzz qqqq')).itens).toEqual([]);
+  });
 
   it('"mandacaru": o mandacaru do catálogo não fica atrás dos parecidos com ficha', async () => {
     const r = await buscar('mandacaru');

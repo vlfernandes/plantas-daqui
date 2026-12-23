@@ -226,6 +226,7 @@ export function abrirArquivo(a: ArquivoBusca, c: 0 | 1): EspeciePronta[] {
 /* ---------- pontuação (menor é melhor) ---------- */
 
 const EXATO = 2;
+const OUTRA_GRAFIA = 4; // o nome inteiro, escrito de outro jeito: piqui/pequi
 const FAMILIA = 32;
 const TRECHO = 40;
 const CUSTO_TIPO = [0, 2, 5, 9];
@@ -292,7 +293,8 @@ const MAX_NA_FRENTE = 3;
 /**
  * Curadas primeiro e, dentro de cada grupo, a melhor correspondência. Duas exceções, para não enterrar
  * o que a pessoa digitou: o nome científico aceito, inteiro, é sempre o primeiro; e o nome popular
- * inteiro de até 3 espécies do catálogo vem antes quando nenhuma curada tem esse nome ("mandacaru").
+ * inteiro de até 3 espécies do catálogo vem antes quando nenhuma curada tem esse nome, nem com outra
+ * grafia ("mandacaru" passa à frente; "piqui" não, porque o pequizeiro é o pequi).
  * Trecho no meio de uma palavra fica depois de tudo.
  */
 export function ordenar(q: Consulta, especies: Iterable<EspeciePronta>, familia: string | null = null): Achado[] {
@@ -305,7 +307,7 @@ export function ordenar(q: Consulta, especies: Iterable<EspeciePronta>, familia:
     ps.push(x);
   }
   const exatas = ps.filter((x) => x.q <= EXATO);
-  const naFrente = !familia && !exatas.some((x) => x.e.c) && exatas.length <= MAX_NA_FRENTE;
+  const naFrente = !familia && !ps.some((x) => x.e.c && x.q <= OUTRA_GRAFIA) && exatas.length <= MAX_NA_FRENTE;
   const grupo = (x: Pontuado) => {
     if (x.q === 0 && x.nome!.n === x.e.ci) return 0;
     if (naFrente && x.q <= EXATO) return 1;
@@ -457,6 +459,12 @@ export async function criarBusca(carregar: <T>(caminho: string) => Promise<T>) {
       for (const t of parecidos(q, nomes)) {
         const r = await tentar(preparar(t), bioma);
         if (r.itens.length) return { ...r, aproximado: t };
+      }
+      // "paineira rosa": nenhuma planta tem as duas palavras; vale a primeira que achar algo
+      for (const { p } of q.ps.length > 1 ? q.ps : []) {
+        if (p.length < 3) continue;
+        const r = await tentar(preparar(p), bioma);
+        if (r.itens.length) return { ...r, aproximado: p };
       }
       return VAZIA;
     } catch {
