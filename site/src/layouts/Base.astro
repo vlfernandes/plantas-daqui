@@ -12,6 +12,7 @@ import Cabecalho from '../components/Cabecalho.astro';
 import CurvasDeNivel from '../components/CurvasDeNivel.astro';
 import MetaSocial from '../components/MetaSocial.astro';
 import Rodape from '../components/Rodape.astro';
+import TrocaDeAbas from '../components/TrocaDeAbas.astro';
 import { slugBioma } from '../lib/biomas';
 import { serializar, type JsonLd } from '../lib/dadosEstruturados';
 import { NOME_SITE, type ImagemPrevia } from '../lib/seo';
@@ -86,5 +87,6 @@ const urlCanonica =
       <slot />
     </main>
     <Rodape />
+    {!leve && <TrocaDeAbas />}
   </body>
 </html>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { novaSemente, ordemExplorar, selosExplorar, sessaoExplorar } from '../src/lib/explorar';
+import { cartaoExplorar, LOTE_EXPLORAR, novaSemente, ordemExplorar, quantosMontar, selosExplorar, sessaoExplorar } from '../src/lib/explorar';
 import type { PlantaResumo } from '../src/lib/tipos';
 
 const planta = (slug: string) => ({ slug });
@@ -139,5 +139,31 @@ describe('selosExplorar', () => {
   it('vaso só com vaso ou ambos', () => {
     expect(selosExplorar(resumo({ vaso_ou_chao: 'vaso' })).map((x) => x.simbolo)).toEqual(['ficha-vaso']);
     expect(selosExplorar(resumo({ vaso_ou_chao: 'ambos' })).map((x) => x.simbolo)).toEqual(['ficha-vaso']);
+  });
+});
+
+describe('cartaoExplorar', () => {
+  it('biomas na ordem do site e poucos estados por extenso', () => {
+    const c = cartaoExplorar(resumo({ biomas: ['Pampa', 'Amazônia'], estados: ['SP', 'AM'] }));
+    expect(c.biomas).toEqual(['amazonia', 'pampa']);
+    expect(c.estados).toBe('AM · SP');
+    expect(c.foto).toBeNull();
+  });
+
+  it('muitos estados viram contagem, e a foto leva crédito e origem', () => {
+    const foto = { url: 'https://x/medium.jpg', autor: '(c) Ana, some rights reserved (CC BY)', licenca: 'cc-by', origem: 'https://o' } as const;
+    const c = cartaoExplorar(resumo({ estados: ['AC', 'AM', 'BA', 'CE', 'ES', 'GO', 'MA'], foto }));
+    expect(c.estados).toBe('em 7 estados');
+    expect(c.foto).toEqual({ url: 'https://x/medium.jpg', credito: 'Foto: Ana · CC BY', origem: 'https://o' });
+  });
+});
+
+describe('quantosMontar', () => {
+  it('abrindo: um lote; voltando: os que já estavam montados, sem passar do total', () => {
+    expect(quantosMontar(undefined, 348)).toBe(LOTE_EXPLORAR);
+    expect(quantosMontar('30', 348)).toBe(LOTE_EXPLORAR);
+    expect(quantosMontar(30, 348)).toBe(30);
+    expect(quantosMontar(999, 348)).toBe(348);
+    expect(quantosMontar(undefined, 3)).toBe(3);
   });
 });
