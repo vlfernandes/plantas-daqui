@@ -98,6 +98,9 @@ class Variedade(BaseModel):
         return v
 
 
+MAX_FOTOS = 10  # por ficha: a primeira é a principal
+
+
 class Foto(BaseModel):
     url: str
     autor: str
@@ -199,7 +202,12 @@ def validar_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
     for c in ficha.citacoes():
         if c.fonte_id not in fontes and c.fonte_id not in desconhecidas:
             desconhecidas.append(c.fonte_id)
-    return [f"citação para fonte desconhecida: {f}" for f in desconhecidas]
+    erros = [f"citação para fonte desconhecida: {f}" for f in desconhecidas]
+    if len(ficha.fotos) > MAX_FOTOS:
+        erros.append(f"fotos demais: {len(ficha.fotos)} (máximo {MAX_FOTOS})")
+    if len({f.origem for f in ficha.fotos}) < len(ficha.fotos):
+        erros.append("foto repetida")
+    return erros
 
 
 def avisos_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:

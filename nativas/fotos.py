@@ -140,3 +140,62 @@ def candidatas_principal(
             if len(fotos) >= maximo:
                 return fotos
     return fotos
+
+
+FASES = (("flor", f"&term_id=12&term_value_id={FLORIDA}"), ("fruto", f"&term_id=12&term_value_id={FRUTIFICANDO}"),
+         ("", ""))
+
+
+def candidatas_galeria(
+    nome: str,
+    get_json: Callable[[str], dict] = _inat_get,
+    sinonimos: list[str] = (),
+    maximo: int = 20,
+    por_observacao: int = 2,
+    por_autor: int = 5,
+    lado_minimo: int = 500,
+) -> list[dict]:
+    """Candidatas a galeria da ficha: só observações com grau de pesquisa e licença livre na própria foto.
+
+    Intercala as mais votadas com flor, com fruto e gerais, primeiro do Brasil; se não bastarem, do mundo
+    todo. Devolve [{"foto": Foto, "fase": "flor"|"fruto"|"", "brasil": bool, "observacao": id}]. A escolha
+    e a ordem finais são feitas a olho, em folhas de contato."""
+    taxon = next((t for t in (_taxon_id(n, get_json) for n in (nome, *sinonimos)) if t), None)
+    if taxon is None:
+        return []
+    escolhidas: list[dict] = []
+    vistas: set[str] = set()
+    autores: dict = {}
+
+    def da_observacao(o: dict, fase: str, brasil: bool) -> list[dict]:
+        autor = (o.get("user") or {}).get("id")
+        novas = []
+        for p in o.get("photos") or []:
+            f = _foto(p)
+            d = p.get("original_dimensions") or {}
+            lados = [d[k] for k in ("width", "height") if d.get(k)]
+            if not f or f.origem in vistas or (lados and min(lados) < lado_minimo):
+                continue
+            if len(novas) >= por_observacao or autores.get(autor, 0) >= por_autor:
+                break
+            vistas.add(f.origem)
+            autores[autor] = autores.get(autor, 0) + 1
+            novas.append({"foto": f, "fase": fase, "brasil": brasil, "observacao": o.get("id")})
+        return novas
+
+    for brasil in (True, False):
+        filas = []
+        for fase, filtro in FASES:
+            lugar = f"&place_id={BRASIL}" if brasil else ""
+            obs = get_json(
+                f"{API}/observations?taxon_id={taxon}{lugar}&quality_grade=research"
+                f"&photo_license=cc0,cc-by,cc-by-sa{filtro}&order_by=votes&per_page=30"
+            )
+            filas.append((fase, list(obs.get("results", []))))
+        while any(fila for _, fila in filas):
+            for fase, fila in filas:
+                if fila:
+                    escolhidas += da_observacao(fila.pop(0), fase, brasil)
+                if len(escolhidas) >= maximo:
+                    return escolhidas[:maximo]
+    return escolhidas
