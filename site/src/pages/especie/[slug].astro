@@ -110,10 +110,16 @@ const dados = e.foto && absoluta('') ? { '@context': 'https://schema.org', ...da
           <a href={e.url_flora} rel="noopener">Ver na Flora e Funga do Brasil</a>
           <br />
           Fonte: Flora e Funga do Brasil (CC-BY 4.0)
-          {e.fonte_nomes && (
+          {e.fontes_nomes && (
             <>
               <br />
-              Nome popular: <a href={e.fonte_nomes.url} rel="noopener">{e.fonte_nomes.titulo}</a>
+              Nomes populares também de:{' '}
+              {e.fontes_nomes.map((f, i) => (
+                <>
+                  {i > 0 && ', '}
+                  <a href={f.url} rel="noopener">{f.titulo}</a>
+                </>
+              ))}
             </>
           )}
         </p>

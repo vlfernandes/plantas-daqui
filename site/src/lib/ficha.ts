@@ -210,6 +210,24 @@ export function variedadesDaFicha(p: PlantaCompleta, notas: Notas): VariedadeFor
   return (p.variedades ?? []).map((v) => ({ nome: v.nome, nota: v.nota, ...notas.citar(v.citacoes) }));
 }
 
+export type NomeFormatado = Referencias & { nome: string };
+/** Quantos nomes cabem no topo da ficha; com mais que isso, o resto fica no quadro. */
+export const NOMES_NO_TOPO = 6;
+
+/** Os nomes populares além do principal: primeiro os da Flora, depois os das outras fontes. */
+export function outrosNomes(p: Pick<PlantaCompleta, 'popular' | 'nomes'>): string[] {
+  const principal = p.popular.toLocaleLowerCase('pt-BR');
+  return p.nomes.filter((n) => n.toLocaleLowerCase('pt-BR') !== principal);
+}
+
+/** Todos em ordem alfabética, cada um com a sua fonte. `flora` é o índice da Flora em fontes.json. */
+export function nomesDaFicha(p: PlantaCompleta, notas: Notas, flora: number): NomeFormatado[] {
+  const citados = new Map((p.nomes_citacoes ?? []).map((n) => [n.nome, n.citacoes]));
+  return outrosNomes(p)
+    .sort((a, b) => a.localeCompare(b, 'pt-BR'))
+    .map((nome) => ({ nome, ...notas.citar(citados.get(nome) ?? [{ fonte: flora, local: 'nomes populares' }]) }));
+}
+
 /* ---------- rótulos ---------- */
 
 const ALERTAS: Record<string, string> = {

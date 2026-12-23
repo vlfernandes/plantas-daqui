@@ -1,0 +1,38 @@
+---
+// "Todos os nomes": os nomes populares da planta, cada um com a chamada da fonte.
+import type { NomeFormatado } from '../lib/ficha';
+import RefNotas from './RefNotas.astro';
+
+interface Props {
+  nomes: NomeFormatado[];
+}
+const { nomes } = Astro.props;
+---
+
+<section class="quadro-legenda" aria-labelledby="titulo-nomes">
+  <h2 id="titulo-nomes" class="titulo-quadro">Todos os nomes</h2>
+  <ul>
+    {
+      nomes.map((n) => (
+        <li>
+          <span>{n.nome}</span>
+          <RefNotas refs={n} />
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  ul {
+    margin: 0;
+    padding: var(--e-3) var(--e-4);
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(11rem, 100%), 1fr));
+    gap: var(--e-2) var(--e-4);
+  }
+  li {
+    overflow-wrap: anywhere;
+  }
+</style>

@@ -98,6 +98,14 @@ class Variedade(BaseModel):
         return v
 
 
+class NomePopular(BaseModel):
+    """Outro nome popular da espécie no Brasil. Sempre com fonte."""
+    model_config = ConfigDict(extra="forbid")
+
+    nome: str = Field(min_length=2)
+    citacoes: list[Citacao] = Field(min_length=1)
+
+
 MAX_FOTOS = 10  # por ficha: a primeira é a principal
 
 
@@ -150,10 +158,19 @@ class Ficha(BaseModel):
     aves: Campo[list[str]]
     borboletas: Campo[list[str]]
     alertas: Campo[list[Alerta]] = Campo(confianca="sem_dados")
+    nomes_populares: list[NomePopular] | None = None
     variedades: list[Variedade] | None = None
     videos: list[str] = []
     revisado_em: dt.date
     revisao_notas: str = ""
+
+    @field_validator("nomes_populares")
+    @classmethod
+    def _nomes_sem_repeticao(cls, v):
+        chaves = [normalizar(x.nome) for x in v or []]
+        if repetidos := {c for c in chaves if chaves.count(c) > 1}:
+            raise ValueError(f"nome popular repetido: {', '.join(sorted(repetidos))}")
+        return v
 
     @field_validator("variedades")
     @classmethod
@@ -170,9 +187,9 @@ class Ficha(BaseModel):
         return {nome: v for nome in type(self).model_fields if isinstance(v := getattr(self, nome), Campo)}
 
     def citacoes(self) -> list[Citacao]:
-        """Todas as citações da ficha: dos campos e das variedades."""
+        """Todas as citações da ficha: dos campos, dos nomes e das variedades."""
         return [c for campo in self.campos().values() for c in campo.citacoes] + \
-               [c for v in self.variedades or [] for c in v.citacoes]
+               [c for v in [*(self.nomes_populares or []), *(self.variedades or [])] for c in v.citacoes]
 
     def contar_sem_dados(self) -> int:
         """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
@@ -271,6 +288,11 @@ def nomes_populares_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
     return nomes
 
 
+def outros_nomes_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
+    """Os `nomes_populares` de cada ficha válida, para a busca."""
+    return {f.especie_id: [n.nome for n in f.nomes_populares] for f in _fichas_validas(fichas_dir) if f.nomes_populares}
+
+
 def variedades_das_fichas(fichas_dir: Path) -> dict[int, list[str]]:
     """Nomes das variedades de cada ficha válida que tem variedades."""
     nomes: dict[int, list[str]] = {}
@@ -286,6 +308,11 @@ def _fichas_validas(fichas_dir: Path):
             yield Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
         except ValueError:
             continue
+
+
+def ids_curados(fichas_dir: Path) -> set[int]:
+    """Os ids das espécies cuja ficha aparece no site."""
+    return {f.especie_id for f in _fichas_validas(fichas_dir) if e_curada(f)}
 
 
 def apelidos_de_variedades(populares: list[str], variedades: list[str]) -> list[str]:

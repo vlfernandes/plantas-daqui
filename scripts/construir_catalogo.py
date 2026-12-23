@@ -15,10 +15,12 @@ import httpx
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nativas.catalogo import carregar_nomes_populares, com_nomes_populares, construir_catalogo  # noqa: E402
-from nativas.ficha import nomes_populares_das_fichas, variedades_das_fichas  # noqa: E402
+from nativas.catalogo import construir_catalogo  # noqa: E402
+from nativas.ficha import (ids_curados, nomes_populares_das_fichas, outros_nomes_das_fichas,  # noqa: E402
+                           variedades_das_fichas)
 from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
+from nativas.nomes import aplicar_coletados, carregar_coletados  # noqa: E402
 
 RAW = RAIZ / "data" / "raw"
 IBGE = "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/documentos/"
@@ -55,8 +57,11 @@ def main() -> None:
     with zipfile.ZipFile(arquivos["flora.zip"]) as z:
         z.extractall(flora_dir)
 
-    especies = com_nomes_populares(load_native_species(flora_dir),
-                                   carregar_nomes_populares(RAIZ / "curadoria" / "nomes-populares.json"))
+    especies, so_busca = aplicar_coletados(load_native_species(flora_dir),
+                                           carregar_coletados(RAIZ / "curadoria" / "nomes-coletados.json"),
+                                           ids_curados(RAIZ / "curadoria" / "fichas"))
+    for i, nomes in outros_nomes_das_fichas(RAIZ / "curadoria" / "fichas").items():
+        so_busca[i] = [*nomes, *so_busca.get(i, [])]
     municipios = load_municipios(
         arquivos["Lista_Municipio_Bioma_250mil.xls"],
         arquivos["Bioma_Predominante_por_Municipio_2024.csv"],
@@ -72,7 +77,8 @@ def main() -> None:
     nomes_extra = nomes_populares_das_fichas(RAIZ / "curadoria" / "fichas")
     variedades = variedades_das_fichas(RAIZ / "curadoria" / "fichas")
     construir_catalogo(especies, municipios.values(), db, meta, sinonimos=sinonimos, nomes_extra=nomes_extra,
-                       variedades=variedades, populares_de_sinonimos=load_synonym_vernaculars(flora_dir))
+                       variedades=variedades, populares_de_sinonimos=load_synonym_vernaculars(flora_dir),
+                       nomes_so_busca=so_busca)
     print(f"espécies nativas: {len(especies)}")
     print(f"municípios: {len(municipios)}")
     print(f"sinônimos indexados: {sum(map(len, sinonimos.values()))} · nomes de fichas: {len(nomes_extra)}")

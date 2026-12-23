@@ -5,6 +5,7 @@
 import Base from '../../layouts/Base.astro';
 import Calendario, { type LinhaCalendario } from '../../components/Calendario.astro';
 import ComoCuidar, { type LinhaCuidado } from '../../components/ComoCuidar.astro';
+import NomesPopulares from '../../components/NomesPopulares.astro';
 import Favoritar from '../../components/Favoritar.astro';
 import FotoComCredito from '../../components/FotoComCredito.astro';
 import NotasFonte from '../../components/NotasFonte.astro';
@@ -22,6 +23,9 @@ import {
   explicarCalcada,
   formatarCampo,
   maiuscula,
+  NOMES_NO_TOPO,
+  nomesDaFicha,
+  outrosNomes,
   rotuloAlerta,
   textoSemFonte,
   tituloFicha,
@@ -126,9 +130,12 @@ const grupos: GrupoFauna[] = [
 /* ----- variedades conhecidas (só se a ficha tiver) ----- */
 const variedades = variedadesDaFicha(p, notas);
 
+/* ----- nomes populares: poucos cabem no topo; com mais, o quadro traz todos com a fonte ----- */
+const outros = outrosNomes(p);
+const todosOsNomes = outros.length > NOMES_NO_TOPO ? nomesDaFicha(p, notas, fontes.findIndex((x) => x.id === 'flora-brasil')) : [];
+
 /* ----- topo ----- */
 type SeloFicha = SeloTexto & { href: string; id?: string; forte?: boolean };
-const outrosNomes = p.nomes.filter((n) => n.toLocaleLowerCase('pt-BR') !== p.popular.toLocaleLowerCase('pt-BR'));
 const seloCalcada = textoSeloCalcada(p);
 const selos = [
   ...destaques,
@@ -210,7 +217,19 @@ const dados = pagina
       <div class="identidade">
         <h1>{p.popular}</h1>
         <p class="cientifico-grande">{p.cientifico}</p>
-        {outrosNomes.length > 0 && <p class="outros">Também chamada de {outrosNomes.join(', ')}</p>}
+        {
+          outros.length > 0 && (
+            <p class="outros">
+              Também chamada de {outros.slice(0, NOMES_NO_TOPO).join(', ')}
+              {todosOsNomes.length > 0 && (
+                <>
+                  {' '}
+                  <a href="#titulo-nomes">e mais {outros.length - NOMES_NO_TOPO}</a>
+                </>
+              )}
+            </p>
+          )
+        }
 
         {
           selos.length > 0 && (
@@ -337,6 +356,7 @@ const dados = pagina
         {!calendarioVazio && <Calendario linhas={linhasCalendario} />}
         {!faunaVazia && <QuemAlimenta grupos={grupos} />}
         {variedades.length > 0 && <Variedades variedades={variedades} />}
+        {todosOsNomes.length > 0 && <NomesPopulares nomes={todosOsNomes} />}
         {
           semFonte && (
             <p class="sem-fonte">

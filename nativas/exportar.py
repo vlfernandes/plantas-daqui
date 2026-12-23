@@ -12,6 +12,7 @@ from typing import Callable
 from nativas.catalogo import normalizar
 from nativas.ficha import (LARGURA_GRANDE_M, LARGURA_MEDIO_M, LARGURA_MIN_CALCADA_M, Ficha, Fonte,
                            carregar_fontes, e_curada, passa_calcada, passa_filtro)
+from nativas.nomes import fontes_da_especie
 
 
 def calcada_exportada(ficha: Ficha) -> tuple[bool, float | None]:
@@ -99,9 +100,13 @@ def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]
     if ficha.variedades:  # só existe na planta quando a ficha tem variedades
         extras["variedades"] = [{"nome": v.nome, "nota": v.nota, "citacoes": _citacoes(v.citacoes, fontes_idx, slug)}
                                 for v in ficha.variedades]
+    outros = [n for n in ficha.nomes_populares or []
+              if normalizar(n.nome) not in {normalizar(x) for x in especie.nomes_populares}]
+    if outros:  # de onde vêm os nomes que a Flora não dá
+        extras["nomes_citacoes"] = [{"nome": n.nome, "citacoes": _citacoes(n.citacoes, fontes_idx, slug)} for n in outros]
     return {
         **resumo_planta(ficha, especie, slug, fontes_idx, ameacadas),
-        "nomes": list(especie.nomes_populares), "resumo": ficha.resumo,
+        "nomes": [*especie.nomes_populares, *(n.nome for n in outros)], "resumo": ficha.resumo,
         "fotos": [f.model_dump() for f in ficha.fotos],
         "campos": campos, "alertas": _campo(ficha.alertas, fontes_idx, slug), **extras,
     }
@@ -200,7 +205,7 @@ def carregar_ameacadas(csv_path: Path) -> dict[str, str]:
 
 
 def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[str, str],
-                      fotos: dict | None = None, fontes_nomes: dict[str, dict] | None = None) -> list[dict]:
+                      fotos: dict | None = None, coletados: dict | None = None) -> list[dict]:
     """EspecieCatalogo de todas as espécies do catálogo, ordenadas por id."""
     fotos = {str(k): v for k, v in (fotos or {}).items()}
     with closing(sqlite3.connect(str(db))) as con:
@@ -214,8 +219,9 @@ def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[
             "populares": json.loads(populares), "biomas": json.loads(biomas), "estados": json.loads(estados),
             "endemica": bool(endemica), "ameacada": ameacadas.get(nome), "url_flora": url,
             "curada": curadas_por_id.get(i), "foto": fotos.get(str(i)),
-            **({"fonte_nomes": fontes_nomes[nome]["fonte"]} if fontes_nomes and nome in fontes_nomes else {}),
         })
+        if coletados and (fontes := fontes_da_especie(coletados, i)):
+            resultado[-1]["fontes_nomes"] = fontes
     return resultado
 
 
@@ -287,11 +293,11 @@ def exportar_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[
                       centroides: dict[int, tuple[float, float]], saida: Path, fotos: dict | None = None,
                       tamanho_bloco: int = 1000, tamanho_prefixo: int = 2,
                       populares_curadas: dict[int, str] | None = None,
-                      fontes_nomes: dict[str, dict] | None = None) -> tuple[int, int]:
+                      coletados: dict | None = None) -> tuple[int, int]:
     """Grava catalogo/<n>.json, catalogo/indice.json, municipios.json e busca/<prefixo>.json.
     Devolve (nº de espécies, nº de municípios)."""
     saida = Path(saida)
-    catalogo = especies_catalogo(db, curadas_por_id, ameacadas, fotos, fontes_nomes)
+    catalogo = especies_catalogo(db, curadas_por_id, ameacadas, fotos, coletados)
     municipios = municipios_exportados(db, centroides)
     entradas = entradas_busca(db, catalogo, populares_curadas)
     for pasta in ("catalogo", "busca"):

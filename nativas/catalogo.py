@@ -5,7 +5,6 @@ import json
 import sqlite3
 import unicodedata
 from contextlib import closing
-from dataclasses import replace
 from pathlib import Path
 from typing import Iterable, Sequence
 
@@ -51,17 +50,6 @@ def carregar_nomes_populares(path: Path) -> dict[str, dict]:
     return dados
 
 
-def com_nomes_populares(especies: list[Especie], nomes: dict[str, dict]) -> list[Especie]:
-    """Põe os nomes de `carregar_nomes_populares`; erro se a espécie não existe ou se a Flora já lhe dá nome."""
-    por_nome = {e.nome: e for e in especies}
-    for nome in nomes:
-        if nome not in por_nome:
-            raise ValueError(f"não está entre as nativas: {nome}")
-        if por_nome[nome].nomes_populares:
-            raise ValueError(f"a Flora já tem nome popular: {nome}")
-    return [replace(e, nomes_populares=tuple(nomes[e.nome]["populares"])) if e.nome in nomes else e for e in especies]
-
-
 def _conectar(db_path: Path) -> sqlite3.Connection:
     return sqlite3.connect(str(db_path))
 
@@ -75,10 +63,12 @@ def construir_catalogo(
     nomes_extra: dict[int, list[str]] | None = None,
     variedades: dict[int, list[str]] | None = None,
     populares_de_sinonimos: dict[int, list[str]] | None = None,
+    nomes_so_busca: dict[int, list[str]] | None = None,
 ) -> None:
     """Grava o catálogo. `sinonimos`, `nomes_extra` (ex.: nome popular das fichas) e `variedades` só entram
     na busca; cada variedade vira apelido com cada nome popular da espécie (ficha, Flora e Flora dos sinônimos,
-    em `populares_de_sinonimos`) e sozinha."""
+    em `populares_de_sinonimos`) e sozinha. `nomes_so_busca` acham a espécie, mas não aparecem na lista de nomes
+    nem se combinam com as variedades."""
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
     tmp = db_path.with_suffix(".tmp")
@@ -96,7 +86,7 @@ def construir_catalogo(
             con.executemany("INSERT INTO especie_bioma VALUES (?,?)", [(e.id, b) for b in e.biomas])
             con.executemany(
                 "INSERT INTO nome_popular VALUES (?,?,?)",
-                [(e.id, n, normalizar(n)) for n in e.nomes_populares],
+                [(e.id, n, normalizar(n)) for n in [*e.nomes_populares, *(nomes_so_busca or {}).get(e.id, [])]],
             )
             pesos: dict[str, int] = {}
             extras = list((nomes_extra or {}).get(e.id, []))
@@ -114,11 +104,12 @@ def construir_catalogo(
             exibicao: dict[str, str] = {}  # nomes das fichas e dos sinônimos como escritos (com acento)
             for n in [*extras, *pop_sin]:
                 exibicao.setdefault(normalizar(n), n)
-            for peso, nomes in ((3, [*(sinonimos or {}).get(e.id, []), *pop_sin]), (2, e.nomes_populares),
+            for peso, nomes in ((3, [*(sinonimos or {}).get(e.id, []), *pop_sin]), (2, [*(nomes_so_busca or {}).get(e.id, []), *e.nomes_populares]),
                                 (1, extras), (0, [e.nome])):
                 pesos.update({normalizar(n): peso for n in nomes})  # o menor peso vence
             # é variedade só se o texto não for também um nome de verdade (popular, ficha, sinônimo, aceito)
             nomes_reais = {normalizar(n) for n in [*(sinonimos or {}).get(e.id, []), *pop_sin, *e.nomes_populares,
+                                                  *(nomes_so_busca or {}).get(e.id, []),
                                                   *(nomes_extra or {}).get(e.id, []), e.nome]}
             con.executemany(
                 "INSERT INTO nome_busca VALUES (?,?,?,?,?)",

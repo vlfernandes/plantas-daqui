@@ -58,6 +58,8 @@ export type PlantaCompleta = PlantaResumo & {
   fotos: Foto[];
   campos: Record<string, Campo<unknown>>;
   alertas: Campo<Alerta[]>;
+  /** As fontes dos nomes que a Flora não dá; os outros de `nomes` são da Flora. */
+  nomes_citacoes?: { nome: string; citacoes: Citacao[] }[];
   variedades?: Variedade[];
 };
 
@@ -75,8 +77,8 @@ export type EspecieCatalogo = {
   estados: string[];
   endemica: boolean;
   ameacada: string | null;
-  /** De onde vem o nome popular, quando a Flora não traz. */
-  fonte_nomes?: { titulo: string; url: string };
+  /** De onde vêm os nomes populares que a Flora não dá à espécie. */
+  fontes_nomes?: { titulo: string; url: string }[];
   url_flora: string;
   curada: string | null;
   foto: Foto | null;
