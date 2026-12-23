@@ -390,9 +390,184 @@
           "local": "seção 'Cultivares', p. 292 (BRS Pai D'Égua, 2019)"
         }
       ]
+    },
+    {
+      "nome": "açaí-roxo (ou comum)",
+      "nota": "O tipo mais comum na Amazônia, de frutos violeta a roxos.",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 2"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-branco (ou açaí-tinga)",
+      "nota": "Tipo pouco comum, de frutos que ficam verde-opacos quando maduros e dão polpa creme-esverdeada.",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 3"
+        },
+        {
+          "fonte_id": "embrapa-acai-branco-roxo",
+          "local": "p. 2"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-açu",
+      "nota": "Tipo raro, de Igarapé-Miri (PA), com poucos troncos mais grossos e cachos de até 15 kg.",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 3"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-espada",
+      "nota": "Tipo da Ilha do Combu (PA), com cachos bem ramificados.",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 3"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-chumbinho",
+      "nota": "Tipo de frutos bem pequenos, de cerca de 1 g, roxos ou brancos.",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 3"
+        },
+        {
+          "fonte_id": "embrapa-boas-praticas-acai-2021",
+          "local": "p. 2"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-sangue-de-boi",
+      "nota": "Tipo de frutos avermelhados quando maduros; o sabor agrada menos que o do açaí-roxo.",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 3"
+        },
+        {
+          "fonte_id": "embrapa-boas-praticas-acai-2021",
+          "local": "p. 2"
+        }
+      ]
+    },
+    {
+      "nome": "Estuário",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 11301"
+        }
+      ]
     }
   ],
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidas nas fontes: biblioteca (Plantas para o Futuro Norte — cap. Alimentícias p. 303–316 [= ppf-norte-acai], cap. Ornamentais p. 1326–1331 e cap. Fibrosas p. 872; Shanley p. 163–169; Manual SP Anexo II p. 118–119) e PDFs baixados de novo (Embrapa terra firme caps. 3 e 14, Fruticultura Tropical cap. 19, A cultura do açaí 1995, Tiberio et al. 2016). Confirmados sem mudança de valor: tipo (Flora: Palmeira), luz, rega, porte_m, calcada, vaso_ou_chao, solo, propagação, floração, frutificação, frutífera, aves (12 espécies na Tabela 1 de Tiberio + 7 registros do ATLANTIC-FRUGIVORY, recontados no .rda do atlanticr) e abelhas (15 meliponíneos da Tabela 14.1). pets sem_relatos mantido: listas completas da ASPCA (cães 985 e gatos 983 entradas) e tabela do MSD Vet reabertas em 20/12/2026 — Euterpe ausente; as palmeiras Arecaceae da ASPCA estão todas na parte não tóxica e as 'palmeiras' do MSD são cicadáceas (Cycas, Zamia). calcada nao_recomendada: Manual SP põe o açaí no Anexo II (área interna), que reúne espécies que ficaram fora da lista para passeio público; obs.: PPF Norte cita uso em canteiro central de avenida e ao lado de ciclovia em Belém, não em calçada. Mudanças: (1) abelhas — removida a citação ppf-norte-acai (diz só que abelhas visitam as flores, sem nomear espécies) → uma_fonte; (2) aves — removida a citação de Shanley (só nomes populares genéricos: tucano, jacu, inhambu, aracuã) → segue confirmado; (3) alertas — nova fonte Souza & Prevedello 2021 (E. oleracea exótica na Mata Atlântica, compete e hibridiza com a juçara; recomendam evitar novas introduções) → confirmado; (4) resumo reescrito com palavras próprias. Invasora fora da área natural: sim, na Mata Atlântica (Tiberio et al. 2016; Souza & Prevedello 2021). Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026; lá só E. edulis, VU). Fotos: as 5 mostram a planta (açaizal na beira de rio, base com raízes vermelhas, folhas jovens), todas CC BY do iNaturalist. crescimento segue sem_dados: PPF Norte p. 310 diz crescimento inicial lento e Shanley p. 169 traz '5 metros por ano' num quadro, dados que não se conciliam. Obs.: Tiberio 2016 viu frutos maduros de jun a set em SP (dentro do intervalo jul–dez das outras fontes, salvo junho). DIVERGENTE: porte_m — PPF Norte (2 capítulos): estipes de 3 a 20 m; Shanley p. 163: passa de 25 m; Manual SP: 8–16 m em cultivo urbano; mantido 20 m (maioria das fontes; a ficha já não indica calçada). | Fechamento (21/12/2026): alerta reclassificado como invasora_no_brasil (invasão em outro bioma brasileiro, não em outro país).\nFechamento da rodada 3 (23/12/2026): porte_m 'confirmado' → 'uma_fonte': as citações são da mesma obra.\nFechamento da rodada 3 (23/12/2026): floracao_meses 'confirmado' → 'uma_fonte': as citações são da mesma obra."
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidas nas fontes: biblioteca (Plantas para o Futuro Norte — cap. Alimentícias p. 303–316 [= ppf-norte-acai], cap. Ornamentais p. 1326–1331 e cap. Fibrosas p. 872; Shanley p. 163–169; Manual SP Anexo II p. 118–119) e PDFs baixados de novo (Embrapa terra firme caps. 3 e 14, Fruticultura Tropical cap. 19, A cultura do açaí 1995, Tiberio et al. 2016). Confirmados sem mudança de valor: tipo (Flora: Palmeira), luz, rega, porte_m, calcada, vaso_ou_chao, solo, propagação, floração, frutificação, frutífera, aves (12 espécies na Tabela 1 de Tiberio + 7 registros do ATLANTIC-FRUGIVORY, recontados no .rda do atlanticr) e abelhas (15 meliponíneos da Tabela 14.1). pets sem_relatos mantido: listas completas da ASPCA (cães 985 e gatos 983 entradas) e tabela do MSD Vet reabertas em 20/12/2026 — Euterpe ausente; as palmeiras Arecaceae da ASPCA estão todas na parte não tóxica e as 'palmeiras' do MSD são cicadáceas (Cycas, Zamia). calcada nao_recomendada: Manual SP põe o açaí no Anexo II (área interna), que reúne espécies que ficaram fora da lista para passeio público; obs.: PPF Norte cita uso em canteiro central de avenida e ao lado de ciclovia em Belém, não em calçada. Mudanças: (1) abelhas — removida a citação ppf-norte-acai (diz só que abelhas visitam as flores, sem nomear espécies) → uma_fonte; (2) aves — removida a citação de Shanley (só nomes populares genéricos: tucano, jacu, inhambu, aracuã) → segue confirmado; (3) alertas — nova fonte Souza & Prevedello 2021 (E. oleracea exótica na Mata Atlântica, compete e hibridiza com a juçara; recomendam evitar novas introduções) → confirmado; (4) resumo reescrito com palavras próprias. Invasora fora da área natural: sim, na Mata Atlântica (Tiberio et al. 2016; Souza & Prevedello 2021). Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026; lá só E. edulis, VU). Fotos: as 5 mostram a planta (açaizal na beira de rio, base com raízes vermelhas, folhas jovens), todas CC BY do iNaturalist. crescimento segue sem_dados: PPF Norte p. 310 diz crescimento inicial lento e Shanley p. 169 traz '5 metros por ano' num quadro, dados que não se conciliam. Obs.: Tiberio 2016 viu frutos maduros de jun a set em SP (dentro do intervalo jul–dez das outras fontes, salvo junho). DIVERGENTE: porte_m — PPF Norte (2 capítulos): estipes de 3 a 20 m; Shanley p. 163: passa de 25 m; Manual SP: 8–16 m em cultivo urbano; mantido 20 m (maioria das fontes; a ficha já não indica calçada). | Fechamento (21/12/2026): alerta reclassificado como invasora_no_brasil (invasão em outro bioma brasileiro, não em outro país).\nFechamento da rodada 3 (23/12/2026): porte_m 'confirmado' → 'uma_fonte': as citações são da mesma obra.\nFechamento da rodada 3 (23/12/2026): floracao_meses 'confirmado' → 'uma_fonte': as citações são da mesma obra.",
+  "nomes_populares": [
+    {
+      "nome": "açaí-de-planta",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 304"
+        },
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-de-touceira",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 304"
+        },
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-do-baixo-amazonas",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 304"
+        },
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "juçara-de-touceira",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 304"
+        },
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-da-várzea",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "açaí-verdadeiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "juçara",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 304"
+        },
+        {
+          "fonte_id": "embrapa-ct26-acaizeiro",
+          "local": "p. 1"
+        }
+      ]
+    },
+    {
+      "nome": "palmiteiro",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 304"
+        }
+      ]
+    }
+  ]
 }

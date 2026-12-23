@@ -248,5 +248,88 @@
     "confianca": "uma_fonte"
   },
   "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). Conferido nas fontes e mantido: luz, porte_m, crescimento, calcada, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, alertas, resumo, tipo, nome popular e as 5 fotos (todas de observações de Pachira glabra no iNaturalist, licença cc0/cc-by, todas mostram a planta). Embrapa Espécies Arbóreas v5 (PDF p. 217-221) confere luz (heliófila), porte (~6 m), crescimento moderado, solos de várzea pH 4,6-5,2, semente e estaca, floração set-nov e frutos jan-fev, sementes comestíveis 'principalmente torradas' e geadas só fracas. Cartilha de Limeira (baixada e lida: PDF p. 4 e 13) lista Pachira glabra, castanha-do-maranhão, pequeno (4-6 m), em 'Árvores de calçadas com fiação' (porte até 6 m sob fiação, Lei Municipal 5.999/2018). CPFL (PDF p. 18) a lista entre árvores de até 8 m para arborização viária, altura média 5 m, só 'no lado oposto à rede elétrica'. Scalon et al. 2003 (lido): mudas por semente, 95% de emergência, 'fácil propagação', 4 a 6 m de altura. Ávila & Ziegler 2022 (PDF lido): castanha torrada e biscoito com boa aceitação (8,32 e 8,76 em 9). Pets: MSD (tabela Abrus a Zamia) sem Pachira/Bombacopsis/Bombax; ASPCA sem o gênero entre as tóxicas e a página 'Money Tree' (Pachira aquatica) diz não tóxica para cães, gatos e cavalos; o gênero não tem planta tóxica conhecida, então sem_relatos fica. MUDOU: sob_fiacao de sem_dados para false (uma_fonte, CPFL) — o prompt de revisão manda deixar o valor mais conservador quando as fontes divergem. DIVERGENTE: sob_fiacao — Limeira (p. 13) a põe em 'calçadas com fiação' (porte até 6 m); a CPFL (concessionária de energia, PDF p. 18) a indica só para o lado oposto à rede; ficou false. porte_m = 6: limite superior da faixa de Limeira (4-6 m), maior valor entre os manuais; a CPFL dá altura média de 5 m. Pela regra do site (pequeno ≤ 5 m), 6 m já passa do porte pequeno, o que bate com não plantar sob a fiação. A CPFL chama a espécie de 'origem exótica', o que contraria a Flora do Brasil e a Embrapa (nativa). luz: Scalon et al. 2003 mostram que as mudas toleram 30% e 50% de sombra, mas é fase de muda; só sol_pleno. propagacao: semente em 2 fontes, estaquia só na Embrapa → uma_fonte. solo é o ambiente natural, não recomendação de cultivo. Busca rápida na web não achou fonte sobre risco de comer as sementes cruas de P. glabra (os estudos de óleo e toxicidade achados são de Pachira aquatica, outra espécie) → sem alerta. Não consta em ameacadas.csv (constam P. calophylla, P. moreirae e P. tocantina, outras espécies). Invasora: não achei registro; o POWO (powo-pachira-glabra) a dá como introduzida em vários países da África, Nova Caledônia e Trinidad e Tobago, sem dizer que invade. Nome: 'castanheira-do-maranhão' também é usado para Pachira aquatica; muitas 'money tree' vendidas como P. aquatica são P. glabra. Sem fonte (seguem sem_dados): rega, vaso_ou_chao, poda (pista de poda de formação sem fonte), abelhas (Embrapa só diz 'abelhas e diversos insetos pequenos'), aves (Reis et al. 2018 sem nomes de espécies), borboletas.\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: a NC State aponta problema para gatos em Pachira aquatica, do mesmo gênero. Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados."
+  "revisao_notas": "Revisão independente (22/12/2026). Conferido nas fontes e mantido: luz, porte_m, crescimento, calcada, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, alertas, resumo, tipo, nome popular e as 5 fotos (todas de observações de Pachira glabra no iNaturalist, licença cc0/cc-by, todas mostram a planta). Embrapa Espécies Arbóreas v5 (PDF p. 217-221) confere luz (heliófila), porte (~6 m), crescimento moderado, solos de várzea pH 4,6-5,2, semente e estaca, floração set-nov e frutos jan-fev, sementes comestíveis 'principalmente torradas' e geadas só fracas. Cartilha de Limeira (baixada e lida: PDF p. 4 e 13) lista Pachira glabra, castanha-do-maranhão, pequeno (4-6 m), em 'Árvores de calçadas com fiação' (porte até 6 m sob fiação, Lei Municipal 5.999/2018). CPFL (PDF p. 18) a lista entre árvores de até 8 m para arborização viária, altura média 5 m, só 'no lado oposto à rede elétrica'. Scalon et al. 2003 (lido): mudas por semente, 95% de emergência, 'fácil propagação', 4 a 6 m de altura. Ávila & Ziegler 2022 (PDF lido): castanha torrada e biscoito com boa aceitação (8,32 e 8,76 em 9). Pets: MSD (tabela Abrus a Zamia) sem Pachira/Bombacopsis/Bombax; ASPCA sem o gênero entre as tóxicas e a página 'Money Tree' (Pachira aquatica) diz não tóxica para cães, gatos e cavalos; o gênero não tem planta tóxica conhecida, então sem_relatos fica. MUDOU: sob_fiacao de sem_dados para false (uma_fonte, CPFL) — o prompt de revisão manda deixar o valor mais conservador quando as fontes divergem. DIVERGENTE: sob_fiacao — Limeira (p. 13) a põe em 'calçadas com fiação' (porte até 6 m); a CPFL (concessionária de energia, PDF p. 18) a indica só para o lado oposto à rede; ficou false. porte_m = 6: limite superior da faixa de Limeira (4-6 m), maior valor entre os manuais; a CPFL dá altura média de 5 m. Pela regra do site (pequeno ≤ 5 m), 6 m já passa do porte pequeno, o que bate com não plantar sob a fiação. A CPFL chama a espécie de 'origem exótica', o que contraria a Flora do Brasil e a Embrapa (nativa). luz: Scalon et al. 2003 mostram que as mudas toleram 30% e 50% de sombra, mas é fase de muda; só sol_pleno. propagacao: semente em 2 fontes, estaquia só na Embrapa → uma_fonte. solo é o ambiente natural, não recomendação de cultivo. Busca rápida na web não achou fonte sobre risco de comer as sementes cruas de P. glabra (os estudos de óleo e toxicidade achados são de Pachira aquatica, outra espécie) → sem alerta. Não consta em ameacadas.csv (constam P. calophylla, P. moreirae e P. tocantina, outras espécies). Invasora: não achei registro; o POWO (powo-pachira-glabra) a dá como introduzida em vários países da África, Nova Caledônia e Trinidad e Tobago, sem dizer que invade. Nome: 'castanheira-do-maranhão' também é usado para Pachira aquatica; muitas 'money tree' vendidas como P. aquatica são P. glabra. Sem fonte (seguem sem_dados): rega, vaso_ou_chao, poda (pista de poda de formação sem fonte), abelhas (Embrapa só diz 'abelhas e diversos insetos pequenos'), aves (Reis et al. 2018 sem nomes de espécies), borboletas.\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: a NC State aponta problema para gatos em Pachira aquatica, do mesmo gênero. Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados.",
+  "nomes_populares": [
+    {
+      "nome": "castanha-da-praia",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "castanha-do-pará-branca",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "embiruçu-da-casca-lisa",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "amendoim-de-árvore",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "cacau-do-maranhão",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "cacau-selvagem",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "castanha",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "mamorana",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v5",
+          "local": "p. 217"
+        }
+      ]
+    },
+    {
+      "nome": "paineira-mineira",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 35149"
+        }
+      ]
+    }
+  ]
 }

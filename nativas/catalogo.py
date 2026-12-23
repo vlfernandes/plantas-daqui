@@ -109,7 +109,6 @@ def construir_catalogo(
                 pesos.update({normalizar(n): peso for n in nomes})  # o menor peso vence
             # é variedade só se o texto não for também um nome de verdade (popular, ficha, sinônimo, aceito)
             nomes_reais = {normalizar(n) for n in [*(sinonimos or {}).get(e.id, []), *pop_sin, *e.nomes_populares,
-                                                  *(nomes_so_busca or {}).get(e.id, []),
                                                   *(nomes_extra or {}).get(e.id, []), e.nome]}
             con.executemany(
                 "INSERT INTO nome_busca VALUES (?,?,?,?,?)",

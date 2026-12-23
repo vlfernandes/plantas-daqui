@@ -318,5 +318,207 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Conferidos nas fontes (biblioteca e imagens das páginas do Rio Anexo VII PDF p. 10–11 e do Manual SP PDF p. 77, 90–91; Manual de Viveiro do Cerrado baixado, PDF p. 121; ATLANTIC-Frugivory recontado no .rda do atlanticr: 41 registros de T. guianensis, 18 aves + Leptotila só em gênero): luz, solo, poda, propagação, floração (Rio Ago/Dez; Embrapa v2 jul–dez MG/SP), frutificação, abelhas, aves (nomes populares conferidos), alertas, tipo (Flora: Árvore), nome popular (pau-pombo é o nome mais citado na Embrapa v2 p. 191, no Guia do Cerrado p. 444 e no Manual de Viveiro) e fotos (5, todas da planta, licenças conferidas). Mudanças: (1) calcada apta -> nao_recomendada (uma_fonte), valor conservador como no jenipapeiro e na aroeira-pimenteira: o Manual SP põe a espécie só no Anexo II (área interna), cuja abertura diz que essas espécies ficaram fora da lista de passeio público. (2) porte_m 10 -> 14 (uma_fonte, SP 8–14 m): entre os dois manuais urbanos, o valor maior é o conservador para calçada/fiação. (3) crescimento rapido -> medio (uma_fonte, Recomposição do Cerrado): a Espécies Arbóreas v2 diz 'rápido' mas admite poucos dados de plantio; ficou o valor mais cauteloso. (4) pets sem_relatos -> sem_dados: a Espécies Arbóreas v2 p. 198 diz que as folhas são venenosas (Tavares 1959, sem citar quais animais); 'sem relatos de toxicidade' contradiria a fonte, e não há fonte que afirme toxicidade para cães/gatos (ASPCA/MSD não foram reconsultadas porque o rótulo caiu). DIVERGENTE: calcada — Rio (Portaria FPJ 003/2025, Anexo VII, Tab. 1, PDF p. 11) lista para calçadas, porte médio 5–10 m; SP (Anexo II, PDF p. 77 e 90) a exclui da lista de passeio público. DIVERGENTE: porte_m — Rio 5–10 m (calçada); SP 8–14 m (área interna, usado 14); Recomposição Cerrado p. 444 8–20 m; na natureza até 30 m (Espécies Arbóreas v2 p. 192). DIVERGENTE: crescimento — Espécies Arbóreas v2 p. 197 diz rápido no campo; Recomposição Cerrado p. 444/808 diz moderado (usado medio). DIVERGENTE: pets — sem relato em listas veterinárias, mas Espécies Arbóreas v2 p. 198 diz que as folhas são venenosas; mantido sem_dados e o alerta 'outro'. DIVERGENTE: solo — Recomposição Cerrado p. 444 indica 'bem-drenado fértil', ao contrário de Espécies Arbóreas v2 (arenoso, ácido, pobre, tolera encharcamento) e SP (solos úmidos); mantidos os valores das duas fontes concordantes. Observações: luz — sol_pleno só pela Espécies Arbóreas (heliófila adulta); meia_sombra pelas duas. Espécies Arbóreas v2 p. 198 também diz que 'pau-pombo' é nome de T. marchandii na Floresta Estacional, mas a mesma obra (p. 191) dá pau-pombo para T. guianensis em vários estados. Frutífera segue sem_dados. Não consta em ameacadas.csv; nenhuma fonte indica que seja invasora. Nenhuma fonte nova (fontes.d/pau-pombo-revisao.yaml não foi necessário)."
+  "revisao_notas": "Revisão 21/12/2026. Conferidos nas fontes (biblioteca e imagens das páginas do Rio Anexo VII PDF p. 10–11 e do Manual SP PDF p. 77, 90–91; Manual de Viveiro do Cerrado baixado, PDF p. 121; ATLANTIC-Frugivory recontado no .rda do atlanticr: 41 registros de T. guianensis, 18 aves + Leptotila só em gênero): luz, solo, poda, propagação, floração (Rio Ago/Dez; Embrapa v2 jul–dez MG/SP), frutificação, abelhas, aves (nomes populares conferidos), alertas, tipo (Flora: Árvore), nome popular (pau-pombo é o nome mais citado na Embrapa v2 p. 191, no Guia do Cerrado p. 444 e no Manual de Viveiro) e fotos (5, todas da planta, licenças conferidas). Mudanças: (1) calcada apta -> nao_recomendada (uma_fonte), valor conservador como no jenipapeiro e na aroeira-pimenteira: o Manual SP põe a espécie só no Anexo II (área interna), cuja abertura diz que essas espécies ficaram fora da lista de passeio público. (2) porte_m 10 -> 14 (uma_fonte, SP 8–14 m): entre os dois manuais urbanos, o valor maior é o conservador para calçada/fiação. (3) crescimento rapido -> medio (uma_fonte, Recomposição do Cerrado): a Espécies Arbóreas v2 diz 'rápido' mas admite poucos dados de plantio; ficou o valor mais cauteloso. (4) pets sem_relatos -> sem_dados: a Espécies Arbóreas v2 p. 198 diz que as folhas são venenosas (Tavares 1959, sem citar quais animais); 'sem relatos de toxicidade' contradiria a fonte, e não há fonte que afirme toxicidade para cães/gatos (ASPCA/MSD não foram reconsultadas porque o rótulo caiu). DIVERGENTE: calcada — Rio (Portaria FPJ 003/2025, Anexo VII, Tab. 1, PDF p. 11) lista para calçadas, porte médio 5–10 m; SP (Anexo II, PDF p. 77 e 90) a exclui da lista de passeio público. DIVERGENTE: porte_m — Rio 5–10 m (calçada); SP 8–14 m (área interna, usado 14); Recomposição Cerrado p. 444 8–20 m; na natureza até 30 m (Espécies Arbóreas v2 p. 192). DIVERGENTE: crescimento — Espécies Arbóreas v2 p. 197 diz rápido no campo; Recomposição Cerrado p. 444/808 diz moderado (usado medio). DIVERGENTE: pets — sem relato em listas veterinárias, mas Espécies Arbóreas v2 p. 198 diz que as folhas são venenosas; mantido sem_dados e o alerta 'outro'. DIVERGENTE: solo — Recomposição Cerrado p. 444 indica 'bem-drenado fértil', ao contrário de Espécies Arbóreas v2 (arenoso, ácido, pobre, tolera encharcamento) e SP (solos úmidos); mantidos os valores das duas fontes concordantes. Observações: luz — sol_pleno só pela Espécies Arbóreas (heliófila adulta); meia_sombra pelas duas. Espécies Arbóreas v2 p. 198 também diz que 'pau-pombo' é nome de T. marchandii na Floresta Estacional, mas a mesma obra (p. 191) dá pau-pombo para T. guianensis em vários estados. Frutífera segue sem_dados. Não consta em ameacadas.csv; nenhuma fonte indica que seja invasora. Nenhuma fonte nova (fontes.d/pau-pombo-revisao.yaml não foi necessário).",
+  "nomes_populares": [
+    {
+      "nome": "cupiúba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 444"
+        }
+      ]
+    },
+    {
+      "nome": "mangueirinha",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 444"
+        }
+      ]
+    },
+    {
+      "nome": "pombeiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 444"
+        }
+      ]
+    },
+    {
+      "nome": "tapiriri",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 444"
+        }
+      ]
+    },
+    {
+      "nome": "fruto-de-pombo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 444"
+        }
+      ]
+    },
+    {
+      "nome": "fruta-de-pombo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "peito-de-pombo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        },
+        {
+          "fonte_id": "sp-arborizacao",
+          "local": "p. 90"
+        }
+      ]
+    },
+    {
+      "nome": "pau-pombo-vermelho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "cupiúva",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "cupiúva-vermelha",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "copiúva",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "cubiúba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "tapirirá",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "tapiririca",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "tatapiririca",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "tatapirica",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "saboeiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "cedro-í",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "cedro-novo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    },
+    {
+      "nome": "aroeirana",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 191"
+        }
+      ]
+    }
+  ]
 }

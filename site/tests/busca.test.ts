@@ -118,6 +118,7 @@ describe('linha do resultado', () => {
     expect(rotuloTambem({ ...base, nome: { n: 'caju', tipo: 1 } }, preparar('cajuzinho'))).toBe('também conhecida como caju');
     expect(rotuloTambem({ ...base, nome: { n: 'caju BRS 189', tipo: 3, v: 'BRS 189' } }, q)).toBe('variedade “BRS 189”');
     expect(rotuloTambem({ ...base, nome: null }, q)).toBeNull();
+    expect(rotuloTambem({ ...base, nome: { n: 'chá-de-bugre', tipo: 2 } }, preparar('bugre'))).toBeNull(); // acha, mas não escreve
     expect(rotuloTambem({ ...base, p: 'cipó', nome: { n: 'pitanga', tipo: 1 }, mesmoNome: 'pitanga' }, q)).toBe('outra espécie chamada pitanga');
   });
 });

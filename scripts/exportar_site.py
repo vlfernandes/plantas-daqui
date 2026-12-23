@@ -21,7 +21,7 @@ from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  
 from nativas.geo import (PROJECAO, carregar_centroides, montar_malha_estados,  # noqa: E402
                          montar_malha_uf, montar_mapa)
 from nativas.ibge import UF_POR_CODIGO  # noqa: E402
-from nativas.nomes import carregar_coletados  # noqa: E402
+from nativas.nomes import carregar_coletados, carregar_ofensivos  # noqa: E402
 
 
 URL_BIOMAS = "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/vetores/Biomas_250mil.zip"
@@ -197,6 +197,8 @@ def main() -> int:
                                ameacadas, centroides, args.saida, fotos,
                                populares_curadas={c["id"]: c["popular"] for c in curadas},
                                coletados=carregar_coletados(args.curadoria / "nomes-coletados.json"))
+    padrao, _ = carregar_ofensivos(args.curadoria / "nomes-ofensivos.json")  # a busca acha por eles, mas não os escreve
+    (args.saida / "nomes-ofensivos.json").write_text(json.dumps({"padrao": padrao.pattern}) + "\n", encoding="utf-8")
     print(f"{ne} espécies e {nm} municípios exportados")
     print(f"mapa.json: {gerar_mapa(args.raw, args.saida)} bytes")
     print(f"versoes.json: {len(gerar_versoes(RAIZ, args.catalogo, args.raw, args.curadoria, args.saida))} bases")

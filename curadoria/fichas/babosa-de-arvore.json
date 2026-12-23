@@ -257,5 +257,40 @@
     "confianca": "confirmado"
   },
   "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão independente (22/12/2026). Conferidos na fonte: UF/IFAS FPS471 (PDF baixado e lido: Height 1–2 ft, 'two-foot-tall ground cover', Growth rate slow, Light: plant grows in the shade / deep shade, solo bem drenado, Uses com container e mass planting, propagação por semente ou estaca, 'not known to be invasive'); RHS (partial shade, luz difusa; 0,5–1 m; deixar a superfície secar entre regas; poda só aparar; estacas; toxicidade para pessoas e pets); NParks 'Fat Boy' (cultivar da espécie: Semi-Shade, Moderate Water, solo bem drenado); PWU (oxalato de cálcio, irritação e inchaço se ingerida); SP Cidade Amiga da Fauna p. 96 do PDF (Epífitas: 'babosa-de-árvore', fauna do solo). 5 fotos conferidas a olho: todas mostram a planta (3 epífitas em tronco). Mudanças: (1) nome_popular_principal 'pacová' -> 'babosa-de-árvore': a única fonte brasileira institucional (Prefeitura de SP) usa 'babosa-de-árvore'; 'pacová' vem de fonte filipina (PWU) e no Brasil também nomeia Heliconia, bromélias e outras (ver fichas banana-do-mato e heliconia-pendente); nenhuma outra ficha usa 'babosa-de-árvore'. O arquivo continua pacova.json (slug não renomeado nesta revisão). (2) pets: mantido 'toxica' só com a RHS, que afirma para a espécie; retirada a citação ASPCA por ser de gênero. ASPCA (listas de cães e de gatos) e tabela MSD conferidas em 22/12/2026: espécie ausente, mas Philodendron spp. listado como tóxico nas três (MSD: cristais de oxalato de cálcio) — coerente com 'toxica'; confiança confirmado -> uma_fonte. (3) resumo reescrito: a espécie ocorre em SP, RJ e SC (Flora do Brasil), não só no Sudeste; acrescentado o hábito epífito (SP p. 96, fotos) e o aviso de toxicidade. Alerta de oxalato: sustentado por PWU (espécie) e RHS (espécie); UF/IFAS não fala de toxicidade, MSD confirma oxalato no gênero. porte 0,6 m = limite superior da UF/IFAS (1–2 pés), dentro da faixa da RHS (0,5–1 m; ~90 cm em interiores) — não é generoso; confirmado. propagacao: estaquia em UF/IFAS + RHS; semente só UF/IFAS. floracao: UF/IFAS diz floração periódica ao longo do ano (Flórida), sem meses -> sem_dados. Não consta em ameacadas.csv; endêmica do Brasil; UF/IFAS: não conhecida como invasora. Tipo erva = Flora do Brasil."
+  "revisao_notas": "revisão independente (22/12/2026). Conferidos na fonte: UF/IFAS FPS471 (PDF baixado e lido: Height 1–2 ft, 'two-foot-tall ground cover', Growth rate slow, Light: plant grows in the shade / deep shade, solo bem drenado, Uses com container e mass planting, propagação por semente ou estaca, 'not known to be invasive'); RHS (partial shade, luz difusa; 0,5–1 m; deixar a superfície secar entre regas; poda só aparar; estacas; toxicidade para pessoas e pets); NParks 'Fat Boy' (cultivar da espécie: Semi-Shade, Moderate Water, solo bem drenado); PWU (oxalato de cálcio, irritação e inchaço se ingerida); SP Cidade Amiga da Fauna p. 96 do PDF (Epífitas: 'babosa-de-árvore', fauna do solo). 5 fotos conferidas a olho: todas mostram a planta (3 epífitas em tronco). Mudanças: (1) nome_popular_principal 'pacová' -> 'babosa-de-árvore': a única fonte brasileira institucional (Prefeitura de SP) usa 'babosa-de-árvore'; 'pacová' vem de fonte filipina (PWU) e no Brasil também nomeia Heliconia, bromélias e outras (ver fichas banana-do-mato e heliconia-pendente); nenhuma outra ficha usa 'babosa-de-árvore'. O arquivo continua pacova.json (slug não renomeado nesta revisão). (2) pets: mantido 'toxica' só com a RHS, que afirma para a espécie; retirada a citação ASPCA por ser de gênero. ASPCA (listas de cães e de gatos) e tabela MSD conferidas em 22/12/2026: espécie ausente, mas Philodendron spp. listado como tóxico nas três (MSD: cristais de oxalato de cálcio) — coerente com 'toxica'; confiança confirmado -> uma_fonte. (3) resumo reescrito: a espécie ocorre em SP, RJ e SC (Flora do Brasil), não só no Sudeste; acrescentado o hábito epífito (SP p. 96, fotos) e o aviso de toxicidade. Alerta de oxalato: sustentado por PWU (espécie) e RHS (espécie); UF/IFAS não fala de toxicidade, MSD confirma oxalato no gênero. porte 0,6 m = limite superior da UF/IFAS (1–2 pés), dentro da faixa da RHS (0,5–1 m; ~90 cm em interiores) — não é generoso; confirmado. propagacao: estaquia em UF/IFAS + RHS; semente só UF/IFAS. floracao: UF/IFAS diz floração periódica ao longo do ano (Flórida), sem meses -> sem_dados. Não consta em ameacadas.csv; endêmica do Brasil; UF/IFAS: não conhecida como invasora. Tipo erva = Flora do Brasil.",
+  "nomes_populares": [
+    {
+      "nome": "pacová",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 47008"
+        }
+      ]
+    },
+    {
+      "nome": "babosa-de-pau",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 47008"
+        }
+      ]
+    }
+  ],
+  "variedades": [
+    {
+      "nome": "Fat Boy",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 46668"
+        },
+        {
+          "fonte_id": "nparks-philodendron-martianum-fat-boy",
+          "local": "título da ficha"
+        }
+      ]
+    }
+  ]
 }

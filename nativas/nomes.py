@@ -17,6 +17,33 @@ GENERICOS = {"arvore", "arbusto", "bambu", "begonia", "bromelia", "cacto", "capi
              "flor", "grama", "mato", "musgo", "orquidea", "palmeira", "planta", "samambaia", "trepadeira"}
 
 
+# Erros de digitação na lista da Flora → a forma que as outras fontes trazem
+GRAFIAS = {"pararsita-amarela": "parasita-amarela", "espiga-de": "espiga-de-ouro", "fruta-de-paraó": "fruta-de-faraó",
+           "olhio-de-boi": "olho-de-boi", "pao-d'arco": "pau-d'arco"}
+
+
+def carregar_ofensivos(path: Path) -> tuple[re.Pattern, dict[int, list[str]]]:
+    """curadoria/nomes-ofensivos.json: o padrão dos nomes que não mostramos e os que as fichas deixaram de fora."""
+    dados = json.loads(Path(path).read_text(encoding="utf-8"))
+    return re.compile(dados["padrao"]), {int(i): n for i, n in dados["so_busca"].items()}
+
+
+def e_ofensivo(nome: str, padrao: re.Pattern) -> bool:
+    return bool(padrao.search(re.sub(r"[^a-z0-9]+", " ", normalizar(nome))))
+
+
+def arrumar_nomes(especies: list[Especie], padrao: re.Pattern) -> tuple[list[Especie], dict[int, list[str]]]:
+    """Corrige as grafias quebradas e tira os nomes ofensivos da lista mostrada; estes voltam no segundo valor,
+    só para a busca."""
+    saida, so_busca = [], {}
+    for e in especies:
+        nomes = tuple(dict.fromkeys(GRAFIAS.get(n, n) for n in e.nomes_populares if not e_ofensivo(n, padrao)))
+        if fora := [n for n in e.nomes_populares if e_ofensivo(n, padrao)]:
+            so_busca[e.id] = fora
+        saida.append(e if nomes == e.nomes_populares else replace(e, nomes_populares=nomes))
+    return saida, so_busca
+
+
 def _parecida(a: str, b: str) -> bool:
     return SequenceMatcher(None, a, b).ratio() >= 0.85
 

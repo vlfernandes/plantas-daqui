@@ -3,7 +3,7 @@
   "nome": "Casearia sylvestris",
   "nome_popular_principal": "guaçatonga",
   "tipo": "arvore",
-  "resumo": "Árvore pequena nativa de praticamente todo o Brasil, também conhecida como cafezeiro-do-mato e chá-de-bugre. Cabe em calçadas com fiação, suas flores miúdas com perfume de mel são procuradas por abelhas sem ferrão no inverno e os frutinhos vermelhos alimentam sabiás, sanhaços e outras aves.",
+  "resumo": "Árvore pequena nativa de praticamente todo o Brasil, também conhecida como cafezeiro-do-mato. Cabe em calçadas com fiação, suas flores miúdas com perfume de mel são procuradas por abelhas sem ferrão no inverno e os frutinhos vermelhos alimentam sabiás, sanhaços e outras aves.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/medium.jpeg",
@@ -353,5 +353,436 @@
   },
   "videos": [],
   "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). Confirmados nas fontes: porte_m 6 m (SP Anexo I p. 68 4-6 m; Limeira lista 'com fiação' 4-6 m; Jundiaí pequeno até 5 m), calcada apta (SP Tabela 04 p. 29 [31], lista de calçada; Jundiaí Anexo 01, que o manual define como lista para calçadas, p. 23; Limeira; EDP Relação nº 1), sob_fiacao, solo, propagacao, floração, frutificação, aves (ATLANTIC-Frugivory reconferida: 133 registros, as 20 aves listadas têm ≥3 registros), pets (ASPCA, listas completas de cães e gatos com 985 e 983 entradas: Casearia ausente, Salicaceae só Salix purpurea como não tóxica; MSD: Casearia/Salicaceae ausentes). Fotos: as 5 mostram a planta. Mudanças: resumo reescrito (a 1ª frase repetia a descrição da copa de embrapa-arboreas-v2). luz: arboreas e recomposição só sustentam tolerância à sombra; sol_pleno agora citado por plantas-futuro-sul (canteiros a pleno sol) e embrapa-plantas-do-pantanal-1994 (casca grossa ao sol) — ambas indiretas, nenhuma fonte de paisagismo fala de luz. poda: rebaixado para sem_dados — a única fonte (arboreas p. 123) recomenda 'podas frequentes de condução' em contexto silvicultural, o que não corresponde a leve/drástica/evitar sem dedução. crescimento: retirada a citação de embrapa-guia-mudas (fala só da velocidade em viveiro). abelhas: mantida só a citação que nomeia as espécies (arboreas p. 118); as outras falavam de abelhas em geral (plantas-futuro-sul p. 579, BP91 p. 39, recomposição p. 392 confirmam que é apícola). DIVERGENTE: porte_m — manuais urbanos 4-6 m; na natureza até cerca de 20 m (embrapa-arboreas-v2 p. 118; plantas-futuro-sul p. 578; ipe-flora-casearia-sylvestris: 5-20 m), 4-10 m podendo chegar a 20 m (embrapa-guia-mudas p. 139) e 3-4 m quando adulta (embrapa-recomposicao-cerrado-2023 p. 392). DIVERGENTE: crescimento — 'lento' em embrapa-arboreas-v2 p. 123 (e lento em viveiro, embrapa-guia-mudas p. 139); 'moderado' (p. 392) e 'rápido' (tabela p. 831) em embrapa-recomposicao-cerrado-2023. frutifera: sem_dados mantido — embrapa-plantas-do-pantanal-1994 (var. lingua) diz 'fruto adocicado, comestível, comido e espalhado por aves', sem deixar claro o consumo humano. A mesma fonte diz 'não é tóxica' em contexto de forragem para gado (não vale para pets). Não é invasora fora da área nativa nem ameaçada (não consta em ameacadas.csv); após desmatamento pode virar invasora de pastagem dentro da área nativa (embrapa-arboreas-v2 p. 120; embrapa-plantas-do-pantanal-1994 p. 122) — não lançado como alerta. Variedades botânicas var. sylvestris e var. lingua (arboreas p. 124) não incluídas (não são tipos de cultivo). Nomes populares de abelhas e aves entre parênteses não vêm das fontes citadas.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/410400326, escolhida a olho entre as da ficha."
+  "revisao_notas": "Revisão independente (22/12/2026). Confirmados nas fontes: porte_m 6 m (SP Anexo I p. 68 4-6 m; Limeira lista 'com fiação' 4-6 m; Jundiaí pequeno até 5 m), calcada apta (SP Tabela 04 p. 29 [31], lista de calçada; Jundiaí Anexo 01, que o manual define como lista para calçadas, p. 23; Limeira; EDP Relação nº 1), sob_fiacao, solo, propagacao, floração, frutificação, aves (ATLANTIC-Frugivory reconferida: 133 registros, as 20 aves listadas têm ≥3 registros), pets (ASPCA, listas completas de cães e gatos com 985 e 983 entradas: Casearia ausente, Salicaceae só Salix purpurea como não tóxica; MSD: Casearia/Salicaceae ausentes). Fotos: as 5 mostram a planta. Mudanças: resumo reescrito (a 1ª frase repetia a descrição da copa de embrapa-arboreas-v2). luz: arboreas e recomposição só sustentam tolerância à sombra; sol_pleno agora citado por plantas-futuro-sul (canteiros a pleno sol) e embrapa-plantas-do-pantanal-1994 (casca grossa ao sol) — ambas indiretas, nenhuma fonte de paisagismo fala de luz. poda: rebaixado para sem_dados — a única fonte (arboreas p. 123) recomenda 'podas frequentes de condução' em contexto silvicultural, o que não corresponde a leve/drástica/evitar sem dedução. crescimento: retirada a citação de embrapa-guia-mudas (fala só da velocidade em viveiro). abelhas: mantida só a citação que nomeia as espécies (arboreas p. 118); as outras falavam de abelhas em geral (plantas-futuro-sul p. 579, BP91 p. 39, recomposição p. 392 confirmam que é apícola). DIVERGENTE: porte_m — manuais urbanos 4-6 m; na natureza até cerca de 20 m (embrapa-arboreas-v2 p. 118; plantas-futuro-sul p. 578; ipe-flora-casearia-sylvestris: 5-20 m), 4-10 m podendo chegar a 20 m (embrapa-guia-mudas p. 139) e 3-4 m quando adulta (embrapa-recomposicao-cerrado-2023 p. 392). DIVERGENTE: crescimento — 'lento' em embrapa-arboreas-v2 p. 123 (e lento em viveiro, embrapa-guia-mudas p. 139); 'moderado' (p. 392) e 'rápido' (tabela p. 831) em embrapa-recomposicao-cerrado-2023. frutifera: sem_dados mantido — embrapa-plantas-do-pantanal-1994 (var. lingua) diz 'fruto adocicado, comestível, comido e espalhado por aves', sem deixar claro o consumo humano. A mesma fonte diz 'não é tóxica' em contexto de forragem para gado (não vale para pets). Não é invasora fora da área nativa nem ameaçada (não consta em ameacadas.csv); após desmatamento pode virar invasora de pastagem dentro da área nativa (embrapa-arboreas-v2 p. 120; embrapa-plantas-do-pantanal-1994 p. 122) — não lançado como alerta. Variedades botânicas var. sylvestris e var. lingua (arboreas p. 124) não incluídas (não são tipos de cultivo). Nomes populares de abelhas e aves entre parênteses não vêm das fontes citadas.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/410400326, escolhida a olho entre as da ficha.",
+  "nomes_populares": [
+    {
+      "nome": "cafezeiro-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "café-bravo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cafezeiro-bravo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "café-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "café-do-diabo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cafezinho-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cafezeiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cafeeiro-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "caferana",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 392"
+        }
+      ]
+    },
+    {
+      "nome": "chá-de-frade",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        },
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "p. 120"
+        }
+      ]
+    },
+    {
+      "nome": "erva-de-lagarto",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 392"
+        }
+      ]
+    },
+    {
+      "nome": "erva-de-macuco",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "erva-de-pontada",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "erva-de-tiú",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "tiú",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "língua-de-tiú",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 392"
+        }
+      ]
+    },
+    {
+      "nome": "lagarteira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "lagarteiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "guaçatunga",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "vaçatunga",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "caiubim",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "caiumbim",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "caubim",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "quaiubim",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "saritan",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "marinheiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 392"
+        }
+      ]
+    },
+    {
+      "nome": "marinheiro-bravo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "são-gonçalo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "são-gonçalinho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cabatão",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "espeto",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "carniceiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "baga-de-pomba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "fruta-de-pomba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "arco-de-pipa",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "ramo-de-carne",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "carvalhinho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "varre-forno",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "breu-de-tucano",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "canela-de-veado",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "mata-gado",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "camarão",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cafeeiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 117"
+        }
+      ]
+    },
+    {
+      "nome": "cafezinho-bravo",
+      "citacoes": [
+        {
+          "fonte_id": "curitiba-pmau-2026",
+          "local": "p. 87"
+        }
+      ]
+    },
+    {
+      "nome": "guaçatunga-preta",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 23686"
+        },
+        {
+          "fonte_id": "uepg-guacatonga-conexao",
+          "local": "p. 2"
+        }
+      ]
+    }
+  ]
 }

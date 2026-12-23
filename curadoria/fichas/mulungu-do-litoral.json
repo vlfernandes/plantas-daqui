@@ -315,5 +315,227 @@
   },
   "videos": [],
   "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026), com as regras atuais de extracao.md/revisao.md. Conferidos nas fontes: Embrapa Arbóreas v4 p. 499–504; Embrapa Recomposição do Cerrado p. 600 (+ legenda de solos p. 38–39); Plantas p/ Futuro Centro-Oeste, cap. 'Erythrina speciosa e Erythrina verna' p. 792–797 (impressas); ICMBio germinação p. 71; CPFL p. 36–37; EDP p. 86; Manual SP Anexo II p. 79–81 (colunas da p. 81 conferidas por extração com layout do PDF: linha da E. speciosa = jun-set, Espinhos X, seletiva higrófita); artigos de Mendonça & Anjos 2006 e Vitali-Veiga & Machado 2000 (SciELO, reabertos). Fotos: as 5 mostram a planta (flores, silhueta, folhas trifolioladas aculeadas). Confirmados sem mudança: tipo (Flora: Arbusto/Árvore → árvore, arvoreta em cultivo), luz, solo, poda, propagação, floração, frutificação, abelhas, aves, alertas (espinhos). Mudanças: (1) porte_m 6 → 5 m: regra de porte em cultivo — o único manual de arborização com número em lista de rua é o da CPFL (altura média 5 m, lado oposto à rede); retirada a citação do Manual SP porque está no Anexo II (área interna), não no de calçada; retiradas as alturas de natureza (Embrapa Arbóreas ~6 m; Recomposição 3–6 m) → uma_fonte. (2) calcada apta → nao_recomendada (valor conservador; ver DIVERGENTE). (3) crescimento rapido → medio (ver DIVERGENTE). (4) pets sem_relatos → sem_dados: gênero Erythrina tem espécies de toxicidade conhecida (sementes de E. velutina 'venenosas', Embrapa Arbóreas v3 p. 391; sementes e inflorescências de E. verna tóxicas, PPF Centro-Oeste p. 794 impressa; sementes de E. speciosa contêm alcaloides, PPF p. 792 impressa) — a ausência nas listas ASPCA/MSD não basta pela regra nova; nenhuma fonte afirma toxicidade da espécie para cães/gatos, então também não vai como 'toxica'. (5) resumo reescrito (tirada a frase 'quando há pouca comida', que nenhuma fonte diz). DIVERGENTE: calcada — EDP p. 86 (Relação nº 1: áreas verdes e calçadas com restrições de espaço, 'possui espinhos') e CPFL p. 36–37 (arborização viária, lado oposto à rede) indicam para rua; o Manual SP deixou a espécie fora da lista de passeio público e a pôs no Anexo II (área interna), citando espinhos entre os motivos de exclusão; Vitali-Veiga & Machado 2000 sugerem plantio em ruas, mas não é fonte de arborização. Mantido o mais conservador. DIVERGENTE: crescimento — Embrapa Arbóreas v4 p. 503: crescimento inicial rápido (3 m aos 2 anos, citando Lorenzi), mas na mesma página plântulas de semeadura direta com 'lento crescimento'; Embrapa Recomposição p. 600: moderado. DIVERGENTE: porte_m — Embrapa Arbóreas v4 p. 500: arvoretas maiores chegam perto de 6 m; Recomposição p. 600: 3–6 m adulta; Manual SP Anexo II: 3–5 m; CPFL (lista de rua): média 5 m. Obs. propagação: confianca mantida em uma_fonte — semente tem 3 fontes, mas estaquia só a Embrapa Arbóreas (Occhioni 1974), e o PPF Centro-Oeste diz não ter achado dados de estaquia para a espécie. Obs. CPFL rotula a espécie como 'origem exótica' — erro do guia; é nativa e endêmica do Brasil (Flora). Não ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026. Invasora: sem registro de invasão documentada; naturalizada em O'ahu (Havaí) e avaliada como alto risco (escore 11, 'H') na Hawai'i-Pacific Weed Risk Assessment (plantpono-hpwra-erythrina-speciosa, 2012) — é previsão de risco, não invasão constatada, por isso não virou alerta. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (cpfl-guia-arborizacao)."
+  "revisao_notas": "Revisão independente (20/12/2026), com as regras atuais de extracao.md/revisao.md. Conferidos nas fontes: Embrapa Arbóreas v4 p. 499–504; Embrapa Recomposição do Cerrado p. 600 (+ legenda de solos p. 38–39); Plantas p/ Futuro Centro-Oeste, cap. 'Erythrina speciosa e Erythrina verna' p. 792–797 (impressas); ICMBio germinação p. 71; CPFL p. 36–37; EDP p. 86; Manual SP Anexo II p. 79–81 (colunas da p. 81 conferidas por extração com layout do PDF: linha da E. speciosa = jun-set, Espinhos X, seletiva higrófita); artigos de Mendonça & Anjos 2006 e Vitali-Veiga & Machado 2000 (SciELO, reabertos). Fotos: as 5 mostram a planta (flores, silhueta, folhas trifolioladas aculeadas). Confirmados sem mudança: tipo (Flora: Arbusto/Árvore → árvore, arvoreta em cultivo), luz, solo, poda, propagação, floração, frutificação, abelhas, aves, alertas (espinhos). Mudanças: (1) porte_m 6 → 5 m: regra de porte em cultivo — o único manual de arborização com número em lista de rua é o da CPFL (altura média 5 m, lado oposto à rede); retirada a citação do Manual SP porque está no Anexo II (área interna), não no de calçada; retiradas as alturas de natureza (Embrapa Arbóreas ~6 m; Recomposição 3–6 m) → uma_fonte. (2) calcada apta → nao_recomendada (valor conservador; ver DIVERGENTE). (3) crescimento rapido → medio (ver DIVERGENTE). (4) pets sem_relatos → sem_dados: gênero Erythrina tem espécies de toxicidade conhecida (sementes de E. velutina 'venenosas', Embrapa Arbóreas v3 p. 391; sementes e inflorescências de E. verna tóxicas, PPF Centro-Oeste p. 794 impressa; sementes de E. speciosa contêm alcaloides, PPF p. 792 impressa) — a ausência nas listas ASPCA/MSD não basta pela regra nova; nenhuma fonte afirma toxicidade da espécie para cães/gatos, então também não vai como 'toxica'. (5) resumo reescrito (tirada a frase 'quando há pouca comida', que nenhuma fonte diz). DIVERGENTE: calcada — EDP p. 86 (Relação nº 1: áreas verdes e calçadas com restrições de espaço, 'possui espinhos') e CPFL p. 36–37 (arborização viária, lado oposto à rede) indicam para rua; o Manual SP deixou a espécie fora da lista de passeio público e a pôs no Anexo II (área interna), citando espinhos entre os motivos de exclusão; Vitali-Veiga & Machado 2000 sugerem plantio em ruas, mas não é fonte de arborização. Mantido o mais conservador. DIVERGENTE: crescimento — Embrapa Arbóreas v4 p. 503: crescimento inicial rápido (3 m aos 2 anos, citando Lorenzi), mas na mesma página plântulas de semeadura direta com 'lento crescimento'; Embrapa Recomposição p. 600: moderado. DIVERGENTE: porte_m — Embrapa Arbóreas v4 p. 500: arvoretas maiores chegam perto de 6 m; Recomposição p. 600: 3–6 m adulta; Manual SP Anexo II: 3–5 m; CPFL (lista de rua): média 5 m. Obs. propagação: confianca mantida em uma_fonte — semente tem 3 fontes, mas estaquia só a Embrapa Arbóreas (Occhioni 1974), e o PPF Centro-Oeste diz não ter achado dados de estaquia para a espécie. Obs. CPFL rotula a espécie como 'origem exótica' — erro do guia; é nativa e endêmica do Brasil (Flora). Não ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026. Invasora: sem registro de invasão documentada; naturalizada em O'ahu (Havaí) e avaliada como alto risco (escore 11, 'H') na Hawai'i-Pacific Weed Risk Assessment (plantpono-hpwra-erythrina-speciosa, 2012) — é previsão de risco, não invasão constatada, por isso não virou alerta. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (cpfl-guia-arborizacao).",
+  "nomes_populares": [
+    {
+      "nome": "mulungu",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 600"
+        }
+      ]
+    },
+    {
+      "nome": "facãozinho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 600"
+        }
+      ]
+    },
+    {
+      "nome": "bico-de-papagaio",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 600"
+        }
+      ]
+    },
+    {
+      "nome": "canivete",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "mulungu-da-várzea",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "mulungu-do-pequeno",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "eritrina",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "candelabro-vermelho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "suinã-reticulata",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "corticeira-do-litoral",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "mochoco",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        }
+      ]
+    },
+    {
+      "nome": "suinã",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        },
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        },
+        {
+          "fonte_id": "sp-cidade-amiga-fauna",
+          "local": "p. 95"
+        }
+      ]
+    },
+    {
+      "nome": "corticeira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        },
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    },
+    {
+      "nome": "eritrina-candelabro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 499"
+        },
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        },
+        {
+          "fonte_id": "sp-arborizacao",
+          "local": "p. 78"
+        },
+        {
+          "fonte_id": "edp-guia-arborizacao",
+          "local": "p. 86"
+        },
+        {
+          "fonte_id": "icmbio-germinacao-100",
+          "local": "p. 37"
+        }
+      ]
+    },
+    {
+      "nome": "maçaranduba",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    },
+    {
+      "nome": "murungu",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    },
+    {
+      "nome": "muxoxo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    },
+    {
+      "nome": "pau-imortal",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    },
+    {
+      "nome": "sananduva",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    },
+    {
+      "nome": "saranduba",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 790"
+        }
+      ]
+    }
+  ]
 }

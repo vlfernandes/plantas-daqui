@@ -1,0 +1,206 @@
+{
+ "araticum-liso": {
+  "remover_nomes": {
+   "araticum-dos-lisos": "única fonte é o GBIF",
+   "araticum-dos-grandes": "única fonte é o GBIF",
+   "marolo-liso": "única fonte é o GBIF",
+   "jaca-do-campo": "única fonte é o GBIF"
+  },
+  "corrigir_nomes": {
+   "araticum-de-boia": {
+    "citacoes": [
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 23449"
+     }
+    ]
+   }
+  }
+ },
+ "sibipiruna": {
+  "remover_nomes": {
+   "coração-de-negro": "nome ofensivo (racista)"
+  }
+ },
+ "abrico-de-macaco": {
+  "remover_nomes": {
+   "cuia-de-macaco": "única fonte é o GBIF",
+   "amêndoa-dos-andes": "única fonte é o GBIF"
+  },
+  "corrigir_nomes": {
+   "macacarecuia": {
+    "citacoes": [
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 23911"
+     }
+    ]
+   }
+  }
+ },
+ "facheiro": {
+  "remover_nomes": {
+   "calumbi": "única fonte é o GBIF"
+  }
+ },
+ "abacaxi": {
+  "corrigir_variedades": {
+   "Rio Branco (BRS RBO)": {
+    "nota": "Muito usada pelos produtores de abacaxi; folhas sem espinhos, fruto cilíndrico com mais de 1,5 kg e polpa amarelada."
+   }
+  }
+ },
+ "biri": {
+  "remover_nomes": {
+   "beri": "única fonte é o GBIF",
+   "albará": "única fonte é o GBIF",
+   "bananeirinha-da-índia": "única fonte é o GBIF",
+   "bananeirinha-de-flor": "única fonte é o GBIF",
+   "caeté-dos-jardins": "única fonte é o GBIF"
+  },
+  "corrigir_nomes": {
+   "cana-da-índia": {
+    "citacoes": [
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 22761"
+     }
+    ]
+   }
+  },
+  "corrigir_variedades": {
+   "Pretoria (ou Bengal Tiger)": {
+    "citacoes": [
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 22778"
+     },
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 22766"
+     },
+     {
+      "fonte_id": "rhs-canna-pretoria",
+      "local": "descrição e sinônimos"
+     },
+     {
+      "fonte_id": "ncsu-toolbox-canna-x-generalis",
+      "local": "seção Cultivars / Varieties"
+     }
+    ]
+   },
+   "Cannova (série)": {
+    "nota": "Série de canas híbridas de jardim, registrada em várias cores, como amarela, rosa, escarlate e manga.",
+    "citacoes": [
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 41080"
+     },
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 41076"
+     },
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 45249"
+     },
+     {
+      "fonte_id": "mapa-rnc-2026",
+      "local": "registro nº 41078"
+     },
+     {
+      "fonte_id": "ncsu-toolbox-canna-x-generalis",
+      "local": "seção Cultivars / Varieties"
+     }
+    ]
+   }
+  }
+ },
+ "folha-de-urubu": {
+  "remover_nomes": {
+   "filodendro-sete-pontas": "única fonte é o GBIF"
+  }
+ },
+ "grumixama": {
+  "corrigir_variedades": {
+   "grumixama-vermelha": {
+    "citacoes": [
+     {
+      "fonte_id": "moreno-2007-grumixama-cores",
+      "local": "p. 1"
+     },
+     {
+      "fonte_id": "machado-2023-grumixama",
+      "local": "p. 12 e 15"
+     }
+    ]
+   }
+  }
+ },
+ "quaresmeira": {
+  "remover_nomes": {
+   "quaresmeira-granulosa": "só traduz o nome científico (granulosum)"
+  }
+ },
+ "araticum": {
+  "remover_nomes": {
+   "cabeça-de-negro": "nome ofensivo (racista)"
+  }
+ },
+ "catingueira": {
+  "remover_nomes": {
+   "catingueira-de-mulata": "nome ofensivo (racista)"
+  }
+ },
+ "onze-horas": {
+  "remover_nomes": {
+   "portulaca": "só repete o nome científico; única fonte é o registro"
+  }
+ },
+ "jurema-preta": {
+  "corrigir_variedades": {
+   "Jurema-preta sem espinhos": {
+    "nota": "Tipo sem espinhos; num plantio em Patos (PB), deu menos forragem que o comum, de qualidade parecida."
+   }
+  }
+ },
+ "lantana-rasteira": {
+  "remover_nomes": {
+   "lantana-montevideo": "só traduz o nome científico; única fonte é o registro"
+  }
+ },
+ "azulzinha": {
+  "remover_nomes": {
+   "evólvulos-azulzinha": "só junta o nome científico ao nome já usado; única fonte é o registro",
+   "evolvulus-azul": "é o nome científico com a cor; \"evólvulo\" já entra"
+  }
+ },
+ "rainha-do-cerrado": {
+  "corrigir_variedades": {
+   "Kenny": {
+    "nota": "Selecionada em um orquidário da Flórida, tem flores brancas brilhantes."
+   }
+  }
+ },
+ "caete": {
+  "remover_variedades": {
+   "Red-stemmed (forma rheumoides)": "é descrição em inglês (\"de haste vermelha\") e nome científico, não nome de cultivar"
+  }
+ },
+ "primavera": {
+  "corrigir_variedades": {
+   "California Gold": {
+    "nota": "Tem \"flores\" (brácteas) amarelo-ouro."
+   },
+   "Juanita Hatten": {
+    "nota": "Tem \"flores\" (brácteas) rosa-escuras."
+   },
+   "Sundown": {
+    "nota": "Tem \"flores\" (brácteas) alaranjadas."
+   },
+   "Vicky": {
+    "nota": "Tem folhas verdes e douradas e \"flores\" (brácteas) brancas ou rosadas."
+   }
+  }
+ }
+}

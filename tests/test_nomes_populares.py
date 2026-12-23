@@ -5,7 +5,7 @@ import pytest
 
 from nativas.catalogo import carregar_nomes_populares
 from nativas.flora import load_native_species
-from nativas.nomes import (aplicar_coletados, carregar_coletados, fontes_da_especie, juntar, limpar_nome,
+from nativas.nomes import (aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_ofensivos, e_ofensivo, fontes_da_especie, juntar, limpar_nome,
                            vocabulario_da_flora)
 from tests.conftest import FIX
 
@@ -56,3 +56,30 @@ def test_quem_tem_ficha_so_mostra_os_nomes_da_flora():
     com, busca = aplicar_coletados(especies, dados, curadas=set())
     assert "ginja" in next(x for x in com if x.id == 10560).nomes_populares and busca == {}
     assert [f["url"] for f in fontes_da_especie(dados, 10560)] == ["https://f.br", "https://i.org/taxa/7"]
+
+
+@pytest.mark.parametrize("nome, sai", [
+    ("chá-de-bugre", True), ("Coração–de-negro", True), ("perta-cu", True), ("erva-de-bugre", True),
+    ("salsa-do-rio-negro", False), ("pau-mulato", False), ("jurema-preta", False), ("cupuaçu", False),
+    ("jabuticaba-floribunda", False), ("urucu", False)])
+def test_nomes_ofensivos(nome, sai):
+    padrao, das_fichas = carregar_ofensivos(CURADORIA / "nomes-ofensivos.json")
+    assert e_ofensivo(nome, padrao) is sai
+    assert all(e_ofensivo(n, padrao) for ns in das_fichas.values() for n in ns)
+
+
+def test_arrumar_nomes_tira_da_lista_mas_guarda_para_a_busca():
+    from dataclasses import replace
+    padrao, _ = carregar_ofensivos(CURADORIA / "nomes-ofensivos.json")
+    e = replace(next(x for x in load_native_species(FIX / "flora") if x.id == 10560),
+                nomes_populares=("pitanga", "pau-de-bugre", "olhio-de-boi"))
+    [f], busca = arrumar_nomes([e], padrao)
+    assert f.nomes_populares == ("pitanga", "olho-de-boi") and busca == {10560: ["pau-de-bugre"]}
+
+
+def test_importar_nomes_aplica_a_revisao_e_nao_duplica():
+    from scripts.importar_nomes import acrescentar, aplicar_revisao
+    itens = [{"nome": "a-b", "obs": "x", "citacoes": [1]}, {"nome": "ruim", "citacoes": [1]}, {"nome": "erado", "citacoes": [1]}]
+    r = aplicar_revisao(itens, {"ruim": "motivo"}, {"erado": {"nome": "errado"}})
+    assert r == [{"nome": "a-b", "citacoes": [1]}, {"nome": "errado", "citacoes": [1]}]
+    assert acrescentar(r, r, set()) == r and acrescentar([], r, {"a b"}) == r[1:]

@@ -3,6 +3,8 @@
 // de cada palavra dos nomes (dados/busca/<chave>.json) e por família (dados/familia/<nome>.json).
 // Os arquivos saem de lib/blocosBusca.ts, no build.
 
+import ofensivos from '../../dados/nomes-ofensivos.json';
+
 export const MIN_TERMO = 2;
 
 /* ---------- texto ---------- */
@@ -272,18 +274,21 @@ function pontuarNome(q: Consulta, n: NomePronto): number | null {
 }
 
 export type Achado = Especie & { nome: Nome | null };
-type Pontuado = { e: EspeciePronta; q: number; pontos: number; nome: NomePronto | null };
+/** `titular`: o termo casa também com o nome principal ("guabiroba" e guabirobeira). */
+type Pontuado = { e: EspeciePronta; q: number; pontos: number; nome: NomePronto | null; titular: boolean };
 
 function pontuar(q: Consulta, e: EspeciePronta, familia: string | null): Pontuado | null {
   let melhor: Pontuado | null = null;
+  const t = pontuarNome(q, e.nomes[0]);
+  const titular = t !== null && t < TRECHO;
   for (const nome of e.nomes) {
     const x = pontuarNome(q, nome);
     if (x === null) continue;
-    const noTitulo = nome.tipo < 3 && e.nomes[0].t.startsWith(q.t); // "ipê": o ipê-amarelo antes da craibeira
+    const noTitulo = nome.tipo < 3 && titular; // "ipê": o ipê-amarelo antes da craibeira
     const pontos = x + (noTitulo ? 0 : CUSTO_TIPO[nome.tipo]);
-    if (!melhor || pontos < melhor.pontos) melhor = { e, q: x, pontos, nome };
+    if (!melhor || pontos < melhor.pontos) melhor = { e, q: x, pontos, nome, titular };
   }
-  if (familia && e.f === familia && (!melhor || melhor.pontos > FAMILIA)) return { e, q: FAMILIA, pontos: FAMILIA, nome: null };
+  if (familia && e.f === familia && (!melhor || melhor.pontos > FAMILIA)) return { e, q: FAMILIA, pontos: FAMILIA, nome: null, titular };
   return melhor;
 }
 
@@ -294,7 +299,8 @@ const MAX_NA_FRENTE = 3;
  * Curadas primeiro e, dentro de cada grupo, a melhor correspondência. Duas exceções, para não enterrar
  * o que a pessoa digitou: o nome científico aceito, inteiro, é sempre o primeiro; e o nome popular
  * inteiro de até 3 espécies do catálogo vem antes quando nenhuma curada tem esse nome, nem com outra
- * grafia ("mandacaru" passa à frente; "piqui" não, porque o pequizeiro é o pequi).
+ * grafia ("piqui" não passa à frente, porque o pequizeiro é o pequi). Se a curada o tem só como outro nome,
+ * passa quem se chama assim: "mandacaru" é o mandacaru, antes da tuna, que também é chamada de mandacaru.
  * Trecho no meio de uma palavra fica depois de tudo.
  */
 export function ordenar(q: Consulta, especies: Iterable<EspeciePronta>, familia: string | null = null): Achado[] {
@@ -306,11 +312,15 @@ export function ordenar(q: Consulta, especies: Iterable<EspeciePronta>, familia:
     vistos.add(e.s);
     ps.push(x);
   }
-  const exatas = ps.filter((x) => x.q <= EXATO);
-  const naFrente = !familia && !ps.some((x) => x.e.c && x.q <= OUTRA_GRAFIA) && exatas.length <= MAX_NA_FRENTE;
+  // o nome principal começa com o termo, mesmo com outra grafia: "piqui" e pequizeiro
+  const comeco = dobrar(q.junto).slice(0, -1);
+  const titular = (x: Pontuado) => x.titular || dobrar(x.e.nomes[0].junto).startsWith(comeco);
+  const curadas = ps.filter((x) => x.e.c && x.q <= OUTRA_GRAFIA);
+  const donas = ps.filter((x) => x.q <= EXATO && (!curadas.length || (!x.e.c && x.nome === x.e.nomes[0])));
+  const naFrente = new Set(!familia && !curadas.some(titular) && donas.length <= MAX_NA_FRENTE ? donas : []);
   const grupo = (x: Pontuado) => {
     if (x.q === 0 && x.nome!.n === x.e.ci) return 0;
-    if (naFrente && x.q <= EXATO) return 1;
+    if (naFrente.has(x)) return 1;
     return (x.q >= TRECHO ? 4 : 2) + (x.e.c ? 0 : 1);
   };
   const titulo = (x: Pontuado) => normalizar(x.e.p || x.e.ci);
@@ -481,9 +491,12 @@ export type Busca = Awaited<ReturnType<typeof criarBusca>>;
 /** Rota de um resultado: ficha (curada) ou página do catálogo. */
 export const rotaResultado = (e: Pick<Especie, 'c' | 's'>): string => (e.c ? `planta/${e.s}/` : `especie/${e.s}/`);
 
+/** Nomes ofensivos: acham a planta, mas não aparecem escritos. */
+const NAO_MOSTRAR = new RegExp(ofensivos.padrao);
+
 /** O nome por que a espécie casou, quando o título da linha não deixa isso claro. */
 export function rotuloTambem(e: Resultado, q: Consulta): string | null {
-  if (!e.nome) return null;
+  if (!e.nome || NAO_MOSTRAR.test(palavras(normalizar(e.nome.n)).join(' '))) return null;
   if (e.mesmoNome) return `outra espécie chamada ${e.mesmoNome}`;
   if (e.nome.v) return `variedade “${e.nome.v}”`;
   const noTitulo = [e.p, e.ci].some((n) => {

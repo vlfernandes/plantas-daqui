@@ -19,10 +19,11 @@ const buscar = (t: string, bioma?: number): Promise<Resposta> => motor.buscar(t,
 const ci = (r: Resposta, n = 3) => r.itens.slice(0, n).map((x) => x.ci);
 
 describe('o que o dono pediu', () => {
-  it('"ipe": os três ipês com esse nome, com ficha, na frente', async () => {
+  it('"ipe": quem se chama ipê primeiro, depois as outras com ficha que também são ipê', async () => {
     const r = await buscar('ipe');
     expect(r.itens.slice(0, 8).every((x) => x.c === 1)).toBe(true);
-    expect(ci(r, 3)).toEqual(expect.arrayContaining(['Handroanthus chrysotrichus', 'Handroanthus serratifolius']));
+    expect(r.itens.slice(0, 3).every((x) => x.p.startsWith('ipê'))).toBe(true);
+    expect(ci(r, 5)).toEqual(expect.arrayContaining(['Handroanthus chrysotrichus', 'Handroanthus serratifolius']));
     expect(r.itens.some((x) => x.ci === 'Paubrasilia echinata')).toBe(false);
   });
 
@@ -61,9 +62,9 @@ describe('o que o dono pediu', () => {
   it.each(['ora pro nobis', 'ora-pro-nóbis', 'orapronobis', 'ora pro nobs', 'nobis ora pro'])('%j: Pereskia aculeata', async (t) =>
     expect(ci(await buscar(t), 1)).toEqual(['Pereskia aculeata']));
 
-  it('"paineira rosa": sem planta com as duas palavras, mostra a paineira e avisa', async () => {
+  it('"paineira rosa": é a paineira', async () => {
     const r = await buscar('paineira rosa');
-    expect(r.aproximado).toBe('paineira');
+    expect(r.aproximado).toBeNull();
     expect(r.itens[0].c).toBe(1);
     expect(r.itens[0].p).toMatch(/paineira/i);
     expect((await buscar('zzzz qqqq')).itens).toEqual([]);

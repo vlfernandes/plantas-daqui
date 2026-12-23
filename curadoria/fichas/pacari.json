@@ -311,5 +311,383 @@
   },
   "videos": [],
   "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO conferindo cada citação no texto: luz (Carvalho p. 448; PPF CO p. 830), crescimento (Guia do Cerrado p. 252/823, Pott p. 185, PPF CO p. 831), calcada apta (SP Tabela 06 p. 32 — lista de calçada, grande porte, consagradas; Curitiba Quadro 6 p. 143 e Caderno de encargos p. 6 — plantio viário; os dois documentos de Curitiba contam como uma fonte), vaso_ou_chao, solo, propagacao (Manual de viveiro do Cerrado conferido no PDF da URL registrada: ficha 56, p. 88 = PDF p. 90), floracao_meses, frutificacao_meses, abelhas (uma_fonte mantido: PPF CO repete Carvalho/Sazima & Sazima 1975), alertas (resina: só PPF CO; frio/geada: Carvalho, repetido por PPF CO; odor e pétalas: Carvalho e PPF CO) e pets sem_relatos (ASPCA, listas de cães e gatos, e MSD baixadas hoje: Lafoensia ausente; da família Lythraceae só Lagerstroemia indica, na seção não tóxica da ASPCA; o 'dedaleira' do MSD é Digitalis purpurea, outra planta). Fotos: as 5 conferidas, todas mostram a planta (flores, frutos, copa), cc-by, iNaturalist, nome do catálogo (sem sinônimo). MUDANÇA: porte_m 10 → 12. DIVERGENTE: porte_m — Curitiba PMAU 2026 (Quadro 6 e p. 154) e Caderno de encargos: porte médio, 8-12 m; SP (Anexo II p. 102): 10-18 m, e a Tabela 06 de calçada a classifica como grande porte. Como a divergência afeta a indicação para calçada, usei o valor mais conservador compatível com as duas fontes (12 m, limite de Curitiba e dentro da faixa de SP), que trata a árvore como de grande porte (só calçadas largas, sem fiação), como faz SP. Na natureza: Carvalho 5-15 m (até 25 m), Guia do Cerrado 2-10 m, Pott 3-10 m. O Anexo I de SP (p. 68) está com colunas desalinhadas ('Magnólia amarela 7-10m' na linha de L. pacari) — não usado. Ajustados também textos de 'local' (Curitiba: a faixa 8-12 m vem da definição da p. 154, não do Quadro 6). Mantidos da extração: DIVERGENTE: sob_fiacao — Carvalho (p. 450, Milano 1984) e PPF CO (p. 828, Seneme et al. 2010) dizem que tolera/convive com a rede elétrica em Curitiba, mas o PMAU 2026 de Curitiba a classifica como porte médio, que não admite fiação (Tab. 31), e SP só admite grande porte sob rede com poda de condução — fica sem_dados. luz: o Guia do Cerrado se contradiz (p. 252 tolera sombra; p. 823 não); Carvalho e PPF CO dizem que tolera sombra média só na fase jovem. crescimento: Carvalho diz 'lento a moderado'. floracao_meses é a do Cerrado (MG/GO); varia por região (abr DF; abr-jun MT; abr-ago MS/Pantanal; fev-jul SP; out-mar PR; out-jan SC; nov-jan RS). frutificacao_meses: só o Manual de viveiro (coleta em savana ago-out); Carvalho e PPF CO dão outros períodos por região. aves sem_dados: beija-flores visitam o néctar (Pott p. 185; PPF CO p. 830), mas sem espécie nomeada; sementes dispersas pelo vento. rega, poda, frutifera sem fonte. Ameaçada: não consta em ameacadas.csv (só L. glyptocarpa EN e L. nummularifolia VU, outras espécies do gênero); Carvalho cita 'vulnerável em Mato Grosso' (lista estadual de 1995) e PPF CO (p. 832) 'pouco preocupante' (Flora do Brasil 2014), com extração de casca medicinal reduzindo populações — sem alerta. Invasora: nenhum registro achado (busca rápida na web sem resultado). Nenhuma fonte nova registrada. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026)."
+  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO conferindo cada citação no texto: luz (Carvalho p. 448; PPF CO p. 830), crescimento (Guia do Cerrado p. 252/823, Pott p. 185, PPF CO p. 831), calcada apta (SP Tabela 06 p. 32 — lista de calçada, grande porte, consagradas; Curitiba Quadro 6 p. 143 e Caderno de encargos p. 6 — plantio viário; os dois documentos de Curitiba contam como uma fonte), vaso_ou_chao, solo, propagacao (Manual de viveiro do Cerrado conferido no PDF da URL registrada: ficha 56, p. 88 = PDF p. 90), floracao_meses, frutificacao_meses, abelhas (uma_fonte mantido: PPF CO repete Carvalho/Sazima & Sazima 1975), alertas (resina: só PPF CO; frio/geada: Carvalho, repetido por PPF CO; odor e pétalas: Carvalho e PPF CO) e pets sem_relatos (ASPCA, listas de cães e gatos, e MSD baixadas hoje: Lafoensia ausente; da família Lythraceae só Lagerstroemia indica, na seção não tóxica da ASPCA; o 'dedaleira' do MSD é Digitalis purpurea, outra planta). Fotos: as 5 conferidas, todas mostram a planta (flores, frutos, copa), cc-by, iNaturalist, nome do catálogo (sem sinônimo). MUDANÇA: porte_m 10 → 12. DIVERGENTE: porte_m — Curitiba PMAU 2026 (Quadro 6 e p. 154) e Caderno de encargos: porte médio, 8-12 m; SP (Anexo II p. 102): 10-18 m, e a Tabela 06 de calçada a classifica como grande porte. Como a divergência afeta a indicação para calçada, usei o valor mais conservador compatível com as duas fontes (12 m, limite de Curitiba e dentro da faixa de SP), que trata a árvore como de grande porte (só calçadas largas, sem fiação), como faz SP. Na natureza: Carvalho 5-15 m (até 25 m), Guia do Cerrado 2-10 m, Pott 3-10 m. O Anexo I de SP (p. 68) está com colunas desalinhadas ('Magnólia amarela 7-10m' na linha de L. pacari) — não usado. Ajustados também textos de 'local' (Curitiba: a faixa 8-12 m vem da definição da p. 154, não do Quadro 6). Mantidos da extração: DIVERGENTE: sob_fiacao — Carvalho (p. 450, Milano 1984) e PPF CO (p. 828, Seneme et al. 2010) dizem que tolera/convive com a rede elétrica em Curitiba, mas o PMAU 2026 de Curitiba a classifica como porte médio, que não admite fiação (Tab. 31), e SP só admite grande porte sob rede com poda de condução — fica sem_dados. luz: o Guia do Cerrado se contradiz (p. 252 tolera sombra; p. 823 não); Carvalho e PPF CO dizem que tolera sombra média só na fase jovem. crescimento: Carvalho diz 'lento a moderado'. floracao_meses é a do Cerrado (MG/GO); varia por região (abr DF; abr-jun MT; abr-ago MS/Pantanal; fev-jul SP; out-mar PR; out-jan SC; nov-jan RS). frutificacao_meses: só o Manual de viveiro (coleta em savana ago-out); Carvalho e PPF CO dão outros períodos por região. aves sem_dados: beija-flores visitam o néctar (Pott p. 185; PPF CO p. 830), mas sem espécie nomeada; sementes dispersas pelo vento. rega, poda, frutifera sem fonte. Ameaçada: não consta em ameacadas.csv (só L. glyptocarpa EN e L. nummularifolia VU, outras espécies do gênero); Carvalho cita 'vulnerável em Mato Grosso' (lista estadual de 1995) e PPF CO (p. 832) 'pouco preocupante' (Flora do Brasil 2014), com extração de casca medicinal reduzindo populações — sem alerta. Invasora: nenhum registro achado (busca rápida na web sem resultado). Nenhuma fonte nova registrada. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).",
+  "nomes_populares": [
+    {
+      "nome": "amarelinho",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "copinho",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "dedal-amarelo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "dedal-cabacinha",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "dedal-do-campo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "dedal-do-cravo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "dedal-róseo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "falso-dedaleiro",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "jacarandá-capitão",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "louro",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "louro-amarelo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "mirindiba",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "pacuri",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-bicho",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-dedal",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "pequi-amarelo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "pé-de-pinto",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "tabaco-de-cachorro",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "dedal",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        },
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "p. 185"
+        }
+      ]
+    },
+    {
+      "nome": "mangabeira-brava",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        },
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "p. 185"
+        }
+      ]
+    },
+    {
+      "nome": "louro-da-serra",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 252"
+        }
+      ]
+    },
+    {
+      "nome": "pacari-verdadeiro",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        },
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 24305"
+        }
+      ]
+    },
+    {
+      "nome": "dedaleiro",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 252"
+        },
+        {
+          "fonte_id": "curitiba-pmau-2026",
+          "local": "p. 290"
+        }
+      ]
+    },
+    {
+      "nome": "dedaleira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        },
+        {
+          "fonte_id": "sp-cidade-amiga-fauna",
+          "local": "p. 39"
+        }
+      ]
+    },
+    {
+      "nome": "dedaleiro-amarelo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "p. 445"
+        }
+      ]
+    },
+    {
+      "nome": "mangava-brava",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 252"
+        },
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "p. 185"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-nóia",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        }
+      ]
+    },
+    {
+      "nome": "pau-tinta",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 826"
+        }
+      ]
+    }
+  ]
 }
