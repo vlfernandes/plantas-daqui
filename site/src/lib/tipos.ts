@@ -28,6 +28,14 @@ export type PlantaResumo = {
   /** Menor largura sem fio que passa (1.90, 3.0, 5.0) ou null. */
   calcada_largura_min: number | null;
   fauna: number;
+  /** Categoria da Portaria MMA 1.783/2026; null = não está na lista. */
+  ameacada: 'VU' | 'EN' | 'CR' | null;
+  /** Só existe no Brasil (Flora e Funga do Brasil). */
+  endemica: boolean;
+  /** true só com alerta citado; false é "sem dado", nunca "não tem espinhos". */
+  espinhos: boolean;
+  /** true só com crescimento "rápido" nas fontes; false é médio, lento ou sem dado. */
+  cresce_rapido: boolean;
 };
 
 export type Municipio = { g: number; n: string; uf: string; b: Bioma[]; lat: number; lon: number };

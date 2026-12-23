@@ -29,6 +29,15 @@ def valor_fauna(ficha: Ficha) -> int:
             + passa_filtro(ficha, "frutifera"))
 
 
+# Categorias da portaria que são "ameaçada de extinção" (extinta, quase ameaçada etc. não são)
+CATEGORIAS_AMEACADA = frozenset({"VU", "EN", "CR"})
+
+
+def tem_espinhos(ficha: Ficha) -> bool:
+    """Só com alerta de espinhos (sempre citado). False é "não sabemos", nunca "não tem espinhos"."""
+    return ficha.alertas.tem_valor and any(a.tipo == "espinhos" for a in ficha.alertas.valor)
+
+
 def indice_fontes(fontes: dict[str, Fonte]) -> tuple[list[dict], dict[str, int]]:
     """Lista de fontes (ordenada por id) e o índice de cada id nela."""
     ordenadas = [fontes[i] for i in sorted(fontes)]
@@ -37,7 +46,10 @@ def indice_fontes(fontes: dict[str, Fonte]) -> tuple[list[dict], dict[str, int]]
     return lista, {f.id: n for n, f in enumerate(ordenadas)}
 
 
-def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]) -> dict:
+def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
+                  ameacadas: dict[str, str] | None = None) -> dict:
+    """`ameacadas`: nome científico → categoria da portaria; é ela que decide o selo, não o alerta da ficha."""
+    categoria = (ameacadas or {}).get(ficha.nome)
     fio_ok, largura_min = calcada_exportada(ficha)
     fotos = [f.model_dump() for f in ficha.fotos]
     return {
@@ -53,6 +65,9 @@ def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]) 
         "pets_sem_relatos": passa_filtro(ficha, "seguro_pets"),
         "calcada_fio_ok": fio_ok, "calcada_largura_min": largura_min,
         "fauna": valor_fauna(ficha),
+        "ameacada": categoria if categoria in CATEGORIAS_AMEACADA else None,
+        "endemica": especie.endemica, "espinhos": tem_espinhos(ficha),
+        "cresce_rapido": ficha.crescimento.tem_valor and ficha.crescimento.valor == "rapido",
     }
 
 
@@ -70,14 +85,15 @@ def _campo(campo, fontes_idx: dict[str, int], slug: str) -> dict:
     return {"valor": d["valor"], "confianca": d["confianca"], "citacoes": _citacoes(campo.citacoes, fontes_idx, slug)}
 
 
-def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]) -> dict:
+def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
+                    ameacadas: dict[str, str] | None = None) -> dict:
     campos = {n: _campo(c, fontes_idx, slug) for n, c in ficha.campos().items() if n != "alertas"}
     extras = {}
     if ficha.variedades:  # só existe na planta quando a ficha tem variedades
         extras["variedades"] = [{"nome": v.nome, "nota": v.nota, "citacoes": _citacoes(v.citacoes, fontes_idx, slug)}
                                 for v in ficha.variedades]
     return {
-        **resumo_planta(ficha, especie, slug, fontes_idx),
+        **resumo_planta(ficha, especie, slug, fontes_idx, ameacadas),
         "nomes": list(especie.nomes_populares), "resumo": ficha.resumo,
         "fotos": [f.model_dump() for f in ficha.fotos],
         "campos": campos, "alertas": _campo(ficha.alertas, fontes_idx, slug), **extras,
@@ -91,7 +107,8 @@ def _escrever(path: Path, dados, compacto: bool = False) -> None:
     path.write_text(texto + "\n", encoding="utf-8")
 
 
-def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Callable[[int], object]) -> int:
+def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Callable[[int], object],
+             ameacadas: dict[str, str] | None = None) -> int:
     """Grava curadas.json, plantas/<slug>.json e fontes.json em `saida`. Devolve o nº de curadas."""
     registro = carregar_fontes(fontes_path)
     curadas: list[tuple[str, Ficha, object]] = []
@@ -116,8 +133,8 @@ def exportar(fichas_dir: Path, fontes_path: Path, saida: Path, obter_especie: Ca
             velho.unlink()
     resumos = []
     for slug, ficha, especie in curadas:
-        resumos.append(resumo_planta(ficha, especie, slug, idx))
-        _escrever(saida / "plantas" / f"{slug}.json", planta_completa(ficha, especie, slug, idx))
+        resumos.append(resumo_planta(ficha, especie, slug, idx, ameacadas))
+        _escrever(saida / "plantas" / f"{slug}.json", planta_completa(ficha, especie, slug, idx, ameacadas))
     resumos.sort(key=lambda r: (-r["fauna"], r["popular"].casefold(), r["slug"]))
     _escrever(saida / "curadas.json", resumos)
     _escrever(saida / "fontes.json", lista)

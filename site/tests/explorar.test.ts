@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { cartaoExplorar, LOTE_EXPLORAR, novaSemente, ordemExplorar, quantosMontar, selosExplorar, sessaoExplorar } from '../src/lib/explorar';
+import { abrirSelos, cartaoExplorar, LIMITE_SELOS, LOTE_EXPLORAR, novaSemente, ordemExplorar, quantosMontar, selosExplorar, sessaoExplorar } from '../src/lib/explorar';
 import type { PlantaResumo } from '../src/lib/tipos';
+import curadas from '../dados/curadas.json';
 
 const planta = (slug: string) => ({ slug });
 const lista = Array.from({ length: 20 }, (_, i) => planta(`p${i}`));
@@ -101,44 +102,66 @@ const resumo = (extra: Partial<PlantaResumo> = {}): PlantaResumo => ({
   calcada_fio_ok: false,
   calcada_largura_min: null,
   fauna: 0,
+  ameacada: null,
+  endemica: false,
+  espinhos: false,
+  cresce_rapido: false,
   ...extra,
 });
 
+const abertos = (extra: Partial<PlantaResumo>) => abrirSelos(selosExplorar(resumo(extra)));
+const simbolos = (extra: Partial<PlantaResumo>) => abertos(extra).selos.map((x) => x.simbolo);
+
 describe('selosExplorar', () => {
   it('flags falsas ou nulas não geram selo', () => {
-    expect(selosExplorar(resumo())).toEqual([]);
-    expect(selosExplorar(resumo({ frutifera: false, luz: [], vaso_ou_chao: 'chao' }))).toEqual([]);
+    expect(selosExplorar(resumo())).toBe('');
+    expect(abertos({})).toEqual({ ameaca: null, selos: [] });
+    expect(simbolos({ frutifera: false, luz: [], vaso_ou_chao: 'chao' })).toEqual([]);
   });
 
-  it('tudo verdadeiro: na ordem, com os ícones da ficha e os rótulos do site', () => {
-    const s = selosExplorar(
-      resumo({
-        frutifera: true,
-        abelhas: true,
-        aves: true,
-        borboletas: true,
-        porte_m: 0.5,
-        luz: ['sol_pleno', 'meia_sombra'],
-        vaso_ou_chao: 'ambos',
-      }),
-    );
-    expect(s.map((x) => x.simbolo)).toEqual([
-      'selo-fruta',
-      'selo-abelhas',
-      'selo-aves',
-      'ficha-borboletas',
-      'ficha-porte',
-      'ficha-luz',
-      'ficha-vaso',
-    ]);
-    expect(s.find((x) => x.simbolo === 'ficha-porte')!.curto).toBe('até 0,5 m');
-    expect(s.find((x) => x.simbolo === 'ficha-luz')!.curto).toBe('sol pleno ou meia-sombra');
-    for (const x of s) expect(x.completo.length).toBeGreaterThan(0);
+  it('códigos curtos voltam com os ícones da ficha e os rótulos do site', () => {
+    expect(selosExplorar(resumo({ abelhas: true, porte_m: 0.5, luz: ['sol_pleno', 'meia_sombra'] }))).toBe('m p0.5 lsm');
+    const { selos } = abertos({ abelhas: true, porte_m: 0.5, luz: ['sol_pleno', 'meia_sombra'], vaso_ou_chao: 'ambos' });
+    expect(selos.map((x) => x.simbolo)).toEqual(['selo-abelhas', 'ficha-porte', 'ficha-luz', 'ficha-vaso']);
+    expect(selos[1]).toEqual({ simbolo: 'ficha-porte', curto: 'até 0,5 m', completo: 'Porte: até 0,5 m' });
+    expect(selos[2].curto).toBe('sol pleno ou meia-sombra');
+  });
+
+  it('no máximo quatro, com espinhos, só no Brasil e cresce rápido na frente', () => {
+    const tudo: Partial<PlantaResumo> = {
+      espinhos: true,
+      endemica: true,
+      cresce_rapido: true,
+      frutifera: true,
+      abelhas: true,
+      aves: true,
+      borboletas: true,
+      porte_m: 3,
+      luz: ['sombra'],
+      vaso_ou_chao: 'vaso',
+    };
+    expect(simbolos(tudo)).toEqual(['selo-espinhos', 'selo-brasil', 'selo-rapido', 'selo-fruta']);
+    expect(simbolos({ ...tudo, espinhos: false, endemica: false, cresce_rapido: false })).toHaveLength(LIMITE_SELOS);
+  });
+
+  it('ameaçada vem à parte, com a categoria por extenso, e não conta no limite', () => {
+    const r = abertos({ ameacada: 'EN', endemica: true });
+    expect(r.ameaca).toEqual({ simbolo: 'selo-ameacada', curto: 'Ameaçada de extinção', completo: 'Ameaçada de extinção no Brasil (em perigo)' });
+    expect(r.selos.map((x) => x.simbolo)).toEqual(['selo-brasil']);
   });
 
   it('vaso só com vaso ou ambos', () => {
-    expect(selosExplorar(resumo({ vaso_ou_chao: 'vaso' })).map((x) => x.simbolo)).toEqual(['ficha-vaso']);
-    expect(selosExplorar(resumo({ vaso_ou_chao: 'ambos' })).map((x) => x.simbolo)).toEqual(['ficha-vaso']);
+    expect(simbolos({ vaso_ou_chao: 'vaso' })).toEqual(['ficha-vaso']);
+    expect(simbolos({ vaso_ou_chao: 'ambos' })).toEqual(['ficha-vaso']);
+  });
+
+  it('todas as plantas publicadas: os códigos abrem e nenhum texto fica vazio', () => {
+    for (const p of curadas as PlantaResumo[]) {
+      const { ameaca, selos } = abrirSelos(selosExplorar(p));
+      expect(ameaca !== null).toBe(p.ameacada !== null);
+      expect(selos.length).toBeLessThanOrEqual(LIMITE_SELOS);
+      for (const s of selos) expect(s.curto && s.completo && s.simbolo).toBeTruthy();
+    }
   });
 });
 

@@ -6,6 +6,7 @@ import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros } from '../lib/calcada';
 import { carregarJson } from '../lib/dados';
 import { lembrarCidade } from '../lib/lugarLembrado';
 import {
+  BOOLEANAS,
   camadasLigadas,
   contar,
   escreverFiltro,
@@ -263,7 +264,7 @@ function iniciar() {
     if (luz) c.luz = String(luz);
     const vaso = fd.get('vaso');
     if (vaso) c.vaso = vaso === 'vaso';
-    for (const k of ['frutifera', 'abelhas', 'aves', 'pets'] as const) if (fd.get(k)) c[k] = true;
+    for (const k of BOOLEANAS) if (fd.get(k)) c[k] = true;
     const fioV = fd.get('fio');
     const fio = fioV ? fioV === 'sim' : undefined;
     const largV = fd.get('largura');

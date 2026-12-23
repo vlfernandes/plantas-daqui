@@ -4,7 +4,7 @@
 import type { CampoFormatado } from '../lib/ficha';
 import RefNotas from './RefNotas.astro';
 
-export type LinhaCuidado = { simbolo: string; rotulo: string; f: CampoFormatado; detalhe?: string };
+export type LinhaCuidado = { simbolo: string; rotulo: string; f: CampoFormatado; detalhe?: string; id?: string };
 
 interface Props {
   linhas: LinhaCuidado[];
@@ -17,7 +17,7 @@ const { linhas } = Astro.props;
   <dl>
     {
       linhas.map((l) => (
-        <div class:list={['item', { vazio: l.f.semDados }]}>
+        <div class:list={['item', { vazio: l.f.semDados }]} id={l.id}>
           <dt>
             <svg class="selo-icone" aria-hidden="true" focusable="false">
               <use href={`#${l.simbolo}`} />
@@ -46,6 +46,10 @@ const { linhas } = Astro.props;
     gap: var(--e-3);
     align-items: baseline;
     padding: var(--e-3) var(--e-4);
+  }
+  /* chegou aqui pelo selo do topo */
+  .item:target {
+    background: var(--bioma-claro);
   }
   .item + .item {
     border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);

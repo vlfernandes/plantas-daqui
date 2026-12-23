@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 from pathlib import Path
 from itertools import product
 
@@ -6,7 +7,7 @@ import pytest
 
 from nativas.exportar import (calcada_exportada, exportar, indice_fontes, planta_completa, resumo_planta,
                               valor_fauna)
-from nativas.ficha import Campo, Ficha, Variedade, carregar_fontes, passa_calcada
+from nativas.ficha import Alerta, Campo, Ficha, Variedade, carregar_fontes, passa_calcada
 from nativas.flora import Especie
 from tests.conftest import FIX
 
@@ -93,6 +94,49 @@ def test_resumo_campos_e_foto():
     assert r["luz"] == ["sol_pleno", "meia_sombra"]
     assert resumo_planta(_com(frutifera=SEM), ESPECIE, "x", {})["frutifera"] is None
     assert resumo_planta(_com(luz=SEM), ESPECIE, "x", {})["luz"] is None
+
+
+def _alertas(*tipos) -> Campo:
+    return _uma([Alerta(tipo=t, texto="x") for t in tipos])
+
+
+def test_espinhos_so_com_alerta():
+    assert resumo_planta(_com(alertas=_alertas("outro", "espinhos")), ESPECIE, "x", {})["espinhos"] is True
+    assert resumo_planta(_com(alertas=_alertas("alergia")), ESPECIE, "x", {})["espinhos"] is False
+    assert resumo_planta(_com(alertas=SEM), ESPECIE, "x", {})["espinhos"] is False
+
+
+def test_cresce_rapido_so_com_valor_rapido():
+    def rapido(campo):
+        return resumo_planta(_com(crescimento=campo), ESPECIE, "x", {})["cresce_rapido"]
+    assert rapido(_uma("rapido")) is True
+    assert [rapido(c) for c in (_uma("medio"), _uma("lento"), SEM)] == [False, False, False]
+
+
+def test_endemica_do_catalogo():
+    assert resumo_planta(_boa(), ESPECIE, "x", {})["endemica"] is False
+    assert resumo_planta(_boa(), replace(ESPECIE, endemica=True), "x", {})["endemica"] is True
+
+
+def test_ameacada_vem_da_portaria_e_nao_do_alerta():
+    f = _com(alertas=_alertas("ameacada"))
+    assert resumo_planta(f, ESPECIE, "x", {})["ameacada"] is None
+    assert resumo_planta(f, ESPECIE, "x", {}, {"Eugenia uniflora": "VU"})["ameacada"] == "VU"
+    # subespécie na lista não vale para a espécie
+    assert resumo_planta(f, ESPECIE, "x", {}, {"Eugenia uniflora subsp. x": "EN"})["ameacada"] is None
+
+
+@pytest.mark.parametrize("categoria", ["EX", "EW", "RE", "NT", "LC", "DD", ""])
+def test_so_vu_en_cr_sao_ameacada(categoria):
+    assert resumo_planta(_boa(), ESPECIE, "x", {}, {"Eugenia uniflora": categoria})["ameacada"] is None
+
+
+def test_exportar_leva_a_categoria(tmp_path):
+    _escrever(tmp_path, "a", _boa())
+    exportar(tmp_path / "fichas", FIX / "fontes.yaml", tmp_path / "s", lambda i: ESPECIE, {"Eugenia uniflora": "EN"})
+    for arq in ("curadas.json", "plantas/a.json"):
+        d = json.loads((tmp_path / "s" / arq).read_text(encoding="utf-8"))
+        assert (d[0] if isinstance(d, list) else d)["ameacada"] == "EN"
 
 
 def test_estados_e_biomas_do_catalogo():

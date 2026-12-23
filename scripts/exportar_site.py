@@ -182,8 +182,9 @@ def main() -> int:
         tamanhos = gerar_malhas(args.raw, args.saida)
         print(f"{len(tamanhos)} arquivos de malha, {sum(tamanhos.values())} bytes")
         return 0
+    ameacadas = carregar_ameacadas(args.curadoria / "pesquisa" / "ameacadas.csv")
     n = exportar(args.curadoria / "fichas", args.curadoria / "fontes.yaml", args.saida,
-                 partial(get_especie, args.catalogo))
+                 partial(get_especie, args.catalogo), ameacadas)
     print(f"{n} fichas curadas exportadas para {args.saida}")
     print(f"{exportar_fontes_regras(args.curadoria / 'fontes.yaml', args.saida)} fontes das regras (Sobre)")
     curadas = json.loads((args.saida / "curadas.json").read_text(encoding="utf-8"))
@@ -192,8 +193,7 @@ def main() -> int:
              if fotos_path.exists() else None)
     centroides = carregar_centroides(args.raw / "centroides.json")
     ne, nm = exportar_catalogo(args.catalogo, {c["id"]: c["slug"] for c in curadas},
-                               carregar_ameacadas(args.curadoria / "pesquisa" / "ameacadas.csv"),
-                               centroides, args.saida, fotos,
+                               ameacadas, centroides, args.saida, fotos,
                                populares_curadas={c["id"]: c["popular"] for c in curadas})
     print(f"{ne} espécies e {nm} municípios exportados")
     print(f"mapa.json: {gerar_mapa(args.raw, args.saida)} bytes")

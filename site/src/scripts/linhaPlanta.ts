@@ -2,6 +2,7 @@
 // planta: foto e crédito, nomes, selos que valem para ela (calçada sempre com a condição), porte e luz.
 import { textoSeloCalcada, type Calcada } from '../lib/calcada';
 import { creditoFoto, fotoPequena, textoLuz, textoPorte } from '../lib/rotulos';
+import { seloAmeacada } from '../lib/selos';
 import type { PlantaResumo } from '../lib/tipos';
 import { q } from './lugar';
 
@@ -33,6 +34,8 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
     aves: p.aves,
     fruta: p.frutifera === true,
     pets: p.pets_sem_relatos,
+    ameacada: p.ameacada !== null,
+    espinhos: p.espinhos,
   };
   const seloCalcada = textoSeloCalcada(p, opcoes.calcada);
   vale.calcada = seloCalcada !== null;
@@ -41,6 +44,10 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
     if (!vale[id]) {
       selo.remove();
       continue;
+    }
+    if (id === 'ameacada' && p.ameacada) {
+      selo.title = seloAmeacada(p.ameacada).completo;
+      q<HTMLElement>(selo, '[data-selo-texto]').textContent = selo.title;
     }
     if (id === 'calcada' && seloCalcada) {
       selo.title = seloCalcada.completo;

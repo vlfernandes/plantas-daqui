@@ -34,11 +34,20 @@ const grupos: { nome: string; titulo: string; opcoes: Opcao[] }[] = [
     ],
   },
 ];
-const ligaveis = [
+const bichos = [
   { nome: 'frutifera', selo: 'fruta', texto: 'Frutífera' },
   { nome: 'abelhas', selo: 'abelhas', texto: 'Atrai abelhas' },
   { nome: 'aves', selo: 'aves', texto: 'Atrai aves' },
   { nome: 'pets', selo: 'pets', texto: 'Sem relatos de toxicidade para pets', ajuda: 'nas fontes consultadas' },
+];
+const jeito = [
+  { nome: 'rapido', selo: 'rapido', texto: 'Cresce rápido' },
+  { nome: 'endemica', selo: 'brasil', texto: 'Só existe no Brasil' },
+  { nome: 'ameacada', selo: 'ameacada', texto: 'Ameaçada de extinção' },
+];
+const ligaveis: { titulo: string; opcoes: { nome: string; selo: string; texto: string; ajuda?: string }[] }[] = [
+  { titulo: 'Bichos, fruta e pets', opcoes: bichos },
+  { titulo: 'Sobre a planta', opcoes: jeito },
 ];
 const larguras = opcoesLargura();
 ---
@@ -51,25 +60,27 @@ const larguras = opcoesLargura();
   </summary>
 
   <form class="corpo" data-form-camadas>
-    <fieldset class="grupo">
-      <legend>Bichos, fruta e pets</legend>
-      {
-        ligaveis.map((l) => (
-          <label class="opcao">
-            <input type="checkbox" name={l.nome} value="1" />
-            <span class="marca" aria-hidden="true" />
-            <svg class="selo-icone" aria-hidden="true" focusable="false">
-              <use href={`#selo-${l.selo}`} />
-            </svg>
-            <span class="texto">
-              {l.texto}
-              {l.ajuda && <span class="ajuda">{l.ajuda}</span>}
-            </span>
-            <span class="n" data-n={`${l.nome}`} />
-          </label>
-        ))
-      }
-    </fieldset>
+    {
+      ligaveis.map((g) => (
+        <fieldset class="grupo">
+          <legend>{g.titulo}</legend>
+          {g.opcoes.map((l) => (
+            <label class="opcao">
+              <input type="checkbox" name={l.nome} value="1" />
+              <span class="marca" aria-hidden="true" />
+              <svg class="selo-icone" aria-hidden="true" focusable="false">
+                <use href={`#selo-${l.selo}`} />
+              </svg>
+              <span class="texto">
+                {l.texto}
+                {l.ajuda && <span class="ajuda">{l.ajuda}</span>}
+              </span>
+              <span class="n" data-n={`${l.nome}`} />
+            </label>
+          ))}
+        </fieldset>
+      ))
+    }
 
     {
       grupos.map((g) => (

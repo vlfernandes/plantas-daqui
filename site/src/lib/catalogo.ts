@@ -1,24 +1,9 @@
-// Catálogo completo: leitura dos blocos de dados/catalogo/ e rótulos da página de espécie.
+// Catálogo completo: leitura dos blocos de dados/catalogo/ (os rótulos de ameaça vêm de lib/selos.ts).
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { EspecieCatalogo } from './tipos';
 
-const CATEGORIAS: Record<string, string> = {
-  CR: 'Criticamente em perigo',
-  EN: 'Em perigo',
-  VU: 'Vulnerável',
-};
-
-/** Nome por extenso da categoria de ameaça (sigla da Portaria MMA); sigla desconhecida volta como veio. */
-export function nomeCategoriaAmeaca(sigla: string): string {
-  return CATEGORIAS[sigla] ?? sigla;
-}
-
-/** Frase da página: "Ameaçada de extinção — categoria EN (Em perigo)". */
-export function textoAmeaca(sigla: string): string {
-  const nome = CATEGORIAS[sigla];
-  return `Ameaçada de extinção — categoria ${sigla}${nome ? ` (${nome})` : ''}`;
-}
+export { nomeCategoriaAmeaca, textoAmeaca } from './selos';
 
 /** Blocos numerados (0.json, 1.json, …) em ordem numérica; ignora indice.json. */
 export function arquivosDeBlocos(nomes: string[]): string[] {

@@ -1,6 +1,6 @@
 ---
 // Ficha da planta curada. Cada dado de cuidado, fauna e segurança leva a nota da fonte; as notas
-// são numeradas aqui, na ordem em que aparecem na página (antes de plantar → como cuidar →
+// são numeradas aqui, na ordem em que aparecem na página (selos do topo → antes de plantar → como cuidar →
 // calendário → quem ela alimenta), e a mesma fonte mantém o número.
 import Base from '../../layouts/Base.astro';
 import Calendario, { type LinhaCalendario } from '../../components/Calendario.astro';
@@ -28,6 +28,7 @@ import {
   variedadesDaFicha,
 } from '../../lib/ficha';
 import { dadosFicha } from '../../lib/dadosEstruturados';
+import { selosDestaque, type SeloTexto } from '../../lib/selos';
 import { linkGoogleImagens } from '../../lib/galeria';
 import { absoluta, descricaoFicha, fotoDaPrevia, imagemDaFoto } from '../../lib/seo';
 import { url } from '../../lib/rotas';
@@ -59,8 +60,27 @@ const TIPOS: Record<string, string> = {
 };
 const tipo = TIPOS[p.tipo] ?? p.tipo.replace(/_/g, ' ');
 
+/* ----- selos do topo: cada um leva ao dado na página, e de lá à fonte. Ameaçada e só no Brasil não têm
+   dado próprio na ficha: levam direto à nota. ----- */
+const notaDe = (id: string, local: string) => {
+  const fonte = fontes.findIndex((x) => x.id === id);
+  if (fonte < 0) throw new Error(`fontes.json sem ${id}`);
+  const { notas: [n], primeiras } = notas.citar([{ fonte, local }]);
+  return { href: `#nota-${n}`, id: primeiras.includes(n) ? `ref-${n}` : undefined };
+};
+const PORTARIA = 'mma-portaria-1783-2026';
+const DESTINOS = {
+  // o alerta da ficha, quando há, já diz o lugar no anexo
+  ameacada: () => notaDe(PORTARIA, p.alertas.citacoes.some((c) => fontes[c.fonte]?.id === PORTARIA) ? '' : `Anexo: ${p.cientifico}, ${p.ameacada}`),
+  espinhos: () => ({ href: '#alerta-espinhos', id: undefined }),
+  brasil: () => notaDe('flora-brasil', `${p.cientifico}: endêmica do Brasil`),
+  rapido: () => ({ href: '#dado-crescimento', id: undefined }),
+};
+const destaques = selosDestaque(p).map((s) => ({ ...s, ...DESTINOS[s.id](), forte: s.id === 'ameacada' }));
+
 /* ----- antes de plantar (ordem da página) ----- */
 const alertas = p.alertas.valor ?? [];
+const alertaEspinhos = alertas.findIndex((a) => a.tipo === 'espinhos');
 const alertasSemDados = alertas.length === 0;
 const refAlertas = alertasSemDados ? { notas: [], primeiras: [] } : notas.citar(p.alertas.citacoes);
 const pets = f('pets');
@@ -73,7 +93,7 @@ const linhasCuidado: LinhaCuidado[] = [
   { simbolo: 'ficha-luz', rotulo: 'Luz', f: f('luz') },
   { simbolo: 'ficha-rega', rotulo: 'Rega', f: f('rega') },
   { simbolo: 'ficha-porte', rotulo: 'Porte', f: f('porte_m'), detalhe: tipo },
-  { simbolo: 'ficha-crescimento', rotulo: 'Crescimento', f: f('crescimento') },
+  { simbolo: 'ficha-crescimento', rotulo: 'Crescimento', f: f('crescimento'), id: 'dado-crescimento' },
 ];
 if (p.tipo === 'trepadeira' || campo('suporte').valor !== null) {
   linhasCuidado.push({ simbolo: 'ficha-suporte', rotulo: 'Suporte', f: f('suporte') });
@@ -107,19 +127,22 @@ const grupos: GrupoFauna[] = [
 const variedades = variedadesDaFicha(p, notas);
 
 /* ----- topo ----- */
+type SeloFicha = SeloTexto & { href: string; id?: string; forte?: boolean };
 const outrosNomes = p.nomes.filter((n) => n.toLocaleLowerCase('pt-BR') !== p.popular.toLocaleLowerCase('pt-BR'));
 const seloCalcada = textoSeloCalcada(p);
 const selos = [
-  p.abelhas && { id: 'abelhas', curto: 'abelhas', completo: 'Atrai abelhas' },
-  p.aves && { id: 'aves', curto: 'aves', completo: 'Atrai aves' },
-  p.frutifera === true && { id: 'fruta', curto: 'fruta comestível', completo: 'Fruta comestível' },
+  ...destaques,
+  p.abelhas && { simbolo: 'selo-abelhas', href: '#titulo-alimenta', curto: 'abelhas', completo: 'Atrai abelhas' },
+  p.aves && { simbolo: 'selo-aves', href: '#titulo-alimenta', curto: 'aves', completo: 'Atrai aves' },
+  p.frutifera === true && { simbolo: 'selo-fruta', href: '#titulo-alimenta', curto: 'fruta comestível', completo: 'Fruta comestível' },
   p.pets_sem_relatos && {
-    id: 'pets',
+    simbolo: 'selo-pets',
+    href: '#titulo-pets',
     curto: 'pets: sem relatos de toxicidade',
     completo: 'Sem relatos de toxicidade para pets nas fontes consultadas',
   },
-  seloCalcada && { id: 'calcada', ...seloCalcada },
-].filter((s): s is { id: string; curto: string; completo: string } => Boolean(s));
+  seloCalcada && { simbolo: 'selo-calcada', href: '#titulo-calcada', ...seloCalcada },
+].filter((s): s is SeloFicha => Boolean(s));
 const estados = [...p.estados].sort((a, b) => a.localeCompare(b));
 const fotoPrincipal = p.fotos[0] ?? p.foto;
 const outrasFotos = p.fotos.slice(1);
@@ -193,12 +216,14 @@ const dados = pagina
           selos.length > 0 && (
             <ul class="selos-ficha" aria-label="Selos">
               {selos.map((s) => (
-                <li class="selo-ficha" title={s.completo}>
-                  <svg class="selo-icone" aria-hidden="true" focusable="false">
-                    <use href={`#selo-${s.id}`} />
-                  </svg>
-                  <span aria-hidden="true">{s.curto}</span>
-                  <span class="visualmente-oculto">{s.completo}</span>
+                <li>
+                  <a class:list={['selo-ficha', { forte: s.forte }]} href={s.href} id={s.id} title={s.completo}>
+                    <svg class="selo-icone" aria-hidden="true" focusable="false">
+                      <use href={`#${s.simbolo}`} />
+                    </svg>
+                    <span aria-hidden="true">{s.curto}</span>
+                    <span class="visualmente-oculto">{s.completo}</span>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -247,8 +272,8 @@ const dados = pagina
                 Atenção
               </h3>
               <ul class="alertas">
-                {alertas.map((a) => (
-                  <li>
+                {alertas.map((a, i) => (
+                  <li id={i === alertaEspinhos ? 'alerta-espinhos' : undefined}>
                     <p class="rotulo">{rotuloAlerta(a.tipo)}</p>
                     <p>{a.texto}</p>
                   </li>
@@ -467,6 +492,11 @@ const dados = pagina
     gap: var(--e-2);
   }
   .selo-ficha {
+    position: relative;
+    color: var(--tinta);
+    text-decoration-color: color-mix(in oklab, currentColor 45%, transparent);
+    /* a volta da nota para com contexto acima */
+    scroll-margin-top: 30vh;
     display: inline-flex;
     align-items: center;
     gap: var(--e-2);
@@ -480,6 +510,20 @@ const dados = pagina
     letter-spacing: 0.03em;
     line-height: 1.1;
     font-variant-numeric: tabular-nums;
+  }
+
+  /* alvo de toque de 44 px sem engordar o selo */
+  .selo-ficha::after {
+    content: '';
+    position: absolute;
+    inset: -0.25rem;
+  }
+  .selo-ficha:hover {
+    background: var(--bioma-claro);
+  }
+  .selo-ficha.forte {
+    background: var(--tinta);
+    color: var(--papel-claro);
   }
 
   .resumo {
@@ -648,6 +692,10 @@ const dados = pagina
     display: grid;
     gap: var(--e-1);
     padding: var(--e-3) var(--e-4);
+  }
+  /* chegou aqui pelo selo do topo */
+  .alertas li:target {
+    background: var(--bioma-claro);
   }
   .alertas li + li {
     border-top: 1px solid color-mix(in oklab, var(--tinta) 22%, transparent);
