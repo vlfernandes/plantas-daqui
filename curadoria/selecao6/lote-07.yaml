@@ -1,0 +1,89 @@
+# Rodada 6, lote 07. Arbustos e palmeira pequena do Cerrado e da Caatinga.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa no iNaturalist, contadas nas primeiras 200 observações.
+# sustenta = o que cada fonte diz da espécie (luz, rega, porte, suporte). Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 18187
+    nome: Calliandra dysantha
+    nome_popular: "caliandra (flor-do-cerrado)"
+    tipo: arbusto
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental, aves, abelhas]
+    estados_fracos: []
+    fotos_livres: 331
+    fotos_livres_brasil: 331
+    porque: "O pompom vermelho símbolo do Cerrado, com 0,5 a 2 m, para sol e solo pobre."
+    alerta: "A Flora não informa os estados; a Embrapa dá BA, DF, GO, MG, MS, MT, PI, PR e SP."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 198 do PDF, Tolerância à sombra; Altura quando adulta", sustenta: [luz, porte]}
+  - id: 9648
+    nome: Marcetia taxifolia
+    nome_popular: "vassourinha"
+    tipo: arbusto
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental]
+    estados_fracos: [RR, AC, SE]
+    fotos_livres: 29
+    fotos_livres_brasil: 21
+    porque: "Arbusto fino de até 2 m com florzinha rosa ou branca, para jardim de sol."
+    alerta: "Vassourinha é nome de muitas plantas."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 278 do PDF, Tolerância à sombra; Altura quando adulta", sustenta: [luz, porte]}
+  - id: 9983
+    nome: Trembleya parviflora
+    nome_popular: "trembleia"
+    tipo: arbusto
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental]
+    estados_fracos: []
+    fotos_livres: 32
+    fotos_livres_brasil: 32
+    porque: "Arbusto de até 2,5 m, parente da quaresmeira, para sol e solo úmido."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 288 do PDF, Tolerância à sombra; Altura quando adulta; Solo: maldrenado fértil", sustenta: [luz, porte]}
+  - id: 9067
+    nome: Helicteres brevispira
+    nome_popular: "saca-rolha"
+    tipo: arbusto
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental]
+    estados_fracos: [RO, TO, PI]
+    fotos_livres: 32
+    fotos_livres_brasil: 32
+    porque: "Arbusto de 1 a 4 m com fruto torcido como saca-rolha, presente em cinco biomas."
+    alerta: ""
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 688 do PDF, Tolerância à sombra; Altura quando adulta", sustenta: [luz, porte]}
+  - id: 15737
+    nome: Syagrus flexuosa
+    nome_popular: "acumã (coquinho-babão)"
+    tipo: palmeira
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental, frutifera]
+    estados_fracos: [TO]
+    fotos_livres: 22
+    fotos_livres_brasil: 22
+    porque: "Palmeira pequena do Cerrado, de 1,5 a 6 m, com coquinho que se come."
+    alerta: "Germina devagar e cresce devagar."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 94 do PDF, Tolerância à sombra; Altura quando adulta", sustenta: [luz, porte]}
+  - id: 105705
+    nome: Cynophalla hastata
+    nome_popular: "feijão-bravo (feijão-de-boi)"
+    tipo: arbusto
+    bioma: Caatinga
+    porte: pequeno
+    motivos: [ornamental]
+    estados_fracos: [RN, SE, PI]
+    fotos_livres: 47
+    fotos_livres_brasil: 29
+    porque: "Arbusto sempre verde de 2 a 3,5 m, para cerca viva no sertão e no litoral salgado."
+    alerta: "O capítulo também cita C. flexuosa, que já tem ficha: separar o que é de cada uma."
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "p. 697 do PDF (2 a 3,5 m) e p. 699 do PDF (pleno sol ou meia-sombra; tolera sal)", sustenta: [luz, porte]}

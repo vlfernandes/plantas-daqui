@@ -171,3 +171,23 @@ Lote 8 de índice (auditoria[8]) também em andamento.
 - Rodada 5, lote-12 escrito (6 completas); revisão lançada. Falta escrever: 11.
 - Rodada 5, lote-11 escrito (6 completas; luz do ipe-amarelo-do-brejo fraca); revisão lançada. Depois das revisões 11 e 12: publicação 2.
 - Rodada 5, lote-11 REVISADO (5 completas; ipe-amarelo-do-brejo sem luz). Falta só a revisão do 12.
+- PUBLICAÇÃO 2 FEITA (bf75068 em main): 463 fichas. Fora, esperando o dono: caapeba, bananinha (helicônia-caetê), bananeirinha-falsa (caeté-pacová). FALTA: nota de memória, cron, servidores, resumo.
+- 24/12 00h40: RODADA 6 começou (seleção em curadoria/selecao6/). Depois: escrita e revisão por lote com fichas-rodada5.md e revisao-rodada5.md, e publicação 3 pela cópia plantas-daqui-pub.
+- Seleção 6 pronta (48 espécies, 8 lotes). Prompt: fichas-rodada6.md. Escrita dos lotes 01–08 lançada.
+- R6 lote-02 escrito (6 completas); revisão lançada (prompt revisao-rodada6.md).
+- R6 lote-03 escrito (6 completas); revisão lançada.
+- R6 lote-08 escrito (6 completas); revisão lançada (jurema-d-agua → jurema-dagua).
+- R6 lote-03 REVISADO (6 completas; begonia-negra pets sem_dados). ANTES DA PUBLICAÇÃO 3: conferir pela API licença e grau de pesquisa de todas as fotos da rodada 6.
+- R6 lote-01 escrito (6 completas); revisão lançada. Lote-04 espera fotos. Corrigir "marantha-insignis" em Calathea crotalifera (nomes-coletados, RNC 13316).
+- R6 lote-06 escrito (6 completas); revisão lançada. Nomes do catálogo corrigidos (commit). Em escrita: 04, 05, 07. Em revisão: 01, 02, 06, 08.
+- R6 lote-07 escrito (6 completas); revisão lançada. iNaturalist limitando (429): conferir fotos pelo GBIF ou devagar.
+- R6 lote-02 REVISADO (4 completas; philodendron-mayoi e philodendron-brandtianum sem suporte). Para o dono: nomes que só existem no iNaturalist podem ser nome principal?
+- R6 lote-01 REVISADO (6 completas). Para o dono: alerta "invasora fora da área" em plantas que só escaparam do cultivo (inga-cipo, cipo-de-sao-joao).
+- R6 lote-07 REVISADO (6 completas). Regra: uma etiqueta só não sustenta abelhas/aves/borboletas; conferir cipo-de-cesto e outras antigas.
+- R6 lote-06 REVISADO (6 completas).
+- cipo-de-cesto: abelhas/borboletas → sem_dados.
+- R6 lote-08 REVISADO (6 completas; rega da batata-da-praia em análise). Para o dono: "batata" em nome de planta tóxica.
+- R6 lote-05 escrito (6 completas); revisão lançada (campainha vai mudar de nome; suporte com régua do lote 2).
+- R6 lote-04 escrito (6 completas); revisão lançada (última). Depois: conferir fotos no GBIF, publicação 3.
+- R6 lote-04 REVISADO (6 completas; nomes só do iNaturalist → científico: rhipsalis-paradoxa, rhipsalis-teres, aechmea-chantinii, maxillaria-picta). ripsalis: porte → sem_dados. Pendência: Brasiliorchis picta fora dos sinônimos (sem id do aceito na Flora).
+- R6 lote-05 REVISADO (3 completas; maracuja-folha-de-uva, maracuja-poranga e bons-dias sem suporte). RODADA 6 REVISADA: 43/48 completas. Começa publicação 3.
