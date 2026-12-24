@@ -1,8 +1,8 @@
 # Rodada 4: escrever fichas (cada agente faz várias espécies)
 
-Raiz de trabalho: `/Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui-fotos`. Rode tudo a partir dela.
-Python: `PYTHONPATH=. /Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui/.venv/bin/python` (vale onde os outros textos dizem `.venv/bin/python`).
-Biblioteca, só leitura: `/Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui/curadoria/biblioteca/*.txt`.
+Raiz de trabalho: `./`. Rode tudo a partir dela.
+Python: `PYTHONPATH=. ../plantas-daqui/.venv/bin/python` (vale onde os outros textos dizem `.venv/bin/python`).
+Biblioteca, só leitura: `../plantas-daqui/curadoria/biblioteca/*.txt`.
 
 Leia `curadoria/prompts/extracao.md` inteiro e siga à risca para cada espécie da sua mensagem. As pistas estão em `curadoria/selecao4/*.yaml` (procure pelo id): servem para achar fontes, não são dados confirmados. Você mesmo escreve as fichas, uma de cada vez, até o fim; não crie outros agentes.
 

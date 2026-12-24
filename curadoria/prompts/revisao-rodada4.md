@@ -1,6 +1,6 @@
 # Rodada 4: revisão independente das fichas
 
-Raiz de trabalho: `/Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui-fotos`.
+Raiz de trabalho: `./`.
 Leia `curadoria/prompts/revisao.md` inteiro e siga à risca. Leia também `curadoria/prompts/extracao.md` e `curadoria/prompts/fichas-rodada4.md`, que têm os caminhos do Python e da biblioteca e as regras extras desta rodada. Você mesmo revisa, uma ficha de cada vez; não crie outros agentes.
 
 - Abra cada fonte citada e confira cada campo, cada nome popular, cada variedade e cada alerta.

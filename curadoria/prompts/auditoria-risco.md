@@ -1,6 +1,6 @@
 # Auditoria de risco das fichas antigas
 
-Raiz: `/Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui-fotos`. Leia inteiros `curadoria/prompts/revisao.md` e `curadoria/prompts/extracao.md` (formato e regras dos campos) e a parte de caminhos de `curadoria/prompts/fichas-rodada4.md`.
+Raiz: `./`. Leia inteiros `curadoria/prompts/revisao.md` e `curadoria/prompts/extracao.md` (formato e regras dos campos) e a parte de caminhos de `curadoria/prompts/fichas-rodada4.md`.
 
 As fichas do seu lote já estão no ar e já passaram por uma revisão. Agora conferimos só o que pode fazer mal a alguém, a um bicho ou a uma casa, com as regras mais rígidas de hoje. Você mesmo confere, uma ficha por vez.
 

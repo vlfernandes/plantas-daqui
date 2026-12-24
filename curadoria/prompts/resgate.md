@@ -1,6 +1,6 @@
 # Resgate das fichas incompletas
 
-Raiz: `/Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui-fotos`. Leia inteiros `curadoria/prompts/extracao.md`, `curadoria/prompts/fichas-rodada4.md` e `curadoria/prompts/revisao.md`.
+Raiz: `./`. Leia inteiros `curadoria/prompts/extracao.md`, `curadoria/prompts/fichas-rodada4.md` e `curadoria/prompts/revisao.md`.
 
 As fichas do seu lote existem, mas o site não as mostra completas porque falta um campo obrigatório ou foto. O que é obrigatório: pelo menos uma foto e, para árvore, arbusto e palmeira, `luz` e `porte_m`; para trepadeira, `luz` e `suporte`; para erva e cacto, `luz` e `rega`.
 

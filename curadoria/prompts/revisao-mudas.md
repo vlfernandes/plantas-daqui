@@ -1,6 +1,6 @@
 # Revisão independente dos programas de mudas
 
-Raiz: `/Users/vitor/Documents/repos/github.com/vlfernandes/plantas-daqui-fotos`. A pesquisa está em `curadoria/pesquisa/mudas/<arquivo>.json` (não edite). Você grava `curadoria/mudas/<arquivo>.json`.
+Raiz: `./`. A pesquisa está em `curadoria/pesquisa/mudas/<arquivo>.json` (não edite). Você grava `curadoria/mudas/<arquivo>.json`.
 
 O leitor é uma pessoa comum que quer planta nativa para casa. Se o site a mandar a um lugar que não atende, perde a viagem. Abra a página oficial de **cada** programa e confira cada campo no texto dela. Não confie no `trecho` nem no `duvida` da pesquisa: são pistas.
 
