@@ -6,16 +6,16 @@ const CHAO = 256;
 const y = (m: number) => CHAO - m * 16;
 ---
 
-<svg class="corte" viewBox="0 0 300 284" aria-hidden="true" focusable="false" data-desenho>
+<svg class="corte" viewBox="0 0 236 282" aria-hidden="true" focusable="false" data-desenho>
   <g class="regua">
     {[5, 10, 15].map((m) => (
       <>
-        <line x1="24" x2="262" y1={y(m)} y2={y(m)} />
-        <text x="268" y={y(m) + 4.5}>{m} m</text>
+        <line x1="24" x2="196" y1={y(m)} y2={y(m)} />
+        <text x="202" y={y(m) + 6}>{m} m</text>
       </>
     ))}
   </g>
-  <rect class="rua" x="24" y={CHAO} width="276" height="6" />
+  <rect class="rua" x="24" y={CHAO} width="212" height="6" />
   <rect class="calcada" x="24" y={CHAO - 3} width="16" height="9" />
   <path class="muro" d={`M4 ${CHAO + 6}V${y(5.6)}H24V${CHAO + 6}Z`} />
   <g class="beira">
@@ -66,7 +66,7 @@ const y = (m: number) => CHAO - m * 16;
     fill: var(--tinta-suave);
     font-family: var(--fonte-titulo);
     font-weight: var(--peso-rotulo);
-    font-size: 14px;
+    font-size: 18px;
   }
   .rua {
     fill: var(--tinta-suave);

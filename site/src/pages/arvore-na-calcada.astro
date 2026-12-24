@@ -13,7 +13,7 @@ import fontesJson from '../../dados/fontes.json';
 import fontesRegrasJson from '../../dados/fontes-regras.json';
 import municipiosJson from '../../dados/municipios.json';
 import { ANTES_DE_PLANTAR, gruposDaRegra, guiasPorCidade, TITULO_OUTRAS } from '../lib/arvoreCalcada';
-import { opcoesLargura } from '../lib/calcada';
+import { LARGURA_CURTA, opcoesLargura } from '../lib/calcada';
 import { criarNotas } from '../lib/ficha';
 import { biomasPorUf } from '../lib/regiao';
 import { url } from '../lib/rotas';
@@ -50,55 +50,55 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
     </header>
 
     <div class="painel" data-painel hidden>
-      <div class="lateral">
-        <section class="quadro" aria-labelledby="t-lugar">
-          <h2 class="pergunta" id="t-lugar">Em que cidade?</h2>
-          <div class="miolo" data-lugar-form>
+      <div class="quadro instrumento">
+        <section aria-label="Cidade" class="cidade">
+          <div class="escolher" data-lugar-form>
+            <h2 class="pergunta">Em que cidade?</h2>
             <FormLugar botao="Continuar" />
           </div>
-          <p class="miolo cidade-escolhida" data-lugar-ok hidden>
+          <p class="escolhida" data-lugar-ok hidden>
             <strong data-lugar-nome tabindex="-1"></strong>
             <button type="button" class="link" data-lugar-trocar>Trocar</button>
           </p>
         </section>
 
-        <form class="quadro" data-respostas>
-          <fieldset>
-            <legend class="pergunta">Tem fio em cima?</legend>
-            <div class="opcoes duas">
-              <label><input type="radio" name="fio" value="sim" /><span>Tem fio</span></label>
-              <label><input type="radio" name="fio" value="nao" /><span>Não tem</span></label>
+        <section class="vista" aria-labelledby="t-cabe">
+          <DesenhoCalcada />
+          <div class="veredito">
+            <div role="status" aria-live="polite">
+              <h2 id="t-cabe" data-cabe>O que cabe</h2>
+              <p data-resumo>Responda às perguntas para ver.</p>
             </div>
-          </fieldset>
-          <fieldset aria-describedby="como-medir">
-            <legend class="pergunta">Qual é a largura da calçada?</legend>
-            <p class="ajuda" id="como-medir">Meça do muro até o meio-fio, sem contar o meio-fio.</p>
-            <div class="opcoes duas">
+            <a class="acao" href="#arvores" data-ver hidden>Ver plantas</a>
+          </div>
+        </section>
+
+        <form class="respostas" data-respostas>
+          <div class="linha-fio" role="radiogroup" aria-labelledby="t-fio">
+            <h2 class="pergunta" id="t-fio">Tem fio em cima?</h2>
+            <div class="opcoes">
+              <label><input type="radio" name="fio" value="sim" /><span>Sim</span></label>
+              <label><input type="radio" name="fio" value="nao" /><span>Não</span></label>
+            </div>
+          </div>
+          <div role="radiogroup" aria-labelledby="t-largura" aria-describedby="como-medir">
+            <h2 class="pergunta" id="t-largura">Largura da calçada</h2>
+            <p class="ajuda" id="como-medir">Em metros, do muro até o meio-fio.</p>
+            <div class="opcoes">
               {
                 opcoesLargura().map((w) => (
                   <label>
-                    <input type="radio" name="largura" value={w.valor} />
-                    <span>{w.texto}</span>
+                    <input type="radio" name="largura" value={w.valor} aria-label={w.texto} />
+                    <span>{LARGURA_CURTA[w.valor]}</span>
                   </label>
                 ))
               }
             </div>
-          </fieldset>
-        </form>
-
-        <section class="quadro veredito" aria-labelledby="t-cabe">
-          <DesenhoCalcada />
-          <div class="miolo" role="status" aria-live="polite">
-            <h2 id="t-cabe" data-cabe>O que cabe</h2>
-            <p data-resumo>Responda às perguntas para ver.</p>
           </div>
-          <p class="miolo pe">
-            <a class="acao" href="#arvores" data-ver hidden>Ver as plantas</a>
-            <a href={url('sobre/#calcada')}>Por que essa regra</a>
-          </p>
-        </section>
+        </form>
       </div>
 
+      <p class="espera" data-espera>As plantas aparecem aqui.</p>
       <section class="resultado" id="arvores" aria-labelledby="t-arvores" tabindex="-1" data-resultado hidden>
         <h2 class="contagem" id="t-arvores" data-contagem></h2>
         <div data-grupo="guia">
@@ -119,6 +119,7 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
         <p class="saidas">
           <a data-mais href={url('onde/')}>Filtrar por luz, fruta e pets</a>
           <a data-mudas href={url('mudas/')}>Onde conseguir mudas</a>
+          <a href={url('sobre/#calcada')}>Por que essa regra</a>
         </p>
       </section>
     </div>
@@ -172,24 +173,28 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
 <style>
   .pagina {
     display: grid;
-    gap: var(--e-7);
-    padding-block: var(--e-6) 0;
+    gap: var(--e-3);
+    padding-block: var(--e-4) 0;
   }
   [hidden] {
     display: none !important;
   }
   .topo {
     display: grid;
-    gap: var(--e-3);
+    gap: var(--e-2);
   }
   .topo h1 {
-    max-width: 14ch;
-    font-size: clamp(2.5rem, 1.4rem + 4.6vw, 4.75rem);
-    line-height: 0.95;
+    font-size: clamp(1.25rem, 7.4vw, 3.5rem); /* uma linha só, para o quadro caber na tela */
+    line-height: 1;
   }
   .explica {
-    font-size: var(--t-lead);
+    display: none;
     max-width: 46ch;
+  }
+  @media (min-width: 48rem) {
+    .explica {
+      display: block;
+    }
   }
 
   .painel {
@@ -197,72 +202,101 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
     gap: var(--e-5);
     align-items: start;
   }
-  .lateral {
-    display: grid;
-    gap: var(--e-4);
-    min-width: 0;
-  }
   .quadro,
   .resultado {
     min-width: 0;
     border: var(--fio);
     background: var(--papel-claro);
   }
-  .miolo {
-    padding: var(--e-3) var(--e-4) var(--e-4);
-  }
   .pergunta {
-    float: left; /* legend dentro do fluxo: o padding vale para ela */
-    width: 100%;
     max-width: none;
-    padding: var(--e-3) var(--e-4) 0;
-    font-family: var(--fonte-titulo);
-    font-weight: var(--peso-titulo);
-    font-size: var(--t-h3);
-    line-height: 1.1;
+    font-size: 1.1875rem;
+    line-height: 1.15;
   }
-  .pergunta + * {
-    clear: both;
+
+  /* Cidade, desenho e perguntas cabem juntos na tela: a pessoa toca e vê o desenho mudar.
+     O desenho fica acima dos botões para a mão não cobrir. */
+  .cidade {
+    border-bottom: var(--fio);
   }
-  .cidade-escolhida {
+  .escolher {
+    display: grid;
+    gap: var(--e-2);
+    padding: var(--e-3) var(--e-4) var(--e-2);
+  }
+  .escolhida {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0 var(--e-4);
+    gap: var(--e-4);
     max-width: none;
-    padding-block: var(--e-1) var(--e-2);
+    padding-inline: var(--e-4);
     font-size: var(--t-lead);
+    line-height: 1.2;
   }
-  .cidade-escolhida strong:focus,
+  .escolhida strong:focus,
   .resultado:focus {
     outline: none;
   }
 
-  fieldset {
-    margin: 0;
-    padding: 0 0 var(--e-4);
-    border: 0;
+  .vista {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--e-4);
+    min-height: 12.5rem;
+    padding: var(--e-2) var(--e-4) var(--e-2) var(--e-3);
+  }
+  .vista :global(.corte) {
+    width: auto;
+    height: 11.5rem;
+  }
+  .veredito {
+    display: grid;
+    justify-items: start;
+    gap: var(--e-3);
     min-width: 0;
   }
-  fieldset + fieldset {
+  .veredito h2 {
+    font-size: var(--t-h3);
+    line-height: 1.08;
+  }
+  .veredito p {
+    margin-top: var(--e-1);
+    font-size: var(--t-pequeno);
+    line-height: 1.35;
+  }
+
+  .respostas > div {
+    padding: var(--e-3) var(--e-4);
     border-top: var(--fio);
   }
+  .linha-fio {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(9rem, 1fr);
+    align-items: center;
+    gap: var(--e-3);
+  }
   .ajuda {
-    padding: var(--e-1) var(--e-4) 0;
     font-size: var(--t-pequeno);
+    line-height: 1.35;
     color: var(--tinta-suave);
+  }
+  .ajuda + .opcoes {
+    margin-top: var(--e-2);
   }
   .opcoes {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--e-2);
-    padding: var(--e-3) var(--e-4) 0;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
   }
   .opcoes label {
     position: relative;
     display: block;
     cursor: pointer;
+  }
+  .opcoes label + label {
+    margin-left: -1px;
   }
   .opcoes input {
     position: absolute;
@@ -274,11 +308,13 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
   .opcoes span {
     display: grid;
     place-items: center;
-    min-height: 3.25rem;
-    padding: var(--e-1) var(--e-2);
+    min-height: 3rem;
+    height: 100%;
+    padding: var(--e-1);
     border: var(--fio);
     text-align: center;
-    line-height: 1.2;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
     transition:
       background-color var(--dur-curta) var(--ease-saida),
       color var(--dur-curta) var(--ease-saida);
@@ -289,54 +325,33 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
   .opcoes input:checked + span {
     background: var(--bioma-forte);
     color: #fff;
-    font-weight: 700;
   }
   .opcoes input:focus-visible + span {
+    position: relative;
+    z-index: 1;
     outline: 3px solid var(--bioma-forte);
     outline-offset: 3px;
   }
 
-  .veredito :global(.corte) {
-    max-width: 24rem;
-    margin-inline: auto;
-    padding: var(--e-4) var(--e-4) 0;
-  }
-  .veredito h2 {
-    font-size: var(--t-h3);
-    line-height: 1.1;
-  }
-  .veredito p {
-    margin-top: var(--e-1);
-  }
-  .pe {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--e-2) var(--e-5);
-    max-width: none;
-    padding-top: 0;
-  }
-  .pe a:not(.acao) {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--alvo);
-  }
   .acao {
     display: inline-flex;
     align-items: center;
     min-height: var(--alvo);
-    padding: 0 var(--e-5);
+    padding: 0 var(--e-4);
     background: var(--bioma-forte);
     color: #fff;
     font-family: var(--fonte-titulo);
     font-weight: var(--peso-titulo);
-    font-size: 1.125rem;
+    font-size: 1.0625rem;
     letter-spacing: 0.04em;
     text-transform: uppercase;
     text-decoration: none;
   }
   .acao:hover {
     background: var(--tinta);
+  }
+  .espera {
+    display: none;
   }
   .link {
     min-height: var(--alvo);
@@ -397,6 +412,7 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
   }
 
   .bloco {
+    margin-top: var(--e-6);
     display: grid;
     gap: var(--e-4);
   }
@@ -446,9 +462,32 @@ const antes = ANTES_DE_PLANTAR.map((f) => ({
   }
 
   @media (min-width: 60rem) {
+    .pagina {
+      gap: var(--e-5);
+      padding-top: var(--e-5);
+    }
+    .vista :global(.corte) {
+      height: 13rem;
+    }
     .painel {
-      grid-template-columns: 24rem minmax(0, 1fr);
+      grid-template-columns: 25rem minmax(0, 1fr);
       gap: var(--e-6);
+    }
+    /* o quadro acompanha a lista ao lado, por isso não precisa do botão */
+    .instrumento {
+      position: sticky;
+      top: calc(var(--topo-livre, 0px) + var(--e-4));
+    }
+    .acao {
+      display: none;
+    }
+    .espera {
+      display: grid;
+      place-items: center;
+      max-width: none;
+      min-height: 14rem;
+      border: 1px dashed var(--tinta-suave);
+      color: var(--tinta-suave);
     }
   }
 </style>

@@ -38,6 +38,7 @@ function iniciar() {
   const resumo = q<HTMLElement>(raiz, '[data-resumo]');
   const ver = q<HTMLAnchorElement>(raiz, '[data-ver]');
   const resultado = q<HTMLElement>(raiz, '[data-resultado]');
+  const espera = q<HTMLElement>(raiz, '[data-espera]');
   const contagem = q<HTMLElement>(raiz, '[data-contagem]');
   const vazio = q<HTMLElement>(raiz, '[data-vazio]');
   const vazioTexto = q<HTMLElement>(raiz, '[data-vazio-texto]');
@@ -113,9 +114,10 @@ function iniciar() {
     cabe.textContent = calcada ? textoCabe(calcada) : 'O que cabe';
     ver.hidden = true;
     resultado.hidden = true;
+    espera.hidden = false;
 
     if (estreita) {
-      resumo.textContent = `Com menos de ${metros(LARGURA_MIN_CALCADA_M)} m, a árvore toma o espaço de quem anda. Dá para plantar no quintal ou em vaso.`;
+      resumo.textContent = `Com menos de ${metros(LARGURA_MIN_CALCADA_M)} m, a árvore atrapalha quem anda. Plante no quintal ou em vaso.`;
       return;
     }
     const falta = [!cidade && 'a cidade', fio === undefined && 'o fio', largura === undefined && 'a largura'].filter(Boolean);
@@ -163,12 +165,13 @@ function iniciar() {
 
     const lugarTexto = `${m.n}-${m.uf}`;
     contagem.textContent = `${plantas(n)} na sua calçada em ${lugarTexto}`;
-    resumo.textContent = n === 0 ? `Ainda não temos planta de ${lugarTexto} para essa calçada.` : `${plantas(n)}, ${n === 1 ? 'nativa' : 'todas nativas'} do seu estado.`;
+    resumo.textContent = n === 0 ? `Ainda não temos planta de ${lugarTexto} para essa calçada.` : `${n} ${n === 1 ? 'planta nativa' : 'plantas nativas'} do seu estado.`;
     vazio.hidden = n > 0;
     vazioTexto.textContent = `Ainda não temos ficha de planta nativa de ${lugarTexto} que caiba nessa calçada.`;
     mais.href = `${url('onde/')}?m=${m.g}&f=${escreverFiltro({ camadas: { calcada } })}`;
     mudas.hash = m.uf.toLowerCase();
     resultado.hidden = false;
+    espera.hidden = true;
     ver.hidden = n === 0;
     if (!reposta) reporPosicao(resultado);
     reposta = true;

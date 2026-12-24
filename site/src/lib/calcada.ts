@@ -33,6 +33,14 @@ export const opcoesLargura = (): { valor: string; texto: string }[] =>
     return { valor: String(w), texto: faixa.charAt(0).toUpperCase() + faixa.slice(1) };
   });
 
+/** As mesmas faixas sem a unidade, para os botões estreitos (a pergunta já diz "em metros"). */
+export const LARGURA_CURTA: Readonly<Record<string, string>> = {
+  [LARGURAS[0]]: `menos de ${metros(LARGURA_MIN_CALCADA_M)}`,
+  [LARGURA_MIN_CALCADA_M]: `${metros(LARGURA_MIN_CALCADA_M)} a ${metros(LARGURA_MEDIO_M)}`,
+  [LARGURA_MEDIO_M]: `${metros(LARGURA_MEDIO_M)} a ${metros(LARGURA_GRANDE_M)}`,
+  [LARGURA_GRANDE_M]: `${metros(LARGURA_GRANDE_M)} ou mais`,
+};
+
 /** largura ≥ 1,90 e (com fio: calcada_fio_ok; sem fio: largura ≥ calcada_largura_min). */
 export function passaCalcada(p: CamposCalcada, c: Calcada): boolean {
   if (c.largura < LARGURA_MIN_CALCADA_M) return false;
