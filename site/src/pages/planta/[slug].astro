@@ -397,10 +397,11 @@ const dados = pagina
 
 <script>
   import { url } from '../../lib/rotas';
+  import { CHAVE_VOLTAR } from '../../lib/voltar';
 
-  // "Voltar à lista": se a pessoa veio da lista (/onde/), volta pelo histórico — a lista
-  // reabre com o mesmo lugar e as mesmas camadas. A marca é gravada por scripts/onde.ts no clique.
-  const CHAVE = 'plantasdaqui:voltar';
+  // "Voltar à lista": se a pessoa veio de uma lista (LISTAS), volta pelo histórico — a lista
+  // reabre com o mesmo lugar e as mesmas camadas. A marca é gravada no clique (lib/voltar.ts).
+  const LISTAS = ['onde/', 'arvore-na-calcada/'];
 
   function iniciar() {
     const link = document.querySelector<HTMLAnchorElement>('[data-voltar]');
@@ -408,7 +409,7 @@ const dados = pagina
     link.dataset.pronto = '1';
     let marca: { de?: string; para?: string } = {};
     try {
-      marca = JSON.parse(sessionStorage.getItem(CHAVE) ?? '{}');
+      marca = JSON.parse(sessionStorage.getItem(CHAVE_VOLTAR) ?? '{}');
     } catch {
       /* sem sessionStorage: só o referrer */
     }
@@ -416,7 +417,7 @@ const dados = pagina
       if (!u) return false;
       try {
         const x = new URL(u, location.href);
-        return x.origin === location.origin && x.pathname === new URL(url('onde/'), location.href).pathname;
+        return x.origin === location.origin && LISTAS.some((l) => x.pathname === new URL(url(l), location.href).pathname);
       } catch {
         return false;
       }

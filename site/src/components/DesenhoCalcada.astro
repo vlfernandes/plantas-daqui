@@ -1,0 +1,146 @@
+---
+// Corte da calçada em escala (16 unidades = 1 m): muda com as respostas da página. O texto ao lado diz o
+// mesmo, por isso o desenho fica fora do leitor de tela. scripts/arvoreCalcada.ts troca data-fio,
+// data-largura e data-porte; a rede fica a 7,20 m (Cemig 2022, Quadro 11).
+const CHAO = 256;
+const y = (m: number) => CHAO - m * 16;
+---
+
+<svg class="corte" viewBox="0 0 300 284" aria-hidden="true" focusable="false" data-desenho>
+  <g class="regua">
+    {[5, 10, 15].map((m) => (
+      <>
+        <line x1="24" x2="262" y1={y(m)} y2={y(m)} />
+        <text x="268" y={y(m) + 4.5}>{m} m</text>
+      </>
+    ))}
+  </g>
+  <rect class="rua" x="24" y={CHAO} width="276" height="6" />
+  <rect class="calcada" x="24" y={CHAO - 3} width="16" height="9" />
+  <path class="muro" d={`M4 ${CHAO + 6}V${y(5.6)}H24V${CHAO + 6}Z`} />
+  <g class="beira">
+    <g class="poste">
+      <path class="ao-fundo" d={`M0 ${CHAO - 3}V${y(9)}`} />
+      <path d={`M-13 ${y(7.2)}H13`} />
+      <circle cx="-11" cy={y(7.2) - 3} r="2.4" /><circle cx="0" cy={y(7.2) - 3} r="2.4" /><circle cx="11" cy={y(7.2) - 3} r="2.4" />
+    </g>
+    <g class="arvore">
+      <path class="tronco" d={`M0 ${CHAO - 3}V${CHAO - 45}`} />
+      <path class="copa" d={`M0 ${CHAO - 80}c15 0 25 9 25 23s-11 22-25 22-25-8-25-22 10-23 25-23Z`} />
+    </g>
+  </g>
+  <g class="cota">
+    <path d={`M24 ${CHAO + 12}v8M24 ${CHAO + 16}h16`} />
+  </g>
+</svg>
+
+<style>
+  .corte {
+    display: block;
+    width: 100%;
+    height: auto;
+    /* largura desenhada, em metros: o meio de cada faixa perguntada */
+    --w: 2.4;
+    --h: 1;
+  }
+  .corte[data-largura='1.5'] {
+    --w: 1.5;
+  }
+  .corte[data-largura='3'] {
+    --w: 4;
+  }
+  .corte[data-largura='5'] {
+    --w: 6;
+  }
+  .corte[data-porte='medio'] {
+    --h: 2;
+  }
+  .corte[data-porte='grande'] {
+    --h: 3;
+  }
+  .regua line {
+    stroke: color-mix(in oklab, var(--tinta) 32%, transparent);
+    stroke-dasharray: 2 4;
+  }
+  .regua text {
+    fill: var(--tinta-suave);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: 14px;
+  }
+  .rua {
+    fill: var(--tinta-suave);
+  }
+  .calcada,
+  .muro {
+    fill: var(--papel);
+    stroke: var(--tinta);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+  }
+  .calcada {
+    fill: var(--bioma-claro);
+  }
+  .calcada,
+  .cota {
+    transform-origin: 24px 0;
+    transform: scaleX(var(--w));
+    transition: transform var(--dur-media) var(--ease-saida);
+  }
+  .cota path {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+  }
+  .beira {
+    transform: translateX(calc(24px + var(--w) * 16px - 9px));
+    transition: transform var(--dur-media) var(--ease-saida);
+  }
+  .poste {
+    opacity: 0;
+    transition: opacity var(--dur-curta) var(--ease-saida);
+  }
+  .corte[data-fio='sim'] .poste {
+    opacity: 1;
+  }
+  .poste path {
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 2.5;
+  }
+  /* o poste está mais adiante na rua, não junto da árvore */
+  .poste .ao-fundo {
+    stroke: color-mix(in oklab, var(--tinta) 28%, var(--papel-claro));
+  }
+  .poste circle {
+    fill: var(--tinta);
+  }
+  .arvore {
+    transform-origin: 0 253px;
+    transform: scale(var(--h));
+    transition:
+      transform var(--dur-media) var(--ease-saida),
+      opacity var(--dur-curta) var(--ease-saida);
+  }
+  .corte:not([data-porte]) .arvore,
+  .corte[data-porte='nenhum'] .arvore {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  .tronco {
+    stroke: var(--tinta);
+    stroke-width: 3;
+  }
+  .copa {
+    fill: var(--bioma);
+    stroke: var(--tinta);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .corte * {
+      transition: none;
+    }
+  }
+</style>

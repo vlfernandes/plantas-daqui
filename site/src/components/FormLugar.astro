@@ -2,6 +2,12 @@
 // Onde a pessoa mora: CEP (ação principal), cidade e localização como alternativas.
 // Sem JS o formulário envia o CEP para /onde/; cidade e localização só aparecem com JS.
 import { url } from '../lib/rotas';
+
+interface Props {
+  /** Texto do botão do CEP. */
+  botao?: string;
+}
+const { botao = 'Ver plantas' } = Astro.props;
 ---
 
 <form class="lugar" action={url('onde/')} method="get" novalidate data-form-lugar>
@@ -20,7 +26,7 @@ import { url } from '../lib/rotas';
       data-cep
     />
     <button type="submit" data-enviar>
-      <span data-enviar-texto>Ver plantas</span>
+      <span data-enviar-texto>{botao}</span>
     </button>
   </div>
 

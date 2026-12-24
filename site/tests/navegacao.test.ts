@@ -9,6 +9,7 @@ describe('abaAtual', () => {
       it('início, onde e planta → inicio', () => {
         expect(abaAtual(p('/'), base)).toBe('inicio');
         expect(abaAtual(p('/onde/'), base)).toBe('inicio');
+        expect(abaAtual(p('/arvore-na-calcada/'), base)).toBe('inicio');
         expect(abaAtual(p('/planta/pitangueira/'), base)).toBe('inicio');
       });
       it('explorar, favoritos e busca', () => {

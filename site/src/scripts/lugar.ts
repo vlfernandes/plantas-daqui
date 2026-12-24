@@ -41,6 +41,7 @@ let indice: IndiceCidades | null = null;
 export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): ControleLugar {
   const cep = q<HTMLInputElement>(form, '[data-cep]');
   const enviarTexto = q<HTMLElement>(form, '[data-enviar-texto]');
+  const textoBotao = enviarTexto.textContent;
   const alternativas = q<HTMLElement>(form, '[data-alternativas]');
   const abrirCidade = q<HTMLButtonElement>(form, '[data-abrir-cidade]');
   const btnGps = q<HTMLButtonElement>(form, '[data-gps]');
@@ -61,7 +62,7 @@ export function ligarFormLugar(form: HTMLFormElement, opcoes: OpcoesLugar): Cont
   }
   function ocupado(sim: boolean) {
     form.setAttribute('aria-busy', String(sim));
-    enviarTexto.textContent = sim ? 'Procurando…' : 'Ver plantas';
+    enviarTexto.textContent = sim ? 'Procurando…' : textoBotao;
   }
 
   const preaquecer = () => {

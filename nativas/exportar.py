@@ -164,6 +164,7 @@ FONTES_REGRAS = (
     "sp-arborizacao", "rio-fpj-norma-plantio", "rio-fpj-norma-plantio-anexos", "bh-dn-comam-69-2010",
     "curitiba-pmau-2026", "cemig-arborizacao-2022", "cemig-arborizacao-2011", "pr-manual-pmau",
     "cpfl-guia-arborizacao", "neoenergia-guia-arborizacao",
+    "rio-cartilha-arborizacao", "poa-autorizacao-plantio-calcada",  # página Árvore na calçada
 )
 
 

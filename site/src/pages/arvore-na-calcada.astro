@@ -1,0 +1,454 @@
+---
+// "Árvore para a minha calçada": cidade, fio e largura → as nativas que cabem (scripts/arvoreCalcada.ts).
+// Sem JavaScript sobra a lista completa, agrupada pela menor calçada em que cada planta cabe.
+import Base from '../layouts/Base.astro';
+import DesenhoCalcada from '../components/DesenhoCalcada.astro';
+import FormLugar from '../components/FormLugar.astro';
+import LinhaPlanta from '../components/LinhaPlanta.astro';
+import NotasFonte from '../components/NotasFonte.astro';
+import RefNotas from '../components/RefNotas.astro';
+import Selos from '../components/Selos.astro';
+import curadasJson from '../../dados/curadas.json';
+import fontesJson from '../../dados/fontes.json';
+import fontesRegrasJson from '../../dados/fontes-regras.json';
+import municipiosJson from '../../dados/municipios.json';
+import { ANTES_DE_PLANTAR, gruposDaRegra, guiasPorCidade, TITULO_OUTRAS } from '../lib/arvoreCalcada';
+import { opcoesLargura } from '../lib/calcada';
+import { criarNotas } from '../lib/ficha';
+import { biomasPorUf } from '../lib/regiao';
+import { url } from '../lib/rotas';
+import { soCientifico } from '../lib/rotulos';
+import { juntarFontes } from '../lib/sobre';
+import type { Fonte, Municipio, PlantaCompleta, PlantaResumo } from '../lib/tipos';
+
+const completas = Object.values(import.meta.glob<{ default: PlantaCompleta }>('../../dados/plantas/*.json', { eager: true })).map((x) => x.default);
+const guias = guiasPorCidade(completas, fontesJson as Fonte[]);
+const ufBiomas = biomasPorUf(municipiosJson as Municipio[]);
+const grupos = gruposDaRegra(curadasJson as PlantaResumo[]);
+const total = grupos.reduce((n, g) => n + g.plantas.length, 0);
+
+const fontes = juntarFontes(fontesJson as Fonte[], fontesRegrasJson as Fonte[]);
+const indice = new Map(fontes.map((f, i) => [f.id, i]));
+const notas = criarNotas();
+const antes = ANTES_DE_PLANTAR.map((f) => ({
+  ...f,
+  refs: notas.citar(f.citacoes.map((c) => ({ fonte: indice.get(c.id)!, local: c.local }))),
+}));
+---
+
+<Base
+  titulo="Árvore para a minha calçada"
+  descricao="Diga a cidade, a largura da calçada e se tem fio em cima, e veja as árvores nativas que cabem nela."
+>
+  <Selos />
+  <LinhaPlanta />
+
+  <div class="pagina" data-arvore-calcada data-uf-biomas={JSON.stringify(ufBiomas)} data-guias={JSON.stringify(guias)}>
+    <header class="topo">
+      <h1>Árvore para a minha calçada</h1>
+      <p class="explica">Responda três perguntas e veja as nativas que cabem nela.</p>
+    </header>
+
+    <div class="painel" data-painel hidden>
+      <div class="lateral">
+        <section class="quadro" aria-labelledby="t-lugar">
+          <h2 class="pergunta" id="t-lugar">Em que cidade?</h2>
+          <div class="miolo" data-lugar-form>
+            <FormLugar botao="Continuar" />
+          </div>
+          <p class="miolo cidade-escolhida" data-lugar-ok hidden>
+            <strong data-lugar-nome tabindex="-1"></strong>
+            <button type="button" class="link" data-lugar-trocar>Trocar</button>
+          </p>
+        </section>
+
+        <form class="quadro" data-respostas>
+          <fieldset>
+            <legend class="pergunta">Tem fio em cima?</legend>
+            <div class="opcoes duas">
+              <label><input type="radio" name="fio" value="sim" /><span>Tem fio</span></label>
+              <label><input type="radio" name="fio" value="nao" /><span>Não tem</span></label>
+            </div>
+          </fieldset>
+          <fieldset aria-describedby="como-medir">
+            <legend class="pergunta">Qual é a largura da calçada?</legend>
+            <p class="ajuda" id="como-medir">Meça do muro até o meio-fio, sem contar o meio-fio.</p>
+            <div class="opcoes duas">
+              {
+                opcoesLargura().map((w) => (
+                  <label>
+                    <input type="radio" name="largura" value={w.valor} />
+                    <span>{w.texto}</span>
+                  </label>
+                ))
+              }
+            </div>
+          </fieldset>
+        </form>
+
+        <section class="quadro veredito" aria-labelledby="t-cabe">
+          <DesenhoCalcada />
+          <div class="miolo" role="status" aria-live="polite">
+            <h2 id="t-cabe" data-cabe>O que cabe</h2>
+            <p data-resumo>Responda às perguntas para ver.</p>
+          </div>
+          <p class="miolo pe">
+            <a class="acao" href="#arvores" data-ver hidden>Ver as plantas</a>
+            <a href={url('sobre/#calcada')}>Por que essa regra</a>
+          </p>
+        </section>
+      </div>
+
+      <section class="resultado" id="arvores" aria-labelledby="t-arvores" tabindex="-1" data-resultado hidden>
+        <h2 class="contagem" id="t-arvores" data-contagem></h2>
+        <div data-grupo="guia">
+          <h3 class="divisor" data-guia-titulo></h3>
+          <ol class="lista"></ol>
+        </div>
+        <div data-grupo="confirmadas">
+          <h3 class="divisor">Outras nativas da sua região</h3>
+          <ol class="lista"></ol>
+        </div>
+        <div data-grupo="outras">
+          <h3 class="divisor">{TITULO_OUTRAS}</h3>
+          <ol class="lista"></ol>
+        </div>
+        <div class="vazio" data-vazio hidden>
+          <p data-vazio-texto></p>
+        </div>
+        <p class="saidas">
+          <a data-mais href={url('onde/')}>Filtrar por luz, fruta e pets</a>
+          <a data-mudas href={url('mudas/')}>Onde conseguir mudas</a>
+        </p>
+      </section>
+    </div>
+
+    <section class="bloco" aria-labelledby="t-antes">
+      <h2 id="t-antes">Antes de plantar</h2>
+      <dl class="antes">
+        {
+          antes.map((a) => (
+            <div>
+              <dt>{a.titulo}</dt>
+              <dd>
+                {a.texto}
+                <RefNotas refs={a.refs} />
+              </dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-todas">
+      <h2 id="t-todas">Todas as {total} plantas de calçada do site</h2>
+      <p>De todo o Brasil. Antes de escolher, veja na ficha se a planta é da sua região.</p>
+      <div class="todas">
+        {
+          grupos.map((g) => (
+            <section>
+              <h3>{g.titulo}</h3>
+              <ul>
+                {g.plantas.map((p) => (
+                  <li>
+                    <a href={url(`planta/${p.slug}/`)}>{soCientifico(p.popular, p.cientifico) ? <i>{p.cientifico}</i> : p.popular}</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+
+    <NotasFonte notas={notas.lista()} fontes={fontes} />
+  </div>
+</Base>
+
+<script>
+  import '../scripts/arvoreCalcada';
+</script>
+
+<style>
+  .pagina {
+    display: grid;
+    gap: var(--e-7);
+    padding-block: var(--e-6) 0;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .topo {
+    display: grid;
+    gap: var(--e-3);
+  }
+  .topo h1 {
+    max-width: 14ch;
+    font-size: clamp(2.5rem, 1.4rem + 4.6vw, 4.75rem);
+    line-height: 0.95;
+  }
+  .explica {
+    font-size: var(--t-lead);
+    max-width: 46ch;
+  }
+
+  .painel {
+    display: grid;
+    gap: var(--e-5);
+    align-items: start;
+  }
+  .lateral {
+    display: grid;
+    gap: var(--e-4);
+    min-width: 0;
+  }
+  .quadro,
+  .resultado {
+    min-width: 0;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .miolo {
+    padding: var(--e-3) var(--e-4) var(--e-4);
+  }
+  .pergunta {
+    float: left; /* legend dentro do fluxo: o padding vale para ela */
+    width: 100%;
+    max-width: none;
+    padding: var(--e-3) var(--e-4) 0;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: var(--t-h3);
+    line-height: 1.1;
+  }
+  .pergunta + * {
+    clear: both;
+  }
+  .cidade-escolhida {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 var(--e-4);
+    max-width: none;
+    padding-block: var(--e-1) var(--e-2);
+    font-size: var(--t-lead);
+  }
+  .cidade-escolhida strong:focus,
+  .resultado:focus {
+    outline: none;
+  }
+
+  fieldset {
+    margin: 0;
+    padding: 0 0 var(--e-4);
+    border: 0;
+    min-width: 0;
+  }
+  fieldset + fieldset {
+    border-top: var(--fio);
+  }
+  .ajuda {
+    padding: var(--e-1) var(--e-4) 0;
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+  .opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--e-2);
+    padding: var(--e-3) var(--e-4) 0;
+  }
+  .opcoes label {
+    position: relative;
+    display: block;
+    cursor: pointer;
+  }
+  .opcoes input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+  }
+  .opcoes span {
+    display: grid;
+    place-items: center;
+    min-height: 3.25rem;
+    padding: var(--e-1) var(--e-2);
+    border: var(--fio);
+    text-align: center;
+    line-height: 1.2;
+    transition:
+      background-color var(--dur-curta) var(--ease-saida),
+      color var(--dur-curta) var(--ease-saida);
+  }
+  .opcoes label:hover span {
+    background: var(--bioma-claro);
+  }
+  .opcoes input:checked + span {
+    background: var(--bioma-forte);
+    color: #fff;
+    font-weight: 700;
+  }
+  .opcoes input:focus-visible + span {
+    outline: 3px solid var(--bioma-forte);
+    outline-offset: 3px;
+  }
+
+  .veredito :global(.corte) {
+    max-width: 24rem;
+    margin-inline: auto;
+    padding: var(--e-4) var(--e-4) 0;
+  }
+  .veredito h2 {
+    font-size: var(--t-h3);
+    line-height: 1.1;
+  }
+  .veredito p {
+    margin-top: var(--e-1);
+  }
+  .pe {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--e-2) var(--e-5);
+    max-width: none;
+    padding-top: 0;
+  }
+  .pe a:not(.acao) {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+  }
+  .acao {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0 var(--e-5);
+    background: var(--bioma-forte);
+    color: #fff;
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+  .acao:hover {
+    background: var(--tinta);
+  }
+  .link {
+    min-height: var(--alvo);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bioma-forte);
+    font: inherit;
+    font-size: var(--t-corpo);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+
+  .resultado {
+    scroll-margin-top: calc(var(--topo-livre, 0px) + var(--e-4));
+  }
+  .contagem {
+    max-width: none;
+    padding: var(--e-3) var(--e-4);
+    border-bottom: var(--fio);
+    background: var(--bioma-claro);
+    font-size: var(--t-h3);
+    line-height: 1.15;
+  }
+  .divisor {
+    max-width: none;
+    padding: var(--e-3) var(--e-4) var(--e-2);
+    border-bottom: var(--fio);
+    background: var(--papel);
+    font-size: 1.125rem;
+    line-height: 1.25;
+  }
+  .lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: var(--fio);
+  }
+  .vazio {
+    padding: var(--e-5) var(--e-4);
+    border-bottom: var(--fio);
+  }
+  .saidas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--e-5);
+    max-width: none;
+    padding: var(--e-2) var(--e-4);
+  }
+  .saidas a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    font-weight: 700;
+  }
+
+  .bloco {
+    display: grid;
+    gap: var(--e-4);
+  }
+  .bloco > h2 {
+    font-size: var(--t-h2);
+  }
+  .antes {
+    display: grid;
+    gap: var(--e-5);
+    margin: 0;
+    max-width: 52rem;
+  }
+  .antes dt {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: var(--t-h3);
+    line-height: 1.15;
+  }
+  .antes dd {
+    margin: var(--e-1) 0 0;
+    max-width: var(--medida);
+  }
+  .todas {
+    display: grid;
+    gap: var(--e-5);
+  }
+  .todas h3 {
+    padding-bottom: var(--e-2);
+    border-bottom: var(--fio);
+    font-size: 1.1875rem;
+  }
+  .todas ul {
+    margin: var(--e-2) 0 0;
+    padding: 0;
+    list-style: none;
+    columns: 9.5rem;
+    column-gap: var(--e-5);
+  }
+  .todas li {
+    break-inside: avoid;
+  }
+  .todas a {
+    display: flex;
+    align-items: center;
+    min-height: var(--alvo);
+    line-height: 1.2;
+  }
+
+  @media (min-width: 60rem) {
+    .painel {
+      grid-template-columns: 24rem minmax(0, 1fr);
+      gap: var(--e-6);
+    }
+  }
+</style>

@@ -21,6 +21,7 @@ import { biomaEscolhido, ordenarRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
 import type { Bioma, Municipio, PlantaResumo } from '../lib/tipos';
 import { preencherLinha } from './linhaPlanta';
+import { marcarSaida, reporPosicao } from '../lib/voltar';
 import { ligarFormLugar, municipios, q } from './lugar';
 
 const curadas = () => carregarJson<PlantaResumo[]>('dados/curadas.json');
@@ -83,6 +84,7 @@ function iniciar() {
   let bioma: Bioma | null = null;
   let todas: PlantaResumo[] = [];
   let regiao: PlantaResumo[] = [];
+  let reposta = false; // a rolagem de quem voltou da ficha só se repõe na primeira vez
   let confirmadas = new Set<string>(); // slugs confirmados para a região (estado e bioma juntos)
 
   function mostrarEstado(nome: string) {
@@ -174,6 +176,8 @@ function iniciar() {
     mostrarEstado('regiao');
     escreverUrl();
     if (focar) rTitulo.focus();
+    else if (!reposta) reporPosicao(quadroLista);
+    reposta = true;
   }
 
   tentar.addEventListener('click', () => {
@@ -375,12 +379,7 @@ function iniciar() {
     const img = a.querySelector<HTMLImageElement>('[data-l-foto]');
     const slug = a.pathname.replace(/\/+$/, '').split('/').pop();
     if (img && slug) img.style.viewTransitionName = `foto-${slug}`;
-    // a ficha mostra "Voltar à lista" (pelo histórico) só quando veio daqui
-    try {
-      sessionStorage.setItem('plantasdaqui:voltar', JSON.stringify({ de: location.href, para: a.pathname }));
-    } catch {
-      /* sem sessionStorage: a ficha usa o referrer */
-    }
+    marcarSaida(a);
   });
 
   // Volta do bfcache: a foto da linha clicada ainda tem o nome da transição; limpa para não repetir.

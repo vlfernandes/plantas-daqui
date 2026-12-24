@@ -9,6 +9,7 @@ import curadas from '../../dados/curadas.json';
 import projecao from '../../dados/projecao.json';
 import municipios from '../../dados/municipios.json';
 import { dadosSite } from '../lib/dadosEstruturados';
+import { url } from '../lib/rotas';
 import { absoluta } from '../lib/seo';
 import { biomasPorUf, contagensPorRegiao } from '../lib/regiao';
 import type { Municipio, PlantaResumo } from '../lib/tipos';
@@ -33,6 +34,7 @@ const inicio = absoluta('');
         Coloque seu CEP e veja as plantas nativas da sua região, como cuidar delas e que bichos elas
         alimentam. Tudo com fonte.
       </p>
+      <p class="atalho"><a href={url('arvore-na-calcada/')}>Árvore para a minha calçada</a></p>
     </div>
     <div class="carta">
       <Mapa />
@@ -71,6 +73,13 @@ const inicio = absoluta('');
   .lead {
     font-size: var(--t-lead);
     max-width: 38ch;
+  }
+
+  .atalho a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    font-weight: 700;
   }
 
   /* Cidade escolhida: a linha de estado do formulário só fala ao leitor de tela (aria-live); o que
@@ -138,6 +147,9 @@ const inicio = absoluta('');
       order: 4;
       margin-top: var(--e-4);
     }
+    .atalho {
+      order: 5;
+    }
 
     /* Explorando um estado antes de escolher a cidade: o mapa cresce até quase a tela útil (acima da
        barra de abas) para os municípios caberem no dedo; volta ao normal ao sair do estado */
@@ -156,7 +168,7 @@ const inicio = absoluta('');
       z-index: 1;
       bottom: calc(var(--barra) + var(--e-3));
     }
-    .inicio[data-estado='achado'] .lead {
+    .inicio[data-estado='achado'] :is(.lead, .atalho) {
       display: none;
     }
     .inicio[data-estado='achado'] .carta :global(.coordenadas) {

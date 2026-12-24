@@ -10,7 +10,7 @@ afterAll(() => rmSync(raiz, { recursive: true, force: true }));
 
 const PAGINAS = [
   'index.html', 'onde/index.html', 'busca/index.html', 'explorar/index.html',
-  'favoritos/index.html', 'sobre/index.html', 'mudas/index.html', '404.html',
+  'favoritos/index.html', 'sobre/index.html', 'mudas/index.html', 'arvore-na-calcada/index.html', '404.html',
   'planta/rosa/index.html', 'especie/rosa-x/index.html',
 ];
 
@@ -52,7 +52,7 @@ describe('verificar_build', () => {
   it('pasta válida: sai 0 e imprime contagem e MB', () => {
     const r = rodar(dist());
     expect(r.status).toBe(0);
-    expect(r.stdout).toMatch(/10 arquivos/);
+    expect(r.stdout).toMatch(/11 arquivos/);
     expect(r.stdout).toMatch(/MB/);
   });
   it('sem index.html: sai 1', () => {
@@ -96,7 +96,7 @@ describe('verificar_build: busca e prévia de link', () => {
     const r = rodar(distBusca());
     expect(r.stderr).toBe('');
     expect(r.status).toBe(0);
-    expect(r.stdout).toContain('9 páginas conferidas, 2 no sitemap');
+    expect(r.stdout).toContain('10 páginas conferidas, 2 no sitemap');
   });
   it('com SITE_URL, o sitemap não pode faltar', () => {
     expect(rodar(dist(), 'https://x.br').status).toBe(1);
