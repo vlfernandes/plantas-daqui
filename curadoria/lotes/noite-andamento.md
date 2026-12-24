@@ -162,3 +162,12 @@ Lote 8 de índice (auditoria[8]) também em andamento.
 - Fiação 100% PRONTA (mais 14 fichas). jatoba fica nao_recomendada (fruto pesado). Helicônias corrigidas. Para o dono: craibeira, algodao-do-brejo, mulungu-do-litoral, pau-pombo e outras estão nao_recomendada por uma cidade só (algumas só porque SP as deixa fora da lista).
 - Rodada 5, lote-03 REVISADO (6 completas). Lote-08 escrito; revisão lançada. Em revisão: 07, 08, 09, 10. PRÓXIMO: primeira publicação (tudo menos fichas da rodada 5 não revisadas) e lotes extras 11+ de árvores de rua.
 - Lotes extras 11 e 12 em escrita. Publicação 1 em preparo na cópia ../plantas-daqui-pub (branch publicar-noite): lotes 1–6, menos caapeba, bananinha, bananeirinha-falsa (esperam o dono).
+- Rodada 5, lote-10 REVISADO (6 completas). Decisão: jacatirao calcada → sem_dados (estudo único, pode ser outra espécie).
+- Rodada 5, lote-07 REVISADO (5 completas; catleia-nobilior sem luz). Endereços antigos: planta/[antiga].astro + enderecos-fichas.json, na cópia plantas-daqui-pub.
+- PUBLICAÇÃO 1 FEITA (d2259e6 em main): 430 fichas, conferida no ar. Pets sem relatos 231 → 114; calçada 70 → 88; sob fio até 5 m 6 → 13. plantas-daqui-fotos já alinhada. Cópia de publicação: ../plantas-daqui-pub (branch publicar-noite), servidor 4338.
+- jacatirao corrigido. FALTA: revisões 08 e 09, escrita e revisão de 11 e 12, publicação 2 (lotes 7–12), nota de memória, apagar cron 7c1d97d9, parar servidores, resumo da manhã.
+- Rodada 5, lote-08 REVISADO (6 completas). freijo renomeado para louro-freijo (não publicado ainda).
+- Rodada 5, lote-09 REVISADO (6 completas). Só faltam 11 e 12 (escrita) para a publicação 2.
+- Rodada 5, lote-12 escrito (6 completas); revisão lançada. Falta escrever: 11.
+- Rodada 5, lote-11 escrito (6 completas; luz do ipe-amarelo-do-brejo fraca); revisão lançada. Depois das revisões 11 e 12: publicação 2.
+- Rodada 5, lote-11 REVISADO (5 completas; ipe-amarelo-do-brejo sem luz). Falta só a revisão do 12.
