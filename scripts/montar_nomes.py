@@ -30,6 +30,10 @@ FONTES = {
     "inat": {"titulo": "iNaturalist", "url": "https://www.inaturalist.org/taxa/{taxon}"},
 }
 
+# Registros do RNC com nome científico repetido por dois autores: "Calathea insignis E. Morris" é a
+# maranta-cascavel (Goeppertia insignis), e não a C. insignis Petersen, sinônimo de C. crotalifera.
+RNC_FORA = {"13316"}
+
 
 def ids_por_nome(especies, sinonimos) -> dict[str, int]:
     """Nome científico (aceito, ou sinônimo de uma espécie só) → id."""
@@ -44,6 +48,8 @@ def nomes_do_rnc(path: Path, ids: dict[str, int]) -> dict[int, list[str]]:
     nomes: dict[int, list[str]] = defaultdict(list)
     with path.open(encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
+            if r.get("Nº REGISTRO") in RNC_FORA:
+                continue
             cientifico = r["NOME CIENTÍFICO"] or ""
             if re.search(r"\s[x×X]\s|\bspp?\.", cientifico):  # híbrido ou só gênero
                 continue
