@@ -56,7 +56,7 @@
  "abelhas": false,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -139,21 +139,17 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "p. 18 do PDF, perguntas 8 e 9: pouca luz atrasa o crescimento e dá frutos pequenos e ácidos; cerca de 6,5 horas de sol por dia é satisfatório"
     }
    ]
   },
   "rega": {
    "valor": "pouca",
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 283,
-     "local": "p. 16 do PDF, pergunta 2: resiste bem à seca (para produção comercial, chuvas de 1.000–1.500 mm/ano)"
-    },
-    {
-     "fonte": 285,
+     "fonte": 335,
      "local": "p. 8 do PDF (p. 7 impressa), Escolha da área: não gosta de muita água, terra não pode encharcar; p. 13 do PDF: regar se faltar chuva depois de dois meses do plantio"
     }
    ]
@@ -196,11 +192,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "p. 20–21 do PDF, perguntas 14–16: boa drenagem e aeração são requisitos básicos; má drenagem favorece podridão de raízes (Phytophthora); solos sem encharcamento, acidez leve a moderada (pH 4,5–5,5), textura média"
     },
     {
-     "fonte": 285,
+     "fonte": 335,
      "local": "p. 8–9 do PDF (p. 7–8 impressas): terra não pode ficar encharcada; produz em terra ácida e tolera mais a acidez que outras plantas"
     }
    ]
@@ -217,11 +213,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "p. 34 do PDF, pergunta 43: mudas do tipo coroa, filhote, filhote-rebentão, rebentão e plântula (pedaços do caule)"
     },
     {
-     "fonte": 285,
+     "fonte": 335,
      "local": "p. 11–12 do PDF (p. 10–11 impressas), Como obter as mudas: plantado com mudas — coroa, filhote, filhote-rebentão e rebentão"
     }
    ]
@@ -235,7 +231,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "p. 103 do PDF, pergunta 242: floração natural varia por região, mas em geral predomina no inverno (junho a agosto) — referência para as regiões produtoras do Brasil"
     }
    ]
@@ -250,28 +246,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 285,
+     "fonte": 335,
      "local": "p. 11 do PDF (p. 10 impressa), Que variedades devem ser plantadas: Pérola e Jupi, boas para consumo ao natural"
     },
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 50 do PDF: abacaxi, 'rainha das frutas brasileiras', usado em sucos, doces e sorvetes"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Ananas/pineapple ausente (outras bromélias, como Neoregelia, Guzmania e Cryptanthus, aparecem como não tóxicas)"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (completa até Zamia), consultada em 21/12/2026: Ananas, abacaxi e Bromeliaceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -298,25 +285,33 @@
    {
     "tipo": "invasora_fora_da_area",
     "texto": "Fora da América do Sul, já escapou de plantações e invadiu afloramentos rochosos na África Ocidental (Costa do Marfim), tomando o lugar de plantas nativas."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Comer muito abacaxi cru pode arder nos lábios e na boca, e a seiva pode desgastar a pele de quem corta muitas frutas."
    }
   ],
-  "confianca": "confirmado",
+  "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 283,
+    "fonte": 333,
     "local": "p. 28 do PDF, pergunta 30: 'Pérola' com espinhos nos bordos das folhas; p. 30–31, perguntas 34–38: IAC Gomo de Mel com espinhos agressivos, BRS Imperial, BRS Vitória e BRS Ajubá completamente sem espinhos; p. 26, pergunta 24, e p. 194, pergunta 498: Pérola é a mais plantada no Brasil"
    },
    {
-    "fonte": 322,
+    "fonte": 373,
     "local": "p. 3 (Tabela 1): 'Pérola' com espinhos presentes; p. 4 (Tabela 2) e p. 7 do PDF: variedade tradicional 'Jucá' com espinhos grandes e numerosos na margem da folha"
    },
    {
-    "fonte": 285,
+    "fonte": 335,
     "local": "p. 11 do PDF (p. 10 impressa): a variedade Havaiana não tem espinhos"
    },
    {
-    "fonte": 1198,
+    "fonte": 1346,
     "local": "p. 131 (resumo) e p. 132–133 (texto e Prancha 6): Ananas comosus invade inselbergs em áreas úmidas da África Ocidental; na Costa do Marfim substituiu a ciperácea nativa Afrotrilepis pilosa como espécie dominante"
+   },
+   {
+    "fonte": 128,
+    "local": "verbete Ananas comosus: fruto cru em grande quantidade causa ardência nos lábios e na boca; bromelina da seiva associada à perda da camada externa da pele em quem corta abacaxis"
    }
   ]
  },
@@ -326,7 +321,7 @@
    "nota": "Responde por cerca de 88% da produção nacional; fruto cônico de 1 a 2 kg, polpa branca ou creme e pouco ácida; suscetível à fusariose.",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "cap. 2 'Variedades', perguntas 24 e 30, p. 26-29"
     }
    ]
@@ -336,7 +331,7 @@
    "nota": "Variante da Pérola, de fruto cilíndrico (o da Pérola é cônico).",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "cap. 2 'Variedades', perguntas 24 e 31"
     }
    ]
@@ -346,7 +341,7 @@
    "nota": "Mais usada para processamento (fatias e suco); fruto cilíndrico de 1,5 a 2,5 kg, acidez elevada; suscetível à fusariose.",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "cap. 2 'Variedades', perguntas 24 e 32"
     }
    ]
@@ -356,11 +351,11 @@
    "nota": "Híbrido de 'Perolera' com 'Smooth Cayenne', resistente à fusariose e com folhas sem espinhos; polpa amarela, baixa acidez.",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "cap. 2 'Variedades', pergunta 36, p. 30"
     },
     {
-     "fonte": 368,
+     "fonte": 422,
      "local": "p. 2, 'Abacaxi com dupla aptidão'"
     }
    ]
@@ -370,7 +365,7 @@
    "nota": "Resistente à fusariose, folhas sem espinhos; polpa branca com alto teor de sólidos solúveis.",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "cap. 2 'Variedades', pergunta 37, p. 30"
     }
    ]
@@ -380,7 +375,7 @@
    "nota": "Resistente à fusariose, folhas sem espinhos; recomendada para a região Sul, onde deu frutos mais pesados que a Pérola.",
    "citacoes": [
     {
-     "fonte": 283,
+     "fonte": 333,
      "local": "cap. 2 'Variedades', pergunta 38, p. 30"
     }
    ]
@@ -390,11 +385,11 @@
    "nota": "Variedade tradicional do Maranhão, de polpa amarela; a parecida Turiaçu Amazonas é plantada na região de Manaus.",
    "citacoes": [
     {
-     "fonte": 284,
+     "fonte": 334,
      "local": "p. 2"
     },
     {
-     "fonte": 313,
+     "fonte": 363,
      "local": "p. 2 e 5"
     }
    ]
@@ -404,11 +399,11 @@
    "nota": "Fruto pequeno (0,8 a 1,2 kg), de polpa amarelo-ouro e muito doce; as folhas têm espinhos agressivos.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 12172"
     },
     {
-     "fonte": 284,
+     "fonte": 334,
      "local": "p. 4"
     }
    ]
@@ -418,11 +413,11 @@
    "nota": "Polpa amarela e saborosa, menos ácida que a do Smooth Cayenne; resiste à fusariose.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 23298"
     },
     {
-     "fonte": 284,
+     "fonte": 334,
      "local": "p. 4"
     }
    ]
@@ -432,11 +427,11 @@
    "nota": "Quase sem espinhos nas folhas, polpa creme bem doce e resistência à fusariose.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 52982"
     },
     {
-     "fonte": 348,
+     "fonte": 400,
      "local": "p. 2 e 3"
     }
    ]
@@ -446,11 +441,11 @@
    "nota": "Quase sem espinhos nas folhas, polpa amarela bem doce e resistência à fusariose.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 52970"
     },
     {
-     "fonte": 348,
+     "fonte": 400,
      "local": "p. 2 e 3"
     }
    ]
@@ -460,11 +455,11 @@
    "nota": "Muito usada pelos produtores de abacaxi; folhas sem espinhos, fruto cilíndrico com mais de 1,5 kg e polpa amarelada.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 34943"
     },
     {
-     "fonte": 350,
+     "fonte": 402,
      "local": "p. 2"
     }
    ]
@@ -474,11 +469,11 @@
    "nota": "Abacaxi ornamental sem espinhos, de porte médio (54 a 67 cm), para flor de corte e jardim.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 35771"
     },
     {
-     "fonte": 415,
+     "fonte": 474,
      "local": "p. 1 e 2"
     }
    ]
@@ -488,11 +483,11 @@
    "nota": "Abacaxi ornamental sem espinhos, alto (mais de 72 cm); a haste cortada dura cerca de 20 dias.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 35772"
     },
     {
-     "fonte": 416,
+     "fonte": 475,
      "local": "p. 1 e 2"
     }
    ]
@@ -502,11 +497,11 @@
    "nota": "Abacaxi para uso ornamental.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 43549"
     },
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 57 e 208"
     }
    ]
@@ -516,11 +511,11 @@
    "nota": "Abacaxi ornamental que também serve para tirar fibra.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 43546"
     },
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 57 e 208"
     }
    ]
@@ -530,11 +525,11 @@
    "nota": "Tipo de folhas roxo-avermelhadas, cultivado pela fibra; cresce e rende mais que o branco.",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 847"
     },
     {
-     "fonte": 362,
+     "fonte": 414,
      "local": "p. 4 e 5"
     }
    ]
@@ -544,11 +539,11 @@
    "nota": "Tipo de folhas verde-claras, cultivado pela fibra.",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 847"
     },
     {
-     "fonte": 362,
+     "fonte": 414,
      "local": "p. 4 e 5"
     }
    ]
@@ -559,15 +554,15 @@
    "nome": "curauá",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 847"
     },
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 58"
     },
     {
-     "fonte": 362,
+     "fonte": 414,
      "local": "p. 2"
     }
    ]

@@ -34,7 +34,7 @@
  "abelhas": false,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -114,7 +114,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "Position: Full sun; How to Grow, Cultivation: sol pleno"
     }
    ]
@@ -124,7 +124,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "Moisture: moist but well-drained ou well-drained; Cultivation: solo úmido e bem drenado; Drought Resistance: Yes"
     }
    ]
@@ -134,7 +134,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "Max Height: 1,5 a 2,5 m (hastes florais até 2,5 m; folhas até 1,5 m)"
     }
    ]
@@ -164,11 +164,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 462,
+     "fonte": 529,
      "local": "PDF p. 67 (p. 66 impressa): planta de destaque ou em conjuntos em locais pouco drenados, e em cercas vivas de proteção"
     },
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "Suggested planting locations: canteiros e bordaduras (Flower borders and beds)"
     }
    ]
@@ -180,11 +180,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 462,
+     "fonte": 529,
      "local": "PDF p. 67 (p. 66 impressa): campos úmidos e margens de banhados e rios; cultivo em locais pouco drenados"
     },
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "How to Grow, Cultivation: solo úmido, bem drenado e fértil"
     }
    ]
@@ -194,11 +194,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 462,
+     "fonte": 529,
      "local": "PDF p. 67 (p. 66 impressa): cortar as inflorescências depois da floração, para estimular novos perfilhos"
     },
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "How to Grow, Pruning: cortar as hastes florais velhas depois da floração"
     }
    ]
@@ -212,7 +212,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1297,
+     "fonte": 1496,
      "local": "How to Grow, Propagation: sementes logo que maduras, divisão de touceiras na primavera ou estacas de raiz no fim do inverno"
     }
    ]
@@ -227,7 +227,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 462,
+     "fonte": 529,
      "local": "PDF p. 67 (p. 66 impressa): dezembro a março (Bioma Pampa)"
     }
    ]
@@ -243,18 +243,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas de plantas para cães e para gatos, consultadas em 23/12/2026: espécie e gênero Eryngium ausentes"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela de plantas domésticas e ornamentais tóxicas, consultada em 23/12/2026: espécie e gênero Eryngium ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -286,15 +277,15 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 462,
+    "fonte": 529,
     "local": "PDF p. 67 (p. 66 impressa): folhas rígidas, com espinhos nas margens"
    },
    {
-    "fonte": 1297,
+    "fonte": 1496,
     "local": "descrição: folhas de margem espinhosa"
    },
    {
-    "fonte": 710,
+    "fonte": 809,
     "local": "Status in Portugal (Decreto-Lei 92/2019); Preferential invasion environments; Impacts"
    }
   ]

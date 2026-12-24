@@ -39,7 +39,7 @@
  "abelhas": false,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -124,11 +124,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1345,
+     "fonte": 1547,
      "local": "seção Sunlight: partial shade"
     },
     {
-     "fonte": 1595,
+     "fonte": 1823,
      "local": "p. 1 (plantas tolerantes à sombra preferem até 4 h de sol direto ou sombra rendada) e p. 4, Tabela 1, Ferns: Leatherleaf fern (Rumohra adiantiformis) CS"
     }
    ]
@@ -138,7 +138,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1345,
+     "fonte": 1547,
      "local": "seções Moisture e How to grow: solo úmido mas bem drenado; regar bem no crescimento, pouco no inverno"
     }
    ]
@@ -148,7 +148,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1345,
+     "fonte": 1547,
      "local": "descrição: fern to 90cm; ultimate height 0.5–1 m"
     }
    ]
@@ -178,7 +178,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1222,
+     "fonte": 1371,
      "local": "seção Uses: ornamental para jardins e cestas suspensas; plantas inteiras vendidas como forração"
     }
    ]
@@ -191,11 +191,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1345,
+     "fonte": 1547,
      "local": "seções Soil (loam, sand) e Moisture (well-drained)"
     },
     {
-     "fonte": 1222,
+     "fonte": 1371,
      "local": "seções Ecology (solos arenosos bem drenados) e Diseases (drenagem adequada evita podridão de raiz)"
     }
    ]
@@ -212,15 +212,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 796, Propagação (divisão dos rizomas)"
     },
     {
-     "fonte": 1345,
+     "fonte": 1547,
      "local": "seção Propagation (separar pedaços enraizados do rizoma)"
     },
     {
-     "fonte": 1222,
+     "fonte": 1371,
      "local": "seção Propagation and planting (pedaços de rizoma)"
     }
    ]
@@ -241,18 +241,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas de plantas para cães e para gatos (tóxicas e não tóxicas), conferidas em 22/12/2026: Rumohra/leatherleaf fern ausente; únicas Dryopteridaceae listadas (Cyrtomium falcatum, Polystichum acrostichoides) estão como não tóxicas"
-    },
-    {
-     "fonte": 897,
-     "local": "página completa de plantas domésticas e ornamentais tóxicas para animais, conferida em 22/12/2026: nenhuma samambaia (Rumohra ou outra) listada"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -275,13 +266,21 @@
    {
     "tipo": "outro",
     "texto": "No Brasil, a maior parte das folhas vendidas é tirada da mata nativa: prefira mudas de viveiro."
+   },
+   {
+    "tipo": "alergia",
+    "texto": "O contato frequente com as folhas pode causar alergia na pele das mãos: há o caso de uma florista."
    }
   ],
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1157,
+    "fonte": 1304,
     "local": "p. 796 (frondes extraídas do ambiente natural no Brasil) e p. 802 (lei gaúcha proíbe coleta e comércio de ornamentais da floresta nativa)"
+   },
+   {
+    "fonte": 739,
+    "local": "resumo: dermatite alérgica de contato nas palmas e nos dedos de uma florista, confirmada por teste com a folha; o alérgeno só foi detectado na fase de esporos (a fonte usa Arachniodes adiantiformis, sinônimo)"
    }
   ]
  },
@@ -291,7 +290,7 @@
    "nota": "Mutação achada em viveiro da Flórida, com folhas mais densas, planas e escuras.",
    "citacoes": [
     {
-     "fonte": 1129,
+     "fonte": 1273,
      "local": "Description"
     }
    ]
@@ -302,7 +301,7 @@
    "nome": "samambaia-silvestre",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 794"
     }
    ]
@@ -311,7 +310,7 @@
    "nome": "verdes",
    "citacoes": [
     {
-     "fonte": 1367,
+     "fonte": 1569,
      "local": "p. 1-2"
     }
    ]

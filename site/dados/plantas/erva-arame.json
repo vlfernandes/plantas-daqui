@@ -34,7 +34,7 @@
  "abelhas": true,
  "aves": false,
  "borboletas": true,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -117,26 +117,22 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 829, Hábitat: áreas abertas a pleno sol; p. 830, Aspectos ecológicos: pouco tolerante ao sombreamento"
     },
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Description: plant in well-drained soils in full sun; Light: Full sun (6 or more hours of direct sunlight a day)"
     }
    ]
   },
   "rega": {
    "valor": "pouca",
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1157,
-     "local": "p. 830: muito resistente a escassez de água; indicada para vasos suspensos e floreiras ao sol direto"
-    },
-    {
-     "fonte": 975,
-     "local": "Description: very tolerant of heat and drought; Soil Moisture: Moist, Occasionally Dry; tag drought tolerant"
+     "fonte": 705,
+     "local": "seção Nutrition: precisa de pouca água; melhor aspecto com irrigação a cada poucas semanas"
     }
    ]
   },
@@ -145,11 +141,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 829, Uso econômico: forma maciços com até 0,50 m de altura e 1,0–1,5 m de diâmetro"
     },
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Height: 1–2 ft (~0,3–0,6 m); Width: 1–1,5 ft"
     }
    ]
@@ -164,7 +160,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Growth Rate: Medium"
     }
    ]
@@ -184,11 +180,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 830: indicada para vasos suspensos, floreiras e jardins rupestres; plantas adultas cultivadas em vasos ou em canteiros; p. 831–832: canteiros de rodovias, praças e jardins"
     },
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Landscape Location: Coastal, Container; Plant Type: Ground Cover, Perennial; Design Feature: Border, Mass Planting"
     }
    ]
@@ -202,11 +198,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 829, Hábitat: sempre em solos bem drenados; p. 830: resistente a solos pobres"
     },
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Soil Drainage: Good Drainage; Soil Texture: Loam (Silt), Sand; Description: will not tolerate wet winter poorly drained soils"
     }
    ]
@@ -216,7 +212,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 830: para manter a floração o ano todo, renovar os ramos com poda drástica seguida de rega abundante"
     }
    ]
@@ -229,11 +225,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 830–831, Aspectos agronômicos e Propagação: por sementes, estolões ou divisão de touceiras"
     },
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Recommended Propagation Strategy: Seed, Root Cutting"
     }
    ]
@@ -254,18 +250,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas 'Plants Toxic to Dogs' (dogs-plant-list) e 'Plants Toxic to Cats' (cats-plant-list), seção de tóxicas lida até 'Yucca', consultadas em 21/12/2026: gênero Verbena ausente; as únicas Verbenaceae tóxicas são Lantana e Lemon Verbena (Aloysia), de outros gêneros"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela de plantas domésticas e ornamentais tóxicas (Abrus precatorius a Zamia pumila), consultada em 21/12/2026: Verbena e Verbenaceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -274,7 +261,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "tags: bee friendly, pollinator plant, nectar plant"
     }
    ]
@@ -291,15 +278,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 830: atratividade das flores para insetos como as borboletas"
     },
     {
-     "fonte": 1500,
+     "fonte": 1719,
      "local": "p. 96 do PDF (p. 189 impressa), Lista das espécies vegetais atrativas à fauna, Herbáceas: Verbena rigida, erva-arame — borboletas"
     },
     {
-     "fonte": 975,
+     "fonte": 1091,
      "local": "Wildlife Value: very attractive to butterflies"
     }
    ]
@@ -314,21 +301,29 @@
    {
     "tipo": "invasora_fora_da_area",
     "texto": "Levada como ornamental para outros países (EUA, Europa, Austrália, África do Sul, ilhas do Pacífico), escapou dos jardins e invade campos, beiras de estrada e áreas abertas."
+   },
+   {
+    "tipo": "alergia",
+    "texto": "Há registro antigo de irritação na pele causada por esta planta."
    }
   ],
-  "confianca": "confirmado",
+  "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1157,
+    "fonte": 1304,
     "local": "p. 829, Uso econômico: a população a considera invasora de gramados e canteiros; nos EUA, Europa e ilhas do Pacífico apresenta comportamento invasor em áreas abertas; p. 829–830: rizomatosa e estolonífera, se alastra"
    },
    {
-    "fonte": 975,
+    "fonte": 1091,
     "local": "Description: spreads by rhizomes; has naturalized from southeastern North Carolina to Florida"
    },
    {
-    "fonte": 624,
+    "fonte": 705,
     "local": "Summary: escaped cultivation in a number of countries; General Impacts: aggressive, spreading plant, roadside weed in South Africa, invaded cotton fields in Australia; Habitat: woodlands, riverbanks and grasslands (Australia), climax grasslands (South Africa); Reproduction: long white rhizomes forming dense colonies"
+   },
+   {
+    "fonte": 132,
+    "local": "verbete Verbena rigida (sin. Verbena venosa), citando Pammel 1911"
    }
   ]
  },
@@ -338,7 +333,7 @@
    "nota": "Planta baixa e bem ramificada, de até 30 cm, com flores roxas.",
    "citacoes": [
     {
-     "fonte": 1365,
+     "fonte": 1567,
      "local": "descrição"
     }
    ]
@@ -348,7 +343,7 @@
    "nota": "Forma touceiras compactas, com flores lilás-claras.",
    "citacoes": [
     {
-     "fonte": 1364,
+     "fonte": 1566,
      "local": "descrição"
     }
    ]
@@ -358,7 +353,7 @@
    "nota": "Planta cheia, de até 40 cm, com flores roxo-claras.",
    "citacoes": [
     {
-     "fonte": 1363,
+     "fonte": 1565,
      "local": "descrição"
     }
    ]
@@ -369,7 +364,7 @@
    "nome": "verbena-comum",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 829"
     }
    ]
@@ -378,7 +373,7 @@
    "nome": "camaradinha",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 829"
     }
    ]

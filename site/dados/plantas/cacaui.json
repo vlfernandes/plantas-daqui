@@ -34,7 +34,7 @@
  "borboletas": false,
  "pets_sem_relatos": false,
  "calcada_fio_ok": false,
- "calcada_largura_min": null,
+ "calcada_largura_min": 3.0,
  "fauna": 1,
  "ameacada": null,
  "endemica": false,
@@ -122,19 +122,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1691,
+     "fonte": 1920,
      "local": "p. 849-850 impressas (PDF p. 7-8): folhas de árvores a pleno sol (pastagem) e na sombra da mata mostram grande capacidade de adaptação; a espécie pode ter sucesso a céu aberto e sob cobertura"
     },
     {
-     "fonte": 824,
+     "fonte": 928,
      "local": "PDF p. 3, tabela, item 53, critério F (resistência à luz solar/calor) (só sol_pleno)"
     },
     {
-     "fonte": 1698,
+     "fonte": 1927,
      "local": "PDF p. 19, seção 1.6 'Aspectos ecológicos', citando Lorenzi 1998: espécie de luz difusa, do sub-bosque (só meia-sombra)"
     },
     {
-     "fonte": 305,
+     "fonte": 355,
      "local": "PDF p. 3, introdução, citando Venturieri 1999: o cacauí está entre as quatro espécies do gênero descritas como tolerantes à sombra e boas para sistemas agroflorestais (só meia-sombra)"
     }
    ]
@@ -149,7 +149,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 824,
+     "fonte": 928,
      "local": "PDF p. 3, tabela, item 53: altura de 7-10 m (usado o limite superior da faixa)"
     }
    ]
@@ -165,9 +165,14 @@
    "citacoes": []
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "apta",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1609,
+     "local": "p. 43: Apêndice I, espécies da flora amazônica indicadas para arborização urbana: inclui calçada (CD)"
+    }
+   ]
   },
   "sob_fiacao": {
    "valor": null,
@@ -186,15 +191,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1698,
+     "fonte": 1927,
      "local": "PDF p. 20, seção 1.6, citando Cavalcante 1991: cresce de preferência em terra firme não inundável"
     },
     {
-     "fonte": 305,
+     "fonte": 355,
      "local": "PDF p. 80, 'Discussão', item 1, citando Ducke 1953: habita terras relativamente secas da terra firme"
     },
     {
-     "fonte": 1425,
+     "fonte": 1645,
      "local": "p. 228 impressa (PDF p. 230), tabela, linha 'cacauí': normalmente de terra firme"
     }
    ]
@@ -211,11 +216,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 547 impressa (PDF p. 548), 'Propagação': as três espécies do capítulo são propagadas só por sementes, que não toleram secagem nem armazenamento prolongado"
     },
     {
-     "fonte": 1698,
+     "fonte": 1927,
      "local": "PDF p. 30-31, seção 3.1 (germinação): sementes germinadas em viveiro para formar as mudas"
     }
    ]
@@ -229,15 +234,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 546 impressa (PDF p. 547), 'Aspectos ecológicos', citando Lorenzi et al. 2015: agosto a outubro"
     },
     {
-     "fonte": 305,
+     "fonte": 355,
      "local": "PDF p. 60-62, 'Estudos fenológicos': em Belém (PA), floração de agosto a outubro; em Belém e em Caxiuanã (PA), mais árvores com flores em agosto e setembro"
     },
     {
-     "fonte": 590,
+     "fonte": 667,
      "local": "PDF p. 5, 'Floração e frutificação', citando Le Cointe 1947: setembro e outubro"
     }
    ]
@@ -251,11 +256,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 546 impressa (PDF p. 547), 'Aspectos ecológicos', citando Lorenzi et al. 2015: fevereiro a abril"
     },
     {
-     "fonte": 590,
+     "fonte": 667,
      "local": "PDF p. 5, 'Floração e frutificação', citando Cavalcante 1991: frutos maduros de fevereiro a abril"
     }
    ]
@@ -265,15 +270,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 544 impressa (PDF p. 545), 'Uso econômico atual ou potencial': polpa consumida, sementes para chocolate e flores comestíveis"
     },
     {
-     "fonte": 590,
+     "fonte": 667,
      "local": "PDF p. 4-5: polpa comestível, doce e agradável; sementes usadas para chocolate"
     },
     {
-     "fonte": 1425,
+     "fonte": 1645,
      "local": "p. 228 impressa (PDF p. 230), tabela, linha 'cacauí': polpa branca; às vezes se faz chocolate das sementes"
     }
    ]
@@ -304,17 +309,25 @@
    {
     "tipo": "outro",
     "texto": "Para dar frutos, precisa de outro cacauí por perto: a flor não é fecundada pelo pólen da própria árvore."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Na rua, pede calçada larga: para árvores do tamanho dela, Santarém recomenda passeio de 2,60 m ou mais."
    }
   ],
-  "confianca": "uma_fonte",
+  "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1497,
+    "fonte": 1716,
     "local": "resumo e resultados: 45 flores autopolinizadas não deram nenhum fruto; de 135 com pólen de outra árvore, 50 deram; espécie autoincompatível"
    },
    {
-    "fonte": 1156,
+    "fonte": 1303,
     "local": "p. 547 impressa (PDF p. 548), citando Souza e Venturieri 2010: espécie autoincompatível"
+   },
+   {
+    "fonte": 1609,
+    "local": "p. 16 e 17, Figura 8: árvores de 8 a 12 m, passeios de 2,60 a 3,60 m; Apêndice I, p. 43: porte médio"
    }
   ]
  },
@@ -323,7 +336,7 @@
    "nome": "cacau-jacaré",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 543"
     }
    ]
@@ -332,7 +345,7 @@
    "nome": "cacau-da-mata",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 543"
     }
    ]
@@ -341,7 +354,7 @@
    "nome": "cacau-silvestre",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 543"
     }
    ]
@@ -350,11 +363,11 @@
    "nome": "cacauú",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 543"
     },
     {
-     "fonte": 590,
+     "fonte": 667,
      "local": "p. 5"
     }
    ]
@@ -363,7 +376,7 @@
    "nome": "cacaurana",
    "citacoes": [
     {
-     "fonte": 590,
+     "fonte": 667,
      "local": "p. 5"
     }
    ]
@@ -372,7 +385,7 @@
    "nome": "cacau-de-mico",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 24710"
     }
    ]

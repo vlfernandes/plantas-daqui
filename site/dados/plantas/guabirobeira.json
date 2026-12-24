@@ -34,7 +34,7 @@
  "abelhas": true,
  "aves": true,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 5,
@@ -135,15 +135,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 15,
+     "fonte": 17,
      "local": "Resumo e Conclusões — mudas cultivadas 21 meses a pleno sol e sob 30%, 50% e 80% de sombra; podem ser cultivadas a pleno sol ou em diferentes níveis de sombreamento, com vigor semelhante"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 267, Características Silviculturais — espécie esciófila; p. 265, Grupo ecológico — secundária inicial, secundária tardia ou clímax tolerante à sombra"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 724, Campomanesia xanthocarpa, Plantio — tolerância à sombra: sim"
     }
    ]
@@ -158,19 +158,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 105 (pdf p. 106) — árvore de 10 m a 20 m de altura"
     },
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "p. 100 (pdf p. 98), Anexo I, Grande Porte — Guabiroba, altura 10-20 m"
     },
     {
-     "fonte": 539,
+     "fonte": 614,
      "local": "Guabiroba, p. 35 (pdf p. 36), Características morfológicas — altura entre 10 e 20 m"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 264, Descrição — as maiores árvores chegam perto de 25 m (outras fontes: até 15 m em plantas-futuro-sul p. 159 e embrapa-doc129 p. 21; 6–15 m em embrapa-recomposicao-cerrado-2023 p. 724)"
     }
    ]
@@ -185,37 +185,54 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 267, Crescimento e Produção — crescimento lento"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 724, Plantio — velocidade relativa de crescimento: lento"
     },
     {
-     "fonte": 539,
+     "fonte": 614,
      "local": "Guabiroba, p. 36 (pdf p. 37), Produção de mudas — desenvolvimento das plantas no campo é lento"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 105 (pdf p. 106) — velocidade de crescimento em viveiro: lenta"
     }
    ]
   },
   "calcada": {
    "valor": "apta",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
-     "local": "p. 36 (pdf p. 34), Tabela 06 — espécies de Grande Porte (Potenciais) para passeio público pela Chave Arborizar, colunas G1 e G3; p. 100 (pdf p. 98), Anexo I — 10-20 m"
+     "fonte": 183,
+     "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte grande; calçada com mais de 3,4 m"
+    },
+    {
+     "fonte": 849,
+     "local": "p. 23 e 53: Anexo 01, espécies adequadas para calçadas: permitida: sim"
+    },
+    {
+     "fonte": 181,
+     "local": "PDF p. 90: Anexo II, lista de espécies: aplicação em passeio público (PP)"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 183,
+     "local": "p. 20 a 23: Tabela 1, porte grande, e Figura 10: sob a rede comum, só pequeno porte"
+    },
+    {
+     "fonte": 235,
+     "local": "PDF p. 4: coluna de fiação nas calçadas: sem"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": null,
@@ -231,15 +248,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 267, Solos — fertilidade química alta, solos úmidos e compactos de planícies e várzeas; também sítios mal drenados"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 160 — plantio recomendado em solos profundos, ricos em matéria orgânica e com boa fertilidade; p. 159, Hábitat — mais comum em solos úmidos e bem drenados"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 724, Plantio — solo ou substrato: bem drenado, fértil"
     }
    ]
@@ -249,11 +266,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 160 — podas de limpeza para facilitar a colheita, arejar a copa e formar a arquitetura da planta"
     },
     {
-     "fonte": 1144,
+     "fonte": 1290,
      "local": "pdf p. 2, Tratos culturais (grupo de mirtáceas que inclui a gabiroba) — poda de formação da muda e poda anual de limpeza, de preferência em agosto"
     }
    ]
@@ -265,19 +282,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 267, Produção de Mudas — semeadura em sementeira ou recipiente, sem tratamento pré-germinativo"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 160, Propagação — por sementes"
     },
     {
-     "fonte": 539,
+     "fonte": 614,
      "local": "Guabiroba, p. 36 (pdf p. 37), Propagação — basicamente por sementes"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 105 (pdf p. 106) — semeadura em sementeira ou direto em recipiente, sem quebra de dormência"
     }
    ]
@@ -293,19 +310,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 264, Floração — jul–out (MG); set–nov (PR e RS)"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 160 — floração normalmente de setembro a novembro, por 10 a 15 dias"
     },
     {
-     "fonte": 539,
+     "fonte": 614,
      "local": "Guabiroba, p. 36 (pdf p. 37), Fenologia — floresce de setembro a novembro (publicação sobre o Estado de SP; a fonte não indica local)"
     },
     {
-     "fonte": 384,
+     "fonte": 439,
      "local": "p. 44 — em Pelotas-RS, da 2ª semana de outubro a meados de novembro"
     }
    ]
@@ -320,19 +337,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 264, Frutificação — out–dez (RS); nov–jan (PR)"
     },
     {
-     "fonte": 539,
+     "fonte": 614,
      "local": "Guabiroba, p. 36 (pdf p. 37), Fenologia — frutos amadurecem entre novembro e dezembro"
     },
     {
-     "fonte": 384,
+     "fonte": 439,
      "local": "p. 44 — maturação a partir da 3ª semana de novembro, por cerca de um mês (Pelotas-RS); p. 114 — frutos amadurecem de novembro a dezembro"
     },
     {
-     "fonte": 1144,
+     "fonte": 1290,
      "local": "pdf p. 1 — produção em novembro e dezembro nas Baixadas Litorâneas do RJ"
     }
    ]
@@ -342,36 +359,27 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 268, Alimentação humana — frutos doces e comestíveis, consumidos in natura e em licores"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 160, Partes usadas — fruto consumido in natura e em geleias, doces, sucos, licores e sorvetes"
     },
     {
-     "fonte": 539,
+     "fonte": 614,
      "local": "Guabiroba, p. 35 (pdf p. 36), Utilidade — frutos comestíveis, consumidos ao natural e em licores"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 105 (pdf p. 106), Usos — frutífera"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats', consultadas em 20/12/2026: Campomanesia xanthocarpa e o gênero Campomanesia ausentes; de Myrtaceae só Eucalyptus e Callistemon"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Campomanesia, guabiroba e qualquer Myrtaceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -381,19 +389,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 264, Vetor de polinização — essencialmente abelhas e pequenos insetos; p. 268, Apícola — flores muito procuradas pelas abelhas, que produzem excelente mel"
     },
     {
-     "fonte": 384,
+     "fonte": 439,
      "local": "p. 46 — flores da guabirobeira muito atrativas para polinizadores, principalmente abelhas e mamangavas"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 724, Identificação — polinização: abelhas"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 851, Anexo 1 — espécies melíferas da Região Sul: recomendada para PR, SC e RS"
     }
    ]
@@ -409,11 +417,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 65,
+     "fonte": 75,
      "local": "pacote atlanticr (objeto atlantic_frugivory), plant_species = Campomanesia xanthocarpa: registros de aves IDs 1392 (Galetti et al. 1997), 1394 (Mikich 2002a), 1395 (Pizo et al. 2002), 7209 e 7210 (Wesley S et al. 2002); os demais 4 registros são mamíferos; conferido em 20/12/2026"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 268, Plantios em recuperação — frutos consumidos por várias aves, alimento favorito dos papagaios (Psittacidae)"
     }
    ]
@@ -433,21 +441,29 @@
    {
     "tipo": "outro",
     "texto": "Os frutos costumam ser atacados pela mosca-das-frutas (o \"bicho\" da fruta)."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Fica grande: na rua, só em calçada com mais de 3,4 m e sem fiação, segundo o manual de Campo Grande."
    }
   ],
-  "confianca": "uma_fonte",
+  "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 539,
+    "fonte": 614,
     "local": "Guabiroba, p. 35 (pdf p. 36), Utilidade — usada no paisagismo urbano, com o inconveniente da sujeira causada pela queda dos frutos maduros"
    },
    {
-    "fonte": 1157,
+    "fonte": 1304,
     "local": "p. 160 — fruto atacado pela mosca-das-frutas (Anastrepha fraterculus)"
    },
    {
-    "fonte": 384,
+    "fonte": 439,
     "local": "p. 86 — mosca-das-frutas é grande problema na guabirobeira; cochonilhas também observadas"
+   },
+   {
+    "fonte": 183,
+    "local": "p. 20 a 23, Tabela 1 e Figura 10: porte grande, calçada com mais de 3,4 m"
    }
   ]
  },
@@ -456,15 +472,15 @@
    "nome": "guabiroba",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 159"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 106"
     }
    ]
@@ -473,7 +489,7 @@
    "nome": "gabirobeira",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -482,7 +498,7 @@
    "nome": "gabirova",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -491,7 +507,7 @@
    "nome": "guabiroba-miúda",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -500,7 +516,7 @@
    "nome": "guabirobeira-do-mato",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -509,7 +525,7 @@
    "nome": "gabirobeira-do-mato",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -518,11 +534,11 @@
    "nome": "guaviroba",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 159"
     }
    ]
@@ -531,11 +547,11 @@
    "nome": "guavirova",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 106"
     }
    ]
@@ -544,7 +560,7 @@
    "nome": "guavirova-de-folha-lisa",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -553,11 +569,11 @@
    "nome": "guabiroba-da-folha-grande",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 724"
     }
    ]
@@ -566,7 +582,7 @@
    "nome": "guabirobeira-de-folha-grande",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -575,11 +591,11 @@
    "nome": "gabiroba-de-árvore",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     },
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 23643"
     }
    ]
@@ -588,7 +604,7 @@
    "nome": "guabocaba",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -597,7 +613,7 @@
    "nome": "guariroba",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 263"
     }
    ]
@@ -606,7 +622,7 @@
    "nome": "guabirova",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 159"
     }
    ]
@@ -615,7 +631,7 @@
    "nome": "guavirobeira",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 159"
     }
    ]
@@ -624,7 +640,7 @@
    "nome": "guavira",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 724"
     }
    ]
@@ -633,7 +649,7 @@
    "nome": "guabiroba-preta",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 62435"
     }
    ]

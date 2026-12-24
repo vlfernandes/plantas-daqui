@@ -25,8 +25,8 @@
  "aves": true,
  "borboletas": false,
  "pets_sem_relatos": true,
- "calcada_fio_ok": false,
- "calcada_largura_min": null,
+ "calcada_fio_ok": true,
+ "calcada_largura_min": 1.9,
  "fauna": 5,
  "ameacada": null,
  "endemica": false,
@@ -115,7 +115,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 168,
+     "fonte": 205,
      "local": "p. 178–179: necessidade de exposição ao sol pleno (citando Lorenzi 2009); espécie pioneira de borda de mata"
     }
    ]
@@ -130,7 +130,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 246 impressa, verbete Alibertia edulis: arbusto 1–3 m de altura (Pantanal)"
     }
    ]
@@ -145,24 +145,34 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760, ficha da espécie: 'Velocidade relativa de crescimento: Rápido'; p. 831, tabela de atributos"
     },
     {
-     "fonte": 168,
+     "fonte": 205,
      "local": "p. 179: espécie de crescimento rápido; mudas com crescimento rápido"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "apta",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 897,
+     "local": "p. 13: tabela de árvores para calçadas com fiação"
+    }
+   ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": true,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 897,
+     "local": "p. 13: tabela de árvores para calçadas com fiação"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": null,
@@ -177,15 +187,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760, ficha da espécie: 'Solo ou substrato: Bem-drenado ou Maldrenado pouco fértil'"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 246 impressa: ocorre em solos arenosos do leste do Pantanal"
     },
     {
-     "fonte": 168,
+     "fonte": 205,
      "local": "p. 178: desenvolve-se em solos pobres e arenosos; tolera grande variedade de solos"
     }
    ]
@@ -202,15 +212,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 35 impressa (PDF p. 37), ficha Marmelada-de-bezerro: semeadura em sementeira de areia, germinação 60–80% em 50–60 dias"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760: plantio por mudas ou semeadura direta; germinação 50–80%"
     },
     {
-     "fonte": 168,
+     "fonte": 205,
      "local": "p. 182, 'Dispersão e cultivo': germinação de 60% a 92%; sementes de frutos maduros"
     }
    ]
@@ -223,11 +233,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 246 impressa: flores set–dez (Pantanal, MS)"
     },
     {
-     "fonte": 100,
+     "fonte": 118,
      "local": "resumo: botões em nov/dez e flores abertas em nov–dez (Cerradão e cerrado sentido restrito, MT, 2015–2016)"
     }
    ]
@@ -240,11 +250,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 35 impressa (PDF p. 37): frutos coletados de dezembro a janeiro, época de frutificação (viveiro da Embrapa Cerrados, DF)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760, calendário de coleta de sementes, e p. 831, tabela de atributos: coleta dez–jan"
     }
    ]
@@ -254,15 +264,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1204,
+     "fonte": 1352,
      "local": "p. 114, Tabela 1: espécies nativas tradicionalmente consumidas como alimento no Centro-Oeste (Marmelada-de-bezerro)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 246 impressa, 'Utilização': fruto comestível, sabor de marmelada, consumido ao natural e em doce"
     },
     {
-     "fonte": 168,
+     "fonte": 205,
      "local": "p. 181, 'Uso tradicional': frutos consumidos in natura ou em licores, geleias e doces"
     }
    ]
@@ -272,11 +282,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 58,
+     "fonte": 67,
      "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: gênero Alibertia ausente (da família Rubiaceae só aparecem Gardenia e Ixora)"
     },
     {
-     "fonte": 897,
+     "fonte": 1011,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: espécie e gênero ausentes"
     }
    ]
@@ -288,7 +298,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760, ficha da espécie: 'Polinização: Abelhas, mariposas'"
     }
    ]
@@ -300,15 +310,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 246 impressa: fruto é alimento de fauna, principalmente aves"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760, ficha da espécie: 'Dispersão: Morcegos e aves'"
     },
     {
-     "fonte": 168,
+     "fonte": 205,
      "local": "p. 181: indígenas Kayapó plantam a espécie para atrair pássaros (citando Posey 1985)"
     }
    ]
@@ -329,7 +339,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 471,
+    "fonte": 537,
     "local": "p. 246 impressa, 'Utilização': cuidado com larvas de mosca-das-frutas ao consumir o fruto ao natural"
    }
   ]
@@ -339,7 +349,7 @@
    "nome": "puruí",
    "citacoes": [
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 174"
     }
    ]
@@ -348,11 +358,11 @@
    "nome": "marmelada",
    "citacoes": [
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 174"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 244"
     }
    ]
@@ -361,11 +371,11 @@
    "nome": "marmelada-de-cavalo",
    "citacoes": [
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 174"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760"
     }
    ]
@@ -374,7 +384,7 @@
    "nome": "amanina",
    "citacoes": [
     {
-     "fonte": 303,
+     "fonte": 353,
      "local": "p. 174"
     }
    ]
@@ -383,7 +393,7 @@
    "nome": "marmelada-de-cachorro",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760"
     }
    ]
@@ -392,7 +402,7 @@
    "nome": "goiaba-preta",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 760"
     }
    ]
@@ -401,7 +411,7 @@
    "nome": "marmelada-olho-de-boi",
    "citacoes": [
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 244"
     }
    ]
@@ -410,7 +420,7 @@
    "nome": "marmela-de-bola",
    "citacoes": [
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 244"
     }
    ]

@@ -25,7 +25,7 @@
  "abelhas": false,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -108,15 +108,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1628,
+     "fonte": 1858,
      "local": "p. 3, Culture: part shade/part sun; Use and Management: cresce melhor em sombra parcial"
     },
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seções Description e Describe Your Garden: luz clara indireta a sombra parcial (2–6 h de sol direto)"
     },
     {
-     "fonte": 1259,
+     "fonte": 1458,
      "local": "seção Position: partial shade"
     }
    ]
@@ -126,11 +126,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Description: substrato sempre úmido mas bem drenado (mistura para orquídeas) e ~2,5 cm de água no copo central; menos água no inverno"
     },
     {
-     "fonte": 1259,
+     "fonte": 1458,
      "local": "seção Moisture: moist but well-drained; How to grow: solo úmido, arenoso e rico em húmus, ou como epífita"
     }
    ]
@@ -140,15 +140,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1628,
+     "fonte": 1858,
      "local": "p. 1, Description: height 1 to 3 feet (0,3–0,9 m)"
     },
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Attributes: height 1–3 ft (0,3–0,9 m)"
     },
     {
-     "fonte": 1259,
+     "fonte": 1458,
      "local": "seção Size: ultimate height 0,1–0,5 m"
     }
    ]
@@ -163,11 +163,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1628,
+     "fonte": 1858,
      "local": "p. 2, Description: growth rate slow"
     },
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Whole Plant Traits/Attributes: growth rate slow"
     }
    ]
@@ -187,15 +187,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1628,
+     "fonte": 1858,
      "local": "p. 1, Uses: mass planting, container, ground cover, indoors; p. 3, Use and Management: forração ou vaso, ou presa em tronco como epífita"
     },
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seções Landscape e Description: container, houseplant, patio; em clima quente, plantio em massa ou forração"
     },
     {
-     "fonte": 758,
+     "fonte": 860,
      "local": "p. 1320, Material e Métodos: cultivo em vasos de 0,45 L e depois 1,25 L até a floração"
     }
    ]
@@ -208,19 +208,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1628,
+     "fonte": 1858,
      "local": "p. 3, Use and Management: solo que retém umidade mas bem drenado"
     },
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Description e Describe Your Garden: substrato bem drenado, como mistura para orquídeas; good drainage"
     },
     {
-     "fonte": 758,
+     "fonte": 860,
      "local": "p. 1319, Resumo: melhores resultados com casca de pínus (todas as proporções) ou xaxim; p. 1320, Introdução: bromélias epífitas pedem substrato de baixa densidade, permeável e arejado"
     },
     {
-     "fonte": 1259,
+     "fonte": 1458,
      "local": "seção Moisture: moist but well-drained; How to grow: moist, gritty, humus-rich soil"
     }
    ]
@@ -238,15 +238,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1628,
+     "fonte": 1858,
      "local": "p. 3, Use and Management: division of the offsets or by seed"
     },
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Description/Attributes: divisão; filhotes na base, transplantar com cerca de 15 cm"
     },
     {
-     "fonte": 1259,
+     "fonte": 1458,
      "local": "seção Propagation: offsets (divisão)"
     }
    ]
@@ -267,18 +267,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos, seção de tóxicas (Adam-and-Eve a Yucca) conferida em 21/12/2026: Aechmea, Bromeliaceae, 'Silver Vase' e 'Urn Plant' ausentes"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (Abrus a Zamia), consultada em 21/12/2026: Aechmea e Bromeliaceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -304,30 +295,38 @@
    },
    {
     "tipo": "espinhos",
-    "texto": "As folhas têm espinhos escuros na borda. Use luva ao mexer."
+    "texto": "As folhas têm espinhos escuros na borda."
    },
    {
     "tipo": "outro",
     "texto": "A água parada no centro da roseta pode criar mosquitos. Troque essa água com frequência."
+   },
+   {
+    "tipo": "alergia",
+    "texto": "Está numa lista científica de plantas que podem irritar a pele."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 860,
+    "fonte": 968,
     "local": "Anexo, nº 743 (Bromeliaceae, Aechmea fasciata, VU); curadoria/pesquisa/ameacadas.csv"
    },
    {
-    "fonte": 455,
+    "fonte": 520,
     "local": "p. 108 impressa (PDF p. 109): a procura comercial pela espécie a partir dos anos 1970, maior que a oferta, deu início ao extrativismo de bromélias no Brasil"
    },
    {
-    "fonte": 1628,
+    "fonte": 1858,
     "local": "p. 2, Foliage: leaf margin spiny; p. 3, Use and Management: mosquitos podem se criar na água presa nas folhas"
    },
    {
-    "fonte": 919,
+    "fonte": 1034,
     "local": "seções Description e Leaves: espinhos/dentes pretos na margem; água do copo central: esvaziar e renovar todo mês, insetos podem se criar nela"
+   },
+   {
+    "fonte": 635,
+    "local": "registro F25752: revisão de Martinetz e Sonntag (1989) sobre plantas que irritam a pele; Aechmea fasciata está entre as espécies listadas"
    }
   ]
  },
@@ -337,11 +336,11 @@
    "nota": "Dela surgiu, por mutação natural, uma forma de folhas variegadas, a 228.",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 10304"
     },
     {
-     "fonte": 1127,
+     "fonte": 1271,
      "local": "descrição"
     }
    ]
@@ -351,11 +350,11 @@
    "nota": "Folhas sem espinhos, verde-acinzentadas com faixas claras, e brácteas rosa.",
    "citacoes": [
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Cultivars / Varieties"
     },
     {
-     "fonte": 1126,
+     "fonte": 1270,
      "local": "descrição"
     }
    ]
@@ -365,7 +364,7 @@
    "nota": "Folhas roxo-escuras com faixas brancas e flores rosa.",
    "citacoes": [
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -375,7 +374,7 @@
    "nota": "Folhas verde-azuladas com uma listra creme no centro.",
    "citacoes": [
     {
-     "fonte": 919,
+     "fonte": 1034,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -386,7 +385,7 @@
    "nome": "aequimea",
    "citacoes": [
     {
-     "fonte": 455,
+     "fonte": 520,
      "local": "p. 109"
     }
    ]
@@ -395,7 +394,7 @@
    "nome": "bromélia-aequimea",
    "citacoes": [
     {
-     "fonte": 455,
+     "fonte": 520,
      "local": "p. 109"
     }
    ]

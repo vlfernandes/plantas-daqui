@@ -30,7 +30,7 @@
  "abelhas": false,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 1,
@@ -62,7 +62,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 790,
+     "fonte": 889,
      "local": "Resumo e Conclusões: grande capacidade de aclimatação a luminosidade intensa e a períodos de déficit hídrico (plantas nativas na restinga do Parque Estadual Botânico do Ceará)"
     }
    ]
@@ -77,7 +77,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 798,
+     "fonte": 897,
      "local": "PDF p. 5 (spread com p. 12 impressa), lista 'Árvores de calçadas sem fiação': Eugenia luschnathiana, pitomba-da-bahia, pequeno (5-10m), copa arredondada"
     }
    ]
@@ -92,25 +92,34 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 890,
+     "fonte": 1001,
      "local": "p. 392, descrição: árvore de crescimento lento, 6-9 m"
     }
    ]
   },
   "calcada": {
    "valor": "apta",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 798,
+     "fonte": 897,
      "local": "PDF p. 5 (spread com p. 12 impressa), lista 'Árvores de calçadas sem fiação': Eugenia luschnathiana, pitomba-da-bahia, pequeno (5-10m), copa arredondada"
+    },
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 2 (médio porte), PDF p. 49: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 2 (médio porte), PDF p. 49: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": null,
@@ -134,11 +143,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 605,
      "local": "verbete PITOMBA-DA-BAHIA: a planta se reproduz por sementes"
     },
     {
-     "fonte": 890,
+     "fonte": 1001,
      "local": "p. 392: sementes trazidas do Brasil em 1914; frutos de plantas de semente variam muito de tamanho"
     }
    ]
@@ -156,7 +165,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 890,
+     "fonte": 1001,
      "local": "p. 392, Season: no Brasil os frutos amadurecem em novembro e dezembro"
     }
    ]
@@ -166,32 +175,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 605,
      "local": "verbete PITOMBA-DA-BAHIA: fruto comestível cru ou em sucos, doces e sorvetes"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "cap. 5 Alimentícias, Tabela 1 (espécies nativas tradicionalmente consumidas como alimento na Região Centro-Oeste), p. 114 impressa (PDF p. 115): Eugenia luschnathiana, pitomba-do-cerrado"
     },
     {
-     "fonte": 890,
+     "fonte": 1001,
      "local": "p. 392, Food Uses: no Brasil o fruto é usado sobretudo em geleias, doces em calda e refrigerantes"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas Plants Toxic / Non-Toxic to Dogs (dogs-plant-list) e to Cats (cats-plant-list), conferidas em 22/12/2026: gênero Eugenia ausente das duas (da família Myrtaceae só Eucalyptus aparece como tóxico; Callistemon como não tóxico)"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', conferida em 22/12/2026: Eugenia e Myrtaceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -219,11 +219,11 @@
    "nome": "curuiri",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 35197"
     },
     {
-     "fonte": 531,
+     "fonte": 605,
      "local": "verbete Pitomba-da-bahia"
     }
    ]
@@ -232,7 +232,7 @@
    "nome": "pitomba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 605,
      "local": "verbete Pitomba-da-bahia"
     }
    ]
@@ -241,7 +241,7 @@
    "nome": "uvalha-do-campo",
    "citacoes": [
     {
-     "fonte": 890,
+     "fonte": 1001,
      "local": "Pitomba"
     }
    ]
@@ -250,7 +250,7 @@
    "nome": "uvalheira",
    "citacoes": [
     {
-     "fonte": 890,
+     "fonte": 1001,
      "local": "Pitomba"
     }
    ]
@@ -259,7 +259,7 @@
    "nome": "pitomba-do-cerrado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 115"
     }
    ]

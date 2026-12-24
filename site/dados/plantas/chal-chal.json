@@ -50,7 +50,7 @@
  "abelhas": true,
  "aves": true,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 5,
@@ -87,7 +87,7 @@
   "fruta-de-pavão",
   "vacunzeiro"
  ],
- "resumo": "O chal-chal (também chamado de vacum) é uma árvore pequena a média, de copa arredondada e verde-escura, que ocorre em quase todo o Brasil. Dá flores brancas procuradas por abelhas e frutinhos vermelhos, doces e comestíveis, que atraem muitas aves, e é indicado por prefeituras para arborizar ruas e praças.",
+ "resumo": "O chal-chal (também chamado de vacum) é uma árvore pequena a média, de copa arredondada e verde-escura, que ocorre em quase todo o Brasil. Dá flores brancas procuradas por abelhas e frutinhos vermelhos, doces e comestíveis, que atraem muitas aves, e é indicado para arborizar ruas e praças.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240247843/medium.jpeg",
@@ -159,15 +159,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 548, Características Silviculturais: espécie esciófila; recomendada para plantios mistos a pleno sol"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis, Plantio: tolerância à sombra: sim"
     },
     {
-     "fonte": 1740,
+     "fonte": 1971,
      "local": "p. 3, Resultados: espécie dependente de luz; exemplar sombreado por árvores e prédios cresceu menos e inclinou-se para fora da sombra (arborização urbana, Dois Vizinhos-PR)"
     }
    ]
@@ -182,15 +182,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo I (espécies indicadas para calçada), potenciais de Porte Médio, p. 70 impressa (PDF p. 68): Chal-chal, 6-10 m"
     },
     {
-     "fonte": 220,
+     "fonte": 260,
      "local": "PDF p. 20 (pp. 38–39), item 4.2.2 (árvores de grande porte, > 8 m), espécies indicadas para praças e parques: Chal-chal (Allophylus edulis), altura média de 10 m"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis, Plantio: altura quando adulta 6 m a 10 m"
     }
    ]
@@ -205,11 +205,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis, Plantio: velocidade relativa de crescimento rápida"
     },
     {
-     "fonte": 1740,
+     "fonte": 1971,
      "local": "p. 1 (resumo) e p. 5 (Resultados e Conclusão): crescimento considerado rápido em altura (0,5 m/ano em média), em arborização urbana"
     }
    ]
@@ -219,30 +219,55 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
-     "local": "Tabela 05 (espécies de Médio Porte, potenciais), p. 32 impressa (PDF p. 30): Allophilus edulis marcado na coluna M 2; Anexo I (lista para arborização de calçada), p. 70 impressa (PDF p. 68)"
+     "fonte": 274,
+     "local": "Quadro 6 (espécies indicadas para plantio viário), item 33, p. 142 impressa (PDF p. 144): Vacum, nativa, porte pequeno (até 8 m, critério na p. 139 impressa / PDF p. 141), copa globosa"
     },
     {
-     "fonte": 231,
-     "local": "Quadro 6 (espécies indicadas para plantio viário), item 33, p. 142 impressa (PDF p. 144): Vacum, nativa, porte pequeno (até 8 m, critério na p. 139 impressa / PDF p. 141), copa globosa"
+     "fonte": 347,
+     "local": "Vacum, p. 548, Paisagístico: indicada para arborização de praças, ruas e avenidas"
+    },
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+    },
+    {
+     "fonte": 1603,
+     "local": "PDF p. 138: ficha da espécie, indicada para ruas (o manual pede passeio de pelo menos 1,5 m)"
+    },
+    {
+     "fonte": 707,
+     "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+    },
+    {
+     "fonte": 235,
+     "local": "PDF p. 5: coluna de fiação nas calçadas: sem"
+    },
+    {
+     "fonte": 1625,
+     "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 548, Paisagístico: indicada para arborização de praças, ruas e avenidas"
     },
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo I, p. 70 impressa (PDF p. 68): listada para arborização de calçada"
     }
    ]
@@ -256,11 +281,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 547, Solos: prefere solos bem úmidos de planícies aluviais e início de encostas, beira de rios e solo rochoso"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis, Plantio: solo bem drenado e fértil"
     }
    ]
@@ -270,7 +295,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 548, Hábito: desrama natural fraca; pede podas de condução e dos galhos"
     }
    ]
@@ -282,15 +307,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 547, Sementes e Produção de Mudas: semeadura em sementeira ou em saquinhos/tubetes, sem tratamento pré-germinativo"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 141 impressa (PDF p. 142): semeadura em sementeira ou direto em recipiente individual; emergência em 8 a 45 dias"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis: plantio por mudas ou semeadura direta"
     }
    ]
@@ -306,11 +331,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 544, Floração: julho a novembro em SC; julho a dezembro no PR; julho a setembro em SP; setembro a novembro no RS (dezembro a fevereiro em GO)"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul), p. 850: floração de junho a novembro (PR, SC, RS)"
     }
    ]
@@ -324,11 +349,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 544, Frutificação: outubro a dezembro em SP; outubro a novembro em SC (novembro a fevereiro no RS; novembro a março no PR)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "Tabela de atributos, Sapindaceae, p. 831: coleta de frutos nov.–dez. (Cerrado); ficha p. 776: frutos colhidos quando vermelhos"
     }
    ]
@@ -338,32 +363,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 548, Alimentação humana: frutos comestíveis, doces e de sabor agradável, consumidos como fruta de mesa"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 141 impressa (PDF p. 142), Usos: alimentício"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis, Usos: alimentício"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas 'Toxic to Dogs' e 'Toxic to Cats' (dogs-plant-list e cats-plant-list) conferidas em 20/12/2026: Allophylus edulis e o gênero Allophylus ausentes; de Sapindaceae só Aesculus (castanheiro-da-índia) aparece como tóxico"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' conferida em 20/12/2026: Allophylus ausente"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -373,19 +389,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 544, Vetor de polinização: essencialmente abelhas, com destaque para Apis mellifera; p. 548, Apícola: flores melíferas"
     },
     {
-     "fonte": 64,
+     "fonte": 74,
      "local": "registro MONTOYA_PFEIFFER_ETAL_0675 / PMMP675 (Araras-SP, nov/2016): pólen de Allophylus edulis na escopa de Colletes sp. (levantamento de pólen no corpo da abelha)"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "cap. 5 Melíferas, Anexo 1, p. 850: espécie melífera recomendada para PR, SC e RS"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis: polinização por abelhas"
     }
    ]
@@ -412,15 +428,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 65,
+     "fonte": 75,
      "local": "tabela de interações, plant_species = Allophylus edulis (16 espécies de aves; estudos de Wesley et al. 2002, Galetti et al. 1997, Fadini 2004, Mikich 2002, Zaca et al. 2006, Andrade et al. 2014, Pizo inéd.)"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "Vacum, p. 544, Dispersão: diversas espécies de aves; p. 548: fruto muito apreciado pela avifauna"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776, ficha Allophylus edulis: dispersão por aves"
     }
    ]
@@ -441,7 +457,7 @@
    "nome": "vela-branca",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -450,7 +466,7 @@
    "nome": "leiteira",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -459,7 +475,7 @@
    "nome": "pau-pombo",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -468,7 +484,7 @@
    "nome": "três-folhas",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -477,7 +493,7 @@
    "nome": "balãozinho",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -486,7 +502,7 @@
    "nome": "visgueiro",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -495,7 +511,7 @@
    "nome": "cuncum",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -504,7 +520,7 @@
    "nome": "cumichá-branco",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -513,7 +529,7 @@
    "nome": "chao-chao",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -522,7 +538,7 @@
    "nome": "olho-de-pombo",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -531,7 +547,7 @@
    "nome": "baga-de-pombo",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -540,7 +556,7 @@
    "nome": "amarelinho",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -549,7 +565,7 @@
    "nome": "beira-campo",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -558,7 +574,7 @@
    "nome": "chel-chel",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -567,7 +583,7 @@
    "nome": "fruta-de-pavão",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     }
    ]
@@ -576,15 +592,15 @@
    "nome": "vacunzeiro",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 543"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 776"
     },
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 23406"
     }
    ]

@@ -45,7 +45,7 @@
  "borboletas": false,
  "pets_sem_relatos": true,
  "calcada_fio_ok": false,
- "calcada_largura_min": 5.0,
+ "calcada_largura_min": null,
  "fauna": 2,
  "ameacada": null,
  "endemica": false,
@@ -89,7 +89,7 @@
   "tamboril-branco",
   "tamburi"
  ],
- "resumo": "A canafístula é uma árvore grande, de copa larga e folhas miúdas, que se cobre de cachos amarelos no verão. Cresce rápido, dá boa sombra e atrai muitas abelhas nativas. Precisa de espaço: vai bem em praça, avenida larga e sítio.",
+ "resumo": "A canafístula é uma árvore grande, de copa larga e folhas miúdas, que se cobre de cachos amarelos no verão. Cresce rápido, dá boa sombra e atrai muitas abelhas nativas. Precisa de espaço: vai bem em praça, parque e sítio.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81606423/medium.jpg",
@@ -130,11 +130,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 290, Características Silviculturais — heliófila, plantio a pleno sol"
     },
     {
-     "fonte": 717,
+     "fonte": 813,
      "local": "PDF da ficha, p. 3 — exigente em luz"
     }
    ]
@@ -149,11 +149,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "pdf p. 102 — 15-25 m"
     },
     {
-     "fonte": 798,
+     "fonte": 897,
      "local": "pdf p. 7, árvores para áreas livres — grande (15-25 m)"
     }
    ]
@@ -168,36 +168,48 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 290, Crescimento e Produção"
     },
     {
-     "fonte": 717,
+     "fonte": 813,
      "local": "PDF da ficha, p. 1 — velocidade de desenvolvimento rápida"
     }
    ]
   },
   "calcada": {
-   "valor": "apta",
+   "valor": "nao_recomendada",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
-     "local": "pdf p. 32, Tabela 06 — espécies de grande porte consagradas"
+     "fonte": 846,
+     "local": "Anexo V (PDF p. 10): espécie arbórea não recomendada: inadequada, galho quebradiço"
     },
     {
-     "fonte": 231,
-     "local": "pdf p. 143, Quadro 6 — espécies indicadas para plantio viário, porte grande (mais de 12 m)"
+     "fonte": 345,
+     "local": "pdf p. 292, Paisagístico — não indicada para arborização urbana por causa do porte"
     }
    ]
   },
   "sob_fiacao": {
    "valor": false,
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 231,
+     "fonte": 274,
      "local": "pdf p. 154, Tabela 31 — onde há fiação, só espécies de pequeno porte; a canafístula é de porte grande (pdf p. 143, Quadro 6)"
+    },
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 3 (grande porte), PDF p. 50: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+    },
+    {
+     "fonte": 183,
+     "local": "p. 20 a 23: Tabela 1, porte grande, e Figura 10: sob a rede comum, só pequeno porte"
+    },
+    {
+     "fonte": 270,
+     "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
     }
    ]
   },
@@ -215,11 +227,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 288, Solos — fertilidade média a alta, boa drenagem; evitar solos rasos, pedregosos ou muito úmidos"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "pdf p. 634 — solo fértil e bem drenado"
     }
    ]
@@ -229,7 +241,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 290, Hábito — poda corretiva e desramas periódicas"
     }
    ]
@@ -242,11 +254,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 289 — sementes (com dormência) e estacas de raiz"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "pdf p. 634 — também por propagação vegetativa"
     }
    ]
@@ -264,7 +276,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 286 — setembro a março em SP, outubro a março no RJ e em SC, dezembro a março no RS e no PR; março a agosto em PE"
     }
    ]
@@ -284,7 +296,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 286 — abril a outubro no RS, abril a agosto no PR, junho a agosto em SC, maio a dezembro em SP"
     }
    ]
@@ -299,11 +311,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 58,
+     "fonte": 67,
      "local": "listas completas de plantas tóxicas para cães e para gatos, consultadas em 23/12/2026: espécie e gênero Peltophorum ausentes"
     },
     {
-     "fonte": 897,
+     "fonte": 1011,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: espécie e gênero Peltophorum ausentes"
     }
    ]
@@ -321,7 +333,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1590,
+     "fonte": 1817,
      "local": "pdf pp. 6-7 e 16 — visitantes das flores em Dourados, MS; as três primeiras são os polinizadores legítimos"
     }
    ]
@@ -341,18 +353,22 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Fica muito grande e precisa de bastante espaço. A Embrapa não a indica para rua, por causa do porte, e a CPFL a indica para praças e parques."
+    "texto": "Fica muito grande e precisa de bastante espaço. A Embrapa não a indica para rua, por causa do porte, Joinville não a recomenda, porque os galhos quebram fácil, e a CPFL a indica para praças e parques."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 295,
+    "fonte": 345,
     "local": "pdf p. 292, Paisagístico — não indicada para arborização urbana por causa do porte"
    },
    {
-    "fonte": 220,
+    "fonte": 260,
     "local": "pdf p. 20 — 20 m, para praças e parques"
+   },
+   {
+    "fonte": 846,
+    "local": "Anexo V (PDF p. 10), item 22: inadequada, galho quebradiço"
    }
   ]
  },
@@ -361,15 +377,15 @@
    "nome": "acácia-amarela",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "pdf p. 634"
     },
     {
-     "fonte": 717,
+     "fonte": 813,
      "local": "PDF da ficha, p. 1"
     }
    ]
@@ -378,7 +394,7 @@
    "nome": "amendoim",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -387,7 +403,7 @@
    "nome": "amendoim-falso",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -396,7 +412,7 @@
    "nome": "amendoim-bravo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -405,7 +421,7 @@
    "nome": "angico-bravo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -414,7 +430,7 @@
    "nome": "angico",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -423,7 +439,7 @@
    "nome": "angico-amarelo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -432,7 +448,7 @@
    "nome": "angico-cangalha",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -441,7 +457,7 @@
    "nome": "angico-vermelho",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -450,7 +466,7 @@
    "nome": "camurça",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -459,7 +475,7 @@
    "nome": "curucaia",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -468,7 +484,7 @@
    "nome": "monjoleiro",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -477,7 +493,7 @@
    "nome": "pororoca",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -486,7 +502,7 @@
    "nome": "barbatimão",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -495,7 +511,7 @@
    "nome": "cambuí",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -504,7 +520,7 @@
    "nome": "favinha",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -513,7 +529,7 @@
    "nome": "canela-de-veado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -522,7 +538,7 @@
    "nome": "caobi",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -531,11 +547,11 @@
    "nome": "cássia-amarela",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "pdf p. 507"
     }
    ]
@@ -544,11 +560,11 @@
    "nome": "faveiro",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     },
     {
-     "fonte": 717,
+     "fonte": 813,
      "local": "PDF da ficha, p. 1"
     }
    ]
@@ -557,7 +573,7 @@
    "nome": "jacarandá-de-flor-amarela",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -566,7 +582,7 @@
    "nome": "madeira-nova",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -575,7 +591,7 @@
    "nome": "pau-vermelho",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -584,7 +600,7 @@
    "nome": "tamboril",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -593,7 +609,7 @@
    "nome": "tamboril-branco",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]
@@ -602,7 +618,7 @@
    "nome": "tamburi",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "pdf p. 285"
     }
    ]

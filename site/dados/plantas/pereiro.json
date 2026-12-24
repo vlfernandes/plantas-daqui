@@ -42,7 +42,7 @@
  "borboletas": true,
  "pets_sem_relatos": false,
  "calcada_fio_ok": false,
- "calcada_largura_min": null,
+ "calcada_largura_min": 3.0,
  "fauna": 1,
  "ameacada": null,
  "endemica": false,
@@ -67,7 +67,7 @@
   "peroba-paulista",
   "trevo"
  ],
- "resumo": "Árvore da Caatinga e do Cerrado, de porte pequeno a médio e copa bonita, que se enche de flores brancas muito perfumadas, sobretudo à noite. Os frutos secos se abrem em forma de coração e ficam presos aos galhos. Aguenta seca forte e cresce devagar: boa escolha para jardins ensolarados de clima quente, longe de criação de cabras, ovelhas e vacas.",
+ "resumo": "Árvore da Caatinga e do Cerrado, de porte pequeno a médio e copa bonita, que se enche de flores brancas muito perfumadas, sobretudo à noite. Os frutos secos se abrem em forma de coração e ficam presos aos galhos. Aguenta seca forte e cresce devagar: boa escolha para jardins ensolarados de clima quente. Atenção: causa aborto em cabras que comem a planta.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345575940/medium.jpeg",
@@ -138,39 +138,30 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 452, Características Silviculturais (heliófila) e Sistemas de plantio (plantar a pleno sol)"
     },
     {
-     "fonte": 1483,
+     "fonte": 1702,
      "local": "PDF p. 83-86 (impressas 81-84), item 4.3.5 Pereiro: aos 105 dias, mudas a pleno sol mais altas, com mais raiz e melhor índice de qualidade que as de estufa"
     }
    ]
   },
   "rega": {
-   "valor": "pouca",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 301,
-     "local": "p. 451, Clima: xerófila, altamente resistente a estiagens fortes e prolongadas"
-    },
-    {
-     "fonte": 1483,
-     "local": "PDF p. 23 (impressa 21): adaptada a condições muito severas de seca"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "porte_m": {
    "valor": 8.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 805,
+     "fonte": 908,
      "local": "p. 101, guia de espécies para arborização urbana, item 3.2: médio porte, 7 a 8 m de altura"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464, Plantio (altura quando adulta: até 8 m)"
     }
    ]
@@ -185,39 +176,49 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 452, Crescimento e Produção"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464, Plantio (velocidade relativa de crescimento: lento)"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "apta",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 707,
+     "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+    }
+   ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": true,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 707,
+     "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 453, Paisagístico (paisagismo em geral e arborização urbana)"
     },
     {
-     "fonte": 392,
+     "fonte": 448,
      "local": "PDF p. 18 (impressa 17), Tabela 1: recomendada para arborização urbana (com o nome 'pereira')"
     },
     {
-     "fonte": 805,
+     "fonte": 908,
      "local": "p. 101, guia de espécies para arborização urbana, item 3.2"
     }
    ]
@@ -230,15 +231,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464, Plantio (solo ou substrato: bem-drenado fértil)"
     },
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 451, Solos (na natureza, solos rasos, argilosos, entre pedras e rochedos)"
     },
     {
-     "fonte": 1483,
+     "fonte": 1702,
      "local": "PDF p. 23 (impressa 21): solos rasos ou pedregosos"
     }
    ]
@@ -255,15 +256,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 451-452, Tecnologia de Sementes e Produção de Mudas"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464, Plantio (mudas e semeadura direta)"
     },
     {
-     "fonte": 1683,
+     "fonte": 1911,
      "local": "PDF p. 16-17 (impressas 15-16), Produção de mudas de pereiro"
     }
    ]
@@ -282,19 +283,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 448-449, Floração: ago-set em MG; set no PI; set-nov na BA; out-nov no DF; nov em AL e no PI; out-mar no CE; dez-mar em PE; jan no RN"
     },
     {
-     "fonte": 805,
+     "fonte": 908,
      "local": "p. 143, Tabela 4: out-nov (RN)"
     },
     {
-     "fonte": 1683,
+     "fonte": 1911,
      "local": "PDF p. 17 (impressa 16), Calendário sazonal de coleta: início entre out e nov"
     },
     {
-     "fonte": 1237,
+     "fonte": 1387,
      "local": "PDF p. 37 (impressa 36), Fenologia reprodutiva: início de nov a fim de fev, mais forte em dez-jan (Cariri da PB)"
     }
    ]
@@ -310,19 +311,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 449, Frutificação (frutos maduros): ago-set no DF, ago-out no CE, dez-jan em MG"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 809, tabela de atributos: coleta de sementes ago-set"
     },
     {
-     "fonte": 805,
+     "fonte": 908,
      "local": "p. 143, Tabela 4: ago-set (RN)"
     },
     {
-     "fonte": 1683,
+     "fonte": 1911,
      "local": "PDF p. 17 (impressa 16): ago-set"
     }
    ]
@@ -358,7 +359,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1237,
+     "fonte": 1387,
      "local": "PDF p. 40-41 (impressas 39-40), Visitantes florais; PDF p. 64 (impressa 63), Tabela 3; PDF p. 50 (impressa 49): a lagarta de Callionima grisescens se alimenta da planta"
     }
    ]
@@ -368,11 +369,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "A planta causa abortos em cabras e, provavelmente, também em ovelhas e vacas. Não plante onde há criação desses animais nem deixe galhos podados ao alcance deles."
+    "texto": "A planta causa abortos em cabras e, provavelmente, também em ovelhas e vacas. O risco vem de comer a planta."
    },
    {
     "tipo": "outro",
-    "texto": "As flores não têm néctar e, em teste de laboratório, abelhas que comeram pó das flores viveram menos. Não é boa escolha para alimentar colmeias."
+    "texto": "As flores não têm néctar e, em teste de laboratório, abelhas que comeram pó das flores viveram menos."
    },
    {
     "tipo": "outro",
@@ -386,31 +387,31 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1376,
+    "fonte": 1582,
     "local": "resumo: causa aborto ou natimortos em cabras e, muito provavelmente, em ovelhas e bovinos no semiárido do Nordeste"
    },
    {
-    "fonte": 797,
+    "fonte": 896,
     "local": "resumo: casos espontâneos de aborto após comer a planta, só em cabras"
    },
    {
-    "fonte": 1404,
+    "fonte": 1619,
     "local": "p. 1262 (PDF p. 4), discussão: o pereiro causa perda embrionária, aborto e morte perinatal em cabras (cita Medeiros et al. 2004)"
    },
    {
-    "fonte": 1115,
+    "fonte": 1254,
     "local": "PDF p. 1-2, resumo e introdução: apontado como causa de abortos em caprinos e, por produtores, em ovinos e bovinos; experimento sem efeito em ovelhas e inconclusivo em cabras"
    },
    {
-    "fonte": 1484,
+    "fonte": 1703,
     "local": "p. 1, resumo (sobrevivência menor de Apis mellifera com 0,25 a 1% de pó de flores na dieta)"
    },
    {
-    "fonte": 1237,
+    "fonte": 1387,
     "local": "PDF p. 8, resumo (flores sem néctar)"
    },
    {
-    "fonte": 301,
+    "fonte": 351,
     "local": "p. 448, Forma biológica (decídua; em alguns lugares conserva as folhas); p. 452, Características Silviculturais (não tolera baixas temperaturas)"
    }
   ]
@@ -420,7 +421,7 @@
    "nome": "pereiro-do-sertão",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -429,11 +430,11 @@
    "nome": "pereiro-branco",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464"
     }
    ]
@@ -442,7 +443,7 @@
    "nome": "pereiro-preto",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -451,11 +452,11 @@
    "nome": "pereiro-vermelho",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464"
     }
    ]
@@ -464,11 +465,11 @@
    "nome": "pereiro-de-saia",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464"
     }
    ]
@@ -477,7 +478,7 @@
    "nome": "pau-pereira",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -486,7 +487,7 @@
    "nome": "pau-pereiro",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -495,7 +496,7 @@
    "nome": "pereira",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -504,7 +505,7 @@
    "nome": "pereira-preta",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -513,7 +514,7 @@
    "nome": "pereira-roxa",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -522,7 +523,7 @@
    "nome": "piquiá-preto",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -531,7 +532,7 @@
    "nome": "peroba",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -540,11 +541,11 @@
    "nome": "peroba-rosa",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464"
     }
    ]
@@ -553,7 +554,7 @@
    "nome": "peroba-branca",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     }
    ]
@@ -562,11 +563,11 @@
    "nome": "peroba-paulista",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     },
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 23497"
     }
    ]
@@ -575,11 +576,11 @@
    "nome": "trevo",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 447"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 464"
     }
    ]

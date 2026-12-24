@@ -35,9 +35,9 @@
  "abelhas": false,
  "aves": true,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
- "calcada_largura_min": null,
+ "calcada_largura_min": 3.0,
  "fauna": 3,
  "ameacada": null,
  "endemica": false,
@@ -134,11 +134,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 305, Características Silviculturais (espécie heliófila; pode ser plantada a pleno sol, melhor em plantio misto a pleno sol)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 214, Plantio (tolerância à sombra: não)"
     }
    ]
@@ -153,7 +153,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 247 (pdf p. 248), cap. Hymenaea stigonocarpa, Características botânicas (árvore de até 10 m de altura)"
     }
    ]
@@ -168,35 +168,45 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 305, Crescimento e Produção (crescimento lento)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 214, Plantio (velocidade relativa de crescimento: lento)"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "apta",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1264,
+     "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+    }
+   ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1264,
+     "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 305, Métodos de regeneração (plantio puro ou misto, a pleno sol)"
     },
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 81 (pdf p. 83), ficha 49 Jatobá-do-cerrado (mudas prontas para plantio no campo em 10 a 12 meses; recomendada para semeadura direta em campo)"
     }
    ]
@@ -210,15 +220,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 304, Solos (solos secos e de fertilidade química baixa, mas sempre bem drenados)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 214, Plantio (solo ou substrato: bem-drenado pouco fértil)"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248 (pdf p. 249), Habitat (solos secos, muitas vezes de baixa fertilidade)"
     }
    ]
@@ -228,7 +238,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 305, Características Silviculturais, Hábito (desrama natural deficiente; precisa de podas periódicas de condução e dos galhos para formar fuste — contexto silvicultural)"
     }
    ]
@@ -241,19 +251,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 251 (pdf p. 252), Propagação (por sementes, a mais utilizada; exige quebra de dormência)"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 304–305, Produção de Mudas (semeadura em saco ou tubete, ou direta no campo; propagação vegetativa: pega de estacas de raiz)"
     },
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 81 (pdf p. 83), ficha 49 (escarificação mecânica e semeadura em recipientes)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 139 (pdf p. 137), Cultivo (fácil por semente; pega de estaca de raiz)"
     }
    ]
@@ -271,11 +281,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 250 (pdf p. 251), Aspectos ecológicos (floração de outubro a abril, ápice de dezembro a março; Centro-Oeste/DF, Almeida et al. 1998)"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 302, Floração (outubro a abril no DF, citando o mesmo Almeida et al. 1998; set–out em SP; out–dez em MS; dezembro no PI)"
     }
    ]
@@ -290,11 +300,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 250 (pdf p. 251), Aspectos ecológicos (frutificação de abril a julho, frutos maduros a partir de julho; DF, Almeida et al. 1998)"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 302, Frutificação (frutos maduros de abril a julho no DF, citando o mesmo Almeida et al. 1998; julho a novembro em MS; agosto em MG)"
     }
    ]
@@ -304,32 +314,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 115 (pdf p. 116), cap. 5 Alimentícias, Tabela 1 (espécies tradicionalmente consumidas como alimento no Centro-Oeste); p. 117 (pdf p. 118), Tabela 2 (espécies alimentícias priorizadas); p. 249 (pdf p. 250) (polpa farinácea consumida ao natural ou em mingau, farinha para biscoitos, pães e bolos)"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 305, Alimentação humana (polpa farinácea consumida in natura, em geleia, licor e farinha; citada sob o sinônimo H. chapadensis)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 139 (pdf p. 137), Utilização (endocarpo comestível, cru ou cozido com leite; fornece farinha)"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' (985 entradas) e 'to Cats' (983), consultadas em 20/12/2026: Hymenaea (espécie e gênero) e jatobá ausentes; os 'locust' listados são outros gêneros (Robinia, Gleditsia, Ceratonia)"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Hymenaea ausente (única Fabaceae listada é Abrus precatorius; lista não exaustiva)"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -344,7 +345,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 139 (pdf p. 137), Utilização (fruto é alimento de fauna: periquitos, papagaios, bugio, roedores, lobinho e insetos; espécies não identificadas)"
     }
    ]
@@ -360,13 +361,21 @@
    {
     "tipo": "outro",
     "texto": "Não tolera frio forte."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Na rua, precisa de calçada de pelo menos 2,4 m e longe da fiação comum, segundo o plano de Palmas."
    }
   ],
-  "confianca": "uma_fonte",
+  "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 297,
+    "fonte": 347,
     "local": "p. 305, Características Silviculturais (não tolera baixas temperaturas)"
+   },
+   {
+    "fonte": 1264,
+    "local": "p. 65, Quadro 9: calçada a partir de 2,4 m"
    }
   ]
  },
@@ -375,11 +384,11 @@
    "nome": "jataí-do-campo",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -388,11 +397,11 @@
    "nome": "jataí-do-piauí",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -401,11 +410,11 @@
    "nome": "jatobá-da-serra",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -414,11 +423,11 @@
    "nome": "jatobá-de-caatinga",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -427,11 +436,11 @@
    "nome": "jatobá-de-casca-fina",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -440,11 +449,11 @@
    "nome": "jatobeira",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -453,11 +462,11 @@
    "nome": "jitaé",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -466,11 +475,11 @@
    "nome": "jutaí",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -479,11 +488,11 @@
    "nome": "jutaicica",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -492,15 +501,15 @@
    "nome": "jatobá-capão",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 248"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 214"
     }
    ]
@@ -509,11 +518,11 @@
    "nome": "jatobá-de-vaqueiro",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 214"
     }
    ]
@@ -522,11 +531,11 @@
    "nome": "jatobaí",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 214"
     }
    ]
@@ -535,11 +544,11 @@
    "nome": "jatobeiro",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 137"
     }
    ]
@@ -548,7 +557,7 @@
    "nome": "jatobá-açu",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -557,7 +566,7 @@
    "nome": "jatobá-do-campo",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]
@@ -566,7 +575,7 @@
    "nome": "jutaé",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 301"
     }
    ]

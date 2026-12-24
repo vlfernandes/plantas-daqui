@@ -36,7 +36,7 @@
  "abelhas": true,
  "aves": true,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -130,35 +130,22 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 508, Características Silviculturais (espécie heliófila)"
     }
    ]
   },
   "rega": {
-   "valor": "pouca",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 300,
-     "local": "p. 509, Plantio com finalidade ambiental (altamente resistente a prolongados períodos de estiagem, graças às túberas)"
-    },
-    {
-     "fonte": 859,
-     "local": "p. 18–19 (pdf p. 10), Umbuzeiro (raízes tuberosas armazenam água e permitem resistir a longos períodos de seca)"
-    },
-    {
-     "fonte": 435,
-     "local": "p. 2 (túberas/xilopódios são órgãos de reserva de água que tornam o umbuzeiro resistente à seca)"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "porte_m": {
    "valor": 10.0,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 769,
+     "fonte": 868,
      "local": "p. 57 (pdf p. 4), árvore de pequeno porte, com 4–10 m de altura"
     }
    ]
@@ -173,11 +160,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 508, Crescimento e Produção (crescimento lento)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 442, ficha Spondias tuberosa (velocidade relativa de crescimento: lento)"
     }
    ]
@@ -197,11 +184,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 435,
+     "fonte": 499,
      "local": "p. 3 (plantio em covas espaçadas de 10 m)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 308 (pdf p. 309), plantio de mudas em covas de 40x40x40 cm; p. 311 (pdf p. 312), espaçamento de 8x8 m no banco de germoplasma"
     }
    ]
@@ -215,15 +202,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 507, Solos (mais abundante em solos arenosos profundos)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 442, ficha Spondias tuberosa (solo bem-drenado fértil)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 307 (pdf p. 308), desenvolve-se bem na maioria dos solos, exceto os com problemas de encharcamento"
     }
    ]
@@ -233,11 +220,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 508, Características Silviculturais — Hábito (poda de condução e de galhos)"
     },
     {
-     "fonte": 435,
+     "fonte": 499,
      "local": "p. 3, Tratos culturais (poda de formação; eliminar brotos abaixo do enxerto)"
     }
    ]
@@ -250,19 +237,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 435,
+     "fonte": 499,
      "local": "p. 2 (propagado por sementes, estaquia e enxertia; estaquia não forma xilopódios)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 307–309 (pdf p. 308–310), Propagação (sementes, enxertia, estaquia, micropropagação)"
     },
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 508, Produção de Mudas (semeadura; propagação vegetativa irregular por estaca)"
     },
     {
-     "fonte": 1572,
+     "fonte": 1797,
      "local": "p. 73–74, Modos de propagação (enxertia, estaquia e sementes)"
     }
    ]
@@ -275,15 +262,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 307 (pdf p. 308) (floração de setembro a outubro; Semiárido)"
     },
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 506, Floração (setembro na Bahia; outubro a fevereiro em Pernambuco; período comum às duas fontes: set–out)"
     },
     {
-     "fonte": 769,
+     "fonte": 868,
      "local": "p. 68 (out–fev no Sertão de PE e PB; jan–mar no Agreste de PE; setembro na BA)"
     }
    ]
@@ -299,15 +286,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 307 (pdf p. 308) (frutificação de novembro a março)"
     },
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 506, Frutificação (frutos maduros de novembro a março, em Pernambuco)"
     },
     {
-     "fonte": 769,
+     "fonte": 868,
      "local": "p. 68 (frutificação na estação chuvosa, de novembro a março)"
     }
    ]
@@ -317,32 +304,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 508, Aproveitamento alimentar (frutos comestíveis; polpa em doces, sucos e umbuzada)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 305 (pdf p. 306), Uso econômico (frutos consumidos in natura e processados)"
     },
     {
-     "fonte": 859,
+     "fonte": 967,
      "local": "p. 18–19 (pdf p. 10), Umbuzeiro (frutos comestíveis muito apreciados)"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 20/12/2026: Spondias/umbu/hog plum/mombin não constam entre as tóxicas, nem outra Anacardiaceae"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela Plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Spondias e Anacardiaceae não constam"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -359,15 +337,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 769,
+     "fonte": 868,
      "local": "p. 70–72 (visitantes florais na BA e PB: A. mellifera, T. spinipes, F. doederleini, D. opacus, S. postica flavisetis, T. fuscipennis, T. pediculana, Xylocopa cf. frontalis); p. 57 (nome popular abelha-branca)"
     },
     {
-     "fonte": 859,
+     "fonte": 967,
      "local": "p. 18–19 (pdf p. 10), Umbuzeiro (principais polinizadores: abelhas sem ferrão dos gêneros Scaptotrigona, Trigona e Frieseomelitta)"
     },
     {
-     "fonte": 1370,
+     "fonte": 1573,
      "local": "p. 44 (pdf p. 1): umbuzeiro entre as plantas que a mandaçaia visita para obter alimento, região de Petrolina-Juazeiro"
     }
    ]
@@ -379,7 +357,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 175,
+     "fonte": 212,
      "local": "resumo (Petrolina-PE): o cancão é o pássaro mais frequente no umbuzeiro, comendo frutos verdes e o embrião das sementes — atua como predador, não dispersor"
     }
    ]
@@ -401,15 +379,15 @@
    "nota": "Uma das mais produtivas e de frutos maiores (57 a 61 g em média) no ensaio de Petrolina (PE).",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 36783"
     },
     {
-     "fonte": 1441,
+     "fonte": 1662,
      "local": "p. 21"
     },
     {
-     "fonte": 315,
+     "fonte": 366,
      "local": "p. 5"
     }
    ]
@@ -419,15 +397,15 @@
    "nota": "Ficou entre as mais produtivas no ensaio de Petrolina (PE).",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 36795"
     },
     {
-     "fonte": 1441,
+     "fonte": 1662,
      "local": "p. 21"
     },
     {
-     "fonte": 315,
+     "fonte": 366,
      "local": "p. 5"
     }
    ]
@@ -437,15 +415,15 @@
    "nota": "Ficou entre as mais produtivas no ensaio de Petrolina (PE).",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 36796"
     },
     {
-     "fonte": 1441,
+     "fonte": 1662,
      "local": "p. 21"
     },
     {
-     "fonte": 315,
+     "fonte": 366,
      "local": "p. 5"
     }
    ]
@@ -455,15 +433,15 @@
    "nota": "Uma das que deram frutos maiores (57 a 61 g em média) no ensaio de Petrolina (PE).",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 36797"
     },
     {
-     "fonte": 1441,
+     "fonte": 1662,
      "local": "p. 21"
     },
     {
-     "fonte": 315,
+     "fonte": 366,
      "local": "p. 5"
     }
    ]
@@ -473,11 +451,11 @@
    "nota": "Umbuzeiros de frutos de cerca de 100 g ou mais, umas cinco vezes o tamanho comum; plantam-se mudas enxertadas.",
    "citacoes": [
     {
-     "fonte": 427,
+     "fonte": 489,
      "local": "p. 2"
     },
     {
-     "fonte": 491,
+     "fonte": 561,
      "local": "p. 124, 160 e 161"
     }
    ]
@@ -488,11 +466,11 @@
    "nome": "imbu",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 505"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 305"
     }
    ]
@@ -501,11 +479,11 @@
    "nome": "ambu",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 505"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 305"
     }
    ]
@@ -514,11 +492,11 @@
    "nome": "embu",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 505"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 305"
     }
    ]
@@ -527,11 +505,11 @@
    "nome": "ombu",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 505"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 305"
     }
    ]
@@ -540,7 +518,7 @@
    "nome": "ombuzeiro",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 305"
     }
    ]
@@ -549,7 +527,7 @@
    "nome": "jique",
    "citacoes": [
     {
-     "fonte": 1572,
+     "fonte": 1797,
      "local": "p. 72"
     }
    ]

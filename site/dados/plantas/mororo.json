@@ -38,7 +38,7 @@
  "abelhas": true,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 2,
@@ -77,35 +77,26 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 381, Características Silviculturais (espécie heliófila) e Sistemas de plantio (pode ser plantada a pleno sol)"
     }
    ]
   },
   "rega": {
-   "valor": "pouca",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 301,
-     "local": "p. 380, Clima (deficiência hídrica forte a muito forte na área de ocorrência; chuva anual a partir de 260 mm) e Solos (espécie xerófila)"
-    },
-    {
-     "fonte": 1154,
-     "local": "p. 491 (pdf p. 492), cap. Forrageiras, Situação de conservação (populações aumentaram sob secas recorrentes; adaptação para tolerar o ambiente seco)"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "porte_m": {
    "valor": 5.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 832 (pdf p. 833), cap. Medicinais, Características botânicas (arvoreta com aproximadamente 5 m de altura)"
     },
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 381, Tabela 22 (plantio misto em Rolândia, PR: altura média de 5,4 m aos 8 anos)"
     }
    ]
@@ -120,7 +111,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 381, Crescimento e Produção (crescimento lento)"
     }
    ]
@@ -130,7 +121,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 382, Produtos e Utilizações — Paisagístico (recomendada para arborização de ruas estreitas e sob rede elétrica; ornamental em parques e jardins)"
     }
    ]
@@ -140,7 +131,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 382, Produtos e Utilizações — Paisagístico (recomendada para arborização de ruas estreitas e sob rede elétrica)"
     }
    ]
@@ -150,7 +141,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 381, Sistemas de plantio (a pleno sol, em plantio misto e em linhas) e SAFs (cercas vivas); p. 382, Paisagístico (parques, jardins e arborização de ruas)"
     }
    ]
@@ -164,7 +155,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 380, Solos (suporta solos pedregosos de textura argilosa ou arenosa; cresce mais em solo fértil e argiloso, pH 5,9 a 6,9)"
     }
    ]
@@ -174,7 +165,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 381, Hábito (muito bifurcada, sem desrama natural; precisa de poda de condução e dos galhos)"
     }
    ]
@@ -187,11 +178,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 380–381, Tecnologia de Sementes e Produção de Mudas (semeadura; escarificação com lixa) e Propagação vegetativa (propaga-se facilmente por estacas de brotações de raízes e de cepas)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 490–491 (pdf p. 491–492), cap. Forrageiras, Propagação (por sementes; escarificação com lixa); p. 835 (pdf p. 836), cap. Medicinais, Propagação (sementes ou micropropagação). Estaquia só no Espécies Arbóreas"
     }
    ]
@@ -208,11 +199,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 378, Floração (outubro a dezembro no Ceará; fevereiro a março em Alagoas)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 834 (pdf p. 835), cap. Medicinais, Aspectos ecológicos (floração curta, de fevereiro a abril, segundo Leite & Machado 2010; região não indicada); p. 490 (pdf p. 491), fase reprodutiva na estação chuvosa"
     }
    ]
@@ -229,7 +220,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 378, Frutificação (frutos maduros em dezembro em Sergipe; fevereiro a abril em Pernambuco; maio a junho em Alagoas)"
     }
    ]
@@ -240,18 +231,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list, 985 entradas; cats-plant-list, 983 entradas), consultadas em 21/12/2026: Bauhinia, mororó e orchid tree ausentes; reconferida na revisão de 21/12/2026: Bauhinia ausente"
-    },
-    {
-     "fonte": 897,
-     "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' (tabela de Abrus a Zamia), consultada em 21/12/2026: Bauhinia ausente; da família Fabaceae aparece só Abrus precatorius (outro gênero); reconferida na revisão de 21/12/2026: Bauhinia ausente"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -260,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 378, Vetor de polinização (flores dão néctar e pólen para mamangavas, Xylocopa spp.); p. 381, Apícola (potencial apícola)"
     }
    ]
@@ -286,7 +268,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 301,
+    "fonte": 351,
     "local": "p. 381, Sistemas agroflorestais (arbusto espinhoso na idade adulta, recomendado para cercas vivas)"
    }
   ]
@@ -296,15 +278,15 @@
    "nome": "pata-de-vaca",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 489"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 833"
     },
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 377"
     }
    ]
@@ -313,15 +295,15 @@
    "nome": "unha-de-vaca",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 489"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 833"
     },
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 377"
     }
    ]
@@ -330,11 +312,11 @@
    "nome": "miroró",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 833"
     },
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 377"
     }
    ]
@@ -343,7 +325,7 @@
    "nome": "unha-de-boi",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 377"
     }
    ]
@@ -352,7 +334,7 @@
    "nome": "mororó-verdadeiro",
    "citacoes": [
     {
-     "fonte": 301,
+     "fonte": 351,
      "local": "p. 377"
     }
    ]
@@ -361,7 +343,7 @@
    "nome": "unha-de-vaca-mororó",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 23537"
     }
    ]

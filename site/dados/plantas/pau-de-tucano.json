@@ -38,7 +38,7 @@
  "borboletas": true,
  "pets_sem_relatos": true,
  "calcada_fio_ok": false,
- "calcada_largura_min": 5.0,
+ "calcada_largura_min": null,
  "fauna": 5,
  "ameacada": null,
  "endemica": false,
@@ -71,7 +71,7 @@
   "coxa-de-frango",
   "rabo-de-arara"
  ],
- "resumo": "Árvore do Cerrado e da Mata Atlântica que fica coberta de cachos de flores amarelas por um longo período, chamando atenção de longe. Atrai abelhas e borboletas, gosta de sol e serve para calçadas largas, praças e jardins, mas cresce devagar.",
+ "resumo": "Árvore do Cerrado e da Mata Atlântica que fica coberta de cachos de flores amarelas por um longo período, chamando atenção de longe. Atrai abelhas e borboletas, gosta de sol e pode ser usada em paisagismo, mas cresce devagar.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343675205/medium.jpeg",
@@ -142,11 +142,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 439, Características Silviculturais (espécie heliófila; pode ser plantada a pleno sol)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum, Plantio (tolerância à sombra: não)"
     }
    ]
@@ -161,7 +161,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "p. 72 (pdf p. 70), Anexo I (espécies indicadas para calçada), Porte Médio — Pau-de-tucano 8-12 m; Anexo II, Médio Porte, p. 92 (pdf p. 90): 8-12 m, copa globosa, perenifólia, flores amarelas"
     }
    ]
@@ -176,31 +176,26 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 439, Produção de Mudas (desenvolvimento das mudas é lento) e Crescimento e Produção (crescimento no campo muito lento)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum (velocidade relativa de crescimento: lento); tabela de atributos p. 834"
     }
    ]
   },
   "calcada": {
-   "valor": "apta",
-   "confianca": "uma_fonte",
-   "citacoes": [
-    {
-     "fonte": 1498,
-     "local": "Anexo I (lista de árvores — espécies indicadas para arborização de calçada), Porte Médio, espécies potenciais: Pau-de-tucano 8-12 m, p. 72 impressa (pdf p. 70); também na Tabela 05 (Médio Porte, potenciais, Chave Arborizar), p. 34 impressa (pdf p. 32)"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "sob_fiacao": {
    "valor": false,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "PDF p. 32 — Tabela 05 potencial"
     }
    ]
@@ -219,11 +214,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum (solo ou substrato: bem-drenado fértil); tabela de atributos p. 834 (BDF)"
     },
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 438, Solos (indiferente às condições físicas e químicas do solo; ocorre em cerrados pobres, de textura arenosa)"
     }
    ]
@@ -240,15 +235,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 439, Sementes e Produção de Mudas (semeadura direta em saquinhos ou tubetes; emergência em 20 a 60 dias)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum, Sementes e Plantio (por mudas ou semeadura direta)"
     },
     {
-     "fonte": 679,
+     "fonte": 776,
      "local": "pdf p. 65 (impressa p. 127), ficha Vochysia tucanorum: germinação 15%, tratamento escarificação mecânica"
     }
    ]
@@ -262,11 +257,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 436, Floração: novembro a janeiro no Estado de São Paulo (jul–jan no DF, set–fev em MG, nov–jul no PR)"
     },
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo II, Médio Porte, p. 93 (pdf p. 91), coluna Época de floração da linha Vochysia tucanorum (conferida pela posição na tabela do PDF): nov–mar, São Paulo"
     }
    ]
@@ -280,7 +275,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 436, Frutificação: frutos maduros de agosto a outubro em Minas Gerais (março a setembro no Paraná)"
     }
    ]
@@ -295,11 +290,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 58,
+     "fonte": 67,
      "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: Vochysia, pau-de-tucano e família Vochysiaceae ausentes"
     },
     {
-     "fonte": 897,
+     "fonte": 1011,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Vochysia e família Vochysiaceae ausentes"
     }
    ]
@@ -311,15 +306,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 436, Vetor de polinização (essencialmente abelhas e outros insetos pequenos); p. 439, Apícola (planta melífera)"
     },
     {
-     "fonte": 1500,
+     "fonte": 1719,
      "local": "pdf p. 96, apêndice de espécies vegetais atrativas à fauna, árvores: Vochysia tucanorum, pau-de-tucano — abelhas e borboletas"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum (polinização: abelhas, beija-flores, borboletas)"
     }
    ]
@@ -331,7 +326,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum (polinização: abelhas, beija-flores, borboletas)"
     }
    ]
@@ -343,11 +338,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1500,
+     "fonte": 1719,
      "local": "pdf p. 96, apêndice de espécies vegetais atrativas à fauna, árvores: Vochysia tucanorum, pau-de-tucano — abelhas e borboletas"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804, ficha Vochysia tucanorum (polinização: abelhas, beija-flores, borboletas)"
     }
    ]
@@ -363,7 +358,7 @@
    "nome": "louro-cajueiro",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -372,7 +367,7 @@
    "nome": "pau-de-leite",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -381,7 +376,7 @@
    "nome": "angélica",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -390,7 +385,7 @@
    "nome": "pau-doce",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -399,7 +394,7 @@
    "nome": "bico-de-papagaio",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -408,11 +403,11 @@
    "nome": "cambará",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804"
     }
    ]
@@ -421,7 +416,7 @@
    "nome": "caixeta",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -430,11 +425,11 @@
    "nome": "caxuta",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804"
     }
    ]
@@ -443,7 +438,7 @@
    "nome": "congonha-de-flor-amargosa",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -452,7 +447,7 @@
    "nome": "congonha-murici",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -461,7 +456,7 @@
    "nome": "flor-de-tucano",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -470,7 +465,7 @@
    "nome": "pau-de-vinho",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -479,7 +474,7 @@
    "nome": "vinhático",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -488,11 +483,11 @@
    "nome": "cinzeiro",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804"
     }
    ]
@@ -501,7 +496,7 @@
    "nome": "camaçari",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -510,7 +505,7 @@
    "nome": "vinheiro-falso",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -519,7 +514,7 @@
    "nome": "rabo-de-tucano",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -528,7 +523,7 @@
    "nome": "vinheiro-do-mato",
    "citacoes": [
     {
-     "fonte": 297,
+     "fonte": 347,
      "local": "p. 435"
     }
    ]
@@ -537,7 +532,7 @@
    "nome": "tucaneira",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 804"
     }
    ]
@@ -546,11 +541,11 @@
    "nome": "fruta-de-tucano",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 834"
     },
     {
-     "fonte": 536,
+     "fonte": 611,
      "local": "verbete"
     }
    ]
@@ -559,7 +554,7 @@
    "nome": "cinzeira",
    "citacoes": [
     {
-     "fonte": 231,
+     "fonte": 274,
      "local": "p. 220"
     }
    ]
@@ -568,7 +563,7 @@
    "nome": "vinheiro",
    "citacoes": [
     {
-     "fonte": 536,
+     "fonte": 611,
      "local": "verbete"
     }
    ]
@@ -577,7 +572,7 @@
    "nome": "coxa-de-frango",
    "citacoes": [
     {
-     "fonte": 536,
+     "fonte": 611,
      "local": "verbete"
     }
    ]
@@ -586,7 +581,7 @@
    "nome": "rabo-de-arara",
    "citacoes": [
     {
-     "fonte": 536,
+     "fonte": 611,
      "local": "verbete"
     }
    ]

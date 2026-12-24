@@ -31,7 +31,7 @@
  "abelhas": true,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 2,
@@ -111,7 +111,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 356 impressa (PDF p. 358), Características Silviculturais: heliófila; só tolera sombra fraca quando jovem"
     }
    ]
@@ -126,7 +126,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1509,
+     "fonte": 1728,
      "local": "ficha técnica Carobão (Jacaranda micrantha): altura 10-25 m"
     }
    ]
@@ -143,21 +143,37 @@
   },
   "calcada": {
    "valor": "apta",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1377,
+     "fonte": 1583,
      "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas de logradouros públicos), Porte Médio (acima de 5 a 10 m), PDF p. 10: Jacaranda micrantha (nome vulgar carobinha) (tabela em imagem, conferida na página renderizada)"
+    },
+    {
+     "fonte": 846,
+     "local": "Anexo I (PDF p. 2), item 53: calçada de até 3 m, sem rede elétrica aérea"
+    },
+    {
+     "fonte": 849,
+     "local": "p. 23 e 56: Anexo 01, espécies adequadas para calçadas: porte médio a grande, permitida: sim"
+    },
+    {
+     "fonte": 181,
+     "local": "PDF p. 90: Anexo II, lista de espécies: aplicação em passeio público (PP)"
     }
    ]
   },
   "sob_fiacao": {
    "valor": false,
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 153,
+     "fonte": 185,
      "local": "p. 14, Tabela 4 (Espécies de grande porte): Caroba/Jacaranda micrantha, para avenidas e praças sem rede elétrica"
+    },
+    {
+     "fonte": 846,
+     "local": "Anexo I (PDF p. 2), item 53: indicada só na coluna sem rede elétrica aérea"
     }
    ]
   },
@@ -175,7 +191,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355 impressa (PDF p. 357), Solos"
     }
    ]
@@ -192,11 +208,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355-356 impressas (PDF p. 357-358), Sementes e Produção de Mudas: sem dormência, germinação de até 84%"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 43 impressa (PDF p. 44), Jacaranda micrantha: semeadura em sementeira ou recipiente, emergência em 15 a 20 dias"
     }
    ]
@@ -210,11 +226,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 354 impressa (PDF p. 356), Floração: outubro a dezembro no RS e em SC; novembro no RJ; novembro a dezembro em MG"
     },
     {
-     "fonte": 1509,
+     "fonte": 1728,
      "local": "ficha técnica Carobão (Jacaranda micrantha): floração outubro/dezembro (São Paulo, SP)"
     }
    ]
@@ -228,11 +244,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 354 impressa (PDF p. 356), Frutificação: junho a setembro no RS e em SC; setembro em MG"
     },
     {
-     "fonte": 1509,
+     "fonte": 1728,
      "local": "ficha técnica Carobão (Jacaranda micrantha): frutos julho/setembro (São Paulo, SP)"
     }
    ]
@@ -243,18 +259,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas de plantas tóxicas e não tóxicas para cães (dogs-plant-list) e para gatos (cats-plant-list), consultadas em 23/12/2026: Jacaranda micrantha ausente; o gênero aparece só na seção 'Non-Toxic' (Jacaranda procera)"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: espécie, gênero Jacaranda e família Bignoniaceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -263,11 +270,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 354 impressa (PDF p. 356), Vetor de polinização: principalmente as abelhas"
     },
     {
-     "fonte": 1253,
+     "fonte": 1451,
      "local": "resumo, p. 1: árvore apícola (mesma instituição, Embrapa Florestas)"
     }
    ]
@@ -284,16 +291,30 @@
   }
  },
  "alertas": {
-  "valor": null,
-  "confianca": "sem_dados",
-  "citacoes": []
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "Fica muito alta, até 25 m: há prefeitura que só aceita árvores grandes em praças, e esta em avenidas e praças sem rede elétrica."
+   }
+  ],
+  "confianca": "uma_fonte",
+  "citacoes": [
+   {
+    "fonte": 1728,
+    "local": "ficha técnica Carobão (Jacaranda micrantha): altura 10-25 m"
+   },
+   {
+    "fonte": 185,
+    "local": "p. 14, Tabela 4 (grande porte): Jacaranda micrantha, para avenidas e praças sem rede elétrica; p. 17, Tabela 6: porte grande, plantio somente em praças"
+   }
+  ]
  },
  "nomes_citacoes": [
   {
    "nome": "caixeta",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -302,7 +323,7 @@
    "nome": "caroba-branca",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -311,11 +332,11 @@
    "nome": "caroba-rosa",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     },
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 24235"
     }
    ]
@@ -324,7 +345,7 @@
    "nome": "caroba-roxa",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -333,7 +354,7 @@
    "nome": "paraparaí",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -342,7 +363,7 @@
    "nome": "carobeira",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -351,7 +372,7 @@
    "nome": "carova",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -360,7 +381,7 @@
    "nome": "jacarandá-branco",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]
@@ -369,7 +390,7 @@
    "nome": "jacarandá-caroba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 355"
     }
    ]

@@ -104,7 +104,7 @@
   "aroeira-do-sertão",
   "pimenteira-do-peru"
  ],
- "resumo": "Árvore pequena ou arbusto grande, nativa de boa parte do Brasil, que dá cachos de frutinhos vermelhos usados como tempero (a pimenta-rosa). É bem rústica, cresce depressa a pleno sol e seus frutos atraem muitas espécies de aves, por isso é ótima para recuperar áreas e trazer passarinhos ao quintal; as flores também alimentam abelhas. Algumas pessoas sensíveis têm alergia às suas folhas, então convém plantá-la longe de janelas e locais de muita permanência.",
+ "resumo": "Árvore pequena ou arbusto grande, nativa de boa parte do Brasil, que dá cachos de frutinhos vermelhos usados como tempero (a pimenta-rosa). É bem rústica, cresce depressa a pleno sol e seus frutos atraem muitas espécies de aves, por isso é ótima para recuperar áreas e trazer passarinhos ao quintal; as flores também alimentam abelhas. Algumas pessoas têm alergia à planta, às vezes só de ficar perto.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209366969/medium.jpeg",
@@ -175,51 +175,46 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 165 (Características silviculturais; Métodos de regeneração)"
     },
     {
-     "fonte": 393,
+     "fonte": 450,
      "local": "p. 17, seção 9 Plantio (PDF p. 19)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 407 (PDF p. 408) — cultivada sempre a pleno sol"
     }
    ]
   },
   "rega": {
-   "valor": "pouca",
-   "confianca": "uma_fonte",
-   "citacoes": [
-    {
-     "fonte": 393,
-     "local": "p. 15, seção 6 Clima e solo (PDF p. 17)"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "porte_m": {
    "valor": 10.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 162 (Descrição — forma biológica)"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 25 (PDF p. 26)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 62 — altura quando adulta 5 a 10 m"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 401 (PDF p. 402) — árvore ou arbusto de 5–10 m"
     },
     {
-     "fonte": 1377,
+     "fonte": 1583,
      "local": "Anexo VII, Tabela 1, PDF p. 11 — listada em porte médio (5 a 10 m)"
     }
    ]
@@ -234,33 +229,62 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 25 (PDF p. 26) — velocidade de crescimento em viveiro"
     },
     {
-     "fonte": 304,
+     "fonte": 354,
      "local": "p. 26 (PDF p. 2) — crescimento relativamente rápido, até 1 m no 1º ano"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 62 — velocidade relativa de crescimento: rápido"
     }
    ]
   },
   "calcada": {
    "valor": "nao_recomendada",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo II (área interna), p. 79 — espécies que não estavam na lista indicada para passeio público — e p. 82, porte 5–8 m (PDF p. 77 e 80)"
+    },
+    {
+     "fonte": 274,
+     "local": "3.4.3, Quadro 5, p. 107 impressa (PDF p. 109): espécie com princípios fitotóxicos ou alergênicos, não recomendada para vias públicas"
+    },
+    {
+     "fonte": 235,
+     "local": "PDF p. 9 e 10: espécies tóxicas, não indicadas para a arborização urbana"
+    },
+    {
+     "fonte": 834,
+     "local": "p. 27 a 29: espécie inadequada em vias públicas, por ser tóxica"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 2 (médio porte), PDF p. 47: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+    },
+    {
+     "fonte": 1264,
+     "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+    },
+    {
+     "fonte": 845,
+     "local": "PDF p. 3 e 6: sob fiação aérea, só pequeno porte; a espécie está em médio porte"
+    },
+    {
+     "fonte": 185,
+     "local": "p. 14 e 17: médio porte, indicado só sem fiação"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": null,
@@ -277,11 +301,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 164 (Solos)"
     },
     {
-     "fonte": 393,
+     "fonte": 450,
      "local": "p. 15–16, seções 6 e 8 (PDF p. 17–18)"
     }
    ]
@@ -291,7 +315,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 165 (Hábito: podas de condução)"
     }
    ]
@@ -305,19 +329,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 165 (Produção de mudas; Propagação vegetativa; Métodos de regeneração)"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 25 (PDF p. 26)"
     },
     {
-     "fonte": 393,
+     "fonte": 450,
      "local": "p. 16, seção 7 (PDF p. 18) — semeadura"
     },
     {
-     "fonte": 304,
+     "fonte": 354,
      "local": "p. 26 (PDF p. 2) — sementes e estaquia de raiz e caule"
     }
    ]
@@ -332,11 +356,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 162 (Floração — Paraná: out. a mar.; período comum às duas fontes: out. a jan.)"
     },
     {
-     "fonte": 414,
+     "fonte": 473,
      "local": "p. 2 (Período reprodutivo — Paraná: out. a jan.)"
     }
    ]
@@ -351,11 +375,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 162 (Frutificação — Paraná: jan. a mai.)"
     },
     {
-     "fonte": 414,
+     "fonte": 473,
      "local": "p. 2 (Período reprodutivo — Paraná: jan. a abr.)"
     }
    ]
@@ -365,15 +389,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 166–167 (Alimentação humana)"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 25 (PDF p. 26) — uso alimentício (condimento)"
     },
     {
-     "fonte": 393,
+     "fonte": 450,
      "local": "p. 11–12, seção 2 (PDF p. 13–14)"
     }
    ]
@@ -383,7 +407,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1085,
+     "fonte": 1217,
      "local": "seção sobre riscos à saúde (consultada em 20/12/2026): seiva com urushiois, tóxica; causa dermatite em cavalos, bovinos e cães"
     }
    ]
@@ -400,7 +424,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 296,
+     "fonte": 346,
      "local": "p. 162 (Vetor de polinização)"
     }
    ]
@@ -429,7 +453,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 65,
+     "fonte": 75,
      "local": "ATLANTIC-FRUGIVORY via pacote atlanticr (objeto atlantic_frugivory), plant_species = Schinus terebinthifolius — aves com ≥3 registros (conferido na revisão)"
     }
    ]
@@ -444,34 +468,42 @@
   "valor": [
    {
     "tipo": "invasora_fora_da_area",
-    "texto": "Levada como ornamental para a Flórida (EUA), a Austrália e outros países, virou planta invasora por lá. No Brasil é nativa e não causa esse problema."
+    "texto": "Levada como ornamental para a Flórida (EUA), a Austrália e outros países, virou planta invasora por lá. No Brasil é nativa."
    },
    {
     "tipo": "alergia",
-    "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Plante longe de janelas e de onde as pessoas ficam muito tempo."
+    "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Isso limita o plantio em lugares públicos. Use os frutos como tempero com cautela."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 296,
+    "fonte": 346,
     "local": "p. 163 (invasora na Flórida e outros países) e p. 167 (Paisagístico: propriedades alergênicas, mesmo sem contato direto)"
    },
    {
-    "fonte": 393,
+    "fonte": 450,
     "local": "p. 14, seção 4 Ocorrência natural (PDF p. 16) — exótica invasora na Flórida"
    },
    {
-    "fonte": 304,
+    "fonte": 354,
     "local": "p. 31 (PDF p. 7) — invasora na Flórida; propriedades alergênicas, lesões e edemas"
    },
    {
-    "fonte": 1154,
-    "local": "p. 404 (PDF p. 405) — alquil-fenóis que podem causar dermatite alérgica"
+    "fonte": 1301,
+    "local": "p. 404 (PDF p. 405) — alquil-fenóis que podem causar dermatite alérgica; pede cautela no uso de frutos, folhas e cascas"
    },
    {
-    "fonte": 1085,
+    "fonte": 1217,
     "local": "planta invasora em Nova Gales do Sul; seiva com urushiois causa coceira, erupções e dificuldade para respirar"
+   },
+   {
+    "fonte": 1304,
+    "local": "PDF p. 232, Schinus terebinthifolius: a alergia, mesmo sem contato direto, pode restringir o uso no paisagismo de espaços públicos"
+   },
+   {
+    "fonte": 274,
+    "local": "3.4.3, Quadro 5, p. 107 impressa (PDF p. 109): espécie com princípios fitotóxicos ou alergênicos, não recomendada para vias públicas"
    }
   ]
  },
@@ -481,7 +513,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 61394"
     }
    ]
@@ -492,15 +524,15 @@
    "nome": "pimenta-rosa",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 26"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 62"
     }
    ]
@@ -509,15 +541,15 @@
    "nome": "aroeira-branca",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -526,15 +558,15 @@
    "nome": "aroeira-do-brejo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -543,15 +575,15 @@
    "nome": "aroeira-do-campo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -560,15 +592,15 @@
    "nome": "cabuí",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -577,15 +609,15 @@
    "nome": "cambuí",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -594,15 +626,15 @@
    "nome": "corneíba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -611,15 +643,15 @@
    "nome": "fruto-de-sabiá",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -628,15 +660,15 @@
    "nome": "fruto-de-raposa",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -645,11 +677,11 @@
    "nome": "aguaraíba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     }
    ]
@@ -658,11 +690,11 @@
    "nome": "bálsamo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 402"
     }
    ]
@@ -671,11 +703,11 @@
    "nome": "aroeira-braba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -684,11 +716,11 @@
    "nome": "aroeira-de-sabiá",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -697,11 +729,11 @@
    "nome": "aroeirinha",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -710,11 +742,11 @@
    "nome": "araguaraíba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -723,11 +755,11 @@
    "nome": "árvore-da-pimenta",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -736,11 +768,11 @@
    "nome": "lentisco",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -749,7 +781,7 @@
    "nome": "fruto-de-cutia",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 226"
     }
    ]
@@ -758,7 +790,7 @@
    "nome": "aroeira-comum",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -767,7 +799,7 @@
    "nome": "aroeira-legítima",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -776,7 +808,7 @@
    "nome": "aroeira-precoce",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -785,7 +817,7 @@
    "nome": "aroeira-rasteira",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -794,7 +826,7 @@
    "nome": "aroeira-de-minas",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -803,7 +835,7 @@
    "nome": "aroeira-corneíba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -812,7 +844,7 @@
    "nome": "aroeirinha-do-campo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -821,7 +853,7 @@
    "nome": "falsa-aroeira",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -830,7 +862,7 @@
    "nome": "falso-pimenteiro",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -839,7 +871,7 @@
    "nome": "fruta-de-cutia",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -848,7 +880,7 @@
    "nome": "fruta-de-sabiá",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -857,7 +889,7 @@
    "nome": "abacaíba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -866,7 +898,7 @@
    "nome": "coraciba",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -875,7 +907,7 @@
    "nome": "jejuíra",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -884,7 +916,7 @@
    "nome": "aroeira-preta",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -893,7 +925,7 @@
    "nome": "aroeira-do-sertão",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]
@@ -902,7 +934,7 @@
    "nome": "pimenteira-do-peru",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 163"
     }
    ]

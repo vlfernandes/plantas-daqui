@@ -50,7 +50,7 @@
  "abelhas": true,
  "aves": false,
  "borboletas": true,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -137,7 +137,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1067,
+     "fonte": 1196,
      "local": "ficha da espécie, 'Plant Care and Propagation' > Light Preference: Full Sun (consultada em 21/12/2026)"
     }
    ]
@@ -147,7 +147,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1067,
+     "fonte": 1196,
      "local": "ficha da espécie, 'Plant Care and Propagation' > Water Preference: Moderate Water (consultada em 21/12/2026)"
     }
    ]
@@ -157,15 +157,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1717,
+     "fonte": 1947,
      "local": "ficha da espécie: erva perene com cerca de 50 cm de altura (consultada em 21/12/2026)"
     },
     {
-     "fonte": 1714,
+     "fonte": 1944,
      "local": "p. 25 (Material e métodos): plantas coletadas em quintais e beira de estrada com altura média de 0,30 a 0,50 em fase reprodutiva, Barreira-CE (o texto escreve 'cm', erro evidente de unidade)"
     },
     {
-     "fonte": 1067,
+     "fonte": 1196,
      "local": "ficha da espécie, 'Classifications and Characteristics' > Maximum Height: 0,3 a 0,8 m"
     }
    ]
@@ -180,7 +180,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1717,
+     "fonte": 1947,
      "local": "ficha da espécie: citada como daninha pela facilidade de dispersão das sementes e pelo rápido crescimento"
     }
    ]
@@ -207,7 +207,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1714,
+     "fonte": 1944,
      "local": "p. 13 (Introdução): geralmente encontrada em solos arenosos"
     }
    ]
@@ -225,11 +225,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1067,
+     "fonte": 1196,
      "local": "ficha da espécie, 'Plant Care and Propagation' > Propagation Method: Seed"
     },
     {
-     "fonte": 1714,
+     "fonte": 1944,
      "local": "p. 33 (Conclusão) e p. 25-28 (Material e métodos, Resultados): estacas de ramos laterais enraizaram; melhor resultado com estaca da parte mediana do ramo, de 20 cm, em arisco + areia (2:1)"
     }
    ]
@@ -252,7 +252,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1123,
+     "fonte": 1268,
      "local": "Introdução: a espécie floresce e frutifica o ano inteiro (estudo em Feira de Santana-BA, Caatinga; pico de flores em junho, na estação chuvosa, segundo a Discussão); o mma-guia-abelhas-caatinga (p. 84) dá só 'estação chuvosa' (ver DIVERGENTE)"
     }
    ]
@@ -275,7 +275,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1123,
+     "fonte": 1268,
      "local": "Introdução: a espécie floresce e frutifica o ano inteiro (Feira de Santana-BA)"
     }
    ]
@@ -286,18 +286,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas 'Toxic and Non-Toxic Plants' para cães (985 entradas) e gatos (983), consultadas em 21/12/2026: Turnera, Turneraceae e nomes populares (white/sulphur alder, damiana) ausentes"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: espécie, gênero Turnera e família Turneraceae ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -313,15 +304,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 859,
+     "fonte": 967,
      "local": "p. 84 do PDF (p. 166-167 impressas), ficha Turnera subulata: principais visitantes Trigona spinipes, Frieseomelitta doederleinii, Plebeia flavocinta e sobretudo Protomeliturga turnerae; p. 58 do PDF, legenda de foto: Ceratina sp. visitando a flor"
     },
     {
-     "fonte": 1123,
+     "fonte": 1268,
      "local": "Resumo: Apis mellifera, Trigona sp., Augochlora sp. e Protomeliturga turnerae; Resultados e Tabela I: Apis mellifera 65,8% das visitas, Trigona sp. 18,7%, Andrenidae 9,9%, Tetragonisca sp. e Halictidae"
     },
     {
-     "fonte": 1067,
+     "fonte": 1196,
      "local": "ficha da espécie, 'Fauna, Pollination and Dispersal' > Associated Fauna: Bee-Attracting Plant"
     }
    ]
@@ -338,11 +329,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1067,
+     "fonte": 1196,
      "local": "ficha da espécie, 'Fauna, Pollination and Dispersal' > Associated Fauna: Butterfly-Attracting Plant"
     },
     {
-     "fonte": 1123,
+     "fonte": 1268,
      "local": "Resultados: Lepidoptera foram 3,7% das visitas; coletaram néctar sem tocar anteras e estigma"
     }
    ]
@@ -362,19 +353,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1714,
+    "fonte": 1944,
     "local": "p. 15 (Referencial teórico, citando Lorenzi 2000): cultivada como ornamental, mas muito persistente, torna-se daninha em pastagens, beiras de estradas e terrenos baldios"
    },
    {
-    "fonte": 1717,
+    "fonte": 1947,
     "local": "ficha da espécie: muitas vezes considerada daninha em lavouras e pomares, pela facilidade de dispersão das sementes e rápido crescimento"
    },
    {
-    "fonte": 1067,
+    "fonte": 1196,
     "local": "ficha da espécie, 'Biogeography' > Native Distribution: Tropical America; Local Conservation Status: Non-native (Spontaneous (Naturalised))"
    },
    {
-    "fonte": 1236,
+    "fonte": 1386,
     "local": "registro da espécie (taxon 36130), consultado em 21/12/2026: establishment 'Naturalised in QLD'; problem 'Environmental Weed'"
    }
   ]
@@ -384,11 +375,11 @@
    "nome": "flor-do-guarujá",
    "citacoes": [
     {
-     "fonte": 1717,
+     "fonte": 1947,
      "local": "ficha da espécie"
     },
     {
-     "fonte": 1714,
+     "fonte": 1944,
      "local": "p. 15"
     }
    ]
@@ -397,7 +388,7 @@
    "nome": "xanana",
    "citacoes": [
     {
-     "fonte": 1717,
+     "fonte": 1947,
      "local": "ficha da espécie"
     }
    ]
@@ -406,7 +397,7 @@
    "nome": "damiana",
    "citacoes": [
     {
-     "fonte": 1714,
+     "fonte": 1944,
      "local": "p. 15"
     }
    ]

@@ -40,7 +40,7 @@
  "abelhas": true,
  "aves": true,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 5,
@@ -133,11 +133,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 199 (Características Silviculturais/Métodos de regeneração): deve ser plantada a pleno sol (a mesma página a chama de esciófila)"
     },
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "Características de plantas, p. 13–14: espécie heliófila; o sombreamento não afetou a sobrevivência das mudas, mas em 7 anos cresceram mais em capoeira que sob eucaliptos; dispensa sombreamento inicial"
     }
    ]
@@ -152,23 +152,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195 (Forma biológica): as árvores maiores chegam perto de 15 m"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 163 (Características botânicas): árvore mediana de 10 a 15 m"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 107 impressa (PDF p. 108): árvore de até 15 m"
     },
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "Características de plantas, p. 13: de 5 a 15 m (citando Lorenzi 2002)"
     },
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo I, potenciais de porte pequeno, p. 70 impressa (PDF p. 68): 5–8 m em arborização de calçada"
     }
    ]
@@ -183,11 +183,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 164: crescimento muito lento; começa a produzir a partir do 5º ano"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 107 impressa (PDF p. 108): velocidade de crescimento em viveiro lenta"
     }
    ]
@@ -197,19 +197,36 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
-     "local": "Anexo I 'Lista de árvores — espécies indicadas para arborização de calçada' (p. 67 impressa, PDF p. 65), grupo 'potenciais' (pouco usadas, a testar em plantios futuros), porte pequeno 5–8 m, p. 70 impressa (PDF p. 68); Tabela 04, pequeno porte, potenciais, p. 31 impressa (PDF p. 29)"
+     "fonte": 707,
+     "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
     },
     {
-     "fonte": 300,
-     "local": "p. 200 (Paisagístico): indicada para arborização de ruas estreitas e sob redes elétricas (citando Lorenzi 2002)"
+     "fonte": 269,
+     "local": "p. 63: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+    },
+    {
+     "fonte": 1752,
+     "local": "p. 6, 10 e 11: médio porte, para calçadas com mais de 2 m de largura"
+    },
+    {
+     "fonte": 897,
+     "local": "p. 13: tabela de árvores para calçadas com fiação"
+    },
+    {
+     "fonte": 235,
+     "local": "PDF p. 4: indicada para calçadas ou ruas, com fiação"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1752,
+     "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": null,
@@ -227,11 +244,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 198 (Solos): fertilidade química alta, bem drenado, textura areno-argilosa; 'não vegetando em solos úmidos'"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 164: permeável, profundo, bem drenado, rico em matéria orgânica e fértil (também produz em solo de média e baixa fertilidade)"
     }
    ]
@@ -241,15 +258,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1144,
+     "fonte": 1290,
      "local": "Tratos culturais, p. 2: poda de formação da muda e poda anual de limpeza (ramos doentes, embaraçados e brotos do pé)"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 164: podas de formação (2 a 3 por ano nos primeiros anos) para copa aberta e arejada"
     },
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 199 (Hábito): desrama natural deficiente, pede podas periódicas de condução"
     }
    ]
@@ -261,19 +278,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 198–199 (Tecnologia de sementes/Produção de mudas): semente recalcitrante, semear direto em embalagem; estacas enraizaram só 21–27 %"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 165 (Propagação): germina em cerca de 30 dias; semear logo após a coleta"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 107 impressa (PDF p. 108): semeadura em sementeira ou recipiente; emergência em 30–40 dias"
     },
     {
-     "fonte": 1144,
+     "fonte": 1290,
      "local": "Taxonomia, fenologia e propagação, p. 1: propagada por semente, plantar logo após extrair"
     }
    ]
@@ -287,15 +304,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 196 (Floração): set–nov no RS e SC; set–out em SP e MG; jul–out no PR"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 164: em Pelotas (RS), da 2ª semana de outubro ao início de novembro; Anexo 1 (melíferas), p. 853: set–jan no Sul"
     },
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "Características de flores, p. 14–15: início da primavera; em Pelotas, out–início de nov"
     }
    ]
@@ -309,15 +326,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 196 (Frutificação): out–dez no RS; nov–dez em SC e SP; set–nov no PR; dez–jan em MG"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 164: em Pelotas (RS), maturação do início de novembro à 2ª semana de dezembro"
     },
     {
-     "fonte": 1144,
+     "fonte": 1290,
      "local": "Taxonomia, fenologia e propagação, p. 1: produz em novembro e dezembro nas Baixadas Litorâneas (RJ)"
     }
    ]
@@ -327,36 +344,27 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 199 (Aproveitamento alimentar): frutos próprios para consumo humano, in natura, doces, geleias e licores"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Eugenia involucrata, p. 164 (Partes usadas): fruto saboroso e suculento, consumido in natura e em geleias, sucos e sorvetes"
     },
     {
-     "fonte": 1144,
+     "fonte": 1290,
      "local": "Consumo, p. 4: consumida in natura e em geleia"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 107 impressa (PDF p. 108): uso alimentício"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats' (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Eugenia involucrata e o gênero Eugenia ausentes"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Eugenia involucrata e o gênero Eugenia ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -366,15 +374,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 196 (Vetor de polinização): visitada por Apis mellifera, principal polinizadora (Rego et al. 2006); p. 200: flores melíferas"
     },
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "Características de flores, p. 14: Apis mellifera é a principal polinizadora; mamangavas visitam as flores no BAG de Pelotas"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "Anexo 1 'espécies melíferas da região Sul', p. 853: recomendada para PR, SC e RS"
     }
    ]
@@ -392,15 +400,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 196 (Dispersão de frutos e sementes): aves, com destaque para o sabiá-laranjeira; também sanhaços, gaturamos, saíras e bem-te-vis (citando Frisch & Frisch 2005)"
     },
     {
-     "fonte": 65,
+     "fonte": 75,
      "local": "ATLANTIC_frugivory.csv (versão 2018_04_d18, repositório LEEClab/Atlantic_series), Plant_Species = Eugenia involucrata: IDs 1992 (Aburria jacutinga, Galetti et al. 1997) e 1993 (Penelope superciliaris, Zaca et al. 2006)"
     },
     {
-     "fonte": 431,
+     "fonte": 494,
      "local": "p. 107 impressa (PDF p. 108): uso 'atrativa à avifauna'"
     }
    ]
@@ -412,16 +420,26 @@
   }
  },
  "alertas": {
-  "valor": null,
-  "confianca": "sem_dados",
-  "citacoes": []
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "Na rua, precisa de calçada com mais de 2 m e sem fiação, segundo a cartilha de Suzano."
+   }
+  ],
+  "confianca": "uma_fonte",
+  "citacoes": [
+   {
+    "fonte": 1752,
+    "local": "p. 6, 10 e 11: médio porte, calçada com mais de 2 m e sem fiação"
+   }
+  ]
  },
  "nomes_citacoes": [
   {
    "nome": "cerejeira",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     }
    ]
@@ -430,11 +448,11 @@
    "nome": "cereja",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 163"
     }
    ]
@@ -443,11 +461,11 @@
    "nome": "cerejeira-do-mato",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     },
     {
-     "fonte": 1157,
+     "fonte": 1304,
      "local": "p. 163"
     }
    ]
@@ -456,7 +474,7 @@
    "nome": "cereja-do-mato",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     }
    ]
@@ -465,7 +483,7 @@
    "nome": "cerejeira-da-terra",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     }
    ]
@@ -474,7 +492,7 @@
    "nome": "pitanga-preta",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     }
    ]
@@ -483,7 +501,7 @@
    "nome": "araçazeiro",
    "citacoes": [
     {
-     "fonte": 300,
+     "fonte": 350,
      "local": "p. 195"
     }
    ]
@@ -492,7 +510,7 @@
    "nome": "cereja-preta",
    "citacoes": [
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "p. 12"
     }
    ]
@@ -501,7 +519,7 @@
    "nome": "ibaíba",
    "citacoes": [
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "p. 12"
     }
    ]
@@ -510,7 +528,7 @@
    "nome": "ivaí",
    "citacoes": [
     {
-     "fonte": 391,
+     "fonte": 446,
      "local": "p. 12"
     }
    ]
@@ -519,7 +537,7 @@
    "nome": "pitanga-cerejeira",
    "citacoes": [
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 23980"
     }
    ]

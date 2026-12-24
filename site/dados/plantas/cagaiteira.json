@@ -38,7 +38,7 @@
  "abelhas": true,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 3,
@@ -50,7 +50,7 @@
   "cagaita",
   "cagaiteira"
  ],
- "resumo": "Árvore do Cerrado de tronco torto e casca grossa de cortiça, que perde as folhas e se cobre de flores brancas no fim da seca. Dá a cagaita, fruta amarela, suculenta e levemente ácida, boa para suco, sorvete e geleia, e suas flores recebem visitas de abelhas nativas. Cresce devagar, aguenta seca e solo pobre, e consta na lista de árvores de pequeno porte para calçadas do manual de São Paulo.",
+ "resumo": "Árvore do Cerrado de tronco torto e casca grossa de cortiça, que perde as folhas e se cobre de flores brancas no fim da seca. Dá a cagaita, fruta amarela, suculenta e levemente ácida, boa para suco, sorvete e geleia, e suas flores recebem visitas de abelhas nativas. Cresce devagar e aguenta seca e solo pobre.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93848641/medium.jpg",
@@ -121,11 +121,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 300, Plantio (tolerância à sombra: não)"
     },
     {
-     "fonte": 357,
+     "fonte": 410,
      "local": "p. 1 (planta decídua, heliófita)"
     }
    ]
@@ -140,7 +140,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "p. 70 (pdf p. 68), Anexo I (espécies indicadas para calçada), Potenciais, Porte Pequeno — Cagaita 4-8 m; a mesma altura no quadro de características, p. 84 (pdf p. 82)"
     }
    ]
@@ -155,36 +155,45 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 300, Plantio (velocidade relativa de crescimento: lento) e p. 826, Tabela de atributos"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 218 (pdf p. 219), Propagação (desenvolvimento muito lento) e p. 220 (desenvolvimento inicial lento)"
     }
    ]
   },
   "calcada": {
    "valor": "apta",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
-     "local": "p. 31 (pdf p. 29), Tabela 04, espécies de pequeno porte para calçada — grupo 'Potenciais' (não 'Consagradas'); Anexo I p. 70 (pdf p. 68), Porte Pequeno, Potenciais, altura 4–8 m"
+     "fonte": 183,
+     "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte médio; calçada de 2 m ou mais"
+    },
+    {
+     "fonte": 897,
+     "local": "p. 13: tabela de árvores para calçadas com fiação"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 183,
+     "local": "p. 20 a 23: Tabela 1, porte médio, e Figura 10: sob a rede comum, só pequeno porte"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 218 (pdf p. 219), espaçamento no campo de 10 x 10 m ou mais"
     }
    ]
@@ -198,15 +207,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 216 (pdf p. 217), Habitat (solo profundo e bem drenado)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 300, Plantio (bem drenado, pouco fértil)"
     },
     {
-     "fonte": 357,
+     "fonte": 410,
      "local": "p. 2 (associada a solos de baixa fertilidade)"
     }
    ]
@@ -223,19 +232,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 218 (pdf p. 219), Propagação (via sementes, germinação até 97%)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 300, Sementes e Plantio (mudas e semeadura direta)"
     },
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 69 (pdf p. 71), Semeadura e germinação (até 95%)"
     },
     {
-     "fonte": 679,
+     "fonte": 776,
      "local": "p. 73, ficha Cagaita (semente recalcitrante, 20% de germinação)"
     }
    ]
@@ -248,11 +257,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 1120 (pdf p. 1121), Tabela 1, calendário de fenofases, Centro-Oeste (ago–set; jul e out com menor intensidade) e p. 217 (pico em agosto)"
     },
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo I, p. 85 (pdf p. 83), época de floração ago–set, São Paulo"
     }
    ]
@@ -266,19 +275,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 69 (pdf p. 71), Época de obtenção de sementes (frutificação set–nov), Cerrado/DF"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 300, calendário de coleta de sementes (set, out, nov; frutos colhidos ao iniciarem a queda) e p. 826, tabela (Set.–Nov.), Cerrado"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 1120 (pdf p. 1121), Tabela 1, Centro-Oeste (set–out; nov com menor intensidade)"
     },
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo I, p. 85 (pdf p. 83), frutificação out–nov, São Paulo"
     }
    ]
@@ -288,32 +297,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1204,
+     "fonte": 1352,
      "local": "p. 114, Tabela 1; p. 117, Tabela 2 (espécie alimentícia priorizada)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 300, Usos (alimentício)"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 217 (pdf p. 218), frutos in natura e polpa"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas de plantas tóxicas para cães e para gatos, consultadas em 20/12/2026: Eugenia/cagaita não consta (da família Myrtaceae só Eucalyptus aparece como tóxica)"
-    },
-    {
-     "fonte": 897,
-     "local": "tabela de plantas domésticas e ornamentais tóxicas, consultada em 20/12/2026: Eugenia e Myrtaceae não constam"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -325,11 +325,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1551,
+     "fonte": 1774,
      "local": "resumo (visitantes florais em Goiânia, GO: S. depilis, P. lineata, E. analis)"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 218 (pdf p. 219), polinização por abelhas, incluindo Bombus spp."
     }
    ]
@@ -350,13 +350,21 @@
    {
     "tipo": "outro",
     "texto": "Os frutos têm efeito laxante."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Na rua, precisa de calçada de pelo menos 2 m e sem fiação, segundo o manual de Campo Grande."
    }
   ],
-  "confianca": "uma_fonte",
+  "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1153,
+    "fonte": 1300,
     "local": "p. 217 (pdf p. 218), Usos (frutos com qualidades laxativas)"
+   },
+   {
+    "fonte": 183,
+    "local": "p. 20 a 23, Tabela 1 e Figura 10: porte médio, calçada de 2 m ou mais"
    }
   ]
  }

@@ -55,7 +55,7 @@
  "abelhas": true,
  "aves": true,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -158,23 +158,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 231 (pdf p. 232), Aspectos ecológicos (planta heliófita)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 172 (pdf p. 173), Aspectos ecológicos (planta heliófita)"
     },
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 807 (pdf p. 808), Aspectos ecológicos (heliófila)"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 615 (pdf p. 617), Características Silviculturais (semi-heliófila, tolera sombreamento leve quando jovem; no Acre recomenda-se plantio a pleno sol)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 764, ficha Genipa americana — Plantio (tolerância à sombra: sim)"
     }
    ]
@@ -189,15 +189,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo II (espécies para área interna), p. 90 (PDF p. 88), Médio Porte (altura 8-14 m)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 169 (pdf p. 170), Características botânicas (árvore de médio porte, 8 a 14 m)"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 611 (pdf p. 613), Descrição (comumente 5 a 15 m, podendo atingir 30 m)"
     }
    ]
@@ -212,29 +212,42 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 616 (pdf p. 618), Crescimento e Produção (crescimento moderado)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 764, ficha Genipa americana — Plantio (velocidade relativa de crescimento: moderado)"
     }
    ]
   },
   "calcada": {
    "valor": "nao_recomendada",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1498,
+     "fonte": 1717,
      "local": "Anexo II, p. 79-80 (PDF p. 77-78), introdução: espécies da lista que não entraram na lista para passeio público (motivos como frutos grandes); Genipa americana na p. 90 (PDF p. 88), Médio Porte"
+    },
+    {
+     "fonte": 709,
+     "local": "Anexo I, p. 20: espécie não indicada para plantio em vias públicas"
+    },
+    {
+     "fonte": 834,
+     "local": "p. 27 a 29: espécie inadequada em vias públicas, pelos frutos"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1449,
+     "local": "Anexo II, Tabela 3 (grande porte), PDF p. 52: indicada para calçada de 4,0 m ou mais, só sem fiação"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": null,
@@ -251,19 +264,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 614 (pdf p. 616), Solos (prefere terrenos úmidos, encharcados ou inundáveis; em plantios cresce melhor em solos férteis e bem drenados)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 764, ficha Genipa americana — Plantio (solo bem drenado fértil)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 172 (pdf p. 173), Aspectos ecológicos (prefere solos bem drenados; tolera ambientes alagados)"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 232 (pdf p. 233), Aspectos ecológicos (suporta longos períodos de alagamento)"
     }
    ]
@@ -280,19 +293,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 615 (pdf p. 617), Produção de Mudas (semeadura em sementeira e repicagem)"
     },
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 71 (pdf p. 73), ficha 39 Jenipapo (semeadura direta em recipientes)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 173 (pdf p. 174), Propagação (principalmente por sementes)"
     },
     {
-     "fonte": 679,
+     "fonte": 776,
      "local": "PDF p. 39, ficha Genipa americana (germinação de sementes)"
     }
    ]
@@ -310,15 +323,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 612 (pdf p. 614), Floração (nov-dez em MG; nov-mar em SP; dez-fev na BA e PE; jan no RJ; fev em MS)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 250 (pdf p. 248), Genipa americana (flor set-dez, Pantanal)"
     },
     {
-     "fonte": 314,
+     "fonte": 364,
      "local": "PDF p. 39, Tabela 1 (floração set-dez, Pantanal)"
     }
    ]
@@ -335,19 +348,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 498,
+     "fonte": 568,
      "local": "p. 71 (pdf p. 73), ficha 39 Jenipapo (frutificação de outubro a março, Cerrado)"
     },
     {
-     "fonte": 476,
+     "fonte": 544,
      "local": "p. 764 e Tabela de atributos p. 831 (coleta de sementes out.-mar., Cerrado)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 250 (pdf p. 248), Genipa americana (fruto out-fev, Pantanal)"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 612 (pdf p. 614), Frutificação (out-dez em MG; dez no DF; jan-mar em SP; varia por região)"
     }
    ]
@@ -357,36 +370,27 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 617 (pdf p. 619), Alimentação humana (fruto consumido in natura e em compotas, licores, doces)"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 230 (pdf p. 231), Uso econômico — Alimentar"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170 (pdf p. 171), Uso econômico (doces, geleias, compotas, licores)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 250 (pdf p. 248), Utilização (fruto comestível)"
     }
    ]
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: Genipa (espécie e gênero) ausente; consta apenas Gardenia jasminoides, de outro gênero"
-    },
-    {
-     "fonte": 897,
-     "local": "lista de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Genipa (espécie e gênero) ausente"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": [
@@ -401,15 +405,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 612 (pdf p. 614), Vetor de polinização"
     },
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 231 (pdf p. 232), Aspectos ecológicos (polinizada por Bombus morio e Epicharis rustica flava)"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 172 (pdf p. 173), Aspectos ecológicos (mamangavas Bombus morio e Epicharis rustica flava)"
     }
    ]
@@ -423,11 +427,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 65,
+     "fonte": 75,
      "local": "interações com Genipa americana (aves: Ortalis canicollis, Ramphastos toco, Thraupis episcopus)"
     },
     {
-     "fonte": 471,
+     "fonte": 537,
      "local": "p. 250 (pdf p. 248), Utilização (fruto é alimento de aves: aracuã, tucano)"
     }
    ]
@@ -447,29 +451,37 @@
    {
     "tipo": "outro",
     "texto": "O suco do fruto verde mancha a pele de preto, e a mancha demora a sair."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Não coma as sementes: socadas, elas provocam vômito."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 295,
+    "fonte": 345,
     "local": "p. 612 (pdf p. 614), Fruto e Dispersão (frutos de 200 a 400 g caem e se depositam sob a copa); p. 614 (pdf p. 616), Colheita (frutos fermentados no solo)"
    },
    {
-    "fonte": 498,
+    "fonte": 568,
     "local": "p. 71 (pdf p. 73), ficha 39 Jenipapo (frutos coletados do chão após queda espontânea)"
    },
    {
-    "fonte": 295,
+    "fonte": 345,
     "local": "p. 617 (pdf p. 619), Matéria tintorial (corante do fruto verde dá coloração negra notavelmente fixa na pele)"
    },
    {
-    "fonte": 1153,
+    "fonte": 1300,
     "local": "p. 230-231 (pdf p. 231-232), Tintorial (corante do fruto verde fica preto em contato com o ar)"
    },
    {
-    "fonte": 471,
+    "fonte": 537,
     "local": "p. 250 (pdf p. 248), Uso medicinal (índio se pinta com o corante preto do fruto verde)"
+   },
+   {
+    "fonte": 345,
+    "local": "p. 617 (pdf p. 619), Medicinal (a emulsão das sementes piladas é um vomitório de efeito rápido)"
    }
   ]
  },
@@ -479,7 +491,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 233"
     }
    ]
@@ -489,7 +501,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 233"
     }
    ]
@@ -499,7 +511,7 @@
    "nota": "Produz frutos o ano todo.",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 233"
     }
    ]
@@ -510,23 +522,23 @@
    "nome": "jenipapo",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 229"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 804"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     },
     {
-     "fonte": 823,
+     "fonte": 927,
      "local": "registro nº 24098"
     }
    ]
@@ -535,11 +547,11 @@
    "nome": "cabaçu",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -548,11 +560,11 @@
    "nome": "janapabeiro",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -561,11 +573,11 @@
    "nome": "janipapeiro",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -574,11 +586,11 @@
    "nome": "jenipapo-branco",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -587,11 +599,11 @@
    "nome": "jenipapo-bravo",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -600,11 +612,11 @@
    "nome": "jenipapo-manso",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -613,11 +625,11 @@
    "nome": "jenipava",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -626,19 +638,19 @@
    "nome": "janipaba",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 229"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 804"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -647,19 +659,19 @@
    "nome": "jenipapinho",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 229"
     },
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 804"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -668,15 +680,15 @@
    "nome": "janipapo",
    "citacoes": [
     {
-     "fonte": 1154,
+     "fonte": 1301,
      "local": "p. 170"
     },
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 804"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -685,15 +697,15 @@
    "nome": "jenipá",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 229"
     },
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 804"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -702,11 +714,11 @@
    "nome": "jenipaba",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1303,
      "local": "p. 804"
     },
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -715,7 +727,7 @@
    "nome": "janipabeiro",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 229"
     }
    ]
@@ -724,7 +736,7 @@
    "nome": "mandipa",
    "citacoes": [
     {
-     "fonte": 1153,
+     "fonte": 1300,
      "local": "p. 229"
     }
    ]
@@ -733,7 +745,7 @@
    "nome": "jenipaca",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -742,7 +754,7 @@
    "nome": "jenipapo-do-mato",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -751,7 +763,7 @@
    "nome": "jenipapo-da-américa",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -760,7 +772,7 @@
    "nome": "jenipapo-comum",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]
@@ -769,7 +781,7 @@
    "nome": "jenipapo-de-cavalo",
    "citacoes": [
     {
-     "fonte": 295,
+     "fonte": 345,
      "local": "p. 613"
     }
    ]

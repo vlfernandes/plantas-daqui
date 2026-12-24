@@ -51,7 +51,7 @@
  "abelhas": false,
  "aves": false,
  "borboletas": false,
- "pets_sem_relatos": true,
+ "pets_sem_relatos": false,
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 0,
@@ -78,7 +78,7 @@
   "guarantã",
   "pau-de-arco"
  ],
- "resumo": "Árvore pequena e sempre verde, também chamada de guaxupita, que na natureza vive à sombra da mata. Cabe em calçadas, até debaixo de fiação, e é uma boa escolha para cantos sombreados do jardim.",
+ "resumo": "Árvore pequena e sempre verde, também chamada de guaxupita, que na natureza vive à sombra da mata. Cabe em calçadas, de preferência sem fiação por cima, e é uma boa escolha para cantos sombreados do jardim.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342129506/medium.jpeg",
@@ -150,11 +150,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 445, Características Silviculturais: espécie umbrófila, muito tolerante à sombra; evitar plantio puro a pleno sol (bifurca e deforma)"
     },
     {
-     "fonte": 723,
+     "fonte": 820,
      "local": "p. 3 do PDF da ficha, 'Exigência em luminosidade': tolerante à sombra; ocupa lugares sombrios da mata densa"
     }
    ]
@@ -169,11 +169,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 798,
+     "fonte": 897,
      "local": "p. 13, lista 'Árvores de calçadas com fiação': pequeno (4-7 m)"
     },
     {
-     "fonte": 1510,
+     "fonte": 1729,
      "local": "seção Guaxupita, Ficha Técnica: altura 4-7 m"
     }
    ]
@@ -188,7 +188,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 445, Crescimento e Produção: poucos dados, crescimento lento"
     }
    ]
@@ -198,26 +198,34 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 798,
+     "fonte": 897,
      "local": "p. 13, lista 'Árvores de calçadas com fiação' (como 'Gaxupita')"
     },
     {
-     "fonte": 751,
+     "fonte": 849,
      "local": "Anexo 01, p. 55 (como 'Canela de cutia', permitida: sim); p. 23: o Anexo 01 é a lista de espécies adequadas para calçadas"
+    },
+    {
+     "fonte": 707,
+     "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+    },
+    {
+     "fonte": 569,
+     "local": "p. 17 e 18: nativas de pequeno porte para calçadas com fiação"
+    },
+    {
+     "fonte": 1625,
+     "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
     }
    ]
   },
   "sob_fiacao": {
-   "valor": true,
-   "confianca": "confirmado",
+   "valor": false,
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 798,
-     "local": "p. 13, lista 'Árvores de calçadas com fiação'"
-    },
-    {
-     "fonte": 751,
-     "local": "Anexo 01, p. 55 (porte pequeno) e chave da p. 19: com fiação aérea não protegida, plantar porte pequeno"
+     "fonte": 1625,
+     "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
     }
    ]
   },
@@ -234,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 723,
+     "fonte": 820,
      "local": "p. 1 e 3 do PDF da ficha: cresce mais em solos argilosos férteis"
     }
    ]
@@ -251,11 +259,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 445, Tecnologia de Sementes e Produção de Mudas"
     },
     {
-     "fonte": 723,
+     "fonte": 820,
      "local": "p. 2 do PDF da ficha, Produção de mudas"
     }
    ]
@@ -269,15 +277,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 723,
+     "fonte": 820,
      "local": "p. 2 do PDF da ficha, Período de floração: novembro a janeiro (Flora Fanerogâmica do Estado de São Paulo)"
     },
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 442, Floração: novembro a fevereiro em Santa Catarina"
     },
     {
-     "fonte": 1510,
+     "fonte": 1729,
      "local": "seção Guaxupita, Ficha Técnica: novembro/janeiro (São Paulo)"
     }
    ]
@@ -291,15 +299,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 442, Frutificação: junho a setembro no Distrito Federal; julho no Paraná"
     },
     {
-     "fonte": 1510,
+     "fonte": 1729,
      "local": "seção Guaxupita, Ficha Técnica: junho/agosto (São Paulo)"
     },
     {
-     "fonte": 723,
+     "fonte": 820,
      "local": "p. 2 do PDF da ficha, Período de frutificação: junho a agosto"
     }
    ]
@@ -310,18 +318,9 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
-   "citacoes": [
-    {
-     "fonte": 58,
-     "local": "listas completas de plantas para cães e para gatos, consultadas em 23/12/2026: espécie e gênero Esenbeckia ausentes"
-    },
-    {
-     "fonte": 897,
-     "local": "página de plantas domésticas e ornamentais tóxicas, consultada em 23/12/2026: espécie e gênero Esenbeckia ausentes"
-    }
-   ]
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "abelhas": {
    "valor": null,
@@ -353,7 +352,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 302,
+    "fonte": 352,
     "local": "p. 442, Fruto (lenhoso, com espinhos de 3 a 5 mm); p. 445, Colheita e beneficiamento (deiscência explosiva) e Características Silviculturais (não resiste a geadas quando jovem)"
    }
   ]
@@ -363,7 +362,7 @@
    "nome": "mucambo",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -372,7 +371,7 @@
    "nome": "cocão",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -381,7 +380,7 @@
    "nome": "três-folhas",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -390,7 +389,7 @@
    "nome": "cutia",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -399,7 +398,7 @@
    "nome": "cutia-amarela",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -408,7 +407,7 @@
    "nome": "canela-de-cutia",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -417,7 +416,7 @@
    "nome": "pau-de-cotia",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -426,7 +425,7 @@
    "nome": "pitiguará",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -435,7 +434,7 @@
    "nome": "guamixira",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -444,7 +443,7 @@
    "nome": "zé-pires",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -453,7 +452,7 @@
    "nome": "guarantã",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
@@ -462,7 +461,7 @@
    "nome": "pau-de-arco",
    "citacoes": [
     {
-     "fonte": 302,
+     "fonte": 352,
      "local": "p. 441"
     }
    ]
