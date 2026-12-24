@@ -163,18 +163,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães (dogs-plant-list) e gatos (cats-plant-list), seções de plantas tóxicas consultadas em 21/12/2026: Eugenia ausente; de Myrtaceae só Eucalyptus aparece como tóxico"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (Abrus precatorius a Zamia pumila), consultada em 21/12/2026: nenhuma Eugenia nem outra Myrtaceae listada"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -204,8 +195,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Confirmado nas fontes: luz (Guia Embrapa p. 302, tolerância à sombra: não), solo, crescimento lento, propagação por semente, floração ago–out e frutificação nov–jan (calendário PPF cap. 7, Tabela 1, conferido na imagem da página) e out–dez (texto PPF p. 225 impressa), frutífera, polinização por abelhas, tipo arbusto (Flora do Brasil e ficha Embrapa p. 302; a tabela de atributos do Guia Embrapa, p. 826, diz 'Árvore', mantido arbusto). pets: conferido em 21/12/2026 — ASPCA (cães e gatos, seções tóxicas completas) só lista Eucalyptus entre as Myrtaceae, Eugenia ausente; MSD (Abrus precatorius a Zamia pumila) sem Myrtaceae; não há planta tóxica conhecida no gênero Eugenia, mantido sem_relatos. Alterado: resumo reescrito (tirado 'rústico', sem fonte; 'em forma de pera' agora sustentado por Sanches et al. 2021, p. 4; 'pega fácil' = facilidade de estabelecimento pós-plantio, PPF p. 226 impressa); frutifera ganhou a citação de Sanches et al. 2021 (fonte nova em fontes.d/pera-do-cerrado-revisao.yaml). DIVERGENTE: porte_m — 3 m é o máximo em cultivo citado pela PPF (p. 224 impressa, plantas de 12 anos; até 1 m na natureza); o Guia Embrapa (p. 302) dá 0,5–2,5 m quando adulta; nenhum manual de arborização urbana cita a espécie; mantido 3 m (valor de cultivo, mais cauteloso para espaço). A PPF (p. 225 impressa) diz que a planta forma touceiras ligadas por sistema subterrâneo (clones). aves: Guia Embrapa dá dispersão por mamíferos; não consta no ATLANTIC-FRUGIVORY. Não consta em curadoria/pesquisa/ameacadas.csv; Guia Embrapa a marca como LC; nenhum registro de invasora encontrado. Foto única do iNaturalist (CC BY) conferida: mostra ramos e frutos da espécie. ppf-centro-oeste-alimenticias é capítulo do mesmo livro que plantas-futuro-centro-oeste (conta como a mesma fonte).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Confirmado nas fontes: luz (Guia Embrapa p. 302, tolerância à sombra: não), solo, crescimento lento, propagação por semente, floração ago–out e frutificação nov–jan (calendário PPF cap. 7, Tabela 1, conferido na imagem da página) e out–dez (texto PPF p. 225 impressa), frutífera, polinização por abelhas, tipo arbusto (Flora do Brasil e ficha Embrapa p. 302; a tabela de atributos do Guia Embrapa, p. 826, diz 'Árvore', mantido arbusto). pets: conferido em 21/12/2026 — ASPCA (cães e gatos, seções tóxicas completas) só lista Eucalyptus entre as Myrtaceae, Eugenia ausente; MSD (Abrus precatorius a Zamia pumila) sem Myrtaceae; não há planta tóxica conhecida no gênero Eugenia, mantido sem_relatos. Alterado: resumo reescrito (tirado 'rústico', sem fonte; 'em forma de pera' agora sustentado por Sanches et al. 2021, p. 4; 'pega fácil' = facilidade de estabelecimento pós-plantio, PPF p. 226 impressa); frutifera ganhou a citação de Sanches et al. 2021 (fonte nova em fontes.d/pera-do-cerrado-revisao.yaml). DIVERGENTE: porte_m — 3 m é o máximo em cultivo citado pela PPF (p. 224 impressa, plantas de 12 anos; até 1 m na natureza); o Guia Embrapa (p. 302) dá 0,5–2,5 m quando adulta; nenhum manual de arborização urbana cita a espécie; mantido 3 m (valor de cultivo, mais cauteloso para espaço). A PPF (p. 225 impressa) diz que a planta forma touceiras ligadas por sistema subterrâneo (clones). aves: Guia Embrapa dá dispersão por mamíferos; não consta no ATLANTIC-FRUGIVORY. Não consta em curadoria/pesquisa/ameacadas.csv; Guia Embrapa a marca como LC; nenhum registro de invasora encontrado. Foto única do iNaturalist (CC BY) conferida: mostra ramos e frutos da espécie. ppf-centro-oeste-alimenticias é capítulo do mesmo livro que plantas-futuro-centro-oeste (conta como a mesma fonte).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: no gênero, frutos de Eugenia uvalha mataram ovinos (emmerich-2014-eugenia-uvalha-ovinos) e frutos inteiros de Eugenia uniflora deram diarreia em cães (Morton 1987, https://hort.purdue.edu/newcrop/morton/surinam_cherry.html). Nada achado sobre E. klotzschiana além de ensaio em larvas de Artemia.",
   "nomes_populares": [
     {
       "nome": "cabacinha-do-campo",

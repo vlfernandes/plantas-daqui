@@ -118,15 +118,19 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 05 (espécies de Médio Porte para calçada pela Chave Arborizar), Consagradas, p. 32-33 impressas (PDF p. 30-31): Pachira aquatica marcada em uma das colunas M 4 a M 12 (linha conferida pelas coordenadas do texto no PDF); Anexo I (lista para calçada), p. 68 impressa (PDF p. 66)"
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 139: não deve ser plantada em vias públicas, pelas raízes agressivas"
       },
       {
-        "fonte_id": "ncsu-toolbox-pachira-aquatica",
-        "local": "Design Feature: Flowering Tree, Shade Tree, Street Tree (consultado em 21/12/2026)"
+        "fonte_id": "campo-grande-guia-arvores-2025",
+        "local": "p. 51 do PDF: não recomendada em calçadas, pelas raízes e pelos frutos grandes e pesados"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "Anexo I, p. 20: espécie não indicada para logradouros públicos"
       }
     ],
     "confianca": "confirmado"
@@ -137,9 +141,13 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Tabela 02 (porte da árvore de acordo com o tipo de rede elétrica), p. 27 impressa (PDF p. 25): sob rede convencional ou compacta não isolada só porte G ou P; médio porte (M) só com rede ausente ou compacta isolada; a espécie está só na Tabela 05 (Médio Porte), p. 32-33 impressas (PDF p. 30-31)"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 3: coluna de fiação nas calçadas: sem"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "ambos",
@@ -280,20 +288,44 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "As castanhas são comidas torradas, mas há relatos de substâncias possivelmente tóxicas nas sementes; coma com moderação."
+        "texto": "Não coma as castanhas cruas: em um teste, a maioria dos ratos alimentados com elas morreu em poucos dias. Há quem as coma torradas, mas as fontes não concordam sobre a segurança."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Evite plantar na calçada: Salvador e Campo Grande não a recomendam ali, por causa das raízes agressivas e dos frutos grandes, e Goiânia, por causa de um besouro que a ataca."
       }
     ],
     "citacoes": [
       {
+        "fonte_id": "oliveira-2000-pachira-aquatica-sementes",
+        "local": "resumo: cinco de seis ratos alimentados com a semente crua morreram em 6 a 8 dias"
+      },
+      {
         "fonte_id": "ncsu-toolbox-pachira-aquatica",
-        "local": "Poison Part: Seeds; Toxic Principle: ácidos graxos ciclopropenoides, possivelmente tóxicos e cancerígenos; a página diz que as informações são conflitantes (consultado em 21/12/2026)"
+        "local": "Poison Part: Seeds; ácidos graxos ciclopropenoides, possivelmente tóxicos e cancerígenos; diz que algumas fontes consideram as sementes tóxicas e aconselha pesquisar antes de comer"
+      },
+      {
+        "fonte_id": "nparks-pachira-aquatica",
+        "local": "seção Description and Ethnobotany: sementes comestíveis cozidas, fritas ou torradas"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 139: não deve ser plantada em vias públicas, raízes agressivas e frutos grandes"
+      },
+      {
+        "fonte_id": "campo-grande-guia-arvores-2025",
+        "local": "p. 51 do PDF: raízes laterais e frutos grandes, lenhosos e pesados"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "Anexo I, p. 20: suscetível ao ataque do besouro Euchroma gigantea"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte: manual SP (Anexo I p. 68 impressa = lista de CALÇADA, 6-14 m; Tabela 05 Médio Porte com a linha da Pachira marcada em uma coluna M; Tabela 02 p. 27 impressa; tabela de características p. 94-95 impressas — realinhei por coordenadas do PDF com pypdf: na mesma linha da Pachira, floração set-nov, 'atrai fauna', frutificação abr-jun, 'higrófita'); Silva 2012 (PDF p. 3: 6-14 m, perenifólia, frutífera, castanhas torradas — dado citado de Lorenzi et al. 2006); Oliveira 2007 (PDF p. 2: germinação a partir de 3 dias, emergência ~12 dias); NParks e NCSU (páginas baixadas em 21/12/2026). Nenhum valor alterado; só ajustei o 'local' de NParks em vaso_ou_chao e de NCSU em luz. Fotos: as 5 conferidas (sementes/valvas no chão, árvore à beira d'água, frutos) e licenças iguais às do fotos_licenciadas com o nome do catálogo (sem sinônimo). Não consta em ameacadas.csv (só P. calophylla, P. moreirae e P. tocantina). Invasora: uma página do arboreto da Univ. do Arizona (apps.cals.arizona.edu/arboretum/taxon.aspx?id=1222) diz, citando o CABI Invasive Species Compendium, que é invasora no Brasil, na Rep. Dominicana e na Micronésia, mas 'raramente escapa de cultivo'; não consegui abrir o CABI (403) nem a base do Instituto Hórus, então NÃO pus alerta — vale reconferir. CUIDADO: não confundir com Pachira glabra (castanha-da-praia), espécie distinta e muitas vezes vendida como 'money tree' com o nome de P. aquatica; os capítulos de P. glabra (Embrapa v5, CPFL) não foram usados. As páginas NParks/NCSU tratam de P. aquatica (área nativa, fruto de até 20-30 cm), mas parte das dicas de NCSU é de vaso/interior. DIVERGENTE: pets — NCSU diz 'Problem for Cats' (desconforto gastrointestinal leve a moderado, sementes; gravidade baixa), mas a ASPCA (listas de gatos e de cães, baixadas em 21/12/2026) põe 'Money Tree, Pachira aquatica' na seção de plantas NÃO tóxicas e o MSD Vet não cita Pachira; mantido toxica (valor mais conservador e fonte que afirma toxicidade). DIVERGENTE: crescimento — NParks moderado vs NCSU rápido (tag 'fast growing'); mantido medio (NParks). DIVERGENTE: luz — sol_pleno só em NParks; NCSU dá meia sombra e fala em queimadura de folhas sob sol direto (contexto de vaso/interior); mantido uma_fonte. DIVERGENTE: porte_m — manual SP e Silva 2012 (que repete Lorenzi) dão 6-14 m (usado 14); NParks até 23 m na natureza, NCSU até 30 ft cultivada. Com 14 m passa do limite de porte médio do site (10 m). sob_fiacao false: pela Tabela 02 de SP, porte médio só sem rede ou com rede compacta isolada (sob rede convencional, não). propagacao: alporquia (layering) só na NCSU, não incluída. rega/poda/aves/abelhas/borboletas sem_dados como na extração (NParks dá rega 'moderate' e 'lots of water' ao mesmo tempo; guia EDP só mostra poda ornamental; Pachira ausente do ATLANTIC-FRUGIVORY). Página impressa do manual SP = PDF+2.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/640459737, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte: manual SP (Anexo I p. 68 impressa = lista de CALÇADA, 6-14 m; Tabela 05 Médio Porte com a linha da Pachira marcada em uma coluna M; Tabela 02 p. 27 impressa; tabela de características p. 94-95 impressas — realinhei por coordenadas do PDF com pypdf: na mesma linha da Pachira, floração set-nov, 'atrai fauna', frutificação abr-jun, 'higrófita'); Silva 2012 (PDF p. 3: 6-14 m, perenifólia, frutífera, castanhas torradas — dado citado de Lorenzi et al. 2006); Oliveira 2007 (PDF p. 2: germinação a partir de 3 dias, emergência ~12 dias); NParks e NCSU (páginas baixadas em 21/12/2026). Nenhum valor alterado; só ajustei o 'local' de NParks em vaso_ou_chao e de NCSU em luz. Fotos: as 5 conferidas (sementes/valvas no chão, árvore à beira d'água, frutos) e licenças iguais às do fotos_licenciadas com o nome do catálogo (sem sinônimo). Não consta em ameacadas.csv (só P. calophylla, P. moreirae e P. tocantina). Invasora: uma página do arboreto da Univ. do Arizona (apps.cals.arizona.edu/arboretum/taxon.aspx?id=1222) diz, citando o CABI Invasive Species Compendium, que é invasora no Brasil, na Rep. Dominicana e na Micronésia, mas 'raramente escapa de cultivo'; não consegui abrir o CABI (403) nem a base do Instituto Hórus, então NÃO pus alerta — vale reconferir. CUIDADO: não confundir com Pachira glabra (castanha-da-praia), espécie distinta e muitas vezes vendida como 'money tree' com o nome de P. aquatica; os capítulos de P. glabra (Embrapa v5, CPFL) não foram usados. As páginas NParks/NCSU tratam de P. aquatica (área nativa, fruto de até 20-30 cm), mas parte das dicas de NCSU é de vaso/interior. DIVERGENTE: pets — NCSU diz 'Problem for Cats' (desconforto gastrointestinal leve a moderado, sementes; gravidade baixa), mas a ASPCA (listas de gatos e de cães, baixadas em 21/12/2026) põe 'Money Tree, Pachira aquatica' na seção de plantas NÃO tóxicas e o MSD Vet não cita Pachira; mantido toxica (valor mais conservador e fonte que afirma toxicidade). DIVERGENTE: crescimento — NParks moderado vs NCSU rápido (tag 'fast growing'); mantido medio (NParks). DIVERGENTE: luz — sol_pleno só em NParks; NCSU dá meia sombra e fala em queimadura de folhas sob sol direto (contexto de vaso/interior); mantido uma_fonte. DIVERGENTE: porte_m — manual SP e Silva 2012 (que repete Lorenzi) dão 6-14 m (usado 14); NParks até 23 m na natureza, NCSU até 30 ft cultivada. Com 14 m passa do limite de porte médio do site (10 m). sob_fiacao false: pela Tabela 02 de SP, porte médio só sem rede ou com rede compacta isolada (sob rede convencional, não). propagacao: alporquia (layering) só na NCSU, não incluída. rega/poda/aves/abelhas/borboletas sem_dados como na extração (NParks dá rega 'moderate' e 'lots of water' ao mesmo tempo; guia EDP só mostra poda ornamental; Pachira ausente do ATLANTIC-FRUGIVORY). Página impressa do manual SP = PDF+2.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/640459737, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): alertas: o aviso das castanhas ficou mais forte, porque sementes cruas mataram cinco de seis ratos (Oliveira et al. 2000, só o resumo foi lido); saiu 'coma com moderação', que a fonte não diz; novo aviso de largura da calçada. pets toxica mantido (NC State).\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Salvador, Campo Grande e Goiânia. DIVERGENTE: calcada — Marabá, São Paulo e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. O alerta da largura da calçada deu lugar ao aviso para não plantá-la ali.",
   "nomes_populares": [
     {
       "nome": "monguba",

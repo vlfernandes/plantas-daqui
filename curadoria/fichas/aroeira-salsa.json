@@ -79,14 +79,9 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "Aroeira-Salsa, p. 173 impressa (PDF p. 175), Clima — deficiência hídrica: muito resistente à seca (até 5 meses secos na Argentina)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 8,
@@ -127,14 +122,35 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "3.4.3, Quadro 5, p. 107 impressa (PDF p. 109): aroeira-salsa entre as espécies com princípios fitotóxicos ou alergênicos, não recomendadas para plantio em vias públicas"
+      },
+      {
+        "fonte_id": "campo-grande-guia-arvores-2025",
+        "local": "p. 17 do PDF: não recomendada em calçadas, pela copa pendente e pelos galhos que quebram"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 9 e 10: espécies tóxicas, não indicadas para a arborização urbana"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -264,11 +280,11 @@
     "valor": [
       {
         "tipo": "alergia",
-        "texto": "Pode causar alergia na pele de algumas pessoas. Evite plantar onde há muito contato, como calçadas e entradas."
+        "texto": "Pode causar alergia na pele de algumas pessoas. Por isso não é recomendada para vias públicas."
       },
       {
         "tipo": "outro",
-        "texto": "Os frutos têm cheiro de pimenta e em alguns países são usados como tempero, mas podem baixar a pressão de quem come. Use com cuidado e não deixe crianças comerem."
+        "texto": "Os frutos têm cheiro de pimenta e em alguns países são usados como tempero, mas podem baixar a pressão de quem come. Use com cuidado."
       },
       {
         "tipo": "invasora_fora_da_area",
@@ -292,8 +308,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão (21/12/2026). Conferido nas fontes originais (Carvalho v1 p. 171–175 impressas; Guia de Mudas p. 23; Manual SP Anexo II p. 79 e 82; PMAU Curitiba Quadro 5 p. 107; Guia CPFL p. 20 e 34; Plantas p/ Futuro Sul p. 842 e Anexo 1 p. 857): luz, rega, porte, crescimento, calçada, solo, poda, propagação, floração, frutificação, frutífera, abelhas e alertas — valores mantidos. Floração confirmada por fontes independentes (o Anexo 1 do PF Sul cita Salomé & Orth, Backes & Irgang, Longhi e Juliano, não Carvalho). Crescimento: o Guia de Mudas cita Carvalho (2003) entre suas fontes, mas a velocidade em viveiro e o protocolo de semeadura (com quebra de dormência que Carvalho diz não ser necessária) são dados próprios; mantido confirmado. Rega 'pouca' vem de 'muito resistente à seca' (Carvalho), única fonte. Frutífera true: Carvalho registra frutos como condimento e em bebida (Peru), mas alerta para queda de pressão; Guia de Mudas e PF Sul não citam uso alimentar da espécie (só da S. terebinthifolia) — mantido com o alerta. MUDANÇAS: resumo ('muito indicada', não 'muito usada'); texto do alerta dos frutos (removido 'em excesso', que a fonte não diz); alerta de invasora ganhou a NSW WeedWise (governo de Nova Gales do Sul: erva daninha ambiental) e menção à Austrália. INVASORA fora da área natural: naturalizada na Califórnia, Mediterrâneo e regiões semiáridas (Carvalho v1 p. 172) e erva daninha ambiental na Austrália (nsw-weedwise-schinus-molle). Não é ameaçada (ameacadas.csv só tem Schinus ramboi, EN). DIVERGENTE: porte_m — Manual SP (Anexo II) 5–8 m, usado 8 m; Guia CPFL (praças e parques, árvores > 8 m) altura média 9 m; Carvalho e Guia de Mudas 3–12 m (até 25 m excepcionalmente); mantido 8 m (manual municipal, mais conservador). DIVERGENTE: pets — ASPCA (sem ficha para Schinus; consultada pela revisora também em 21/12/2026) e Manual MSD Vet (página PT baixada em 21/12/2026: Schinus ausente) não a listam; o PMAU Curitiba (Quadro 5, SINITOX via MPPR 2018) nomeia a espécie entre as fitotóxicas/alergênicas com risco à saúde humana e animal; o gênero tem toxicidade relatada em cães (S. terebinthifolia, NSW WeedWise), o que impede sem_relatos. Mantido toxica (mais conservador), uma_fonte. Não achei fonte veterinária específica para cães/gatos e S. molle (páginas da UC ANR e do Queensland Poisons Information bloqueadas para acesso automático). Aves: Carvalho e Guia de Mudas não nomeiam espécies — sem_dados mantido. Fotos: as 5 mostram a planta (a 5ª é flor com um besouro) — mantidas. Tipo arvore = Flora do Brasil (Árvore). Calçada nao_recomendada confirmada: SP a põe só na lista de área interna e Curitiba não recomenda em vias públicas.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/59170060, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão (21/12/2026). Conferido nas fontes originais (Carvalho v1 p. 171–175 impressas; Guia de Mudas p. 23; Manual SP Anexo II p. 79 e 82; PMAU Curitiba Quadro 5 p. 107; Guia CPFL p. 20 e 34; Plantas p/ Futuro Sul p. 842 e Anexo 1 p. 857): luz, rega, porte, crescimento, calçada, solo, poda, propagação, floração, frutificação, frutífera, abelhas e alertas — valores mantidos. Floração confirmada por fontes independentes (o Anexo 1 do PF Sul cita Salomé & Orth, Backes & Irgang, Longhi e Juliano, não Carvalho). Crescimento: o Guia de Mudas cita Carvalho (2003) entre suas fontes, mas a velocidade em viveiro e o protocolo de semeadura (com quebra de dormência que Carvalho diz não ser necessária) são dados próprios; mantido confirmado. Rega 'pouca' vem de 'muito resistente à seca' (Carvalho), única fonte. Frutífera true: Carvalho registra frutos como condimento e em bebida (Peru), mas alerta para queda de pressão; Guia de Mudas e PF Sul não citam uso alimentar da espécie (só da S. terebinthifolia) — mantido com o alerta. MUDANÇAS: resumo ('muito indicada', não 'muito usada'); texto do alerta dos frutos (removido 'em excesso', que a fonte não diz); alerta de invasora ganhou a NSW WeedWise (governo de Nova Gales do Sul: erva daninha ambiental) e menção à Austrália. INVASORA fora da área natural: naturalizada na Califórnia, Mediterrâneo e regiões semiáridas (Carvalho v1 p. 172) e erva daninha ambiental na Austrália (nsw-weedwise-schinus-molle). Não é ameaçada (ameacadas.csv só tem Schinus ramboi, EN). DIVERGENTE: porte_m — Manual SP (Anexo II) 5–8 m, usado 8 m; Guia CPFL (praças e parques, árvores > 8 m) altura média 9 m; Carvalho e Guia de Mudas 3–12 m (até 25 m excepcionalmente); mantido 8 m (manual municipal, mais conservador). DIVERGENTE: pets — ASPCA (sem ficha para Schinus; consultada pela revisora também em 21/12/2026) e Manual MSD Vet (página PT baixada em 21/12/2026: Schinus ausente) não a listam; o PMAU Curitiba (Quadro 5, SINITOX via MPPR 2018) nomeia a espécie entre as fitotóxicas/alergênicas com risco à saúde humana e animal; o gênero tem toxicidade relatada em cães (S. terebinthifolia, NSW WeedWise), o que impede sem_relatos. Mantido toxica (mais conservador), uma_fonte. Não achei fonte veterinária específica para cães/gatos e S. molle (páginas da UC ANR e do Queensland Poisons Information bloqueadas para acesso automático). Aves: Carvalho e Guia de Mudas não nomeiam espécies — sem_dados mantido. Fotos: as 5 mostram a planta (a 5ª é flor com um besouro) — mantidas. Tipo arvore = Flora do Brasil (Árvore). Calçada nao_recomendada confirmada: SP a põe só na lista de área interna e Curitiba não recomenda em vias públicas.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/59170060, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. Auditoria de risco (23/12/2026): rega pouca → sem_dados: a fonte só fala de resistência à seca, não de rega. alertas: saíram os conselhos sobre entradas e crianças, que as fontes não dão; o de vias públicas segue o PMAU de Curitiba.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Palmas, Cuiabá, Joinville, Suzano, Jundiaí, Embu das Artes e Campo Bom a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Palmas, Cuiabá e Suzano. DIVERGENTE: sob_fiacao — Joinville, Jundiaí e Embu das Artes aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "amescla",

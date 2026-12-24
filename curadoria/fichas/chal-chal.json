@@ -3,7 +3,7 @@
   "nome": "Allophylus edulis",
   "nome_popular_principal": "chal-chal",
   "tipo": "arvore",
-  "resumo": "O chal-chal (também chamado de vacum) é uma árvore pequena a média, de copa arredondada e verde-escura, que ocorre em quase todo o Brasil. Dá flores brancas procuradas por abelhas e frutinhos vermelhos, doces e comestíveis, que atraem muitas aves, e é indicado por prefeituras para arborizar ruas e praças.",
+  "resumo": "O chal-chal (também chamado de vacum) é uma árvore pequena a média, de copa arredondada e verde-escura, que ocorre em quase todo o Brasil. Dá flores brancas procuradas por abelhas e frutinhos vermelhos, doces e comestíveis, que atraem muitas aves, e é indicado para arborizar ruas e praças.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240247843/medium.jpeg",
@@ -128,12 +128,42 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 05 (espécies de Médio Porte, potenciais), p. 32 impressa (PDF p. 30): Allophilus edulis marcado na coluna M 2; Anexo I (lista para arborização de calçada), p. 70 impressa (PDF p. 68)"
-      },
-      {
         "fonte_id": "curitiba-pmau-2026",
         "local": "Quadro 6 (espécies indicadas para plantio viário), item 33, p. 142 impressa (PDF p. 144): Vacum, nativa, porte pequeno (até 8 m, critério na p. 139 impressa / PDF p. 141), copa globosa"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "Vacum, p. 548, Paisagístico: indicada para arborização de praças, ruas e avenidas"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 138: ficha da espécie, indicada para ruas (o manual pede passeio de pelo menos 1,5 m)"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 5: coluna de fiação nas calçadas: sem"
+      },
+      {
+        "fonte_id": "sao-vicente-manual-arborizacao",
+        "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
       }
     ],
     "confianca": "confirmado"
@@ -257,18 +287,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic to Dogs' e 'Toxic to Cats' (dogs-plant-list e cats-plant-list) conferidas em 20/12/2026: Allophylus edulis e o gênero Allophylus ausentes; de Sapindaceae só Aesculus (castanheiro-da-índia) aparece como tóxico"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' conferida em 20/12/2026: Allophylus ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -341,8 +362,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte todos os campos com valor: luz, porte_m, crescimento, calcada, vaso_ou_chao, solo, poda, propagacao, floração, frutificação, frutifera, abelhas, aves (16 espécies conferidas uma a uma no ATLANTIC-FRUGIVORY), fotos (5, todas mostram a planta, licenças cc0/cc-by). pets: listas ASPCA (cães e gatos) e MSD Vet (pt) reconferidas em 20/12/2026 — Allophylus ausente; de Sapindaceae só Aesculus glabra aparece como tóxica na ASPCA; nenhum gênero tóxico conhecido em Allophylus, sem_relatos mantido. Mudanças: só citações — frutificação (o guia do Cerrado dá coleta nov.–dez. na tabela da p. 831; o calendário da p. 776 não é legível no texto), registro de abelha detalhado, CPFL com a faixa de porte. Nenhum valor alterado, nenhum campo rebaixado. Não ameaçada (só A. exappendiculatus EN e A. heterophyllus VU constam da Portaria MMA 1.783/2026) e sem registro de invasão fora da área natural (busca rápida; os relatos de invasão no Havaí são de A. cobbe). DIVERGENTE: porte_m — SP Anexo I (calçada, p. 70 impressa) 6–10 m e CPFL 10 m (praças, grande porte > 8 m); Curitiba PMAU (Quadro 6) e Caderno de Encargos (Anexo 4) classificam como pequeno porte (até 8 m) e o próprio Manual de SP, Anexo II (área interna), dá 6–8 m; na natureza até 20 m (embrapa-arboreas-v2 p. 543; embrapa-guia-mudas p. 141: 6–20 m). Mantido 10 m (mais conservador para calçada: não passa sob fiação). DIVERGENTE: crescimento — embrapa-arboreas-v2 p. 548 diz lento em plantios (admitindo poucos dados); embrapa-recomposicao-cerrado-2023 e UTFPR (0,5 m/ano em altura na arborização urbana, citando também 0,8 m/ano em reflorestamento em Rolândia-PR) dizem rápido; mantido rapido pela maioria e pela medição em cultivo urbano. DIVERGENTE: solo — embrapa-arboreas-v2 p. 547: solos bastante úmidos de planícies aluviais, beira de rio e solo rochoso; embrapa-recomposicao-cerrado-2023 p. 776: bem drenado e fértil; cada item tem uma fonte só (uma_fonte). Luz: UTFPR chama de dependente de luz, embrapa-arboreas-v2 de esciófila; o guia do Cerrado diz que tolera sombra — sol pleno e meia-sombra mantidos. Aves: nomes científicos como no ATLANTIC-FRUGIVORY (Thraupis hoje é Tangara em parte das listas). Abelhas: Colletes é registro de pólen no corpo, sem espécie identificada.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/240247843, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte todos os campos com valor: luz, porte_m, crescimento, calcada, vaso_ou_chao, solo, poda, propagacao, floração, frutificação, frutifera, abelhas, aves (16 espécies conferidas uma a uma no ATLANTIC-FRUGIVORY), fotos (5, todas mostram a planta, licenças cc0/cc-by). pets: listas ASPCA (cães e gatos) e MSD Vet (pt) reconferidas em 20/12/2026 — Allophylus ausente; de Sapindaceae só Aesculus glabra aparece como tóxica na ASPCA; nenhum gênero tóxico conhecido em Allophylus, sem_relatos mantido. Mudanças: só citações — frutificação (o guia do Cerrado dá coleta nov.–dez. na tabela da p. 831; o calendário da p. 776 não é legível no texto), registro de abelha detalhado, CPFL com a faixa de porte. Nenhum valor alterado, nenhum campo rebaixado. Não ameaçada (só A. exappendiculatus EN e A. heterophyllus VU constam da Portaria MMA 1.783/2026) e sem registro de invasão fora da área natural (busca rápida; os relatos de invasão no Havaí são de A. cobbe). DIVERGENTE: porte_m — SP Anexo I (calçada, p. 70 impressa) 6–10 m e CPFL 10 m (praças, grande porte > 8 m); Curitiba PMAU (Quadro 6) e Caderno de Encargos (Anexo 4) classificam como pequeno porte (até 8 m) e o próprio Manual de SP, Anexo II (área interna), dá 6–8 m; na natureza até 20 m (embrapa-arboreas-v2 p. 543; embrapa-guia-mudas p. 141: 6–20 m). Mantido 10 m (mais conservador para calçada: não passa sob fiação). DIVERGENTE: crescimento — embrapa-arboreas-v2 p. 548 diz lento em plantios (admitindo poucos dados); embrapa-recomposicao-cerrado-2023 e UTFPR (0,5 m/ano em altura na arborização urbana, citando também 0,8 m/ano em reflorestamento em Rolândia-PR) dizem rápido; mantido rapido pela maioria e pela medição em cultivo urbano. DIVERGENTE: solo — embrapa-arboreas-v2 p. 547: solos bastante úmidos de planícies aluviais, beira de rio e solo rochoso; embrapa-recomposicao-cerrado-2023 p. 776: bem drenado e fértil; cada item tem uma fonte só (uma_fonte). Luz: UTFPR chama de dependente de luz, embrapa-arboreas-v2 de esciófila; o guia do Cerrado diz que tolera sombra — sol pleno e meia-sombra mantidos. Aves: nomes científicos como no ATLANTIC-FRUGIVORY (Thraupis hoje é Tangara em parte das listas). Abelhas: Colletes é registro de pólen no corpo, sem espécie identificada.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/240247843, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em Allophylus africanus, do mesmo gênero, o extrato da folha teve dose letal média de 3.807,89 mg/kg por via oral em ratos (Ibrahim et al. 2018, J. HerbMed Pharmacol. 7:119, lido só no trecho da busca), e em A. spicatus o extrato só foi dado como não tóxico abaixo de 1.000 mg/kg (pubmed 34295798, resumo). Prova fraca: doses altas de extrato; na própria A. edulis, camundongos não tiveram efeito até 2.000 mg/kg (trecho da busca). calcada segue apta: saiu o manual de SP, que só a põe entre as 'potenciais' (a testar), e entrou a Embrapa v2 (ruas e avenidas); fica com Curitiba. resumo: 'por prefeituras' saiu.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Recife, Clevelândia e São Vicente. DIVERGENTE: sob_fiacao — Museu Goeldi, Curitiba, Joinville, Jundiaí e Embu das Artes aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "vela-branca",

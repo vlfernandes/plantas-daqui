@@ -163,18 +163,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' (985 entradas) e 'to Cats' (983), consultadas em 21/12/2026: Fridericia, Arrabidaea e F. chica ausentes; as únicas Bignoniaceae (Jacaranda procera, Incarvillea delavayi) estão na seção de não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: espécie, gênero e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -207,8 +198,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "revisão independente 21/12/2026. Confirmado nas fontes: luz e suporte (embrapa-trepadeiras-cerrado p. 18, Arrabidaea chica: mata de galeria a pleno sol; trepadeira lenhosa com gavinhas, indicada para cercas, treliças, pérgolas e caramanchões); propagação por estaca (fôlder Embrapa Rondônia p. 1 e Embrapa Amazônia Ocidental p. 107 — grupos distintos, mantido confirmado); floração 5–6 e abelhas (embrapa-melifera-crajiru-2016 p. 253, Castelo do Piauí; abelhas buscam néctar, sem carga de pólen). Fotos: as 5 do iNaturalist com o nome do catálogo (Fridericia chica), cc-by, mostram flores da planta. Mudou: resumo reescrito (a versão anterior repetia quase literalmente uma frase da fonte melífera e dizia que 'pega fácil' de estaca, o que as fontes não afirmam). pets: listas da ASPCA (cães e gatos, seção tóxica completa) e MSD reconferidas em 21/12/2026 — Fridericia/Arrabidaea ausentes, mantido sem_relatos. Checagem de gênero: Fridericia japurensis (Arrabidaea japurensis) foi citada na literatura antiga como causa de morte súbita em bovinos, mas lima-2016-plantas-toxicas-roraima (p. 8, resumo) mostrou que F. japurensis não tem monofluoroacetato e que a planta tóxica era Tanaecium bilabiatum identificada errado; por isso a regra de gênero tóxico não se aplica. Observação: embrapa-biomassa-crajiru-2008 (p. 107) diz que os tipos cultivados em quintais na Amazônia quase não florescem — floração e abelhas valem para plantas que florescem (dado do Piauí). Não consta em ameacadas.csv; nenhuma indicação de invasora achada em busca rápida. Sem DIVERGENTE.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente 21/12/2026. Confirmado nas fontes: luz e suporte (embrapa-trepadeiras-cerrado p. 18, Arrabidaea chica: mata de galeria a pleno sol; trepadeira lenhosa com gavinhas, indicada para cercas, treliças, pérgolas e caramanchões); propagação por estaca (fôlder Embrapa Rondônia p. 1 e Embrapa Amazônia Ocidental p. 107 — grupos distintos, mantido confirmado); floração 5–6 e abelhas (embrapa-melifera-crajiru-2016 p. 253, Castelo do Piauí; abelhas buscam néctar, sem carga de pólen). Fotos: as 5 do iNaturalist com o nome do catálogo (Fridericia chica), cc-by, mostram flores da planta. Mudou: resumo reescrito (a versão anterior repetia quase literalmente uma frase da fonte melífera e dizia que 'pega fácil' de estaca, o que as fontes não afirmam). pets: listas da ASPCA (cães e gatos, seção tóxica completa) e MSD reconferidas em 21/12/2026 — Fridericia/Arrabidaea ausentes, mantido sem_relatos. Checagem de gênero: Fridericia japurensis (Arrabidaea japurensis) foi citada na literatura antiga como causa de morte súbita em bovinos, mas lima-2016-plantas-toxicas-roraima (p. 8, resumo) mostrou que F. japurensis não tem monofluoroacetato e que a planta tóxica era Tanaecium bilabiatum identificada errado; por isso a regra de gênero tóxico não se aplica. Observação: embrapa-biomassa-crajiru-2008 (p. 107) diz que os tipos cultivados em quintais na Amazônia quase não florescem — floração e abelhas valem para plantas que florescem (dado do Piauí). Não consta em ameacadas.csv; nenhuma indicação de invasora achada em busca rápida. Sem DIVERGENTE.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: outra espécie do gênero, Fridericia elegans (publicada como Pseudocalymma elegans, sinônimo na Flora do Brasil), mata bovinos: cerca de 0,8 g/kg dos brotos é dose letal (Tokarnia et al. 1969, Pesq. Agropec. Bras. 4(1): 195-204, apct.sede.embrapa.br/pab/article/view/17842). A revisão anterior só tinha checado F. japurensis. Para F. chica, os estudos em ratos e camundongos não viram mortes, só mudanças em exames de sangue com doses altas (Cartágenes 2010, UFPB).",
   "nomes_populares": [
     {
       "nome": "capiranga",

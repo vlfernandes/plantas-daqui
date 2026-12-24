@@ -84,14 +84,23 @@
       {
         "fonte_id": "girao-2022-ufc-pau-branco",
         "local": "p. 49 impressa (PDF p. 51): o manual de arborização de Fortaleza (edição anterior) incluiu o pau-branco como opção para plantio em calçadas; árvore adequada à arborização urbana (p. 48 impressa)"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -183,18 +192,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 21/12/2026: Cordia e Auxemma ausentes (da família só aparece Borago officinalis, outro gênero)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela Plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), consultada em 21/12/2026: Cordia, Auxemma e Boraginaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -234,8 +234,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026 (revisor independente). CONFIRMADOS na fonte: porte_m (Fortaleza 2020, p. 121 Tab. 13 médio porte + p. 11 glossário 5–10 m; UERN p. 68 8–10 m), solo (Carvalho p. 413; PPF NE p. 799 impressa), poda (Carvalho p. 414), propagação (Carvalho p. 414; UERN p. 69–70, que também usa Araújo et al. 2022; PPF NE), floração/frutificação (Carvalho p. 412), pets (ASPCA cães e gatos e MSD conferidos de novo em 21/12/2026: Cordia/Auxemma ausentes; da família só Borago officinalis na ASPCA), abelhas (guia MMA PDF p. 14: 'algumas espécies de abelhas nativas', sem nomes), alerta de frio (Carvalho p. 413–414). Fotos: as 4 do iNaturalist (nome do catálogo, cc-by) mostram a planta; sinônimo não foi necessário. MUDANÇAS: (1) luz: acrescentada a tese UFC de Girão 2022 (fonte nova, fontes.d/pau-branco-revisao.yaml), p. 45 impressa: heliófila — uma_fonte → confirmado. (2) calçada: mantido 'apta' (confirmado); acrescentada a tese de Girão (p. 49 impressa), que diz que o manual de Fortaleza indicou o pau-branco para calçadas; ressalva: a Tabela 13 do manual atual é a lista geral de espécies indicadas (usada em logradouros públicos), não uma lista exclusiva de calçada. (3) sob_fiacao: true → sem_dados (ver DIVERGENTE). DIVERGENTE: sob_fiacao — Carvalho p. 415 indica 'sob fios elétricos', mas o manual de Fortaleza (p. 68) só admite árvores de pequeno porte em passeios de 1,50–3,00 m sob rede elétrica e classifica o pau-branco como médio porte (p. 121); com porte_m = 10, ficou o valor conservador (sem_dados), como na ficha da cerejeira-do-rio-grande. DIVERGENTE: porte_m — 10 m pelo manual de Fortaleza atual (médio porte, 5–10 m) e UERN (8–10 m); Girão 2022 (PDF p. 51 e 70) diz que uma edição anterior do manual, também de 2020 (39 p.) listava o pau-branco como pequeno porte, 2–4 m; Carvalho p. 411: até ~12 m na natureza; PPF NE p. 798 impressa: 6–8 m. Mantido 10 (mais cauteloso para calçada). DIVERGENTE: crescimento — Carvalho p. 414: lento no campo; PPF NE p. 799 impressa: relativamente rápido; Girão 2022 p. 45 impressa: rápido, cerca de 1 m por ano em solo fértil. Mantido sem_dados. Rega: nenhuma fonte; a espécie aguenta até 6 meses de seca (Carvalho p. 413), não convertido em valor. Frutífera: fruto seco dentro de cálice inflado, dispersão pelo vento; nenhuma fonte diz se é comestível — sem_dados. Girão p. 45 impressa: não resiste a fogo nem a enchentes longas (coerente com 'sem encharcamento'). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (nem como Auxemma); Carvalho p. 414, guia MMA e Guimarães et al. 2013 (resumo) falam em risco pela exploração da madeira, sem categoria oficial — sem alerta 'ameacada'. Invasora: nenhum registro encontrado (endêmica da Caatinga: CE, RN, PB, PE). Não acessados: Guimarães, Coelho & Azevedo 2013 (Revista Verde; dialnet com ECONNRESET de novo) e Embrapa Circ. Téc. 153 (Carvalho 2008, mesmo autor de Espécies Arbóreas).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026 (revisor independente). CONFIRMADOS na fonte: porte_m (Fortaleza 2020, p. 121 Tab. 13 médio porte + p. 11 glossário 5–10 m; UERN p. 68 8–10 m), solo (Carvalho p. 413; PPF NE p. 799 impressa), poda (Carvalho p. 414), propagação (Carvalho p. 414; UERN p. 69–70, que também usa Araújo et al. 2022; PPF NE), floração/frutificação (Carvalho p. 412), pets (ASPCA cães e gatos e MSD conferidos de novo em 21/12/2026: Cordia/Auxemma ausentes; da família só Borago officinalis na ASPCA), abelhas (guia MMA PDF p. 14: 'algumas espécies de abelhas nativas', sem nomes), alerta de frio (Carvalho p. 413–414). Fotos: as 4 do iNaturalist (nome do catálogo, cc-by) mostram a planta; sinônimo não foi necessário. MUDANÇAS: (1) luz: acrescentada a tese UFC de Girão 2022 (fonte nova, fontes.d/pau-branco-revisao.yaml), p. 45 impressa: heliófila — uma_fonte → confirmado. (2) calçada: mantido 'apta' (confirmado); acrescentada a tese de Girão (p. 49 impressa), que diz que o manual de Fortaleza indicou o pau-branco para calçadas; ressalva: a Tabela 13 do manual atual é a lista geral de espécies indicadas (usada em logradouros públicos), não uma lista exclusiva de calçada. (3) sob_fiacao: true → sem_dados (ver DIVERGENTE). DIVERGENTE: sob_fiacao — Carvalho p. 415 indica 'sob fios elétricos', mas o manual de Fortaleza (p. 68) só admite árvores de pequeno porte em passeios de 1,50–3,00 m sob rede elétrica e classifica o pau-branco como médio porte (p. 121); com porte_m = 10, ficou o valor conservador (sem_dados), como na ficha da cerejeira-do-rio-grande. DIVERGENTE: porte_m — 10 m pelo manual de Fortaleza atual (médio porte, 5–10 m) e UERN (8–10 m); Girão 2022 (PDF p. 51 e 70) diz que uma edição anterior do manual, também de 2020 (39 p.) listava o pau-branco como pequeno porte, 2–4 m; Carvalho p. 411: até ~12 m na natureza; PPF NE p. 798 impressa: 6–8 m. Mantido 10 (mais cauteloso para calçada). DIVERGENTE: crescimento — Carvalho p. 414: lento no campo; PPF NE p. 799 impressa: relativamente rápido; Girão 2022 p. 45 impressa: rápido, cerca de 1 m por ano em solo fértil. Mantido sem_dados. Rega: nenhuma fonte; a espécie aguenta até 6 meses de seca (Carvalho p. 413), não convertido em valor. Frutífera: fruto seco dentro de cálice inflado, dispersão pelo vento; nenhuma fonte diz se é comestível — sem_dados. Girão p. 45 impressa: não resiste a fogo nem a enchentes longas (coerente com 'sem encharcamento'). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (nem como Auxemma); Carvalho p. 414, guia MMA e Guimarães et al. 2013 (resumo) falam em risco pela exploração da madeira, sem categoria oficial — sem alerta 'ameacada'. Invasora: nenhum registro encontrado (endêmica da Caatinga: CE, RN, PB, PE). Não acessados: Guimarães, Coelho & Azevedo 2013 (Revista Verde; dialnet com ECONNRESET de novo) e Embrapa Circ. Téc. 153 (Carvalho 2008, mesmo autor de Espécies Arbóreas).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o Botanical Dermatology Database (BORAGINACEAE, cópia do Internet Archive) diz que todos os gêneros da família podem ter alcaloides pirrolizidínicos tóxicos para o fígado e relata cordiacromos, que causam alergia de pele, na madeira de outras Cordia (C. alliodora, C. africana). Nada achado sobre C. oncocalyx. calcada mantida: a Embrapa v2 p. 415 fala em ruas estreitas e a tese de Girão (p. 49) em calçadas.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Recife.",
   "nomes_populares": [
     {
       "nome": "louro-branco",

@@ -84,14 +84,9 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "ufifas-fps74-bromelia-balansae",
-        "local": "p. 2, Culture: drought tolerance: high; p. 3: principal exigência é solo bem drenado (apodrece a raiz em solo encharcado)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 1.2,
@@ -239,18 +234,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos, consultadas em 21/12/2026: Bromelia e B. balansae ausentes; Bromeliaceae só aparece entre as não tóxicas (Cryptanthus, Neoregelia, Guzmania)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas (Abrus a Zamia), consultada em 21/12/2026: Bromelia, gravatá e Bromeliaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -290,11 +276,15 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "As folhas têm espinhos fortes nas margens; plante longe de passagens e use luvas no manejo."
+        "texto": "As folhas têm espinhos fortes nas margens."
       },
       {
         "tipo": "outro",
         "texto": "Espalha-se por caules subterrâneos e forma touceiras densas; no Pantanal invade pastagens."
+      },
+      {
+        "tipo": "outro",
+        "texto": "O fruto é ácido e o suco tem uma enzima que digere proteínas. Em bromélias do mesmo gênero, o fruto irrita os lábios e a pele."
       }
     ],
     "citacoes": [
@@ -305,13 +295,17 @@
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 66 impressa (PDF p. 64), verbete Bromelia balansae, Utilização e Ecologia: 'espinhos' das folhas; usada como cerca viva; aumenta pelo rizoma e é invasora de pastagem cultivada"
+      },
+      {
+        "fonte_id": "bodd-bromeliaceae",
+        "local": "verbetes Bromelia balansae (balansaína, protease do suco do fruto, parecida com a papaína), B. pinguin e B. chrysantha (fruto irrita lábios e pele); cópia do Internet Archive de 30/09/2023"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente 21/12/2026. Conferidos nas fontes: UF/IFAS FPS-74 (PDF do Internet Archive baixado e lido, 3 p.: 'full sun to light shade', drought tolerance high, height 2-4 ft, growth moderate, usos container/ground cover, solos clay/sand/acidic/alkaline/loam, boa drenagem, divisão ou semente, folhas espinhosas, espalha por caules subterrâneos); Guia de recomposição do Cerrado p. 512 (forma de vida erva, polinização beija-flores, usos alimentício, tolerância à sombra sim, bem-drenado fértil, crescimento moderado, mudas/propagação vegetativa, altura 50 cm a 2 m); Plantas do Pantanal p. 66 impressa (flor set-fev, fruto dez-jun, fruto comestível ácido, comido por aves e quati, 'espinhos', cerca viva, aumenta pelo rizoma, invasora de pastagem cultivada, qualquer solo); BP91 p. 21 (gravateiro apícola, meses 1-4 e 9-12, compilação de Pott & Pott + herbário CPAP — mantido como mesma fonte do Pantanal 1994 para floração). Mudança: luz confirmado → uma_fonte — sol_pleno só tem UF/IFAS; o Guia do Cerrado só diz 'tolerância à sombra: sim' (contexto de restauração), o que sustenta meia_sombra mas não sol pleno; valor mantido [sol_pleno, meia_sombra]. Demais campos mantidos. pets sem_relatos reconferido: listas da ASPCA de cães e de gatos baixadas em 21/12/2026 — Bromeliaceae só aparece na seção de não tóxicas, Bromelia/balansae ausentes; tabela do MSD Vet (pt) sem Bromelia/Bromeliaceae; gênero sem parente tóxico conhecido. Fotos: as 5 conferidas visualmente, todas mostram a roseta vermelha e a inflorescência de Bromelia (cc-by, iNaturalist, nome do catálogo, sem sinônimo). Não consta em ameacadas.csv (só Bromelia braunii, CR). Invasora fora da área: a avaliação UF/IFAS de não nativas da Flórida (ufifas-assessment-bromelia-balansae, aberta em 21/12/2026) dá 'Not a problem species (un-documented)' nas zonas norte, central e sul; o FPS-74 só diz 'may self-seed each year' — sem alerta invasora_fora_da_area. DIVERGENTE: porte_m — UF/IFAS (cultivo paisagístico, Flórida) 0,6–1,2 m, usado 1,2 m; Plantas do Pantanal 0,3–2,0 m conforme o ambiente (mais alta na mata); Guia do Cerrado 50 cm a 2 m quando adulta. floracao_meses: Pantanal 1994 set-fev; BP91 jan-abr e set-dez (mesmo grupo); UF/IFAS 'spring flowering' (hemisfério norte), não usado. frutificacao_meses: Pantanal dez-jun; Guia do Cerrado coleta de frutos abr-mai (dentro do intervalo, só janela de coleta). Guia do Cerrado dá dispersão por mamíferos e o Pantanal diz fruto comido por aves e quati — não contraditório. sem_dados: poda, calcada, borboletas (sob_fiacao/suporte não se aplicam).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente 21/12/2026. Conferidos nas fontes: UF/IFAS FPS-74 (PDF do Internet Archive baixado e lido, 3 p.: 'full sun to light shade', drought tolerance high, height 2-4 ft, growth moderate, usos container/ground cover, solos clay/sand/acidic/alkaline/loam, boa drenagem, divisão ou semente, folhas espinhosas, espalha por caules subterrâneos); Guia de recomposição do Cerrado p. 512 (forma de vida erva, polinização beija-flores, usos alimentício, tolerância à sombra sim, bem-drenado fértil, crescimento moderado, mudas/propagação vegetativa, altura 50 cm a 2 m); Plantas do Pantanal p. 66 impressa (flor set-fev, fruto dez-jun, fruto comestível ácido, comido por aves e quati, 'espinhos', cerca viva, aumenta pelo rizoma, invasora de pastagem cultivada, qualquer solo); BP91 p. 21 (gravateiro apícola, meses 1-4 e 9-12, compilação de Pott & Pott + herbário CPAP — mantido como mesma fonte do Pantanal 1994 para floração). Mudança: luz confirmado → uma_fonte — sol_pleno só tem UF/IFAS; o Guia do Cerrado só diz 'tolerância à sombra: sim' (contexto de restauração), o que sustenta meia_sombra mas não sol pleno; valor mantido [sol_pleno, meia_sombra]. Demais campos mantidos. pets sem_relatos reconferido: listas da ASPCA de cães e de gatos baixadas em 21/12/2026 — Bromeliaceae só aparece na seção de não tóxicas, Bromelia/balansae ausentes; tabela do MSD Vet (pt) sem Bromelia/Bromeliaceae; gênero sem parente tóxico conhecido. Fotos: as 5 conferidas visualmente, todas mostram a roseta vermelha e a inflorescência de Bromelia (cc-by, iNaturalist, nome do catálogo, sem sinônimo). Não consta em ameacadas.csv (só Bromelia braunii, CR). Invasora fora da área: a avaliação UF/IFAS de não nativas da Flórida (ufifas-assessment-bromelia-balansae, aberta em 21/12/2026) dá 'Not a problem species (un-documented)' nas zonas norte, central e sul; o FPS-74 só diz 'may self-seed each year' — sem alerta invasora_fora_da_area. DIVERGENTE: porte_m — UF/IFAS (cultivo paisagístico, Flórida) 0,6–1,2 m, usado 1,2 m; Plantas do Pantanal 0,3–2,0 m conforme o ambiente (mais alta na mata); Guia do Cerrado 50 cm a 2 m quando adulta. floracao_meses: Pantanal 1994 set-fev; BP91 jan-abr e set-dez (mesmo grupo); UF/IFAS 'spring flowering' (hemisfério norte), não usado. frutificacao_meses: Pantanal dez-jun; Guia do Cerrado coleta de frutos abr-mai (dentro do intervalo, só janela de coleta). Guia do Cerrado dá dispersão por mamíferos e o Pantanal diz fruto comido por aves e quati — não contraditório. sem_dados: poda, calcada, borboletas (sob_fiacao/suporte não se aplicam).\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: em outras espécies do gênero (B. pinguin, B. chrysantha) o fruto irrita lábios e pele, com cristais de oxalato de cálcio e enzima (BoDD, BROMELIACEAE); mesmo critério da macambira. DIVERGENTE: pets — extrato do fruto de B. balansae não foi tóxico em ratos (Journal of Ethnopharmacology 222:79-86, 2018, visto em resultado de busca). (2) rega pouca → sem_dados: vinha só da tolerância à seca. (3) alertas: saiu o conselho de luvas e passagens, que as fontes não dão; entrou o aviso sobre o fruto. Deixa de ser curada.",
   "nomes_populares": [
     {
       "nome": "caraguatá",

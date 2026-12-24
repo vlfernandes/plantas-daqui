@@ -177,18 +177,9 @@
     "confianca": "uma_fonte"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Cats' e 'to Dogs' (até Zinnia), consultadas em 22/12/2026: gênero Mikania e nome guaco ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (até Zamia), consultada em 22/12/2026: gênero Mikania ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -233,11 +224,15 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "É planta medicinal, mas não é para qualquer um: grávidas, mulheres amamentando, bebês e quem tem problema de coagulação não devem usar sem orientação de profissional de saúde."
+        "texto": "É planta medicinal, mas não é para qualquer um: grávidas, mulheres amamentando, bebês e quem tem problema de coagulação ou de fígado não devem usar sem orientação de profissional de saúde."
       },
       {
         "tipo": "outro",
-        "texto": "É fácil confundir com outro guaco (Mikania laevigata, o guaco-cheiroso); compre a muda de origem conhecida se quiser esta espécie."
+        "texto": "É fácil confundir com outro guaco (Mikania laevigata, o guaco-cheiroso)."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Em dose alta ou por muito tempo, pode causar vômito, diarreia, coração acelerado e sangramento."
       }
     ],
     "citacoes": [
@@ -248,12 +243,16 @@
       {
         "fonte_id": "ms-renisus-mikania-glomerata-2018",
         "local": "p. 65-66 impressas (PDF p. 66-67), itens 4.5.5-4.5.7: não usar na gravidez e amamentação; desaconselhado para menores de 1 ano e pessoas com problemas de coagulação; p. 11 impressa, item 1.7: confundida com M. laevigata"
+      },
+      {
+        "fonte_id": "ms-renisus-mikania-glomerata-2018",
+        "local": "p. 66-68 impressas (PDF p. 67-69), itens 4.5.6 a 4.5.10: problemas de fígado, doses acima da recomendada e uso prolongado, sangramentos"
       }
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026. Conferidos na fonte: suporte, solo, propagação, floração/frutificação (ago–dez, Região Sul) e frutífera em Plantas para o Futuro Sul p. 649-650; abelhas e borboleta em Perugini et al. 2022 (Tabela 1, p. 164) e Anexo 1 de melíferas (p. 855); luz em Contin et al. 2021 (cresce melhor de 0 a 50% de sombreamento, pouco sob sombra intensa) e Souza et al. 2011; alertas em PFF Sul e RENISUS/MS 2018 (p. 65-66 e item 1.7). Mudanças: removida a citação RENISUS de luz (o trecho fala de teor de cumarina e área foliar, não recomenda condição de luz; confiança segue confirmada com 2 fontes); resumo reescrito (flores branco-esverdeadas segundo Perugini et al. 2022, p. 162; 'folhas brilhantes' sem fonte trocado por lisas e firmes, PFF p. 649 glabras e coriáceas). pets: listas completas da ASPCA (gatos, cães e cavalos) e tabela do MSD Vet (pt) conferidas em 22/12/2026 por espécie, gênero e nome popular — Mikania glomerata, Mikania e guaco ausentes; Mikania não é gênero de planta tóxica conhecida; nenhuma fonte veterinária sobre toxicidade do guaco para cães/gatos encontrada. Nota: Perugini et al. 2022 registram floração só em set–out em Maringá-PR (dentro da faixa ago–dez de PFF). Não consta em ameacadas.csv; nenhuma fonte encontrada indicando a espécie como invasora (a invasora conhecida do gênero é M. micrantha). Fotos: 5 fotos conferidas, todas de M. glomerata em flor, licença CC BY-SA na própria foto. nome_popular_principal 'guaco' é o nome usado em PFF Sul, RENISUS e Perugini e não é principal de outra ficha.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026. Conferidos na fonte: suporte, solo, propagação, floração/frutificação (ago–dez, Região Sul) e frutífera em Plantas para o Futuro Sul p. 649-650; abelhas e borboleta em Perugini et al. 2022 (Tabela 1, p. 164) e Anexo 1 de melíferas (p. 855); luz em Contin et al. 2021 (cresce melhor de 0 a 50% de sombreamento, pouco sob sombra intensa) e Souza et al. 2011; alertas em PFF Sul e RENISUS/MS 2018 (p. 65-66 e item 1.7). Mudanças: removida a citação RENISUS de luz (o trecho fala de teor de cumarina e área foliar, não recomenda condição de luz; confiança segue confirmada com 2 fontes); resumo reescrito (flores branco-esverdeadas segundo Perugini et al. 2022, p. 162; 'folhas brilhantes' sem fonte trocado por lisas e firmes, PFF p. 649 glabras e coriáceas). pets: listas completas da ASPCA (gatos, cães e cavalos) e tabela do MSD Vet (pt) conferidas em 22/12/2026 por espécie, gênero e nome popular — Mikania glomerata, Mikania e guaco ausentes; Mikania não é gênero de planta tóxica conhecida; nenhuma fonte veterinária sobre toxicidade do guaco para cães/gatos encontrada. Nota: Perugini et al. 2022 registram floração só em set–out em Maringá-PR (dentro da faixa ago–dez de PFF). Não consta em ameacadas.csv; nenhuma fonte encontrada indicando a espécie como invasora (a invasora conhecida do gênero é M. micrantha). Fotos: 5 fotos conferidas, todas de M. glomerata em flor, licença CC BY-SA na própria foto. nome_popular_principal 'guaco' é o nome usado em PFF Sul, RENISUS e Perugini e não é principal de outra ficha. | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a planta é rica em cumarina, e o Ministério da Saúde (RENISUS 2018, p. 65-68) relata sangramento no pulmão de animais tratados com o extrato e vômito e diarreia em pessoas com dose alta; Plantas para o Futuro Sul (p. 649) diz que pode causar hemorragias. O mesmo documento traz estudos em ratos sem efeito tóxico. alertas: entraram o risco para quem tem problema de fígado e os efeitos de dose alta; saiu o conselho sobre a compra da muda, sem fonte.",
   "nomes_populares": [
     {
       "nome": "guaco-liso",

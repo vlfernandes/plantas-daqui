@@ -131,6 +131,10 @@
       {
         "fonte_id": "embrapa-arboreas-v4",
         "local": "p. 85, Paisagístico: pode ser usada com sucesso na arborização urbana, em ruas estreitas e sob rede elétrica (Lorenzi, 2002)"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 90: ficha da espécie, indicada para ruas (o manual pede passeio de pelo menos 1,5 m)"
       }
     ],
     "confianca": "confirmado"
@@ -145,6 +149,14 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "PDF p. 143 — Quadro 6"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 1), item 32: indicada só na coluna sem rede elétrica aérea"
+      },
+      {
+        "fonte_id": "caraguatatuba-cartilha-arborizacao",
+        "local": "p. 14 e 17: médio porte, indicado só sem fiação"
       }
     ],
     "confianca": "confirmado"
@@ -247,18 +259,9 @@
     "confianca": "uma_fonte"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos (seção Toxic completa, de Adam-and-Eve a Yucca), consultadas em 21/12/2026: Cordia ausente; de Boraginaceae só borragem (Borago officinalis)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus precatorius a Zamia pumila), consultada em 21/12/2026: Cordia, Cordiaceae e Boraginaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -288,8 +291,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026 — conferidas todas as citações na fonte. CONFIRMADO: Embrapa Arbóreas vol. 4 (p. 81–85): heliófila a esciófila (luz), crescimento rápido (Durigan et al. 1997), solos arenosos a franco-arenosos, úmidos e bem drenados, poda de condução + retirada de galhos grossos (poda leve), semeadura e emergência 20–60 dias, floração out–fev e frutificação set–nov em SP, frutos doces-adstringentes comestíveis (Hoehne), polinizador principal Apis mellifera, dispersão por aves e morcegos e alimento do sagui-comum; ICMBio (p. 30 PDF): 3.300 sementes/kg, escarificação mecânica; Manual SP: Tabela 05 colunas M1 e M3 (p. 30 PDF), Anexo I calçadas porte médio 7–10 m (p. 66 PDF), tabela de características p. 86–87 PDF — linha da espécie conferida pela coordenada do texto nas duas páginas: out–fev, set–nov, 'seletiva higrófita'; Curitiba PMAU Quadro 6 item 8 (p. 143 PDF): nativa do Brasil, porte médio (Caderno de encargos: médio 8–12 m); Rio, Anexo VII Tab. 1 (p. 10 PDF, lida na imagem renderizada): calçadas, Porte Pequeno (até 5 m), flor branca, Jan/Fev. pets: listas ASPCA (cães e gatos) e MSD baixadas e conferidas em 21/12/2026 — nenhuma ocorrência de Cordia; de Boraginaceae só Borago officinalis (outro gênero); sem_relatos mantido. Fotos: as 5 mostram a planta (flores, botões, folhagem, frutos) e as licenças batem com o iNaturalist (nome do catálogo, sem sinônimo). MUDANÇAS: só textos de 'local' em calcada (Rio: detalhe da linha conferida; Embrapa: incluído 'sob rede elétrica', que é o que a fonte diz); nenhum valor nem confiança alterados. DIVERGENTE: porte_m — SP Anexo I 7–10 m e Curitiba médio (8–12 m) → 10 m mantido (valor mais conservador para calçada); Rio põe em Porte Pequeno (até 5 m); Embrapa: árvores maiores ~11 m na natureza. DIVERGENTE: sob_fiacao — Embrapa p. 85 (citando Lorenzi 2002) diz que pode ir sob rede elétrica; SP só lista a espécie nas colunas da Chave Arborizar de porte médio (sem fiação convencional) e Curitiba, com fiação, só admite porte pequeno; mantido sem_dados. luz: a Embrapa também diz que plantio puro a pleno sol causa esgalhamento precoce (contexto silvicultural); mantido sol_pleno + meia_sombra. aves: fontes citam aves de forma genérica (Embrapa; Cidade Amiga da Fauna SP, Apêndice p. 95 PDF), sem nomear espécies → sem_dados. Alertas: Cordia superba não consta em ameacadas.csv; Cordia blanchetii (EN, Portaria MMA 1.783/2026) é tratada como sinônimo pela Embrapa, mas é táxon aceito à parte no catálogo (id 138105) — não aplicado. Busca na web (21/12/2026) não achou registro de C. superba invasora fora da área natural (relatos de invasão no gênero são de Cordia alliodora); alertas sem_dados. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao, curitiba-pmau-2026).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026 — conferidas todas as citações na fonte. CONFIRMADO: Embrapa Arbóreas vol. 4 (p. 81–85): heliófila a esciófila (luz), crescimento rápido (Durigan et al. 1997), solos arenosos a franco-arenosos, úmidos e bem drenados, poda de condução + retirada de galhos grossos (poda leve), semeadura e emergência 20–60 dias, floração out–fev e frutificação set–nov em SP, frutos doces-adstringentes comestíveis (Hoehne), polinizador principal Apis mellifera, dispersão por aves e morcegos e alimento do sagui-comum; ICMBio (p. 30 PDF): 3.300 sementes/kg, escarificação mecânica; Manual SP: Tabela 05 colunas M1 e M3 (p. 30 PDF), Anexo I calçadas porte médio 7–10 m (p. 66 PDF), tabela de características p. 86–87 PDF — linha da espécie conferida pela coordenada do texto nas duas páginas: out–fev, set–nov, 'seletiva higrófita'; Curitiba PMAU Quadro 6 item 8 (p. 143 PDF): nativa do Brasil, porte médio (Caderno de encargos: médio 8–12 m); Rio, Anexo VII Tab. 1 (p. 10 PDF, lida na imagem renderizada): calçadas, Porte Pequeno (até 5 m), flor branca, Jan/Fev. pets: listas ASPCA (cães e gatos) e MSD baixadas e conferidas em 21/12/2026 — nenhuma ocorrência de Cordia; de Boraginaceae só Borago officinalis (outro gênero); sem_relatos mantido. Fotos: as 5 mostram a planta (flores, botões, folhagem, frutos) e as licenças batem com o iNaturalist (nome do catálogo, sem sinônimo). MUDANÇAS: só textos de 'local' em calcada (Rio: detalhe da linha conferida; Embrapa: incluído 'sob rede elétrica', que é o que a fonte diz); nenhum valor nem confiança alterados. DIVERGENTE: porte_m — SP Anexo I 7–10 m e Curitiba médio (8–12 m) → 10 m mantido (valor mais conservador para calçada); Rio põe em Porte Pequeno (até 5 m); Embrapa: árvores maiores ~11 m na natureza. DIVERGENTE: sob_fiacao — Embrapa p. 85 (citando Lorenzi 2002) diz que pode ir sob rede elétrica; SP só lista a espécie nas colunas da Chave Arborizar de porte médio (sem fiação convencional) e Curitiba, com fiação, só admite porte pequeno; mantido sem_dados. luz: a Embrapa também diz que plantio puro a pleno sol causa esgalhamento precoce (contexto silvicultural); mantido sol_pleno + meia_sombra. aves: fontes citam aves de forma genérica (Embrapa; Cidade Amiga da Fauna SP, Apêndice p. 95 PDF), sem nomear espécies → sem_dados. Alertas: Cordia superba não consta em ameacadas.csv; Cordia blanchetii (EN, Portaria MMA 1.783/2026) é tratada como sinônimo pela Embrapa, mas é táxon aceito à parte no catálogo (id 138105) — não aplicado. Busca na web (21/12/2026) não achou registro de C. superba invasora fora da área natural (relatos de invasão no gênero são de Cordia alliodora); alertas sem_dados. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao, curitiba-pmau-2026). | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a revisão do gênero Cordia (Rev. Bras. Farmacogn. 2015, scielo.br/j/rbfar/a/TxMRGg3wmPzcZKbq8pJ4LKF) registra a própria C. superba como de uso abortivo, sem detalhes, e efeitos adversos em ratas com extrato de folha de C. dichotoma (fraqueza, movimentos descoordenados, bloqueio da gestação). Segue ausente das listas da ASPCA e do MSD (refeitas hoje).\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Museu Goeldi aceita a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "baba-de-boi-preta",

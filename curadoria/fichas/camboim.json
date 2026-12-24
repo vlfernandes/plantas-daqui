@@ -37,9 +37,25 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-00547709-myrciaria-tenella",
+        "local": "etiqueta de coleta (observações): árvore de 3 m, heliófila (planta de sol), em restinga aberta (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00315237-myrciaria-tenella",
+        "local": "etiqueta de coleta (observações): arbusto heliófilo (planta de sol), Serra de São José (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00528857-myrciaria-tenella",
+        "local": "etiqueta de coleta (observações): arbusto semiumbrófilo, isto é, de meia-sombra, em floresta de restinga (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -79,6 +95,18 @@
       {
         "fonte_id": "cpfl-guia-arborizacao",
         "local": "PDF p. 18 (pp. 34-35 impressas), item 4.2.1 'Árvores de pequeno e médio porte com altura de até 8 metros', Arborização Urbana Viária — nº 6 Camboim (Myrciaria tenella): origem nativa, altura média de 5 m, entre as 'Espécies indicadas para plantio no lado oposto à rede elétrica'"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 44: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 1), item 14: calçada de até 2 m, também sob rede elétrica aérea, com poda de condução"
       }
     ],
     "confianca": "confirmado"
@@ -160,18 +188,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats' (dogs-plant-list e cats-plant-list), consultadas em 22/12/2026: Myrciaria ausente entre as tóxicas; de Myrtaceae só Eucalyptus (tóxico)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (Abrus a Zamia), consultada em 22/12/2026: Myrciaria e qualquer Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -194,6 +213,6 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026. CONFIRMADO, reabrindo cada fonte: Limeira (PDF baixado; M. tenella na lista 'Árvores de calçadas com fiação', pequeno 3-6 m, copa semi-colunar, p. 13); CPFL (biblioteca, página 18: Camboim, Myrciaria tenella, nativa, altura média 5 m, 'no lado oposto à rede elétrica'); Amorim et al. 2022 no Plazi (árvores 2–6 m; flores em maio e agosto, frutos em agosto, Maranhão; só frutos imaturos examinados); Lédo et al. 2014 (sementes de frutos dos tipos laranja e roxo germinam in vitro); Silva et al. 2009 (frutos de Pirambu-SE, vitamina C 106–170 mg/100 g, opção atraente para consumo); BPD 109/2015 (fruto laranja a violáceo, levemente adstringente, rico em vitamina C; licor com 88% de aceitabilidade; extrativismo na Serra dos Paus Doias-PE). pets: ASPCA (cães e gatos) e MSD reabertas hoje — Myrciaria ausente; nas listas da ASPCA a única Myrtaceae tóxica é Eucalyptus (Callistemon está na lista de não tóxicas); o MSD não traz nenhuma Myrtaceae; sem_relatos mantido. MUDOU: só o texto do local da Limeira em porte_m e calcada (número da página e a regra de porte até 6 m sob fiação); nenhum valor nem confiança alterados. porte_m 6 = limite superior do manual de Limeira (CPFL 5 m). Observação porte: o BPD 109 (p. 7, citando Pio-Corrêa 1984) chama o cambuizeiro de 'espécie arbórea de grande porte', sem número; pela regra, o manual urbano prevalece e as duas fontes de arborização e Amorim (2–6 m) concordam em porte pequeno. DIVERGENTE: sob_fiacao — Limeira põe a espécie na lista de calçadas com fiação (e admite até 6 m sob fiação); a CPFL indica só 'no lado oposto à rede elétrica'; mantido false (mais conservador). IDENTIFICAÇÃO: o capítulo de Myrciaria floribunda em Plantas para o Futuro Nordeste (plantas-futuro-nordeste, p. 205-207; autores da UFS e Embrapa Tabuleiros Costeiros) descreve o 'cambuí' dos tabuleiros costeiros/restingas do Nordeste, com licor e frutos laranja a vináceos — a mesma planta que os trabalhos de Sergipe (Silva 2009, Lédo 2014) chamam de M. tenella; é possível que parte dessas fontes se refira a M. floribunda (já tem ficha própria, cambui-floribunda). Mantive frutifera e propagacao porque as fontes nomeiam M. tenella explicitamente, mas o risco é baixo (fruto comestível em todo o gênero) e fica registrado. Busca web: sem relato de invasão fora da área natural (POWO: nativa do sul da América tropical e Hispaniola); não consta em ameacadas.csv. Continuam sem_dados (procurei em Embrapa/Plantas para o Futuro/ESALQ SPR31, que não trata a espécie): luz, rega, crescimento, vaso_ou_chao, solo, poda, abelhas, aves, borboletas, alertas. Sem luz, a ficha NÃO fica curada. Fotos: as 5 conferidas a olho — todas mostram ramos e folhas miúdas da planta (as duas primeiras são quase a mesma cena); licenças cc-by/cc0 do iNaturalist. Nome: 'camboim' é o usado nas duas fontes de arborização; Embrapa usa 'cambuí/cambuizeiro'."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026. CONFIRMADO, reabrindo cada fonte: Limeira (PDF baixado; M. tenella na lista 'Árvores de calçadas com fiação', pequeno 3-6 m, copa semi-colunar, p. 13); CPFL (biblioteca, página 18: Camboim, Myrciaria tenella, nativa, altura média 5 m, 'no lado oposto à rede elétrica'); Amorim et al. 2022 no Plazi (árvores 2–6 m; flores em maio e agosto, frutos em agosto, Maranhão; só frutos imaturos examinados); Lédo et al. 2014 (sementes de frutos dos tipos laranja e roxo germinam in vitro); Silva et al. 2009 (frutos de Pirambu-SE, vitamina C 106–170 mg/100 g, opção atraente para consumo); BPD 109/2015 (fruto laranja a violáceo, levemente adstringente, rico em vitamina C; licor com 88% de aceitabilidade; extrativismo na Serra dos Paus Doias-PE). pets: ASPCA (cães e gatos) e MSD reabertas hoje — Myrciaria ausente; nas listas da ASPCA a única Myrtaceae tóxica é Eucalyptus (Callistemon está na lista de não tóxicas); o MSD não traz nenhuma Myrtaceae; sem_relatos mantido. MUDOU: só o texto do local da Limeira em porte_m e calcada (número da página e a regra de porte até 6 m sob fiação); nenhum valor nem confiança alterados. porte_m 6 = limite superior do manual de Limeira (CPFL 5 m). Observação porte: o BPD 109 (p. 7, citando Pio-Corrêa 1984) chama o cambuizeiro de 'espécie arbórea de grande porte', sem número; pela regra, o manual urbano prevalece e as duas fontes de arborização e Amorim (2–6 m) concordam em porte pequeno. DIVERGENTE: sob_fiacao — Limeira põe a espécie na lista de calçadas com fiação (e admite até 6 m sob fiação); a CPFL indica só 'no lado oposto à rede elétrica'; mantido false (mais conservador). IDENTIFICAÇÃO: o capítulo de Myrciaria floribunda em Plantas para o Futuro Nordeste (plantas-futuro-nordeste, p. 205-207; autores da UFS e Embrapa Tabuleiros Costeiros) descreve o 'cambuí' dos tabuleiros costeiros/restingas do Nordeste, com licor e frutos laranja a vináceos — a mesma planta que os trabalhos de Sergipe (Silva 2009, Lédo 2014) chamam de M. tenella; é possível que parte dessas fontes se refira a M. floribunda (já tem ficha própria, cambui-floribunda). Mantive frutifera e propagacao porque as fontes nomeiam M. tenella explicitamente, mas o risco é baixo (fruto comestível em todo o gênero) e fica registrado. Busca web: sem relato de invasão fora da área natural (POWO: nativa do sul da América tropical e Hispaniola); não consta em ameacadas.csv. Continuam sem_dados (procurei em Embrapa/Plantas para o Futuro/ESALQ SPR31, que não trata a espécie): luz, rega, crescimento, vaso_ou_chao, solo, poda, abelhas, aves, borboletas, alertas. Sem luz, a ficha NÃO fica curada. Fotos: as 5 conferidas a olho — todas mostram ramos e folhas miúdas da planta (as duas primeiras são quase a mesma cena); licenças cc-by/cc0 do iNaturalist. Nome: 'camboim' é o usado nas duas fontes de arborização; Embrapa usa 'cambuí/cambuizeiro'.\nResgate (23/12/2026): luz sem_dados → sol_pleno e meia_sombra (uma_fonte, porque a meia-sombra vem de uma só equipe): etiquetas de herbário que nomeiam a espécie. DIVERGENTE: luz — D. R. Couto (INMA 58178, Pedra Azul-ES, 2023) a chama de ciófila (de sombra), ao pé de paredão; sombra não entrou. PETS: nova busca por toxicidade em Myrciaria não achou relato; mantido.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: em outra Myrciaria, o camu-camu (M. dubia), há um caso de hepatite aguda em uma pessoa que tomou um preparado da planta, com causa provável segundo os autores (Bertoli et al. 2013, scirp.org/journal/paperinformation?paperid=34688, resumo). É um caso só, e nada foi achado sobre M. tenella.\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Museu Goeldi, Joinville e Limeira aceitam a espécie sob a rede; ficou o valor mais cauteloso."
 }

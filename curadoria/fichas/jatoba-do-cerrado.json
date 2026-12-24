@@ -112,9 +112,24 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -247,18 +262,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' (985 entradas) e 'to Cats' (983), consultadas em 20/12/2026: Hymenaea (espécie e gênero) e jatobá ausentes; os 'locust' listados são outros gêneros (Robinia, Gleditsia, Ceratonia)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Hymenaea ausente (única Fabaceae listada é Abrus precatorius; lista não exaustiva)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -288,19 +294,27 @@
       {
         "tipo": "outro",
         "texto": "Não tolera frio forte."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada de pelo menos 2,4 m e longe da fiação comum, segundo o plano de Palmas."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v2",
         "local": "p. 305, Características Silviculturais (não tolera baixas temperaturas)"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65, Quadro 9: calçada a partir de 2,4 m"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidos na fonte e mantidos: tipo (Guia de recomposição 2023 p. 214: Árvore), nome popular, luz (Arbóreas v2 p. 305 heliófila, plantio a pleno sol; Guia de recomposição p. 214 não tolera sombra), porte_m, crescimento (Arbóreas v2 p. 305; Guia p. 214), vaso_ou_chao (Arbóreas v2 p. 305; Manual de viveiro 2016 pdf p. 83, baixado e conferido: mudas para plantio no campo em 10–12 meses), solo (3 fontes), poda (contexto silvicultural), propagacao (semente; estaquia = estacas de raiz em Arbóreas v2 p. 305 e Plantas do Pantanal p. 139), frutifera, aves, alertas e as 5 fotos (todas mostram tronco, copa ou folhas novas da planta; CC BY, iNaturalist). pets: refeitas hoje as consultas — ASPCA cães (985 entradas) e gatos (983): Hymenaea/jatobá/courbaril ausentes; o único 'Locust' tóxico é Robinia, e 'Locust Pods'/'Algaroba' (Ceratonia) e 'Honey Locust' (Gleditsia) estão entre as não tóxicas; MSD Vet: só Abrus precatorius como Fabaceae; o gênero não tem parente tóxico conhecido, então sem_relatos fica. Mudanças: (1) luz: removida a citação de Plantas para o Futuro CO p. 251 (mortalidade de mudas dentro da mata é inferência, não diz que pede sol pleno); segue confirmado com 2 fontes. (2) floracao_meses e frutificacao_meses: confirmado → uma_fonte, porque os meses do DF em Plantas para o Futuro CO e em Arbóreas v2 vêm ambos de Almeida et al. (1998) — é o mesmo dado repetido. (3) resumo reescrito com palavras próprias (a versão anterior repetia expressões da fonte, ex. 'bastante procurada pela fauna'). DIVERGENTE: porte_m — nenhum manual de arborização da biblioteca traz H. stigonocarpa (SP e Cidade Amiga da Fauna só H. courbaril; Curitiba só 'Hymenaea sp.'); Plantas para o Futuro CO p. 247: até 10 m; Guia de recomposição 2023 p. 214: 3 a 7 m adulta; Plantas do Pantanal p. 139: 5 m no campo a 20 m no cerradão; Arbóreas v2 p. 301: as maiores perto de 20 m. Mantido 10 m (o mais conservador entre as alturas típicas). DIVERGENTE: floracao_meses/frutificacao_meses — variam por região: DF flor out–abr e fruto abr–jul (Almeida 1998); Pantanal/MS flor out–dez e fruto jul–nov (Plantas do Pantanal p. 139; Arbóreas v2 p. 302); SP flor set–out; mantidos os meses do DF. calcada e rega seguem sem_dados (Arbóreas v2 p. 305 cita Lorenzi 1992 'própria para arborização urbana em geral', sem calçada, e não é manual de arborização). abelhas: sem_dados (fontes só dizem melífera, sem nomes; polinização por morcegos, PPF CO p. 250). Não ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026; o Guia de germinação ICMBio (p. 80) a chama 'quase ameaçada', categoria fora da lista oficial. Não achei registro de invasora fora da área natural (busca rápida; POWO dá área nativa Venezuela–Paraguai).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/283867143, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos na fonte e mantidos: tipo (Guia de recomposição 2023 p. 214: Árvore), nome popular, luz (Arbóreas v2 p. 305 heliófila, plantio a pleno sol; Guia de recomposição p. 214 não tolera sombra), porte_m, crescimento (Arbóreas v2 p. 305; Guia p. 214), vaso_ou_chao (Arbóreas v2 p. 305; Manual de viveiro 2016 pdf p. 83, baixado e conferido: mudas para plantio no campo em 10–12 meses), solo (3 fontes), poda (contexto silvicultural), propagacao (semente; estaquia = estacas de raiz em Arbóreas v2 p. 305 e Plantas do Pantanal p. 139), frutifera, aves, alertas e as 5 fotos (todas mostram tronco, copa ou folhas novas da planta; CC BY, iNaturalist). pets: refeitas hoje as consultas — ASPCA cães (985 entradas) e gatos (983): Hymenaea/jatobá/courbaril ausentes; o único 'Locust' tóxico é Robinia, e 'Locust Pods'/'Algaroba' (Ceratonia) e 'Honey Locust' (Gleditsia) estão entre as não tóxicas; MSD Vet: só Abrus precatorius como Fabaceae; o gênero não tem parente tóxico conhecido, então sem_relatos fica. Mudanças: (1) luz: removida a citação de Plantas para o Futuro CO p. 251 (mortalidade de mudas dentro da mata é inferência, não diz que pede sol pleno); segue confirmado com 2 fontes. (2) floracao_meses e frutificacao_meses: confirmado → uma_fonte, porque os meses do DF em Plantas para o Futuro CO e em Arbóreas v2 vêm ambos de Almeida et al. (1998) — é o mesmo dado repetido. (3) resumo reescrito com palavras próprias (a versão anterior repetia expressões da fonte, ex. 'bastante procurada pela fauna'). DIVERGENTE: porte_m — nenhum manual de arborização da biblioteca traz H. stigonocarpa (SP e Cidade Amiga da Fauna só H. courbaril; Curitiba só 'Hymenaea sp.'); Plantas para o Futuro CO p. 247: até 10 m; Guia de recomposição 2023 p. 214: 3 a 7 m adulta; Plantas do Pantanal p. 139: 5 m no campo a 20 m no cerradão; Arbóreas v2 p. 301: as maiores perto de 20 m. Mantido 10 m (o mais conservador entre as alturas típicas). DIVERGENTE: floracao_meses/frutificacao_meses — variam por região: DF flor out–abr e fruto abr–jul (Almeida 1998); Pantanal/MS flor out–dez e fruto jul–nov (Plantas do Pantanal p. 139; Arbóreas v2 p. 302); SP flor set–out; mantidos os meses do DF. calcada e rega seguem sem_dados (Arbóreas v2 p. 305 cita Lorenzi 1992 'própria para arborização urbana em geral', sem calçada, e não é manual de arborização). abelhas: sem_dados (fontes só dizem melífera, sem nomes; polinização por morcegos, PPF CO p. 250). Não ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026; o Guia de germinação ICMBio (p. 80) a chama 'quase ameaçada', categoria fora da lista oficial. Não achei registro de invasora fora da área natural (busca rápida; POWO dá área nativa Venezuela–Paraguai).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/283867143, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: em outra Hymenaea, o jatobá (H. courbaril), trabalhadores da floresta relatam que a vagem causa diarreia forte e que engolir a resina causa embriaguez (plantas-futuro-norte, p. 1057, PDF p. 1058). Nada achado sobre H. stigonocarpa.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Palmas. sob_fiacao: sem_dados → false, por Palmas.",
   "nomes_populares": [
     {
       "nome": "jatobá",

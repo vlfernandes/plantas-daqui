@@ -67,31 +67,14 @@
     }
   ],
   "luz": {
-    "valor": [
-      "sol_pleno",
-      "meia_sombra"
-    ],
-    "citacoes": [
-      {
-        "fonte_id": "angelim-2007-macambira-germinacao",
-        "local": "p. 1065, Introdução: cresce debaixo de outras árvores ou nas clareiras (hábitat natural, não ensaio de cultivo)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "ufpb-andrade-2016-macambira-rocados",
-        "local": "PDF p. 11 (Resumo): espécie de alta resistência à seca; PDF p. 18-19: plantio de 10 meses com 395 mm de chuva no período, tratos culturais restritos a duas limpas"
-      },
-      {
-        "fonte_id": "angelim-2007-macambira-germinacao",
-        "local": "p. 1066, Discussão: parece bem adaptada a condições adversas como falta de água"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 0.6,
@@ -223,28 +206,14 @@
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": true,
-    "citacoes": [
-      {
-        "fonte_id": "silva-macambira-composicao-evidencia",
-        "local": "p. 1, Resumo: planta comestível; p. 5: o fruto é avaliado como alimento (8 a 9 frutos dão 100 g de polpa, cerca de 10% da energia diária de uma dieta de 2000 kcal)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 23/12/2026: Bromelia laciniosa, o gênero Bromelia e Bromeliaceae ausentes da seção de tóxicas (outras bromélias só como não tóxicas)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Bromelia, macambira e Bromeliaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -289,7 +258,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "As folhas têm espinhos curvos e fortes nas duas bordas. Use luvas ao mexer e plante longe de passagens."
+        "texto": "As folhas têm espinhos curvos e fortes nas duas bordas, que dificultam o manejo."
       },
       {
         "tipo": "outro",
@@ -318,7 +287,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente 23/12/2026: fontes baixadas de novo das URLs citadas e todos os campos com valor conferidos no texto. Nenhum valor de campo corrigido nem rebaixado. Mudanças: floracao_meses ganhou Leal et al. 2006 (figura 1: nov–jan, pico em dezembro); aves com local detalhado (três dos quatro beija-flores são só visitantes ocasionais); novo alerta de que a roseta morre após frutificar (Andrade 2016, PDF p. 27); ano e volume de Silva et al. corrigidos em fontes.d/macambira.yaml (2026, v. 26, segundo a página da revista). Luz vem do hábitat natural (Angelim et al. 2007: debaixo de árvores ou em clareiras), não de ensaio de cultivo; busca na web não achou fonte de cultivo. Rega: nenhuma fonte dá regime de rega; 'pouca' se apoia na resistência à seca e no plantio de campo em Campina Grande-PB (395 mm em 10 meses), cujo texto não menciona irrigação. DIVERGENTE: porte_m — Embrapa dá cerca de 60 cm (natureza); em plantio de 10 meses a média foi 39 cm (Andrade 2016, PDF p. 23); folhas de 28 a 112 cm (Souza et al. 2021). DIVERGENTE: floracao_meses — Espírito Santo et al. 2012 (Afrânio-PE) e Leal et al. 2006 (Floresta-PE): nov–jan; Souza et al. 2021 (Milagres-BA): fev–abr. O valor é a união; fica uma_fonte porque só nov–jan tem duas fontes. DIVERGENTE: frutificacao_meses — Afrânio-PE: jan–mar; Milagres-BA: mar–set; o valor é a união. Solo: em Angelim et al. 2007 parte dos resultados favorece mistura com matéria orgânica, mas a discussão conclui boa adaptação a solo pobre. Frutífera: Silva et al. chamam a planta de comestível e avaliam o fruto como alimento, sem relatar o costume de comê-lo cru; o uso tradicional descrito nas fontes é o da base das folhas. Pets: ASPCA (cães e gatos) e MSD baixadas e conferidas em 23/12/2026: Bromelia ausente, Bromeliaceae só entre as não tóxicas da ASPCA ('laciniosa' lá é Carya laciniosa, não tóxica); nenhuma fonte achada aponta toxicidade na espécie, e Silva et al. (p. 2, citando Juvik et al. 2017) falam em ausência de compostos com toxicidade significativa. O fruto cru de B. antiacantha, do mesmo gênero, irrita de leve a boca (ficha banana-do-mato); nada encontrado para esta espécie. 'Macambira' também é nome de Encholirium spectabile (ficha macambira-de-flecha); a Embrapa chama esta espécie de macambira-de-cachorro. Não consta em ameacadas.csv; nenhum registro de invasora encontrado. Cavalcanti et al. (Embrapa, XXIII Reunião Nordestina de Botânica) alertam que a coleta com queima pode levar a espécie à extinção: preferir mudas de viveiro. Fotos: as 5 vistas; todas mostram a planta viva, de observações com grau de pesquisa no iNaturalist (197804680, 145761799, 228141097) e licenças conferidas na API.",
+  "revisao_notas": "Revisão independente 23/12/2026: fontes baixadas de novo das URLs citadas e todos os campos com valor conferidos no texto. Nenhum valor de campo corrigido nem rebaixado. Mudanças: floracao_meses ganhou Leal et al. 2006 (figura 1: nov–jan, pico em dezembro); aves com local detalhado (três dos quatro beija-flores são só visitantes ocasionais); novo alerta de que a roseta morre após frutificar (Andrade 2016, PDF p. 27); ano e volume de Silva et al. corrigidos em fontes.d/macambira.yaml (2026, v. 26, segundo a página da revista). Luz vem do hábitat natural (Angelim et al. 2007: debaixo de árvores ou em clareiras), não de ensaio de cultivo; busca na web não achou fonte de cultivo. Rega: nenhuma fonte dá regime de rega; 'pouca' se apoia na resistência à seca e no plantio de campo em Campina Grande-PB (395 mm em 10 meses), cujo texto não menciona irrigação. DIVERGENTE: porte_m — Embrapa dá cerca de 60 cm (natureza); em plantio de 10 meses a média foi 39 cm (Andrade 2016, PDF p. 23); folhas de 28 a 112 cm (Souza et al. 2021). DIVERGENTE: floracao_meses — Espírito Santo et al. 2012 (Afrânio-PE) e Leal et al. 2006 (Floresta-PE): nov–jan; Souza et al. 2021 (Milagres-BA): fev–abr. O valor é a união; fica uma_fonte porque só nov–jan tem duas fontes. DIVERGENTE: frutificacao_meses — Afrânio-PE: jan–mar; Milagres-BA: mar–set; o valor é a união. Solo: em Angelim et al. 2007 parte dos resultados favorece mistura com matéria orgânica, mas a discussão conclui boa adaptação a solo pobre. Frutífera: Silva et al. chamam a planta de comestível e avaliam o fruto como alimento, sem relatar o costume de comê-lo cru; o uso tradicional descrito nas fontes é o da base das folhas. Pets: ASPCA (cães e gatos) e MSD baixadas e conferidas em 23/12/2026: Bromelia ausente, Bromeliaceae só entre as não tóxicas da ASPCA ('laciniosa' lá é Carya laciniosa, não tóxica); nenhuma fonte achada aponta toxicidade na espécie, e Silva et al. (p. 2, citando Juvik et al. 2017) falam em ausência de compostos com toxicidade significativa. O fruto cru de B. antiacantha, do mesmo gênero, irrita de leve a boca (ficha banana-do-mato); nada encontrado para esta espécie. 'Macambira' também é nome de Encholirium spectabile (ficha macambira-de-flecha); a Embrapa chama esta espécie de macambira-de-cachorro. Não consta em ameacadas.csv; nenhum registro de invasora encontrado. Cavalcanti et al. (Embrapa, XXIII Reunião Nordestina de Botânica) alertam que a coleta com queima pode levar a espécie à extinção: preferir mudas de viveiro. Fotos: as 5 vistas; todas mostram a planta viva, de observações com grau de pesquisa no iNaturalist (197804680, 145761799, 228141097) e licenças conferidas na API.\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: em outras espécies do gênero (Bromelia pinguin, B. karatas/B. chrysantha), o Botanical Dermatology Database (BROMELIACEAE) relata fruto que irrita lábios e pele, com cristais de oxalato de cálcio; B. antiacantha também irrita a boca. (2) rega pouca → sem_dados: vinha da resistência à seca e da chuva do plantio, não de regime de rega. (3) luz → sem_dados: a fonte só diz onde ela cresce na natureza. (4) frutifera true → sem_dados: Silva et al. analisam a polpa do fruto como alimento, mas não dizem como se come, e o uso tradicional descrito é o da base e da farinha das folhas. (5) alerta de espinhos: saiu o conselho que nenhuma fonte dá. Deixa de ser curada.",
   "nomes_populares": [
     {
       "nome": "macambira-de-cachorro",

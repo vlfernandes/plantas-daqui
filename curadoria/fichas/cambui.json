@@ -67,9 +67,29 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "furb-52196-myrcia-selloi",
+        "local": "etiqueta de coleta (observações): árvore heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-01431670-myrcia-selloi",
+        "local": "etiqueta de coleta (observações): arbusto de 1,20 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00313466-myrcia-selloi",
+        "local": "etiqueta de coleta (observações): arbusto tanto heliófilo (de sol) como semiumbrófilo (de meia-sombra), sobre rocha (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hcf-14985-myrcia-selloi",
+        "local": "etiqueta de coleta (observações): arvoreta semi-ciófila, isto é, de meia-sombra, na beira do rio (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -115,9 +135,21 @@
       {
         "fonte_id": "esalq-spr31-mirtaceas",
         "local": "Cambuí, 'Utilidade', p. 23 impressa (PDF p. 24): tronco decorativo, usada no paisagismo urbano em ruas estreitas ou sob redes elétricas"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 57: Anexo 01, espécies adequadas para calçadas: porte pequeno, permitida: sim"
+      },
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 17 e 18: nativas de pequeno porte para calçadas com fiação"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": true,
@@ -129,9 +161,17 @@
       {
         "fonte_id": "esalq-spr31-mirtaceas",
         "local": "Cambuí, 'Utilidade', p. 23 impressa (PDF p. 24): usada no paisagismo urbano em ruas estreitas ou sob redes elétricas"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 19 e 57: porte pequeno, aceito sob a rede pela chave de escolha"
+      },
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 17 e 18: nativas de pequeno porte para calçadas com fiação"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -239,6 +279,6 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO no PDF da ESALQ SPR31 (p. 22–24 impressas): porte 4–6 m, crescimento lento no campo, solo úmido, propagação só por semente, floração nov–dez e frutos jan–mar (SP), fruto comestível para geleia; listas ASPCA (cães e gatos) e MSD reabertas: Myrcia não aparece como tóxica (Eucalyptus, tóxico, é outro gênero de Myrtaceae), sem_relatos mantido. MUDOU: (1) achei fonte de arborização urbana que a extração não encontrou — Cartilha de Arborização Urbana de Suzano/SP 2019 (suzano-cartilha-arborizacao-2019), que lista Myrcia selloi entre as árvores de pequeno porte (até 6 m, altura 4–6 m, p. 9) e indica o pequeno porte para calçadas estreitas (<2 m) e até sob fiação (p. 6); ela passa a ser a base de porte_m (6, máximo da classe e da faixa), calcada (apta) e sob_fiacao (true), com a ESALQ como segunda citação. (2) Mesmo com duas citações, porte_m, calcada e sob_fiacao ficam uma_fonte: as duas obras tiram esses dados de Lorenzi, Árvores Brasileiras vol. 2 (a cartilha cita Lorenzi sob a tabela; a ESALQ o lista na bibliografia e o texto é paralelo), então não são confirmações independentes. (3) resumo ganhou uma frase sobre calçada/fiação. Observação sob_fiacao: a 4–6 m a árvore cabe no 'pequeno porte' aceito sob a rede por Paraná (até 6 m), Curitiba e Neoenergia, mas a CPFL só admite até 3 m sob a rede (regra genérica, não cita a espécie) — não registrei como divergência da espécie. As Diretrizes de Compensação de Suzano (tabelas por tipo de calçada) não incluem a espécie. DIVERGENTE: porte_m — cartilha de Suzano e ESALQ dão 4–6 m; Amorim et al. 2022 (amorim-2022-myrtaceae-maranhao) descreve arbustos de 1,5–3 m no Maranhão; mantido 6 (valor do manual urbano). DIVERGENTE: floracao_meses — Amorim et al. 2022 registra flores em janeiro e outubro e fruto em janeiro no Maranhão (poucos exemplares); ESALQ (SP) dá nov–dez e frutos jan–mar; mantida a ESALQ com a região no local. Fotos: as 5 conferidas visualmente (flores, frutos e ramo da planta; uma mostra um fruto na mão), todas cc0/cc-by do iNaturalist. Não é ameaçada (ausente de ameacadas.csv) e não achei relato de invasão fora da área natural (busca web). Continua sem_dados: luz (nenhuma fonte para planta adulta; ESALQ só fala de semissombra para mudas), rega, vaso_ou_chao, poda, abelhas, borboletas, alertas; aves sem nomes de espécies (ESALQ diz só 'avifauna', a cartilha 'atrai avifauna'; ATLANTIC-FRUGIVORY não tem a espécie). Por falta de luz, a ficha NÃO fica curada. Nome popular: cambuí (ESALQ, cartilha de Suzano); atenção, 'cambuí' também designa Myrciaria floribunda/tenella, Blepharocalyx salicifolius e, nas Diretrizes de Suzano, Psidium sartorianum."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO no PDF da ESALQ SPR31 (p. 22–24 impressas): porte 4–6 m, crescimento lento no campo, solo úmido, propagação só por semente, floração nov–dez e frutos jan–mar (SP), fruto comestível para geleia; listas ASPCA (cães e gatos) e MSD reabertas: Myrcia não aparece como tóxica (Eucalyptus, tóxico, é outro gênero de Myrtaceae), sem_relatos mantido. MUDOU: (1) achei fonte de arborização urbana que a extração não encontrou — Cartilha de Arborização Urbana de Suzano/SP 2019 (suzano-cartilha-arborizacao-2019), que lista Myrcia selloi entre as árvores de pequeno porte (até 6 m, altura 4–6 m, p. 9) e indica o pequeno porte para calçadas estreitas (<2 m) e até sob fiação (p. 6); ela passa a ser a base de porte_m (6, máximo da classe e da faixa), calcada (apta) e sob_fiacao (true), com a ESALQ como segunda citação. (2) Mesmo com duas citações, porte_m, calcada e sob_fiacao ficam uma_fonte: as duas obras tiram esses dados de Lorenzi, Árvores Brasileiras vol. 2 (a cartilha cita Lorenzi sob a tabela; a ESALQ o lista na bibliografia e o texto é paralelo), então não são confirmações independentes. (3) resumo ganhou uma frase sobre calçada/fiação. Observação sob_fiacao: a 4–6 m a árvore cabe no 'pequeno porte' aceito sob a rede por Paraná (até 6 m), Curitiba e Neoenergia, mas a CPFL só admite até 3 m sob a rede (regra genérica, não cita a espécie) — não registrei como divergência da espécie. As Diretrizes de Compensação de Suzano (tabelas por tipo de calçada) não incluem a espécie. DIVERGENTE: porte_m — cartilha de Suzano e ESALQ dão 4–6 m; Amorim et al. 2022 (amorim-2022-myrtaceae-maranhao) descreve arbustos de 1,5–3 m no Maranhão; mantido 6 (valor do manual urbano). DIVERGENTE: floracao_meses — Amorim et al. 2022 registra flores em janeiro e outubro e fruto em janeiro no Maranhão (poucos exemplares); ESALQ (SP) dá nov–dez e frutos jan–mar; mantida a ESALQ com a região no local. Fotos: as 5 conferidas visualmente (flores, frutos e ramo da planta; uma mostra um fruto na mão), todas cc0/cc-by do iNaturalist. Não é ameaçada (ausente de ameacadas.csv) e não achei relato de invasão fora da área natural (busca web). Continua sem_dados: luz (nenhuma fonte para planta adulta; ESALQ só fala de semissombra para mudas), rega, vaso_ou_chao, poda, abelhas, borboletas, alertas; aves sem nomes de espécies (ESALQ diz só 'avifauna', a cartilha 'atrai avifauna'; ATLANTIC-FRUGIVORY não tem a espécie). Por falta de luz, a ficha NÃO fica curada. Nome popular: cambuí (ESALQ, cartilha de Suzano); atenção, 'cambuí' também designa Myrciaria floribunda/tenella, Blepharocalyx salicifolius e, nas Diretrizes de Suzano, Psidium sartorianum.\nResgate (23/12/2026): luz sem_dados → sol_pleno e meia_sombra (uma_fonte): etiquetas de herbário no GBIF, de coletores diferentes para cada valor, que nomeiam a espécie; é habitat, não cultivo. DIVERGENTE: luz — duas coletas do Rio a chamam de planta de sombra (RB00722873, A. M. M. de Barros 2303, 2004, ciófila; RB00676047, J. M. A. Braga 106, 1992, umbrófila, como Myrcia ramulosa); sombra não entrou porque dezenas de etiquetas de várias equipes dizem heliófila. PETS: nova busca por toxicidade em Myrcia só achou ensaios em células e em larvas; mantido.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor."
 }

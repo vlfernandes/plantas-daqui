@@ -126,9 +126,35 @@
       {
         "fonte_id": "embrapa-arboreas-v4",
         "local": "p. 312, Produtos e Utilizações — Paisagístico (pode ser usada na arborização de ruas ou de avenidas, em parques, jardins residenciais e ao longo de passeios)"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 52: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 123: ficha da espécie, indicada para ruas largas"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 4 m; só com rede compacta ou sem fiação"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 52: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 4 m; só com rede compacta ou sem fiação"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -275,7 +301,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não confunda com o pau-ferro plantado nas ruas do Sudeste e do Sul (Libidibia leiostachya), que passa de 10 m e pode chegar a 20 m ou mais. Ao comprar a muda, confira o nome científico."
+        "texto": "Não confunda com o pau-ferro plantado nas ruas do Sudeste e do Sul (Libidibia leiostachya), que passa de 10 m e pode chegar a 20 m ou mais."
       },
       {
         "tipo": "outro",
@@ -307,8 +333,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes, para L. ferrea no sentido do catálogo (jucá da Caatinga, = Caesalpinia ferrea var. ferrea; não a var./espécie leiostachya): Espécies Arbóreas v4 p. 305–312, Plantas p/ Futuro NE (Forrageiras p. 542–546 e Ornamentais p. 1153–1157), Doc. 96 Embrapa Caprinos (PDF baixado de novo, p. 19–20), UERN p. 57–58, Guia MMA de abelhas da Caatinga p. 3, 7 e 22. Mantidos: tipo (Flora: Árvore), nome popular 'jucá' (Embrapa v4 e PPF Forrageiras usam jucá; evita confusão com o pau-ferro do Sudeste), crescimento, solo, poda, propagação, floração, abelhas, calcada, fotos (5, cc-by, iNaturalist). Mudanças: (1) luz: retirada meia_sombra (ver DIVERGENTE); PPF Ornamentais passou a sustentar sol pleno (mudas a pleno sol). (2) porte_m 6 → 10 m (valor mais conservador; PPF Ornamentais 3–10 m, Embrapa exemplar de 10 m) + UERN (até 8 m). (3) frutificação ganhou Embrapa v4 p. 308 (agosto, PE) → confirmado. (4) alertas: novo alerta de confusão com o pau-ferro grande (L. leiostachya; Embrapa v4 p. 312, v1 p. 747, PMAU Curitiba p. 144); texto do alerta de porte ajustado a ~10 m. (5) resumo reescrito sem a comparação inventada e com o aviso de confusão; locais de citação precisados. Observação: PPF Ornamentais cita Campanha & Araújo 2010 (= Doc. 96) para sombra, solo e propagação — contado como a mesma fonte; nos campos afetados restam ≥2 fontes independentes. calcada 'apta' fica uma_fonte (Embrapa v4 p. 312, explícito 'ao longo de passeios'); o Guia MMA p. 22 diz 'muito utilizado em arborização ornamental de ruas e avenidas' e o Doc. 96/PPF falam só em arborização urbana, parques e jardins — não citados por não dizerem calçada. Os manuais municipais (SP Anexo I: Caesalpinia ferrea 20–30 m; Rio Anexo VII: Libidibia ferrea >10 m; CPFL: 15 m; Curitiba Caderno: Libidibia ferrea) tratam do pau-ferro de rua, que o PMAU Curitiba 2026 e a CPFL identificam como leiostachya — não usados para esta espécie. pets segue sem_dados: o antigo gênero Caesalpinia tem espécie tóxica na ASPCA (C. gilliesii, ave-do-paraíso), então não se aceita sem_relatos por ausência. Não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (PPF NE p. 546 e 1157: fora da Portaria 443/2014 e da IUCN). Não achei registro de invasora fora da área natural (avaliação HPWRA/plantpono: não conhecida como invasora, baixo risco). Taxonomia: estudo recente propõe separar o complexo em L. ferrea, L. juca, L. leiostachya e L. parvifolia; a ficha segue o catálogo. DIVERGENTE: luz — Embrapa v4 p. 311: heliófila, plantio a pleno sol; Doc. 96 p. 19 (repetido por PPF Ornamentais p. 1156): tolerante à sombra; mantido só sol_pleno. DIVERGENTE: porte_m — Embrapa v4 ~6 m (excepcional 10 m), PPF Forrageiras até 5,5 m, UERN até 8 m, PPF Ornamentais 3–10 m e 'médio a grande porte'; mantido 10 m (mais conservador; mesma classe 'médio' para calçada).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/584486390, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes, para L. ferrea no sentido do catálogo (jucá da Caatinga, = Caesalpinia ferrea var. ferrea; não a var./espécie leiostachya): Espécies Arbóreas v4 p. 305–312, Plantas p/ Futuro NE (Forrageiras p. 542–546 e Ornamentais p. 1153–1157), Doc. 96 Embrapa Caprinos (PDF baixado de novo, p. 19–20), UERN p. 57–58, Guia MMA de abelhas da Caatinga p. 3, 7 e 22. Mantidos: tipo (Flora: Árvore), nome popular 'jucá' (Embrapa v4 e PPF Forrageiras usam jucá; evita confusão com o pau-ferro do Sudeste), crescimento, solo, poda, propagação, floração, abelhas, calcada, fotos (5, cc-by, iNaturalist). Mudanças: (1) luz: retirada meia_sombra (ver DIVERGENTE); PPF Ornamentais passou a sustentar sol pleno (mudas a pleno sol). (2) porte_m 6 → 10 m (valor mais conservador; PPF Ornamentais 3–10 m, Embrapa exemplar de 10 m) + UERN (até 8 m). (3) frutificação ganhou Embrapa v4 p. 308 (agosto, PE) → confirmado. (4) alertas: novo alerta de confusão com o pau-ferro grande (L. leiostachya; Embrapa v4 p. 312, v1 p. 747, PMAU Curitiba p. 144); texto do alerta de porte ajustado a ~10 m. (5) resumo reescrito sem a comparação inventada e com o aviso de confusão; locais de citação precisados. Observação: PPF Ornamentais cita Campanha & Araújo 2010 (= Doc. 96) para sombra, solo e propagação — contado como a mesma fonte; nos campos afetados restam ≥2 fontes independentes. calcada 'apta' fica uma_fonte (Embrapa v4 p. 312, explícito 'ao longo de passeios'); o Guia MMA p. 22 diz 'muito utilizado em arborização ornamental de ruas e avenidas' e o Doc. 96/PPF falam só em arborização urbana, parques e jardins — não citados por não dizerem calçada. Os manuais municipais (SP Anexo I: Caesalpinia ferrea 20–30 m; Rio Anexo VII: Libidibia ferrea >10 m; CPFL: 15 m; Curitiba Caderno: Libidibia ferrea) tratam do pau-ferro de rua, que o PMAU Curitiba 2026 e a CPFL identificam como leiostachya — não usados para esta espécie. pets segue sem_dados: o antigo gênero Caesalpinia tem espécie tóxica na ASPCA (C. gilliesii, ave-do-paraíso), então não se aceita sem_relatos por ausência. Não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (PPF NE p. 546 e 1157: fora da Portaria 443/2014 e da IUCN). Não achei registro de invasora fora da área natural (avaliação HPWRA/plantpono: não conhecida como invasora, baixo risco). Taxonomia: estudo recente propõe separar o complexo em L. ferrea, L. juca, L. leiostachya e L. parvifolia; a ficha segue o catálogo. DIVERGENTE: luz — Embrapa v4 p. 311: heliófila, plantio a pleno sol; Doc. 96 p. 19 (repetido por PPF Ornamentais p. 1156): tolerante à sombra; mantido só sol_pleno. DIVERGENTE: porte_m — Embrapa v4 ~6 m (excepcional 10 m), PPF Forrageiras até 5,5 m, UERN até 8 m, PPF Ornamentais 3–10 m e 'médio a grande porte'; mantido 10 m (mais conservador; mesma classe 'médio' para calçada).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/584486390, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): alertas: saiu o conselho de compra, que as fontes não dão. calcada mantida (Embrapa v4, p. 312: ruas e ao longo de passeios). Anotado, sem virar alerta: um produtor da Paraíba citou a planta como causa de aborto em cabras, sem comprovação (Pesq. Vet. Bras. 29(11):919-924, 2009).\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Recife e Palmas. As listas do Sul e do Sudeste não foram usadas, porque lá o nome ferrea costuma designar a Libidibia leiostachya.",
   "nomes_populares": [
     {
       "nome": "ibirá-obi",

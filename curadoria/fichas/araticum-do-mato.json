@@ -105,14 +105,24 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 59: Anexo 01, espécies adequadas para calçadas: permitida: sim"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 1: coluna de fiação nas calçadas: com"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -254,19 +264,31 @@
       {
         "tipo": "outro",
         "texto": "Solta brotos pelas raízes a alguma distância da árvore, que parecem mudas novas, e rebrota com força depois de cortada."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não coma as sementes: as plantas deste gênero têm substâncias tóxicas (acetogeninas), e o extrato das sementes de um araticum parente fez mal ao fígado de camundongos."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v3",
         "local": "p. 79, Características Silviculturais: Hábito (propágulos subterrâneos originam brotações longe da árvore-mãe) e Métodos de regeneração (rebrota intensamente em áreas roçadas, de difícil eliminação)"
+      },
+      {
+        "fonte_id": "nascimento-2012-annona-coriacea-sementes-toxicidade",
+        "local": "introdução e resultados: acetogeninas como principal causa de toxicidade na família; extrato das sementes de Annona coriacea com sinais de dano ao fígado de camundongos (outra espécie do gênero)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v3",
+        "local": "p. 79, Constituintes fitoquímicos: silvaticina, acetogenina de grande poder citotóxico, nos frutos secos desta espécie"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "revisão independente (21/12/2026). Conferido na fonte: Embrapa Espécies Arbóreas vol. 3 (Rollinia sylvatica = Annona sylvatica, p. 75-80) para luz, crescimento, solo, propagação, floração, frutificação, frutífera, aves e alerta de rebrota; ficha IPÊ (flora.ipe.org.br/sp/21, consultada em 21/12/2026) confirma luz (exige muita luz), crescimento lento, solo úmido e permeável, floração out-nov, sementes (mesmos números da Embrapa, por isso conta com ela como uma fonte); PMAU Curitiba p. 150, Quadro 7: conferido na posição das colunas do PDF que o x da Ariticum está em MÉDIO (porte 10 m pela regra); frutífera confirmada por 3 fontes distintas (Embrapa Arbóreas p. 79, Plantas para o Futuro Sul p. 109 Quadro 1, Arca de Noé p. 182). Mudanças: (1) calcada apta → sem_dados e sob_fiacao true → sem_dados: a única indicação para calçada com rede aérea é a Embrapa repassando Sanchotene (1985), não um manual de arborização consultado diretamente; o único manual municipal com a espécie (Curitiba PMAU) a põe só na lista de canteiro central/condições especiais (Quadro 7, área gramada que comporte toda a copa), fora da lista de plantio viário (Quadro 6), e como porte médio (com fio só porte pequeno). O PDAU de Porto Alegre (Res. COMAM 5/2006) e a cartilha de ornamentais da SMAMUS não citam a espécie. (2) resumo: 'polpa doce' → 'polpa saborosa' (as fontes dizem ótimo paladar/saborosos, não doce). DIVERGENTE: calcada/sob_fiacao — Embrapa p. 79 (citando Sanchotene 1985): logradouros públicos, inclusive calçadas com rede aérea; Curitiba PMAU p. 150: só canteiro central/condições especiais, porte médio; ficado sem_dados (conservador). DIVERGENTE: porte_m — 10 m (porte médio, Curitiba Quadro 7); na natureza até ~15 m (Embrapa p. 75; IPÊ); 7,1 m aos 7 anos e 8,1 m aos 8 anos em plantio misto no PR (Embrapa Tabela 6, p. 79). pets: sem_dados mantido — gênero Annona com toxicidade conhecida (acetogeninas; Embrapa p. 79 cita a silvaticina, citotóxica, nos frutos secos desta espécie). abelhas: sem_dados — polinização por besouros Nitidulidae (Embrapa p. 76; sp-cidade-amiga-fauna p. 38). Não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (nem como Rollinia sylvatica); nenhuma fonte a dá como invasora. Fotos: as 5 conferidas uma a uma (frutos e ramos com frutos da espécie), licenças cc-by/cc0 do iNaturalist. Nome popular araticum-do-mato ok (Embrapa, IPÊ, Arca de Noé, guia SP); tipo arvore ok (Embrapa: arbusto, arvoreta a árvore).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente (21/12/2026). Conferido na fonte: Embrapa Espécies Arbóreas vol. 3 (Rollinia sylvatica = Annona sylvatica, p. 75-80) para luz, crescimento, solo, propagação, floração, frutificação, frutífera, aves e alerta de rebrota; ficha IPÊ (flora.ipe.org.br/sp/21, consultada em 21/12/2026) confirma luz (exige muita luz), crescimento lento, solo úmido e permeável, floração out-nov, sementes (mesmos números da Embrapa, por isso conta com ela como uma fonte); PMAU Curitiba p. 150, Quadro 7: conferido na posição das colunas do PDF que o x da Ariticum está em MÉDIO (porte 10 m pela regra); frutífera confirmada por 3 fontes distintas (Embrapa Arbóreas p. 79, Plantas para o Futuro Sul p. 109 Quadro 1, Arca de Noé p. 182). Mudanças: (1) calcada apta → sem_dados e sob_fiacao true → sem_dados: a única indicação para calçada com rede aérea é a Embrapa repassando Sanchotene (1985), não um manual de arborização consultado diretamente; o único manual municipal com a espécie (Curitiba PMAU) a põe só na lista de canteiro central/condições especiais (Quadro 7, área gramada que comporte toda a copa), fora da lista de plantio viário (Quadro 6), e como porte médio (com fio só porte pequeno). O PDAU de Porto Alegre (Res. COMAM 5/2006) e a cartilha de ornamentais da SMAMUS não citam a espécie. (2) resumo: 'polpa doce' → 'polpa saborosa' (as fontes dizem ótimo paladar/saborosos, não doce). DIVERGENTE: calcada/sob_fiacao — Embrapa p. 79 (citando Sanchotene 1985): logradouros públicos, inclusive calçadas com rede aérea; Curitiba PMAU p. 150: só canteiro central/condições especiais, porte médio; ficado sem_dados (conservador). DIVERGENTE: porte_m — 10 m (porte médio, Curitiba Quadro 7); na natureza até ~15 m (Embrapa p. 75; IPÊ); 7,1 m aos 7 anos e 8,1 m aos 8 anos em plantio misto no PR (Embrapa Tabela 6, p. 79). pets: sem_dados mantido — gênero Annona com toxicidade conhecida (acetogeninas; Embrapa p. 79 cita a silvaticina, citotóxica, nos frutos secos desta espécie). abelhas: sem_dados — polinização por besouros Nitidulidae (Embrapa p. 76; sp-cidade-amiga-fauna p. 38). Não consta em ameacadas.csv nem na Portaria MMA 1783/2026 (nem como Rollinia sylvatica); nenhuma fonte a dá como invasora. Fotos: as 5 conferidas uma a uma (frutos e ramos com frutos da espécie), licenças cc-by/cc0 do iNaturalist. Nome popular araticum-do-mato ok (Embrapa, IPÊ, Arca de Noé, guia SP); tipo arvore ok (Embrapa: arbusto, arvoreta a árvore).\nAuditoria de risco (23/12/2026): alertas: incluído o das sementes, porque a ficha diz que o fruto se come e o gênero Annona tem acetogeninas tóxicas; o dado de dano ao fígado é de A. coriacea, não desta espécie, e o texto diz isso.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Jundiaí. sob_fiacao: sem_dados → true, por Clevelândia.",
   "nomes_populares": [
     {
       "nome": "ariticum",

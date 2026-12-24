@@ -86,8 +86,8 @@
     "valor": "pouca",
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 524, Clima (muito resistente a períodos secos)"
+        "fonte_id": "arizona-arboretum-dodonaea-viscosa",
+        "local": "ficha da espécie, Water Use: Low; consultada em 23/12/2026"
       }
     ],
     "confianca": "uma_fonte"
@@ -113,14 +113,24 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "sao-vicente-manual-arborizacao",
+        "local": "p. 21: Tabela 03, espécies para calçada com fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "sao-vicente-manual-arborizacao",
+        "local": "p. 21: Tabela 03, espécies para calçada com fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -285,7 +295,11 @@
       },
       {
         "tipo": "outro",
-        "texto": "As folhas são tóxicas para o gado: já houve mortes de vacas no RS. Não plante em pasto nem perto de onde animais de criação pastam."
+        "texto": "As folhas são tóxicas para o gado: já houve mortes de vacas no RS."
+      },
+      {
+        "tipo": "outro",
+        "texto": "O fruto é venenoso, porque tem saponina."
       }
     ],
     "citacoes": [
@@ -300,13 +314,17 @@
       {
         "fonte_id": "zamboni-2021-dodonaea-bovinos",
         "local": "Resumo e Discussão (surto em vacas Jersey em Capão do Leão, RS, 2016: 3 mortes em 16; necrose hepática; folhas no rúmen e planta no piquete)"
+      },
+      {
+        "fonte_id": "arizona-arboretum-dodonaea-viscosa",
+        "local": "ficha da espécie: planta marcada como tóxica; fruto venenoso por conter saponina; consultada em 23/12/2026"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "REVISÃO 21/12/2026. Conferidos nas fontes: luz (Espécies Arbóreas v3 p. 525; IPÊ, Produção de mudas: 'exigente em luz', pleno sol — o IPÊ compila Carvalho 2008 e Lorenzi, mas é outra instituição, então conta como segunda fonte), rega (p. 524), porte_m 5 m (Guia EDP p. 87, Relação nº 1, parágrafo das nativas de porte baixo; mesmo critério da ficha da catingueira), crescimento (p. 525), solo (p. 524), poda (p. 525; IPÊ, Cuidados), propagação (p. 524–525; Guia de mudas p. 145; IPÊ), frutificação (p. 522; IPÊ; UFRGS), abelhas (p. 525; Guia de mudas p. 145; UFRGS), alerta de espalhamento (p. 522–523; UFRGS: 'vassorais'), nome popular, tipo (Flora: Arbusto/Árvore/Subarbusto) e resumo (sem frase copiada). As 5 fotos mostram a planta (frutos alados, flores), licenças cc0/cc-by-sa do iNaturalist, nome do catálogo. Não consta em ameacadas.csv; não achei registro de invasora fora da área natural (a espécie é nativa de todas as regiões tropicais, segundo Espécies Arbóreas p. 526). MUDANÇAS: (1) pets sem_relatos → sem_dados: ASPCA (cães e gatos) e MSD Vet conferidas hoje, e Dodonaea não aparece em nenhuma. Das Sapindaceae, a ASPCA lista só Aesculus como tóxica. Mas a busca por contradições achou intoxicação de bovinos pela própria espécie, com lesão no fígado e mortes (Zamboni et al. 2021, Pesq. Vet. Bras. 41; há também um estudo experimental em bovinos da UFRGS). Por isso ficou o valor mais conservador. (2) alertas: acrescentado alerta 'outro' de toxicidade para o gado (zamboni-2021-dodonaea-bovinos). (3) floracao_meses: + mês 10 e nova citação de Plantas para o Futuro Sul p. 852 (melíferas da Região Sul, floração mai–out). (4) abelhas: + citação de Plantas para o Futuro Sul p. 852. DIVERGENTE: pets — ASPCA e MSD: sem registro para Dodonaea; Zamboni et al. 2021: tóxica para bovinos (hepatotóxica), sem dados para cães e gatos. DIVERGENTE: porte_m — Guia EDP: porte baixo (5 m); Guia de mudas p. 145 e IPÊ: arvoreta de 4–8 m; Espécies Arbóreas p. 521: as maiores com ~8 m; UFRGS: até 9 m. DIVERGENTE: crescimento — Espécies Arbóreas p. 525: lento; IPÊ: 'lenta, rápida'; Guia de mudas: rápida em viveiro (fase de muda). DIVERGENTE: frutificacao_meses — no RS, Espécies Arbóreas dá jan–fev (Kelling e Schneider 1996) e UFRGS dá ago–out. DIVERGENTE: floracao_meses — Espécies Arbóreas: mai–set conforme o estado; UFRGS: abr–jul; IPÊ: mar–set; Plantas para o Futuro Sul: mai–out (ficou a união). calcada e sob_fiacao seguem sem_dados: o EDP p. 87 traz a espécie no parágrafo de nativas de porte baixo de parques e arboretos, não na lista de calçada. Também não está em calcada-especies.csv. A frase sobre ruas estreitas e redes elétricas (Espécies Arbóreas p. 525) vem de Lorenzi 1998 e não é manual de arborização. rega 'pouca' vem só de 'muito resistente a períodos secos' (p. 524). Fonte nova: zamboni-2021-dodonaea-bovinos (fontes.d/vassoura-vermelha-revisao.yaml).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "REVISÃO 21/12/2026. Conferidos nas fontes: luz (Espécies Arbóreas v3 p. 525; IPÊ, Produção de mudas: 'exigente em luz', pleno sol — o IPÊ compila Carvalho 2008 e Lorenzi, mas é outra instituição, então conta como segunda fonte), rega (p. 524), porte_m 5 m (Guia EDP p. 87, Relação nº 1, parágrafo das nativas de porte baixo; mesmo critério da ficha da catingueira), crescimento (p. 525), solo (p. 524), poda (p. 525; IPÊ, Cuidados), propagação (p. 524–525; Guia de mudas p. 145; IPÊ), frutificação (p. 522; IPÊ; UFRGS), abelhas (p. 525; Guia de mudas p. 145; UFRGS), alerta de espalhamento (p. 522–523; UFRGS: 'vassorais'), nome popular, tipo (Flora: Arbusto/Árvore/Subarbusto) e resumo (sem frase copiada). As 5 fotos mostram a planta (frutos alados, flores), licenças cc0/cc-by-sa do iNaturalist, nome do catálogo. Não consta em ameacadas.csv; não achei registro de invasora fora da área natural (a espécie é nativa de todas as regiões tropicais, segundo Espécies Arbóreas p. 526). MUDANÇAS: (1) pets sem_relatos → sem_dados: ASPCA (cães e gatos) e MSD Vet conferidas hoje, e Dodonaea não aparece em nenhuma. Das Sapindaceae, a ASPCA lista só Aesculus como tóxica. Mas a busca por contradições achou intoxicação de bovinos pela própria espécie, com lesão no fígado e mortes (Zamboni et al. 2021, Pesq. Vet. Bras. 41; há também um estudo experimental em bovinos da UFRGS). Por isso ficou o valor mais conservador. (2) alertas: acrescentado alerta 'outro' de toxicidade para o gado (zamboni-2021-dodonaea-bovinos). (3) floracao_meses: + mês 10 e nova citação de Plantas para o Futuro Sul p. 852 (melíferas da Região Sul, floração mai–out). (4) abelhas: + citação de Plantas para o Futuro Sul p. 852. DIVERGENTE: pets — ASPCA e MSD: sem registro para Dodonaea; Zamboni et al. 2021: tóxica para bovinos (hepatotóxica), sem dados para cães e gatos. DIVERGENTE: porte_m — Guia EDP: porte baixo (5 m); Guia de mudas p. 145 e IPÊ: arvoreta de 4–8 m; Espécies Arbóreas p. 521: as maiores com ~8 m; UFRGS: até 9 m. DIVERGENTE: crescimento — Espécies Arbóreas p. 525: lento; IPÊ: 'lenta, rápida'; Guia de mudas: rápida em viveiro (fase de muda). DIVERGENTE: frutificacao_meses — no RS, Espécies Arbóreas dá jan–fev (Kelling e Schneider 1996) e UFRGS dá ago–out. DIVERGENTE: floracao_meses — Espécies Arbóreas: mai–set conforme o estado; UFRGS: abr–jul; IPÊ: mar–set; Plantas para o Futuro Sul: mai–out (ficou a união). calcada e sob_fiacao seguem sem_dados: o EDP p. 87 traz a espécie no parágrafo de nativas de porte baixo de parques e arboretos, não na lista de calçada. Também não está em calcada-especies.csv. A frase sobre ruas estreitas e redes elétricas (Espécies Arbóreas p. 525) vem de Lorenzi 1998 e não é manual de arborização. rega 'pouca' vem só de 'muito resistente a períodos secos' (p. 524). Fonte nova: zamboni-2021-dodonaea-bovinos (fontes.d/vassoura-vermelha-revisao.yaml).\nAuditoria de risco (23/12/2026): rega: mesmo valor, fonte trocada: a Embrapa só falava de resistência à seca; o arboreto da Universidade do Arizona dá baixo uso de água para a espécie. DIVERGENTE: rega — a Universidade Americana de Beirute a dá como moderada (visto em resultado de busca). alertas: novo aviso do fruto venenoso (Arizona); saiu o conselho sobre pasto, que a fonte não dá. pets segue sem_dados: as fontes não falam de cães e gatos.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por São Vicente. sob_fiacao: sem_dados → true, por São Vicente.",
   "nomes_populares": [
     {
       "nome": "vassourão",

@@ -245,9 +245,18 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "toxica",
+    "citacoes": [
+      {
+        "fonte_id": "plantpono-sesbania-punicea",
+        "local": "texto de abertura e High Risk Traits: sementes e outras partes tóxicas para pessoas e animais se ingeridas; muito tóxica para animais, sobretudo as sementes"
+      },
+      {
+        "fonte_id": "up-toxicologia-sesbania-punicea",
+        "local": "Toxicity e Prevention: sementes muito tóxicas; potencialmente tóxica para todas as espécies"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": null,
@@ -268,7 +277,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "As sementes são muito tóxicas para pessoas e animais, e folhas e flores também fazem mal. Não plante onde crianças, bichos de estimação, galinhas ou animais de criação possam comer."
+        "texto": "As sementes são muito tóxicas para pessoas e animais, sobretudo pombos e galinhas, e podem matar. Folhas e flores também fazem mal."
       },
       {
         "tipo": "invasora_fora_da_area",
@@ -305,5 +314,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram abertas e os valores conferem. Mudou: frutificacao_meses ganhou fevereiro (frutos maduros coletados no RS em 22/02; Grzeça et al. 2021), mas segue uma_fonte porque cada mês só tem uma fonte; frutifera (não comestível) passou a confirmado com o Plant Pono. Nome: 'acácia-vermelha' (slug) não aparece nas fontes; Flora do Brasil, Embrapa e Grzeça et al. usam 'fedegoso-da-praia', que não é o principal de outra ficha. pets sem_dados: Sesbania não aparece nas listas da ASPCA (cães e gatos) nem no MSD Vet, conferidas em 23/12/2026, mas a Universidade de Pretória a considera potencialmente tóxica para todas as espécies e o Plant Pono diz que é tóxica para animais (nenhuma cita cães e gatos); por isso não vale sem_relatos, e o risco está nos alertas. Invasora: África do Sul, Estados Unidos, Austrália, França, Itália e Maurício (GISD); Cal-IPC High. Não consta em ameacadas.csv nem na lista de calçada. solo: 'arenoso' vem, no fundo, do mesmo grupo (Grzeça cita Stumpf et al.); o solo úmido ou encharcado tem fontes independentes. vaso_ou_chao: só há ensaio de mudas em vaso com regulador de crescimento, o que não sustenta indicar vaso. DIVERGENTE: luz — NC State aceita sol pleno e meia-sombra; Plant Pono diz que exige sol pleno (ficou só o ponto comum). DIVERGENTE: porte_m — Embrapa e Cal-IPC até 4 m; NC State 15 pés (cerca de 4,5 m); Plant Pono 2–5 m; GISD até 4 m, com copa de até 4–5 m. DIVERGENTE: floracao_meses — Embrapa novembro a fevereiro; Buenos Aires outubro a fevereiro (outubro só nesta). rega, poda, abelhas, aves e borboletas sem_dados: nenhuma fonte confiável achada para a planta estabelecida ou para visitantes. Fotos: as cinco foram vistas e mostram a planta (flores e folhas, arbusto inteiro, fruto); observações do Brasil com grau de pesquisa e licença livre, conferidas pela API do iNaturalist (obs. 255069132, 103689819, 109472425, 38732118, 276186220)."
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram abertas e os valores conferem. Mudou: frutificacao_meses ganhou fevereiro (frutos maduros coletados no RS em 22/02; Grzeça et al. 2021), mas segue uma_fonte porque cada mês só tem uma fonte; frutifera (não comestível) passou a confirmado com o Plant Pono. Nome: 'acácia-vermelha' (slug) não aparece nas fontes; Flora do Brasil, Embrapa e Grzeça et al. usam 'fedegoso-da-praia', que não é o principal de outra ficha. pets sem_dados: Sesbania não aparece nas listas da ASPCA (cães e gatos) nem no MSD Vet, conferidas em 23/12/2026, mas a Universidade de Pretória a considera potencialmente tóxica para todas as espécies e o Plant Pono diz que é tóxica para animais (nenhuma cita cães e gatos); por isso não vale sem_relatos, e o risco está nos alertas. Invasora: África do Sul, Estados Unidos, Austrália, França, Itália e Maurício (GISD); Cal-IPC High. Não consta em ameacadas.csv nem na lista de calçada. solo: 'arenoso' vem, no fundo, do mesmo grupo (Grzeça cita Stumpf et al.); o solo úmido ou encharcado tem fontes independentes. vaso_ou_chao: só há ensaio de mudas em vaso com regulador de crescimento, o que não sustenta indicar vaso. DIVERGENTE: luz — NC State aceita sol pleno e meia-sombra; Plant Pono diz que exige sol pleno (ficou só o ponto comum). DIVERGENTE: porte_m — Embrapa e Cal-IPC até 4 m; NC State 15 pés (cerca de 4,5 m); Plant Pono 2–5 m; GISD até 4 m, com copa de até 4–5 m. DIVERGENTE: floracao_meses — Embrapa novembro a fevereiro; Buenos Aires outubro a fevereiro (outubro só nesta). rega, poda, abelhas, aves e borboletas sem_dados: nenhuma fonte confiável achada para a planta estabelecida ou para visitantes. Fotos: as cinco foram vistas e mostram a planta (flores e folhas, arbusto inteiro, fruto); observações do Brasil com grau de pesquisa e licença livre, conferidas pela API do iNaturalist (obs. 255069132, 103689819, 109472425, 38732118, 276186220).\nAuditoria de risco (23/12/2026): pets sem_dados → toxica: o Plant Pono diz que é muito tóxica para animais em geral, e a Universidade de Pretória, potencialmente tóxica para todas as espécies; nenhuma cita cães e gatos pelo nome. alertas: saiu o conselho de onde não plantar, que as fontes não dão, e entrou que pode matar (NC State)."
 }

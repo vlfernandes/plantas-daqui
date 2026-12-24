@@ -3,7 +3,7 @@
   "nome": "Erythroxylum deciduum",
   "nome_popular_principal": "cocão",
   "tipo": "arvore",
-  "resumo": "Árvore pequena, de até uns 8 metros, com flores claras que atraem abelhas e muitos frutinhos vermelhos que alimentam dezenas de aves. A Prefeitura de São Paulo a lista para calçadas, mas os frutos e as folhas novas são venenosos para ovelhas.",
+  "resumo": "Árvore pequena, de até uns 8 metros, com flores claras que atraem abelhas e muitos frutinhos vermelhos que alimentam dezenas de aves. Os frutos e as folhas novas são venenosos para ovelhas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317333554/medium.jpeg",
@@ -66,8 +66,8 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 04 (espécies de Pequeno Porte da Chave Arborizar), Potenciais, p. 31 impressa (PDF p. 29); Anexo I, p. 70 impressa (PDF p. 68)"
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 88: Anexo II, lista de espécies: aplicação em passeio público (PP)"
       }
     ],
     "confianca": "uma_fonte"
@@ -76,8 +76,8 @@
     "valor": true,
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 02, p. 27 impressa (PDF p. 25): rede convencional ou compacta não isolada admite porte G ou P; a espécie está na Tabela 04 (Pequeno Porte), p. 31 impressa (PDF p. 29)"
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 2: coluna de fiação nas calçadas: com"
       }
     ],
     "confianca": "uma_fonte"
@@ -250,7 +250,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Os frutos, os brotos e as folhas novas são tóxicos para ovelhas e já causaram mortes no Sul do Brasil. Não plante em pasto nem onde animais de criação alcancem os frutos caídos."
+        "texto": "Os frutos, os brotos e as folhas novas são tóxicos para ovelhas e já causaram mortes no Sul do Brasil."
       }
     ],
     "citacoes": [
@@ -271,5 +271,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). CONFERIDO na fonte e mantido: luz (Embrapa Doc. 487: heliófita ou de meia sombra; FZB-RS só heliófila → uma_fonte); porte_m 8 m (SP Anexo I e Guia de Mudas: 4-8 m); crescimento lento (Doc. 487 e Guia de Mudas, ambos Embrapa Clima Temperado = uma fonte); calcada apta (SP Tabela 04, lista da Chave Arborizar para calçada, como 'potencial', não 'consagrada'); solo úmido; propagação por semente; floração ago-out e frutificação out-jan (Doc. 487, FZB-RS e Viveiros SP); aves (as 34 espécies conferidas uma a uma no CSV do ATLANTIC-Frugivory); alerta de toxicidade para ovinos (Colodel 2004 e Borelli 2009 lidos). MUDOU: abelhas de confirmado para uma_fonte — retirada a citação de Plantas do Pantanal, que trata de 'Erythroxylum cf. deciduum' (identificação incerta, arbusto de 1 m); fica só o Doc. 487 (flores melíferas). PETS sem_dados mantido: baixei as listas da ASPCA (cães e gatos) e a página do MSD em 23/12/2026; nem a espécie nem o gênero aparecem, mas isso não basta: é do mesmo gênero da coca (E. coca), tem alcaloides tropânicos (Borelli PDF p. 16 e 33) e mata ovinos. Não achei fonte sobre cães e gatos, então também não cabe 'toxica'. FRUTIFERA sem_dados: a FZB-RS marca 'Frutífera' sem dizer que pessoas comem; com frutos tóxicos para ovinos, não usar. DIVERGENTE: porte_m — SP trata como pequeno porte (4-8 m); Doc. 487 diz 'médio porte'; Flora Fanerogâmica de SP dá 2-10 m na natureza. Mantido 8 m (manual). DIVERGENTE: floracao_meses/frutificacao_meses — Colodel 2004 (citando Lorenzi 2002) dá flor ago-jan e fruto set-fev; mantido o período comum às três fontes citadas. SOB_FIACAO true vem da regra geral da Tabela 02 de SP para pequeno porte, não de frase sobre a espécie; como o porte chega a 8 m, o site não a indica sob fio (limite de 5 m). SOLO/FLORAÇÃO/FRUTIFICAÇÃO: instituições distintas, mas Doc. 487 se apoia em Lorenzi, e as demais podem ter a mesma origem. Bovinos: cerca de 40 no mesmo pasto não adoeceram (Colodel p. 167). Não consta em ameacadas.csv e a CNCFlora (2020) a avalia como Menor Preocupação (LC); o WorldFloraDB a traz como 'Endangered' sem dizer a origem (visto só em resultado de busca), não usado; não achei registro como invasora. nome_popular_principal 'cocão' usado por todas as fontes principais e não repetido em outra ficha; o nome também é dado a E. argentinum (Flora do IPÊ). tipo: a Flora dá arbusto, árvore e subarbusto; árvore é a forma nos manuais. FOTO: licença cc-by conferida no iNaturalist (observação 182044651, Campo Grande-MS), mas a observação está como 'needs_id' (não é grau de pesquisa) e a foto mostra só gema e folhas; sugerido ao curador buscar foto da árvore, flor ou fruto."
+  "revisao_notas": "Revisão independente (23/12/2026). CONFERIDO na fonte e mantido: luz (Embrapa Doc. 487: heliófita ou de meia sombra; FZB-RS só heliófila → uma_fonte); porte_m 8 m (SP Anexo I e Guia de Mudas: 4-8 m); crescimento lento (Doc. 487 e Guia de Mudas, ambos Embrapa Clima Temperado = uma fonte); calcada apta (SP Tabela 04, lista da Chave Arborizar para calçada, como 'potencial', não 'consagrada'); solo úmido; propagação por semente; floração ago-out e frutificação out-jan (Doc. 487, FZB-RS e Viveiros SP); aves (as 34 espécies conferidas uma a uma no CSV do ATLANTIC-Frugivory); alerta de toxicidade para ovinos (Colodel 2004 e Borelli 2009 lidos). MUDOU: abelhas de confirmado para uma_fonte — retirada a citação de Plantas do Pantanal, que trata de 'Erythroxylum cf. deciduum' (identificação incerta, arbusto de 1 m); fica só o Doc. 487 (flores melíferas). PETS sem_dados mantido: baixei as listas da ASPCA (cães e gatos) e a página do MSD em 23/12/2026; nem a espécie nem o gênero aparecem, mas isso não basta: é do mesmo gênero da coca (E. coca), tem alcaloides tropânicos (Borelli PDF p. 16 e 33) e mata ovinos. Não achei fonte sobre cães e gatos, então também não cabe 'toxica'. FRUTIFERA sem_dados: a FZB-RS marca 'Frutífera' sem dizer que pessoas comem; com frutos tóxicos para ovinos, não usar. DIVERGENTE: porte_m — SP trata como pequeno porte (4-8 m); Doc. 487 diz 'médio porte'; Flora Fanerogâmica de SP dá 2-10 m na natureza. Mantido 8 m (manual). DIVERGENTE: floracao_meses/frutificacao_meses — Colodel 2004 (citando Lorenzi 2002) dá flor ago-jan e fruto set-fev; mantido o período comum às três fontes citadas. SOB_FIACAO true vem da regra geral da Tabela 02 de SP para pequeno porte, não de frase sobre a espécie; como o porte chega a 8 m, o site não a indica sob fio (limite de 5 m). SOLO/FLORAÇÃO/FRUTIFICAÇÃO: instituições distintas, mas Doc. 487 se apoia em Lorenzi, e as demais podem ter a mesma origem. Bovinos: cerca de 40 no mesmo pasto não adoeceram (Colodel p. 167). Não consta em ameacadas.csv e a CNCFlora (2020) a avalia como Menor Preocupação (LC); o WorldFloraDB a traz como 'Endangered' sem dizer a origem (visto só em resultado de busca), não usado; não achei registro como invasora. nome_popular_principal 'cocão' usado por todas as fontes principais e não repetido em outra ficha; o nome também é dado a E. argentinum (Flora do IPÊ). tipo: a Flora dá arbusto, árvore e subarbusto; árvore é a forma nos manuais. FOTO: licença cc-by conferida no iNaturalist (observação 182044651, Campo Grande-MS), mas a observação está como 'needs_id' (não é grau de pesquisa) e a foto mostra só gema e folhas; sugerido ao curador buscar foto da árvore, flor ou fruto.\nAuditoria de risco (23/12/2026): calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', a testar; a frase sobre calçada saiu do resumo. sob_fiacao true → sem_dados: vinha da regra geral do manual para pequeno porte, não de frase sobre a espécie. alertas: saiu o conselho sobre pasto, que não achei nas fontes citadas (o texto completo de Colodel 2004 não foi relido nesta conferência).\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Campo Bom. sob_fiacao: sem_dados → true, por Clevelândia."
 }

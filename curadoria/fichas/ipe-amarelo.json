@@ -154,6 +154,10 @@
       {
         "fonte_id": "edp-guia-arborizacao",
         "local": "p. 87, Relação nº 1 — espécies recomendadas para áreas verdes e calçadas com restrições de espaço (Tabebuia chrysotricha)"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 47: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
       }
     ],
     "confianca": "confirmado"
@@ -164,9 +168,21 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "PDF p. 30 — Tabela 05 consagrada"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 47: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -270,18 +286,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: Tabebuia/Handroanthus ausentes; as únicas Bignoniaceae (Jacaranda procera, Incarvillea delavayi) estão entre as não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: espécie, gênero e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -332,6 +339,10 @@
       {
         "tipo": "invasora_fora_da_area",
         "texto": "Fora da América do Sul pode escapar do cultivo: na Austrália já se espalha sozinha pelas sementes levadas pelo vento e é tratada como possível praga."
+      },
+      {
+        "tipo": "alergia",
+        "texto": "O pó da madeira, quando ela é serrada, pode irritar a pele."
       }
     ],
     "citacoes": [
@@ -342,13 +353,17 @@
       {
         "fonte_id": "plantpono-hpwra-handroanthus-chrysotrichus",
         "local": "High risk traits (naturalizada em Queensland, Austrália; sem registro no Havaí)"
+      },
+      {
+        "fonte_id": "bodd-bignoniaceae",
+        "local": "verbete Handroanthus chrysotrichus (sin. Tecoma chrysotricha): dermatite em marceneiros (Freise 1932, espécie atribuída por Hausen 1981); lapachol e desoxilapachol no grupo"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Segunda revisão (20/12/2026, regras novas). tipo = arvore confere com a Flora do Brasil (forma de vida: Árvore). Espécie certa em todas as fontes (Tabebuia chrysotricha = sinônimo). Conferidos de novo e mantidos: luz, porte, crescimento, solo, propagação, floração, frutificação, abelhas (registros de Centris analis e C. terminata conferidos nos dados brutos do ATLANTIC-FLOWER-INVERTEBRATE), beija-flores e fotos (plântula, flor, frutos, botão, ramo; todas CC BY-SA do iNaturalist). Pets: sem_relatos mantido; as duas listas (ASPCA cães e gatos, MSD Vet) foram consultadas por inteiro em 20/12/2026 e nenhuma traz o gênero como tóxico. Fontes acrescentadas da biblioteca: Plantas para o Futuro Sul p. 768–769 (heliófita, 3–10 m, frutos de set a out), Plantas para o Futuro Nordeste p. 1131–1132 (frutos de set a out, sementes), Guia de recomposição do Cerrado p. 488 (4–10 m, crescimento lento, solo bem drenado, beija-flores) e PMAU Curitiba p. 143, Quadro 6 (porte pequeno, até 8 m). Com isso porte_m, crescimento, frutificação e aves passaram a confirmado. Calçada passou a confirmado: Manual SP (Tabela 05, Anexo I), PMAU Curitiba (Quadro 6, plantio viário), Caderno de Encargos de Curitiba (Anexo 4, arborização viária) e Guia EDP p. 87 (calçadas com restrições de espaço). O Guia CPFL p. 22 só indica a espécie para praças e parques, com altura média de 20 m. Plantas para o Futuro Nordeste p. 1131 indica a espécie para ruas pequenas, sob fiação. O porte de 10 m usado na ficha a enquadra como média; é o critério mais cauteloso. Alertas (campo novo): invasora_fora_da_area (Brisbane City Council: potencial invasor sério no norte de NSW, Austrália; Plant Pono: naturalizada em Queensland). Não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro Sul e Nordeste também a dão como não ameaçada. Sem espinhos (IPÊ; Plant Pono). Alergia: só um relato não confirmado (Plant Pono), por isso não virou alerta. O gênero Handroanthus está no Apêndice II da CITES (comércio de madeira), o que não afeta quem planta; o parecer do IBAMA citado na revisão anterior não foi reconferido. DIVERGENTE: porte_m — Manual SP: 4–10 m (Anexo I) e 4–9 m (Anexo II); PMAU Curitiba: até 8 m; IPÊ: 4–10 m no texto e 4–35 m em Características gerais; Embrapa Arbóreas p. 285–286: as maiores árvores chegam a uns 35 m na natureza; CPFL p. 22: altura média de 20 m. Ficou 10 m (teto da maioria das fontes de cultivo). DIVERGENTE: luz — Embrapa p. 289, IPÊ e Plantas para o Futuro Sul p. 768: heliófila ou exigente em luz; Plantas para o Futuro Nordeste p. 1131: precisa de luz difusa, mas também a chama de heliófita; Guia do Cerrado p. 488: tolera sombra (contexto de restauração). Ficou só sol_pleno. Outras observações: Plantas para o Futuro Nordeste p. 1132 diz que prefere solos úmidos, e Embrapa p. 288 diz que na natureza ocorre em solos úmidos e profundos; em plantio todas as fontes pedem solo bem drenado. As flores são comestíveis (PANC; Plantas para o Futuro Nordeste p. 1131), mas frutifera trata do fruto e ficou sem_dados. Rega, poda, vaso_ou_chao e borboletas seguem sem_dados: nenhuma fonte da biblioteca nem a ficha do IPÊ falam de rega, e a poda de condução citada por Embrapa p. 289 e pelo IPÊ não corresponde a nenhum dos valores permitidos. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/220484902, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Segunda revisão (20/12/2026, regras novas). tipo = arvore confere com a Flora do Brasil (forma de vida: Árvore). Espécie certa em todas as fontes (Tabebuia chrysotricha = sinônimo). Conferidos de novo e mantidos: luz, porte, crescimento, solo, propagação, floração, frutificação, abelhas (registros de Centris analis e C. terminata conferidos nos dados brutos do ATLANTIC-FLOWER-INVERTEBRATE), beija-flores e fotos (plântula, flor, frutos, botão, ramo; todas CC BY-SA do iNaturalist). Pets: sem_relatos mantido; as duas listas (ASPCA cães e gatos, MSD Vet) foram consultadas por inteiro em 20/12/2026 e nenhuma traz o gênero como tóxico. Fontes acrescentadas da biblioteca: Plantas para o Futuro Sul p. 768–769 (heliófita, 3–10 m, frutos de set a out), Plantas para o Futuro Nordeste p. 1131–1132 (frutos de set a out, sementes), Guia de recomposição do Cerrado p. 488 (4–10 m, crescimento lento, solo bem drenado, beija-flores) e PMAU Curitiba p. 143, Quadro 6 (porte pequeno, até 8 m). Com isso porte_m, crescimento, frutificação e aves passaram a confirmado. Calçada passou a confirmado: Manual SP (Tabela 05, Anexo I), PMAU Curitiba (Quadro 6, plantio viário), Caderno de Encargos de Curitiba (Anexo 4, arborização viária) e Guia EDP p. 87 (calçadas com restrições de espaço). O Guia CPFL p. 22 só indica a espécie para praças e parques, com altura média de 20 m. Plantas para o Futuro Nordeste p. 1131 indica a espécie para ruas pequenas, sob fiação. O porte de 10 m usado na ficha a enquadra como média; é o critério mais cauteloso. Alertas (campo novo): invasora_fora_da_area (Brisbane City Council: potencial invasor sério no norte de NSW, Austrália; Plant Pono: naturalizada em Queensland). Não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro Sul e Nordeste também a dão como não ameaçada. Sem espinhos (IPÊ; Plant Pono). Alergia: só um relato não confirmado (Plant Pono), por isso não virou alerta. O gênero Handroanthus está no Apêndice II da CITES (comércio de madeira), o que não afeta quem planta; o parecer do IBAMA citado na revisão anterior não foi reconferido. DIVERGENTE: porte_m — Manual SP: 4–10 m (Anexo I) e 4–9 m (Anexo II); PMAU Curitiba: até 8 m; IPÊ: 4–10 m no texto e 4–35 m em Características gerais; Embrapa Arbóreas p. 285–286: as maiores árvores chegam a uns 35 m na natureza; CPFL p. 22: altura média de 20 m. Ficou 10 m (teto da maioria das fontes de cultivo). DIVERGENTE: luz — Embrapa p. 289, IPÊ e Plantas para o Futuro Sul p. 768: heliófila ou exigente em luz; Plantas para o Futuro Nordeste p. 1131: precisa de luz difusa, mas também a chama de heliófita; Guia do Cerrado p. 488: tolera sombra (contexto de restauração). Ficou só sol_pleno. Outras observações: Plantas para o Futuro Nordeste p. 1132 diz que prefere solos úmidos, e Embrapa p. 288 diz que na natureza ocorre em solos úmidos e profundos; em plantio todas as fontes pedem solo bem drenado. As flores são comestíveis (PANC; Plantas para o Futuro Nordeste p. 1131), mas frutifera trata do fruto e ficou sem_dados. Rega, poda, vaso_ou_chao e borboletas seguem sem_dados: nenhuma fonte da biblioteca nem a ficha do IPÊ falam de rega, e a poda de condução citada por Embrapa p. 289 e pelo IPÊ não corresponde a nenhum dos valores permitidos. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/220484902, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a Botanical Dermatology Database (cópia do Internet Archive) relata dermatite em marceneiros pela madeira atribuída a esta espécie e aponta lapachol e desoxilapachol, que causam alergia, em muitas espécies do gênero; o lapachol dado a ratas prenhes matou os fetos (Guerra et al., lido só no trecho da busca). Alerta novo sobre o pó da madeira. Nada achado sobre cães e gatos.\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Museu Goeldi e Curitiba aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "ipê-do-morro",

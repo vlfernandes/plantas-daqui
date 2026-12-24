@@ -54,13 +54,9 @@
       {
         "fonte_id": "embrapa-plantar-camu-camu",
         "local": "p. 9 impressa (p. 10 do PDF), Introdução: desenvolve-se sempre em pleno sol, sem competição por luz"
-      },
-      {
-        "fonte_id": "villachica-1996-camu-camu",
-        "local": "p. 27 do PDF, 4.2 Propagación y manejo en almácigo: na época chuvosa o camu-camu cresce e se desenvolve muito bem a pleno sol (sombra só 10–15 dias após a semeadura na seca)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -211,18 +207,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) conferidas em 20/12/2026 — Myrciaria (espécie e gênero) não consta; de Myrtaceae só Eucalyptus (tóxico) e Callistemon (não tóxico)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' conferida em 20/12/2026 — Myrciaria e Myrtaceae não constam (lista não exaustiva)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -263,8 +250,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Fontes conferidas no texto: ppf-norte-camu-camu (biblioteca plantas-futuro-norte, págs. 369–379), embrapa-plantar-camu-camu (PDF baixado), Maués & Couturier 2002, listas ASPCA (cães e gatos) e MSD. Atenção à contagem: o capítulo do Plantas para o Futuro e o Coleção Plantar são da mesma autora (W. M. O. do Nascimento, Embrapa Amazônia Oriental) e repetem o mesmo texto — contam como UMA fonte. Por isso foram buscadas fontes independentes (fontes.d/camu-camu-revisao.yaml): Villachica 1996 (TCA/OTCA, Peru) e Ferreira et al. 2021 (Acta Amazonica, INPA). Confirmados com fonte independente: luz sol_pleno (+Villachica), solo (+Villachica; valores reescritos: tolera encharcamento e também solo drenado desde que tenha água regular — 'bem drenado' sozinho dava ideia errada), frutifera (+Villachica), abelhas (Nascimento + Maués & Couturier), frutificação mar–mai (+Ferreira, Amazonas). Mudanças: porte_m 6 m rebaixado para uma_fonte; floração de [12,1,2] para [12,1] (fevereiro não confirmado por Ferreira 2021); propagação reduzida a semente (confirmado com Villachica) — estaquia só aparece na fonte Nascimento, que diz que o enraizamento ainda é muito baixo e o método não está consolidado; poda 'leve' mantida como uma_fonte (Plantar: podas de formação e limpeza). pets sem_relatos conferido: Myrciaria ausente nas listas de cães e gatos da ASPCA (de Myrtaceae só Eucalyptus tóxico e Callistemon não tóxico) e na página do MSD; gênero sem planta tóxica conhecida (jabuticaba é do mesmo gênero). Não consta em ameacadas.csv (Portaria MMA); nenhum registro de invasora fora da área natural encontrado. Fotos conferidas (todas mostram a planta). tipo arbusto bate com a Flora (Arbusto, Árvore). DIVERGENTE: porte_m — Nascimento (PPF/Plantar) 3 a 6 m; Villachica 1996 (p. 7 do PDF) até 4 m; Ferreira et al. 2021 (p. 92, citando Barros 2018) até 7 m; mantido 6 m (todas as faixas acima de 5 m ficam no mesmo porte médio, exceto Villachica). DIVERGENTE: floracao_meses/frutificacao_meses — a época varia muito por região e regime de cheia: Amazonas, dez–jan / mar–mai (valores mantidos, Nascimento + Ferreira 2021); Peru (Villachica 1996, quadro 2.2, p. 9–11 do PDF) floração set–out e frutos nov–fev, com dois picos de floração em terra firme (set–out e mar–abr); Pará (Maués & Couturier 2002, Belém/Santarém/Oriximiná) floração o ano todo em baixa intensidade com pico em março e frutos de maio a julho; em terra firme pode frutificar o ano todo (Ferreira 2021).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 20/12/2026. Fontes conferidas no texto: ppf-norte-camu-camu (biblioteca plantas-futuro-norte, págs. 369–379), embrapa-plantar-camu-camu (PDF baixado), Maués & Couturier 2002, listas ASPCA (cães e gatos) e MSD. Atenção à contagem: o capítulo do Plantas para o Futuro e o Coleção Plantar são da mesma autora (W. M. O. do Nascimento, Embrapa Amazônia Oriental) e repetem o mesmo texto — contam como UMA fonte. Por isso foram buscadas fontes independentes (fontes.d/camu-camu-revisao.yaml): Villachica 1996 (TCA/OTCA, Peru) e Ferreira et al. 2021 (Acta Amazonica, INPA). Confirmados com fonte independente: luz sol_pleno (+Villachica), solo (+Villachica; valores reescritos: tolera encharcamento e também solo drenado desde que tenha água regular — 'bem drenado' sozinho dava ideia errada), frutifera (+Villachica), abelhas (Nascimento + Maués & Couturier), frutificação mar–mai (+Ferreira, Amazonas). Mudanças: porte_m 6 m rebaixado para uma_fonte; floração de [12,1,2] para [12,1] (fevereiro não confirmado por Ferreira 2021); propagação reduzida a semente (confirmado com Villachica) — estaquia só aparece na fonte Nascimento, que diz que o enraizamento ainda é muito baixo e o método não está consolidado; poda 'leve' mantida como uma_fonte (Plantar: podas de formação e limpeza). pets sem_relatos conferido: Myrciaria ausente nas listas de cães e gatos da ASPCA (de Myrtaceae só Eucalyptus tóxico e Callistemon não tóxico) e na página do MSD; gênero sem planta tóxica conhecida (jabuticaba é do mesmo gênero). Não consta em ameacadas.csv (Portaria MMA); nenhum registro de invasora fora da área natural encontrado. Fotos conferidas (todas mostram a planta). tipo arbusto bate com a Flora (Arbusto, Árvore). DIVERGENTE: porte_m — Nascimento (PPF/Plantar) 3 a 6 m; Villachica 1996 (p. 7 do PDF) até 4 m; Ferreira et al. 2021 (p. 92, citando Barros 2018) até 7 m; mantido 6 m (todas as faixas acima de 5 m ficam no mesmo porte médio, exceto Villachica). DIVERGENTE: floracao_meses/frutificacao_meses — a época varia muito por região e regime de cheia: Amazonas, dez–jan / mar–mai (valores mantidos, Nascimento + Ferreira 2021); Peru (Villachica 1996, quadro 2.2, p. 9–11 do PDF) floração set–out e frutos nov–fev, com dois picos de floração em terra firme (set–out e mar–abr); Pará (Maués & Couturier 2002, Belém/Santarém/Oriximiná) floração o ano todo em baixa intensidade com pico em março e frutos de maio a julho; em terra firme pode frutificar o ano todo (Ferreira 2021).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: há um relato de hepatite aguda em uma pessoa, com o camu-camu como causa provável, depois de uns dez dias de um preparado da planta (Bertoli et al. 2013, scirp.org/journal/paperinformation?paperid=34688, resumo). É um caso isolado e a polpa é alimento tradicional; por isso não virou alerta. luz: mesmo valor, confirmado → uma_fonte; saiu Villachica 1996, que fala de viveiro, e as duas fontes que ficaram são da mesma autora.",
   "nomes_populares": [
     {
       "nome": "araçá-d'água",

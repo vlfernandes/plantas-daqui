@@ -123,9 +123,17 @@
       {
         "fonte_id": "embrapa-arboreas-v2",
         "local": "p. 235, Produtos e Utilizações — Paisagístico: pode ser usada na arborização urbana, principalmente em ruas estreitas e sob redes elétricas (citando Lorenzi, 1998)"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": true,
@@ -133,9 +141,13 @@
       {
         "fonte_id": "embrapa-arboreas-v2",
         "local": "p. 235, Produtos e Utilizações — Paisagístico: indicada principalmente para ruas estreitas e sob redes elétricas (citando Lorenzi, 1998)"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -241,18 +253,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list, 985 entradas cada), baixadas de novo em 22/12/2026: Monteverdia e Maytenus ausentes; de Celastraceae aparecem como tóxicas só Euonymus e Celastrus scandens (outros gêneros)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', baixada de novo em 22/12/2026: Monteverdia, Maytenus e nenhuma Celastraceae na tabela (lista não exaustiva)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -299,6 +302,10 @@
       {
         "tipo": "espinhos",
         "texto": "As folhas são duras e têm pontas espinhosas na borda."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não use o chá na gravidez nem na amamentação: ele pode provocar contrações no útero e diminuir o leite."
       }
     ],
     "citacoes": [
@@ -313,13 +320,17 @@
       {
         "fonte_id": "embrapa-guia-mudas",
         "local": "pdf p. 54 (impressa 53), Dicas para identificação da muda: folhas coriáceas com margens aculeadas (borda pontiaguda)"
+      },
+      {
+        "fonte_id": "formulario-fitoterapicos-2021-espinheira-santa",
+        "local": "p. 3 do PDF, Advertências: contraindicado na gestação e na lactação, por reduzir o leite materno e poder provocar contrações uterinas"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). Conferidos nas fontes e mantidos (a espécie aparece como Maytenus ilicifolia, sinônimo, no Espécies Arbóreas v2 pp. 229–235 e no Plantas p/ Futuro Sul pp. 636–643; como Monteverdia ilicifolia no Guia de mudas p. 53 e em Perleberg et al. 2021, PDF baixado de novo): tipo, nome popular, resumo, luz, porte_m, crescimento, calcada, sob_fiacao, vaso_ou_chao, solo, poda, propagação, floração, frutificação, abelhas (Perleberg Tab. 1: Apis mellifera, única abelha registrada), aves (Perleberg Tab. 2: 8 dispersoras), alerta de espinhos e as 5 fotos (todas de observações do iNaturalist com grau de pesquisa — Argentina e Uruguai — mostrando folhas espinhosas, flores ou frutos). MUDANÇA: pets — local corrigido: nas listas da ASPCA a família Celastraceae aparece com Euonymus e também Celastrus scandens (não só Euonymus); são outros gêneros, então sem_relatos fica (Monteverdia/Maytenus ausentes nas duas listas da ASPCA e na tabela do MSD Vet, conferidas de novo hoje); busca web sem relato de intoxicação em cães ou gatos (só estudo de 1991 em roedores, sem toxicidade crônica). calcada 'apta' e sob_fiacao true dependem de uma fonte só (item Paisagístico do Espécies Arbóreas v2 p. 235, que cita Lorenzi 1998: ruas estreitas e sob redes elétricas) — mesmo critério aceito em mororó e pau-ferro; nenhum manual municipal da biblioteca indica a espécie (Curitiba PMAU 2026 só a lista no inventário). propagacao: semente em 3 fontes; alporquia e estaquia (estacas de raízes) só no Plantas p/ Futuro Sul p. 642; a 'propagação vegetativa' do Espécies Arbóreas é cultura de tecidos, não citada para estaquia. floracao: o Plantas p/ Futuro Sul p. 639 diz que a floração começa no início da primavera e segue pelo verão (Scheffer 2001) — não contradiz agosto–outubro, só é mais longa. luz: precisa de bastante luz para crescer e frutificar (Plantas p/ Futuro Sul p. 639); meia_sombra vem de ocorrer também sob cobertura/sub-bosque. DIVERGENTE: porte_m — 5 m é a altura típica (Guia de mudas RS: 4 a 5 m; Plantas p/ Futuro Sul: até cerca de 5 m); as maiores árvores chegam a ~12 m na natureza (Espécies Arbóreas v2 p. 230; Guia de mudas) — sob fiação pode precisar de poda. crescimento: o Guia de mudas também dá crescimento lento em viveiro, mas cita Carvalho (2006) = Espécies Arbóreas, por isso uma_fonte. aves: nomes populares de Elaenia sp., bem-te-vi, sabiá-laranjeira, suiriri e peitica não estão na fonte (que dá nomes em inglês). Conservação: não consta em ameacadas.csv nem na lista nacional (Portaria MMA 1.783/2026); o Espécies Arbóreas v2 (p. 233) cita situação vulnerável no RS e 'rara' na lista do PR de 1995, por extrativismo de folhas. Não achei registro de invasora fora da área natural (a mayten invasora na Nova Zelândia e na Califórnia é outra espécie, Maytenus boaria). O nome espinheira-santa também é usado para Monteverdia aquifolia e Sorocea bonplandii (Plantas p/ Futuro Sul p. 636; Espécies Arbóreas v2 p. 235).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (22/12/2026). Conferidos nas fontes e mantidos (a espécie aparece como Maytenus ilicifolia, sinônimo, no Espécies Arbóreas v2 pp. 229–235 e no Plantas p/ Futuro Sul pp. 636–643; como Monteverdia ilicifolia no Guia de mudas p. 53 e em Perleberg et al. 2021, PDF baixado de novo): tipo, nome popular, resumo, luz, porte_m, crescimento, calcada, sob_fiacao, vaso_ou_chao, solo, poda, propagação, floração, frutificação, abelhas (Perleberg Tab. 1: Apis mellifera, única abelha registrada), aves (Perleberg Tab. 2: 8 dispersoras), alerta de espinhos e as 5 fotos (todas de observações do iNaturalist com grau de pesquisa — Argentina e Uruguai — mostrando folhas espinhosas, flores ou frutos). MUDANÇA: pets — local corrigido: nas listas da ASPCA a família Celastraceae aparece com Euonymus e também Celastrus scandens (não só Euonymus); são outros gêneros, então sem_relatos fica (Monteverdia/Maytenus ausentes nas duas listas da ASPCA e na tabela do MSD Vet, conferidas de novo hoje); busca web sem relato de intoxicação em cães ou gatos (só estudo de 1991 em roedores, sem toxicidade crônica). calcada 'apta' e sob_fiacao true dependem de uma fonte só (item Paisagístico do Espécies Arbóreas v2 p. 235, que cita Lorenzi 1998: ruas estreitas e sob redes elétricas) — mesmo critério aceito em mororó e pau-ferro; nenhum manual municipal da biblioteca indica a espécie (Curitiba PMAU 2026 só a lista no inventário). propagacao: semente em 3 fontes; alporquia e estaquia (estacas de raízes) só no Plantas p/ Futuro Sul p. 642; a 'propagação vegetativa' do Espécies Arbóreas é cultura de tecidos, não citada para estaquia. floracao: o Plantas p/ Futuro Sul p. 639 diz que a floração começa no início da primavera e segue pelo verão (Scheffer 2001) — não contradiz agosto–outubro, só é mais longa. luz: precisa de bastante luz para crescer e frutificar (Plantas p/ Futuro Sul p. 639); meia_sombra vem de ocorrer também sob cobertura/sub-bosque. DIVERGENTE: porte_m — 5 m é a altura típica (Guia de mudas RS: 4 a 5 m; Plantas p/ Futuro Sul: até cerca de 5 m); as maiores árvores chegam a ~12 m na natureza (Espécies Arbóreas v2 p. 230; Guia de mudas) — sob fiação pode precisar de poda. crescimento: o Guia de mudas também dá crescimento lento em viveiro, mas cita Carvalho (2006) = Espécies Arbóreas, por isso uma_fonte. aves: nomes populares de Elaenia sp., bem-te-vi, sabiá-laranjeira, suiriri e peitica não estão na fonte (que dá nomes em inglês). Conservação: não consta em ameacadas.csv nem na lista nacional (Portaria MMA 1.783/2026); o Espécies Arbóreas v2 (p. 233) cita situação vulnerável no RS e 'rara' na lista do PR de 1995, por extrativismo de folhas. Não achei registro de invasora fora da área natural (a mayten invasora na Nova Zelândia e na Califórnia é outra espécie, Maytenus boaria). O nome espinheira-santa também é usado para Monteverdia aquifolia e Sorocea bonplandii (Plantas p/ Futuro Sul p. 636; Espécies Arbóreas v2 p. 235).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o extrato das folhas desta espécie causou perda de embriões em camundongas prenhes (montanari-2002-maytenus-ilicifolia, resumo). DIVERGENTE: pets — em ratas, dose alta não afetou os filhotes (doi 10.1016/j.yrtph.2017.09.007, resumo). alertas: incluído o do chá na gravidez e na amamentação (Formulário de Fitoterápicos), porque o resumo a apresenta como planta medicinal; por ter uma fonte só, a confiança do campo foi para uma_fonte.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor.",
   "nomes_populares": [
     {
       "nome": "cancorosa",

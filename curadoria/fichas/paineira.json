@@ -83,11 +83,11 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
+    "valor": "media",
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 697 (impressa 695), Clima: quando plantada, suporta longos períodos de seca"
+        "fonte_id": "nparks-ceiba-speciosa",
+        "local": "Water Preference: Moderate Water"
       }
     ],
     "confianca": "uma_fonte"
@@ -139,6 +139,18 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "p. 77 [79], Anexo II: lista de área interna reúne espécies que (por espinhos, copa, frutos etc.) não estavam na lista indicada para passeio público; paineira nela, p. 98 [100]"
+      },
+      {
+        "fonte_id": "campo-grande-guia-arvores-2025",
+        "local": "p. 50 do PDF: não recomendada em calçadas, pelo porte e pelos espinhos do tronco (evitar sobretudo em calçada estreita)"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, c: espécies inadequadas para a arborização de vias"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "Anexo I, p. 20: espécie não indicada para plantio em vias públicas"
       }
     ],
     "confianca": "confirmado"
@@ -241,18 +253,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos, consultadas em 21/12/2026: Ceiba, Chorisia, kapok, silk floss e Bombacaceae ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Ceiba, Chorisia, paineira e Bombacaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -311,11 +314,15 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "O tronco tem acúleos grossos e pontudos. Evite plantar junto de passagens e de onde crianças brincam."
+        "texto": "O tronco tem acúleos (espinhos) grossos e pontudos."
       },
       {
         "tipo": "outro",
-        "texto": "Árvore grande, de tronco muito grosso e copa larga: precisa de bastante espaço para crescer."
+        "texto": "Árvore grande, de tronco muito grosso e copa larga, indicada para praças e parques."
+      },
+      {
+        "tipo": "raiz_agressiva",
+        "texto": "Forma raízes grandes perto da superfície. Plante a uns 4,5 m ou mais de calçadas, meios-fios e entradas de carro."
       }
     ],
     "citacoes": [
@@ -334,13 +341,21 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "p. 98 [100], Anexo II: 15-30 m, DAP 80-120 cm, copa globosa a aberta"
+      },
+      {
+        "fonte_id": "cpfl-guia-arborizacao",
+        "local": "p. 23 (impressa 27): paineira entre as espécies indicadas para praças e parques"
+      },
+      {
+        "fonte_id": "ufifas-enh321-ceiba-speciosa",
+        "local": "p. 3, Other e Use and Management: raízes superficiais grandes; 15 pés (4,5 m) de distância de meios-fios, entradas de carro e calçadas"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO nas fontes: luz (Arbóreas heliófila; Recomposição do Cerrado sem tolerância à sombra), rega pouca (Arbóreas: suporta longos períodos de seca quando plantada), porte_m 15 (CPFL altura média 15 m; SP Anexo II 15-30 m; Rio Anexo VII grande >10 m — a pág. do Rio é imagem e foi conferida por OCR), solo, propagação, floração jan-mai, frutificação ago-set (parte comum; Arbóreas varia por estado: jun-set RS, jun-out SP, jul-ago MG, jul-set PR, set RJ), borboletas, pets (listas completas ASPCA cães e gatos e MSD conferidas em 21/12/2026: Ceiba, Chorisia, kapok, silk floss, Bombacaceae ausentes), alertas de acúleos e porte. MUDANÇAS: resumo reescrito ('coberto de acúleos' → 'com acúleos': Arbóreas diz acúleos dispersos); crescimento: removida a citação do Guia de mudas (fala só de crescimento em viveiro); abelhas: removida a citação de Arbóreas (diz 'melíferas', sem nomear Apis); aves: removida SP Cidade Amiga da Fauna (diz só 'aves', sem beija-flores nem periquitos); alerta 'outro': retirado 'longe de casas' (não dito pelas fontes); porte_m: local da citação do Rio corrigido. DIVERGENTE: calcada — BH DN COMAM 69/2010 recomenda não usar paineiras (Chorisia sp.) em passeios e SP põe a espécie só no Anexo II (área interna), mas a Portaria FPJ 003/2025 do Rio (Anexo VII, Tabela 1, PDF p. 11) a lista entre as espécies para plantio em calçadas, porte grande (>10 m); mantido o valor mais conservador, nao_recomendada. DIVERGENTE: crescimento — Arbóreas 'moderado a rápido' e UFMG 'rápido', mas Recomposição do Cerrado (p. 684 e tabela p. 823) diz 'lento' (velocidade relativa entre espécies do Cerrado); mantido rapido. DIVERGENTE: porte_m — natureza 10-15 m podendo chegar a 30 m (Arbóreas, Guia de mudas RS); Cerrado 15-30 m; usado 15 m (CPFL, manual urbano). DIVERGENTE: floracao_meses — varia por região (out-jun RS, dez-mai SP, mar-mai MG, mar-jul RJ; Rio Anexo VII: mar-abr); usado jan-mai (Sul). Arbóreas também diz que não tolera solo encharcado, mas cita Torres et al. 1992 indicando-a para solo permanentemente encharcado (contradição interna; solo 'bem drenado' mantido). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (só C. crispiflora EN, C. jasminodora VU, C. rubriflora EN); Arbóreas cita lista antiga de raras/ameaçadas do DF (Filgueiras & Pereira 1990). Invasora: UF/IFAS Flórida 'not a problem species' (ufifas-assessment-chorisia-speciosa) e HPWRA Havaí baixo risco (plantpono-hpwra-chorisia-speciosa); há registro de naturalização em Palermo, Sicília (2014), sem indício de invasão; sem alerta. Fotos: nome do catálogo (sem sinônimo); as 5 mostram a planta (uma tem um periquito comendo o fruto aberto). sem_dados em suporte, sob_fiacao, vaso_ou_chao, poda, frutifera: nenhuma fonte encontrada.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/115484456, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO nas fontes: luz (Arbóreas heliófila; Recomposição do Cerrado sem tolerância à sombra), rega pouca (Arbóreas: suporta longos períodos de seca quando plantada), porte_m 15 (CPFL altura média 15 m; SP Anexo II 15-30 m; Rio Anexo VII grande >10 m — a pág. do Rio é imagem e foi conferida por OCR), solo, propagação, floração jan-mai, frutificação ago-set (parte comum; Arbóreas varia por estado: jun-set RS, jun-out SP, jul-ago MG, jul-set PR, set RJ), borboletas, pets (listas completas ASPCA cães e gatos e MSD conferidas em 21/12/2026: Ceiba, Chorisia, kapok, silk floss, Bombacaceae ausentes), alertas de acúleos e porte. MUDANÇAS: resumo reescrito ('coberto de acúleos' → 'com acúleos': Arbóreas diz acúleos dispersos); crescimento: removida a citação do Guia de mudas (fala só de crescimento em viveiro); abelhas: removida a citação de Arbóreas (diz 'melíferas', sem nomear Apis); aves: removida SP Cidade Amiga da Fauna (diz só 'aves', sem beija-flores nem periquitos); alerta 'outro': retirado 'longe de casas' (não dito pelas fontes); porte_m: local da citação do Rio corrigido. DIVERGENTE: calcada — BH DN COMAM 69/2010 recomenda não usar paineiras (Chorisia sp.) em passeios e SP põe a espécie só no Anexo II (área interna), mas a Portaria FPJ 003/2025 do Rio (Anexo VII, Tabela 1, PDF p. 11) a lista entre as espécies para plantio em calçadas, porte grande (>10 m); mantido o valor mais conservador, nao_recomendada. DIVERGENTE: crescimento — Arbóreas 'moderado a rápido' e UFMG 'rápido', mas Recomposição do Cerrado (p. 684 e tabela p. 823) diz 'lento' (velocidade relativa entre espécies do Cerrado); mantido rapido. DIVERGENTE: porte_m — natureza 10-15 m podendo chegar a 30 m (Arbóreas, Guia de mudas RS); Cerrado 15-30 m; usado 15 m (CPFL, manual urbano). DIVERGENTE: floracao_meses — varia por região (out-jun RS, dez-mai SP, mar-mai MG, mar-jul RJ; Rio Anexo VII: mar-abr); usado jan-mai (Sul). Arbóreas também diz que não tolera solo encharcado, mas cita Torres et al. 1992 indicando-a para solo permanentemente encharcado (contradição interna; solo 'bem drenado' mantido). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (só C. crispiflora EN, C. jasminodora VU, C. rubriflora EN); Arbóreas cita lista antiga de raras/ameaçadas do DF (Filgueiras & Pereira 1990). Invasora: UF/IFAS Flórida 'not a problem species' (ufifas-assessment-chorisia-speciosa) e HPWRA Havaí baixo risco (plantpono-hpwra-chorisia-speciosa); há registro de naturalização em Palermo, Sicília (2014), sem indício de invasão; sem alerta. Fotos: nome do catálogo (sem sinônimo); as 5 mostram a planta (uma tem um periquito comendo o fruto aberto). sem_dados em suporte, sob_fiacao, vaso_ou_chao, poda, frutifera: nenhuma fonte encontrada.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/115484456, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: sementes de outra Ceiba, a sumaúma (C. pentandra), são tóxicas para ruminantes e aves em dose alta (feedipedia-kapok); não achei relato para a paineira. rega pouca → media: a fonte antiga só falava de resistência à seca; a NParks dá água moderada para a espécie. alertas: novo aviso de raízes perto de calçadas (UF/IFAS ENH321); saiu o conselho de evitar passagens e crianças, que as fontes não dão, e 'precisa de bastante espaço' virou a indicação da CPFL para praças e parques.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Rio a indica para calçada; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "árvore-de-paina",

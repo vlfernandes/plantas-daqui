@@ -67,9 +67,33 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-01612808-lantana-fucata",
+        "local": "etiqueta de coleta: arbusto de cerca de 1 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "mbml-58125-lantana-fucata",
+        "local": "etiqueta de coleta: arbusto rupestre de 1,5 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hcf-29432-lantana-fucata",
+        "local": "etiqueta de coleta: erva heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00577926-lantana-fucata",
+        "local": "etiqueta de coleta: semi-heliófila, isto é, de sol parcial (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hcf-8187-lantana-fucata",
+        "local": "etiqueta de coleta: arbusto semiciófilo, isto é, de meia-sombra (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -233,6 +257,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Confirmado no texto das fontes: porte_m (Verçoza & Bion 2011, p. 8: até 1,5 m na restinga de Grumari; Cardoso et al. 2018, p. 780: arbustos 1,5–2 m) — mantido 1,5, confirmado; floracao_meses (Verçoza & Bion, p. 7–8: floração anual e contínua em 2009, menos indivíduos floridos de maio a agosto, no RJ); borboletas (Verçoza & Bion: as três borboletas foram os únicos visitantes; P. ascanius visitou em todos os meses); frutificacao_meses (Cardoso 2018: frutos em nov. e dez.; Ribeiro et al. 2022, Hoehnea 49: flores e frutos em jan. e jun.) — meses diferentes, cada um com uma fonte e mesmo grupo UFJF, mantido uma_fonte; propagacao (Bot. Reg. t. 798: planta cultivada a partir de sementes trazidas da Bahia) — mantido uma_fonte; alertas (Brito et al. 2004 e ASPCA, página Lantana camara: tóxica para cães, gatos e cavalos) — mantido. Alterado: resumo — 'folhas perfumadas' não tem fonte (o perfume suave é das flores, Verçoza & Bion); reescrito, e a floração o ano todo agora diz que é na restinga do RJ. alertas — local da citação Brito 2004 corrigido (o artigo não menciona L. fucata; não diz que ela 'não foi testada') e ASPCA detalhada. propagacao — local detalhado. Sem_dados mantidos: luz (nenhuma fonte confiável para a espécie; os artigos citam restinga arbustiva aberta, campo rupestre, borda de trilha e borda de mata ciliar, sem afirmar exigência de luz; fontes sobre 'lantana' em sol pleno tratam de L. camara — não usadas), pets (gênero tem espécie tóxica, L. camara, na ASPCA → não cabe sem_relatos), abelhas, aves, solo (Ribeiro 2022: solo arenoso no habitat, não é recomendação de cultivo), rega, crescimento, calcada, sob_fiacao, vaso_ou_chao, poda, frutifera. Sem luz, a ficha NÃO fica 'curada'. Outras fontes da biblioteca: sp-cidade-amiga-fauna (lista de espécies atrativas, arbustos, p. 95–96 do PDF) cita Lantana fucata 'cambará-lilás' atraindo borboletas — concorda com o campo, mas sem nomes de espécies, por isso não foi somada à citação; embrapa-pampa-ornamentais (p. 39 do PDF) chama de 'cidreira-brava' e diz que já é cultivada no Pampa. Nome popular: cambará-roxo (alba-2016-uffs-lantana-fucata; o repositório da UFFS data o TCC de 2017) é razoável; há também cambará-lilás e cidreira-brava. DIVERGENTE: porte_m — nenhuma fonte de cultivo urbano/paisagismo dá altura; 1,5 m vem da natureza. Outras alturas na natureza: 0,4–0,6 m (Ribeiro et al. 2022) e 0,5–1,5 m (Cardoso et al. 2021, Phytotaxa 484, mesmo grupo UFJF); a planta cultivada no Bot. Reg. (1824) tinha 1–2 pés (~0,3–0,6 m), provavelmente jovem. Invasora/ameaçada: não consta em curadoria/pesquisa/ameacadas.csv. Ribeiro et al. 2022 dizem que a espécie é ruderal e foi introduzida na África e na Índia, mas não achei fonte que a trate como invasora (a lantana invasora nesses países é L. camara); sem alerta. Fotos: as 5 conferidas visualmente (todas mostram a planta, licenças cc0/cc-by, iNaturalist, nome do catálogo Lantana fucata)."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Confirmado no texto das fontes: porte_m (Verçoza & Bion 2011, p. 8: até 1,5 m na restinga de Grumari; Cardoso et al. 2018, p. 780: arbustos 1,5–2 m) — mantido 1,5, confirmado; floracao_meses (Verçoza & Bion, p. 7–8: floração anual e contínua em 2009, menos indivíduos floridos de maio a agosto, no RJ); borboletas (Verçoza & Bion: as três borboletas foram os únicos visitantes; P. ascanius visitou em todos os meses); frutificacao_meses (Cardoso 2018: frutos em nov. e dez.; Ribeiro et al. 2022, Hoehnea 49: flores e frutos em jan. e jun.) — meses diferentes, cada um com uma fonte e mesmo grupo UFJF, mantido uma_fonte; propagacao (Bot. Reg. t. 798: planta cultivada a partir de sementes trazidas da Bahia) — mantido uma_fonte; alertas (Brito et al. 2004 e ASPCA, página Lantana camara: tóxica para cães, gatos e cavalos) — mantido. Alterado: resumo — 'folhas perfumadas' não tem fonte (o perfume suave é das flores, Verçoza & Bion); reescrito, e a floração o ano todo agora diz que é na restinga do RJ. alertas — local da citação Brito 2004 corrigido (o artigo não menciona L. fucata; não diz que ela 'não foi testada') e ASPCA detalhada. propagacao — local detalhado. Sem_dados mantidos: luz (nenhuma fonte confiável para a espécie; os artigos citam restinga arbustiva aberta, campo rupestre, borda de trilha e borda de mata ciliar, sem afirmar exigência de luz; fontes sobre 'lantana' em sol pleno tratam de L. camara — não usadas), pets (gênero tem espécie tóxica, L. camara, na ASPCA → não cabe sem_relatos), abelhas, aves, solo (Ribeiro 2022: solo arenoso no habitat, não é recomendação de cultivo), rega, crescimento, calcada, sob_fiacao, vaso_ou_chao, poda, frutifera. Sem luz, a ficha NÃO fica 'curada'. Outras fontes da biblioteca: sp-cidade-amiga-fauna (lista de espécies atrativas, arbustos, p. 95–96 do PDF) cita Lantana fucata 'cambará-lilás' atraindo borboletas — concorda com o campo, mas sem nomes de espécies, por isso não foi somada à citação; embrapa-pampa-ornamentais (p. 39 do PDF) chama de 'cidreira-brava' e diz que já é cultivada no Pampa. Nome popular: cambará-roxo (alba-2016-uffs-lantana-fucata; o repositório da UFFS data o TCC de 2017) é razoável; há também cambará-lilás e cidreira-brava. DIVERGENTE: porte_m — nenhuma fonte de cultivo urbano/paisagismo dá altura; 1,5 m vem da natureza. Outras alturas na natureza: 0,4–0,6 m (Ribeiro et al. 2022) e 0,5–1,5 m (Cardoso et al. 2021, Phytotaxa 484, mesmo grupo UFJF); a planta cultivada no Bot. Reg. (1824) tinha 1–2 pés (~0,3–0,6 m), provavelmente jovem. Invasora/ameaçada: não consta em curadoria/pesquisa/ameacadas.csv. Ribeiro et al. 2022 dizem que a espécie é ruderal e foi introduzida na África e na Índia, mas não achei fonte que a trate como invasora (a lantana invasora nesses países é L. camara); sem alerta. Fotos: as 5 conferidas visualmente (todas mostram a planta, licenças cc0/cc-by, iNaturalist, nome do catálogo Lantana fucata).\nResgate (23/12/2026): luz sem_dados → sol_pleno e meia_sombra (uma_fonte): etiquetas de herbário no GBIF que nomeiam a espécie; dezenas de coletores a chamam de heliófila ou heliófita, e outros de semi-heliófila ou semiciófila. DIVERGENTE: luz — sete coletores a chamam de ciófila ou esciófila (de sombra; ex.: D. R. Couto 7770, MG, 2024; N. Coqueiro 14, RJ, 2004); por serem bem menos, sombra não entrou. É habitat, não recomendação de cultivo. PETS segue sem_dados e o alerta sobre Lantana camara foi mantido."
 }

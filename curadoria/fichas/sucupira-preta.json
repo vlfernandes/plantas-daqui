@@ -127,16 +127,24 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 05 (espécies de Médio Porte, potenciais), p. 32 (pdf p. 30); Anexo I (espécies indicadas para arborização de calçada), p. 72 (pdf p. 70), Porte Médio — Sucupira preta"
-      },
-      {
         "fonte_id": "embrapa-arboreas-v2",
         "local": "p. 515, Paisagístico (particularmente útil para arborização de ruas estreitas)"
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 841 (pdf p. 842), cap. Medicinais, Uso econômico (ornamental na arborização urbana em calçadas e praças)"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 53: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 126: ficha da espécie, indicada para ruas largas"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
       }
     ],
     "confianca": "confirmado"
@@ -147,9 +155,17 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "PDF p. 30 — Tabela 05 potencial"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 53: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -275,18 +291,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: espécie e gênero Bowdichia ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: espécie e gênero Bowdichia ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -353,19 +360,31 @@
       {
         "tipo": "outro",
         "texto": "Perde as folhas na seca; evite plantar junto a piscinas, fontes e calhas, que as folhas podem entupir."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na rua, prefira calçada larga: chega a 16 m. São Paulo a classifica como árvore média, e Curitiba pede no mínimo 3 m de calçada para árvores médias."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 1090 (pdf p. 1091), cap. Ornamentais, Uso econômico (não cultivar perto de água: queda de folhas entope calhas e filtros de piscinas e fontes)"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "p. 72 (pdf p. 70), Anexo I, Porte Médio: sucupira-preta, 8 a 16 m"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "p. 152 (PDF p. 154), item 6.2.2 e Tabela 31: calçada de no mínimo 3 m para espécies de médio porte, sem fiação (a tabela não cita a sucupira-preta)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente de 21/12/2026. Conferidos nas páginas citadas: Espécies Arbóreas v2 (p. 510–515), Plantas p/ Futuro NE (p. 839–843 e 1089–1092), Guia de recomposição do Cerrado (p. 196 e tabela p. 818), Plantas do Pantanal (p. 159), Manual de SP (Tab. 05 pdf p. 30; Anexo I pdf p. 70; Anexo II pdf p. 92–93, coluna de floração ago–set conferida pela posição do texto no PDF), Manual de viveiro do Cerrado (pdf p. 51, ficha 17) e Silva et al. 2011 (p. 463, 465 e Tabela 1 p. 467). ASPCA (listas de cães e gatos) e MSD (tabela de plantas tóxicas) baixadas de novo em 21/12/2026: Bowdichia ausente em ambas; gênero sem parente tóxico conhecido — sem_relatos mantido. Fotos: as 5 mostram a planta (flores, folhas, tronco), licença cc-by, nome do catálogo (sem sinônimo). Mudança: luz — removida a citação do Manual de viveiro (fala só das mudas no viveiro, não da planta adulta); continua confirmado por 3 fontes. Demais campos conferem com as fontes. Calçada: apta pelo Anexo I de SP (lista de calçada), mas no grupo 'potenciais' (pouco usada ainda, indicada para testes); Arbóreas p. 515 a indica para ruas estreitas; o cap. Ornamentais do PPF NE (p. 1090) prefere praças, parques e jardins amplos. DIVERGENTE: porte_m — manual de SP (Anexo I/II), Guia do Cerrado e PPF NE Ornamentais dão 8–16 m (usado 16, limite superior, conservador); Arbóreas p. 510 até ~15 m na natureza; PPF NE Medicinais p. 839 4–10 m; Plantas do Pantanal 5–12 m; PPF NE p. 1091 registra 9,4 m aos 14 anos em campo. DIVERGENTE: crescimento — moderado (Arbóreas p. 514) e mediano (PPF NE Ornamentais p. 1091) vs. 'relativamente rápido' (PPF NE Medicinais p. 841) e 'rápido' (Pantanal p. 159) vs. 'lento' (Guia do Cerrado p. 196; Manual de viveiro diz crescimento extremamente lento só no viveiro) — mantido medio, valor intermediário. Floração e frutificação variam por região (MG, PE, BA, SE: flor set–dez; SE/ES/PE: fruto dez–abr); meses escolhidos = Cerrado, Pantanal e SP. Luz: Arbóreas p. 514 diz que também cresce com sombreamento parcial em plantios mistos, mas todas as fontes a chamam de heliófila. Rega: tolera seca (xerófita), nenhuma fonte fala de rega em cultivo — sem_dados. sob_fiacao: só regra geral de porte do manual de SP — sem_dados. Conservação: não consta em ameacadas.csv (Portaria MMA 1.783/2026), então sem alerta. DIVERGENTE: status de ameaça — CNCFlora a classifica como Quase Ameaçada (NT) (PPF NE p. 843 e p. 1092); o Guia de germinação de 100 espécies do ICMBio (icmbio-germinacao-100, pdf p. 23, livro p. 42) dá 'Categoria: Vulnerável'; nenhuma das duas é a lista oficial. Não é citada como invasora. Abelhas: nomes de espécie vêm só de Silva et al. 2011 (MA; Centris aenea e C. grupo fuscata são os principais visitantes, as demais ocasionais); as outras fontes confirmam abelhas e uso apícola. Borboletas (Hesperiidae) só roubam néctar, sem polinizar. Aves: só beija-flores visitando as flores (dispersão pelo vento). Poda: 'leve' corresponde à poda de condução citada por Arbóreas p. 514. Busca web rápida (calçada, raiz) não achou contradição. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente de 21/12/2026. Conferidos nas páginas citadas: Espécies Arbóreas v2 (p. 510–515), Plantas p/ Futuro NE (p. 839–843 e 1089–1092), Guia de recomposição do Cerrado (p. 196 e tabela p. 818), Plantas do Pantanal (p. 159), Manual de SP (Tab. 05 pdf p. 30; Anexo I pdf p. 70; Anexo II pdf p. 92–93, coluna de floração ago–set conferida pela posição do texto no PDF), Manual de viveiro do Cerrado (pdf p. 51, ficha 17) e Silva et al. 2011 (p. 463, 465 e Tabela 1 p. 467). ASPCA (listas de cães e gatos) e MSD (tabela de plantas tóxicas) baixadas de novo em 21/12/2026: Bowdichia ausente em ambas; gênero sem parente tóxico conhecido — sem_relatos mantido. Fotos: as 5 mostram a planta (flores, folhas, tronco), licença cc-by, nome do catálogo (sem sinônimo). Mudança: luz — removida a citação do Manual de viveiro (fala só das mudas no viveiro, não da planta adulta); continua confirmado por 3 fontes. Demais campos conferem com as fontes. Calçada: apta pelo Anexo I de SP (lista de calçada), mas no grupo 'potenciais' (pouco usada ainda, indicada para testes); Arbóreas p. 515 a indica para ruas estreitas; o cap. Ornamentais do PPF NE (p. 1090) prefere praças, parques e jardins amplos. DIVERGENTE: porte_m — manual de SP (Anexo I/II), Guia do Cerrado e PPF NE Ornamentais dão 8–16 m (usado 16, limite superior, conservador); Arbóreas p. 510 até ~15 m na natureza; PPF NE Medicinais p. 839 4–10 m; Plantas do Pantanal 5–12 m; PPF NE p. 1091 registra 9,4 m aos 14 anos em campo. DIVERGENTE: crescimento — moderado (Arbóreas p. 514) e mediano (PPF NE Ornamentais p. 1091) vs. 'relativamente rápido' (PPF NE Medicinais p. 841) e 'rápido' (Pantanal p. 159) vs. 'lento' (Guia do Cerrado p. 196; Manual de viveiro diz crescimento extremamente lento só no viveiro) — mantido medio, valor intermediário. Floração e frutificação variam por região (MG, PE, BA, SE: flor set–dez; SE/ES/PE: fruto dez–abr); meses escolhidos = Cerrado, Pantanal e SP. Luz: Arbóreas p. 514 diz que também cresce com sombreamento parcial em plantios mistos, mas todas as fontes a chamam de heliófila. Rega: tolera seca (xerófita), nenhuma fonte fala de rega em cultivo — sem_dados. sob_fiacao: só regra geral de porte do manual de SP — sem_dados. Conservação: não consta em ameacadas.csv (Portaria MMA 1.783/2026), então sem alerta. DIVERGENTE: status de ameaça — CNCFlora a classifica como Quase Ameaçada (NT) (PPF NE p. 843 e p. 1092); o Guia de germinação de 100 espécies do ICMBio (icmbio-germinacao-100, pdf p. 23, livro p. 42) dá 'Categoria: Vulnerável'; nenhuma das duas é a lista oficial. Não é citada como invasora. Abelhas: nomes de espécie vêm só de Silva et al. 2011 (MA; Centris aenea e C. grupo fuscata são os principais visitantes, as demais ocasionais); as outras fontes confirmam abelhas e uso apícola. Borboletas (Hesperiidae) só roubam néctar, sem polinizar. Aves: só beija-flores visitando as flores (dispersão pelo vento). Poda: 'leve' corresponde à poda de condução citada por Arbóreas p. 514. Busca web rápida (calçada, raiz) não achou contradição. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao). | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a casca tem alcaloides quinolizidínicos (homo-ormosanina, ormosanina; Bailly, Life 2026, 16:358), grupo que inclui os alcaloides tóxicos dos tremoços, e o pó da madeira de B. nitida causou alergia de contato (Botanical Dermatology Database, LEGU-3). A favor: 1.000 mg/kg do extrato aquoso da casca por via oral não matou camundongos. calcada segue apta por Arbóreas v2 e Plantas para o Futuro NE; saiu a citação do manual de São Paulo, porque o grupo \"potenciais\" não sustenta apta. Alerta novo com a largura de calçada. DIVERGENTE: calcada — Arbóreas v2 fala em ruas estreitas; o capítulo de ornamentais do PPF NE prefere praças, parques e jardins amplos.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor.",
   "nomes_populares": [
     {
       "nome": "sucupira",

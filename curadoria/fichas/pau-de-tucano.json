@@ -3,7 +3,7 @@
   "nome": "Vochysia tucanorum",
   "nome_popular_principal": "pau-de-tucano",
   "tipo": "arvore",
-  "resumo": "Árvore do Cerrado e da Mata Atlântica que fica coberta de cachos de flores amarelas por um longo período, chamando atenção de longe. Atrai abelhas e borboletas, gosta de sol e serve para calçadas largas, praças e jardins, mas cresce devagar.",
+  "resumo": "Árvore do Cerrado e da Mata Atlântica que fica coberta de cachos de flores amarelas por um longo período, chamando atenção de longe. Atrai abelhas e borboletas, gosta de sol e pode ser usada em paisagismo, mas cresce devagar.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343675205/medium.jpeg",
@@ -112,14 +112,9 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
-    "citacoes": [
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo I (lista de árvores — espécies indicadas para arborização de calçada), Porte Médio, espécies potenciais: Pau-de-tucano 8-12 m, p. 72 impressa (pdf p. 70); também na Tabela 05 (Médio Porte, potenciais, Chave Arborizar), p. 34 impressa (pdf p. 32)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "sob_fiacao": {
     "valor": false,
@@ -284,8 +279,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte e mantidos: luz (Embrapa Espécies Arbóreas v2 p. 439 heliófila/pleno sol; guia do Cerrado p. 804 sem tolerância à sombra), porte_m 12 (manual de SP, Anexo I p. 72 e Anexo II p. 92: 8-12 m), crescimento lento (Embrapa p. 439; guia do Cerrado p. 804/834), calçada apta (manual de SP, Anexo I, médio porte, grupo 'potenciais' = ainda pouco plantada, indicada para testes; com 12 m pede calçada larga), propagação por semente, floração nov–jan em SP, frutificação ago–out em MG, abelhas/beija-flores/borboletas, pets sem_relatos (toxic lists da ASPCA para cães e gatos e tabela MSD reconferidas em 21/12/2026: Vochysia/Vochysiaceae ausentes; gênero sem planta tóxica conhecida). Fotos: as 5 mostram a planta (flores amarelas/folhagem), licença CC BY. Alterado: só a citação de calçada — a Tabela 05 está na p. 34 impressa (pdf p. 32), não na p. 32 (pdf p. 30). Nenhum valor mudou, nenhum campo rebaixado. DIVERGENTE: porte_m — manual de SP 8-12 m (usado); Embrapa v2 p. 435 até ~20 m na natureza; guia do Cerrado p. 804 8-15 m quando adulta. DIVERGENTE: solo — guia do Cerrado p. 804 'bem drenado e fértil'; Embrapa v2 p. 438 'indiferente ao solo', ocorre em cerrados pobres e arenosos; mantido uma_fonte. Floração: manual de SP dá nov–mar e a Embrapa dá janelas maiores fora de SP (DF jul–jan, MG set–fev, PR nov–jul). Frutificação: PR mar–set; guia do Cerrado coleta de sementes jul–fev (p. 834). Sementes: Embrapa e guia do Cerrado dizem recalcitrante, sem tratamento; ICMBio (p. 127, diagramação em duas colunas; atribuição conferida pelas 39.800 sementes/kg) diz ortodoxa com escarificação — só registrado. sob_fiacao sem_dados: o manual de SP não fala da espécie sob rede elétrica. Tucanos não incluídos em aves (só a etimologia; dispersão pelo vento). Manual de SP também chama Vochysia magnifica de 'pau-de-tucano' (14-24 m) — não confundir. Fotos via nome aceito (sinônimo na Flora: Vochysia fastigiata). Não ameaçada (ausente de ameacadas.csv / Portaria MMA 1.783/2026); sem registro de invasora fora da área natural encontrado. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/343675205, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte e mantidos: luz (Embrapa Espécies Arbóreas v2 p. 439 heliófila/pleno sol; guia do Cerrado p. 804 sem tolerância à sombra), porte_m 12 (manual de SP, Anexo I p. 72 e Anexo II p. 92: 8-12 m), crescimento lento (Embrapa p. 439; guia do Cerrado p. 804/834), calçada apta (manual de SP, Anexo I, médio porte, grupo 'potenciais' = ainda pouco plantada, indicada para testes; com 12 m pede calçada larga), propagação por semente, floração nov–jan em SP, frutificação ago–out em MG, abelhas/beija-flores/borboletas, pets sem_relatos (toxic lists da ASPCA para cães e gatos e tabela MSD reconferidas em 21/12/2026: Vochysia/Vochysiaceae ausentes; gênero sem planta tóxica conhecida). Fotos: as 5 mostram a planta (flores amarelas/folhagem), licença CC BY. Alterado: só a citação de calçada — a Tabela 05 está na p. 34 impressa (pdf p. 32), não na p. 32 (pdf p. 30). Nenhum valor mudou, nenhum campo rebaixado. DIVERGENTE: porte_m — manual de SP 8-12 m (usado); Embrapa v2 p. 435 até ~20 m na natureza; guia do Cerrado p. 804 8-15 m quando adulta. DIVERGENTE: solo — guia do Cerrado p. 804 'bem drenado e fértil'; Embrapa v2 p. 438 'indiferente ao solo', ocorre em cerrados pobres e arenosos; mantido uma_fonte. Floração: manual de SP dá nov–mar e a Embrapa dá janelas maiores fora de SP (DF jul–jan, MG set–fev, PR nov–jul). Frutificação: PR mar–set; guia do Cerrado coleta de sementes jul–fev (p. 834). Sementes: Embrapa e guia do Cerrado dizem recalcitrante, sem tratamento; ICMBio (p. 127, diagramação em duas colunas; atribuição conferida pelas 39.800 sementes/kg) diz ortodoxa com escarificação — só registrado. sob_fiacao sem_dados: o manual de SP não fala da espécie sob rede elétrica. Tucanos não incluídos em aves (só a etimologia; dispersão pelo vento). Manual de SP também chama Vochysia magnifica de 'pau-de-tucano' (14-24 m) — não confundir. Fotos via nome aceito (sinônimo na Flora: Vochysia fastigiata). Não ameaçada (ausente de ameacadas.csv / Portaria MMA 1.783/2026); sem registro de invasora fora da área natural encontrado. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/343675205, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. Auditoria de risco (23/12/2026): calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', espécies pouco usadas ou ainda não plantadas, a testar em plantios futuros; a frase sobre calçada saiu do resumo. pets sem_relatos mantido: a busca só achou, em V. tucanorum e V. divergens, testes em roedores sem toxicidade aguda (PMID 19071206 e 40145388, resumos).",
   "nomes_populares": [
     {
       "nome": "louro-cajueiro",

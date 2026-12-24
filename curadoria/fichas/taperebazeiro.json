@@ -257,18 +257,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) conferidas na revisão em 20/12/2026: Spondias (espécie e gênero), hog plum/yellow mombin ausentes; da família Anacardiaceae só aparece Toxicodendron (outro gênero)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' conferida na revisão em 20/12/2026: Spondias, cajá e Anacardiaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -328,8 +319,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026 (regras atuais). Conferidos nas fontes: luz, porte_m, calcada, vaso_ou_chao, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, abelhas, alertas, resumo, tipo (Árvore na Flora do Brasil) e as 5 fotos (todas mostram a planta ou o fruto). Mudanças: frutificacao_meses — removida a citação do Guia de Recomposição do Cerrado (o calendário de coleta, conferido no PDF, marca jan–abr, não fev–abr); o valor fev–abr segue confirmado por Plantas p/ Futuro Norte (BA/ES, Vinha e Mattos 1982) e Plantas do Pantanal. Em floração e frutificação, o dado de MS do Espécies Arbóreas repete Pott e Pott 1994 (Plantas do Pantanal) e conta como a mesma fonte; ainda há ≥2 fontes distintas. propagacao — acrescentado Plantas do Pantanal (semente e estacas); obs.: Espécies Arbóreas relata um ensaio em que estacas não enraizaram, e PPF Norte diz que o enraizamento é baixo (<25%). pets — listas ASPCA (cães e gatos) e MSD reconferidas: Spondias ausente; nenhum membro do gênero (cajá, umbu, siriguela, cajá-manga) é planta tóxica conhecida, então sem_relatos fica. Locais de páginas do Plantas do Pantanal corrigidos (PDF p. 31 = impressa 33). DIVERGENTE: porte_m — Manual de Arborização de SP (Anexo II, área interna, não o de calçada): 18–25 m; Guia de Recomposição do Cerrado: 15–25 m; Plantas do Pantanal: 6–15 m; Espécies Arbóreas: as maiores perto de 30 m na natureza; Shanley (Amazônia): pelo menos 28 m. Mantido 25 m pela regra do manual de arborização. DIVERGENTE: crescimento — Espécies Arbóreas (p. 131): moderado; Guia de Recomposição do Cerrado (p. 440): lento; PPF Nordeste: clones com alta taxa de crescimento. Mantido sem_dados. calcada nao_recomendada (uma_fonte): o Anexo II de SP é, por definição, a lista de espécies fora da lista de passeio público; nenhum outro manual da biblioteca cita a espécie. Não é ameaçada (fora de ameacadas.csv; a Portaria MMA só lista S. admirabilis e S. bahiensis). Invasora: não há registro de invasão; a avaliação de risco do Havaí (plantpono-hpwra-spondias-mombin) a classifica como 'High Risk' (pontuação 10) por precaução, citando naturalização na África e em outros lugares, sem alerta na ficha.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 20/12/2026 (regras atuais). Conferidos nas fontes: luz, porte_m, calcada, vaso_ou_chao, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, abelhas, alertas, resumo, tipo (Árvore na Flora do Brasil) e as 5 fotos (todas mostram a planta ou o fruto). Mudanças: frutificacao_meses — removida a citação do Guia de Recomposição do Cerrado (o calendário de coleta, conferido no PDF, marca jan–abr, não fev–abr); o valor fev–abr segue confirmado por Plantas p/ Futuro Norte (BA/ES, Vinha e Mattos 1982) e Plantas do Pantanal. Em floração e frutificação, o dado de MS do Espécies Arbóreas repete Pott e Pott 1994 (Plantas do Pantanal) e conta como a mesma fonte; ainda há ≥2 fontes distintas. propagacao — acrescentado Plantas do Pantanal (semente e estacas); obs.: Espécies Arbóreas relata um ensaio em que estacas não enraizaram, e PPF Norte diz que o enraizamento é baixo (<25%). pets — listas ASPCA (cães e gatos) e MSD reconferidas: Spondias ausente; nenhum membro do gênero (cajá, umbu, siriguela, cajá-manga) é planta tóxica conhecida, então sem_relatos fica. Locais de páginas do Plantas do Pantanal corrigidos (PDF p. 31 = impressa 33). DIVERGENTE: porte_m — Manual de Arborização de SP (Anexo II, área interna, não o de calçada): 18–25 m; Guia de Recomposição do Cerrado: 15–25 m; Plantas do Pantanal: 6–15 m; Espécies Arbóreas: as maiores perto de 30 m na natureza; Shanley (Amazônia): pelo menos 28 m. Mantido 25 m pela regra do manual de arborização. DIVERGENTE: crescimento — Espécies Arbóreas (p. 131): moderado; Guia de Recomposição do Cerrado (p. 440): lento; PPF Nordeste: clones com alta taxa de crescimento. Mantido sem_dados. calcada nao_recomendada (uma_fonte): o Anexo II de SP é, por definição, a lista de espécies fora da lista de passeio público; nenhum outro manual da biblioteca cita a espécie. Não é ameaçada (fora de ameacadas.csv; a Portaria MMA só lista S. admirabilis e S. bahiensis). Invasora: não há registro de invasão; a avaliação de risco do Havaí (plantpono-hpwra-spondias-mombin) a classifica como 'High Risk' (pontuação 10) por precaução, citando naturalização na África e em outros lugares, sem alerta na ficha.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: uma revisão da UFPE sobre Spondias (repositorio.ufpe.br/bitstream/123456789/67635/1) cita toxicidade moderada do extrato aquoso da folha de S. mombin em roedores (DL50 de 800 mg/kg), e um estudo em ratos (core.ac.uk/download/234653886.pdf) admite dano ao fígado e aos rins com uso prolongado; os dois lidos só no trecho mostrado pela busca, pois as páginas não abriram. Em S. purpurea, Oluwaiye et al. 2023 (doi 10.54117/jcbr.v3i1.2, resumo lido) viram leves alterações em órgãos de ratos. DIVERGENTE: pets — a avaliação do Havaí (plantpono, questões 405 e 407) responde 'não' para toxicidade e diz que ovinos e caprinos pastam a planta.",
   "nomes_populares": [
     {
       "nome": "acajá",

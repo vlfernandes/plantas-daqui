@@ -232,18 +232,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos, seção de tóxicas (Adam-and-Eve a Yucca) conferida em 21/12/2026: Aechmea, Bromeliaceae, 'Silver Vase' e 'Urn Plant' ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (Abrus a Zamia), consultada em 21/12/2026: Aechmea e Bromeliaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -268,11 +259,15 @@
       },
       {
         "tipo": "espinhos",
-        "texto": "As folhas têm espinhos escuros na borda. Use luva ao mexer."
+        "texto": "As folhas têm espinhos escuros na borda."
       },
       {
         "tipo": "outro",
         "texto": "A água parada no centro da roseta pode criar mosquitos. Troque essa água com frequência."
+      },
+      {
+        "tipo": "alergia",
+        "texto": "Está numa lista científica de plantas que podem irritar a pele."
       }
     ],
     "citacoes": [
@@ -291,13 +286,17 @@
       {
         "fonte_id": "ncsu-toolbox-aechmea-fasciata",
         "local": "seções Description e Leaves: espinhos/dentes pretos na margem; água do copo central: esvaziar e renovar todo mês, insetos podem se criar nela"
+      },
+      {
+        "fonte_id": "fda-plantox-martinetz-1989",
+        "local": "registro F25752: revisão de Martinetz e Sonntag (1989) sobre plantas que irritam a pele; Aechmea fasciata está entre as espécies listadas"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Confirmados nas fontes: luz meia_sombra (UF/IFAS FPS-16, NC State; RHS acrescentada: partial shade), porte_m 0,3 (UF e NC State 1–3 ft; RHS 0,1–0,5 m), crescimento lento, vaso_ou_chao ambos, solo, propagação (RHS: offsets), tipo erva (Flora do Brasil), nome 'vaso-prateado' (Embrapa Ornamentais da Caatinga p. 108). Mudado: rega 'pouca' (uma_fonte) → 'media' (confirmado: NC State pede substrato sempre úmido e bem drenado; RHS 'moist but well-drained'). DIVERGENTE: rega — UF/IFAS dá tolerância à seca alta e alerta que a raiz apodrece com solo úmido demais (NC State também marca 'drought tolerant'); mantido 'media', mais cauteloso, seguindo o padrão das outras fichas. Resumo ajustado (tirado 'precisa de pouca água'; folhas verde-acinzentadas, como na UF). Alerta 'ameacada': texto reescrito — a Embrapa diz que a procura pela espécie deu início ao ciclo de extrativismo de bromélias, não que ela própria foi muito arrancada. Ameaçada: VU na Portaria MMA 1.783/2026 (Anexo nº 743; ameacadas.csv). Invasora: UF/IFAS 'not known to be invasive'; NC State a dá como introduzida em Porto Rico, sem dizer invasora. pets: ASPCA (cães e gatos, seção de tóxicas até Yucca) e MSD (Abrus a Zamia) reconferidas em 21/12/2026: Aechmea/Bromeliaceae ausentes das tóxicas (ASPCA lista bromélias Neoregelia como não tóxicas); NC State também marca 'non-toxic'. Kanashiro et al. 2008 conferido (vasos 0,45 L e 1,25 L; casca de pínus/xaxim; substrato leve e arejado para epífitas). floracao_meses sem_dados: fontes só dizem 'primavera' (hemisfério norte); floresce uma vez e a planta-mãe morre deixando filhotes (NC State). Fotos: as 5 conferidas visualmente, todas mostram a planta com a inflorescência; 4 são da mesma observação CC0 (quadros quase iguais).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Confirmados nas fontes: luz meia_sombra (UF/IFAS FPS-16, NC State; RHS acrescentada: partial shade), porte_m 0,3 (UF e NC State 1–3 ft; RHS 0,1–0,5 m), crescimento lento, vaso_ou_chao ambos, solo, propagação (RHS: offsets), tipo erva (Flora do Brasil), nome 'vaso-prateado' (Embrapa Ornamentais da Caatinga p. 108). Mudado: rega 'pouca' (uma_fonte) → 'media' (confirmado: NC State pede substrato sempre úmido e bem drenado; RHS 'moist but well-drained'). DIVERGENTE: rega — UF/IFAS dá tolerância à seca alta e alerta que a raiz apodrece com solo úmido demais (NC State também marca 'drought tolerant'); mantido 'media', mais cauteloso, seguindo o padrão das outras fichas. Resumo ajustado (tirado 'precisa de pouca água'; folhas verde-acinzentadas, como na UF). Alerta 'ameacada': texto reescrito — a Embrapa diz que a procura pela espécie deu início ao ciclo de extrativismo de bromélias, não que ela própria foi muito arrancada. Ameaçada: VU na Portaria MMA 1.783/2026 (Anexo nº 743; ameacadas.csv). Invasora: UF/IFAS 'not known to be invasive'; NC State a dá como introduzida em Porto Rico, sem dizer invasora. pets: ASPCA (cães e gatos, seção de tóxicas até Yucca) e MSD (Abrus a Zamia) reconferidas em 21/12/2026: Aechmea/Bromeliaceae ausentes das tóxicas (ASPCA lista bromélias Neoregelia como não tóxicas); NC State também marca 'non-toxic'. Kanashiro et al. 2008 conferido (vasos 0,45 L e 1,25 L; casca de pínus/xaxim; substrato leve e arejado para epífitas). floracao_meses sem_dados: fontes só dizem 'primavera' (hemisfério norte); floresce uma vez e a planta-mãe morre deixando filhotes (NC State). Fotos: as 5 conferidas visualmente, todas mostram a planta com a inflorescência; 4 são da mesma observação CC0 (quadros quase iguais). | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo de pele: o banco de plantas venenosas da FDA (cópia do Internet Archive) registra A. fasciata, e também A. bromeliifolia, numa revisão de 1989 sobre plantas que irritam a pele; só o registro foi lido, não o artigo. DIVERGENTE: pets — a NC State marca a espécie como não tóxica para cães, gatos e cavalos. Saiu o conselho de usar luva, que as fontes citadas não dão.",
   "nomes_populares": [
     {
       "nome": "aequimea",

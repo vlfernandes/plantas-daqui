@@ -254,18 +254,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães (985 entradas) e para gatos (983), consultadas em 21/12/2026: gênero Cecropia ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 21/12/2026: gênero Cecropia ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -368,11 +359,15 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "O tronco e os galhos são ocos e costumam abrigar formigas agressivas: cuidado ao mexer ou podar."
+        "texto": "O tronco e os galhos são ocos e costumam abrigar formigas agressivas."
       },
       {
         "tipo": "invasora_fora_da_area",
         "texto": "No Brasil é nativa, mas fora das Américas virou planta invasora: na Austrália (Queensland) seu cultivo é restrito por lei."
+      },
+      {
+        "tipo": "outro",
+        "texto": "As folhas, usadas como remédio por muito tempo, podem prejudicar o coração."
       }
     ],
     "citacoes": [
@@ -391,13 +386,17 @@
       {
         "fonte_id": "brisbane-weeds-trumpet-tree",
         "local": "ficha Trumpet tree / Mexican bean tree (Cecropia pachystachya, C. palmata e C. peltata): Restricted Matter, categorias 2, 3, 4 e 5 (Biosecurity Act 2014, Queensland), consultada em 21/12/2026"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 216, Medicinal: uso por longo tempo prejudica as contrações do coração (citando Körbes, 1995)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Conferido nas fontes (texto da biblioteca e imagens das páginas): luz, porte_m, crescimento, solo, propagacao, floracao_meses (BP91 p. 42: 1a 2a 3a e 9f 10f 11f), frutificacao_meses (calendário Pantanal PDF p. 31 e Guia do Cerrado p. 794, ambos M-J-J-A-S nas imagens; Manual de viveiro p. 57 'maio a setembro'; o viveiro não tem autores em comum com o calendário — Kuhlmann só aparece nele como fotógrafo), frutifera, abelhas, aves (ATLANTIC_frugivory.csv baixado de novo: exatamente as mesmas 47 aves; nomes populares conferidos), pets (listas ASPCA de cães e gatos e tabela do MSD baixadas em 21/12/2026: Cecropia ausente; das Urticaceae só aparecem Pilea, Pellionia e Soleirolia, como não tóxicas), alerta das formigas e fotos (5, todas CC BY, todas mostram a planta — a 4ª é a estípula que protege o broto). SP Manual, tabela p. 88–89 impressas: a linha de C. pachystachya é a 6ª do Médio Porte (6–12 m; frutificação jun; tronco habitado por formigas; seletiva higrófita). Mudanças: (1) vaso_ou_chao — tirada a citação de Espécies Arbóreas (o texto de paisagismo não fala de chão ou vaso) e posta a do Guia do Cerrado (plantio por mudas/semeadura direta em campo); continua 'confirmado'. (2) aves — 'tucanos (… sem espécie)' e 'aracuã (Ortalis sp.)' viraram 'espécie não identificada na fonte' (o gênero Ortalis não está em Pott & Pott). (3) alertas — texto das formigas ajustado ao que as fontes dizem ('agressivas'); acrescentado alerta invasora_fora_da_area (Brisbane City Council: C. pachystachya é Restricted Matter em Queensland, Austrália). Também há estudo sobre sua expansão como árvore exótica em Singapura (Chong et al. 2017, Plant Ecology 218:673–685), não citado por não ter conseguido ler o resumo. (4) resumo — 'prateadas por baixo' virou 'esbranquiçadas' (Espécies Arbóreas: face inferior esbranquiçado-tomentosa; prateada é a C. hololeuca) e 'guarda-chuva' virou 'galhos horizontais'. DIVERGENTE: calcada — o Manual de SP põe a espécie só no Anexo II (área interna; a abertura do anexo diz que essas espécies ficaram fora da lista de passeio público) e ela não está no Anexo I; já as Diretrizes de Compensação Ambiental de Suzano/SP (PDF p. 4, Tabela B.1, usada nos tipos de calçada 3 e 4) a indicam para calçada. Ficou o valor mais conservador, nao_recomendada (uma_fonte). DIVERGENTE: porte_m — 12 m é o topo das faixas do Manual de SP (6–12 m) e do Guia do Cerrado (4–12 m); na natureza chega perto de 25 m (Espécies Arbóreas v2, p. 211) e Pott & Pott dão 5–15 m. DIVERGENTE: solo — Guia do Cerrado diz 'bem-drenado fértil'; Espécies Arbóreas, Plantas do Pantanal e Manual de SP ('seletiva higrófita') apontam solos frescos/úmidos e até encharcados; ficou 'úmido'. floracao_meses: só Pantanal (BP91); Espécies Arbóreas v2 p. 212 dá épocas bem diferentes por região (PR jul–abr, DF ago–set, RS e SP set–out, MG dez–fev, MS fev) e Plantas do Pantanal diz 'flor quase no ano todo'. Taxonomia: Espécies Arbóreas e Pott & Pott tratam Cecropia adenopus como sinônimo desta espécie, mas Plantas para o Futuro — Sul o põe como sinônimo de C. glaziovii; nenhum dado desta ficha veio de fonte que use só esse nome. sob_fiacao continua sem_dados (nenhum manual de concessionária da biblioteca cita Cecropia). Fotos do iNaturalist com o nome do catálogo (sem uso de sinônimo). Não consta em ameacadas.csv nem na Portaria MMA 1.783/2026.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Conferido nas fontes (texto da biblioteca e imagens das páginas): luz, porte_m, crescimento, solo, propagacao, floracao_meses (BP91 p. 42: 1a 2a 3a e 9f 10f 11f), frutificacao_meses (calendário Pantanal PDF p. 31 e Guia do Cerrado p. 794, ambos M-J-J-A-S nas imagens; Manual de viveiro p. 57 'maio a setembro'; o viveiro não tem autores em comum com o calendário — Kuhlmann só aparece nele como fotógrafo), frutifera, abelhas, aves (ATLANTIC_frugivory.csv baixado de novo: exatamente as mesmas 47 aves; nomes populares conferidos), pets (listas ASPCA de cães e gatos e tabela do MSD baixadas em 21/12/2026: Cecropia ausente; das Urticaceae só aparecem Pilea, Pellionia e Soleirolia, como não tóxicas), alerta das formigas e fotos (5, todas CC BY, todas mostram a planta — a 4ª é a estípula que protege o broto). SP Manual, tabela p. 88–89 impressas: a linha de C. pachystachya é a 6ª do Médio Porte (6–12 m; frutificação jun; tronco habitado por formigas; seletiva higrófita). Mudanças: (1) vaso_ou_chao — tirada a citação de Espécies Arbóreas (o texto de paisagismo não fala de chão ou vaso) e posta a do Guia do Cerrado (plantio por mudas/semeadura direta em campo); continua 'confirmado'. (2) aves — 'tucanos (… sem espécie)' e 'aracuã (Ortalis sp.)' viraram 'espécie não identificada na fonte' (o gênero Ortalis não está em Pott & Pott). (3) alertas — texto das formigas ajustado ao que as fontes dizem ('agressivas'); acrescentado alerta invasora_fora_da_area (Brisbane City Council: C. pachystachya é Restricted Matter em Queensland, Austrália). Também há estudo sobre sua expansão como árvore exótica em Singapura (Chong et al. 2017, Plant Ecology 218:673–685), não citado por não ter conseguido ler o resumo. (4) resumo — 'prateadas por baixo' virou 'esbranquiçadas' (Espécies Arbóreas: face inferior esbranquiçado-tomentosa; prateada é a C. hololeuca) e 'guarda-chuva' virou 'galhos horizontais'. DIVERGENTE: calcada — o Manual de SP põe a espécie só no Anexo II (área interna; a abertura do anexo diz que essas espécies ficaram fora da lista de passeio público) e ela não está no Anexo I; já as Diretrizes de Compensação Ambiental de Suzano/SP (PDF p. 4, Tabela B.1, usada nos tipos de calçada 3 e 4) a indicam para calçada. Ficou o valor mais conservador, nao_recomendada (uma_fonte). DIVERGENTE: porte_m — 12 m é o topo das faixas do Manual de SP (6–12 m) e do Guia do Cerrado (4–12 m); na natureza chega perto de 25 m (Espécies Arbóreas v2, p. 211) e Pott & Pott dão 5–15 m. DIVERGENTE: solo — Guia do Cerrado diz 'bem-drenado fértil'; Espécies Arbóreas, Plantas do Pantanal e Manual de SP ('seletiva higrófita') apontam solos frescos/úmidos e até encharcados; ficou 'úmido'. floracao_meses: só Pantanal (BP91); Espécies Arbóreas v2 p. 212 dá épocas bem diferentes por região (PR jul–abr, DF ago–set, RS e SP set–out, MG dez–fev, MS fev) e Plantas do Pantanal diz 'flor quase no ano todo'. Taxonomia: Espécies Arbóreas e Pott & Pott tratam Cecropia adenopus como sinônimo desta espécie, mas Plantas para o Futuro — Sul o põe como sinônimo de C. glaziovii; nenhum dado desta ficha veio de fonte que use só esse nome. sob_fiacao continua sem_dados (nenhum manual de concessionária da biblioteca cita Cecropia). Fotos do iNaturalist com o nome do catálogo (sem uso de sinônimo). Não consta em ameacadas.csv nem na Portaria MMA 1.783/2026. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o extrato aquoso das folhas desta espécie causou dano ao DNA do cérebro de camundongos (Mendonça et al. 2016, PMID 27435375) e baixou a hemoglobina de ratos após dose única alta (Pereira et al. 2020, PMID 32865139); outro estudo não viu efeito tóxico (PMID 33388429). Lidos os resumos. alertas: novo aviso sobre o uso prolongado das folhas, com a fonte já citada; saiu o conselho sobre poda, que as fontes não dão.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Suzano a indica para calçada; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "umbaúba",

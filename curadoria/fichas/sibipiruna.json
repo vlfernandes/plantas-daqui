@@ -128,6 +128,28 @@
     ],
     "confianca": "confirmado"
   },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 53: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "PDF p. 144: Quadro 6 e Tabela 31, porte da espécie e fiação: não indicada sob a rede"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 2), item 44: indicada só na coluna sem rede elétrica aérea"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "vaso_ou_chao": {
     "valor": "chao",
     "citacoes": [
@@ -248,6 +270,10 @@
       {
         "tipo": "outro",
         "texto": "Sofre com frio intenso: a neve de 1975 em Curitiba matou cerca de 40 mil árvores de rua, principalmente sibipirunas e quaresmeiras."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Cidades discordam sobre plantá-la na rua. Goiânia não a recomenda, porque os cupins a atacam muito; Curitiba a aceita em calçada de 3 m ou mais, sem fiação. A altura média dela é de 15 m."
       }
     ],
     "citacoes": [
@@ -262,13 +288,25 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "p. 33 (impressa 31), histórico: neve de 1975 matou cerca de 40 mil árvores, principalmente sibipirunas e quaresmeiras"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "PDF p. 154, item 6.2.2 e Tabela 31: calçada de no mínimo 3 m para espécies de médio porte (8 a 12 m), sem fiação; a sibipiruna é de médio porte no Quadro 6, item 32"
+      },
+      {
+        "fonte_id": "cpfl-guia-arborizacao",
+        "local": "p. 24 (impressa 30): altura média de 15 m"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "Anexo I, p. 20: não recomendada para logradouros públicos, grande suscetibilidade ao ataque de cupins"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO na fonte: luz (Embrapa v3 p. 482, heliófila; plantio a pleno sol; não achei 2ª fonte — busca web e Embrapa '25 árvores' sem a espécie); porte_m 15 (SP Anexo II p. 110, área interna, 10-18 m; CPFL p. 24, média 15 m); calcada apta (SP Anexo I p. 66, consagradas de porte grande; Rio Anexo VII Tabela 1 'Espécies para plantio em calçadas', PORTE GRANDE (acima de 10 m) — conferido renderizando a PDF p. 11, a página está girada; Curitiba PMAU Quadro 6 item 32 e Caderno de Encargos Anexo 4, médio porte — são do mesmo órgão (SMMA Curitiba) e contam como uma fonte; Cemig 2011 p. 25, ruas e estacionamentos); vaso_ou_chao, solo, poda ('galhos de maior diâmetro pouco tolerantes à poda', Cemig), propagação, floração e frutificação (SP, Embrapa v3 p. 480), alertas (Embrapa Meliponicultura p. 6; Del Lama & Peruquetti 2006, conferido no SciELO: 273 abelhas mortas de 20 espécies, recomendam evitar a sibipiruna no paisagismo até esclarecer o efeito; Curitiba PMAU p. 33). Fotos: as 5 mostram a planta (frutos, flores, copa florida). tipo arvore bate com a Flora (Arbusto, Árvore). MUDANÇAS: (1) calcada — citação de SP reescrita: o 'Tabela 06' citado é a legenda impressa, mas a sibipiruna está na lista de grande porte (colunas G = Tabela 05 pela Chave Arborizar); a citação principal passou a ser o Anexo I. (2) alertas — texto do alerta de frio corrigido: a fonte fala em ~40 mil árvores mortas, 'principalmente sibipirunas e quaresmeiras', não em 'milhares de sibipirunas'; e a Embrapa v3 (p. 482) diz 'medianamente tolerante a baixas temperaturas', então troquei 'não aguenta frio forte' por 'sofre com frio intenso'. Nenhum campo rebaixado. MANTIDOS sem_dados: rega, crescimento (Embrapa v3 se contradiz: p. 483 'lento' pela Tabela 37 e 'rápido crescimento' no item Paisagístico), frutifera, aves (dispersão autocórica), borboletas, sob_fiacao. abelhas: sem_dados por decisão de segurança — Embrapa v3 diz que é polinizada por diversas abelhas e é melífera, mas duas fontes independentes relatam néctar tóxico e morte de abelhas nativas (Bombus, Xylocopa, Epicharis, Centris); não deve entrar no filtro 'atrai abelhas'. pets: sem_dados — Cenostigma/Poincianella/sibipiruna ausentes das listas, mas a ASPCA lista Caesalpinia gilliesii (gênero-sinônimo antigo) como tóxica para cães e gatos (páginas 'Bird of Paradise' e 'Poinciana', conferidas em 21/12/2026); pela regra de gênero não cabe sem_relatos. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026) com nenhum dos nomes; a menção da Embrapa v3 p. 483 (Paula & Alves 2007) não é lista oficial. Invasora: não achei registro. Táxon: dados quase todos da var. peltophoroides (a sibipiruna cultivada); o catálogo aceita Cenostigma pluviosum, que inclui variedades nordestinas (catingueira-de-folha-miúda). Floração no Rio (Tabela 1 da FPJ): set-nov, dentro da faixa da Embrapa para RJ (set-dez); mantive os meses de SP. A CPFL chama a espécie de 'origem exótica' (erro do guia). DIVERGENTE: porte_m — SP Anexo II 10-18 m; CPFL média 15 m; Rio porte grande (>10 m); Cemig 2011 até 20 m; Curitiba PMAU e Caderno porte médio (8-12 m); na natureza até 28 m (Embrapa v3 p. 479). Mantido 15 m.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/574988991, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO na fonte: luz (Embrapa v3 p. 482, heliófila; plantio a pleno sol; não achei 2ª fonte — busca web e Embrapa '25 árvores' sem a espécie); porte_m 15 (SP Anexo II p. 110, área interna, 10-18 m; CPFL p. 24, média 15 m); calcada apta (SP Anexo I p. 66, consagradas de porte grande; Rio Anexo VII Tabela 1 'Espécies para plantio em calçadas', PORTE GRANDE (acima de 10 m) — conferido renderizando a PDF p. 11, a página está girada; Curitiba PMAU Quadro 6 item 32 e Caderno de Encargos Anexo 4, médio porte — são do mesmo órgão (SMMA Curitiba) e contam como uma fonte; Cemig 2011 p. 25, ruas e estacionamentos); vaso_ou_chao, solo, poda ('galhos de maior diâmetro pouco tolerantes à poda', Cemig), propagação, floração e frutificação (SP, Embrapa v3 p. 480), alertas (Embrapa Meliponicultura p. 6; Del Lama & Peruquetti 2006, conferido no SciELO: 273 abelhas mortas de 20 espécies, recomendam evitar a sibipiruna no paisagismo até esclarecer o efeito; Curitiba PMAU p. 33). Fotos: as 5 mostram a planta (frutos, flores, copa florida). tipo arvore bate com a Flora (Arbusto, Árvore). MUDANÇAS: (1) calcada — citação de SP reescrita: o 'Tabela 06' citado é a legenda impressa, mas a sibipiruna está na lista de grande porte (colunas G = Tabela 05 pela Chave Arborizar); a citação principal passou a ser o Anexo I. (2) alertas — texto do alerta de frio corrigido: a fonte fala em ~40 mil árvores mortas, 'principalmente sibipirunas e quaresmeiras', não em 'milhares de sibipirunas'; e a Embrapa v3 (p. 482) diz 'medianamente tolerante a baixas temperaturas', então troquei 'não aguenta frio forte' por 'sofre com frio intenso'. Nenhum campo rebaixado. MANTIDOS sem_dados: rega, crescimento (Embrapa v3 se contradiz: p. 483 'lento' pela Tabela 37 e 'rápido crescimento' no item Paisagístico), frutifera, aves (dispersão autocórica), borboletas, sob_fiacao. abelhas: sem_dados por decisão de segurança — Embrapa v3 diz que é polinizada por diversas abelhas e é melífera, mas duas fontes independentes relatam néctar tóxico e morte de abelhas nativas (Bombus, Xylocopa, Epicharis, Centris); não deve entrar no filtro 'atrai abelhas'. pets: sem_dados — Cenostigma/Poincianella/sibipiruna ausentes das listas, mas a ASPCA lista Caesalpinia gilliesii (gênero-sinônimo antigo) como tóxica para cães e gatos (páginas 'Bird of Paradise' e 'Poinciana', conferidas em 21/12/2026); pela regra de gênero não cabe sem_relatos. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026) com nenhum dos nomes; a menção da Embrapa v3 p. 483 (Paula & Alves 2007) não é lista oficial. Invasora: não achei registro. Táxon: dados quase todos da var. peltophoroides (a sibipiruna cultivada); o catálogo aceita Cenostigma pluviosum, que inclui variedades nordestinas (catingueira-de-folha-miúda). Floração no Rio (Tabela 1 da FPJ): set-nov, dentro da faixa da Embrapa para RJ (set-dez); mantive os meses de SP. A CPFL chama a espécie de 'origem exótica' (erro do guia). DIVERGENTE: porte_m — SP Anexo II 10-18 m; CPFL média 15 m; Rio porte grande (>10 m); Cemig 2011 até 20 m; Curitiba PMAU e Caderno porte médio (8-12 m); na natureza até 28 m (Embrapa v3 p. 479). Mantido 15 m.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/574988991, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Auditoria de risco (23/12/2026): alerta novo com a largura de calçada, que faltava para uma árvore grande marcada como apta. O plano de Curitiba classifica a sibipiruna como médio porte (8–12 m, calçada de 3 m), e o alerta segue essa classificação, com a altura média de 15 m ao lado (CPFL).\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Goiânia. DIVERGENTE: calcada — Recife, Salvador, Palmas, São Paulo, Curitiba, Rio, Belo Horizonte, Joinville, Jundiaí e Campo Bom a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife, Palmas, Curitiba e Joinville. Resumo e alerta da calçada ajustados ao novo valor.\nDecisão da coordenação (23/12/2026): calcada volta a apta. Uma única cidade a recusa e dez ou mais listas a indicam; o motivo da recusa está no alerta.",
   "nomes_populares": [
     {
       "nome": "falso-pau-brasil",

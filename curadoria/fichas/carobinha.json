@@ -3,7 +3,7 @@
   "nome": "Jacaranda puberula",
   "nome_popular_principal": "carobinha",
   "tipo": "arvore",
-  "resumo": "Árvore pequena da Mata Atlântica do Sudeste e do Sul do Brasil, que perde as folhas e se enche de flores roxas em forma de tubo no fim do inverno. Cabe em calçadas e é indicada por manuais de arborização de São Paulo, Curitiba e Rio; as flores atraem várias abelhas nativas, como mamangavas e abelhas sem ferrão.",
+  "resumo": "Árvore pequena da Mata Atlântica do Sudeste e do Sul do Brasil, que perde as folhas e se enche de flores roxas em forma de tubo no fim do inverno. Cabe em calçadas e é indicada por manuais de arborização de Curitiba e do Rio; as flores atraem várias abelhas nativas, como mamangavas e abelhas sem ferrão.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435054776/medium.jpeg",
@@ -115,10 +115,6 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 04 (lista de espécies de Pequeno Porte da Chave Arborizar para passeio público), Potenciais, p. 31 impressa (PDF p. 29); Anexo I, Porte Pequeno, p. 70 impressa (PDF p. 68)"
-      },
-      {
         "fonte_id": "curitiba-pmau-2026",
         "local": "Quadro 6 (espécies indicadas para plantio viário), item 4, p. 141 impressa (PDF p. 143); também Caderno de Encargos, ver citação seguinte"
       },
@@ -133,19 +129,31 @@
       {
         "fonte_id": "edp-guia-arborizacao",
         "local": "Relação nº 1 (espécies arbóreas e arbustivas recomendadas para áreas verdes e calçadas com restrições de espaço), p. 88: Jacaranda brasiliana, J. oxyphylla, J. puberula, J. semiserrata"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": true,
+    "valor": false,
     "citacoes": [
       {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "Jacaranda puberula, p. 778: empregada na arborização urbana, inclusive sob redes elétricas, por ter baixa altura e copa adequada"
+        "fonte_id": "caraguatatuba-cartilha-arborizacao",
+        "local": "p. 14 e 17: médio porte, indicado só sem fiação"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
+      },
+      {
+        "fonte_id": "sao-vicente-manual-arborizacao",
+        "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -227,18 +235,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 21/12/2026: Jacaranda puberula ausente; nenhuma Jacaranda nem Bignoniaceae na seção 'Toxic'; o gênero aparece só na seção 'Non-Toxic' (Caroba/Carobhina, Jacaranda procera)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (Abrus precatorius a Zamia pumila), consultada em 21/12/2026: espécie, gênero Jacaranda e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -281,8 +280,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). Confirmados nas fontes: luz (Plantas para o Futuro Sul p. 777 'heliófita'; IPÊ 'exigente em luz'); porte_m 7 (SP Anexo I calçada p. 70 impressa/PDF 68, 4-7 m; Curitiba Quadro 6 pequeno até 8 m); calcada apta (SP Anexo I e Tabela 04; Curitiba PMAU Quadro 6 e Caderno Anexo 4; Rio Anexo VII Tabela 1 — tabela em imagem, renderizada e conferida, inclusive o título 'Espécies para plantio em calçadas de logradouros públicos'; EDP Relação nº 1); crescimento, sob_fiacao, solo, propagacao, frutificacao (Plantas para o Futuro p. 777-779); abelhas (ATLANTIC-FLOWER-INVERTEBRATE, registros conferidos no CSV do conjunto de dados: 11 abelhas + 1 vespa, Polybia lugubris, corretamente excluída; SP Cidade Amiga da Fauna p. 187); pets sem_relatos (ASPCA cães e gatos e MSD conferidos de novo: nenhuma Jacaranda como tóxica). Fotos: as 5 mostram a planta (folhas, árvore florida, flores, frutos) e têm licença cc-by/cc-by-sa. Mudanças: (1) floracao_meses ganhou a citação do Rio (Anexo VII, coluna Floração: Ago/Set); (2) pets: corrigido o local da ASPCA — o gênero Jacaranda não está ausente, J. procera ('Carobhina') aparece na seção Non-Toxic; valor mantido; (3) resumo: trocado 'do Rio de Janeiro ao Rio Grande do Sul' por 'Sudeste e Sul', porque a Flora do Brasil (catálogo) lista só SC, PR, SP, ES, MG e RJ, enquanto Plantas para o Futuro (citando Gentry e Lorenzi) inclui o RS. DIVERGENTE: porte_m — SP 4-7 m e Curitiba pequeno (até 8 m), mas o Rio (Portaria FPJ 003/2025, Anexo VII) põe a espécie no porte médio (acima de 5 a 10 m); na natureza 3-20 m (Plantas para o Futuro p. 777) e IPÊ 2-15 m, normalmente 4-7 m. Mantido 7 m (manual de SP). DIVERGENTE: floracao_meses — Plantas para o Futuro, SP (Anexo II p. 83 impressa) e Rio dizem agosto-setembro; IPÊ diz outubro-novembro. Mantido ago-set (3 fontes). frutificacao_meses: IPÊ diz janeiro-fevereiro (Plantas para o Futuro: fevereiro-março) — mantido uma_fonte. crescimento: IPÊ diz 'moderada, rápida' (não conta como confirmação de 'rápido'). sob_fiacao: só Plantas para o Futuro (p. 778) afirma uso sob rede elétrica; SP (Tabela 02: sob rede convencional, porte P) e Curitiba (com fiação, só pequeno porte) a classificam como pequena, mas não falam da espécie em si; e o Rio a põe em porte médio — mantido uma_fonte. luz: a planta adulta é heliófita, mas mudas em viveiro cresceram melhor com 30% de sombra e morreram muito a pleno sol (Plantas para o Futuro p. 779, citando Almeida et al. 2005). solo 'úmido' vem do hábitat (seletiva higrófita, capoeiras em solos úmidos) e não de recomendação de cultivo. Ameaçada: ausente da Portaria MMA 1.783/2026 (ameacadas.csv). Plantas para o Futuro (p. 779) cita a lista vermelha do RS de 2004 como VU; a lista estadual vigente (Decreto RS 52.109/2014) não foi conferida, por isso nenhum alerta. Nenhum registro de invasora, espinhos, alergia ou raiz agressiva achado. aves e borboletas: sem fonte primária. frutifera: fruto é cápsula seca (Plantas para o Futuro p. 777), mas nenhuma fonte diz 'não comestível' — sem_dados. Fotos do iNaturalist com o nome do catálogo (sem sinônimo). Nenhuma fonte nova.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/435054776, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). Confirmados nas fontes: luz (Plantas para o Futuro Sul p. 777 'heliófita'; IPÊ 'exigente em luz'); porte_m 7 (SP Anexo I calçada p. 70 impressa/PDF 68, 4-7 m; Curitiba Quadro 6 pequeno até 8 m); calcada apta (SP Anexo I e Tabela 04; Curitiba PMAU Quadro 6 e Caderno Anexo 4; Rio Anexo VII Tabela 1 — tabela em imagem, renderizada e conferida, inclusive o título 'Espécies para plantio em calçadas de logradouros públicos'; EDP Relação nº 1); crescimento, sob_fiacao, solo, propagacao, frutificacao (Plantas para o Futuro p. 777-779); abelhas (ATLANTIC-FLOWER-INVERTEBRATE, registros conferidos no CSV do conjunto de dados: 11 abelhas + 1 vespa, Polybia lugubris, corretamente excluída; SP Cidade Amiga da Fauna p. 187); pets sem_relatos (ASPCA cães e gatos e MSD conferidos de novo: nenhuma Jacaranda como tóxica). Fotos: as 5 mostram a planta (folhas, árvore florida, flores, frutos) e têm licença cc-by/cc-by-sa. Mudanças: (1) floracao_meses ganhou a citação do Rio (Anexo VII, coluna Floração: Ago/Set); (2) pets: corrigido o local da ASPCA — o gênero Jacaranda não está ausente, J. procera ('Carobhina') aparece na seção Non-Toxic; valor mantido; (3) resumo: trocado 'do Rio de Janeiro ao Rio Grande do Sul' por 'Sudeste e Sul', porque a Flora do Brasil (catálogo) lista só SC, PR, SP, ES, MG e RJ, enquanto Plantas para o Futuro (citando Gentry e Lorenzi) inclui o RS. DIVERGENTE: porte_m — SP 4-7 m e Curitiba pequeno (até 8 m), mas o Rio (Portaria FPJ 003/2025, Anexo VII) põe a espécie no porte médio (acima de 5 a 10 m); na natureza 3-20 m (Plantas para o Futuro p. 777) e IPÊ 2-15 m, normalmente 4-7 m. Mantido 7 m (manual de SP). DIVERGENTE: floracao_meses — Plantas para o Futuro, SP (Anexo II p. 83 impressa) e Rio dizem agosto-setembro; IPÊ diz outubro-novembro. Mantido ago-set (3 fontes). frutificacao_meses: IPÊ diz janeiro-fevereiro (Plantas para o Futuro: fevereiro-março) — mantido uma_fonte. crescimento: IPÊ diz 'moderada, rápida' (não conta como confirmação de 'rápido'). sob_fiacao: só Plantas para o Futuro (p. 778) afirma uso sob rede elétrica; SP (Tabela 02: sob rede convencional, porte P) e Curitiba (com fiação, só pequeno porte) a classificam como pequena, mas não falam da espécie em si; e o Rio a põe em porte médio — mantido uma_fonte. luz: a planta adulta é heliófita, mas mudas em viveiro cresceram melhor com 30% de sombra e morreram muito a pleno sol (Plantas para o Futuro p. 779, citando Almeida et al. 2005). solo 'úmido' vem do hábitat (seletiva higrófita, capoeiras em solos úmidos) e não de recomendação de cultivo. Ameaçada: ausente da Portaria MMA 1.783/2026 (ameacadas.csv). Plantas para o Futuro (p. 779) cita a lista vermelha do RS de 2004 como VU; a lista estadual vigente (Decreto RS 52.109/2014) não foi conferida, por isso nenhum alerta. Nenhum registro de invasora, espinhos, alergia ou raiz agressiva achado. aves e borboletas: sem fonte primária. frutifera: fruto é cápsula seca (Plantas para o Futuro p. 777), mas nenhuma fonte diz 'não comestível' — sem_dados. Fotos do iNaturalist com o nome do catálogo (sem sinônimo). Nenhuma fonte nova.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/435054776, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a UC ANR (Universidade da Califórnia, 'Plant Safely', ucanr.edu/node/139628) diz que todas as partes de Jacaranda mimosifolia, do mesmo gênero, são tóxicas se ingeridas (lido no trecho da busca; a página devolveu erro 403). DIVERGENTE: pets — a ASPCA dá J. procera como não tóxica, e uma fração do extrato da folha de J. puberula não causou toxicidade aguda em camundongos. calcada segue apta com Curitiba, Rio e EDP: saiu o manual de SP, que só a põe entre as 'potenciais' (a testar); o resumo deixou de citar São Paulo.\nÁrvores de rua (23/12/2026): sob_fiacao: true → false, por Caraguatatuba, Suzano e São Vicente. DIVERGENTE: sob_fiacao — Museu Goeldi, Curitiba e Limeira aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "caroba-da-mata",

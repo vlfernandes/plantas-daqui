@@ -126,14 +126,27 @@
       {
         "fonte_id": "suzano-diretrizes-compensacao",
         "local": "p. 3, Tabela A.1 (espécies para calçadas dos tipos 1 e 2): Xylopia aromatica, pimenta-de-macaco; ornamental, avifauna"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte pequeno; calçada de 2 m ou mais"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 46: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte pequeno, e Figura 10: porte aceito sob a rede"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -298,13 +311,27 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "O fruto não é comido ao natural: serve só de tempero, seco e moído."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 462-463, Aproveitamento alimentar: frutos não usados ao natural, e sim como condimento"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "PDF p. 429 (428 impressa), Uso econômico: frutos secos e moídos como tempero"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações abertas e conferidas; nenhum valor mudou. Mudaram só as fotos (entraram planta inteira e flor) e estas notas. DIVERGENTE: porte_m — nenhum manual de arborização achado dá altura; usado o teto do guia da Embrapa Cerrados 2023 (1,5-8 m, planta adulta, sem dizer se é em cultivo). Outras: 4-6 m (Plantas para o Futuro CO, cita Lorenzi e Matos 2002), 3-10 m (Pott e Pott 1994), 1,5-10 m no Cerrado e até 15 m (Embrapa Arbóreas v. 4, p. 458); em plantio em Rolândia (PR), média de 7,12 m aos 8 anos (v. 4, Tabela 24, p. 462). DIVERGENTE: crescimento — lento (Embrapa Arbóreas v. 4, p. 462, embora a Tabela 24 mostre 7,12 m em 8 anos), moderado (Embrapa Cerrados 2023) e rápido (Plantas para o Futuro CO, PDF p. 430, citando Lorenzi 1992); usado o valor do meio, que é o do guia de 2023. DIVERGENTE: luz — o v. 4 (p. 462) chama a espécie de esciófila; as outras três fontes dizem que é de sol. DIVERGENTE: frutificacao_meses — v. 4, p. 458: maior abundância de junho a abril, com frutos maduros em épocas diferentes por estado; Embrapa Cerrados 2023, p. 809: coleta de abril a julho; Soares et al. 2014 (Rio Verde, GO): frutos imaturos de janeiro a abril; Christianini e Oliveira 2010 (Itirapina, SP): frutos sobretudo de março a julho; Aragão et al. 2019 (BA): frutos o ano todo. A época varia muito com a região. solo: 'arenoso' tem duas fontes e 'bem drenado' só uma, por isso uma_fonte. calcada: em Suzano, os tipos 1 e 2 são os de canteiro menor (100 x 50 cm); o documento não dá a largura da calçada, nem altura, nem fala de fiação, e sugere evitar frutíferas onde passa muita gente. O guia de Paulicéia (SP, 2021) também lista a espécie, sem altura nem indicação de calçada. frutifera: true pelo uso como condimento, mesmo critério da aroeira; o fruto não é comido ao natural. pets: espécie, gênero e Annonaceae (busca por Xylopia e Annona) ausentes das listas da ASPCA (cães e gatos) e do MSD, consultadas em 23/12/2026, mas há sinal de toxicidade no gênero: óleo do fruto de X. langsdorffiana em camundongos, com alterações leves no fígado (Moura et al. 2016, PubMed 27558915), e óleos de X. emarginata e X. frutescens tóxicos para Artemia salina (Cascaes et al. 2022, doi 10.3390/antiox11091709); lidos só os resumos. Pela regra da rodada, sem_dados. abelhas: a polinização é feita sobretudo por besouros pequenos (v. 4, p. 458; Aragão et al. 2019); o v. 4 cita abelhas como vetor, sem nomes. aves: v. 4 (p. 459) cita ainda anambés, saíras, pombas, periquitos, surucuás e sanhaços, e Pott e Pott 1994 cita tucano, sem nome científico; nomes populares das aves acrescentados na extração, não estão no artigo. Não consta em ameacadas.csv; o v. 4 (p. 462) diz que está em perigo na lista estadual do Paraná de 1995. O nome pimenta-de-macaco também é usado para Piper aduncum e Xylopia brasiliensis. Comportamento de invasora em pastagens e plantios (Pott e Pott 1994; v. 4, p. 460) é dentro da área nativa, por isso não virou alerta. Fotos: todas de observações com grau de pesquisa (99237162, 189356616, 323932930, 198957614, 172105081), abertas e conferidas; a primeira mostra a planta inteira, depois ramo florido, flor, fruto aberto e frutos verdes.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/350771022, escolhida a olho entre as da ficha.",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações abertas e conferidas; nenhum valor mudou. Mudaram só as fotos (entraram planta inteira e flor) e estas notas. DIVERGENTE: porte_m — nenhum manual de arborização achado dá altura; usado o teto do guia da Embrapa Cerrados 2023 (1,5-8 m, planta adulta, sem dizer se é em cultivo). Outras: 4-6 m (Plantas para o Futuro CO, cita Lorenzi e Matos 2002), 3-10 m (Pott e Pott 1994), 1,5-10 m no Cerrado e até 15 m (Embrapa Arbóreas v. 4, p. 458); em plantio em Rolândia (PR), média de 7,12 m aos 8 anos (v. 4, Tabela 24, p. 462). DIVERGENTE: crescimento — lento (Embrapa Arbóreas v. 4, p. 462, embora a Tabela 24 mostre 7,12 m em 8 anos), moderado (Embrapa Cerrados 2023) e rápido (Plantas para o Futuro CO, PDF p. 430, citando Lorenzi 1992); usado o valor do meio, que é o do guia de 2023. DIVERGENTE: luz — o v. 4 (p. 462) chama a espécie de esciófila; as outras três fontes dizem que é de sol. DIVERGENTE: frutificacao_meses — v. 4, p. 458: maior abundância de junho a abril, com frutos maduros em épocas diferentes por estado; Embrapa Cerrados 2023, p. 809: coleta de abril a julho; Soares et al. 2014 (Rio Verde, GO): frutos imaturos de janeiro a abril; Christianini e Oliveira 2010 (Itirapina, SP): frutos sobretudo de março a julho; Aragão et al. 2019 (BA): frutos o ano todo. A época varia muito com a região. solo: 'arenoso' tem duas fontes e 'bem drenado' só uma, por isso uma_fonte. calcada: em Suzano, os tipos 1 e 2 são os de canteiro menor (100 x 50 cm); o documento não dá a largura da calçada, nem altura, nem fala de fiação, e sugere evitar frutíferas onde passa muita gente. O guia de Paulicéia (SP, 2021) também lista a espécie, sem altura nem indicação de calçada. frutifera: true pelo uso como condimento, mesmo critério da aroeira; o fruto não é comido ao natural. pets: espécie, gênero e Annonaceae (busca por Xylopia e Annona) ausentes das listas da ASPCA (cães e gatos) e do MSD, consultadas em 23/12/2026, mas há sinal de toxicidade no gênero: óleo do fruto de X. langsdorffiana em camundongos, com alterações leves no fígado (Moura et al. 2016, PubMed 27558915), e óleos de X. emarginata e X. frutescens tóxicos para Artemia salina (Cascaes et al. 2022, doi 10.3390/antiox11091709); lidos só os resumos. Pela regra da rodada, sem_dados. abelhas: a polinização é feita sobretudo por besouros pequenos (v. 4, p. 458; Aragão et al. 2019); o v. 4 cita abelhas como vetor, sem nomes. aves: v. 4 (p. 459) cita ainda anambés, saíras, pombas, periquitos, surucuás e sanhaços, e Pott e Pott 1994 cita tucano, sem nome científico; nomes populares das aves acrescentados na extração, não estão no artigo. Não consta em ameacadas.csv; o v. 4 (p. 462) diz que está em perigo na lista estadual do Paraná de 1995. O nome pimenta-de-macaco também é usado para Piper aduncum e Xylopia brasiliensis. Comportamento de invasora em pastagens e plantios (Pott e Pott 1994; v. 4, p. 460) é dentro da área nativa, por isso não virou alerta. Fotos: todas de observações com grau de pesquisa (99237162, 189356616, 323932930, 198957614, 172105081), abertas e conferidas; a primeira mostra a planta inteira, depois ramo florido, flor, fruto aberto e frutos verdes.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/350771022, escolhida a olho entre as da ficha.\nAuditoria de risco (23/12/2026): alertas, antes sem_dados: a forma de usar o fruto, que as fontes já citadas dão.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → true, por Campo Grande.",
   "nomes_populares": [
     {
       "nome": "pimentinha",

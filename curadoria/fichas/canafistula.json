@@ -3,7 +3,7 @@
   "nome": "Peltophorum dubium",
   "nome_popular_principal": "canafístula",
   "tipo": "arvore",
-  "resumo": "A canafístula é uma árvore grande, de copa larga e folhas miúdas, que se cobre de cachos amarelos no verão. Cresce rápido, dá boa sombra e atrai muitas abelhas nativas. Precisa de espaço: vai bem em praça, avenida larga e sítio.",
+  "resumo": "A canafístula é uma árvore grande, de copa larga e folhas miúdas, que se cobre de cachos amarelos no verão. Cresce rápido, dá boa sombra e atrai muitas abelhas nativas. Precisa de espaço: vai bem em praça, parque e sítio.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81606423/medium.jpg",
@@ -91,15 +91,15 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "pdf p. 32, Tabela 06 — espécies de grande porte consagradas"
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo V (PDF p. 10): espécie arbórea não recomendada: inadequada, galho quebradiço"
       },
       {
-        "fonte_id": "curitiba-pmau-2026",
-        "local": "pdf p. 143, Quadro 6 — espécies indicadas para plantio viário, porte grande (mais de 12 m)"
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "pdf p. 292, Paisagístico — não indicada para arborização urbana por causa do porte"
       }
     ],
     "confianca": "confirmado"
@@ -110,9 +110,21 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "pdf p. 154, Tabela 31 — onde há fiação, só espécies de pequeno porte; a canafístula é de porte grande (pdf p. 143, Quadro 6)"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 50: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte grande, e Figura 10: sob a rede comum, só pequeno porte"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -253,7 +265,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Fica muito grande e precisa de bastante espaço. A Embrapa não a indica para rua, por causa do porte, e a CPFL a indica para praças e parques."
+        "texto": "Fica muito grande e precisa de bastante espaço. A Embrapa não a indica para rua, por causa do porte, Joinville não a recomenda, porque os galhos quebram fácil, e a CPFL a indica para praças e parques."
       }
     ],
     "citacoes": [
@@ -264,6 +276,10 @@
       {
         "fonte_id": "cpfl-guia-arborizacao",
         "local": "pdf p. 20 — 20 m, para praças e parques"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo V (PDF p. 10), item 22: inadequada, galho quebradiço"
       }
     ],
     "confianca": "confirmado"
@@ -522,5 +538,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: citação de sob_fiacao, que apontava uma frase inexistente no Quadro 6 (a regra está na Tabela 31); alerta reescrito, sem 'longe de casa', que não tinha fonte. calcada fica apta porque São Paulo e Curitiba a listam para plantio em via; Curitiba pede calçada de 5 m ou mais, sem fiação. Pets: a Embrapa v1 (p. 292) cita saponina nas folhas e forragem imprópria, sem relato de intoxicação. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: calcada — SP e Curitiba a listam para plantio em via; Embrapa v1 e CPFL a reservam para áreas amplas, praças e parques. DIVERGENTE: sob_fiacao — Curitiba diz que não; São Paulo aceita com condução por poda. DIVERGENTE: porte_m — Embrapa v1 dá 10-20 m, até 40 m; IPÊ até 35 m; CPFL 20 m. DIVERGENTE: crescimento — Embrapa Cerrado (pdf p. 634) diz moderado. Plantas para o Futuro Sul repete a Embrapa v1 e não foi contada como fonte independente; ela diz que a espécie está na lista de ameaçadas de 2008, mas ela não consta de ameacadas.csv (2026). A Embrapa v1 registra que as flores 'seriam' nocivas às abelhas (Correa, 1952), o que o estudo de Dourados não menciona nas páginas lidas. Não há mistura com Cassia fistula/ferruginea: todas as fontes tratam de Peltophorum dubium. Angico, amendoim, barbatimão, cambuí e tamboril são nomes mais conhecidos de outras plantas. Variedades: no RNC só 'canafístula-branca', nome da espécie."
+  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: citação de sob_fiacao, que apontava uma frase inexistente no Quadro 6 (a regra está na Tabela 31); alerta reescrito, sem 'longe de casa', que não tinha fonte. calcada fica apta porque São Paulo e Curitiba a listam para plantio em via; Curitiba pede calçada de 5 m ou mais, sem fiação. Pets: a Embrapa v1 (p. 292) cita saponina nas folhas e forragem imprópria, sem relato de intoxicação. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: calcada — SP e Curitiba a listam para plantio em via; Embrapa v1 e CPFL a reservam para áreas amplas, praças e parques. DIVERGENTE: sob_fiacao — Curitiba diz que não; São Paulo aceita com condução por poda. DIVERGENTE: porte_m — Embrapa v1 dá 10-20 m, até 40 m; IPÊ até 35 m; CPFL 20 m. DIVERGENTE: crescimento — Embrapa Cerrado (pdf p. 634) diz moderado. Plantas para o Futuro Sul repete a Embrapa v1 e não foi contada como fonte independente; ela diz que a espécie está na lista de ameaçadas de 2008, mas ela não consta de ameacadas.csv (2026). A Embrapa v1 registra que as flores 'seriam' nocivas às abelhas (Correa, 1952), o que o estudo de Dourados não menciona nas páginas lidas. Não há mistura com Cassia fistula/ferruginea: todas as fontes tratam de Peltophorum dubium. Angico, amendoim, barbatimão, cambuí e tamboril são nomes mais conhecidos de outras plantas. Variedades: no RNC só 'canafístula-branca', nome da espécie.\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Joinville. DIVERGENTE: calcada — Recife, Salvador, Campo Grande, Cuiabá, São Paulo, Curitiba, Rio, Jundiaí e Campo Bom a indicam para calçada; ficou o valor mais cauteloso. Resumo e alerta ajustados ao novo valor.\nCalçada (23/12/2026): a recusa da Embrapa, que só estava no alerta, entrou como segunda citação."
 }

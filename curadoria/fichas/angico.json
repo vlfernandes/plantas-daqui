@@ -87,18 +87,9 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 124 (impressa 122), Clima e Solos, var. cebil (resiste bem a grande déficit hídrico; sobrevive em solo com falta de água)"
-      },
-      {
-        "fonte_id": "embrapa-2023-angico-de-caroco",
-        "local": "p. 2, Potenciais (rústica e adaptada a terrenos secos)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 18,
@@ -157,9 +148,17 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "Quadro 7, PDF p. 150 (impressa 148), item 14 (porte grande); Tabela 31, PDF p. 154 (impressa 152) (com fiação aérea, só porte pequeno)"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 4 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 2: coluna de fiação nas calçadas: sem"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -357,7 +356,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações abertas e conferidas (biblioteca, folder da Embrapa 2023, Kiill e Silva 2016, Câmara 2014, ficha do IPÊ). Nenhum valor mudou. Mudou só citação: abelhas ganhou a Embrapa (Apis mellifera) e o local do IPÊ em crescimento agora aponta a seção da página. Identidade: só dados de A. colubrina (var. colubrina, 'angico-branco', e var. cebil = A. macrocarpa); nada de A. peregrina nem de Parapiptadenia rigida (ficha angico-vermelho). As variedades botânicas não entraram em 'variedades' porque os nomes populares se confundem com os de outras espécies. DIVERGENTE: porte_m — 18 m é o limite superior do Manual de SP (12-18 m, Anexo II); Curitiba só diz porte grande (>12 m); Embrapa dá 10-20 m, até 35 m (var. colubrina), e 8-20 m, até 30 m, com 3-15 m no Cerrado e na Caatinga (var. cebil); Plantas p/ Futuro NE 7-15 m; Guia do Cerrado 12-30 m. DIVERGENTE: crescimento — Embrapa Espécies Arbóreas, IPÊ e Plantas p/ Futuro NE dizem moderado a rápido e o Guia do Cerrado diz moderado; mantido 'rapido' (guia MMA e Plantas do Pantanal). DIVERGENTE: calcada — Plantas p/ Futuro NE e UERN citam arborização de ruas, e IPÊ, guia MMA e folder 2023 citam arborização ou áreas urbanas, sem tratar de calçada; Embrapa Espécies Arbóreas desaconselha o uso em ruas; mantido o valor conservador. rega: as fontes falam de resistência à seca, não de rega em cultivo; a var. colubrina ocorre em solos com boa disponibilidade de água. luz: o Guia do Cerrado registra tolerância parcial à sombra; Plantas p/ Futuro NE se apoia na Embrapa, mas Plantas do Pantanal é independente. solo: também tolera solo raso e pobre. poda: Plantas p/ Futuro NE e IPÊ repetem a Embrapa, por isso uma_fonte. floracao_meses: varia por região (jul-nov em MS; nov-fev no PR; nov-jan em Petrolina). frutificacao_meses: Sul, Sudeste e Pantanal; na Caatinga vai de janeiro a junho/julho (folder 2023, Kiill e Silva 2016). abelhas: Plantas p/ Futuro NE pode ter usado os dados de Kiill; M. asilvai e F. doederleini são visitantes esporádicas. borboletas: Kiill e Silva 2016 citam visitas, sem nomear espécies. aves: sem nomes de espécies. pets: sem_dados — espécie, sinônimos e gênero ausentes das listas ASPCA (cães e gatos) e da tabela MSD, consultadas em 23/12/2026, mas a planta é cianogênica para ruminantes e as sementes têm bufotenina; nenhuma fonte achada sobre cães e gatos. Ameaça: não consta em ameacadas.csv (Portaria MMA) e Plantas p/ Futuro NE diz que não é ameaçada, embora Kiill e Silva 2016 (citando Melo et al. 2005) a chamem de vulnerável pela extração de tanino. Invasora: busca na web sem registro. Fotos: as cinco conferidas na API do iNaturalist (grau de pesquisa, licenças corretas) e vistas uma a uma; ordem mantida, florida primeiro.",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações abertas e conferidas (biblioteca, folder da Embrapa 2023, Kiill e Silva 2016, Câmara 2014, ficha do IPÊ). Nenhum valor mudou. Mudou só citação: abelhas ganhou a Embrapa (Apis mellifera) e o local do IPÊ em crescimento agora aponta a seção da página. Identidade: só dados de A. colubrina (var. colubrina, 'angico-branco', e var. cebil = A. macrocarpa); nada de A. peregrina nem de Parapiptadenia rigida (ficha angico-vermelho). As variedades botânicas não entraram em 'variedades' porque os nomes populares se confundem com os de outras espécies. DIVERGENTE: porte_m — 18 m é o limite superior do Manual de SP (12-18 m, Anexo II); Curitiba só diz porte grande (>12 m); Embrapa dá 10-20 m, até 35 m (var. colubrina), e 8-20 m, até 30 m, com 3-15 m no Cerrado e na Caatinga (var. cebil); Plantas p/ Futuro NE 7-15 m; Guia do Cerrado 12-30 m. DIVERGENTE: crescimento — Embrapa Espécies Arbóreas, IPÊ e Plantas p/ Futuro NE dizem moderado a rápido e o Guia do Cerrado diz moderado; mantido 'rapido' (guia MMA e Plantas do Pantanal). DIVERGENTE: calcada — Plantas p/ Futuro NE e UERN citam arborização de ruas, e IPÊ, guia MMA e folder 2023 citam arborização ou áreas urbanas, sem tratar de calçada; Embrapa Espécies Arbóreas desaconselha o uso em ruas; mantido o valor conservador. rega: as fontes falam de resistência à seca, não de rega em cultivo; a var. colubrina ocorre em solos com boa disponibilidade de água. luz: o Guia do Cerrado registra tolerância parcial à sombra; Plantas p/ Futuro NE se apoia na Embrapa, mas Plantas do Pantanal é independente. solo: também tolera solo raso e pobre. poda: Plantas p/ Futuro NE e IPÊ repetem a Embrapa, por isso uma_fonte. floracao_meses: varia por região (jul-nov em MS; nov-fev no PR; nov-jan em Petrolina). frutificacao_meses: Sul, Sudeste e Pantanal; na Caatinga vai de janeiro a junho/julho (folder 2023, Kiill e Silva 2016). abelhas: Plantas p/ Futuro NE pode ter usado os dados de Kiill; M. asilvai e F. doederleini são visitantes esporádicas. borboletas: Kiill e Silva 2016 citam visitas, sem nomear espécies. aves: sem nomes de espécies. pets: sem_dados — espécie, sinônimos e gênero ausentes das listas ASPCA (cães e gatos) e da tabela MSD, consultadas em 23/12/2026, mas a planta é cianogênica para ruminantes e as sementes têm bufotenina; nenhuma fonte achada sobre cães e gatos. Ameaça: não consta em ameacadas.csv (Portaria MMA) e Plantas p/ Futuro NE diz que não é ameaçada, embora Kiill e Silva 2016 (citando Melo et al. 2005) a chamem de vulnerável pela extração de tanino. Invasora: busca na web sem registro. Fotos: as cinco conferidas na API do iNaturalist (grau de pesquisa, licenças corretas) e vistas uma a uma; ordem mantida, florida primeiro.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca e de adaptação a terreno seco, não de rega. pets segue sem_dados e os alertas foram mantidos.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Palmas e Jundiaí a indicam para calçada; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "angico-branco",

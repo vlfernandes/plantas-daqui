@@ -3,7 +3,7 @@
   "nome": "Limnocharis flava",
   "nome_popular_principal": "mureré",
   "tipo": "erva",
-  "resumo": "Erva aquática perene de brejos e lagoas rasas, com folhas largas e flores amarelo-claras que aparecem em boa parte do ano. Fica bonita na beira ou dentro de lagos e espelhos d'água, atrai abelhas e suas folhas e botões jovens são comestíveis, mas espalha fácil e deve ser plantada em local onde possa ser contida.",
+  "resumo": "Erva aquática perene de brejos e lagoas rasas, com folhas largas e flores amarelo-claras que aparecem em boa parte do ano. Fica bonita na beira ou dentro de lagos e espelhos d'água, atrai abelhas e suas folhas jovens são comidas refogadas ou em sopas, mas espalha fácil e deve ser plantada em local onde possa ser contida.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27536077/medium.jpg",
@@ -288,6 +288,10 @@
       {
         "tipo": "outro",
         "texto": "Espalha fácil por sementes e brotos; plante em local com contenção para não tomar outras áreas alagadas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "A planta puxa metais pesados da água suja, como chumbo e cádmio, e eles chegam às folhas em nível perigoso para quem come."
       }
     ],
     "citacoes": [
@@ -302,13 +306,21 @@
       {
         "fonte_id": "nparks-limnocharis-flava",
         "local": "Plant Care and Propagation: espalha-se facilmente por propagação vegetativa, exige desbaste regular"
+      },
+      {
+        "fonte_id": "riyanti-2026-limnocharis-metais",
+        "local": "p. 12-14 do PDF: chumbo e cádmio nas folhas acima do limite da FAO/OMS quando regada com água contaminada; risco alto para quem consome"
+      },
+      {
+        "fonte_id": "plantas-futuro-norte",
+        "local": "p. 342 impressa (PDF p. 343), Experiências relevantes: retira metais pesados da água, como o mercúrio"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão independente 22/12/2026. Conferidos no texto: Plantas para o Futuro – Norte (cap. Limnocharis flava, p. 339–343 impressas), Pott & Pott 2000 (PDF Embrapa, p. 191–192), BP 91 (p. 32, Tabela 1) e NParks Flora & Fauna Web. Confirmados: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses, abelhas, alertas. pets: listas completas da ASPCA (cães e gatos, tóxicas e não tóxicas) e tabela do MSD (Abrus a Zamia) baixadas em 22/12/2026 — Limnocharis flava, Limnocharis, yellow bur-head/burrhead, velvetleaf, sawah lettuce e Alismataceae ausentes; gênero sem parente tóxico conhecido; espécie é hortaliça na Ásia (PPF, NParks) — sem_relatos mantido. nome_popular_principal 'mureré': título do capítulo do PPF e listado em seus nomes populares (aguapé, camalote, couve-d'água, golfe, mureré, mureru); não é nome principal de outra ficha ('camalote' já é de aguape-de-cordao; 'golfão' não aparece nas fontes — a Flora dá 'golfe'). Mudança: só o local da citação NParks em porte_m. DIVERGENTE: porte_m — Pott & Pott: 20–50 cm; NParks: até 50 cm no resumo, mas 50–120 cm na altura máxima; PPF: 28–70 cm; mantido 0,5 m (Pott & Pott e resumo NParks). DIVERGENTE: floracao_meses — PPF: ano todo no Brasil, mais de ago a mar; Pott & Pott: grande parte do ano, mais de fev a jun no Pantanal (BP 91, mesmo grupo, meses 2–6 e 9); mantido o PPF (escala Brasil), uma_fonte. Invasora fora da área natural: arrozais e canais de irrigação na Austrália, Indonésia, Malásia, Sri Lanka e Índia (PPF p. 342) e na Índia e África (Pott & Pott p. 192); no Brasil é nativa e Pott & Pott diz que não é problema em arroz. Não consta em ameacadas.csv (PPF: não avaliada). Abelhas: BP 91 e Pott & Pott contam como uma fonte (mesmo grupo). Pott & Pott cita flor visitada por borboleta sem espécie (borboletas = sem_dados). Fruto não comestível nas fontes (só folhas, pecíolos, botões e inflorescências) — frutifera sem_dados. Fotos: licenças conferidas com fotos_licenciadas; as 5 mostram a planta (176364964 = botão, obs. 105151765 research grade).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente 22/12/2026. Conferidos no texto: Plantas para o Futuro – Norte (cap. Limnocharis flava, p. 339–343 impressas), Pott & Pott 2000 (PDF Embrapa, p. 191–192), BP 91 (p. 32, Tabela 1) e NParks Flora & Fauna Web. Confirmados: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses, abelhas, alertas. pets: listas completas da ASPCA (cães e gatos, tóxicas e não tóxicas) e tabela do MSD (Abrus a Zamia) baixadas em 22/12/2026 — Limnocharis flava, Limnocharis, yellow bur-head/burrhead, velvetleaf, sawah lettuce e Alismataceae ausentes; gênero sem parente tóxico conhecido; espécie é hortaliça na Ásia (PPF, NParks) — sem_relatos mantido. nome_popular_principal 'mureré': título do capítulo do PPF e listado em seus nomes populares (aguapé, camalote, couve-d'água, golfe, mureré, mureru); não é nome principal de outra ficha ('camalote' já é de aguape-de-cordao; 'golfão' não aparece nas fontes — a Flora dá 'golfe'). Mudança: só o local da citação NParks em porte_m. DIVERGENTE: porte_m — Pott & Pott: 20–50 cm; NParks: até 50 cm no resumo, mas 50–120 cm na altura máxima; PPF: 28–70 cm; mantido 0,5 m (Pott & Pott e resumo NParks). DIVERGENTE: floracao_meses — PPF: ano todo no Brasil, mais de ago a mar; Pott & Pott: grande parte do ano, mais de fev a jun no Pantanal (BP 91, mesmo grupo, meses 2–6 e 9); mantido o PPF (escala Brasil), uma_fonte. Invasora fora da área natural: arrozais e canais de irrigação na Austrália, Indonésia, Malásia, Sri Lanka e Índia (PPF p. 342) e na Índia e África (Pott & Pott p. 192); no Brasil é nativa e Pott & Pott diz que não é problema em arroz. Não consta em ameacadas.csv (PPF: não avaliada). Abelhas: BP 91 e Pott & Pott contam como uma fonte (mesmo grupo). Pott & Pott cita flor visitada por borboleta sem espécie (borboletas = sem_dados). Fruto não comestível nas fontes (só folhas, pecíolos, botões e inflorescências) — frutifera sem_dados. Fotos: licenças conferidas com fotos_licenciadas; as 5 mostram a planta (176364964 = botão, obs. 105151765 research grade).\nAuditoria de risco (23/12/2026): alertas: incluído o dos metais pesados, porque a ficha diz que a planta se come. resumo: agora diz como as folhas são comidas (Plantas para o Futuro Norte, p. 340 impressa). pets conferido e mantido: não achei fonte de toxicidade na espécie nem no gênero, e a planta é usada na alimentação de porcos e bovinos (mesma fonte, p. 341).",
   "nomes_populares": [
     {
       "nome": "aguapé",

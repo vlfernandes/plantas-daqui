@@ -119,9 +119,14 @@
     "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, a: espécies para calçada do lado com redes, até 5 m de altura"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -217,18 +222,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Garcinia/Rheedia ausentes; da família Clusiaceae só aparecem Clusia major e Hypericum perforatum"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 21/12/2026: nenhuma Garcinia nem outra Clusiaceae listada"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -276,8 +272,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO na fonte: luz (vol. 5 p. 128 sub-bosque/clímax tolerante à sombra e p. 130 esciófila; guia do Cerrado p. 538 tolera sombra); porte_m 10 (SP, Anexo II, Médio Porte 5-10 m, PDF p. 92; também Pequeno Porte 5-7 m, PDF p. 78 — usei o limite superior, como nas demais fichas); calcada nao_recomendada (abertura do Anexo II, PDF p. 77, diz que essas espécies não estavam na lista de passeio público; ausente do Anexo I); crescimento, propagação, floração/frutificação (meses de SP), frutífera (vol. 5 p. 130; Shanley p. 59 impressa 'sabor bastante apreciado' para G. gardneriana; guia do Cerrado p. 538), abelhas, aves (ATLANTIC-Frugivory ID 3065 Aburria jacutinga × G. gardneriana conferido no CSV do repositório; sabiás/sanhaços p. 126 e tucanos p. 131 do vol. 5). pets sem_relatos: conferi as listas da ASPCA (cães e gatos) e a tabela do MSD em 21/12/2026 — nenhuma Garcinia/Rheedia; da família só Clusia major e Hypericum perforatum (outros gêneros); Garcinia não é gênero de planta tóxica conhecida para pets (busca rápida sem fonte veterinária). Fotos: as 5 são do táxon Garcinia gardneriana no iNaturalist (taxon_photos e obs. 254265619), todas cc-by e mostram a planta (frutos, folhas, árvore). MUDOU: solo — corrigido o 'local' do vol. 5: ele sustenta só 'fértil' (diz que a espécie é indiferente às condições físicas do solo e quase não ocorre em solos muito enxutos); 'bem drenado' vem só do guia do Cerrado. Valor mantido. Nenhum campo rebaixado. DIVERGENTE: crescimento — vol. 5 (p. 130) lento; guia do Cerrado (p. 538) moderado; mantido lento (uma_fonte). DIVERGENTE: calcada — vol. 5 (p. 131, Paisagístico) diz que é usada para sombrear alamedas, avenidas e ruas; o manual de SP só a lista para área interna (Anexo II); mantido o valor conservador nao_recomendada. DIVERGENTE: porte_m — fora do cultivo urbano: Shanley p. 59 impressa 5-8 m; guia do Cerrado p. 538 até 12 m; vol. 5 p. 126 excepcionalmente ~15 m (também arbustiva de 1 m). Luz: vol. 5 (p. 130) recomenda plantio misto a pleno sol com pioneiras — contexto de restauração, não incluí sol_pleno. Não ameaçada (ausente de ameacadas.csv e da Portaria MMA 1.783/2026; só G. albuquerquei consta) e nenhum relato de invasora encontrado → alertas sem_dados. Também citam a espécie como fruta alimentícia: Plantas para o Futuro Norte (p. 71) e Centro-Oeste (p. 115) — não acrescentei (campo já confirmado). Nenhuma fonte nova; fotos sem uso de sinônimo.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO na fonte: luz (vol. 5 p. 128 sub-bosque/clímax tolerante à sombra e p. 130 esciófila; guia do Cerrado p. 538 tolera sombra); porte_m 10 (SP, Anexo II, Médio Porte 5-10 m, PDF p. 92; também Pequeno Porte 5-7 m, PDF p. 78 — usei o limite superior, como nas demais fichas); calcada nao_recomendada (abertura do Anexo II, PDF p. 77, diz que essas espécies não estavam na lista de passeio público; ausente do Anexo I); crescimento, propagação, floração/frutificação (meses de SP), frutífera (vol. 5 p. 130; Shanley p. 59 impressa 'sabor bastante apreciado' para G. gardneriana; guia do Cerrado p. 538), abelhas, aves (ATLANTIC-Frugivory ID 3065 Aburria jacutinga × G. gardneriana conferido no CSV do repositório; sabiás/sanhaços p. 126 e tucanos p. 131 do vol. 5). pets sem_relatos: conferi as listas da ASPCA (cães e gatos) e a tabela do MSD em 21/12/2026 — nenhuma Garcinia/Rheedia; da família só Clusia major e Hypericum perforatum (outros gêneros); Garcinia não é gênero de planta tóxica conhecida para pets (busca rápida sem fonte veterinária). Fotos: as 5 são do táxon Garcinia gardneriana no iNaturalist (taxon_photos e obs. 254265619), todas cc-by e mostram a planta (frutos, folhas, árvore). MUDOU: solo — corrigido o 'local' do vol. 5: ele sustenta só 'fértil' (diz que a espécie é indiferente às condições físicas do solo e quase não ocorre em solos muito enxutos); 'bem drenado' vem só do guia do Cerrado. Valor mantido. Nenhum campo rebaixado. DIVERGENTE: crescimento — vol. 5 (p. 130) lento; guia do Cerrado (p. 538) moderado; mantido lento (uma_fonte). DIVERGENTE: calcada — vol. 5 (p. 131, Paisagístico) diz que é usada para sombrear alamedas, avenidas e ruas; o manual de SP só a lista para área interna (Anexo II); mantido o valor conservador nao_recomendada. DIVERGENTE: porte_m — fora do cultivo urbano: Shanley p. 59 impressa 5-8 m; guia do Cerrado p. 538 até 12 m; vol. 5 p. 126 excepcionalmente ~15 m (também arbustiva de 1 m). Luz: vol. 5 (p. 130) recomenda plantio misto a pleno sol com pioneiras — contexto de restauração, não incluí sol_pleno. Não ameaçada (ausente de ameacadas.csv e da Portaria MMA 1.783/2026; só G. albuquerquei consta) e nenhum relato de invasora encontrado → alertas sem_dados. Também citam a espécie como fruta alimentícia: Plantas para o Futuro Norte (p. 71) e Centro-Oeste (p. 115) — não acrescentei (campo já confirmado). Nenhuma fonte nova; fotos sem uso de sinônimo.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: suplementos feitos do fruto de outra Garcinia, G. gummi-gutta (G. cambogia), têm mais de 200 relatos de lesão no fígado de pessoas, com uma morte (van-breemen-2025-garcinia-gummi-gutta, resumo). Não achei relato para o bacupari, cujo fruto é alimento tradicional; por isso não virou alerta.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Cuiabá e Suzano a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → true, por Cuiabá.",
   "nomes_populares": [
     {
       "nome": "bacopari",

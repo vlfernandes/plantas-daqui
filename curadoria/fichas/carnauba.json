@@ -228,18 +228,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), baixadas e conferidas em 21/12/2026: Copernicia e carnauba ausentes; as 'palmeiras' tóxicas listadas são cicadáceas (sago palm, cardboard palm)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais', baixada e conferida em 21/12/2026: Copernicia e carnaúba ausentes; as palmeiras tóxicas citadas são cicadáceas (palmeira-sagu, Cycas; palmeira-coontie, Zamia), não Arecaceae"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -274,7 +265,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Os cabos das folhas têm espinhos curvos e duros, como unhas de gato. Use luvas para mexer nas folhas e plante longe de onde crianças brincam."
+        "texto": "Os cabos das folhas têm espinhos curvos e duros, como unhas de gato."
       },
       {
         "tipo": "outro",
@@ -283,6 +274,10 @@
       {
         "tipo": "outro",
         "texto": "As folhas secas que caem são grandes; em ruas, podem entupir bueiros se não forem recolhidas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não use as folhas como alimento único de bois e cabras: isso já causou a morte de animais."
       }
     ],
     "citacoes": [
@@ -305,13 +300,17 @@
       {
         "fonte_id": "ximenes-2020-carnauba-ruas-natal",
         "local": "p. 52–53: moradores citam queda de folhas e entupimento de bueiros e espinhos no estipe e nas folhas; os autores apontam que as folhas grandes podem dificultar o escoamento da água nas vias"
+      },
+      {
+        "fonte_id": "andrade-2008-carnauba-ruminantes",
+        "local": "resumo, p. 396–401: folhas como único alimento, 40 de 146 bovinos mortos em dois meses; duas cabras morreram no teste, com lesões nos rins e no fígado"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente de 21/12/2026. Conferi todas as citações nas fontes (biblioteca: PFF NE PDF p. 431–437, 1033 e 1041; Embrapa Ornamentais da Caatinga PDF p. 56–57; UERN p. 45–47; EDP p. 88–89, Relação nº 2; guia de abelhas MMA PDF p. 11; web: Lacerda 2011 Tab. 2–5 e p. 65; Ximenes 2020 p. 52–53; Feitosa 2024 p. 31–33 e Apêndice D; MAPA 2012 p. 7–8; tabela UF/IFAS; listas ASPCA cães/gatos e página MSD baixadas hoje). Confirmados: porte_m, crescimento, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, abelhas, aves, alertas, fotos (as 5 mostram a palmeira; licenças cc-by/cc0, nome aceito, sem sinônimo). Mudanças: (1) luz passou a 'confirmado' com nova fonte, a ficha do NParks (Full Sun), lida na cópia do Wayback de 06/12/2024 porque a página original dá 404. (2) aves: retirei a citação do MAPA 2012, que fala só em 'aves' sem nomear espécies e não sustenta o sanhaço-cinzento; confiança segue 'uma_fonte' (Feitosa 2024). (3) alerta de crescimento lento: texto ajustado ao que as fontes dizem (maturidade ±10 anos, PFF NE p. 434 impressa; primeiros frutos com 10 a 15 anos, MAPA 2012 p. 8). DIVERGENTE: crescimento — Lacerda 2011 (Tab. 4) diz lento; NParks diz 'Moderate' (Plant Growth Rate). Mantive 'lento', o mais cauteloso, reforçado pelos 10–15 anos até frutificar (MAPA 2012 p. 8). DIVERGENTE: porte_m — fontes de arborização urbana dão porte médio (EDP p. 89; Lacerda 2011 Tab. 2, que define médio como 9–20 m) → 10 m; na natureza: 7–10 m, excepcionalmente 15 m (PFF NE p. 430 impressa; MAPA 2012 p. 7), até 15 m (Embrapa Ornamentais da Caatinga p. 56), 10–15 m (UERN p. 45), 15–20 m (Ximenes 2020 citando Lorenzi), 30 ft ≈ 9 m (UF/IFAS); a 'carnaubeira gigante' chega a 15–30 m (PFF NE p. 1032 impressa). DIVERGENTE: floracao_meses — PFF NE: jul–out; Lacerda 2011: 3º e 4º trimestres (jul–dez); MAPA 2012 p. 7: 'a qualquer época do ano'; guia de abelhas: estação seca. Mantive jul–out. rega: segue sem_dados — o NParks indica 'Moderate Water' (cultivo em Singapura, clima úmido), mas UF/IFAS diz que prefere clima árido e as fontes brasileiras descrevem grande resistência à seca; com uma única fonte de clima muito diferente e esse conflito, não preenchi. calcada: sem_dados confirmado — Lacerda 2011 indica para ruas (Tab. 5, 'AR'), mas diz que palmeiras vão em canteiro central (p. 65); nenhuma fonte fala em calçada ou passeio. sob_fiacao: sem_dados (guia da concessionária proíbe palmeiras sob a rede só de forma genérica; Ximenes 2020 registra moradores citando conflito com a fiação). pets: sem_relatos confirmado — Copernicia/carnaúba ausente nas listas da ASPCA (cães e gatos) e na página do MSD; as 'palmeiras' tóxicas listadas são cicadáceas (Cycas, Zamia), Dracaena e Schefflera, não Arecaceae. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); PFF NE p. 436 impressa também diz que não figura na lista vermelha. Invasora: não achei registro de invasão fora da área natural em busca rápida (só citada como introduzida nos Açores, sem dados de espalhamento). Os dois capítulos de PFF NE (Queiroga et al.) contam como uma fonte; UERN cita Queiroga et al. 2018 para frutos comestíveis e Lorenzi 2004 para a frutificação.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente de 21/12/2026. Conferi todas as citações nas fontes (biblioteca: PFF NE PDF p. 431–437, 1033 e 1041; Embrapa Ornamentais da Caatinga PDF p. 56–57; UERN p. 45–47; EDP p. 88–89, Relação nº 2; guia de abelhas MMA PDF p. 11; web: Lacerda 2011 Tab. 2–5 e p. 65; Ximenes 2020 p. 52–53; Feitosa 2024 p. 31–33 e Apêndice D; MAPA 2012 p. 7–8; tabela UF/IFAS; listas ASPCA cães/gatos e página MSD baixadas hoje). Confirmados: porte_m, crescimento, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, abelhas, aves, alertas, fotos (as 5 mostram a palmeira; licenças cc-by/cc0, nome aceito, sem sinônimo). Mudanças: (1) luz passou a 'confirmado' com nova fonte, a ficha do NParks (Full Sun), lida na cópia do Wayback de 06/12/2024 porque a página original dá 404. (2) aves: retirei a citação do MAPA 2012, que fala só em 'aves' sem nomear espécies e não sustenta o sanhaço-cinzento; confiança segue 'uma_fonte' (Feitosa 2024). (3) alerta de crescimento lento: texto ajustado ao que as fontes dizem (maturidade ±10 anos, PFF NE p. 434 impressa; primeiros frutos com 10 a 15 anos, MAPA 2012 p. 8). DIVERGENTE: crescimento — Lacerda 2011 (Tab. 4) diz lento; NParks diz 'Moderate' (Plant Growth Rate). Mantive 'lento', o mais cauteloso, reforçado pelos 10–15 anos até frutificar (MAPA 2012 p. 8). DIVERGENTE: porte_m — fontes de arborização urbana dão porte médio (EDP p. 89; Lacerda 2011 Tab. 2, que define médio como 9–20 m) → 10 m; na natureza: 7–10 m, excepcionalmente 15 m (PFF NE p. 430 impressa; MAPA 2012 p. 7), até 15 m (Embrapa Ornamentais da Caatinga p. 56), 10–15 m (UERN p. 45), 15–20 m (Ximenes 2020 citando Lorenzi), 30 ft ≈ 9 m (UF/IFAS); a 'carnaubeira gigante' chega a 15–30 m (PFF NE p. 1032 impressa). DIVERGENTE: floracao_meses — PFF NE: jul–out; Lacerda 2011: 3º e 4º trimestres (jul–dez); MAPA 2012 p. 7: 'a qualquer época do ano'; guia de abelhas: estação seca. Mantive jul–out. rega: segue sem_dados — o NParks indica 'Moderate Water' (cultivo em Singapura, clima úmido), mas UF/IFAS diz que prefere clima árido e as fontes brasileiras descrevem grande resistência à seca; com uma única fonte de clima muito diferente e esse conflito, não preenchi. calcada: sem_dados confirmado — Lacerda 2011 indica para ruas (Tab. 5, 'AR'), mas diz que palmeiras vão em canteiro central (p. 65); nenhuma fonte fala em calçada ou passeio. sob_fiacao: sem_dados (guia da concessionária proíbe palmeiras sob a rede só de forma genérica; Ximenes 2020 registra moradores citando conflito com a fiação). pets: sem_relatos confirmado — Copernicia/carnaúba ausente nas listas da ASPCA (cães e gatos) e na página do MSD; as 'palmeiras' tóxicas listadas são cicadáceas (Cycas, Zamia), Dracaena e Schefflera, não Arecaceae. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); PFF NE p. 436 impressa também diz que não figura na lista vermelha. Invasora: não achei registro de invasão fora da área natural em busca rápida (só citada como introduzida nos Açores, sem dados de espalhamento). Os dois capítulos de PFF NE (Queiroga et al.) contam como uma fonte; UERN cita Queiroga et al. 2018 para frutos comestíveis e Lorenzi 2004 para a frutificação.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: Andrade et al. 2008 (Ciência Animal Brasileira 9(2)) descrevem intoxicação de bovinos e cabras pelas folhas desta espécie; não vira 'toxica' porque a fonte só fala de ruminantes. alertas: incluído o das folhas; no de espinhos, retirados os conselhos (luvas, longe de crianças), que as fontes citadas não dão.",
   "nomes_populares": [
     {
       "nome": "carnaubeira",

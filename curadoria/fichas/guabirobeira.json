@@ -140,11 +140,33 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "p. 36 (pdf p. 34), Tabela 06 — espécies de Grande Porte (Potenciais) para passeio público pela Chave Arborizar, colunas G1 e G3; p. 100 (pdf p. 98), Anexo I — 10-20 m"
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte grande; calçada com mais de 3,4 m"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 53: Anexo 01, espécies adequadas para calçadas: permitida: sim"
+      },
+      {
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 90: Anexo II, lista de espécies: aplicação em passeio público (PP)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte grande, e Figura 10: sob a rede comum, só pequeno porte"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 4: coluna de fiação nas calçadas: sem"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -289,18 +311,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats', consultadas em 20/12/2026: Campomanesia xanthocarpa e o gênero Campomanesia ausentes; de Myrtaceae só Eucalyptus e Callistemon"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Campomanesia, guabiroba e qualquer Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -366,6 +379,10 @@
       {
         "tipo": "outro",
         "texto": "Os frutos costumam ser atacados pela mosca-das-frutas (o \"bicho\" da fruta)."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Fica grande: na rua, só em calçada com mais de 3,4 m e sem fiação, segundo o manual de Campo Grande."
       }
     ],
     "citacoes": [
@@ -380,13 +397,17 @@
       {
         "fonte_id": "embrapa-doc129-frutiferas-nativas-sul",
         "local": "p. 86 — mosca-das-frutas é grande problema na guabirobeira; cochonilhas também observadas"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23, Tabela 1 e Figura 10: porte grande, calçada com mais de 3,4 m"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Todas as citações conferidas no local indicado: biblioteca (embrapa-arboreas-v2 pp. 263–268, embrapa-recomposicao-cerrado-2023 p. 724, embrapa-guia-mudas pdf p. 106, sp-arborizacao pdf pp. 34/70/98, plantas-futuro-sul pp. 159–160 e 851) e web (esalq-spr31 pdf pp. 36–37, pesagro-18 — confirma que a 'gabiroba' do texto é C. xanthocarpa —, embrapa-doc129 pp. 21/44/46/86/114, almeida-2023 no SciELO, CC BY 4.0). Valores mantidos; única mudança: o local da citação ESALQ em floracao_meses dizia '(SP)', mas o texto não indica região (só o tema do livreto é SP). pets: conferi de novo as duas listas completas (ASPCA cães e gatos: de Myrtaceae só Eucalyptus, tóxica, e Callistemon, não tóxica; MSD: nenhuma Myrtaceae) — sem_relatos mantido; Campomanesia não é parente de planta tóxica conhecida. aves: conferi o ATLANTIC-frugivory (atlanticr): 5 registros de aves (IDs 1392, 1394, 1395, 7209, 7210) e 4 de mamíferos, como citado. luz: sombra tolerada por 3 fontes (v2 'esciófila', guia do Cerrado, Almeida 2023); sol pleno só por Almeida 2023 (mudas por 21 meses) — por isso mantive uma_fonte. calcada: SP indica expressamente para passeio público (Tabela 06, grande porte 'potencial', marcada só nas colunas G1 e G3 da Chave Arborizar — ambas no ramo de calçada de 1,9–2,09 m que atende às distâncias da Coluna 3; o manual admite grande porte sob fiação desde que conduzido por poda, Tabela 02); o PMAU de Curitiba 2026 não a põe na lista viária (Quadro 6) e sim na de canteiro central/condições especiais (Quadro 7, p. 148), onde a área deve comportar a copa adulta. Não é contradição direta e o porte de 20 m já limita o filtro a calçada larga sem fio; mantido apta (uma_fonte). porte_m: fontes variam — até 15 m (plantas-futuro-sul p. 159 e doc129 p. 21, mesmo texto), 6–15 m (guia do Cerrado), 10–20 m (guia de mudas, SP, ESALQ), até ~25 m (v2); 20 m é o teto típico de 3 fontes e o mais cauteloso para calçada. propagacao: v2 p. 267 cita estacas (Backes & Irgang 2004), mas plantas-futuro-sul p. 160 diz que a propagação vegetativa ainda precisa de estudos — estaquia não incluída. solo: v2 diz que ocorre também em locais mal drenados e tolera alagamento de até 60 dias; guia do Cerrado pede solo bem drenado — a ficha não afirma drenagem. Não é ameaçada (ausente de ameacadas.csv; outras Campomanesia constam, esta não) e não achei registro de invasora fora da área natural. Fotos: as 5 mostram a planta (tronco, copa, frutos), licenças cc0/cc-by. Ficha curada (luz + porte_m + fotos).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/106738332, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (20/12/2026). Todas as citações conferidas no local indicado: biblioteca (embrapa-arboreas-v2 pp. 263–268, embrapa-recomposicao-cerrado-2023 p. 724, embrapa-guia-mudas pdf p. 106, sp-arborizacao pdf pp. 34/70/98, plantas-futuro-sul pp. 159–160 e 851) e web (esalq-spr31 pdf pp. 36–37, pesagro-18 — confirma que a 'gabiroba' do texto é C. xanthocarpa —, embrapa-doc129 pp. 21/44/46/86/114, almeida-2023 no SciELO, CC BY 4.0). Valores mantidos; única mudança: o local da citação ESALQ em floracao_meses dizia '(SP)', mas o texto não indica região (só o tema do livreto é SP). pets: conferi de novo as duas listas completas (ASPCA cães e gatos: de Myrtaceae só Eucalyptus, tóxica, e Callistemon, não tóxica; MSD: nenhuma Myrtaceae) — sem_relatos mantido; Campomanesia não é parente de planta tóxica conhecida. aves: conferi o ATLANTIC-frugivory (atlanticr): 5 registros de aves (IDs 1392, 1394, 1395, 7209, 7210) e 4 de mamíferos, como citado. luz: sombra tolerada por 3 fontes (v2 'esciófila', guia do Cerrado, Almeida 2023); sol pleno só por Almeida 2023 (mudas por 21 meses) — por isso mantive uma_fonte. calcada: SP indica expressamente para passeio público (Tabela 06, grande porte 'potencial', marcada só nas colunas G1 e G3 da Chave Arborizar — ambas no ramo de calçada de 1,9–2,09 m que atende às distâncias da Coluna 3; o manual admite grande porte sob fiação desde que conduzido por poda, Tabela 02); o PMAU de Curitiba 2026 não a põe na lista viária (Quadro 6) e sim na de canteiro central/condições especiais (Quadro 7, p. 148), onde a área deve comportar a copa adulta. Não é contradição direta e o porte de 20 m já limita o filtro a calçada larga sem fio; mantido apta (uma_fonte). porte_m: fontes variam — até 15 m (plantas-futuro-sul p. 159 e doc129 p. 21, mesmo texto), 6–15 m (guia do Cerrado), 10–20 m (guia de mudas, SP, ESALQ), até ~25 m (v2); 20 m é o teto típico de 3 fontes e o mais cauteloso para calçada. propagacao: v2 p. 267 cita estacas (Backes & Irgang 2004), mas plantas-futuro-sul p. 160 diz que a propagação vegetativa ainda precisa de estudos — estaquia não incluída. solo: v2 diz que ocorre também em locais mal drenados e tolera alagamento de até 60 dias; guia do Cerrado pede solo bem drenado — a ficha não afirma drenagem. Não é ameaçada (ausente de ameacadas.csv; outras Campomanesia constam, esta não) e não achei registro de invasora fora da área natural. Fotos: as 5 mostram a planta (tronco, copa, frutos), licenças cc0/cc-by. Ficha curada (luz + porte_m + fotos).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/106738332, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em outra espécie do gênero, C. velutina, extratos de folhas e ramos fizeram mal a camundongos (diarreia, tremores e inflamação nos rins; araujo-2017-campomanesia-velutina, resumo), e em C. guazumifolia doses repetidas do extrato do fruto alteraram exames de fígado e rins de ratos (doi 10.1080/14786419.2024.2347447, resumo). DIVERGENTE: pets — nesta espécie o extrato das folhas não mostrou toxicidade aguda (doi 10.1007/s10753-016-0378-3, resumo). calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', a testar, e Curitiba a indica para canteiro central ou área que comporte toda a copa (Quadro 7).\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Campo Grande, Jundiaí e Campo Bom. sob_fiacao: sem_dados → false, por Campo Grande e Clevelândia.",
   "nomes_populares": [
     {
       "nome": "guabiroba",

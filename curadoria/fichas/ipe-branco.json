@@ -131,6 +131,14 @@
       {
         "fonte_id": "cemig-arborizacao-2011",
         "local": "p. 57 (impressa 56), ficha Ipê-branco (Handroanthus roseo-albus), Uso na arborização: pode ser plantado em passeios e canteiros separadores de pistas, por ser um dos ipês de menor porte"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 51: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
       }
     ],
     "confianca": "confirmado"
@@ -141,9 +149,21 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "PDF p. 143 — Quadro 6"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 51: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 3 e 6: sob fiação aérea, só pequeno porte; a espécie está em médio porte"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -254,18 +274,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos (seção Toxic completa, de Adam-and-Eve a Yucca), consultadas em 21/12/2026: Tabebuia, Handroanthus e Bignoniaceae ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus precatorius a Zamia pumila), consultada em 21/12/2026: espécie, gênero e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -298,13 +309,23 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada larga: Curitiba, que a classifica como árvore média, pede no mínimo 3 m, e só onde não há fiação."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "Quadro 6, PDF p. 143 (impressa 141), item 16: ipê-branco, porte médio; Tabela 31, PDF p. 154 (impressa 152): porte médio só sem fiação e em calçada de 3,0 m ou mais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). tipo = arvore confere com a Flora do Brasil (catálogo: Árvore). Conferidas na fonte e mantidas todas as citações: luz (Plantas para o Futuro CO p. 1072–1073: heliófila, mudas com alta plasticidade à luz; Guia de recomposição do Cerrado p. 500 e p. 812: tolerância à sombra parcial), porte_m 12 m (Manual SP Anexo I p. 66 [68] e p. 90 [92]: 7–12 m; PMAU Curitiba Quadro 6 p. 143 [141]: médio, conferido pela posição da coluna no PDF, 8–12 m), calcada apta (SP Tab. 05 p. 30 [32] e Anexo I, lista de calçada; Curitiba Quadro 6, plantio viário; Cemig 2011 p. 57 [56]: passeios e canteiros), crescimento, solo (linha 'seletiva xerófita' e floração ago–out da tabela SP p. 91 [93] conferidas pelo layout do PDF), propagação, floração, frutificação, abelhas (UFMG-MHNJB: polinizada por abelhas; Embrapa p. 500; Plantas do Pantanal: apícola). pets: listas ASPCA de plantas tóxicas para cães e para gatos (seção Toxic de Adam-and-Eve a Yucca) e tabela MSD Vet (Abrus precatorius a Zamia pumila) reconsultadas em 21/12/2026: Tabebuia, Handroanthus e Bignoniaceae ausentes; o gênero não tem parente tóxico conhecido nas listas → sem_relatos mantido. Fotos: as 5 mostram a planta (flores brancas a rosadas, árvore florida). Mudanças: só ajustes de texto em 'local' (SP conferido pelo PDF; Cemig 'inverno' cobre ago–set). Nenhum valor mudou. DIVERGENTE: porte_m — manuais de arborização: SP 7–12 m e Curitiba médio (8–12 m) → 12 m; Cemig 2011 (p. 57) e Guia CPFL (PDF p. 22) 15 m; Guia de recomposição do Cerrado (p. 500) 7–16 m; Plantas do Pantanal 5–10 m; na natureza até 25 m (Plantas para o Futuro CO, p. 1071); UFMG-MHNJB: pequeno a médio porte. DIVERGENTE: calcada — Guia CPFL (PDF p. 22) põe o ipê-branco só entre as 'indicadas para plantio em praças e parques' (altura média 15 m, e o chama por engano de 'origem exótica'); mantido 'apta' porque SP (Anexo I, lista de calçada), Curitiba (Quadro 6, plantio viário, e Caderno de encargos, Anexo 4, médio porte — mesma prefeitura) e Cemig 2011 o indicam explicitamente para calçada/passeio; o critério da CPFL é a altura de 15 m frente à fiação. Com 12 m (médio), os manuais SP e Cemig 2022 não admitem porte médio sob rede: sob_fiacao continua sem_dados (Plantas para o Futuro CO p. 1072, citando Lorenzi 1992, diz que não interfere com a fiação, mas não é manual de arborização). DIVERGENTE: crescimento — Guia de recomposição: moderado; Plantas do Pantanal (PDF p. 57) e Plantas para o Futuro CO (p. 1073, citando Lorenzi 2008) dizem crescimento rápido da muda e no campo, mas o mesmo capítulo (p. 1072, citando Lorenzi 1992) diz que plantada 'cresce pouco'. Mantido 'medio' (uma_fonte). Floração: Plantas do Pantanal dá set–dez no Pantanal, após as primeiras chuvas. rega sem_dados ('seletiva xerófita' usado só em solo). Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro CO (p. 1075) diz que não está em listas de ameaçadas. Invasora: busca rápida na web não achou registro de T. roseoalba invasora fora da área natural (só de T. rosea e T. heterophylla, outras espécies); alertas continua sem_dados. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). tipo = arvore confere com a Flora do Brasil (catálogo: Árvore). Conferidas na fonte e mantidas todas as citações: luz (Plantas para o Futuro CO p. 1072–1073: heliófila, mudas com alta plasticidade à luz; Guia de recomposição do Cerrado p. 500 e p. 812: tolerância à sombra parcial), porte_m 12 m (Manual SP Anexo I p. 66 [68] e p. 90 [92]: 7–12 m; PMAU Curitiba Quadro 6 p. 143 [141]: médio, conferido pela posição da coluna no PDF, 8–12 m), calcada apta (SP Tab. 05 p. 30 [32] e Anexo I, lista de calçada; Curitiba Quadro 6, plantio viário; Cemig 2011 p. 57 [56]: passeios e canteiros), crescimento, solo (linha 'seletiva xerófita' e floração ago–out da tabela SP p. 91 [93] conferidas pelo layout do PDF), propagação, floração, frutificação, abelhas (UFMG-MHNJB: polinizada por abelhas; Embrapa p. 500; Plantas do Pantanal: apícola). pets: listas ASPCA de plantas tóxicas para cães e para gatos (seção Toxic de Adam-and-Eve a Yucca) e tabela MSD Vet (Abrus precatorius a Zamia pumila) reconsultadas em 21/12/2026: Tabebuia, Handroanthus e Bignoniaceae ausentes; o gênero não tem parente tóxico conhecido nas listas → sem_relatos mantido. Fotos: as 5 mostram a planta (flores brancas a rosadas, árvore florida). Mudanças: só ajustes de texto em 'local' (SP conferido pelo PDF; Cemig 'inverno' cobre ago–set). Nenhum valor mudou. DIVERGENTE: porte_m — manuais de arborização: SP 7–12 m e Curitiba médio (8–12 m) → 12 m; Cemig 2011 (p. 57) e Guia CPFL (PDF p. 22) 15 m; Guia de recomposição do Cerrado (p. 500) 7–16 m; Plantas do Pantanal 5–10 m; na natureza até 25 m (Plantas para o Futuro CO, p. 1071); UFMG-MHNJB: pequeno a médio porte. DIVERGENTE: calcada — Guia CPFL (PDF p. 22) põe o ipê-branco só entre as 'indicadas para plantio em praças e parques' (altura média 15 m, e o chama por engano de 'origem exótica'); mantido 'apta' porque SP (Anexo I, lista de calçada), Curitiba (Quadro 6, plantio viário, e Caderno de encargos, Anexo 4, médio porte — mesma prefeitura) e Cemig 2011 o indicam explicitamente para calçada/passeio; o critério da CPFL é a altura de 15 m frente à fiação. Com 12 m (médio), os manuais SP e Cemig 2022 não admitem porte médio sob rede: sob_fiacao continua sem_dados (Plantas para o Futuro CO p. 1072, citando Lorenzi 1992, diz que não interfere com a fiação, mas não é manual de arborização). DIVERGENTE: crescimento — Guia de recomposição: moderado; Plantas do Pantanal (PDF p. 57) e Plantas para o Futuro CO (p. 1073, citando Lorenzi 2008) dizem crescimento rápido da muda e no campo, mas o mesmo capítulo (p. 1072, citando Lorenzi 1992) diz que plantada 'cresce pouco'. Mantido 'medio' (uma_fonte). Floração: Plantas do Pantanal dá set–dez no Pantanal, após as primeiras chuvas. rega sem_dados ('seletiva xerófita' usado só em solo). Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro CO (p. 1075) diz que não está em listas de ameaçadas. Invasora: busca rápida na web não achou registro de T. roseoalba invasora fora da área natural (só de T. rosea e T. heterophylla, outras espécies); alertas continua sem_dados. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o Botanical Dermatology Database (bodd-bignoniaceae) diz que muitas Tabebuia têm lapachol e desoxilapachol, que causam dermatite de contato; nada achado sobre esta espécie nem sobre cães e gatos. alertas: incluída a largura mínima de calçada (Curitiba, Tabela 31), porque a árvore está como apta e é de porte médio.\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Cuiabá aceita a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "ipê-do-cerrado",

@@ -130,6 +130,18 @@
       {
         "fonte_id": "rio-fpj-norma-plantio-anexos",
         "local": "pdf p. 10, Anexo VII, Tabela 1 — Espécies para plantio em calçadas, Porte Pequeno (até 5 m): Eugenia pyriformis, uvaia (página só em imagem; conferida na imagem extraída do PDF)"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçadas com mais de 2 m de largura"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 55: Anexo 01, espécies adequadas para calçadas: permitida: sim"
+      },
+      {
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 89: Anexo II, lista de espécies: aplicação em passeio público (PP)"
       }
     ],
     "confianca": "confirmado"
@@ -140,9 +152,13 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "PDF p. 30 — Tabela 05 potencial"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -295,18 +311,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats' (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Eugenia pyriformis e o gênero Eugenia ausentes; de Myrtaceae só Eucalyptus e Callistemon"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Eugenia, uvaia e qualquer Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -353,6 +360,10 @@
       {
         "tipo": "outro",
         "texto": "Os frutos podem ser atacados por moscas-das-frutas, e a árvore, por formigas-cortadeiras."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Os frutos caídos são perigosos para ovelhas: em Santa Catarina, animais que comeram muitos deles tiveram convulsões, e a maioria morreu. Onde há ovelhas, cerque a área enquanto houver frutos no chão."
       }
     ],
     "citacoes": [
@@ -363,13 +374,17 @@
       {
         "fonte_id": "plantas-futuro-sul",
         "local": "p. 169 — ataque de formigas-cortadeiras e das moscas-das-frutas Anastrepha fraterculus e A. obliqua"
+      },
+      {
+        "fonte_id": "emmerich-2014-eugenia-uvalha-ovinos",
+        "local": "resumo e texto: surtos em ovinos de 2009 a 2013 no Oeste e no Planalto de SC, reproduzidos com frutos maduros; os casos pararam depois de isolar a área com cerca (a fonte usa o sinônimo Eugenia uvalha)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "revisão independente em 20/12/2026: conferidas todas as citações nas fontes (biblioteca: embrapa-arboreas-v4 pp. 547–553, embrapa-plantas-do-pantanal-1994 p. 217, plantas-futuro-sul pp. 167–169, embrapa-guia-mudas p. 111, sp-arborizacao pp. 32 e 72; web: esalq-spr31-mirtaceas pp. 47–49 do PDF baixado de novo; rio-fpj-norma-plantio-anexos pdf p. 10, conferida na imagem da tabela — uvaia em Porte Pequeno, flor branca, Ago/Set; atlantic-frugivory relido no .rda do atlanticr — único registro de ave é Penelope superciliaris, ID 2014; listas ASPCA cães/gatos e tabela MSD baixadas de novo — Eugenia ausente, de Myrtaceae só Eucalyptus e Callistemon na ASPCA). Nenhum valor alterado; nada rebaixado. Não é ameaçada (ausente de ameacadas.csv) nem há registro confiável de invasora. Fotos: as 5 mostram a planta (folhas, tronco, frutos). Observações: Embrapa v4 chama a espécie de esciófila e no mesmo trecho manda plantar a pleno sol; Plantas para o Futuro (heliófita) e Pantanal (sol ou meia sombra) sustentam o valor atual. DIVERGENTE: porte_m/calcada — Embrapa v4, guia de mudas e Plantas para o Futuro dão até 15 m; ESALQ e SP (Anexo I) dão 6–13 m e SP a classifica como médio porte; o Rio a lista como pequeno porte (até 5 m) e o Pantanal descreve arbusto de 0,3–4 m (há variedade anã de ~1,5 m). Mantido 15 m, o valor mais conservador para calçada. Também: o guia da CPFL a indica só para praças e parques e o PMAU de Curitiba só para canteiro central/condições especiais, sem dizer que não serve para calçada; calcada 'apta' mantida pelas indicações explícitas de SP e do Rio.\nFechamento (21/12/2026): porte_m 15 → 13 m (uma_fonte), pela regra de porte em cultivo: os manuais de arborização urbana têm prioridade sobre a altura na natureza e, quando divergem, vale o maior valor. Manuais: sp-arborizacao Anexo I pdf p. 70 (porte médio, 6-13 m; o quadro da pdf p. 78 dá 6-8 m); cpfl-guia-arborizacao pdf p. 24 (altura média 10 m, praças e parques); curitiba-pmau-2026 Quadro 7 (porte médio, 8-12 m); rio-fpj-norma-plantio-anexos pdf p. 10 (porte pequeno, até 5 m). Maior = 13 m (SP). As citações de altura na natureza (embrapa-arboreas-v4, embrapa-guia-mudas, plantas-futuro-sul, até 15 m) saíram de porte_m. DIVERGENTE: porte_m — na natureza até 15 m (Embrapa Arbóreas v4 p. 548, Guia de mudas p. 111, Plantas para o Futuro Sul p. 167); em cultivo urbano 5 a 13 m conforme o manual. calcada 'apta' conferida e mantida (SP Tabela 05 e Anexo I, Rio Anexo VII Tabela 1, ambas listas de calçada); com 13 m o site só a aceita em calçada sem fiação e com ≥ 5 m. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/766752247, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente em 20/12/2026: conferidas todas as citações nas fontes (biblioteca: embrapa-arboreas-v4 pp. 547–553, embrapa-plantas-do-pantanal-1994 p. 217, plantas-futuro-sul pp. 167–169, embrapa-guia-mudas p. 111, sp-arborizacao pp. 32 e 72; web: esalq-spr31-mirtaceas pp. 47–49 do PDF baixado de novo; rio-fpj-norma-plantio-anexos pdf p. 10, conferida na imagem da tabela — uvaia em Porte Pequeno, flor branca, Ago/Set; atlantic-frugivory relido no .rda do atlanticr — único registro de ave é Penelope superciliaris, ID 2014; listas ASPCA cães/gatos e tabela MSD baixadas de novo — Eugenia ausente, de Myrtaceae só Eucalyptus e Callistemon na ASPCA). Nenhum valor alterado; nada rebaixado. Não é ameaçada (ausente de ameacadas.csv) nem há registro confiável de invasora. Fotos: as 5 mostram a planta (folhas, tronco, frutos). Observações: Embrapa v4 chama a espécie de esciófila e no mesmo trecho manda plantar a pleno sol; Plantas para o Futuro (heliófita) e Pantanal (sol ou meia sombra) sustentam o valor atual. DIVERGENTE: porte_m/calcada — Embrapa v4, guia de mudas e Plantas para o Futuro dão até 15 m; ESALQ e SP (Anexo I) dão 6–13 m e SP a classifica como médio porte; o Rio a lista como pequeno porte (até 5 m) e o Pantanal descreve arbusto de 0,3–4 m (há variedade anã de ~1,5 m). Mantido 15 m, o valor mais conservador para calçada. Também: o guia da CPFL a indica só para praças e parques e o PMAU de Curitiba só para canteiro central/condições especiais, sem dizer que não serve para calçada; calcada 'apta' mantida pelas indicações explícitas de SP e do Rio.\nFechamento (21/12/2026): porte_m 15 → 13 m (uma_fonte), pela regra de porte em cultivo: os manuais de arborização urbana têm prioridade sobre a altura na natureza e, quando divergem, vale o maior valor. Manuais: sp-arborizacao Anexo I pdf p. 70 (porte médio, 6-13 m; o quadro da pdf p. 78 dá 6-8 m); cpfl-guia-arborizacao pdf p. 24 (altura média 10 m, praças e parques); curitiba-pmau-2026 Quadro 7 (porte médio, 8-12 m); rio-fpj-norma-plantio-anexos pdf p. 10 (porte pequeno, até 5 m). Maior = 13 m (SP). As citações de altura na natureza (embrapa-arboreas-v4, embrapa-guia-mudas, plantas-futuro-sul, até 15 m) saíram de porte_m. DIVERGENTE: porte_m — na natureza até 15 m (Embrapa Arbóreas v4 p. 548, Guia de mudas p. 111, Plantas para o Futuro Sul p. 167); em cultivo urbano 5 a 13 m conforme o manual. calcada 'apta' conferida e mantida (SP Tabela 05 e Anexo I, Rio Anexo VII Tabela 1, ambas listas de calçada); com 13 m o site só a aceita em calçada sem fiação e com ≥ 5 m. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/766752247, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo: os frutos intoxicaram e mataram ovinos em Santa Catarina, e a doença foi reproduzida em experimento (Emmerich et al. 2014, Pesq. Vet. Bras. 34(5)). O artigo usa Eugenia uvalha, sinônimo de E. pyriformis na Flora do Brasil. Não virou toxica porque a fonte só trata de ovinos, não de cães, gatos ou animais em geral; não há relato em pessoas, que comem o fruto. Segue ausente das listas da ASPCA e do MSD (refeitas hoje).\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor.",
   "nomes_populares": [
     {
       "nome": "eucaliptinho",

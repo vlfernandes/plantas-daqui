@@ -121,15 +121,20 @@
       },
       {
         "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
-        "local": "PDF p. 101-102, Tabela 18: espécies com potencial para uso urbano em vias públicas e áreas verdes"
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -285,7 +290,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram baixadas de novo e conferidas no local indicado (a página do Rio é imagem e foi lida a olho). Nenhum valor de campo mudou. MUDANÇAS: luz — saiu a citação da Embrapa (tolerância à sombra na mata não é indicação de cultivo); fica só o jardim botânico Fairchild (Flórida), que indica sol da manhã. alertas — saiu a citação da Embrapa, que só lista os nomes 'pau-fedorento' e 'castanha-fedorenta' sem dizer que o cheiro é da madeira; o NYBG diz. calcada — na citação da Goeldi ficou só a Tabela 18 (o item c da p. 106 trata de vias estreitas sob rede elétrica). resumo — tamanho da flor (9-15 cm, NYBG) e 'calçadas largas', por causa do porte médio. FOTOS: entrou como principal uma flor aberta com folhas (observação 190008738, Guiana Francesa), mais uma de frutos (339532333) e uma de ramos com frutos e botões (341061815), ambas do Suriname; saíram duas repetitivas da observação 317066736. Todas com grau de pesquisa e licença conferidos na API. Nenhuma foto livre mostra bem a árvore inteira. DIVERGENTE: porte_m — Rio 5-10 m; Goeldi 6-10 m na descrição, mas classe pequena (até 6 m) na Tabela 3; Embrapa 8 m em cultivo; na natureza, 22 m (NYBG) a 30 m (Embrapa). Fica 10, limite superior do manual. DIVERGENTE: sob_fiacao — a Goeldi (PDF p. 106) prefere sob rede elétrica as espécies de pequeno porte da Tabela 3, onde está a jeniparana, e reconhece (p. 107) que algumas passam de 6 m e pedem poda para conter a altura; mas a mesma obra lhe dá 6-10 m e o Rio a põe no porte médio. Por cautela, sem_dados. DIVERGENTE: crescimento — Goeldi classifica como médio; Useful Tropical Plants (base não institucional, não usada como fonte), segundo a extração, diz lento. DIVERGENTE: floracao_meses e frutificacao_meses — na várzea perto de Manaus floresce e frutifica de fevereiro a setembro (NYBG, citando Schöngart et al. 2002); nas Guianas os frutos aparecem de janeiro a maio. DIVERGENTE: frutifera — a matriz da Goeldi classifica o fruto como alimento da fauna; Ceres, NYBG e Embrapa registram consumo por pessoas. pets: gênero e espécie ausentes das listas da ASPCA (cães e gatos) e do MSD, mas Vellard (1939, https://archive.org/download/biostor-270291/biostor-270291.pdf, p. 499 e seguintes) cita 'Gustavia brasilena' e, com dúvida, G. augusta como veneno de pesca fraco, com princípios acres ou eméticos; pela regra da rodada, sem_dados. Não consta de ameacadas.csv (há outras três do gênero); nenhum registro de invasão encontrado. abelhas: observações na Guiana Francesa.",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram baixadas de novo e conferidas no local indicado (a página do Rio é imagem e foi lida a olho). Nenhum valor de campo mudou. MUDANÇAS: luz — saiu a citação da Embrapa (tolerância à sombra na mata não é indicação de cultivo); fica só o jardim botânico Fairchild (Flórida), que indica sol da manhã. alertas — saiu a citação da Embrapa, que só lista os nomes 'pau-fedorento' e 'castanha-fedorenta' sem dizer que o cheiro é da madeira; o NYBG diz. calcada — na citação da Goeldi ficou só a Tabela 18 (o item c da p. 106 trata de vias estreitas sob rede elétrica). resumo — tamanho da flor (9-15 cm, NYBG) e 'calçadas largas', por causa do porte médio. FOTOS: entrou como principal uma flor aberta com folhas (observação 190008738, Guiana Francesa), mais uma de frutos (339532333) e uma de ramos com frutos e botões (341061815), ambas do Suriname; saíram duas repetitivas da observação 317066736. Todas com grau de pesquisa e licença conferidos na API. Nenhuma foto livre mostra bem a árvore inteira. DIVERGENTE: porte_m — Rio 5-10 m; Goeldi 6-10 m na descrição, mas classe pequena (até 6 m) na Tabela 3; Embrapa 8 m em cultivo; na natureza, 22 m (NYBG) a 30 m (Embrapa). Fica 10, limite superior do manual. DIVERGENTE: sob_fiacao — a Goeldi (PDF p. 106) prefere sob rede elétrica as espécies de pequeno porte da Tabela 3, onde está a jeniparana, e reconhece (p. 107) que algumas passam de 6 m e pedem poda para conter a altura; mas a mesma obra lhe dá 6-10 m e o Rio a põe no porte médio. Por cautela, sem_dados. DIVERGENTE: crescimento — Goeldi classifica como médio; Useful Tropical Plants (base não institucional, não usada como fonte), segundo a extração, diz lento. DIVERGENTE: floracao_meses e frutificacao_meses — na várzea perto de Manaus floresce e frutifica de fevereiro a setembro (NYBG, citando Schöngart et al. 2002); nas Guianas os frutos aparecem de janeiro a maio. DIVERGENTE: frutifera — a matriz da Goeldi classifica o fruto como alimento da fauna; Ceres, NYBG e Embrapa registram consumo por pessoas. pets: gênero e espécie ausentes das listas da ASPCA (cães e gatos) e do MSD, mas Vellard (1939, https://archive.org/download/biostor-270291/biostor-270291.pdf, p. 499 e seguintes) cita 'Gustavia brasilena' e, com dúvida, G. augusta como veneno de pesca fraco, com princípios acres ou eméticos; pela regra da rodada, sem_dados. Não consta de ameacadas.csv (há outras três do gênero); nenhum registro de invasão encontrado. abelhas: observações na Guiana Francesa.\nAuditoria de risco (23/12/2026): calcada: mesmo valor, confirmado → uma_fonte; saiu o guia do Goeldi, que só fala em potencial para vias públicas e áreas verdes; fica a lista de calçadas do Rio.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → true, por Museu Goeldi.",
   "nomes_populares": [
     {
       "nome": "pau-fedorento",

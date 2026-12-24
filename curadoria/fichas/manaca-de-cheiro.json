@@ -67,9 +67,38 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno",
+      "meia_sombra",
+      "sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-00531308-brunfelsia-uniflora",
+        "local": "etiqueta de coleta: arbusto de cerca de 2,5 m, heliófilo (planta de sol), cultivado no arboreto (planta cultivada; é o lugar onde estava, não recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "bhcb-77081-brunfelsia-hopeana",
+        "local": "etiqueta de coleta: a pleno sol, cultivada, uso ornamental, cerca de 2 m; registrada como B. hopeana, sinônimo na Flora (planta cultivada; é o lugar onde estava, não recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "ufrn-21120-brunfelsia-uniflora",
+        "local": "etiqueta de coleta: arvoreta de 2 m, semi-umbrófila (de meia-sombra) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00461154-brunfelsia-uniflora",
+        "local": "etiqueta de coleta: arbusto semi-umbrófilo (de meia-sombra) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "bhcb-191895-brunfelsia-uniflora",
+        "local": "etiqueta de coleta: arbusto de cerca de 1 m, ciófilo (de sombra), em floresta (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00461116-brunfelsia-uniflora",
+        "local": "etiqueta de coleta: arbusto ciófilo (de sombra), crescia na floresta (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -106,6 +135,18 @@
       {
         "fonte_id": "ifs-arborizacao-urbana-2016",
         "local": "PDF p. 44-45 (p. 42-43 impressas), lista 'Árvores nativas de pequeno porte' (3-6 m de altura, copa < 4 m), 'indicada para plantio em calçadas estreitas e canteiros centrais de avenidas': manacá-de-cheiro (Brunfelsia uniflora)"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, a: espécies para calçada do lado com redes, até 5 m de altura"
+      },
+      {
+        "fonte_id": "cubatao-plano-arborizacao",
+        "local": "p. 64: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+      },
+      {
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 88: Anexo II, lista de espécies: aplicação em passeio público (PP)"
       }
     ],
     "confianca": "confirmado"
@@ -234,7 +275,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Planta tóxica se ingerida, inclusive as folhas; mantenha longe de cães, gatos e animais de criação."
+        "texto": "Planta tóxica se ingerida, inclusive as folhas; mantenha longe de cães, gatos e animais de criação. Por isso, Salvador e Clevelândia (PR) não a recomendam na rua, embora outras cidades a indiquem para calçada."
       }
     ],
     "citacoes": [
@@ -245,10 +286,18 @@
       {
         "fonte_id": "carvalho-2018-brunfelsia-camundongos",
         "local": "resumo e introdução: B. uniflora relatada como causa de sinais nervosos em jumentos, bovinos e pequenos ruminantes; estudos experimentais mostraram que as folhas são tóxicas para ovinos e jumentos; saponinas das folhas mataram todos os camundongos tratados"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 139: planta tóxica entre as que não devem ser plantadas em vias públicas"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 9 e 10: Brunfelsia uniflora entre as espécies tóxicas, não indicadas para a arborização urbana"
       }
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026. Confirmados na fonte: porte_m 6 (IFS PDF p. 44-45, lista 'Árvores nativas de pequeno porte', 3-6 m, 'indicada para plantio em calçadas estreitas'); calcada apta (IFS + CPFL p. 19, guia viário, 'lado oposto à rede elétrica', altura média 3 m); sob_fiacao false (CPFL); vaso_ou_chao ambos (UFSCar 2025, introdução); propagacao estaquia (UFSCar + Sousa 2023/UFPR, grupos distintos); floração/frutificação (Plowman 1998, Tabela 7, PDF p. 131: SE flor out-nov, fruto fev-abr; NE flor dez-abr, fruto fev-mai); borboletas (SP Cidade Amiga da Fauna, PDF p. 96); pets toxica (ASPCA lista o gênero Brunfelsia inteiro como tóxico a cães, gatos e cavalos; Carvalho 2018 mostra folhas de B. uniflora tóxicas a ovinos e jumentos — animais domésticos, não cães/gatos; MSD lista só B. pauciflora, não citada). Mudanças: resumo reescrito (tirado 'calçadas estreitas': com porte de 6 m o site a trata como porte médio, e a CPFL manda plantar do lado sem fiação); locais corrigidos — UFSCar não diz que a semente é limitada (afirmação removida); Sousa 2023 tem título sobre B. pauciflora mas compara B. uniflora; Carvalho não menciona Piauí no trecho conferido. DIVERGENTE: porte_m — 6 m é o limite superior da faixa do IFS (regra de 20/12/2026, maior valor entre manuais); CPFL dá altura média de 3 m, Plowman (p. 113 impressa / PDF p. 127) descreve arbusto de 0,5-3 m e UFSCar (seção 4.1) 'até 3 m'. luz segue sem_dados: só lojas e blogs (sol pleno a meia-sombra); Plowman descreve hábitat de sub-bosque e capoeiras, sem recomendação de cultivo. Fotos: as 5 mostram flores/folhas de Brunfelsia. Não ameaçada (só B. rupestris na Portaria MMA 1.783/2026); nenhum registro de invasora encontrado. Curitiba PMAU (p. 87 e 297) usa 'manacá'; demais fontes usam 'manacá-de-cheiro'.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/26058214, escolhida a olho entre as da ficha."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026. Confirmados na fonte: porte_m 6 (IFS PDF p. 44-45, lista 'Árvores nativas de pequeno porte', 3-6 m, 'indicada para plantio em calçadas estreitas'); calcada apta (IFS + CPFL p. 19, guia viário, 'lado oposto à rede elétrica', altura média 3 m); sob_fiacao false (CPFL); vaso_ou_chao ambos (UFSCar 2025, introdução); propagacao estaquia (UFSCar + Sousa 2023/UFPR, grupos distintos); floração/frutificação (Plowman 1998, Tabela 7, PDF p. 131: SE flor out-nov, fruto fev-abr; NE flor dez-abr, fruto fev-mai); borboletas (SP Cidade Amiga da Fauna, PDF p. 96); pets toxica (ASPCA lista o gênero Brunfelsia inteiro como tóxico a cães, gatos e cavalos; Carvalho 2018 mostra folhas de B. uniflora tóxicas a ovinos e jumentos — animais domésticos, não cães/gatos; MSD lista só B. pauciflora, não citada). Mudanças: resumo reescrito (tirado 'calçadas estreitas': com porte de 6 m o site a trata como porte médio, e a CPFL manda plantar do lado sem fiação); locais corrigidos — UFSCar não diz que a semente é limitada (afirmação removida); Sousa 2023 tem título sobre B. pauciflora mas compara B. uniflora; Carvalho não menciona Piauí no trecho conferido. DIVERGENTE: porte_m — 6 m é o limite superior da faixa do IFS (regra de 20/12/2026, maior valor entre manuais); CPFL dá altura média de 3 m, Plowman (p. 113 impressa / PDF p. 127) descreve arbusto de 0,5-3 m e UFSCar (seção 4.1) 'até 3 m'. luz segue sem_dados: só lojas e blogs (sol pleno a meia-sombra); Plowman descreve hábitat de sub-bosque e capoeiras, sem recomendação de cultivo. Fotos: as 5 mostram flores/folhas de Brunfelsia. Não ameaçada (só B. rupestris na Portaria MMA 1.783/2026); nenhum registro de invasora encontrado. Curitiba PMAU (p. 87 e 297) usa 'manacá'; demais fontes usam 'manacá-de-cheiro'.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/26058214, escolhida a olho entre as da ficha. | Resgate (23/12/2026): luz sem_dados → sol_pleno, meia_sombra e sombra, duas etiquetas de herbário para cada valor. DIVERGENTE: luz — a maioria das etiquetas da mata diz ciófila ou umbrófila (de sombra), mas no arboreto do JBRJ e no parque do IAC a planta cultivada estava ao sol, e há silvestres heliófilas (RB00461130, RB01489761); entendido como planta que aceita os três. Com isso a ficha tem todos os campos obrigatórios.\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Cuiabá aceita a espécie sob a rede; ficou o valor mais cauteloso. DIVERGENTE: calcada — Salvador e Clevelândia não a recomendam na rua, por ser tóxica; IFS (Sergipe), CPFL, Cuiabá, Cubatão e Campo Bom a indicam. Fica apta por decisão da coordenação, com a recusa no alerta."
 }

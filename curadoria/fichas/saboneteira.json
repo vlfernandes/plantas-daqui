@@ -118,9 +118,25 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Tabela 05 (espécies de médio porte para calçada), Consagradas, coluna M 2, PDF p. 30 [impressa 32]; Anexo I, lista de árvores indicadas para arborização de calçada, PDF p. 66"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 46: indicada para calçada de 1,5 a 2,0 m, com ou sem fiação"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 109: ficha da espécie, indicada para ruas (o manual pede passeio de pelo menos 1,5 m)"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": false,
@@ -128,9 +144,21 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Tabela 05 (médio porte), PDF p. 30; Tabela 02, PDF p. 25 [impressa 27]: sob rede convencional ou compacta não isolada só porte G ou P; médio porte (M) só com rede ausente ou compacta isolada"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 3 e 6: sob fiação aérea, só pequeno porte; a espécie está em médio porte"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 5: coluna de fiação nas calçadas: sem"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -296,8 +324,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). Conferidos na fonte e mantidos: porte_m 9 m e calcada apta (SP, Anexo I de calçada PDF p. 66, consagrada, médio porte 5-9 m; Tabela 05 PDF p. 30, coluna M 2; Anexo II PDF p. 94 repete 5-9 m); sob_fiacao false (SP Tabela 02 PDF p. 25: médio porte só sem rede ou com rede compacta isolada); luz meia_sombra (Espécies Arbóreas v5 p. 495; Guia do Cerrado p. 784/832, legenda p. 834 'Sim = tolerante em todo o ciclo de vida'); crescimento, solo, propagacao, floração, frutificação, frutifera, abelhas (tiúba, p. 492), aves (periquito, Plantas do Pantanal p. 262 = PDF p. 260) e alertas conferem com as citações. O calendário de sementes do Pantanal 2018 foi baixado e confere (saboneteira em jan, fev, nov e dez; quadro PDF p. 38), mas só sustenta nov-dez da faixa set-dez. Fotos: as 5 mostram a planta (flores e frutos), licenças cc-by/cc0. MUDADO: pets sem_relatos -> sem_dados. Conferi as listas completas: ASPCA cães (985 nomes) e gatos (983), 22/12/2026, sem Sapindus (Sapindaceae só Aesculus glabra tóxica, Acer ginnala e A. rubrum não tóxicas); MSD (pt, tabela de Abrus precatorius a Zamia) sem Sapindus/Sapindaceae. Mas a própria espécie tem relato de toxicidade: sementes 'altamente tóxicas (venenosas)' (Espécies Arbóreas v5 p. 492), fruto tóxico para peixe e para o homem e suspeita de tóxica para bovino (Plantas do Pantanal p. 262); 'sem relatos' seria enganoso, e não há fonte veterinária confiável que afirme toxicidade para cães/gatos para marcar 'toxica'. DIVERGENTE: pets — listas ASPCA/MSD não citam a espécie; Embrapa/Plantas do Pantanal dizem sementes/frutos venenosos para pessoas e suspeitos para gado; mantido sem_dados (conservador). MUDADO: resumo (tirei 'dá boa sombra', não dito pelas fontes; frutos 'venenosos' conforme as fontes). DIVERGENTE: luz — Espécies Arbóreas v5 p. 495: luz difusa/esciófila quando jovem e inadequada a céu aberto; mas p. 494: secundária inicial ou clímax exigente em luz, e o manual de SP a indica para calçada (sol); mantido só meia_sombra. DIVERGENTE: porte_m — Espécies Arbóreas v5 p. 492: até ~16 m; Guia do Cerrado p. 784: 5-20 m; Plantas do Pantanal: 3-12 m; vale o manual de SP (cultivo urbano). DIVERGENTE: crescimento — Espécies Arbóreas v5 p. 495 lento (poucos dados); Guia do Cerrado p. 784/832 moderado; mantido lento. DIVERGENTE: solo — Guia do Cerrado diz bem-drenado fértil; Espécies Arbóreas p. 496 diz que suporta inundação e solos excessivamente úmidos; mantidos 'fértil' (Pantanal + Cerrado), 'argiloso' e 'tolera solo úmido'. Não consta em curadoria/pesquisa/ameacadas.csv; busca web não achou avaliação de risco de invasão (EPPO só registra ocorrência; CABI/invasive.org não a lista como invasora na América do Norte). Curitiba PMAU 2026 cita 'saboeiro' só em inventário e no Anexo R (espécies mais produzidas), sem porte. rega, vaso_ou_chao, poda, suporte e borboletas sem fonte. Nenhuma fonte nova (nada em fontes.d/saboneteira-revisao.yaml).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (22/12/2026). Conferidos na fonte e mantidos: porte_m 9 m e calcada apta (SP, Anexo I de calçada PDF p. 66, consagrada, médio porte 5-9 m; Tabela 05 PDF p. 30, coluna M 2; Anexo II PDF p. 94 repete 5-9 m); sob_fiacao false (SP Tabela 02 PDF p. 25: médio porte só sem rede ou com rede compacta isolada); luz meia_sombra (Espécies Arbóreas v5 p. 495; Guia do Cerrado p. 784/832, legenda p. 834 'Sim = tolerante em todo o ciclo de vida'); crescimento, solo, propagacao, floração, frutificação, frutifera, abelhas (tiúba, p. 492), aves (periquito, Plantas do Pantanal p. 262 = PDF p. 260) e alertas conferem com as citações. O calendário de sementes do Pantanal 2018 foi baixado e confere (saboneteira em jan, fev, nov e dez; quadro PDF p. 38), mas só sustenta nov-dez da faixa set-dez. Fotos: as 5 mostram a planta (flores e frutos), licenças cc-by/cc0. MUDADO: pets sem_relatos -> sem_dados. Conferi as listas completas: ASPCA cães (985 nomes) e gatos (983), 22/12/2026, sem Sapindus (Sapindaceae só Aesculus glabra tóxica, Acer ginnala e A. rubrum não tóxicas); MSD (pt, tabela de Abrus precatorius a Zamia) sem Sapindus/Sapindaceae. Mas a própria espécie tem relato de toxicidade: sementes 'altamente tóxicas (venenosas)' (Espécies Arbóreas v5 p. 492), fruto tóxico para peixe e para o homem e suspeita de tóxica para bovino (Plantas do Pantanal p. 262); 'sem relatos' seria enganoso, e não há fonte veterinária confiável que afirme toxicidade para cães/gatos para marcar 'toxica'. DIVERGENTE: pets — listas ASPCA/MSD não citam a espécie; Embrapa/Plantas do Pantanal dizem sementes/frutos venenosos para pessoas e suspeitos para gado; mantido sem_dados (conservador). MUDADO: resumo (tirei 'dá boa sombra', não dito pelas fontes; frutos 'venenosos' conforme as fontes). DIVERGENTE: luz — Espécies Arbóreas v5 p. 495: luz difusa/esciófila quando jovem e inadequada a céu aberto; mas p. 494: secundária inicial ou clímax exigente em luz, e o manual de SP a indica para calçada (sol); mantido só meia_sombra. DIVERGENTE: porte_m — Espécies Arbóreas v5 p. 492: até ~16 m; Guia do Cerrado p. 784: 5-20 m; Plantas do Pantanal: 3-12 m; vale o manual de SP (cultivo urbano). DIVERGENTE: crescimento — Espécies Arbóreas v5 p. 495 lento (poucos dados); Guia do Cerrado p. 784/832 moderado; mantido lento. DIVERGENTE: solo — Guia do Cerrado diz bem-drenado fértil; Espécies Arbóreas p. 496 diz que suporta inundação e solos excessivamente úmidos; mantidos 'fértil' (Pantanal + Cerrado), 'argiloso' e 'tolera solo úmido'. Não consta em curadoria/pesquisa/ameacadas.csv; busca web não achou avaliação de risco de invasão (EPPO só registra ocorrência; CABI/invasive.org não a lista como invasora na América do Norte). Curitiba PMAU 2026 cita 'saboeiro' só em inventário e no Anexo R (espécies mais produzidas), sem porte. rega, vaso_ou_chao, poda, suporte e borboletas sem fonte. Nenhuma fonte nova (nada em fontes.d/saboneteira-revisao.yaml).\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Recife, Museu Goeldi e Embu das Artes aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "sabonete",

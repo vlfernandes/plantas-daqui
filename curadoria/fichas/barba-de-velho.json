@@ -197,18 +197,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic to Dogs' (dogs-plant-list) e 'Plants Toxic to Cats' (cats-plant-list), seção de tóxicas lida até 'Yucca', consultadas em 22/12/2026: Tillandsia, Spanish moss e Bromeliaceae ausentes das tóxicas (bromélias Neoregelia/Aregelia aparecem só como não tóxicas)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (Abrus a Zamia), consultada em 22/12/2026: Tillandsia e Bromeliaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -268,8 +259,8 @@
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026: conferidos na fonte luz (USDA p. 2, NCSU, NParks), rega, porte (NCSU 'Dimensions' 10 in–3 ft), crescimento (NCSU), poda (USDA p. 2, NCSU), propagação (USDA p. 2, NCSU, NParks), alertas (Embrapa Caatinga PDF p. 109; UF/IFAS; USDA pp. 1–2; NCSU) e pets: listas completas da ASPCA para cães e gatos (seções de tóxicas sem Tillandsia nem Bromeliaceae; bromélias só entre as não tóxicas) e tabela do Manual MSD Veterinário (Abrus a Zamia, sem Tillandsia/Bromeliaceae); gênero sem parente tóxico conhecido, sem_relatos mantido. O guia USDA (cs_tius.pdf) não respondeu em plants.usda.gov; conferido na cópia arquivada pela UNT Web Archive (2013) do mesmo PDF. Fotos: as 5 mostram a planta. Mudanças: rega ganhou 2ª fonte (UF/IFAS: muito tolerante à seca) → confirmado; alerta novo invasora_fora_da_area (PIER: risco alto, citada como invasora em O‘ahu, Taiti e Raiatea); local da citação USDA em alertas corrigido. Nome: 'barba-de-velho' é usado pela Embrapa Caatinga (PDF p. 109) e pelo catálogo, e não é principal de outra ficha; a Embrapa também usa 'barba-de-bode' (PDF p. 119), principal da ficha de Aristida jubata; Plantas do Pantanal 1994 (PDF p. 66) a chama 'barba-de-pau' e diz que não ocorre no Pantanal. Não consta em ameacadas.csv. DIVERGENTE: rega — NCSU diz que ao ar livre não precisa de rega e, em interior, regar de vez em quando deixando secar; UF/IFAS diz que é muito tolerante à seca; USDA (p. 2) e NParks pedem borrifar regularmente com água morna e umidade alta (NParks marca 'Occasional Misting'). DIVERGENTE: porte_m — NCSU dá 10 in a 3 ft em cultivo (usado); Embrapa Caatinga (PDF p. 119) diz caule de até 1 m; USDA e PIER citam fios de 8 m ou mais na natureza; NParks traz 'Maximum Height 15–25 m' (provavelmente altura da hospedeira). vaso_ou_chao e solo seguem sem_dados (epífita sem raiz; USDA: não precisa de solo). Floração: USDA/NCSU/UF dão estações do hemisfério norte — não convertidas em meses. Aves/borboletas: fontes dos EUA citam aves que fazem ninho nela e Heliconius charithonia que pernoita nela, fora do contexto brasileiro — não incluídos. A ficha NCSU repete trechos do guia USDA (vida silvestre), mas luz/propagação/poda têm classificação própria.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026: conferidos na fonte luz (USDA p. 2, NCSU, NParks), rega, porte (NCSU 'Dimensions' 10 in–3 ft), crescimento (NCSU), poda (USDA p. 2, NCSU), propagação (USDA p. 2, NCSU, NParks), alertas (Embrapa Caatinga PDF p. 109; UF/IFAS; USDA pp. 1–2; NCSU) e pets: listas completas da ASPCA para cães e gatos (seções de tóxicas sem Tillandsia nem Bromeliaceae; bromélias só entre as não tóxicas) e tabela do Manual MSD Veterinário (Abrus a Zamia, sem Tillandsia/Bromeliaceae); gênero sem parente tóxico conhecido, sem_relatos mantido. O guia USDA (cs_tius.pdf) não respondeu em plants.usda.gov; conferido na cópia arquivada pela UNT Web Archive (2013) do mesmo PDF. Fotos: as 5 mostram a planta. Mudanças: rega ganhou 2ª fonte (UF/IFAS: muito tolerante à seca) → confirmado; alerta novo invasora_fora_da_area (PIER: risco alto, citada como invasora em O‘ahu, Taiti e Raiatea); local da citação USDA em alertas corrigido. Nome: 'barba-de-velho' é usado pela Embrapa Caatinga (PDF p. 109) e pelo catálogo, e não é principal de outra ficha; a Embrapa também usa 'barba-de-bode' (PDF p. 119), principal da ficha de Aristida jubata; Plantas do Pantanal 1994 (PDF p. 66) a chama 'barba-de-pau' e diz que não ocorre no Pantanal. Não consta em ameacadas.csv. DIVERGENTE: rega — NCSU diz que ao ar livre não precisa de rega e, em interior, regar de vez em quando deixando secar; UF/IFAS diz que é muito tolerante à seca; USDA (p. 2) e NParks pedem borrifar regularmente com água morna e umidade alta (NParks marca 'Occasional Misting'). DIVERGENTE: porte_m — NCSU dá 10 in a 3 ft em cultivo (usado); Embrapa Caatinga (PDF p. 119) diz caule de até 1 m; USDA e PIER citam fios de 8 m ou mais na natureza; NParks traz 'Maximum Height 15–25 m' (provavelmente altura da hospedeira). vaso_ou_chao e solo seguem sem_dados (epífita sem raiz; USDA: não precisa de solo). Floração: USDA/NCSU/UF dão estações do hemisfério norte — não convertidas em meses. Aves/borboletas: fontes dos EUA citam aves que fazem ninho nela e Heliconius charithonia que pernoita nela, fora do contexto brasileiro — não incluídos. A ficha NCSU repete trechos do guia USDA (vida silvestre), mas luz/propagação/poda têm classificação própria.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: uma revisão veterinária põe o gênero Tillandsia entre as bromélias com efeito parecido com o das plantas de oxalato, que irritam pele e boca (siroka-2023-plantas-toxicas-pets, seção 2.1). A espécie não está nas listas da ASPCA (cães e gatos, reabertas hoje), nem entre as não tóxicas. Não virou 'toxica' porque a fonte só fala do gênero.",
   "nomes_populares": [
     {
       "nome": "barba-de-pau",

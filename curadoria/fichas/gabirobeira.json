@@ -220,18 +220,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' (985 entradas) e 'to Cats' (983), páginas dogs-plant-list e cats-plant-list, consultadas em 20/12/2026: Campomanesia/guavira/gabiroba ausente (de Myrtaceae só Eucalyptus e Callistemon)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Campomanesia e a família Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -282,8 +273,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz (Embrapa p. 296/826), porte 2 m, crescimento lento, solo, propagação por semente, floração ago–nov e frutificação out–dez (Plantas para o Futuro CO p. 183-187 pdf; Leão-Araújo 2019 p. 1-3: flores 18/set–17/nov, frutos desde outubro, pico em novembro), frutífera, aves (jacus, sanhaços), alerta de moscas-das-frutas, pets sem_relatos (listas ASPCA cães/gatos e MSD conferidas: Campomanesia ausente; de Myrtaceae só Eucalyptus como tóxica, gênero diferente), tipo arbusto (Flora do Brasil), 5 fotos cc-by do iNaturalist mostrando a planta. Mudanças: (1) porte_m ganhou citação independente (Leão-Araújo 2019, plantas cultivadas 0,4–1,8 m), porque o dado do Plantas para o Futuro vem em parte de Kuhlmann (2012), coautor do guia Embrapa; (2) frutifera ganhou Leão-Araújo pelo mesmo motivo; (3) abelhas: removido 'Bombus spp.' e a citação do Plantas para o Futuro — o livro atribui Bombus como principal polinizador a Almeida et al. (2000), cujo dado é para Campomanesia spp. (gênero, não esta espécie) e o estudo de campo com C. adamantium (Nucci 2017) não registrou Bombus; abelhas rebaixado para uma_fonte; (4) resumo: 'folhas perfumadas' → 'cheiram bem quando amassadas' (como diz a fonte). Observações: Apis mellifera é exótica (Nucci 2017 diz que ela domina as flores e desloca polinizadores nativos). Mudas se desenvolvem melhor à sombra no viveiro (Plantas para o Futuro CO p. 184, Ajalla 2009), mas planta adulta não tolera sombra (Embrapa) — não é contradição. Não ameaçada (ausente de ameacadas.csv/Portaria MMA; Plantas para o Futuro CO p. 185 também diz que não consta da lista de 2014); nenhum registro de invasora encontrado.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/54341790, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz (Embrapa p. 296/826), porte 2 m, crescimento lento, solo, propagação por semente, floração ago–nov e frutificação out–dez (Plantas para o Futuro CO p. 183-187 pdf; Leão-Araújo 2019 p. 1-3: flores 18/set–17/nov, frutos desde outubro, pico em novembro), frutífera, aves (jacus, sanhaços), alerta de moscas-das-frutas, pets sem_relatos (listas ASPCA cães/gatos e MSD conferidas: Campomanesia ausente; de Myrtaceae só Eucalyptus como tóxica, gênero diferente), tipo arbusto (Flora do Brasil), 5 fotos cc-by do iNaturalist mostrando a planta. Mudanças: (1) porte_m ganhou citação independente (Leão-Araújo 2019, plantas cultivadas 0,4–1,8 m), porque o dado do Plantas para o Futuro vem em parte de Kuhlmann (2012), coautor do guia Embrapa; (2) frutifera ganhou Leão-Araújo pelo mesmo motivo; (3) abelhas: removido 'Bombus spp.' e a citação do Plantas para o Futuro — o livro atribui Bombus como principal polinizador a Almeida et al. (2000), cujo dado é para Campomanesia spp. (gênero, não esta espécie) e o estudo de campo com C. adamantium (Nucci 2017) não registrou Bombus; abelhas rebaixado para uma_fonte; (4) resumo: 'folhas perfumadas' → 'cheiram bem quando amassadas' (como diz a fonte). Observações: Apis mellifera é exótica (Nucci 2017 diz que ela domina as flores e desloca polinizadores nativos). Mudas se desenvolvem melhor à sombra no viveiro (Plantas para o Futuro CO p. 184, Ajalla 2009), mas planta adulta não tolera sombra (Embrapa) — não é contradição. Não ameaçada (ausente de ameacadas.csv/Portaria MMA; Plantas para o Futuro CO p. 185 também diz que não consta da lista de 2014); nenhum registro de invasora encontrado.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/54341790, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em outras espécies do gênero, extratos fizeram mal a animais: C. velutina em camundongos (diarreia, cólica e tremores em dose alta; Araújo et al. 2017, resumo) e C. guazumifolia em ratos (mudanças em exames de fígado e rins com doses repetidas; resumo). DIVERGENTE: pets — o extrato da casca do fruto desta espécie não deu sinais de toxicidade em ratos (repositorio.unesp.br/handle/11449/141044, visto no resumo da busca).",
   "nomes_populares": [
     {
       "nome": "gabiroba",

@@ -101,9 +101,14 @@
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 4: coluna de fiação nas calçadas: sem"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -290,7 +295,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026. Mudou: calçada de 'apta' para 'nao_recomendada'. São Paulo (Anexo I) lista o cedro só entre as espécies 'potenciais', a serem testadas em plantios futuros, e de porte gigante; Limeira o põe em áreas livres e limita a calçada a 12 m; a CPFL o indica para praças e parques. Para um leigo, 'potencial' não é indicação de calçada; ficou o valor mais conservador. Crescimento de 'rapido' para sem_dados: as fontes se contradizem. Alerta da broca ajustado ao que a Embrapa diz. Saiu o nome 'cedro-do-campão' (só em Plantas para o Futuro Sul, provável erro de grafia de 'cedro-do-campo', que ficou). DIVERGENTE: calcada — São Paulo, 'potencial' para calçada; Limeira e CPFL, áreas livres, praças e parques. DIVERGENTE: crescimento — Plantas para o Futuro Sul e UFMG: rápido; Guia do Cerrado p. 710: lento; Embrapa: extremamente variável, conforme a broca. DIVERGENTE: porte_m — São Paulo 20-35 m e Limeira 8-35 m (usado o teto); CPFL média de 20 m; Plantas para o Futuro Sul 20-25 m; Embrapa 10-25 m, até 40 m na natureza. DIVERGENTE: floração — Viveiros de São Paulo: agosto e setembro; Embrapa: varia por estado. DIVERGENTE: luz — a Embrapa desaconselha plantio puro a pleno sol por causa da broca. Abelhas: há um único registro na base (Centris analis, Ribeirão Preto). Mariposas aparecem sem espécie, então borboletas ficou sem_dados. Conferidos na fonte: EN na Portaria MMA 1.783/2026, solo, poda, propagação, frutificação, nomes; ausente das listas ASPCA e MSD. Fotos conferidas: mostram frutos, folhas e tronco de cedro. Outros portes: Guia do Cerrado 8-30 m. Outras florações (Embrapa): janeiro a março no ES, outubro a fevereiro na BA.",
+  "revisao_notas": "Revisão independente em 23/12/2026. Mudou: calçada de 'apta' para 'nao_recomendada'. São Paulo (Anexo I) lista o cedro só entre as espécies 'potenciais', a serem testadas em plantios futuros, e de porte gigante; Limeira o põe em áreas livres e limita a calçada a 12 m; a CPFL o indica para praças e parques. Para um leigo, 'potencial' não é indicação de calçada; ficou o valor mais conservador. Crescimento de 'rapido' para sem_dados: as fontes se contradizem. Alerta da broca ajustado ao que a Embrapa diz. Saiu o nome 'cedro-do-campão' (só em Plantas para o Futuro Sul, provável erro de grafia de 'cedro-do-campo', que ficou). DIVERGENTE: calcada — São Paulo, 'potencial' para calçada; Limeira e CPFL, áreas livres, praças e parques. DIVERGENTE: crescimento — Plantas para o Futuro Sul e UFMG: rápido; Guia do Cerrado p. 710: lento; Embrapa: extremamente variável, conforme a broca. DIVERGENTE: porte_m — São Paulo 20-35 m e Limeira 8-35 m (usado o teto); CPFL média de 20 m; Plantas para o Futuro Sul 20-25 m; Embrapa 10-25 m, até 40 m na natureza. DIVERGENTE: floração — Viveiros de São Paulo: agosto e setembro; Embrapa: varia por estado. DIVERGENTE: luz — a Embrapa desaconselha plantio puro a pleno sol por causa da broca. Abelhas: há um único registro na base (Centris analis, Ribeirão Preto). Mariposas aparecem sem espécie, então borboletas ficou sem_dados. Conferidos na fonte: EN na Portaria MMA 1.783/2026, solo, poda, propagação, frutificação, nomes; ausente das listas ASPCA e MSD. Fotos conferidas: mostram frutos, folhas e tronco de cedro. Outros portes: Guia do Cerrado 8-30 m. Outras florações (Embrapa): janeiro a março no ES, outubro a fevereiro na BA.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Campo Bom a indica para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Clevelândia.",
   "nomes_populares": [
     {
       "nome": "acaiacá",

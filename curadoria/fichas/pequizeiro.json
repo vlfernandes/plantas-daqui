@@ -269,18 +269,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Caryocar/pequi e a família Caryocaraceae ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Caryocar/pequi ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -356,6 +347,10 @@
       {
         "tipo": "outro",
         "texto": "Não tolera geada: em mudas e plantas jovens, a geada pode matar toda a parte de cima (a planta costuma rebrotar da base)."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na calçada, precisa de espaço: em cultivo chega a 12 m. Limeira (SP), que indica a espécie, faz canteiro de árvore em calçadas com mais de 2 m de largura."
       }
     ],
     "citacoes": [
@@ -378,13 +373,17 @@
       {
         "fonte_id": "mma-portaria-1783-2026",
         "local": "Anexo, nº 1132: Caryocar brasiliense subsp. intermedium, EN (a espécie sem subespécie não consta)"
+      },
+      {
+        "fonte_id": "limeira-cartilha-arborizacao",
+        "local": "p. 13 (pequi na lista de árvores de calçada, porte de 6 a 10 m) e PDF p. 7 (Espaço Árvore: calçadas maiores que 2 m)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Segunda revisão (20/12/2026), aplicando as regras novas. Baixei de novo e conferi os PDFs citados (CT230, Boas práticas do pequi, PPF Centro-Oeste, Visitantes florais) e as fontes da biblioteca: os valores de luz, porte, solo, vaso_ou_chao, poda, propagação, floração, frutificação, frutífera, abelhas, aves e borboletas são sustentados para C. brasiliense. Mudanças: (1) tipo 'arvore' mantido: a Flora dá Arbusto, Árvore e Subarbusto, e Recomposição do Cerrado p. 156 diz Árvore. (2) pets: sem_dados → sem_relatos, depois de consultar as listas completas da ASPCA (cães e gatos, cerca de 985 entradas cada) e do Manual MSD Vet; nem Caryocar nem Caryocaraceae aparecem. (3) calcada: sem_dados → apta. A Cartilha de Arborização de Limeira (SP), p. 13, põe o pequi na lista 'Árvores de calçadas com fiação' como porte pequeno (6–10 m). Ressalva: isso contraria o limite de 6 m sob fiação da própria cartilha (p. 4), e o CT230 p. 6 recomenda a espécie para arborização 'principalmente na zona rural'. Com porte_m = 12, o site só vai indicá-la para calçada larga sem fiação. Os frutos grandes (6–14 cm) caem no chão quando maduros, mas nenhuma fonte fala disso como problema em calçada. (4) crescimento: medio → lento. DIVERGENTE: crescimento: CT230 p. 5 (= Espécies Arbóreas v3 p. 435, mesmo texto e mesmo autor) diz 'moderado'; Recomposição do Cerrado p. 156 diz 'Lento', e Boas práticas p. 34–35 diz que as plantas pequenas crescem devagar. Fiquei com o valor mais conservador. (5) DIVERGENTE: porte_m: as fontes variam entre 4–10 m (Recomposição p. 156), 6–10 m (Limeira), ~11 m (CT230), mais de 10 m (PPF), 7–12 m (Boas práticas) e 5–15 m (Plantas do Pantanal). Mantive 12 m, uma_fonte: acima de 10 m a árvore já conta como de porte grande para calçada. (6) Campo novo alertas (confirmado): espinhos do caroço (Boas práticas, Plantas do Pantanal, CT230); corte proibido por lei (PPF p. 198, Boas práticas p. 34–35); fora da lista nacional (Portaria MMA 1.783/2026, que só lista a subsp. intermedium como EN) mas presente em listas estaduais (CT230 p. 5: PR vulnerável e MT); não tolera geada (CT230 p. 5). Não é conhecida como invasora: nenhuma fonte consultada fala disso, por isso não há alerta. (7) Citações acrescentadas: Recomposição do Cerrado em luz e solo. Locais de citação detalhados em propagação (PPF só fala de sementes e enxertia; estaquia vem só do CT230). rega continua sem_dados: nenhuma fonte dá a rega de planta adulta. O que há é irrigação de mudas, irrigação só no plantio fora da época de chuvas (PPF p. 197) e estudos acadêmicos que divergem. Floração varia por região: jun.–out. no DF e no Cerrado em geral, set.–dez. em MS e SP, out.–fev. no Pantanal; mantido jun.–out. Fotos: as 5 mostram a planta, todas cc-by.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Segunda revisão (20/12/2026), aplicando as regras novas. Baixei de novo e conferi os PDFs citados (CT230, Boas práticas do pequi, PPF Centro-Oeste, Visitantes florais) e as fontes da biblioteca: os valores de luz, porte, solo, vaso_ou_chao, poda, propagação, floração, frutificação, frutífera, abelhas, aves e borboletas são sustentados para C. brasiliense. Mudanças: (1) tipo 'arvore' mantido: a Flora dá Arbusto, Árvore e Subarbusto, e Recomposição do Cerrado p. 156 diz Árvore. (2) pets: sem_dados → sem_relatos, depois de consultar as listas completas da ASPCA (cães e gatos, cerca de 985 entradas cada) e do Manual MSD Vet; nem Caryocar nem Caryocaraceae aparecem. (3) calcada: sem_dados → apta. A Cartilha de Arborização de Limeira (SP), p. 13, põe o pequi na lista 'Árvores de calçadas com fiação' como porte pequeno (6–10 m). Ressalva: isso contraria o limite de 6 m sob fiação da própria cartilha (p. 4), e o CT230 p. 6 recomenda a espécie para arborização 'principalmente na zona rural'. Com porte_m = 12, o site só vai indicá-la para calçada larga sem fiação. Os frutos grandes (6–14 cm) caem no chão quando maduros, mas nenhuma fonte fala disso como problema em calçada. (4) crescimento: medio → lento. DIVERGENTE: crescimento: CT230 p. 5 (= Espécies Arbóreas v3 p. 435, mesmo texto e mesmo autor) diz 'moderado'; Recomposição do Cerrado p. 156 diz 'Lento', e Boas práticas p. 34–35 diz que as plantas pequenas crescem devagar. Fiquei com o valor mais conservador. (5) DIVERGENTE: porte_m: as fontes variam entre 4–10 m (Recomposição p. 156), 6–10 m (Limeira), ~11 m (CT230), mais de 10 m (PPF), 7–12 m (Boas práticas) e 5–15 m (Plantas do Pantanal). Mantive 12 m, uma_fonte: acima de 10 m a árvore já conta como de porte grande para calçada. (6) Campo novo alertas (confirmado): espinhos do caroço (Boas práticas, Plantas do Pantanal, CT230); corte proibido por lei (PPF p. 198, Boas práticas p. 34–35); fora da lista nacional (Portaria MMA 1.783/2026, que só lista a subsp. intermedium como EN) mas presente em listas estaduais (CT230 p. 5: PR vulnerável e MT); não tolera geada (CT230 p. 5). Não é conhecida como invasora: nenhuma fonte consultada fala disso, por isso não há alerta. (7) Citações acrescentadas: Recomposição do Cerrado em luz e solo. Locais de citação detalhados em propagação (PPF só fala de sementes e enxertia; estaquia vem só do CT230). rega continua sem_dados: nenhuma fonte dá a rega de planta adulta. O que há é irrigação de mudas, irrigação só no plantio fora da época de chuvas (PPF p. 197) e estudos acadêmicos que divergem. Floração varia por região: jun.–out. no DF e no Cerrado em geral, set.–dez. em MS e SP, out.–fev. no Pantanal; mantido jun.–out. Fotos: as 5 mostram a planta, todas cc-by. | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: extratos aquosos da casca do fruto e das folhas, injetados na barriga de camundongos, foram muito tóxicos (DL50 de 149,8 e 67 mg/kg; Acta Scientiae Veterinariae 2016, seer.ufrgs.br/index.php/ActaScientiaeVeterinariae/article/view/80935), e frutos de outras Caryocar (C. glabrum, C. microcarpum), ricos em saponinas, são usados como veneno de peixe. O mesmo estudo não achou caso de intoxicação por via oral, e o óleo da polpa não matou ratos (PubMed 27639543). Alerta novo com a largura de calçada, por ser árvore de até 12 m marcada como apta.",
   "nomes_populares": [
     {
       "nome": "piqui",

@@ -125,19 +125,19 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
-    "citacoes": [
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "lista de espécies de grande porte da Chave Arborizar (legenda 'Tabela 06'), Potenciais, p. 36 impressa (PDF p. 34); Anexo I, Porte Grande, p. 72 impressa (PDF p. 70)"
-      }
-    ],
-    "confianca": "uma_fonte"
-  },
-  "sob_fiacao": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 12: grande porte, indicado só onde não há fiação elétrica"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -242,18 +242,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plants' para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 21/12/2026: Copaifera e copaiba ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), consultada em 21/12/2026: Copaifera e copaíba ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -322,7 +313,11 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Árvore grande (10 a 15 m na cidade), de copa larga e tronco grosso: precisa de bastante espaço e não serve para calçada estreita (pelo manual de São Paulo, só a partir de 2,40 m de largura)."
+        "texto": "Árvore grande: na cidade chega a 10 a 15 m de altura, com copa larga e tronco grosso."
+      },
+      {
+        "tipo": "alergia",
+        "texto": "O óleo tirado do tronco pode causar reação na pele de algumas pessoas."
       }
     ],
     "citacoes": [
@@ -333,13 +328,21 @@
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "p. 398 impressa (PDF p. 400), Ramificação: copa larga"
+      },
+      {
+        "fonte_id": "bellon-2026-copaiba-dermatite",
+        "local": "título e registro no PubMed: dermatite de contato por bálsamo de copaíba em uma criança (só o registro foi lido; não diz a espécie de Copaifera)"
+      },
+      {
+        "fonte_id": "bodd-leguminosae-copaifera",
+        "local": "verbete Copaifera: urticária de contato e testes de pele positivos com bálsamo de copaíba (nível de gênero)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO conferindo as fontes: luz (Carvalho p. 402 impressa: semi-heliófila a heliófila, tolerante ao sombreamento; PPF Centro-Oeste p. 737 impressa: heliófila; Recomposição Cerrado p. 590: tolera sombra); porte_m 15 m e calcada apta (SP Anexo I 'espécies indicadas para arborização de calçada', Potenciais, Porte Grande, p. 72 impressa: 10-15 m; Tabela 06 da Chave Arborizar, p. 36 impressa); crescimento lento; solo; propagação; floração/frutificação; abelhas; aves (refiltrei eu mesmo o ATLANTIC-FRUGIVORY baixado do pacote atlanticr: 40 registros de C. langsdorffii, as 18 aves listadas estão lá; R. dicolorus vem de um registro 'wikiaves'); manual de viveiro Embrapa Cerrados (baixado e lido: p. 59 impressa, frutos de maio a outubro, semeadura direta, germinação 17-40 dias); pets: conferi as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário em 21/12/2026 — Copaifera ausente; gênero sem planta tóxica conhecida. Fotos: as 5 mostram a copaíba (árvore, tronco/copa, frutos com arilo), licenças CC BY/CC BY-SA, nome do catálogo (sem sinônimo). MUDANÇAS: (1) resumo: 'quase todo o Brasil' → 'boa parte do Brasil' (Flora do Brasil: 18 UFs, sem AM/PA/RS/SC). (2) Citações do SP: a tabela 10-18 m da p. 100 impressa é do Anexo II (áreas internas), agora identificada assim; o tronco 50-80 cm também está no Anexo I (p. 73 impressa). (3) crescimento: +citação PPF Centro-Oeste p. 739 impressa. Nenhum campo rebaixado. Observações: poda 'leve' é leitura da 'poda de condução frequente' de Carvalho (contexto silvicultural), uma_fonte. Recomposição Cerrado e manual de viveiro são do mesmo grupo (Embrapa Cerrados); em nenhum campo eles são as duas únicas fontes. DIVERGENTE: porte_m — SP Anexo I 10-15 m (usado 15); SP Anexo II 10-18 m; PPF Centro-Oeste 10-15 m; na natureza 5-15 m até 35 m (Carvalho p. 397 impressa), 3-30 m (Recomposição Cerrado p. 590), <2 m em campo cerrado (PPF p. 737 impressa). Floração varia por região (out-abr SP, nov-mar MG, dez-jan GO/DF, jan-mar PR, mar-abr RJ, jun-jul CE/PE; não anual em SP); usado dez-fev. Ameaçada: não consta em ameacadas.csv/Portaria MMA 1783/2026 (só C. majorina, VU, outra espécie); ICMBio guia de germinação marca 'quase ameaçada' e Carvalho cita lista de SP de 1992 — sem alerta. Invasora: o governo de Queensland (qld-diesel-tree, conferido via resultado de busca; a página bloqueia acesso automatizado) diz que a espécie não se naturalizou lá e não há evidência de que seja invasora, embora aponte risco potencial — sem alerta. Sem dados: rega, sob_fiacao, vaso_ou_chao, frutifera, borboletas.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO conferindo as fontes: luz (Carvalho p. 402 impressa: semi-heliófila a heliófila, tolerante ao sombreamento; PPF Centro-Oeste p. 737 impressa: heliófila; Recomposição Cerrado p. 590: tolera sombra); porte_m 15 m e calcada apta (SP Anexo I 'espécies indicadas para arborização de calçada', Potenciais, Porte Grande, p. 72 impressa: 10-15 m; Tabela 06 da Chave Arborizar, p. 36 impressa); crescimento lento; solo; propagação; floração/frutificação; abelhas; aves (refiltrei eu mesmo o ATLANTIC-FRUGIVORY baixado do pacote atlanticr: 40 registros de C. langsdorffii, as 18 aves listadas estão lá; R. dicolorus vem de um registro 'wikiaves'); manual de viveiro Embrapa Cerrados (baixado e lido: p. 59 impressa, frutos de maio a outubro, semeadura direta, germinação 17-40 dias); pets: conferi as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário em 21/12/2026 — Copaifera ausente; gênero sem planta tóxica conhecida. Fotos: as 5 mostram a copaíba (árvore, tronco/copa, frutos com arilo), licenças CC BY/CC BY-SA, nome do catálogo (sem sinônimo). MUDANÇAS: (1) resumo: 'quase todo o Brasil' → 'boa parte do Brasil' (Flora do Brasil: 18 UFs, sem AM/PA/RS/SC). (2) Citações do SP: a tabela 10-18 m da p. 100 impressa é do Anexo II (áreas internas), agora identificada assim; o tronco 50-80 cm também está no Anexo I (p. 73 impressa). (3) crescimento: +citação PPF Centro-Oeste p. 739 impressa. Nenhum campo rebaixado. Observações: poda 'leve' é leitura da 'poda de condução frequente' de Carvalho (contexto silvicultural), uma_fonte. Recomposição Cerrado e manual de viveiro são do mesmo grupo (Embrapa Cerrados); em nenhum campo eles são as duas únicas fontes. DIVERGENTE: porte_m — SP Anexo I 10-15 m (usado 15); SP Anexo II 10-18 m; PPF Centro-Oeste 10-15 m; na natureza 5-15 m até 35 m (Carvalho p. 397 impressa), 3-30 m (Recomposição Cerrado p. 590), <2 m em campo cerrado (PPF p. 737 impressa). Floração varia por região (out-abr SP, nov-mar MG, dez-jan GO/DF, jan-mar PR, mar-abr RJ, jun-jul CE/PE; não anual em SP); usado dez-fev. Ameaçada: não consta em ameacadas.csv/Portaria MMA 1783/2026 (só C. majorina, VU, outra espécie); ICMBio guia de germinação marca 'quase ameaçada' e Carvalho cita lista de SP de 1992 — sem alerta. Invasora: o governo de Queensland (qld-diesel-tree, conferido via resultado de busca; a página bloqueia acesso automatizado) diz que a espécie não se naturalizou lá e não há evidência de que seja invasora, embora aponte risco potencial — sem alerta. Sem dados: rega, sob_fiacao, vaso_ou_chao, frutifera, borboletas. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o bálsamo de copaíba causou dermatite de contato em uma criança (Bellon et al. 2026, PMID 42184962, lido só o registro) e o óleo de outra espécie, C. reticulata, em dose alta foi tóxico para ratas prenhes e seus fetos (Sachetti et al. 2011, PMID 21266184, resumo). calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', a testar em plantios futuros; por isso a largura mínima de 2,40 m saiu do alerta. Alerta novo sobre o óleo na pele.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Suzano.",
   "nomes_populares": [
     {
       "nome": "bálsamo",

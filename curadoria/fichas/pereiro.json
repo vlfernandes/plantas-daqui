@@ -3,7 +3,7 @@
   "nome": "Aspidosperma pyrifolium",
   "nome_popular_principal": "pereiro",
   "tipo": "arvore",
-  "resumo": "Árvore da Caatinga e do Cerrado, de porte pequeno a médio e copa bonita, que se enche de flores brancas muito perfumadas, sobretudo à noite. Os frutos secos se abrem em forma de coração e ficam presos aos galhos. Aguenta seca forte e cresce devagar: boa escolha para jardins ensolarados de clima quente, longe de criação de cabras, ovelhas e vacas.",
+  "resumo": "Árvore da Caatinga e do Cerrado, de porte pequeno a médio e copa bonita, que se enche de flores brancas muito perfumadas, sobretudo à noite. Os frutos secos se abrem em forma de coração e ficam presos aos galhos. Aguenta seca forte e cresce devagar: boa escolha para jardins ensolarados de clima quente. Atenção: causa aborto em cabras que comem a planta.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345575940/medium.jpeg",
@@ -83,18 +83,9 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-arboreas-v4",
-        "local": "p. 451, Clima: xerófila, altamente resistente a estiagens fortes e prolongadas"
-      },
-      {
-        "fonte_id": "sousa-2016-crescimento-inicial-cinco-arboreas",
-        "local": "PDF p. 23 (impressa 21): adaptada a condições muito severas de seca"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 8,
@@ -130,14 +121,24 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -302,11 +303,11 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "A planta causa abortos em cabras e, provavelmente, também em ovelhas e vacas. Não plante onde há criação desses animais nem deixe galhos podados ao alcance deles."
+        "texto": "A planta causa abortos em cabras e, provavelmente, também em ovelhas e vacas. O risco vem de comer a planta."
       },
       {
         "tipo": "outro",
-        "texto": "As flores não têm néctar e, em teste de laboratório, abelhas que comeram pó das flores viveram menos. Não é boa escolha para alimentar colmeias."
+        "texto": "As flores não têm néctar e, em teste de laboratório, abelhas que comeram pó das flores viveram menos."
       },
       {
         "tipo": "outro",
@@ -351,7 +352,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Todas as fontes citadas foram abertas e conferidas na página indicada. Confirmados sem mudança: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses e frutificacao_meses. Mudou: (1) abelhas → sem_dados: a única fonte com nomes (Queiroz 2009, p. 40, 49 e 63) diz que as visitas são muito raras, em geral a flores já sem corola, e que são pilhadoras; com a flor sem néctar e o efeito tóxico em laboratório (Sousa et al. 2019), a lista faria a planta aparecer no filtro de plantas para abelhas, contra o próprio alerta. (2) borboletas: 'Colgia calchas' é erro de grafia da dissertação; corrigido para Cogia calchas (Hesperiidae; o GBIF a trata como sinônimo de Caicella calchas). (3) alertas e resumo: aborto ampliado para ovelhas e vacas ('muito provavelmente', Riet-Correa et al. 2012) e acrescentada fonte de outro grupo (Lima e Soto-Blanco 2010); dessas duas só foi lido o resumo no PubMed. alertas segue uma_fonte porque os demais itens têm uma só fonte cada. pets: listas completas abertas em 23/12/2026. ASPCA (cães e gatos): Aspidosperma, sinônimos (Macaglia) e nomes pereiro, peroba e quebracho ausentes; da família aparecem outros gêneros, como Apocynum e Nerium. MSD (português e inglês): idem; da família aparecem Adenium, Allamanda, Catharanthus e Nerium. Fica sem_dados, e não sem_relatos: a planta é tóxica para animais de criação, e o extrato foi tóxico para ratas em laboratório (Lima e Soto-Blanco 2010); nada achado sobre cães e gatos. calcada: sem_dados — Embrapa Doc. 243, Embrapa v4, UFRN e Fortaleza a indicam para arborização urbana, mas nenhuma diz calçada ou passeio para a espécie; o IFS (p. 65) põe o grupo em praças e parques. sob_fiacao: sem_dados — só Fortaleza (p. 114 e 120) serviria, e o porte diverge. DIVERGENTE: porte_m — usado 8 m, altura própria da espécie no guia da UFRN (7-8 m) e na Embrapa Recomposição (até 8 m); Fortaleza 2020 (p. 11 e 120) a põe em pequeno porte, até 5 m; IFS 2016 (PDF p. 65 e 67, como 'peroba-rosa') na classe de 6-10 m; Embrapa v4 (p. 448) dá cerca de 9 m no Brasil e até 25 m na Bolívia. DIVERGENTE: luz — Embrapa v4 diz heliófila, a pleno sol; Embrapa Recomposição (p. 464) dá tolerância parcial à sombra; mudas em viveiro ficam em meia-sombra (UFS, UFRN). DIVERGENTE: abelhas — Embrapa v4 (p. 448 e 452) diz que abelhas polinizam e que há néctar e pólen de interesse apícola, e a Embrapa Recomposição a lista como melífera (mas polinizada por mariposas); Queiroz 2009 achou flores sem néctar, polinizadas por mariposas. DIVERGENTE: floracao/frutificacao — variam por região e o campo junta todas; frutos em dez-jan só em MG; Sousa et al. 2019 (p. 2) põem o auge da floração em setembro na PB, e Queiroz 2009, em dez-jan. DIVERGENTE: sementes — ortodoxas (Embrapa v4, UFS) ou recalcitrantes (Embrapa Recomposição). DIVERGENTE: frio — Embrapa v4 diz que não tolera baixas temperaturas; a UFS, que a planta jovem as tolera medianamente. DIVERGENTE: aborto — experimento da UFCG (Oliveira Neto 2009) sem efeito em ovelhas e inconclusivo em cabras; Embrapa v4 (p. 452) registra que caprinos comem a planta. solo: 'bem drenado' só na Embrapa Recomposição; raso e pedregoso em duas fontes. frutifera: fruto seco e lenhoso, sem fonte sobre consumo por pessoas. nome_popular_principal: pereiro é usado pelas fontes e pela Flora do Brasil e não repete outra ficha (o nome também é dado a outras espécies, como A. cuspa). Tipo bate com a Flora do Brasil. Ausente de ameacadas.csv; nenhum relato de invasora encontrado. Fotos: as cinco abertas, com licença e grau de pesquisa conferidos na API do iNaturalist; a primeira mostra a árvore em flor.",
+  "revisao_notas": "Revisão independente (23/12/2026). Todas as fontes citadas foram abertas e conferidas na página indicada. Confirmados sem mudança: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses e frutificacao_meses. Mudou: (1) abelhas → sem_dados: a única fonte com nomes (Queiroz 2009, p. 40, 49 e 63) diz que as visitas são muito raras, em geral a flores já sem corola, e que são pilhadoras; com a flor sem néctar e o efeito tóxico em laboratório (Sousa et al. 2019), a lista faria a planta aparecer no filtro de plantas para abelhas, contra o próprio alerta. (2) borboletas: 'Colgia calchas' é erro de grafia da dissertação; corrigido para Cogia calchas (Hesperiidae; o GBIF a trata como sinônimo de Caicella calchas). (3) alertas e resumo: aborto ampliado para ovelhas e vacas ('muito provavelmente', Riet-Correa et al. 2012) e acrescentada fonte de outro grupo (Lima e Soto-Blanco 2010); dessas duas só foi lido o resumo no PubMed. alertas segue uma_fonte porque os demais itens têm uma só fonte cada. pets: listas completas abertas em 23/12/2026. ASPCA (cães e gatos): Aspidosperma, sinônimos (Macaglia) e nomes pereiro, peroba e quebracho ausentes; da família aparecem outros gêneros, como Apocynum e Nerium. MSD (português e inglês): idem; da família aparecem Adenium, Allamanda, Catharanthus e Nerium. Fica sem_dados, e não sem_relatos: a planta é tóxica para animais de criação, e o extrato foi tóxico para ratas em laboratório (Lima e Soto-Blanco 2010); nada achado sobre cães e gatos. calcada: sem_dados — Embrapa Doc. 243, Embrapa v4, UFRN e Fortaleza a indicam para arborização urbana, mas nenhuma diz calçada ou passeio para a espécie; o IFS (p. 65) põe o grupo em praças e parques. sob_fiacao: sem_dados — só Fortaleza (p. 114 e 120) serviria, e o porte diverge. DIVERGENTE: porte_m — usado 8 m, altura própria da espécie no guia da UFRN (7-8 m) e na Embrapa Recomposição (até 8 m); Fortaleza 2020 (p. 11 e 120) a põe em pequeno porte, até 5 m; IFS 2016 (PDF p. 65 e 67, como 'peroba-rosa') na classe de 6-10 m; Embrapa v4 (p. 448) dá cerca de 9 m no Brasil e até 25 m na Bolívia. DIVERGENTE: luz — Embrapa v4 diz heliófila, a pleno sol; Embrapa Recomposição (p. 464) dá tolerância parcial à sombra; mudas em viveiro ficam em meia-sombra (UFS, UFRN). DIVERGENTE: abelhas — Embrapa v4 (p. 448 e 452) diz que abelhas polinizam e que há néctar e pólen de interesse apícola, e a Embrapa Recomposição a lista como melífera (mas polinizada por mariposas); Queiroz 2009 achou flores sem néctar, polinizadas por mariposas. DIVERGENTE: floracao/frutificacao — variam por região e o campo junta todas; frutos em dez-jan só em MG; Sousa et al. 2019 (p. 2) põem o auge da floração em setembro na PB, e Queiroz 2009, em dez-jan. DIVERGENTE: sementes — ortodoxas (Embrapa v4, UFS) ou recalcitrantes (Embrapa Recomposição). DIVERGENTE: frio — Embrapa v4 diz que não tolera baixas temperaturas; a UFS, que a planta jovem as tolera medianamente. DIVERGENTE: aborto — experimento da UFCG (Oliveira Neto 2009) sem efeito em ovelhas e inconclusivo em cabras; Embrapa v4 (p. 452) registra que caprinos comem a planta. solo: 'bem drenado' só na Embrapa Recomposição; raso e pedregoso em duas fontes. frutifera: fruto seco e lenhoso, sem fonte sobre consumo por pessoas. nome_popular_principal: pereiro é usado pelas fontes e pela Flora do Brasil e não repete outra ficha (o nome também é dado a outras espécies, como A. cuspa). Tipo bate com a Flora do Brasil. Ausente de ameacadas.csv; nenhum relato de invasora encontrado. Fotos: as cinco abertas, com licença e grau de pesquisa conferidos na API do iNaturalist; a primeira mostra a árvore em flor.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca. alertas e resumo: os conselhos que as fontes não dão deram lugar ao fato (aborto em animais que comem a planta).\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Museu Goeldi. sob_fiacao: sem_dados → true, por Museu Goeldi.",
   "nomes_populares": [
     {
       "nome": "pereiro-do-sertão",

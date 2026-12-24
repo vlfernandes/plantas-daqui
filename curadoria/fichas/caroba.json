@@ -105,11 +105,27 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 05 (lista de espécies de Médio Porte da Chave Arborizar para calçada), potenciais, p. 32 impressa (PDF p. 30): Jacaranda cuspidifolia marcada na coluna M 2; Anexo I, Porte Médio, p. 72 impressa (PDF p. 70)"
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte médio; calçada de 2 m ou mais"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
+      },
+      {
+        "fonte_id": "cubatao-plano-arborizacao",
+        "local": "p. 64: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 56: Anexo 01, espécies adequadas para calçadas: porte médio, permitida: sim"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": false,
@@ -117,9 +133,21 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "PDF p. 30 — Tabela 05 potencial"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte médio, e Figura 10: sob a rede comum, só pequeno porte"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -243,18 +271,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães (dogs-plant-list) e para gatos (cats-plant-list), consultadas em 21/12/2026: Jacaranda cuspidifolia ausente; o gênero aparece só na seção 'Non-Toxic' (Caroba, Jacaranda procera); nenhuma Bignoniaceae na seção 'Toxic'"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: espécie, gênero Jacaranda e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -298,13 +317,23 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada de pelo menos 2 m e sem fiação, segundo os manuais de Recife e Campo Grande."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2, PDF p. 48: calçada de 2,0 a 2,5 m, só sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "revisão independente em 21/12/2026. Conferidos na fonte: luz, porte_m (SP Anexo I 5-10 m = Embrapa Cerrado = Plantas para o Futuro), crescimento, calcada (SP Anexo I 'espécies indicadas para calçada' p. 72 impressa e Tabela 05, só colunas M), solo, propagação, floração e frutificação (todas as citações abertas; BP91 e calendário 2018 conferidos em cópia do PDF oficial, pois a infoteca segue fora do ar; manual de viveiro 2016 baixado e conferido). Linha da caroba na tabela de características de SP (p. 90-91 impressas) reconferida pela posição y do texto no PDF: floração set-out e umidade do solo 'seletiva xerófita'. pets: listas ASPCA (cães e gatos) e MSD baixadas hoje; Jacaranda só aparece como não tóxica na ASPCA (J. procera), nenhuma Bignoniaceae entre as tóxicas, MSD sem o gênero — mantido sem_relatos. Mudanças: abelhas passou de 'abelhas nativas' para 'abelhas' (só Pott & Pott diz 'mais visitada por abelhas nativas'; Embrapa Cerrado, Plantas para o Futuro e BP91 dizem só abelhas/apícola); aves rebaixado para uma_fonte (Plantas para o Futuro diz 'pássaros', não beija-flores; só o guia Embrapa Cerrado cita beija-flores); resumo ajustado (abelhas em geral; inclui Mata Atlântica do interior, conforme Flora do Brasil). Mesmo grupo contado como uma fonte: Pott & Pott 1994 e BP91 (Embrapa Pantanal; BP91 cita Pott & Pott); manual de viveiro 2016 e guia de recomposição 2023 (Embrapa Cerrados) — confianças seguem válidas. sob_fiacao mantido sem_dados: SP só dá a regra geral (Tab. 02: porte médio só sem rede ou com rede compacta isolada), não uma frase sobre a espécie. Não ameaçada (ausente da Portaria MMA 1.783/2026; Plantas para o Futuro: não avaliada). Nenhum registro de invasora achado (busca web; invasiva é J. mimosifolia, outra espécie). Nenhum estudo achado com espécies de abelhas ou beija-flores visitantes de J. cuspidifolia. Fotos: as 5 mostram a planta (flores, galhos, fruto). Sem divergências. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente em 21/12/2026. Conferidos na fonte: luz, porte_m (SP Anexo I 5-10 m = Embrapa Cerrado = Plantas para o Futuro), crescimento, calcada (SP Anexo I 'espécies indicadas para calçada' p. 72 impressa e Tabela 05, só colunas M), solo, propagação, floração e frutificação (todas as citações abertas; BP91 e calendário 2018 conferidos em cópia do PDF oficial, pois a infoteca segue fora do ar; manual de viveiro 2016 baixado e conferido). Linha da caroba na tabela de características de SP (p. 90-91 impressas) reconferida pela posição y do texto no PDF: floração set-out e umidade do solo 'seletiva xerófita'. pets: listas ASPCA (cães e gatos) e MSD baixadas hoje; Jacaranda só aparece como não tóxica na ASPCA (J. procera), nenhuma Bignoniaceae entre as tóxicas, MSD sem o gênero — mantido sem_relatos. Mudanças: abelhas passou de 'abelhas nativas' para 'abelhas' (só Pott & Pott diz 'mais visitada por abelhas nativas'; Embrapa Cerrado, Plantas para o Futuro e BP91 dizem só abelhas/apícola); aves rebaixado para uma_fonte (Plantas para o Futuro diz 'pássaros', não beija-flores; só o guia Embrapa Cerrado cita beija-flores); resumo ajustado (abelhas em geral; inclui Mata Atlântica do interior, conforme Flora do Brasil). Mesmo grupo contado como uma fonte: Pott & Pott 1994 e BP91 (Embrapa Pantanal; BP91 cita Pott & Pott); manual de viveiro 2016 e guia de recomposição 2023 (Embrapa Cerrados) — confianças seguem válidas. sob_fiacao mantido sem_dados: SP só dá a regra geral (Tab. 02: porte médio só sem rede ou com rede compacta isolada), não uma frase sobre a espécie. Não ameaçada (ausente da Portaria MMA 1.783/2026; Plantas para o Futuro: não avaliada). Nenhum registro de invasora achado (busca web; invasiva é J. mimosifolia, outra espécie). Nenhum estudo achado com espécies de abelhas ou beija-flores visitantes de J. cuspidifolia. Fotos: as 5 mostram a planta (flores, galhos, fruto). Sem divergências. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a lista Plant Safely da Universidade da Califórnia (ucanr.edu/sites/PlantSafely/ToxicPlantList/Jacaranda_mimosifolia) dá Jacaranda mimosifolia, do mesmo gênero, como tóxica se ingerida (lido só no trecho mostrado pela busca; a página recusou o acesso). DIVERGENTE: pets — a ASPCA lista Jacaranda procera como não tóxica. calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais' (a testar em plantios futuros), e Paiva et al. 2022 (Ornamental Horticulture 28(2), doi 10.1590/2447-536X.v28i2.2408), com bom resultado em via do campus de Lavras-MG, num canteiro de 1,5 m ao lado do passeio, também só fala em potencial para arborização urbana.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Recife, Campo Grande, Cuiabá, Cubatão e Jundiaí. DIVERGENTE: sob_fiacao — Embu das Artes aceita a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "bolacheira",

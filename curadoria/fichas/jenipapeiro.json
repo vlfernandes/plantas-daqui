@@ -138,6 +138,24 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Anexo II, p. 79-80 (PDF p. 77-78), introdução: espécies da lista que não entraram na lista para passeio público (motivos como frutos grandes); Genipa americana na p. 90 (PDF p. 88), Médio Porte"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "Anexo I, p. 20: espécie não indicada para plantio em vias públicas"
+      },
+      {
+        "fonte_id": "itatiba-manual-arborizacao-2020",
+        "local": "p. 27 a 29: espécie inadequada em vias públicas, pelos frutos"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 52: indicada para calçada de 4,0 m ou mais, só sem fiação"
       }
     ],
     "confianca": "uma_fonte"
@@ -281,18 +299,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 20/12/2026: Genipa (espécie e gênero) ausente; consta apenas Gardenia jasminoides, de outro gênero"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "lista de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Genipa (espécie e gênero) ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -352,6 +361,10 @@
       {
         "tipo": "outro",
         "texto": "O suco do fruto verde mancha a pele de preto, e a mancha demora a sair."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não coma as sementes: socadas, elas provocam vômito."
       }
     ],
     "citacoes": [
@@ -374,13 +387,17 @@
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 250 (pdf p. 248), Uso medicinal (índio se pinta com o corante preto do fruto verde)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "p. 617 (pdf p. 619), Medicinal (a emulsão das sementes piladas é um vomitório de efeito rápido)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz, porte, crescimento, solo, propagação, floração, frutificação, frutífera, abelhas, aves (ATLANTIC-FRUGIVORY: Ortalis canicollis, Ramphastos toco, Thraupis episcopus), alertas e pets (ASPCA cães e gatos e MSD conferidos hoje: Genipa ausente; Rubiaceae só com Gardenia, outro gênero). Mudanças: (1) calcada apta -> nao_recomendada (uma_fonte): o manual de SP traz o jenipapo no Anexo II (área interna), lista de espécies que ficaram fora da lista de calçada por motivos como frutos grandes; a citação antiga dizia Anexo I por engano. (2) porte_m: local da citação de SP corrigido para Anexo II. (3) abelhas: removida a citação do BP91 (só diz que é apícola, não nomeia abelhas). (4) resumo reescrito sem a indicação para calçada. DIVERGENTE: calcada — Rio (Portaria FPJ, Anexo VII, Tab. 1, p. 10) indica para calçada, porte médio 5-10 m; SP (Anexo II) a exclui da lista de passeio; mantido o valor conservador. DIVERGENTE: crescimento — Embrapa Árvores v1 e Embrapa Cerrado 2023 dizem moderado; Plantas para o Futuro Norte (p. 808, citando Lorenzi) diz rápido; mantido medio. Observações: floração no Nordeste citada como abr-mai (PPF Nordeste p. 172), fora do intervalo da ficha; frutificação varia muito por região (Embrapa v1: jun-jul no PA, ago no RJ, abr no ES e MS) — a ficha mostra out-mar (Cerrado/Pantanal/SP/MG). BP91 e Plantas do Pantanal 1994 são do mesmo grupo (Embrapa Pantanal) e contam como uma fonte na floração. Não consta em ameacadas.csv; sem registro de invasora (UF/IFAS, Flórida: 'not a problem species'). Fotos: as 5 são da mesma observação e mostram aracuãs comendo frutos na copa; a planta (folhas e frutos) aparece, mas convém trocar por fotos da árvore.\nFechamento (21/12/2026): fotos refeitas — as 5 antigas eram de uma só observação e mostravam quase só aves (jacus). Candidatas de fotos_licenciadas (maximo=10) e de observações research grade do iNaturalist no Brasil (mesmas licenças); ficaram 5 fotos de 5 observações diferentes, conferidas: cacho de frutos, fruto, flores amarelas, árvore inteira e ramo com frutos.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz, porte, crescimento, solo, propagação, floração, frutificação, frutífera, abelhas, aves (ATLANTIC-FRUGIVORY: Ortalis canicollis, Ramphastos toco, Thraupis episcopus), alertas e pets (ASPCA cães e gatos e MSD conferidos hoje: Genipa ausente; Rubiaceae só com Gardenia, outro gênero). Mudanças: (1) calcada apta -> nao_recomendada (uma_fonte): o manual de SP traz o jenipapo no Anexo II (área interna), lista de espécies que ficaram fora da lista de calçada por motivos como frutos grandes; a citação antiga dizia Anexo I por engano. (2) porte_m: local da citação de SP corrigido para Anexo II. (3) abelhas: removida a citação do BP91 (só diz que é apícola, não nomeia abelhas). (4) resumo reescrito sem a indicação para calçada. DIVERGENTE: calcada — Rio (Portaria FPJ, Anexo VII, Tab. 1, p. 10) indica para calçada, porte médio 5-10 m; SP (Anexo II) a exclui da lista de passeio; mantido o valor conservador. DIVERGENTE: crescimento — Embrapa Árvores v1 e Embrapa Cerrado 2023 dizem moderado; Plantas para o Futuro Norte (p. 808, citando Lorenzi) diz rápido; mantido medio. Observações: floração no Nordeste citada como abr-mai (PPF Nordeste p. 172), fora do intervalo da ficha; frutificação varia muito por região (Embrapa v1: jun-jul no PA, ago no RJ, abr no ES e MS) — a ficha mostra out-mar (Cerrado/Pantanal/SP/MG). BP91 e Plantas do Pantanal 1994 são do mesmo grupo (Embrapa Pantanal) e contam como uma fonte na floração. Não consta em ameacadas.csv; sem registro de invasora (UF/IFAS, Flórida: 'not a problem species'). Fotos: as 5 são da mesma observação e mostram aracuãs comendo frutos na copa; a planta (folhas e frutos) aparece, mas convém trocar por fotos da árvore.\nFechamento (21/12/2026): fotos refeitas — as 5 antigas eram de uma só observação e mostravam quase só aves (jacus). Candidatas de fotos_licenciadas (maximo=10) e de observações research grade do iNaturalist no Brasil (mesmas licenças); ficaram 5 fotos de 5 observações diferentes, conferidas: cacho de frutos, fruto, flores amarelas, árvore inteira e ramo com frutos.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e novo alerta: Espécies Arbóreas v1 (p. 617) diz que as sementes socadas são um vomitório eficaz e rápido, e a raiz, purgativa; não achei fonte sobre cães e gatos.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife e Rio a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife.",
   "nomes_populares": [
     {
       "nome": "jenipapo",

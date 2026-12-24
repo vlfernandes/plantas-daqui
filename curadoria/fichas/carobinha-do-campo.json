@@ -210,18 +210,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 22/12/2026: Jacaranda ulei ausente; nenhuma Jacaranda nem Bignoniaceae na seção 'Toxic'; o gênero aparece só na seção 'Non-Toxic' (Caroba, Jacaranda procera)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (Abrus precatorius a Zamia), consultada em 22/12/2026: espécie, gênero Jacaranda e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -270,8 +261,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026: conferidos na fonte, para Jacaranda ulei, todos os campos com valor — PPF Centro-Oeste (PDF p. 1006-1010; impressa = PDF − 1), Guia Embrapa de recomposição do Cerrado (ficha p. 134 e tabela p. 812) e Lima & Silva 2025 (Revista Eixo, p. 20-24: mudas de sementes germinadas em laboratório; 14% de mortalidade aos 210 dias no solo preto, 19% no latossolo). luz, porte_m, solo, crescimento, propagacao, floracao_meses, frutificacao_meses, abelhas, aves, borboletas: confirmados como citados. pets: listas da ASPCA (cães e gatos) baixadas em 22/12/2026 — Bignoniaceae/Jacaranda só na seção Non-Toxic (Caroba, Jacaranda procera); tabela do MSD sem Jacaranda nem Bignoniaceae; sem_relatos mantido. Mudança: resumo — 'pouco mais de 1 a 2 m' trocado por 'de meio metro a 2 m', que é a faixa das fontes (PPF 0,5-1,8 m; Guia até 2 m). porte_m: nenhum manual de arborização urbana cita a espécie (fora de calcada-especies.csv); 2 m vem de guia de recomposição (até 2 m) e do PPF (0,5-1,8 m, natureza) — tratados como concordantes. DIVERGENTE: crescimento — Guia Embrapa: velocidade relativa rápida (campo/recomposição); PPF p. 1007 impressa: parte aérea de mudas de semente em casa de vegetação cresce devagar; contextos diferentes, mantido 'rapido' com uma_fonte. DIVERGENTE: frutificacao_meses — Guia: coleta de sementes abr.-jun.; PPF: frutos abrem jul.-ago. do ano seguinte à floração; valor reúne os dois, uma_fonte. Busca na web: Ribeiro et al. 2023 (Balduinia n. 71, UFSM) sobre biologia reprodutiva confirma floração de cerca de 3 meses após as primeiras chuvas e visitas de 15 espécies de abelhas, formigas, borboletas e beija-flores — mesmo grupo de pesquisa do capítulo do PPF (Ribeiro, Palhares, Silveira, Pereira), por isso não citado como fonte distinta; sem contradições. Alertas: não consta em ameacadas.csv (PPF: 'Pouco Preocupante', Lohmann 2014); endêmica do Brasil, nenhuma fonte de invasora, espinhos ou toxicidade; sem_dados. vaso_ou_chao e rega: PPF só diz que talvez se adapte a vasos e que é rústica — sem_dados mantido. propagacao: 'propagação vegetativa' do Guia não especifica método e a rebrota pelo xilopódio do PPF é natural, não método de cultivo — fica só 'semente'. Fotos: as 5 (iNaturalist, CC BY) mostram a planta (inflorescências roxas, folhas bipinadas, hábito no campo). Uso medicinal (chá de folhas e raízes) citado no PPF; não entrou.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão 22/12/2026: conferidos na fonte, para Jacaranda ulei, todos os campos com valor — PPF Centro-Oeste (PDF p. 1006-1010; impressa = PDF − 1), Guia Embrapa de recomposição do Cerrado (ficha p. 134 e tabela p. 812) e Lima & Silva 2025 (Revista Eixo, p. 20-24: mudas de sementes germinadas em laboratório; 14% de mortalidade aos 210 dias no solo preto, 19% no latossolo). luz, porte_m, solo, crescimento, propagacao, floracao_meses, frutificacao_meses, abelhas, aves, borboletas: confirmados como citados. pets: listas da ASPCA (cães e gatos) baixadas em 22/12/2026 — Bignoniaceae/Jacaranda só na seção Non-Toxic (Caroba, Jacaranda procera); tabela do MSD sem Jacaranda nem Bignoniaceae; sem_relatos mantido. Mudança: resumo — 'pouco mais de 1 a 2 m' trocado por 'de meio metro a 2 m', que é a faixa das fontes (PPF 0,5-1,8 m; Guia até 2 m). porte_m: nenhum manual de arborização urbana cita a espécie (fora de calcada-especies.csv); 2 m vem de guia de recomposição (até 2 m) e do PPF (0,5-1,8 m, natureza) — tratados como concordantes. DIVERGENTE: crescimento — Guia Embrapa: velocidade relativa rápida (campo/recomposição); PPF p. 1007 impressa: parte aérea de mudas de semente em casa de vegetação cresce devagar; contextos diferentes, mantido 'rapido' com uma_fonte. DIVERGENTE: frutificacao_meses — Guia: coleta de sementes abr.-jun.; PPF: frutos abrem jul.-ago. do ano seguinte à floração; valor reúne os dois, uma_fonte. Busca na web: Ribeiro et al. 2023 (Balduinia n. 71, UFSM) sobre biologia reprodutiva confirma floração de cerca de 3 meses após as primeiras chuvas e visitas de 15 espécies de abelhas, formigas, borboletas e beija-flores — mesmo grupo de pesquisa do capítulo do PPF (Ribeiro, Palhares, Silveira, Pereira), por isso não citado como fonte distinta; sem contradições. Alertas: não consta em ameacadas.csv (PPF: 'Pouco Preocupante', Lohmann 2014); endêmica do Brasil, nenhuma fonte de invasora, espinhos ou toxicidade; sem_dados. vaso_ou_chao e rega: PPF só diz que talvez se adapte a vasos e que é rústica — sem_dados mantido. propagacao: 'propagação vegetativa' do Guia não especifica método e a rebrota pelo xilopódio do PPF é natural, não método de cultivo — fica só 'semente'. Fotos: as 5 (iNaturalist, CC BY) mostram a planta (inflorescências roxas, folhas bipinadas, hábito no campo). Uso medicinal (chá de folhas e raízes) citado no PPF; não entrou.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a UC ANR (Universidade da Califórnia, 'Plant Safely', ucanr.edu/node/139628) dá Jacaranda mimosifolia, do mesmo gênero, como tóxica se ingerida (dado já registrado nas fichas carobao e carobinha, lido lá só no trecho da busca; não reaberto aqui). DIVERGENTE: pets — a ASPCA lista Jacaranda procera como não tóxica.",
   "nomes_populares": [
     {
       "nome": "caroba",

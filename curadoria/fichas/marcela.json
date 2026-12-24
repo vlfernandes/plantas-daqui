@@ -43,14 +43,9 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "media",
-    "citacoes": [
-      {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "p. 542 ('Aspectos ecológicos...'): produz melhor em várzeas; em solos secos e arenosos sofre com as secas, pois a raiz é superficial"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 1.0,
@@ -171,18 +166,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list) conferidas em 21/12/2026 — Achyrocline (espécie e gênero) não consta"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' conferida em 21/12/2026 — Achyrocline não consta (lista não exaustiva)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -204,6 +190,10 @@
       {
         "tipo": "outro",
         "texto": "Não colha na natureza: a coleta em massa na Semana Santa já reduziu as populações. Prefira mudas ou sementes de cultivo."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Cuidado com o chá na gravidez: em ratas prenhes, um extrato das flores parecido com o chá reduziu o número de filhotes vivos."
       }
     ],
     "citacoes": [
@@ -214,13 +204,17 @@
       {
         "fonte_id": "ufrgs-floracampestre-achyrocline-satureioides",
         "local": "seção 'Sobre essa espécie': coleta em grande escala na sexta-feira santa pode prejudicar o ciclo e a manutenção da espécie"
+      },
+      {
+        "fonte_id": "moresco-2017-achyrocline-ratas",
+        "local": "resumo e seção 3.2 (Tabela 2): extrato aquoso das inflorescências, 47 mg/kg por dia, com menos filhotes nascidos e menor sobrevivência; a conclusão pede controle do uso na gestação"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Confirmados na fonte: luz (PFS Sul p. 542 'prefere luz'; mantido só sol_pleno, embora tolere encostas pouco ensolaradas), rega 'media' (PFS p. 542: sofre com secas por raiz superficial, produz melhor em várzeas — leitura conservadora, fonte agrícola, uma_fonte), solo, porte ~1 m e floração/frutificação mar–abr (Flora Campestre UFRGS, RS), vaso_ou_chao (TCC UFMG + Guariniello/INTA), alerta de coleta (PFS p. 542 + UFRGS), pets sem_relatos (listas ASPCA cães e gatos e MSD baixadas e conferidas em 21/12/2026: Achyrocline/marcela/macela ausentes; nenhum congênere tóxico conhecido), 5 fotos conferidas (todas mostram a planta; cc-by, iNaturalist). Mudanças: propagacao uma_fonte→confirmado (semente agora em PFS p. 542 e TCC UFMG p. 16; estaquia em 3 fontes); citação do TCC em vaso_ou_chao corrigida para p. 19 e p. 31 (numeração impressa); resumo reescrito (a espécie ocorre também na BA e MG, não só Sul/Sudeste; flores 'verão e outono' segundo PFS). DIVERGENTE: porte_m — Flora Campestre UFRGS ~1 m; PFS Sul p. 541 até 1,5 m; Guariniello et al. 2018 (INTA) 0,2–0,5 m; TCC UFMG fala em 'pequeno porte'; nenhuma fonte de cultivo urbano dá altura, mantido 1 m (uma_fonte). Floração: TCC UFMG p. 31 repete 'outono, principalmente março e abril' com o mesmo texto da UFRGS (provável cópia), não contado como 2ª fonte; PFS diz só 'verão e outono'. Conservação: não consta em ameacadas.csv (só A. eriodes, VU). Invasora: não achei fonte que a trate como invasora; há só registro de naturalização na Galiza, Espanha (nota florística, dialnet.unirioja.es/descarga/articulo/9464373.pdf), sem alerta. Embrapa Circular Técnica 94 (2019, Achyrocline spp. no Cerrado) segue inacessível (infoteca sem resposta).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Confirmados na fonte: luz (PFS Sul p. 542 'prefere luz'; mantido só sol_pleno, embora tolere encostas pouco ensolaradas), rega 'media' (PFS p. 542: sofre com secas por raiz superficial, produz melhor em várzeas — leitura conservadora, fonte agrícola, uma_fonte), solo, porte ~1 m e floração/frutificação mar–abr (Flora Campestre UFRGS, RS), vaso_ou_chao (TCC UFMG + Guariniello/INTA), alerta de coleta (PFS p. 542 + UFRGS), pets sem_relatos (listas ASPCA cães e gatos e MSD baixadas e conferidas em 21/12/2026: Achyrocline/marcela/macela ausentes; nenhum congênere tóxico conhecido), 5 fotos conferidas (todas mostram a planta; cc-by, iNaturalist). Mudanças: propagacao uma_fonte→confirmado (semente agora em PFS p. 542 e TCC UFMG p. 16; estaquia em 3 fontes); citação do TCC em vaso_ou_chao corrigida para p. 19 e p. 31 (numeração impressa); resumo reescrito (a espécie ocorre também na BA e MG, não só Sul/Sudeste; flores 'verão e outono' segundo PFS). DIVERGENTE: porte_m — Flora Campestre UFRGS ~1 m; PFS Sul p. 541 até 1,5 m; Guariniello et al. 2018 (INTA) 0,2–0,5 m; TCC UFMG fala em 'pequeno porte'; nenhuma fonte de cultivo urbano dá altura, mantido 1 m (uma_fonte). Floração: TCC UFMG p. 31 repete 'outono, principalmente março e abril' com o mesmo texto da UFRGS (provável cópia), não contado como 2ª fonte; PFS diz só 'verão e outono'. Conservação: não consta em ameacadas.csv (só A. eriodes, VU). Invasora: não achei fonte que a trate como invasora; há só registro de naturalização na Galiza, Espanha (nota florística, dialnet.unirioja.es/descarga/articulo/9464373.pdf), sem alerta. Embrapa Circular Técnica 94 (2019, Achyrocline spp. no Cerrado) segue inacessível (infoteca sem resposta).\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: o extrato aquoso das flores, parecido com o chá, reduziu o número e a sobrevivência dos filhotes de ratas prenhes (Moresco et al. 2017), e o extrato quente teve efeito genotóxico na medula de camundongos vivos (Cariddi et al. 2015, pubmed 26078941, resumo). DIVERGENTE: pets — Sabini et al. 2013 (pubmed 23948353) não viram genotoxicidade com o extrato frio. (2) alertas: entrou o aviso sobre o chá na gravidez, com fonte nova, porque o resumo cita o chá. (3) rega media → sem_dados: a fonte só diz que a planta sofre com a seca e produz melhor em várzea, não fala de rega. Sem rega, a ficha deixa de ser curada.",
   "nomes_populares": [
     {
       "nome": "macela",

@@ -87,18 +87,14 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
+    "valor": "media",
     "citacoes": [
       {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "p. 781, Aspectos ecológicos e agronômicos (resiste a secas prolongadas; encharcamento mata a muda) e p. 784 (plântulas não toleram excesso de umidade)"
-      },
-      {
-        "fonte_id": "ufrgs-floracampestre-parodia-ottonis",
-        "local": "seção Sobre essa espécie (adaptada a pouca umidade, tolera longos períodos secos)"
+        "fonte_id": "rhs-parodia-ottonis",
+        "local": "seção Cultivation: regar moderadamente do meio da primavera ao fim do verão"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 0.15,
@@ -315,8 +311,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "REVISÃO 21/12/2026 — conferidas todas as citações (PPF p. 780–784 na biblioteca; UFRGS Flora Campestre, RHS, NC State, Moia et al. 2021, Gonçalves & Melo 2005, listas ASPCA cães/gatos e MSD na web). Confirmado: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses, frutificacao_meses, pets, abelhas, alertas. Mudanças: (a) alertas/espinhos — texto '1 a 4 cm' trocado por 'cerca de 1 cm até 4 cm' (PPF: 0,8–1,5 cm; RHS: até 4 cm) e removida a citação NC State, que fala só do gênero; (b) locais corrigidos: em Gonçalves & Melo 2005 a frase 'floriu em setembro e outubro' e a lista de abelhas estão na Discussão (os Resultados dizem só que estava florida em outubro de 2002 e 2003); em Moia 2021 o texto diz 'is considered VU' e as categorias vêm de SEMA-RS 2014. pets: seção de tóxicas das listas ASPCA (cães e gatos) e tabela MSD conferidas em 21/12/2026 — Parodia/Notocactus/Cactaceae ausentes (único 'cactus' tóxico da ASPCA é Euphorbia tirucalli); Parodia não é gênero de planta tóxica conhecida, sem_relatos mantido. Ameaça: não consta de ameacadas.csv (Portaria MMA 1783/2026, que lista outras 7 Parodia); VU só na lista estadual do RS (PPF p. 784; UFRGS; Moia 2021). Invasora: nenhuma fonte encontrada (busca web rápida; POWO dá distribuição nativa só no NE da Argentina, Sul do Brasil, Paraguai e Uruguai). Fotos: as 5 vistas, todas mostram o cacto; mesmo resultado de fotos_licenciadas com o nome do catálogo (sem sinônimo). Nome: tuna-de-bola mantido (PPF e UFRGS); arquivo continua cacto-bola.json — renomear não é tarefa do revisor. Luz: só sol_pleno; PPF (p. 781) e RHS indicam alguma tolerância a sombra leve/luz filtrada — não incluí meia_sombra por ser tolerância, não recomendação. crescimento: RHS diz 5–10 anos até o tamanho final, mas sem chamar de lento — não citado. DIVERGENTE: rega — PPF/UFRGS: resiste a secas longas e o encharcamento mata a muda (pouca); RHS (estufa no Reino Unido): regar moderadamente da metade da primavera ao fim do verão; mantido o mais conservador para cacto, 'pouca'. DIVERGENTE: floracao_meses — Gonçalves & Melo (PR): set–out (PPF repete como set–nov, mesma origem); UFRGS (RS): out–jan; valor = união 9–1. porte_m: 0,15 m = início da faixa 15–20 cm de NC State (item 'ottonis'); RHS: 0,1–0,5 m.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/239229666, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "REVISÃO 21/12/2026 — conferidas todas as citações (PPF p. 780–784 na biblioteca; UFRGS Flora Campestre, RHS, NC State, Moia et al. 2021, Gonçalves & Melo 2005, listas ASPCA cães/gatos e MSD na web). Confirmado: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao_meses, frutificacao_meses, pets, abelhas, alertas. Mudanças: (a) alertas/espinhos — texto '1 a 4 cm' trocado por 'cerca de 1 cm até 4 cm' (PPF: 0,8–1,5 cm; RHS: até 4 cm) e removida a citação NC State, que fala só do gênero; (b) locais corrigidos: em Gonçalves & Melo 2005 a frase 'floriu em setembro e outubro' e a lista de abelhas estão na Discussão (os Resultados dizem só que estava florida em outubro de 2002 e 2003); em Moia 2021 o texto diz 'is considered VU' e as categorias vêm de SEMA-RS 2014. pets: seção de tóxicas das listas ASPCA (cães e gatos) e tabela MSD conferidas em 21/12/2026 — Parodia/Notocactus/Cactaceae ausentes (único 'cactus' tóxico da ASPCA é Euphorbia tirucalli); Parodia não é gênero de planta tóxica conhecida, sem_relatos mantido. Ameaça: não consta de ameacadas.csv (Portaria MMA 1783/2026, que lista outras 7 Parodia); VU só na lista estadual do RS (PPF p. 784; UFRGS; Moia 2021). Invasora: nenhuma fonte encontrada (busca web rápida; POWO dá distribuição nativa só no NE da Argentina, Sul do Brasil, Paraguai e Uruguai). Fotos: as 5 vistas, todas mostram o cacto; mesmo resultado de fotos_licenciadas com o nome do catálogo (sem sinônimo). Nome: tuna-de-bola mantido (PPF e UFRGS); arquivo continua cacto-bola.json — renomear não é tarefa do revisor. Luz: só sol_pleno; PPF (p. 781) e RHS indicam alguma tolerância a sombra leve/luz filtrada — não incluí meia_sombra por ser tolerância, não recomendação. crescimento: RHS diz 5–10 anos até o tamanho final, mas sem chamar de lento — não citado. DIVERGENTE: rega — PPF/UFRGS: resiste a secas longas e o encharcamento mata a muda (pouca); RHS (estufa no Reino Unido): regar moderadamente da metade da primavera ao fim do verão; mantido o mais conservador para cacto, 'pouca'. DIVERGENTE: floracao_meses — Gonçalves & Melo (PR): set–out (PPF repete como set–nov, mesma origem); UFRGS (RS): out–jan; valor = união 9–1. porte_m: 0,15 m = início da faixa 15–20 cm de NC State (item 'ottonis'); RHS: 0,1–0,5 m.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/239229666, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): rega pouca → media: as fontes de 'pouca' só falam de resistência à seca e de excesso de água em mudas; a única que orienta a rega da espécie é a RHS, moderada do meio da primavera ao fim do verão. DIVERGENTE: rega. pets mantido: uma compilação cita hordenina (alcaloide) na espécie, sem quantidade e a partir de artigo que não consegui abrir (De Vries et al. 1971); não achei relato de intoxicação.",
   "nomes_populares": [
     {
       "nome": "tuninha",

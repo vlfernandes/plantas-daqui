@@ -67,9 +67,24 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-00968803-combretum-lanceolatum",
+        "local": "etiqueta de coleta (observações): arbusto de ramos flexuosos, heliófilo (planta de sol), em campo arbustivo alagado (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hcf-14717-combretum-lanceolatum",
+        "local": "etiqueta de coleta (observações): subarbusto heliófito (planta de sol), na beira do rio (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00071335-combretum-lanceolatum",
+        "local": "etiqueta de coleta (observações): arbusto de cerca de 4 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -236,6 +251,6 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026. Confirmado em Plantas do Pantanal (p. 83 impressa, marcador 'página 81'): porte 1-8 m, flor abr-ago, fruto vermelho ago-nov, solos argilosos, apícola, pombas comem estames, invasora de pasto em Poconé. BP91 (p. 23) e PA nº 11 (Tab. 1, p. 7) conferidos: confirmam apícola, floração e solo, mas repetem dados de Pott e Pott (BP91 cita Pott e Pott 1994), então contam como uma só fonte com Plantas do Pantanal. Soares et al. 2021 conferido (resumo): sementes sem dormência, germinação >80%; 'local' ajustado (casa de vegetação, não viveiro). Mudanças: (1) pets sem_relatos -> sem_dados: Plantas do Pantanal (p. 83) diz que há espécies tóxicas no gênero Combretum; pela regra de gênero com espécie tóxica, ausência nas listas ASPCA/MSD não basta. (2) aves: removidos sabiás, sanhaços, corrupiões, periquitos/araras e a citação de Sazima et al. 2001 — o texto completo e o resumo estão fechados (Springer, Semantic Scholar com resumo omitido, repositórios sem resumo); não foi possível conferir os grupos de aves; fica só 'pombas' (Plantas do Pantanal), uma_fonte. O título do artigo confirma que a geleia das flores é recurso para aves polinizadoras (mantido no resumo). (3) alertas: removida a citação de Sazima et al. 2001 (mesma razão), confiança -> uma_fonte; texto do alerta de espaço agora diz a altura da fonte. (4) resumo: deixou de sugerir que a espécie é só do Pantanal (Flora do Brasil: ocorre em todos os biomas). porte_m = 8 m é altura máxima na natureza (Plantas do Pantanal); nenhuma fonte de cultivo/arborização encontrada. luz sem fonte (busca na web sem resultado confiável) — ficha não fica curada. Invasora: só tida como invasora de pastos dentro da área natural (Pantanal, Poconé), não fora dela. Não consta em ameacadas.csv (só C. rupicola, CR). Fotos (5, iNaturalist, CC BY) conferidas: mostram flores amarelo-esverdeadas e frutos alados avermelhados da planta."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão 22/12/2026. Confirmado em Plantas do Pantanal (p. 83 impressa, marcador 'página 81'): porte 1-8 m, flor abr-ago, fruto vermelho ago-nov, solos argilosos, apícola, pombas comem estames, invasora de pasto em Poconé. BP91 (p. 23) e PA nº 11 (Tab. 1, p. 7) conferidos: confirmam apícola, floração e solo, mas repetem dados de Pott e Pott (BP91 cita Pott e Pott 1994), então contam como uma só fonte com Plantas do Pantanal. Soares et al. 2021 conferido (resumo): sementes sem dormência, germinação >80%; 'local' ajustado (casa de vegetação, não viveiro). Mudanças: (1) pets sem_relatos -> sem_dados: Plantas do Pantanal (p. 83) diz que há espécies tóxicas no gênero Combretum; pela regra de gênero com espécie tóxica, ausência nas listas ASPCA/MSD não basta. (2) aves: removidos sabiás, sanhaços, corrupiões, periquitos/araras e a citação de Sazima et al. 2001 — o texto completo e o resumo estão fechados (Springer, Semantic Scholar com resumo omitido, repositórios sem resumo); não foi possível conferir os grupos de aves; fica só 'pombas' (Plantas do Pantanal), uma_fonte. O título do artigo confirma que a geleia das flores é recurso para aves polinizadoras (mantido no resumo). (3) alertas: removida a citação de Sazima et al. 2001 (mesma razão), confiança -> uma_fonte; texto do alerta de espaço agora diz a altura da fonte. (4) resumo: deixou de sugerir que a espécie é só do Pantanal (Flora do Brasil: ocorre em todos os biomas). porte_m = 8 m é altura máxima na natureza (Plantas do Pantanal); nenhuma fonte de cultivo/arborização encontrada. luz sem fonte (busca na web sem resultado confiável) — ficha não fica curada. Invasora: só tida como invasora de pastos dentro da área natural (Pantanal, Poconé), não fora dela. Não consta em ameacadas.csv (só C. rupicola, CR). Fotos (5, iNaturalist, CC BY) conferidas: mostram flores amarelo-esverdeadas e frutos alados avermelhados da planta.\nResgate (23/12/2026): luz sem_dados → sol_pleno (uma_fonte): etiquetas de herbário no GBIF, de coletores diferentes, que nomeiam a espécie; é habitat, não cultivo. Nenhuma etiqueta lida a classifica como planta de sombra. PETS: nova busca não achou relato de toxicidade para a espécie; mantido sem_dados pelo gênero."
 }

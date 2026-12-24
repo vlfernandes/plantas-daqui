@@ -117,6 +117,14 @@
       {
         "fonte_id": "joao-pessoa-cartilha-arborizacao",
         "local": "p. 5, quadro de porte: Grande (acima de 10 m) apenas em parques, praças, grandes jardins, quintais e canteiros centrais; lista 'O que devemos plantar?': Cássia rosa, Cassia grandis, Nativa, porte Grande"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 139: não deve ser plantada em vias públicas, pela queda dos frutos grandes"
+      },
+      {
+        "fonte_id": "itatiba-manual-arborizacao-2020",
+        "local": "p. 27 a 29: espécie inadequada em vias públicas, pelas raízes"
       }
     ],
     "confianca": "confirmado"
@@ -127,9 +135,13 @@
       {
         "fonte_id": "joao-pessoa-cartilha-arborizacao",
         "local": "p. 3-4, O que plantar?: sob fiação aérea usar plantas de pequeno porte; p. 5: Cássia rosa (Cassia grandis) listada como porte Grande"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 50: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -269,7 +281,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "As vagens são lenhosas, compridas (até 60 cm) e pesadas (quase 1 kg) e caem no chão; não plante onde possam atingir pessoas, carros ou telhados."
+        "texto": "As vagens são lenhosas, compridas (até 60 cm) e pesadas (quase 1 kg) e caem no chão; não plante onde possam atingir pessoas ou carros."
       },
       {
         "tipo": "outro",
@@ -281,7 +293,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "A polpa da vagem é laxativa e purgativa; não é para comer, e convém evitar que crianças e animais mastiguem as vagens caídas."
+        "texto": "A polpa da vagem é laxativa e purgativa; não é para comer."
       }
     ],
     "citacoes": [
@@ -304,8 +316,8 @@
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026: conferidos na fonte luz, porte_m, crescimento, calcada, sob_fiacao, vaso_ou_chao, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, abelhas e alertas (Carvalho v1 p. 369-373 impressas; Pott e Pott p. 134 impressa; Manual SP Anexo II p. 79 e 108 impressas; Cartilha João Pessoa p. 3-5; BP91 Tabela 1: meses 7-11). Alterado: pets sem_relatos -> sem_dados — conferi as duas listas (ASPCA cães e gatos e MSD, 22/12/2026) e Cassia/Senna não aparecem, mas o gênero Cassia em sentido amplo inclui a conhecida tóxica C. occidentalis (hoje Senna occidentalis), e Carvalho (p. 373 impressa) e Pott e Pott (p. 134 impressa) dizem que a polpa da vagem é laxativa/purgativa (Carvalho: café das sementes 'abortivo'); valor conservador. Acrescentado alerta 'outro' sobre a polpa laxativa das vagens caídas (Carvalho; Pott e Pott). poda 'leve' mantida: Carvalho recomenda poda de condução (p. 372 impressa) e diz que a espécie não suporta bem podas (p. 373 impressa) — leve é a leitura compatível com os dois. Fotos: as três de K. Musálem (obs. iNaturalist 134326388, Paraguai, grau de pesquisa, 2 identificações C. grandis) mostram flores amarelo-salmão (flores velhas, cf. Pott e Pott: rosa a laranja-salmão) e vagem verde; mantidas. Nome popular: 'cássia-rosa' (Curitiba PMAU 2026, Anexo R nº 24; Cartilha João Pessoa p. 5; Carvalho p. 369 impressa: PR, RJ, SP); 'canafístula' (Pantanal) também nomeia Peltophorum dubium e Cassia ferruginea. DIVERGENTE: porte_m — 20 m (topo da faixa 15-20 m do Manual SP, Anexo II); Carvalho: 10-15 m, as maiores ~30 m; Pott e Pott: 5-15 m; João Pessoa 'Grande' (>10 m), Jundiaí 'Médio a Grande'. DIVERGENTE: calcada — Manual de Jundiaí (jundiai-manual-arborizacao, Anexo 01, p. 53; p. 23 diz que o Anexo 01 lista espécies adequadas para calçadas) traz 'Cassia grandis — Cassia rosea', Médio a Grande, permitida; Carvalho (p. 373 impressa) diz que é muito usada em grandes avenidas e em ruas de Recife; Pott e Pott: indicada para arborização urbana; Manual SP põe a espécie só no Anexo II (área interna, fora do passeio por motivos como frutos grandes) e João Pessoa só admite grande porte em parques, praças e canteiros centrais — mantido nao_recomendada (mais conservador). DIVERGENTE: frutifera — Pott e Pott: 'não comestível'; Carvalho (p. 373 impressa): na Costa Rica se faz um sucedâneo de chocolate dos septos da vagem, mas a polpa é amarga e purgativa; mantido false. Invasora/ameaçada: não consta em ameacadas.csv; Carvalho (p. 370 impressa) a registra como 'espécie alienígena' em capoeirões da Floresta Atlântica no RJ (Guimarães et al., 1988), sem falar em invasão; busca rápida na web (CABI, ICRAF) sem registro de invasora. Sem fonte para rega, aves e borboletas. Nenhuma fonte nova.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026: conferidos na fonte luz, porte_m, crescimento, calcada, sob_fiacao, vaso_ou_chao, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, abelhas e alertas (Carvalho v1 p. 369-373 impressas; Pott e Pott p. 134 impressa; Manual SP Anexo II p. 79 e 108 impressas; Cartilha João Pessoa p. 3-5; BP91 Tabela 1: meses 7-11). Alterado: pets sem_relatos -> sem_dados — conferi as duas listas (ASPCA cães e gatos e MSD, 22/12/2026) e Cassia/Senna não aparecem, mas o gênero Cassia em sentido amplo inclui a conhecida tóxica C. occidentalis (hoje Senna occidentalis), e Carvalho (p. 373 impressa) e Pott e Pott (p. 134 impressa) dizem que a polpa da vagem é laxativa/purgativa (Carvalho: café das sementes 'abortivo'); valor conservador. Acrescentado alerta 'outro' sobre a polpa laxativa das vagens caídas (Carvalho; Pott e Pott). poda 'leve' mantida: Carvalho recomenda poda de condução (p. 372 impressa) e diz que a espécie não suporta bem podas (p. 373 impressa) — leve é a leitura compatível com os dois. Fotos: as três de K. Musálem (obs. iNaturalist 134326388, Paraguai, grau de pesquisa, 2 identificações C. grandis) mostram flores amarelo-salmão (flores velhas, cf. Pott e Pott: rosa a laranja-salmão) e vagem verde; mantidas. Nome popular: 'cássia-rosa' (Curitiba PMAU 2026, Anexo R nº 24; Cartilha João Pessoa p. 5; Carvalho p. 369 impressa: PR, RJ, SP); 'canafístula' (Pantanal) também nomeia Peltophorum dubium e Cassia ferruginea. DIVERGENTE: porte_m — 20 m (topo da faixa 15-20 m do Manual SP, Anexo II); Carvalho: 10-15 m, as maiores ~30 m; Pott e Pott: 5-15 m; João Pessoa 'Grande' (>10 m), Jundiaí 'Médio a Grande'. DIVERGENTE: calcada — Manual de Jundiaí (jundiai-manual-arborizacao, Anexo 01, p. 53; p. 23 diz que o Anexo 01 lista espécies adequadas para calçadas) traz 'Cassia grandis — Cassia rosea', Médio a Grande, permitida; Carvalho (p. 373 impressa) diz que é muito usada em grandes avenidas e em ruas de Recife; Pott e Pott: indicada para arborização urbana; Manual SP põe a espécie só no Anexo II (área interna, fora do passeio por motivos como frutos grandes) e João Pessoa só admite grande porte em parques, praças e canteiros centrais — mantido nao_recomendada (mais conservador). DIVERGENTE: frutifera — Pott e Pott: 'não comestível'; Carvalho (p. 373 impressa): na Costa Rica se faz um sucedâneo de chocolate dos septos da vagem, mas a polpa é amarga e purgativa; mantido false. Invasora/ameaçada: não consta em ameacadas.csv; Carvalho (p. 370 impressa) a registra como 'espécie alienígena' em capoeirões da Floresta Atlântica no RJ (Guimarães et al., 1988), sem falar em invasão; busca rápida na web (CABI, ICRAF) sem registro de invasora. Sem fonte para rega, aves e borboletas. Nenhuma fonte nova. | Auditoria de risco (23/12/2026): alertas: saíram \"telhados\" e o conselho sobre crianças e animais mastigarem as vagens, que as fontes não dão. O resto foi mantido.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife e Jundiaí a indicam para calçada; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "acácia",

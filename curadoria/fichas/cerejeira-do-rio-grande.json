@@ -131,15 +131,37 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo I 'Lista de árvores — espécies indicadas para arborização de calçada' (p. 67 impressa, PDF p. 65), grupo 'potenciais' (pouco usadas, a testar em plantios futuros), porte pequeno 5–8 m, p. 70 impressa (PDF p. 68); Tabela 04, pequeno porte, potenciais, p. 31 impressa (PDF p. 29)"
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
       },
       {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 200 (Paisagístico): indicada para arborização de ruas estreitas e sob redes elétricas (citando Lorenzi 2002)"
+        "fonte_id": "cubatao-plano-arborizacao",
+        "local": "p. 63: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçadas com mais de 2 m de largura"
+      },
+      {
+        "fonte_id": "limeira-cartilha-arborizacao",
+        "local": "p. 13: tabela de árvores para calçadas com fiação"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 4: indicada para calçadas ou ruas, com fiação"
       }
     ],
     "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -275,18 +297,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats' (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Eugenia involucrata e o gênero Eugenia ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Eugenia involucrata e o gênero Eugenia ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -341,13 +354,23 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada com mais de 2 m e sem fiação, segundo a cartilha de Suzano."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, calçada com mais de 2 m e sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte: luz, porte_m, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, pets (listas ASPCA cães e gatos e MSD Vet: nenhum Eugenia nem Myrtaceae tóxica além de Eucalyptus, outro gênero), abelhas, aves (ATLANTIC-FRUGIVORY reconferido no CSV original) e as 5 fotos (todas mostram a planta, CC BY, iNaturalist). Mudado: crescimento perdeu a citação de embrapa-arboreas-v3 (a Tabela 15 só traz alturas, não diz 'lento'; seguem 2 fontes); locais de luz, solo, calcada e aves ajustados ao texto exato das fontes. Observações: Arbóreas v3 p. 199 chama a espécie de esciófila mas manda plantar a pleno sol; Doc 211 a chama de heliófila — mantido sol_pleno. No hábitat é citada como higrófila, de solos úmidos (Arbóreas p. 197, Plantas para o Futuro Sul p. 163), mas para cultivo as fontes pedem solo bem drenado e Arbóreas p. 198 diz que não vegeta em solos úmidos — rega segue sem_dados. Apis mellifera como polinizadora vem do mesmo grupo (Rego et al. 2006) em Arbóreas e Doc 211; o 'confirmado' de abelhas se apoia também no Anexo de melíferas de Plantas para o Futuro Sul. Não é ameaçada (ausente de ameacadas.csv / Portaria MMA 1.783/2026) nem há registro de invasora fora da área natural (busca web: só E. uniflora é invasora). DIVERGENTE: calcada — SP (Manual Técnico, Anexo I) a indica para calçada como 'potencial' de porte pequeno (5–8 m) e Arbóreas v3 p. 200 (citando Lorenzi) para ruas estreitas e sob rede elétrica; já CPFL (Guia de arborização, item 4.2.2, p. 17) a põe entre árvores de grande porte (>8 m, média 10 m) para praças e parques, e Curitiba PMAU 2026 (Quadro 7, p. 148) só para canteiro central/condições especiais, fora da lista de plantio viário (Quadro 6). Mantido 'apta' com porte_m = 15 m (o maior porte citado), o que pela regra do site limita a calçadas ≥ 5 m sem fiação — não usar a indicação 'sob rede elétrica'.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte: luz, porte_m, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, frutifera, pets (listas ASPCA cães e gatos e MSD Vet: nenhum Eugenia nem Myrtaceae tóxica além de Eucalyptus, outro gênero), abelhas, aves (ATLANTIC-FRUGIVORY reconferido no CSV original) e as 5 fotos (todas mostram a planta, CC BY, iNaturalist). Mudado: crescimento perdeu a citação de embrapa-arboreas-v3 (a Tabela 15 só traz alturas, não diz 'lento'; seguem 2 fontes); locais de luz, solo, calcada e aves ajustados ao texto exato das fontes. Observações: Arbóreas v3 p. 199 chama a espécie de esciófila mas manda plantar a pleno sol; Doc 211 a chama de heliófila — mantido sol_pleno. No hábitat é citada como higrófila, de solos úmidos (Arbóreas p. 197, Plantas para o Futuro Sul p. 163), mas para cultivo as fontes pedem solo bem drenado e Arbóreas p. 198 diz que não vegeta em solos úmidos — rega segue sem_dados. Apis mellifera como polinizadora vem do mesmo grupo (Rego et al. 2006) em Arbóreas e Doc 211; o 'confirmado' de abelhas se apoia também no Anexo de melíferas de Plantas para o Futuro Sul. Não é ameaçada (ausente de ameacadas.csv / Portaria MMA 1.783/2026) nem há registro de invasora fora da área natural (busca web: só E. uniflora é invasora). DIVERGENTE: calcada — SP (Manual Técnico, Anexo I) a indica para calçada como 'potencial' de porte pequeno (5–8 m) e Arbóreas v3 p. 200 (citando Lorenzi) para ruas estreitas e sob rede elétrica; já CPFL (Guia de arborização, item 4.2.2, p. 17) a põe entre árvores de grande porte (>8 m, média 10 m) para praças e parques, e Curitiba PMAU 2026 (Quadro 7, p. 148) só para canteiro central/condições especiais, fora da lista de plantio viário (Quadro 6). Mantido 'apta' com porte_m = 15 m (o maior porte citado), o que pela regra do site limita a calçadas ≥ 5 m sem fiação — não usar a indicação 'sob rede elétrica'.\nAuditoria de risco (23/12/2026): calcada apta → sem_dados. O manual de SP só a põe entre as 'potenciais', a testar; a Embrapa v3 (p. 200, citando Lorenzi) fala em ruas estreitas, mas a CPFL (p. 17) a indica para praças e parques e Curitiba (PMAU 2026, Quadro 7) só para canteiro central ou condições especiais. DIVERGENTE: calcada. pets mantido: busca por espécie e gênero não achou fonte séria de toxicidade.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: no mesmo gênero, frutos maduros da uvaia intoxicaram e mataram ovinos, e a doença foi reproduzida em experimento (emmerich-2014-eugenia-uvalha-ovinos, resumo), e Morton 1987 (hort.purdue.edu/newcrop/morton/surinam_cherry.html, seção Toxicity) relata diarreia em cães que comeram pitangas inteiras. Nada achado sobre esta espécie.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Museu Goeldi, Cubatão, Suzano, Limeira e Clevelândia. sob_fiacao: sem_dados → false, por Suzano. DIVERGENTE: sob_fiacao — Museu Goeldi, Limeira e Clevelândia aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "cerejeira",

@@ -68,12 +68,13 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno"
+      "sol_pleno",
+      "meia_sombra"
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-doc93-maracuja-doce",
-        "local": "p. 16 (depois do enraizamento, reduzir o sombreamento até eliminá-lo, para a muda se adaptar ao crescimento a sol pleno) e p. 25, Outros Cuidados (mudas passam 20 a 30 dias a sol pleno antes do plantio no campo; evitar ambiente muito sombreado) (numeração impressa; PDF p. 14 e 23)"
+        "fonte_id": "rhs-passiflora-alata",
+        "local": "Growing Conditions, Position: Full sun, Partial shade"
       }
     ],
     "confianca": "uma_fonte"
@@ -253,6 +254,10 @@
       {
         "tipo": "outro",
         "texto": "Uma planta sozinha não forma frutos com o próprio pólen: plante mudas de plantas-mães diferentes."
+      },
+      {
+        "tipo": "outro",
+        "texto": "O que se come é a polpa do fruto. As folhas podem fazer mal: em testes, as de um maracujá de espécie não identificada intoxicaram cabras, e o extrato das folhas desta planta causou dano ao DNA de camundongos."
       }
     ],
     "citacoes": [
@@ -267,9 +272,17 @@
       {
         "fonte_id": "gaglianone-2010-centridini-passiflora-alata",
         "local": "p. 156 (testes de autopolinização: nenhum fruto formado em 60 flores ensacadas; autoincompatibilidade)"
+      },
+      {
+        "fonte_id": "carvalho-2009-passiflora-caprinos",
+        "local": "Resumo, p. 1 do PDF: folhas frescas de Passiflora sp. (10 g/kg) causaram intoxicação em caprinos; planta cianogênica (sustenta só o alerta das folhas)"
+      },
+      {
+        "fonte_id": "boeira-2010-passiflora-alata",
+        "local": "abstract, PDF p. 2: extrato aquoso de P. alata causou dano ao DNA em camundongos e irritabilidade em ratos; pede mais estudos de segurança (sustenta só o alerta das folhas)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "variedades": [
     {
@@ -334,8 +347,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes (PDFs baixados de novo): suporte (500 Perguntas p. 293 e 298-299 + Silva 1998, espaldeira a 2 m), propagacao (doc93 p. 9 e 13-16; 500 Perguntas cap. 27 p. 290-292; Salomão 2002, resumo; Junghans p. 29), frutifera (Junghans p. 27; 500 Perguntas p. 260 e 290), abelhas (Gaglianone 2010 Tab. 1 p. 157; BPD 348 p. 19 e 22; Varassin 2012 resumo; 500 Perguntas p. 155-156), alertas/autoincompatibilidade (doc93 p. 10; Junghans p. 28; Gaglianone p. 156), floracao/frutificacao (Silva 1998, resumo b e g, Selvíria-MS). Independência: doc93 e o cap. 27 do 500 Perguntas são dos mesmos autores (Braga e Junqueira) = uma fonte; propagacao segue confirmado por Salomão (UFV) e Junghans. Mudanças: luz — retirada a citação do 500 Perguntas cap. 24 (perguntas 396-399 falam de maracujá em geral, não de P. alata); fica só doc93 (mudas de maracujá-doce aclimatadas a sol pleno), uma_fonte. vaso_ou_chao — rebaixado para sem_dados: a recomendação de vaso de 50 L (pergunta 398) é para maracujá em geral; a pergunta 397 só cita P. alata como opção para frutos in natura, sem falar de vaso (mesma decisão da ficha do maracujá-do-cerrado). resumo — retirada a cor das flores (branca por fora, vermelho-arroxeada por dentro), que nenhuma fonte citada descreve. Possível contradição não usada: Plantas para o Futuro Sul (p. 665) chama de 'ciófita ou de luz difusa', de interior de floresta, em texto que trata junto P. actinia, P. alata e P. edulis sem dizer a qual espécie se refere; não muda luz (cultivo a sol pleno no doc93), mas convém procurar fonte de cultivo sobre meia-sombra. DIVERGENTE: floracao_meses/frutificacao_meses — a época varia muito com a região: Selvíria-MS floração maio-agosto e frutos junho-outubro (Silva 1998, dado usado); no Cerrado do DF os picos de floração começam em outubro e o maior pico de produção é em dezembro-janeiro (doc93 p. 14 impressa/PDF p. 12, citando Veras 1997); Silva 1998 (revisão, p. 32-33 do PDF) cita ainda outras épocas em SP e RS. pets: sem_dados mantido (gênero Passiflora com glicosídeos cianogênicos; ASPCA e MSD não conferidas). Fotos: as 5 mostram a planta (flor, fruto ou ramo), licenças CC BY/CC BY-SA do iNaturalist. tipo trepadeira confere com a Flora do Brasil (liana/volúvel/trepadeira). Ameaçada: não consta em ameacadas.csv nem há alerta a acrescentar. Invasora: busca rápida na web não achou registro de P. alata como invasora fora da área natural; sem alerta. Sem fontes novas nesta revisão.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes (PDFs baixados de novo): suporte (500 Perguntas p. 293 e 298-299 + Silva 1998, espaldeira a 2 m), propagacao (doc93 p. 9 e 13-16; 500 Perguntas cap. 27 p. 290-292; Salomão 2002, resumo; Junghans p. 29), frutifera (Junghans p. 27; 500 Perguntas p. 260 e 290), abelhas (Gaglianone 2010 Tab. 1 p. 157; BPD 348 p. 19 e 22; Varassin 2012 resumo; 500 Perguntas p. 155-156), alertas/autoincompatibilidade (doc93 p. 10; Junghans p. 28; Gaglianone p. 156), floracao/frutificacao (Silva 1998, resumo b e g, Selvíria-MS). Independência: doc93 e o cap. 27 do 500 Perguntas são dos mesmos autores (Braga e Junqueira) = uma fonte; propagacao segue confirmado por Salomão (UFV) e Junghans. Mudanças: luz — retirada a citação do 500 Perguntas cap. 24 (perguntas 396-399 falam de maracujá em geral, não de P. alata); fica só doc93 (mudas de maracujá-doce aclimatadas a sol pleno), uma_fonte. vaso_ou_chao — rebaixado para sem_dados: a recomendação de vaso de 50 L (pergunta 398) é para maracujá em geral; a pergunta 397 só cita P. alata como opção para frutos in natura, sem falar de vaso (mesma decisão da ficha do maracujá-do-cerrado). resumo — retirada a cor das flores (branca por fora, vermelho-arroxeada por dentro), que nenhuma fonte citada descreve. Possível contradição não usada: Plantas para o Futuro Sul (p. 665) chama de 'ciófita ou de luz difusa', de interior de floresta, em texto que trata junto P. actinia, P. alata e P. edulis sem dizer a qual espécie se refere; não muda luz (cultivo a sol pleno no doc93), mas convém procurar fonte de cultivo sobre meia-sombra. DIVERGENTE: floracao_meses/frutificacao_meses — a época varia muito com a região: Selvíria-MS floração maio-agosto e frutos junho-outubro (Silva 1998, dado usado); no Cerrado do DF os picos de floração começam em outubro e o maior pico de produção é em dezembro-janeiro (doc93 p. 14 impressa/PDF p. 12, citando Veras 1997); Silva 1998 (revisão, p. 32-33 do PDF) cita ainda outras épocas em SP e RS. pets: sem_dados mantido (gênero Passiflora com glicosídeos cianogênicos; ASPCA e MSD não conferidas). Fotos: as 5 mostram a planta (flor, fruto ou ramo), licenças CC BY/CC BY-SA do iNaturalist. tipo trepadeira confere com a Flora do Brasil (liana/volúvel/trepadeira). Ameaçada: não consta em ameacadas.csv nem há alerta a acrescentar. Invasora: busca rápida na web não achou registro de P. alata como invasora fora da área natural; sem alerta. Sem fontes novas nesta revisão.\nAuditoria de risco (23/12/2026): luz sol_pleno → sol_pleno e meia_sombra, com fonte trocada: a anterior (doc93) falava de mudas em viveiro; a RHS dá sol pleno e meia-sombra para a espécie. alertas: incluído o das folhas, porque a ficha diz que o fruto se come; passou a uma_fonte porque cada dado do alerta novo tem uma fonte só. pets segue sem_dados.",
   "nomes_populares": [
     {
       "nome": "maracujá-grande",

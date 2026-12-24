@@ -79,14 +79,9 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "media",
-    "citacoes": [
-      {
-        "fonte_id": "silva-2025-ufu-substratos-anthurium-gracile",
-        "local": "p. 17 e 19, 'Material e métodos': irrigação mantendo o substrato perto da capacidade de campo, sem falta de água nem encharcamento"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": null,
@@ -206,19 +201,23 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Como todo antúrio, tem cristais de oxalato de cálcio: mastigar folhas ou caules irrita a boca de cães e gatos."
+        "texto": "Como todo antúrio, tem cristais de oxalato de cálcio: mastigar a planta irrita a boca de pessoas, cães e gatos."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "msd-vet-plantas",
         "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', linha Anthurium spp (Araceae), consultada em 22/12/2026"
+      },
+      {
+        "fonte_id": "nybg-plantas-casa-venenosas",
+        "local": "Common Poisonous Houseplants, linha Anthurium: todas as partes têm oxalato de cálcio; irritação intensa das mucosas, com inchaço de língua, lábios e céu da boca (nível de gênero)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). CONFIRMADO em Plantas para o Futuro Norte (biblioteca, PDF p. 1296–1298 = impressas 1295–1297, capítulo da própria espécie): luz (40–50% de luz, alta umidade → meia_sombra), vaso_ou_chao (vasos, jardineiras ou no chão ao longo de muros), solo (substrato leve e bem drenado, casca de coco), propagação (sementes, mudas laterais e divisão do caule), não ameaçada (p. 1297; ausente de ameacadas.csv e da Portaria MMA 1783/2026). CONFIRMADO no TCC UFU (PDF baixado): irrigação perto da capacidade de campo sem encharcar (p. 17, exp. Tefé; p. 19, exp. Uberlândia: aspersão, umidade adequada, sem encharcamento), frutos maduros semeados (p. 17), melhor desenvolvimento em misturas orgânicas (p. 31; resumo: boa aeração). A dissertação de Ferreira 2025 (UFU, mesmo grupo e mesmos experimentos) não conta como segunda fonte e nada diz de luz. REGA: 'media' vem do regime de irrigação experimental (substrato úmido, sem encharcar), coerente com PFN (esfagno na base para manter a umidade); não é recomendação explícita de rega — mantido uma_fonte. PETS: MSD (página PT conferida em 22/12/2026) lista 'Anthurium spp' (todo o gênero) com ráfides de oxalato de cálcio insolúvel e irritação oral; ASPCA lista A. scherzerianum (flamingo flower) como tóxica para cães, gatos e cavalos (oxalatos insolúveis), mas não A. gracile; nenhuma fonte específica para A. gracile achada (busca web). Mantido toxica/uma_fonte por ser o valor conservador e o MSD abranger o gênero inteiro; alerta mantido. MUDOU: (1) resumo — 'nativo da Amazônia' ampliado: PFN e Flora do Brasil dão ocorrência no Norte, Nordeste (BA, PB, PE, SE) e MT, em Amazônia, Caatinga e Cerrado; (2) fotos — removida a foto 551825987 (árvore vista de longe com uma pessoa; a planta não é identificável); as outras 4 mostram a planta (licenças CC BY/CC BY-SA, iNaturalist). NOME: 'antúrio' (PFN, título e nomes populares; também 'antúrio-de-flor') é genérico mas é o que a fonte dá; 'antúrio-de-contas' (slug) não aparece em fonte consultada. TIPO: erva = forma de vida da Flora do Brasil (hábito epífito/holoepífito). Invasora: nada encontrado (POWO a dá como introduzida na Rep. Dominicana e Ilhas de Sotavento, sem registro de invasão). Porte, floração, fauna: sem dados (só medidas de folha). Sem divergências.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (22/12/2026). CONFIRMADO em Plantas para o Futuro Norte (biblioteca, PDF p. 1296–1298 = impressas 1295–1297, capítulo da própria espécie): luz (40–50% de luz, alta umidade → meia_sombra), vaso_ou_chao (vasos, jardineiras ou no chão ao longo de muros), solo (substrato leve e bem drenado, casca de coco), propagação (sementes, mudas laterais e divisão do caule), não ameaçada (p. 1297; ausente de ameacadas.csv e da Portaria MMA 1783/2026). CONFIRMADO no TCC UFU (PDF baixado): irrigação perto da capacidade de campo sem encharcar (p. 17, exp. Tefé; p. 19, exp. Uberlândia: aspersão, umidade adequada, sem encharcamento), frutos maduros semeados (p. 17), melhor desenvolvimento em misturas orgânicas (p. 31; resumo: boa aeração). A dissertação de Ferreira 2025 (UFU, mesmo grupo e mesmos experimentos) não conta como segunda fonte e nada diz de luz. REGA: 'media' vem do regime de irrigação experimental (substrato úmido, sem encharcar), coerente com PFN (esfagno na base para manter a umidade); não é recomendação explícita de rega — mantido uma_fonte. PETS: MSD (página PT conferida em 22/12/2026) lista 'Anthurium spp' (todo o gênero) com ráfides de oxalato de cálcio insolúvel e irritação oral; ASPCA lista A. scherzerianum (flamingo flower) como tóxica para cães, gatos e cavalos (oxalatos insolúveis), mas não A. gracile; nenhuma fonte específica para A. gracile achada (busca web). Mantido toxica/uma_fonte por ser o valor conservador e o MSD abranger o gênero inteiro; alerta mantido. MUDOU: (1) resumo — 'nativo da Amazônia' ampliado: PFN e Flora do Brasil dão ocorrência no Norte, Nordeste (BA, PB, PE, SE) e MT, em Amazônia, Caatinga e Cerrado; (2) fotos — removida a foto 551825987 (árvore vista de longe com uma pessoa; a planta não é identificável); as outras 4 mostram a planta (licenças CC BY/CC BY-SA, iNaturalist). NOME: 'antúrio' (PFN, título e nomes populares; também 'antúrio-de-flor') é genérico mas é o que a fonte dá; 'antúrio-de-contas' (slug) não aparece em fonte consultada. TIPO: erva = forma de vida da Flora do Brasil (hábito epífito/holoepífito). Invasora: nada encontrado (POWO a dá como introduzida na Rep. Dominicana e Ilhas de Sotavento, sem registro de invasão). Porte, floração, fauna: sem dados (só medidas de folha). Sem divergências.\nAuditoria de risco (23/12/2026): rega de media para sem_dados: vinha do manejo de um experimento com substratos, não de recomendação de rega. O alerta de oxalato passou a incluir pessoas, com o guia do New York Botanical Garden. pets segue toxica: o MSD lista todo o gênero Anthurium. Sem rega, a ficha deixa de ser curada.",
   "nomes_populares": [
     {
       "nome": "antúrio-de-flor",

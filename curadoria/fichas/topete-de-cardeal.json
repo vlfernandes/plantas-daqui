@@ -127,14 +127,24 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 1), item 4: calçada de até 2 m, também sob rede elétrica aérea, com poda de condução"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 1), item 4: indicada na coluna com rede elétrica aérea, com poda de condução obrigatória"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -232,18 +242,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos (A–Z), consultadas em 20/12/2026: Calliandra ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Calliandra ausente (única Fabaceae listada: Abrus)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -281,8 +282,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidos na fonte: luz (PFS p. 742–743 'pleno sol ou locais pouco sombreados'; cartilha POA 2024 p. 26 'sol e meia sombra'; Cardoso et al. 2007 'heliófila'), rega média (PFS p. 743), porte 3 m (guia de mudas Embrapa p. 69: 2–4 m; Cardoso: indivíduos cultivados até 3 m), crescimento rápido em viveiro (guia de mudas), propagação (PFS p. 743; guia de mudas), floração e frutificação o ano todo (PFS p. 740–741 e Anexo p. 851; Cardoso p. 285), aves (PFS p. 743), pets sem_relatos (listas ASPCA de cães e gatos e tabela MSD baixadas inteiras em 20/12/2026: Calliandra ausente; única Fabaceae na MSD é Abrus; gênero sem planta tóxica conhecida). Fotos: as 5 mostram a planta, licenças ok. Alterações: abelhas — retirada a citação de PFS, que fala de abelhas em geral e não das espécies listadas (fica uma_fonte, Cardoso); solo — removido 'pouco fértil', pois a fonte diz que tolera fertilidade variável, não que prefere solo pobre. tipo arbusto confere com Flora do Brasil (Arbusto, Árvore). Não consta em ameacadas.csv nem na Portaria MMA 1783/2026; busca na web não achou registro de invasão para C. tweedii (só para C. calothyrsus/houstoniana), então alertas segue sem_dados. calcada sem_dados: a cartilha POA indica as caliandras para cercas-vivas/sebes em logradouros, não para calçada; o guia CPFL cita só 'Calliandra spp.'; o PMAU Curitiba 2026 lista 'caliandra-topete-de-cardeal' como Calliandra foliolosa (outra espécie). poda sem_dados: 'muito adaptada à poda' (Burkart via PFS p. 742) não diz o tipo. borboletas: Cardoso viu uma única borboleta não identificada. Cardoso chama a espécie de 'seletiva higrófila' (beira de rios), mas PFS diz umidade média; mantive média. DIVERGENTE: porte_m — na natureza (0,1)1–7 m (PFS p. 740); usei 3 m das fontes de cultivo (guia de mudas 2–4 m; Cardoso até 3 m). DIVERGENTE: aves — Cardoso et al. 2007 (Curitiba, jun–out) viram só insetos e chamam a espécie de exclusivamente entomófila; PFS p. 743 diz que é muito atraente para beija-flores e p. 740 que as flores são melitófilas ou ornitófilas. Mantido Trochilidae (uma_fonte). Grafia: iNaturalist e Cardoso usam 'Calliandra tweediei'.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos na fonte: luz (PFS p. 742–743 'pleno sol ou locais pouco sombreados'; cartilha POA 2024 p. 26 'sol e meia sombra'; Cardoso et al. 2007 'heliófila'), rega média (PFS p. 743), porte 3 m (guia de mudas Embrapa p. 69: 2–4 m; Cardoso: indivíduos cultivados até 3 m), crescimento rápido em viveiro (guia de mudas), propagação (PFS p. 743; guia de mudas), floração e frutificação o ano todo (PFS p. 740–741 e Anexo p. 851; Cardoso p. 285), aves (PFS p. 743), pets sem_relatos (listas ASPCA de cães e gatos e tabela MSD baixadas inteiras em 20/12/2026: Calliandra ausente; única Fabaceae na MSD é Abrus; gênero sem planta tóxica conhecida). Fotos: as 5 mostram a planta, licenças ok. Alterações: abelhas — retirada a citação de PFS, que fala de abelhas em geral e não das espécies listadas (fica uma_fonte, Cardoso); solo — removido 'pouco fértil', pois a fonte diz que tolera fertilidade variável, não que prefere solo pobre. tipo arbusto confere com Flora do Brasil (Arbusto, Árvore). Não consta em ameacadas.csv nem na Portaria MMA 1783/2026; busca na web não achou registro de invasão para C. tweedii (só para C. calothyrsus/houstoniana), então alertas segue sem_dados. calcada sem_dados: a cartilha POA indica as caliandras para cercas-vivas/sebes em logradouros, não para calçada; o guia CPFL cita só 'Calliandra spp.'; o PMAU Curitiba 2026 lista 'caliandra-topete-de-cardeal' como Calliandra foliolosa (outra espécie). poda sem_dados: 'muito adaptada à poda' (Burkart via PFS p. 742) não diz o tipo. borboletas: Cardoso viu uma única borboleta não identificada. Cardoso chama a espécie de 'seletiva higrófila' (beira de rios), mas PFS diz umidade média; mantive média. DIVERGENTE: porte_m — na natureza (0,1)1–7 m (PFS p. 740); usei 3 m das fontes de cultivo (guia de mudas 2–4 m; Cardoso até 3 m). DIVERGENTE: aves — Cardoso et al. 2007 (Curitiba, jun–out) viram só insetos e chamam a espécie de exclusivamente entomófila; PFS p. 743 diz que é muito atraente para beija-flores e p. 740 que as flores são melitófilas ou ornitófilas. Mantido Trochilidae (uma_fonte). Grafia: iNaturalist e Cardoso usam 'Calliandra tweediei'.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: um estudo com camundongos viu lesões no estômago e no pâncreas após 28 dias de extrato de folhas de outra Calliandra, C. portoricensis (ofusori-2011-calliandra-portoricensis); não achei relato para C. tweedii.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Joinville. sob_fiacao: sem_dados → true, por Joinville.",
   "nomes_populares": [
     {
       "nome": "cardeal",

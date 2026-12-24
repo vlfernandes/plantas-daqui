@@ -37,9 +37,24 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-01607634-solanum-paniculatum",
+        "local": "etiqueta de coleta (observações): arbusto de 2 m, heliófilo (planta de sol), Caatinga (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "uec-205775-solanum-paniculatum",
+        "local": "etiqueta de coleta (localidade): local a pleno sol, solo arenoso, em meio a braquiária (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hcf-22171-solanum-paniculatum",
+        "local": "etiqueta de coleta (observações): arbusto heliófito (planta de sol), em cerrado alterado (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": "pouca",
@@ -418,5 +433,5 @@
   "variedades": null,
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026. CONFIRMADO na fonte: rega, porte_m, propagacao, floracao_meses, frutificacao_meses, frutifera, abelhas, aves, borboletas e nomes. MUDOU para sem_dados: luz. A única fonte era a dissertação da UFLA, que só descreve mudas em viveiro a pleno sol; outra dissertação (UFGD) criou as mudas com 50% de luz, então condição de viveiro não mostra o que a planta prefere. EPAMIG, Plantas para o Futuro e Ministério da Saúde não falam de luz. Sites comerciais dizem sol pleno, mas não foram usados. Sem luz a ficha não fica curada. solo: saiu 'pobre' (a fonte diz só que não exige fertilidade, e recomenda matéria orgânica no plantio). MUDOU: alertas. O antigo proibia só frutos verdes 'crus'; a fonte (Plantas para o Futuro Sul, PDF p. 699) diz que o consumo de frutos verdes de Solanum deve ser evitado. DIVERGENTE: consumo do fruto (o Sul manda evitar os verdes; a EPAMIG e o Centro-Oeste registram o fruto colhido verde e comido em conserva ou cozido): o texto do site proíbe cru e avisa do uso prolongado. pets sem_dados: a ASPCA lista 'Nightshade — Solanum spp' como tóxica, o que é uma entrada do gênero e não cita esta espécie; pela regra não vira 'toxica', como nas outras fichas de Solanum, mas entrou um alerta. DIVERGENTE: porte_m (até 2 m em Forni-Martins 1998 e na UFLA; 1,5 a 2,5 m na EPAMIG; até 3 m na Embrapa Hortaliças; 1 a 4 m no Pantanal; 2,5 a 4,5 m e 3 a 5 m no Plantas para o Futuro). DIVERGENTE: floracao_meses (setembro a fevereiro em SP; outubro a janeiro no Pantanal; estação chuvosa na Caatinga). poda sem_dados: a EPAMIG só fala em rebaixar plantas de lavoura acima de 1,8 m. crescimento sem_dados: a UFLA registra início lento. Fotos: mesma seleção, principal trocada por uma com flor e folha (111709816). O manual da Embrapa (p. 100–101) trata de Solanum scuticum e não foi usado. variedades: nenhuma com nome no RNC. É nativa e tratada como planta daninha em pastos e lavouras; não consta como ameaçada."
+  "revisao_notas": "Revisão independente em 23/12/2026. CONFIRMADO na fonte: rega, porte_m, propagacao, floracao_meses, frutificacao_meses, frutifera, abelhas, aves, borboletas e nomes. MUDOU para sem_dados: luz. A única fonte era a dissertação da UFLA, que só descreve mudas em viveiro a pleno sol; outra dissertação (UFGD) criou as mudas com 50% de luz, então condição de viveiro não mostra o que a planta prefere. EPAMIG, Plantas para o Futuro e Ministério da Saúde não falam de luz. Sites comerciais dizem sol pleno, mas não foram usados. Sem luz a ficha não fica curada. solo: saiu 'pobre' (a fonte diz só que não exige fertilidade, e recomenda matéria orgânica no plantio). MUDOU: alertas. O antigo proibia só frutos verdes 'crus'; a fonte (Plantas para o Futuro Sul, PDF p. 699) diz que o consumo de frutos verdes de Solanum deve ser evitado. DIVERGENTE: consumo do fruto (o Sul manda evitar os verdes; a EPAMIG e o Centro-Oeste registram o fruto colhido verde e comido em conserva ou cozido): o texto do site proíbe cru e avisa do uso prolongado. pets sem_dados: a ASPCA lista 'Nightshade — Solanum spp' como tóxica, o que é uma entrada do gênero e não cita esta espécie; pela regra não vira 'toxica', como nas outras fichas de Solanum, mas entrou um alerta. DIVERGENTE: porte_m (até 2 m em Forni-Martins 1998 e na UFLA; 1,5 a 2,5 m na EPAMIG; até 3 m na Embrapa Hortaliças; 1 a 4 m no Pantanal; 2,5 a 4,5 m e 3 a 5 m no Plantas para o Futuro). DIVERGENTE: floracao_meses (setembro a fevereiro em SP; outubro a janeiro no Pantanal; estação chuvosa na Caatinga). poda sem_dados: a EPAMIG só fala em rebaixar plantas de lavoura acima de 1,8 m. crescimento sem_dados: a UFLA registra início lento. Fotos: mesma seleção, principal trocada por uma com flor e folha (111709816). O manual da Embrapa (p. 100–101) trata de Solanum scuticum e não foi usado. variedades: nenhuma com nome no RNC. É nativa e tratada como planta daninha em pastos e lavouras; não consta como ameaçada.\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): três etiquetas de herbário, de equipes diferentes, que nomeiam a espécie. Não vem de viveiro, motivo da retirada anterior. Nas exsicatas do Brasil lidas no GBIF (até 4200) nenhuma a descreve à sombra. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo."
 }

@@ -121,9 +121,18 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, c: o gênero Triplaris (novateiro) está entre as árvores inadequadas para vias"
+      },
+      {
+        "fonte_id": "belo-horizonte-procedimentos-cap12-2026",
+        "local": "p. 12-13: Tabela 12.3, não plantar em passeios (o gênero todo)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": null,
@@ -225,18 +234,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães e gatos, consultadas em 23/12/2026: espécie e gênero Triplaris ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página completa de plantas domésticas e ornamentais tóxicas, consultada em 23/12/2026: espécie e gênero Triplaris ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -266,19 +266,27 @@
       {
         "tipo": "outro",
         "texto": "No Pantanal, esta árvore costuma ter formigas pretas, descritas como pouco agressivas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Pode ficar bem maior que o porte comum na cidade: adulta, chega a 10 a 20 m de altura."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "PDF p. 241 (p. 243 no índice), Triplaris gardneriana: sem formigas vermelhas, só pretas, pouco agressivas"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 754, ficha Triplaris gardneriana, Plantio: altura quando adulta de 10 m a 20 m"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações foram abertas e conferidas (Custodio 2017 e Pontara 2016 só pelo resumo); nenhum valor mudou. pets: listas completas da ASPCA (cães e gatos) e página do MSD sem Triplaris, sem sinônimos e sem os nomes populares; da mesma família aparecem outros gêneros (Rumex, Rheum, Fagopyrum), o que não vale para esta espécie. Ausência nas listas não prova segurança. DIVERGENTE: luz — Unilab (p. 13) indica pleno sol e Silva 2021 (p. 2) diz heliófita; recomposicao-cerrado p. 754 diz que tolera sombra ('Sim'), e a Unilab (p. 12) cita Neto 2020, com melhor crescimento de mudas a 50% de sombra; no resumo da UFERSA (Anais 2019), mais sombra deu mudas mais altas, mas com perda de qualidade. Mantido só sol_pleno, o mais cauteloso. DIVERGENTE: porte_m — Fortaleza e Sobral (cultivo urbano): pequeno porte, até 5 m (usado); recomposicao-cerrado p. 754: 10 a 20 m quando adulta; Melo 1998 (Rodriguésia 50(76/77), PDF p. 12; não reaberto na revisão): 4 a 15 m na Bahia; Plantas do Pantanal: 2 a 7 m. A diferença é grande: a árvore pode passar bem de 5 m. calcada e sob_fiacao sem_dados: as listas de Fortaleza (Tabela 12) e Sobral (Anexo I) são gerais, de plantio na cidade, não de calçada nem de fiação (mesmo critério usado em feijao-bravo e murta-punicifolia); as regras por porte de Fortaleza (p. 68 e 114) não citam a espécie. rega sem_dados: só há estudos com mudas (Silva 2021: tolerância moderada à seca, sofre com 14 dias sem água; Freitas 2021: espécie de beira de rio, vulnerável a pouca água no solo); nada sobre planta já estabelecida. DIVERGENTE: polinização — recomposicao-cerrado p. 754 diz vento; Custodio 2017 mostra insetos e vento (só o resumo foi lido, o artigo é fechado). alertas: a fama de formiga agressiva é de Triplaris americana (Plantas do Pantanal, PDF p. 240: formigas vermelhas nos ramos ocos, e pelos da flor que coçam); a mesma fonte diz que em T. gardneriana as formigas são pretas e pouco agressivas. frutifera: nenhuma fonte fala em consumo humano do fruto (seco, com asas). poda: nenhuma fonte sobre a espécie. Aves e borboletas: nada encontrado; os frutos são levados pelo vento. Não consta em ameacadas.csv (T. longifolia e T. physocalyx constam). Outros nomes: novateiro e pau-jaú (recomposicao-cerrado), novateiro-preto (Pantanal), pau-formiga e formigueiro (Flora). Manual de Fortaleza baixado do site da prefeitura e conferido na revisão. Fotos: abertas na revisão, todas mostram a planta viva; as 5 do script vêm de uma só observação com grau de pesquisa (iNaturalist 188728837) e não mostram os frutos vermelhos; só a ordem foi mudada.",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações foram abertas e conferidas (Custodio 2017 e Pontara 2016 só pelo resumo); nenhum valor mudou. pets: listas completas da ASPCA (cães e gatos) e página do MSD sem Triplaris, sem sinônimos e sem os nomes populares; da mesma família aparecem outros gêneros (Rumex, Rheum, Fagopyrum), o que não vale para esta espécie. Ausência nas listas não prova segurança. DIVERGENTE: luz — Unilab (p. 13) indica pleno sol e Silva 2021 (p. 2) diz heliófita; recomposicao-cerrado p. 754 diz que tolera sombra ('Sim'), e a Unilab (p. 12) cita Neto 2020, com melhor crescimento de mudas a 50% de sombra; no resumo da UFERSA (Anais 2019), mais sombra deu mudas mais altas, mas com perda de qualidade. Mantido só sol_pleno, o mais cauteloso. DIVERGENTE: porte_m — Fortaleza e Sobral (cultivo urbano): pequeno porte, até 5 m (usado); recomposicao-cerrado p. 754: 10 a 20 m quando adulta; Melo 1998 (Rodriguésia 50(76/77), PDF p. 12; não reaberto na revisão): 4 a 15 m na Bahia; Plantas do Pantanal: 2 a 7 m. A diferença é grande: a árvore pode passar bem de 5 m. calcada e sob_fiacao sem_dados: as listas de Fortaleza (Tabela 12) e Sobral (Anexo I) são gerais, de plantio na cidade, não de calçada nem de fiação (mesmo critério usado em feijao-bravo e murta-punicifolia); as regras por porte de Fortaleza (p. 68 e 114) não citam a espécie. rega sem_dados: só há estudos com mudas (Silva 2021: tolerância moderada à seca, sofre com 14 dias sem água; Freitas 2021: espécie de beira de rio, vulnerável a pouca água no solo); nada sobre planta já estabelecida. DIVERGENTE: polinização — recomposicao-cerrado p. 754 diz vento; Custodio 2017 mostra insetos e vento (só o resumo foi lido, o artigo é fechado). alertas: a fama de formiga agressiva é de Triplaris americana (Plantas do Pantanal, PDF p. 240: formigas vermelhas nos ramos ocos, e pelos da flor que coçam); a mesma fonte diz que em T. gardneriana as formigas são pretas e pouco agressivas. frutifera: nenhuma fonte fala em consumo humano do fruto (seco, com asas). poda: nenhuma fonte sobre a espécie. Aves e borboletas: nada encontrado; os frutos são levados pelo vento. Não consta em ameacadas.csv (T. longifolia e T. physocalyx constam). Outros nomes: novateiro e pau-jaú (recomposicao-cerrado), novateiro-preto (Pantanal), pau-formiga e formigueiro (Flora). Manual de Fortaleza baixado do site da prefeitura e conferido na revisão. Fotos: abertas na revisão, todas mostram a planta viva; as 5 do script vêm de uma só observação com grau de pesquisa (iNaturalist 188728837) e não mostram os frutos vermelhos; só a ordem foi mudada.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: estudos com extrato da semente de T. gardneriana (J. Toxicol. Environ. Health A 2020, doi 10.1080/15287394.2020.1731035; Drug Chem. Toxicol., doi 10.1080/01480545.2020.1856863) relatam rompimento de glóbulos vermelhos e toxicidade para Artemia e peixe-zebra (lidos só no trecho mostrado pela busca), e Pott & Pott 1994 (PDF p. 240) dizem que os pelos da flor de T. americana, do mesmo gênero, causam muita coceira. alertas: incluída a altura adulta de 10 a 20 m, porque o porte da ficha (5 m) vem de listas de arborização.\nÁrvores de rua (23/12/2026): calcada: sem_dados → nao_recomendada, por Cuiabá e Belo Horizonte.",
   "nomes_populares": [
     {
       "nome": "novateiro",

@@ -227,18 +227,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 21/12/2026: Commiphora, Bursera, Burseraceae e myrrh ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela Plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), consultada em 21/12/2026: Commiphora e Burseraceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -288,6 +279,10 @@
       {
         "tipo": "espinhos",
         "texto": "Tronco e galhos têm espinhos fortes e pontudos."
+      },
+      {
+        "tipo": "outro",
+        "texto": "O fruto só é bom para comer quando está bem maduro."
       }
     ],
     "citacoes": [
@@ -298,6 +293,10 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "cap. Commiphora leptophloeos, p. 746 impressa (PDF p. 747): ramos tortuosos contendo espinhos; cap. Melíferas p. 984 impressa (PDF p. 985): ramos com espinhos agudos e fortes"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v3",
+        "local": "p. 295, Aproveitamento alimentar: frutos comestíveis quando bem maduros"
       }
     ],
     "confianca": "confirmado"
@@ -308,8 +307,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). Conferidos nas fontes: luz, crescimento, solo, propagação, floração, frutificação, frutífera, abelhas, aves, alertas (espinhos) — todos sustentados para esta espécie (Espécies Arbóreas v. 3 p. 291-295; PPF Nordeste cap. Madeireiras p. 746-750 e cap. Melíferas p. 977, 984-985 impressas; Guia de plantas visitadas por abelhas na Caatinga p. 28-29; Fernandes et al. 2023 p. 21-26). pets: conferidas em 21/12/2026 as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário; Commiphora, Bursera/Burseraceae, myrrh e imburana ausentes — mantido sem_relatos. Mudanças: porte_m — removida a citação do Espécies Arbóreas (diz até ~12 m nas árvores maiores, não 9 m); valor 9 m segue só do PPF NE (6-9 m), uma_fonte. abelhas — removida a citação de Ribeiro (2016): o PDF da Embrapa Infoteca não respondeu e não deu para conferir; mandaçaia segue sustentada pelo PPF NE (p. 985 impressa). Fernandes 2023: corrigido o local de floração/frutificação/aves — o texto não diz que a área fica no Ceará e a fenologia vem de Maia (2004), a mesma origem do Espécies Arbóreas, por isso frutificação continua uma_fonte. Fotos: as 5 mostram a planta (tronco descascando, ramos, folhas novas). tipo arvore bate com a Flora (Arbusto, Árvore). DIVERGENTE: porte_m — PPF NE: árvore de 6-9 m; Espécies Arbóreas v. 3 (p. 291): as maiores chegam perto de 12 m; nenhum manual de arborização urbana dá porte para a espécie (busca rápida na web sem resultado; fora de calcada-especies.csv), usado 9 m. calcada fica sem_dados: Espécies Arbóreas (p. 295) e PPF NE (p. 747 impressa) recomendam para arborização urbana/de ruas, mas nenhuma fonte fala em calçada/passeio. Não ameaçada: Commiphora leptophloeos e o sinônimo Bursera leptophloeos não constam em ameacadas.csv (Portaria MMA 1.783/2026); PPF NE p. 750 impressa diz que não consta como ameaçada, mas relata redução das populações pela extração de madeira. Não há registro de invasora. Nome: 'umburana-de-cambão' é a grafia mais frequente nas fontes; 'imburana-de-cambão' aparece no PPF NE cap. Melíferas e em Pernambuco (Espécies Arbóreas p. 291) — mantido.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos nas fontes: luz, crescimento, solo, propagação, floração, frutificação, frutífera, abelhas, aves, alertas (espinhos) — todos sustentados para esta espécie (Espécies Arbóreas v. 3 p. 291-295; PPF Nordeste cap. Madeireiras p. 746-750 e cap. Melíferas p. 977, 984-985 impressas; Guia de plantas visitadas por abelhas na Caatinga p. 28-29; Fernandes et al. 2023 p. 21-26). pets: conferidas em 21/12/2026 as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário; Commiphora, Bursera/Burseraceae, myrrh e imburana ausentes — mantido sem_relatos. Mudanças: porte_m — removida a citação do Espécies Arbóreas (diz até ~12 m nas árvores maiores, não 9 m); valor 9 m segue só do PPF NE (6-9 m), uma_fonte. abelhas — removida a citação de Ribeiro (2016): o PDF da Embrapa Infoteca não respondeu e não deu para conferir; mandaçaia segue sustentada pelo PPF NE (p. 985 impressa). Fernandes 2023: corrigido o local de floração/frutificação/aves — o texto não diz que a área fica no Ceará e a fenologia vem de Maia (2004), a mesma origem do Espécies Arbóreas, por isso frutificação continua uma_fonte. Fotos: as 5 mostram a planta (tronco descascando, ramos, folhas novas). tipo arvore bate com a Flora (Arbusto, Árvore). DIVERGENTE: porte_m — PPF NE: árvore de 6-9 m; Espécies Arbóreas v. 3 (p. 291): as maiores chegam perto de 12 m; nenhum manual de arborização urbana dá porte para a espécie (busca rápida na web sem resultado; fora de calcada-especies.csv), usado 9 m. calcada fica sem_dados: Espécies Arbóreas (p. 295) e PPF NE (p. 747 impressa) recomendam para arborização urbana/de ruas, mas nenhuma fonte fala em calçada/passeio. Não ameaçada: Commiphora leptophloeos e o sinônimo Bursera leptophloeos não constam em ameacadas.csv (Portaria MMA 1.783/2026); PPF NE p. 750 impressa diz que não consta como ameaçada, mas relata redução das populações pela extração de madeira. Não há registro de invasora. Nome: 'umburana-de-cambão' é a grafia mais frequente nas fontes; 'imburana-de-cambão' aparece no PPF NE cap. Melíferas e em Pernambuco (Espécies Arbóreas p. 291) — mantido. | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a resina de outra espécie do gênero, Commiphora myrrha, dada pela boca a cabritos (1 a 5 g/kg por dia), causou lesão de intestino, fígado e rins e morte (Omer e Adam 1999, Vet Hum Toxicol 41:299-301, PubMed 10509432); a de C. erlangeriana foi tóxica para camundongos (SINET). Nada achado sobre C. leptophloeos. Alerta novo: a fonte diz que o fruto se come bem maduro.",
   "nomes_populares": [
     {
       "nome": "amburana",

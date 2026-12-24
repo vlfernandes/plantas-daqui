@@ -87,14 +87,10 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v2",
-        "local": "p. 478, Clima (deficiência hídrica moderada a forte na área natural) e Solos (baixa exigência em umidade do solo)"
-      },
-      {
-        "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 761 (pdf p. 762), cap. Madeireiras: resistência à seca (Mendes, 1989)"
+        "local": "p. 478, Solos: baixa exigência em umidade do solo"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 8,
@@ -126,9 +122,14 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 37: Tabela 4, espécies não recomendadas para plantio na arborização urbana: planta invasora"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
     "valor": null,
@@ -321,8 +322,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Conferidos na biblioteca (Espécies Arbóreas v2 pp. 475-481; Plantas p/ Futuro NE caps. Forrageiras pdf pp. 561-567, Madeireiras pdf pp. 760-765, Melíferas pdf pp. 978 e 995-996; guia MMA abelhas pdf p. 28): luz, rega, porte_m, crescimento, vaso_ou_chao, solo, poda, propagacao, floracao_meses, frutificacao_meses, abelhas e alertas batem com as citações. Fotos: as 5 mostram a planta (inflorescências/folhas). Não consta em ameacadas.csv; Plantas p/ Futuro (Madeireiras pdf p. 764) dá CNCFlora Pouco Preocupante. MUDOU: pets sem_relatos -> sem_dados: as listas ASPCA (cães e gatos) e MSD foram reconferidas em 21/12/2026 e o gênero Mimosa não aparece, mas o gênero tem planta tóxica conhecida para animais (Mimosa tenuiflora, jurema-preta, causa abortos e malformações em caprinos e ovinos — pvb-marcelino-2017-malformacoes, introdução), então pela regra do gênero a ausência nas listas não basta. INVASORA: além de subespontânea no RJ/asselvajada em Campos e subespontânea em Manaus, Belém, DF e SP (Espécies Arbóreas v2 p. 477), está listada como exótica invasora em Unidades de Conservação do DF (icmbio-exoticas-invasoras-df-2023, p. 13); alerta e citação atualizados. solo: acrescentada a ficha do ICMBio (bem drenado, fértil ou pouco fértil); fica uma_fonte porque 'arenoso' só vem de Espécies Arbóreas (o cap. Madeireiras repete Carvalho 2007); o cap. Forrageiras diz que prefere solos férteis, mas Espécies Arbóreas e ICMBio dizem que tolera solo pobre. DIVERGENTE: porte_m — nenhum manual de arborização urbana/paisagismo cita a espécie (ausente de calcada-especies.csv e dos manuais da biblioteca); 8 m vem de Plantas p/ Futuro NE (Madeireiras: até 8 m; Melíferas: 5-8 m); o cap. Forrageiras dá 'árvore de 5 m'; Espécies Arbóreas v2 p. 475 dá as maiores perto de 10 m; o guia MMA diz 'porte médio' sem número. Folhagem: Espécies Arbóreas diz perenifólia; guia MMA e Plantas p/ Futuro (Forrageiras) dizem que perde folhas na seca. floracao_meses fica uma_fonte (Espécies Arbóreas por estado inclui junho em PE). Luz: mudas crescem melhor com 50% de sombra no viveiro e há registro sob eucalipto, mas as duas fontes classificam a espécie como heliófila. calcada, sob_fiacao, aves, borboletas, frutifera: sem fonte (dispersão por gravidade, Espécies Arbóreas p. 476). | Fechamento (21/12/2026): alerta reclassificado como invasora_no_brasil (invasão em outro bioma brasileiro, não em outro país).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Conferidos na biblioteca (Espécies Arbóreas v2 pp. 475-481; Plantas p/ Futuro NE caps. Forrageiras pdf pp. 561-567, Madeireiras pdf pp. 760-765, Melíferas pdf pp. 978 e 995-996; guia MMA abelhas pdf p. 28): luz, rega, porte_m, crescimento, vaso_ou_chao, solo, poda, propagacao, floracao_meses, frutificacao_meses, abelhas e alertas batem com as citações. Fotos: as 5 mostram a planta (inflorescências/folhas). Não consta em ameacadas.csv; Plantas p/ Futuro (Madeireiras pdf p. 764) dá CNCFlora Pouco Preocupante. MUDOU: pets sem_relatos -> sem_dados: as listas ASPCA (cães e gatos) e MSD foram reconferidas em 21/12/2026 e o gênero Mimosa não aparece, mas o gênero tem planta tóxica conhecida para animais (Mimosa tenuiflora, jurema-preta, causa abortos e malformações em caprinos e ovinos — pvb-marcelino-2017-malformacoes, introdução), então pela regra do gênero a ausência nas listas não basta. INVASORA: além de subespontânea no RJ/asselvajada em Campos e subespontânea em Manaus, Belém, DF e SP (Espécies Arbóreas v2 p. 477), está listada como exótica invasora em Unidades de Conservação do DF (icmbio-exoticas-invasoras-df-2023, p. 13); alerta e citação atualizados. solo: acrescentada a ficha do ICMBio (bem drenado, fértil ou pouco fértil); fica uma_fonte porque 'arenoso' só vem de Espécies Arbóreas (o cap. Madeireiras repete Carvalho 2007); o cap. Forrageiras diz que prefere solos férteis, mas Espécies Arbóreas e ICMBio dizem que tolera solo pobre. DIVERGENTE: porte_m — nenhum manual de arborização urbana/paisagismo cita a espécie (ausente de calcada-especies.csv e dos manuais da biblioteca); 8 m vem de Plantas p/ Futuro NE (Madeireiras: até 8 m; Melíferas: 5-8 m); o cap. Forrageiras dá 'árvore de 5 m'; Espécies Arbóreas v2 p. 475 dá as maiores perto de 10 m; o guia MMA diz 'porte médio' sem número. Folhagem: Espécies Arbóreas diz perenifólia; guia MMA e Plantas p/ Futuro (Forrageiras) dizem que perde folhas na seca. floracao_meses fica uma_fonte (Espécies Arbóreas por estado inclui junho em PE). Luz: mudas crescem melhor com 50% de sombra no viveiro e há registro sob eucalipto, mas as duas fontes classificam a espécie como heliófila. calcada, sob_fiacao, aves, borboletas, frutifera: sem fonte (dispersão por gravidade, Espécies Arbóreas p. 476). | Fechamento (21/12/2026): alerta reclassificado como invasora_no_brasil (invasão em outro bioma brasileiro, não em outro país).\nAuditoria de risco (23/12/2026): rega: mesmo valor, confirmado → uma_fonte. Saíram o clima da área natural e a resistência à seca, que não servem de base para rega; ficou a baixa exigência em umidade do solo, dita para a espécie.\nÁrvores de rua (23/12/2026): calcada: sem_dados → nao_recomendada, por Campo Grande.",
   "nomes_populares": [
     {
       "nome": "sansão-do-campo",

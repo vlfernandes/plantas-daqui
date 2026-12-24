@@ -67,9 +67,24 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufrn-15643-combretum-leprosum",
+        "local": "etiqueta de coleta: heliófila (planta de sol), em caatinga (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00650411-combretum-leprosum",
+        "local": "etiqueta de coleta: arbusto heliófito (planta de sol) escandente (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "cgms-9095-combretum-leprosum",
+        "local": "etiqueta de coleta: árvore, heliófito (planta de sol) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -247,6 +262,6 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO nas fontes: porte 2–3 m (guia MMA p. 34; Quirino e Machado 2001) e 2–4 m (Plantas p/ Futuro NE p. 982, citação acrescentada); crescimento rápido (guia MMA); propagação por semente e estaquia (PFF NE p. 878); fruto set–mai no Pantanal (Pott e Pott 1994 p. 82); borboletas (Quirino e Machado 2001); Apis mellifera (Quirino e Machado; Silva et al. 2017, PDF conferido); alerta de alelopatia (PFF NE p. 877, citando Lorenzi e Matos 2008); fotos (5, CC BY, iNaturalist, todas mostram a planta; nome do catálogo, sem sinônimo). MUDANÇAS: tipo trepadeira→arbusto — todas as fontes descrevem arbusto escandente/arvoreta que se sustenta sozinho (guia MMA a classifica entre as árvores; PFF NE 'arbusto escandente ou arvoreta'), nenhuma diz que precisa de apoio; abelhas: acrescentadas Melipona subnitida (jandaíra) e Augochloropsis sp. e 2ª fonte para Trigona spinipes (PFF NE p. 983, cap. Melíferas — mesmo livro do cap. Medicinais, conta como uma fonte); floracao_meses jul–nov (Pantanal) → mar–mai (Nordeste, PFF NE p. 983), coerente com 'estação chuvosa' (guia MMA; Quirino e Machado: jan–set) e com a floração observada em maio/2016 no RN (Silva et al. 2017); pets sem_relatos → sem_dados: Combretum ausente das listas ASPCA (cães e gatos) e MSD (conferidas 21/12/2026), mas o gênero inclui Combretum indicum (= Quisqualis indica, jasmim-da-índia), cujos frutos/sementes em doses grandes causam náusea, vômito e soluço (PROSEA, fonte prosea-combretum-indicum) — regra do gênero com planta tóxica conhecida. Resumo reescrito para arbusto. DIVERGENTE: floracao_meses — Nordeste mar–mai (PFF NE) vs. Pantanal jul–nov (Pott e Pott 1994). DIVERGENTE: frutificacao_meses — Pantanal set–mai (Pott e Pott 1994) vs. Nordeste 'frutifica na estação seca' sem meses (PFF NE p. 877); mantido o dado do Pantanal com a região no local. DIVERGENTE: porte_m — 2–4 m (guia MMA; Quirino e Machado; PFF NE) vs. árvore ereta 5–15 m no Pantanal (Pott e Pott 1994); nenhuma fonte de cultivo urbano. Propagação: o estudo original de estaquia (Oliveira et al. 2014, Revista Verde) teve baixo enraizamento e conclui que são necessários mais estudos; PFF NE fala em 20–30% de pega. Não é ameaçada (fora de ameacadas.csv; PFF NE p. 878) nem há registro de invasora. FICHA NÃO CURADA: falta luz (obrigatório para arbusto); só há estudo de mudas em viveiro (UFERSA, mudas piores sob sombreamento), que não diz a exposição da planta adulta.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/130100226, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO nas fontes: porte 2–3 m (guia MMA p. 34; Quirino e Machado 2001) e 2–4 m (Plantas p/ Futuro NE p. 982, citação acrescentada); crescimento rápido (guia MMA); propagação por semente e estaquia (PFF NE p. 878); fruto set–mai no Pantanal (Pott e Pott 1994 p. 82); borboletas (Quirino e Machado 2001); Apis mellifera (Quirino e Machado; Silva et al. 2017, PDF conferido); alerta de alelopatia (PFF NE p. 877, citando Lorenzi e Matos 2008); fotos (5, CC BY, iNaturalist, todas mostram a planta; nome do catálogo, sem sinônimo). MUDANÇAS: tipo trepadeira→arbusto — todas as fontes descrevem arbusto escandente/arvoreta que se sustenta sozinho (guia MMA a classifica entre as árvores; PFF NE 'arbusto escandente ou arvoreta'), nenhuma diz que precisa de apoio; abelhas: acrescentadas Melipona subnitida (jandaíra) e Augochloropsis sp. e 2ª fonte para Trigona spinipes (PFF NE p. 983, cap. Melíferas — mesmo livro do cap. Medicinais, conta como uma fonte); floracao_meses jul–nov (Pantanal) → mar–mai (Nordeste, PFF NE p. 983), coerente com 'estação chuvosa' (guia MMA; Quirino e Machado: jan–set) e com a floração observada em maio/2016 no RN (Silva et al. 2017); pets sem_relatos → sem_dados: Combretum ausente das listas ASPCA (cães e gatos) e MSD (conferidas 21/12/2026), mas o gênero inclui Combretum indicum (= Quisqualis indica, jasmim-da-índia), cujos frutos/sementes em doses grandes causam náusea, vômito e soluço (PROSEA, fonte prosea-combretum-indicum) — regra do gênero com planta tóxica conhecida. Resumo reescrito para arbusto. DIVERGENTE: floracao_meses — Nordeste mar–mai (PFF NE) vs. Pantanal jul–nov (Pott e Pott 1994). DIVERGENTE: frutificacao_meses — Pantanal set–mai (Pott e Pott 1994) vs. Nordeste 'frutifica na estação seca' sem meses (PFF NE p. 877); mantido o dado do Pantanal com a região no local. DIVERGENTE: porte_m — 2–4 m (guia MMA; Quirino e Machado; PFF NE) vs. árvore ereta 5–15 m no Pantanal (Pott e Pott 1994); nenhuma fonte de cultivo urbano. Propagação: o estudo original de estaquia (Oliveira et al. 2014, Revista Verde) teve baixo enraizamento e conclui que são necessários mais estudos; PFF NE fala em 20–30% de pega. Não é ameaçada (fora de ameacadas.csv; PFF NE p. 878) nem há registro de invasora. FICHA NÃO CURADA: falta luz (obrigatório para arbusto); só há estudo de mudas em viveiro (UFERSA, mudas piores sob sombreamento), que não diz a exposição da planta adulta.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/130100226, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nResgate (23/12/2026): luz sem_dados → sol_pleno (uma_fonte): etiquetas de herbário no GBIF que nomeiam a espécie; mais de dez coletores a chamam de heliófila ou heliófita e nenhum usa palavra de sombra. Só uma coleta (A. Quinet 2267, Bonito-MS, 2010) diz semi-heliófilo; por ser uma, meia_sombra não entrou. É habitat, não recomendação de cultivo. PETS segue sem_dados, com indício mais forte no gênero: Combretum glaucocarpum (sipaúba) causou surto com morte de 70 bovinos no Tocantins (Helayel et al. 2017, doi 10.1590/1089-6891v18e-31906, lido o resumo); nada achado sobre C. leprosum."
 }

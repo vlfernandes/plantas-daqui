@@ -31,9 +31,20 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-00681087-neomarica-gracilis",
+        "local": "etiqueta de coleta: erva terrestre, ciófila (de sombra) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00721508-neomarica-gracilis",
+        "local": "etiqueta de coleta: erva de cerca de 1 m, ciófila (de sombra), beira de rio (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -119,9 +130,18 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "sem_relatos",
+    "citacoes": [
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 23/12/2026: Neomarica, Trimezia e walking iris ausentes; Iris, que aparece como tóxica, é outro gênero da família"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (versão em inglês, Abrus a Zamia), consultada em 23/12/2026: Neomarica e Trimezia ausentes"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "abelhas": {
     "valor": null,
@@ -145,5 +165,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). IDENTIDADE: a Flora de São Paulo (p. 9 do PDF) descreve flores amarelas com meio branco e estrias azuis nas tépalas internas; a ESALQ, flores brancas com manchas amareladas e ponta das pétalas azul-arroxeada. O NParks descreve sépalas brancas e pétalas azul-vivas, com origem 'do México ao Brasil', embora a espécie seja endêmica do Brasil; a foto da UNF mostra a mesma planta branca e azul-violeta, e o texto dela fala do gênero; a Plant Pono descreve flores azul-claras a brancas. Essas três fontes não descrevem esta espécie e saíram. MUDANÇAS: luz, rega, vaso_ou_chao, solo, propagacao e alertas → sem_dados, pois só vinham delas. porte_m de 0,8 para 0,6, pela ESALQ. Resumo refeito, sem a muda na ponta da haste. Nenhuma fonte de cultivo que descreva a planta certa foi achada: a ficha deixa de ser curada. DIVERGENTE: porte_m — a Flora de São Paulo dá (0,6-)0,8(-1) m na natureza. FLORAÇÃO: outubro a abril na Flora de São Paulo; a ESALQ diz primavera-verão. FOTOS: as quatro são de uma só observação com grau de pesquisa (77839421, Santa Teresa, RJ; Trimezia gracilis no iNaturalist). As cores batem com a ESALQ e, em boa parte, com a Flora de São Paulo; mas as folhas e a flor parecem maiores que as medidas desta (folhas de até 1,2 cm de largura, tépalas de 1,5 cm). Mantidas; um especialista deveria confirmar. PETS sem_dados: ausente das listas ASPCA e MSD; há relato não confirmado de toxicidade na avaliação do Havaí. NOME: 'íris-da-praia' (Flora e ESALQ) já é o da ficha de N. candida."
+  "revisao_notas": "Revisão independente (23/12/2026). IDENTIDADE: a Flora de São Paulo (p. 9 do PDF) descreve flores amarelas com meio branco e estrias azuis nas tépalas internas; a ESALQ, flores brancas com manchas amareladas e ponta das pétalas azul-arroxeada. O NParks descreve sépalas brancas e pétalas azul-vivas, com origem 'do México ao Brasil', embora a espécie seja endêmica do Brasil; a foto da UNF mostra a mesma planta branca e azul-violeta, e o texto dela fala do gênero; a Plant Pono descreve flores azul-claras a brancas. Essas três fontes não descrevem esta espécie e saíram. MUDANÇAS: luz, rega, vaso_ou_chao, solo, propagacao e alertas → sem_dados, pois só vinham delas. porte_m de 0,8 para 0,6, pela ESALQ. Resumo refeito, sem a muda na ponta da haste. Nenhuma fonte de cultivo que descreva a planta certa foi achada: a ficha deixa de ser curada. DIVERGENTE: porte_m — a Flora de São Paulo dá (0,6-)0,8(-1) m na natureza. FLORAÇÃO: outubro a abril na Flora de São Paulo; a ESALQ diz primavera-verão. FOTOS: as quatro são de uma só observação com grau de pesquisa (77839421, Santa Teresa, RJ; Trimezia gracilis no iNaturalist). As cores batem com a ESALQ e, em boa parte, com a Flora de São Paulo; mas as folhas e a flor parecem maiores que as medidas desta (folhas de até 1,2 cm de largura, tépalas de 1,5 cm). Mantidas; um especialista deveria confirmar. PETS sem_dados: ausente das listas ASPCA e MSD; há relato não confirmado de toxicidade na avaliação do Havaí. NOME: 'íris-da-praia' (Flora e ESALQ) já é o da ficha de N. candida. | Resgate (23/12/2026): luz sem_dados → sombra, por duas etiquetas de herbário do RJ de coletores diferentes. Não usadas as etiquetas do Havaí (planta branca e azul, talvez outra espécie). Continua NÃO curada: falta rega.\nFichas parentes (23/12/2026): pets sem_dados → sem_relatos, igual a neomarica-azul e iris-da-praia: a avaliação do Havaí (plantpono-hpwra-neomarica-gracilis, PDF p. 6 e 7, questão 405) responde 'não' para tóxica a animais. O único relato que ela cita é um aviso do Dave's Garden, sem confirmação em outras publicações, e nada consta em Quattrocchi 2012 nem em Wagstaff 2008. O gênero não aparece na ASPCA nem no MSD, reabertos hoje, e uma busca nova não achou relato."
 }

@@ -215,18 +215,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas para cães (dogs-plant-list) e para gatos (cats-plant-list), consultadas em 22/12/2026: gênero Eryngium e nome culantro ausentes (há outras Apiaceae tóxicas na lista, como salsa e alcaravia)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 22/12/2026: gênero Eryngium e família Apiaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -247,7 +238,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "As folhas têm bordas serrilhadas com pontas espinhentas; use luvas ao colher."
+        "texto": "As folhas têm bordas serrilhadas com pontas espinhentas."
       },
       {
         "tipo": "invasora_fora_da_area",
@@ -305,8 +296,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão independente (22/12/2026). Conferido nas fontes: Plantas para o Futuro Norte (PDF p. 733-737), Manual de Hortaliças Tradicionais da Embrapa (seção 3.14, PDF p. 64-66), Cardoso e Silva Filho 1997 (PDF p. 107-110), Gomes et al. 2023 (Horticultura Brasileira), HPWRA/Plant Pono e as duas listas de toxicidade. Confirmados sem mudança de valor: luz, rega, solo, poda, propagação, frutificação (uma_fonte), pets, alertas, variedade 'serrana', resumo, nome popular, tipo (Flora do Brasil: erva) e as 5 fotos (todas mostram a planta, licenças cc-by/cc-by-sa). Única mudança: o local da citação HPWRA nos alertas agora registra que a avaliação também descreve folhas espinhosas, o que dá uma segunda fonte para o alerta de espinhos (o Manual e Gomes et al. 2023 dizem só 'bordas serradas'). pets: ASPCA (listas de cães e gatos, tóxicas e não tóxicas) e MSD conferidas em 22/12/2026 — gênero Eryngium e o nome culantro ausentes; na MSD não há nenhuma Apiaceae; Eryngium não é gênero de planta tóxica conhecida; busca rápida na web não achou relato confiável de toxicidade. Invasora fora da área: HPWRA classifica como alto risco no Havaí (naturalizada em partes do arquipélago) — já está nos alertas. Ameaçada: E. foetidum não consta em ameacadas.csv (só outras Eryngium da Portaria MMA 1783/2026). Nota mantida: Cardoso e Silva Filho (1997) dizem não haver registro de variedades; o Manual de 2013 descreve a 'serrana' — fontes de épocas diferentes, não é contradição direta. rega 'muita': o Manual manda irrigar todo dia; Plantas para o Futuro (Mamoré, 2017) relata tolerância a déficit hídrico e a alagamento, com pior desenvolvimento. Nenhuma divergência sem solução.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente (22/12/2026). Conferido nas fontes: Plantas para o Futuro Norte (PDF p. 733-737), Manual de Hortaliças Tradicionais da Embrapa (seção 3.14, PDF p. 64-66), Cardoso e Silva Filho 1997 (PDF p. 107-110), Gomes et al. 2023 (Horticultura Brasileira), HPWRA/Plant Pono e as duas listas de toxicidade. Confirmados sem mudança de valor: luz, rega, solo, poda, propagação, frutificação (uma_fonte), pets, alertas, variedade 'serrana', resumo, nome popular, tipo (Flora do Brasil: erva) e as 5 fotos (todas mostram a planta, licenças cc-by/cc-by-sa). Única mudança: o local da citação HPWRA nos alertas agora registra que a avaliação também descreve folhas espinhosas, o que dá uma segunda fonte para o alerta de espinhos (o Manual e Gomes et al. 2023 dizem só 'bordas serradas'). pets: ASPCA (listas de cães e gatos, tóxicas e não tóxicas) e MSD conferidas em 22/12/2026 — gênero Eryngium e o nome culantro ausentes; na MSD não há nenhuma Apiaceae; Eryngium não é gênero de planta tóxica conhecida; busca rápida na web não achou relato confiável de toxicidade. Invasora fora da área: HPWRA classifica como alto risco no Havaí (naturalizada em partes do arquipélago) — já está nos alertas. Ameaçada: E. foetidum não consta em ameacadas.csv (só outras Eryngium da Portaria MMA 1783/2026). Nota mantida: Cardoso e Silva Filho (1997) dizem não haver registro de variedades; o Manual de 2013 descreve a 'serrana' — fontes de épocas diferentes, não é contradição direta. rega 'muita': o Manual manda irrigar todo dia; Plantas para o Futuro (Mamoré, 2017) relata tolerância a déficit hídrico e a alagamento, com pior desenvolvimento. Nenhuma divergência sem solução.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: camundongos que comeram a folha desta espécie por 24 semanas, em doses altas (1,6% e 3,2% da dieta), tiveram lesões nos rins (Janwitthayanuchit et al. 2016, doi 10.5487/TR.2016.32.3.231, lido só no trecho mostrado pela busca). A dose de 0,8%, umas 35 vezes o consumo humano, não teve esse efeito; por isso não virou alerta para o uso como tempero. alertas: saiu o conselho de usar luvas, que as fontes não dão.",
   "nomes_populares": [
     {
       "nome": "chicória-de-caboclo",

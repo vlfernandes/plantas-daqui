@@ -190,18 +190,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães e para gatos (tóxicas e não tóxicas), conferidas em 22/12/2026: Rumohra/leatherleaf fern ausente; únicas Dryopteridaceae listadas (Cyrtomium falcatum, Polystichum acrostichoides) estão como não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página completa de plantas domésticas e ornamentais tóxicas para animais, conferida em 22/12/2026: nenhuma samambaia (Rumohra ou outra) listada"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -223,18 +214,26 @@
       {
         "tipo": "outro",
         "texto": "No Brasil, a maior parte das folhas vendidas é tirada da mata nativa: prefira mudas de viveiro."
+      },
+      {
+        "tipo": "alergia",
+        "texto": "O contato frequente com as folhas pode causar alergia na pele das mãos: há o caso de uma florista."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-sul",
         "local": "p. 796 (frondes extraídas do ambiente natural no Brasil) e p. 802 (lei gaúcha proíbe coleta e comércio de ornamentais da floresta nativa)"
+      },
+      {
+        "fonte_id": "hausen-schulz-1978-rumohra-dermatite",
+        "local": "resumo: dermatite alérgica de contato nas palmas e nos dedos de uma florista, confirmada por teste com a folha; o alérgeno só foi detectado na fase de esporos (a fonte usa Arachniodes adiantiformis, sinônimo)"
       }
     ],
     "confianca": "uma_fonte"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026: conferidos na fonte nome popular (plantas-futuro-sul p. 794; embrapa-pampa-gramineas impressa p. 54), tipo erva (Flora do Brasil), rega média e porte 0,9 m (RHS: 'fern to 90cm', altura final 0,5–1 m; não há manual de arborização para a espécie), vaso_ou_chao ambos (PROSEA: jardins, cestas suspensas e forração), solo bem drenado/arenoso (RHS + PROSEA), propagação por divisão (plantas-futuro-sul p. 796, RHS, PROSEA), alerta de extrativismo (plantas-futuro-sul p. 796 e 802), fotos (5, todas mostram a samambaia, licenças cc-by/cc-by-sa). pets sem_relatos reconferido nas listas completas da ASPCA (cães e gatos) e do MSD: gênero Rumohra ausente. Alterado: luz meia_sombra passou a confirmado com UF/IFAS ENH1196 (espécie na tabela de plantas tolerantes à sombra; o texto define a condição preferida como até 4 h de sol ou sombra rendada), em linha com PROSEA (~73% de sombra no cultivo comercial) e plantas-futuro-sul p. 798-799 (pioneira, some com sombreamento excessivo — não tolera sombra densa). Não consta em ameacadas.csv; sem registro de invasora encontrado (UF/IFAS Assessment: não é problema na Flórida). Propagação também por esporos (fora da lista permitida). Sem divergências.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/31386463, escolhida a olho entre as da ficha.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão 22/12/2026: conferidos na fonte nome popular (plantas-futuro-sul p. 794; embrapa-pampa-gramineas impressa p. 54), tipo erva (Flora do Brasil), rega média e porte 0,9 m (RHS: 'fern to 90cm', altura final 0,5–1 m; não há manual de arborização para a espécie), vaso_ou_chao ambos (PROSEA: jardins, cestas suspensas e forração), solo bem drenado/arenoso (RHS + PROSEA), propagação por divisão (plantas-futuro-sul p. 796, RHS, PROSEA), alerta de extrativismo (plantas-futuro-sul p. 796 e 802), fotos (5, todas mostram a samambaia, licenças cc-by/cc-by-sa). pets sem_relatos reconferido nas listas completas da ASPCA (cães e gatos) e do MSD: gênero Rumohra ausente. Alterado: luz meia_sombra passou a confirmado com UF/IFAS ENH1196 (espécie na tabela de plantas tolerantes à sombra; o texto define a condição preferida como até 4 h de sol ou sombra rendada), em linha com PROSEA (~73% de sombra no cultivo comercial) e plantas-futuro-sul p. 798-799 (pioneira, some com sombreamento excessivo — não tolera sombra densa). Não consta em ameacadas.csv; sem registro de invasora encontrado (UF/IFAS Assessment: não é problema na Flórida). Propagação também por esporos (fora da lista permitida). Sem divergências.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/31386463, escolhida a olho entre as da ficha.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo de alergia: Hausen e Schulz 1978 (PMID 147700, resumo) relatam dermatite alérgica de contato em uma florista, confirmada por teste com a folha; o Botanical Dermatology Database confirma que se trata de Rumohra adiantiformis. Nada achado sobre cães e gatos.",
   "nomes_populares": [
     {
       "nome": "samambaia-silvestre",

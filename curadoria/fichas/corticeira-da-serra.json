@@ -122,9 +122,14 @@
     "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 2: coluna de fiação nas calçadas: sem"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -307,7 +312,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "A casca contém um alcaloide do grupo do curare. Não faça chá nem coma partes da planta."
+        "texto": "A casca contém um alcaloide do grupo do curare. As sementes de outros mulungus, do mesmo gênero, são venenosas. Não coma nenhuma parte da planta."
       },
       {
         "tipo": "outro",
@@ -326,13 +331,17 @@
       {
         "fonte_id": "cpfl-guia-arborizacao",
         "local": "PDF p. 21 (impressas 40-41): altura média de 20 m"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v3",
+        "local": "p. 391 (Erythrina velutina, outro mulungu): sementes têm ação venenosa e podem matar"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Reabertas todas as fontes citadas: Embrapa Arbóreas v1 p. 415-419, Recomposição p. 598, CPFL PDF p. 21, Manual SP Anexo II (PDF p. 77 e 100 em texto; p. 101 vista como imagem: coluna Espinhos marcada, floração jun-nov), Plantas para o Futuro Sul p. 853, Circular Técnica 128, Parrini e Raposo 2008 (Tabela I vista como imagem), Neves et al. 2006 (texto completo) e Duarte e Krentkowski 2015. Mudou: (1) porte_m 20 -> 30 m, pela regra do maior valor entre manuais de arborização (SP Anexo II, 20-30 m, limite superior), e o alerta de tamanho foi ajustado; (2) frutificacao_meses: mesmos meses, com mais duas fontes, agora confirmado; (3) propagacao: citação de Neves completada (estacas de rebrota também enraízam). Os demais valores ficaram iguais. nome: corticeira-da-serra está em várias fontes para esta espécie e não é o principal de outra ficha. pets: sem_dados; E. falcata e o gênero Erythrina estão ausentes das listas da ASPCA (cães e gatos) e da página do MSD (pt e en), consultadas em 23/12/2026, mas o gênero tem espécies de toxicidade conhecida e esta tem alcaloide na casca, então a ausência não basta. aves: as 15 têm registro em E. falcata na Tabela I; o texto diz que Eupetomena macroura só foi vista em E. verna, mas a tabela traz 12 registros em E. falcata e a Discussão a cita. Nomes científicos como no artigo (nomenclatura de 1997); os populares não vêm dele. abelhas: furam a flor sem polinizar; Apis mellifera não é nativa. DIVERGENTE: porte_m — SP Anexo II e Recomposição 20-30 m; CPFL altura média de 20 m; Embrapa Arbóreas v1 10-20 m, até 35 m. DIVERGENTE: crescimento — Embrapa Arbóreas v1: lento e muito irregular (mantido); Recomposição p. 598: rápido. DIVERGENTE: calcada — Curitiba (PMAU 2026, PDF p. 35 e 84) listou a espécie para plantio em 1978 e tem 8 exemplares na arborização viária, o que é histórico e inventário; o Manual SP a deixa fora da lista de passeio e a CPFL a indica para praças e parques. Mantido o mais conservador. DIVERGENTE: luz — a Embrapa Arbóreas v1 a chama de esciófila (p. 418) e cita 'exigente de luz' (p. 416); Duarte e Krentkowski só registram cultivo a pleno sol; por isso uma_fonte. DIVERGENTE: floracao/frutificacao — variam por região; ficaram fora do valor maio (Plantas para o Futuro Sul), dezembro (Circular 128, flores ago-dez) e frutos em setembro (página dos viveiros da Prefeitura de SP, set-nov). Ausente de ameacadas.csv; a Embrapa Arbóreas v1 p. 418 cita a espécie como ameaçada no RS (fonte de 1998), sem confirmação atual, por isso sem alerta. A proibição de corte de corticeiras no RS (Lei 9.519/1992) não entrou porque não confirmei se segue em vigor. Busca rápida (23/12/2026) não achou registro da espécie como invasora. Fotos: as cinco foram vistas, mostram a planta viva, têm grau de pesquisa e licença conferida na API do iNaturalist; a primeira mostra a copa florida; a quarta é de Mollepata, Peru.",
+  "revisao_notas": "Revisão independente (23/12/2026). Reabertas todas as fontes citadas: Embrapa Arbóreas v1 p. 415-419, Recomposição p. 598, CPFL PDF p. 21, Manual SP Anexo II (PDF p. 77 e 100 em texto; p. 101 vista como imagem: coluna Espinhos marcada, floração jun-nov), Plantas para o Futuro Sul p. 853, Circular Técnica 128, Parrini e Raposo 2008 (Tabela I vista como imagem), Neves et al. 2006 (texto completo) e Duarte e Krentkowski 2015. Mudou: (1) porte_m 20 -> 30 m, pela regra do maior valor entre manuais de arborização (SP Anexo II, 20-30 m, limite superior), e o alerta de tamanho foi ajustado; (2) frutificacao_meses: mesmos meses, com mais duas fontes, agora confirmado; (3) propagacao: citação de Neves completada (estacas de rebrota também enraízam). Os demais valores ficaram iguais. nome: corticeira-da-serra está em várias fontes para esta espécie e não é o principal de outra ficha. pets: sem_dados; E. falcata e o gênero Erythrina estão ausentes das listas da ASPCA (cães e gatos) e da página do MSD (pt e en), consultadas em 23/12/2026, mas o gênero tem espécies de toxicidade conhecida e esta tem alcaloide na casca, então a ausência não basta. aves: as 15 têm registro em E. falcata na Tabela I; o texto diz que Eupetomena macroura só foi vista em E. verna, mas a tabela traz 12 registros em E. falcata e a Discussão a cita. Nomes científicos como no artigo (nomenclatura de 1997); os populares não vêm dele. abelhas: furam a flor sem polinizar; Apis mellifera não é nativa. DIVERGENTE: porte_m — SP Anexo II e Recomposição 20-30 m; CPFL altura média de 20 m; Embrapa Arbóreas v1 10-20 m, até 35 m. DIVERGENTE: crescimento — Embrapa Arbóreas v1: lento e muito irregular (mantido); Recomposição p. 598: rápido. DIVERGENTE: calcada — Curitiba (PMAU 2026, PDF p. 35 e 84) listou a espécie para plantio em 1978 e tem 8 exemplares na arborização viária, o que é histórico e inventário; o Manual SP a deixa fora da lista de passeio e a CPFL a indica para praças e parques. Mantido o mais conservador. DIVERGENTE: luz — a Embrapa Arbóreas v1 a chama de esciófila (p. 418) e cita 'exigente de luz' (p. 416); Duarte e Krentkowski só registram cultivo a pleno sol; por isso uma_fonte. DIVERGENTE: floracao/frutificacao — variam por região; ficaram fora do valor maio (Plantas para o Futuro Sul), dezembro (Circular 128, flores ago-dez) e frutos em setembro (página dos viveiros da Prefeitura de SP, set-nov). Ausente de ameacadas.csv; a Embrapa Arbóreas v1 p. 418 cita a espécie como ameaçada no RS (fonte de 1998), sem confirmação atual, por isso sem alerta. A proibição de corte de corticeiras no RS (Lei 9.519/1992) não entrou porque não confirmei se segue em vigor. Busca rápida (23/12/2026) não achou registro da espécie como invasora. Fotos: as cinco foram vistas, mostram a planta viva, têm grau de pesquisa e licença conferida na API do iNaturalist; a primeira mostra a copa florida; a quarta é de Mollepata, Peru.\nAuditoria de risco (23/12/2026): alerta sobre a casca: entrou o aviso das sementes venenosas de outra espécie do gênero (E. velutina), com fonte, que dá base ao conselho de não comer a planta.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Jundiaí a indica para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Clevelândia.",
   "nomes_populares": [
     {
       "nome": "suinã",

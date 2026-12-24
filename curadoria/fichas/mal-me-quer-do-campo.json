@@ -203,18 +203,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães (985 entradas) e para gatos (983), consultadas em 22/12/2026: Aspilia e Verbesina (sinônimo) ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 22/12/2026: Aspilia, Verbesina e família Asteraceae/Compositae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -236,8 +227,8 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026: conferidos todos os campos nas fontes citadas — PPF Sul p. 737-738 e p. 868 (sinonímia), Embrapa Pampa p. 79 do PDF, Biondi et al. 2007 (PDF Alice/Embrapa, p. 1472-1475) e Martini et al. 2013 (Semina, p. 201-202); nenhum valor alterado. Sinônimo Aspilia setosa confirmado pela Flora do Brasil (load_synonyms) e pelo PPF Sul p. 868. Martini et al. 2013 e Biondi et al. 2007 são do mesmo grupo (UFPR) e contam como uma fonte. luz (sol_pleno), solo, propagacao, vaso_ou_chao e floracao conferem com as fontes. rega 'pouca' é leitura de 'bastante rústica em relação às exigências de rega' (Biondi et al. 2007, citando outro trabalho do grupo); mantida como uma_fonte. Pets: listas ASPCA (cães, 985 entradas; gatos) e MSD baixadas de novo em 22/12/2026 — Aspilia e Verbesina ausentes; a ASPCA lista outras Asteraceae (ex.: Chrysanthemum), mas de outros gêneros; sem_relatos mantido. Fotos: as 5 mostram a planta (flores amarelas e folhas), licenças cc0/cc-by do iNaturalist. Não consta em ameacadas.csv (só outras Aspilia); PPF p. 738: planta comum, fora das listas de ameaçadas. Não achei registro de invasora (busca web rápida sem resultados); PPF p. 737 cita Kissmann & Groth (1999), que a chamam de 'daninha' em pastagens no Brasil — não virou alerta. Nomes populares: 'mal-me-quer-do-campo' em PPF Sul p. 737 e Martini et al. 2013; PPF usa 'mal-me-quer-amarelo' no título; Embrapa Pampa usa 'bem-me-quer-do-campo'; o catálogo dá 'mal-me-quer'. Abelhas sem_dados: Embrapa Pampa diz flores melíferas e fonte de pólen e néctar, sem nomear abelhas. Borboletas sem_dados: PPF p. 738 diz que atrai borboletas, sem espécies. Frutificação: PPF só diz 'no outono' (sem_dados). DIVERGENTE: porte_m — PPF p. 737: 15-30 cm (A. montevidensis, no campo); Biondi et al. 2007 p. 1472: 40 cm (como A. setosa); nenhuma fonte dá altura em cultivo; mantido 0,3. DIVERGENTE: floracao_meses — Embrapa Pampa: ano todo; PPF p. 737-738: primavera até o início do outono; Biondi et al. 2007 p. 1473 e Martini et al. 2013 p. 202 (citando Leal et al. 2004): quase o ano inteiro; mantido ano todo como uma_fonte.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026: conferidos todos os campos nas fontes citadas — PPF Sul p. 737-738 e p. 868 (sinonímia), Embrapa Pampa p. 79 do PDF, Biondi et al. 2007 (PDF Alice/Embrapa, p. 1472-1475) e Martini et al. 2013 (Semina, p. 201-202); nenhum valor alterado. Sinônimo Aspilia setosa confirmado pela Flora do Brasil (load_synonyms) e pelo PPF Sul p. 868. Martini et al. 2013 e Biondi et al. 2007 são do mesmo grupo (UFPR) e contam como uma fonte. luz (sol_pleno), solo, propagacao, vaso_ou_chao e floracao conferem com as fontes. rega 'pouca' é leitura de 'bastante rústica em relação às exigências de rega' (Biondi et al. 2007, citando outro trabalho do grupo); mantida como uma_fonte. Pets: listas ASPCA (cães, 985 entradas; gatos) e MSD baixadas de novo em 22/12/2026 — Aspilia e Verbesina ausentes; a ASPCA lista outras Asteraceae (ex.: Chrysanthemum), mas de outros gêneros; sem_relatos mantido. Fotos: as 5 mostram a planta (flores amarelas e folhas), licenças cc0/cc-by do iNaturalist. Não consta em ameacadas.csv (só outras Aspilia); PPF p. 738: planta comum, fora das listas de ameaçadas. Não achei registro de invasora (busca web rápida sem resultados); PPF p. 737 cita Kissmann & Groth (1999), que a chamam de 'daninha' em pastagens no Brasil — não virou alerta. Nomes populares: 'mal-me-quer-do-campo' em PPF Sul p. 737 e Martini et al. 2013; PPF usa 'mal-me-quer-amarelo' no título; Embrapa Pampa usa 'bem-me-quer-do-campo'; o catálogo dá 'mal-me-quer'. Abelhas sem_dados: Embrapa Pampa diz flores melíferas e fonte de pólen e néctar, sem nomear abelhas. Borboletas sem_dados: PPF p. 738 diz que atrai borboletas, sem espécies. Frutificação: PPF só diz 'no outono' (sem_dados). DIVERGENTE: porte_m — PPF p. 737: 15-30 cm (A. montevidensis, no campo); Biondi et al. 2007 p. 1472: 40 cm (como A. setosa); nenhuma fonte dá altura em cultivo; mantido 0,3. DIVERGENTE: floracao_meses — Embrapa Pampa: ano todo; PPF p. 737-738: primavera até o início do outono; Biondi et al. 2007 p. 1473 e Martini et al. 2013 p. 202 (citando Leal et al. 2004): quase o ano inteiro; mantido ano todo como uma_fonte.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em Aspilia africana, do mesmo gênero, o extrato das folhas alterou fígado e rins de ratas, e os autores dizem que a folha pode não ser segura como remédio (Arunsi et al. 2020, doi 10.34172/jhp.2020.33). Outro estudo da mesma espécie (Taziebou et al. 2007) a julgou pouco tóxica. Nada achado sobre A. montevidensis.",
   "nomes_populares": [
     {
       "nome": "mal-me-quer-amarelo",

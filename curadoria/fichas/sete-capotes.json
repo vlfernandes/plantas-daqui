@@ -116,9 +116,22 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "cubatao-plano-arborizacao",
+        "local": "p. 63: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+      },
+      {
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "p. 5: Tabela B.2, espécies para calçadas dos tipos 3 e 4"
+      },
+      {
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 89: Anexo II, lista de espécies: aplicação em passeio público (PP)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": null,
@@ -225,18 +238,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plant List — Dogs' e '— Cats', consultadas em 21/12/2026: Campomanesia guazumifolia e o gênero Campomanesia ausentes; de Myrtaceae só Eucalyptus e Callistemon"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 21/12/2026: Campomanesia, sete-capotes e qualquer Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -297,8 +301,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO conferindo cada citação: Embrapa Espécies Arbóreas v3 pp. 471-476 (luz 'mesófila até esciófila' e plantio sob cobertura → meia_sombra, mesmo critério de guabirobeira/chal-chal; crescimento lento e Tab. 36; solos; sementes 15-30 dias; floração set-nov PR; frutificação dez-mai PR/RS; frutos doces comestíveis; melífera; tiribas, sanhaços e charões via Frisch & Frisch 2005); Manual SP Anexo II (área interna), Pequeno Porte, PDF p. 78: Sete capotes 6-9 m, e a introdução do Anexo II (PDF p. 77) diz que essas espécies ficaram fora da lista de passeio público; PMAU Curitiba 2026 Quadro 7 item 18 (canteiro central/condições especiais), coluna MÉDIO conferida no PDF com layout (critério médio = 8-12 m, PDF p. 141); não está no Quadro 6 (viário); o item 94 do Anexo R é só lista de produção de mudas; IPÊ Flora Regional: altura 6-10 m, crescimento lento, floração outubro, frutificação dez-jan, 'arborização urbana' e 'potencial para plantios em ruas sob redes elétricas', luminosidade em branco; Plantas para o Futuro Sul, Anexo 1, PDF p. 851 (set-nov, PR/SC/RS) e Norte p. 84 (fruto in natura e polpa); Guollo et al. 2021 (PDF, p. 4 e Fig. 2): Apis, Trigona, Melipona e, em menor número, Bombus, em pomar da UTFPR Dois Vizinhos; Goldoni et al. 2019: frutos amarelo-esverdeados de fevereiro a maio, consumidos pela população local; Castro & Cardoso 2023 (PDF): p. 877 crescimento lento (Pereira 2016), p. 883 Anastrepha fraterculus e propagação por sementes (Suguino 2009), p. 884 Cassol 2021; ATLANTIC-FRUGIVORY (atlantic_frugivory.rda do atlanticr, lido em 21/12/2026): 2 registros, ID 1382 Penelope superciliaris (Zaca et al. 2006) e ID 4280 Brachyteles arachnoides (mamífero). pets: listas ASPCA de cães e de gatos e tabela do MSD baixadas e conferidas em 21/12/2026 — Campomanesia ausente; de Myrtaceae, ASPCA só lista Eucalyptus (tóxico) e Callistemon (não tóxico), gêneros diferentes; Campomanesia não tem parente tóxico conhecido; o IPÊ também diz que a espécie não tem princípios tóxicos. sem_relatos mantido. MUDADO: solo — 'pedregoso' virou 'pedregoso, se tiver matéria orgânica' (a Embrapa diz que tolera solo pedregoso só com razoável teor de matéria orgânica; sozinho, sugeria preferência); confiança mantida uma_fonte (só 'matéria orgânica' tem 2 fontes). Mantidos: calcada e sob_fiacao sem_dados. DIVERGENTE: calcada/sob_fiacao — o IPÊ sugere ruas sob rede elétrica, mas não é manual de arborização nem concessionária; SP só o indica para área interna e Curitiba só para canteiro central; nenhum guia de concessionária da biblioteca (CEMIG, CPFL, EDP, Neoenergia) cita a espécie. porte_m 9 m (teto da faixa de SP) mantido; IPÊ 6-10 m e Curitiba médio (8-12 m) concordam. DIVERGENTE: porte_m — na natureza até ~25 m (Embrapa p. 472) e 21 m (Moser et al. 2022 via Castro & Cardoso p. 877); Castro & Cardoso dão 3-12 m (Legrand & Klein; Lorenzi). luz uma_fonte: busca na web não achou fonte que dê sol pleno para a espécie (o guia de frutíferas do IMA-SC está fora do ar). frutificação: IPÊ e Embrapa-SP dão dez-jan; ficou fev-mai, onde Embrapa PR/RS e Goldoni SC concordam. Não consta em ameacadas.csv (Portaria MMA 1.783/2026; só outras Campomanesia); nenhum relato de invasão encontrado (busca web, 21/12/2026). Forma de vida 'Árvore' no catálogo confere com tipo. Licença CC BY 4.0 de Guollo 2021 e Goldoni 2019 confirmada na página dos artigos. Fotos: as 5 são de observações grau pesquisa de Campomanesia guazumifolia no iNaturalist (cc-by-sa, Edson Luis Fabro Gasperin), conferidas pela API; vistas uma a uma: flores, frutos verdes no ramo, frutos maduros na copa, flor e frutos na mão — todas mostram a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO conferindo cada citação: Embrapa Espécies Arbóreas v3 pp. 471-476 (luz 'mesófila até esciófila' e plantio sob cobertura → meia_sombra, mesmo critério de guabirobeira/chal-chal; crescimento lento e Tab. 36; solos; sementes 15-30 dias; floração set-nov PR; frutificação dez-mai PR/RS; frutos doces comestíveis; melífera; tiribas, sanhaços e charões via Frisch & Frisch 2005); Manual SP Anexo II (área interna), Pequeno Porte, PDF p. 78: Sete capotes 6-9 m, e a introdução do Anexo II (PDF p. 77) diz que essas espécies ficaram fora da lista de passeio público; PMAU Curitiba 2026 Quadro 7 item 18 (canteiro central/condições especiais), coluna MÉDIO conferida no PDF com layout (critério médio = 8-12 m, PDF p. 141); não está no Quadro 6 (viário); o item 94 do Anexo R é só lista de produção de mudas; IPÊ Flora Regional: altura 6-10 m, crescimento lento, floração outubro, frutificação dez-jan, 'arborização urbana' e 'potencial para plantios em ruas sob redes elétricas', luminosidade em branco; Plantas para o Futuro Sul, Anexo 1, PDF p. 851 (set-nov, PR/SC/RS) e Norte p. 84 (fruto in natura e polpa); Guollo et al. 2021 (PDF, p. 4 e Fig. 2): Apis, Trigona, Melipona e, em menor número, Bombus, em pomar da UTFPR Dois Vizinhos; Goldoni et al. 2019: frutos amarelo-esverdeados de fevereiro a maio, consumidos pela população local; Castro & Cardoso 2023 (PDF): p. 877 crescimento lento (Pereira 2016), p. 883 Anastrepha fraterculus e propagação por sementes (Suguino 2009), p. 884 Cassol 2021; ATLANTIC-FRUGIVORY (atlantic_frugivory.rda do atlanticr, lido em 21/12/2026): 2 registros, ID 1382 Penelope superciliaris (Zaca et al. 2006) e ID 4280 Brachyteles arachnoides (mamífero). pets: listas ASPCA de cães e de gatos e tabela do MSD baixadas e conferidas em 21/12/2026 — Campomanesia ausente; de Myrtaceae, ASPCA só lista Eucalyptus (tóxico) e Callistemon (não tóxico), gêneros diferentes; Campomanesia não tem parente tóxico conhecido; o IPÊ também diz que a espécie não tem princípios tóxicos. sem_relatos mantido. MUDADO: solo — 'pedregoso' virou 'pedregoso, se tiver matéria orgânica' (a Embrapa diz que tolera solo pedregoso só com razoável teor de matéria orgânica; sozinho, sugeria preferência); confiança mantida uma_fonte (só 'matéria orgânica' tem 2 fontes). Mantidos: calcada e sob_fiacao sem_dados. DIVERGENTE: calcada/sob_fiacao — o IPÊ sugere ruas sob rede elétrica, mas não é manual de arborização nem concessionária; SP só o indica para área interna e Curitiba só para canteiro central; nenhum guia de concessionária da biblioteca (CEMIG, CPFL, EDP, Neoenergia) cita a espécie. porte_m 9 m (teto da faixa de SP) mantido; IPÊ 6-10 m e Curitiba médio (8-12 m) concordam. DIVERGENTE: porte_m — na natureza até ~25 m (Embrapa p. 472) e 21 m (Moser et al. 2022 via Castro & Cardoso p. 877); Castro & Cardoso dão 3-12 m (Legrand & Klein; Lorenzi). luz uma_fonte: busca na web não achou fonte que dê sol pleno para a espécie (o guia de frutíferas do IMA-SC está fora do ar). frutificação: IPÊ e Embrapa-SP dão dez-jan; ficou fev-mai, onde Embrapa PR/RS e Goldoni SC concordam. Não consta em ameacadas.csv (Portaria MMA 1.783/2026; só outras Campomanesia); nenhum relato de invasão encontrado (busca web, 21/12/2026). Forma de vida 'Árvore' no catálogo confere com tipo. Licença CC BY 4.0 de Guollo 2021 e Goldoni 2019 confirmada na página dos artigos. Fotos: as 5 são de observações grau pesquisa de Campomanesia guazumifolia no iNaturalist (cc-by-sa, Edson Luis Fabro Gasperin), conferidas pela API; vistas uma a uma: flores, frutos verdes no ramo, frutos maduros na copa, flor e frutos na mão — todas mostram a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em ratos, doses repetidas do extrato do fruto desta espécie mudaram exames de sangue, e os autores falam em prováveis efeitos tóxicos e cautela no uso prolongado (educapes.capes.gov.br/handle/11449/238074, resumo); em outra do gênero, C. velutina, extratos de folhas e ramos fizeram mal a camundongos (ver a ficha gabiroba). DIVERGENTE: pets — a infusão das folhas desta espécie não fez mal a camundongos (visto só no trecho mostrado pela busca). O fruto é alimento tradicional e o teste foi com extrato; por isso não virou alerta.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Cubatão, Suzano e Campo Bom.",
   "nomes_populares": [
     {
       "nome": "gabiroba",

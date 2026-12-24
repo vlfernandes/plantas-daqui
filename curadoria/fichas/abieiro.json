@@ -222,18 +222,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Pouteria, caimito, abiu, Sapotaceae e parentes (sapodilla, sapote, Manilkara, Chrysophyllum, canistel) ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais' (tabela completa até Zamia), consultada em 21/12/2026: Pouteria, abiu e Sapotaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -255,19 +246,27 @@
       {
         "tipo": "outro",
         "texto": "Sensível ao frio e ao vento: geada pode matar a planta, principalmente quando jovem."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Espere o fruto amadurecer por completo: verde, ele tem muito látex branco e pegajoso, desagradável de comer."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "ufl-ifas-hs1050-abiu",
         "local": "versão HTML conferida em 21/12/2026, seção Climate: sensível a frio e vento; plantas jovens podem morrer abaixo de 0 °C e adultas entre -0,5 e -1,6 °C"
+      },
+      {
+        "fonte_id": "ufl-ifas-hs1050-abiu",
+        "local": "PDF da publicação, trechos sobre o fruto e a colheita: fruto imaturo cheio de látex pegajoso; bem maduro, pouco ou nenhum"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão (21/12/2026): conferidos todos os valores nas fontes citadas — Plantas para o Futuro Norte (PDF p. 477–481), Shanley (PDF p. 227), manual de SP (Anexo II, PDF p. 77 e 104; ausente do Anexo I), UF/IFAS HS1050 (página HTML em ask.ifas.ufl.edu) e as listas completas ASPCA (cães e gatos, 985 itens) e MSD Vet (pt): nenhuma Sapotaceae/Pouteria como tóxica, gênero sem parente tóxico conhecido → pets sem_relatos mantido. Nenhum valor alterado; só as citações da UF/IFAS passaram a indicar seção em vez de página (a versão HTML conferida não tem paginação). Não consta em ameacadas.csv (Portaria MMA); nenhum relato de invasão encontrado. Fotos (5) conferidas: todas mostram a planta (frutos, flores, folhas). DIVERGENTE: porte_m — manual de SP (área interna) dá 12–24 m (usado 24, regra do manual urbano); UF/IFAS dá 9–12 m em cultivo (até 35 m nos trópicos) e recomenda manter 2,4–3,7 m com poda; Plantas para o Futuro Norte dá 4–30 m; Shanley, até 30 m. Pistas não conferidas: fôlder Embrapa 'Fruteiras nativas da Amazônia II' (3–10 m) e Doc. 249 'Propagação do abieiro' — infoteca.cnptia.embrapa.br de novo sem resposta em 21/12/2026; resumos de busca citam também 4–10 m (Falcão e Clement 1999), não verificado. Fenologia: usada a de Manaus (Falcão e Clement 1999, via Plantas para o Futuro Norte); para o Sudeste a mesma obra (citando Lorenzi et al. 2015) dá floração dez–jan e frutos abr–jun. Aves: ATLANTIC-FRUGIVORY só registra morcegos para P. caimito (extração); sem_dados mantido. rega: UF/IFAS diz que a necessidade de água da árvore adulta não foi determinada. sob_fiacao=false vem de guia de extensão universitária (UF/IFAS), não de concessionária.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/211729478, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão (21/12/2026): conferidos todos os valores nas fontes citadas — Plantas para o Futuro Norte (PDF p. 477–481), Shanley (PDF p. 227), manual de SP (Anexo II, PDF p. 77 e 104; ausente do Anexo I), UF/IFAS HS1050 (página HTML em ask.ifas.ufl.edu) e as listas completas ASPCA (cães e gatos, 985 itens) e MSD Vet (pt): nenhuma Sapotaceae/Pouteria como tóxica, gênero sem parente tóxico conhecido → pets sem_relatos mantido. Nenhum valor alterado; só as citações da UF/IFAS passaram a indicar seção em vez de página (a versão HTML conferida não tem paginação). Não consta em ameacadas.csv (Portaria MMA); nenhum relato de invasão encontrado. Fotos (5) conferidas: todas mostram a planta (frutos, flores, folhas). DIVERGENTE: porte_m — manual de SP (área interna) dá 12–24 m (usado 24, regra do manual urbano); UF/IFAS dá 9–12 m em cultivo (até 35 m nos trópicos) e recomenda manter 2,4–3,7 m com poda; Plantas para o Futuro Norte dá 4–30 m; Shanley, até 30 m. Pistas não conferidas: fôlder Embrapa 'Fruteiras nativas da Amazônia II' (3–10 m) e Doc. 249 'Propagação do abieiro' — infoteca.cnptia.embrapa.br de novo sem resposta em 21/12/2026; resumos de busca citam também 4–10 m (Falcão e Clement 1999), não verificado. Fenologia: usada a de Manaus (Falcão e Clement 1999, via Plantas para o Futuro Norte); para o Sudeste a mesma obra (citando Lorenzi et al. 2015) dá floração dez–jan e frutos abr–jun. Aves: ATLANTIC-FRUGIVORY só registra morcegos para P. caimito (extração); sem_dados mantido. rega: UF/IFAS diz que a necessidade de água da árvore adulta não foi determinada. sob_fiacao=false vem de guia de extensão universitária (UF/IFAS), não de concessionária.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/211729478, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em Pouteria sapota, do mesmo gênero, Morton (Fruits of Warm Climates, Purdue) descreve látex que irrita olhos e pele, folhas tidas como venenosas e sementes com efeito entorpecente. Alerta novo: látex do fruto verde (UF/IFAS). Segue ausente das listas da ASPCA e do MSD (refeitas hoje).\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Caraguatatuba e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. DIVERGENTE: sob_fiacao — Caraguatatuba aceita a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "caimito",

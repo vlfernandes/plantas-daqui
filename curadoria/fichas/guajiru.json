@@ -270,18 +270,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 23/12/2026: ausentes a espécie, o gênero Chrysobalanus, os sinônimos e os nomes cocoplum, coco plum, icaco e guajiru"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página completa de plantas domésticas e ornamentais tóxicas, consultada em 23/12/2026: ausentes a espécie, o gênero Chrysobalanus, os sinônimos e os nomes cocoplum, coco plum, icaco e guajiru"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -315,6 +306,10 @@
       {
         "tipo": "outro",
         "texto": "Não exagere no adubo ao plantar: em um teste, doses altas mataram boa parte das mudas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Evite tomar o chá das folhas por muito tempo: em um teste com camundongos, o extrato das folhas alterou o fígado."
       }
     ],
     "citacoes": [
@@ -333,6 +328,10 @@
       {
         "fonte_id": "rosa-2020-revegetacao-restinga-ufes",
         "local": "PDF p. 26, Tabela 5: após 1 ano, na dose mais alta de NPK (320 g por cova), só 58% das mudas sobreviveram em solo arenoso e 8% em argiloso"
+      },
+      {
+        "fonte_id": "ribeiro-2020-chrysobalanus-icaco-toxicidade",
+        "local": "resumo: extrato aquoso das folhas por 28 dias reduziu o peso, elevou ALT e AST e alterou o fígado de camundongos; os autores pedem cuidado, sobretudo no uso prolongado"
       }
     ],
     "confianca": "uma_fonte"
@@ -371,7 +370,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram abertas e todos os valores foram mantidos. Mudanças: crescimento passou a confirmado (a HPWRA, p. 7, cita outra instituição que também diz moderado); ajustados os textos de local em vaso_ou_chao, pets, floracao_meses e frutificacao_meses. pets: ausente das listas da ASPCA (cães e gatos) e da MSD; os 'plum' que aparecem nelas são Prunus e outras plantas, não esta. fotos: as 5 mostram a espécie, com licença cc-by conferida na API do iNaturalist. INVASORA fora da área nativa (GISD; HPWRA p. 1, 3 e 4), já em alertas; não achei registro de invasão no Brasil. Notas da extração, conferidas nas fontes, exceto a ausência no ATLANTIC-FRUGIVORY, não reaberta: DIVERGENTE: porte_m — usado o limite do manual de Fortaleza (até 5 m); a Flora do Espírito Santo (Barros 2025) descreve arbusto prostrado a ereto de até 1,5 m, e a UF/IFAS dá cerca de 1,8 m para a forma costeira e 4,5 a 7,5 m ou mais para a do interior da Flórida. No Brasil só ocorre a subsp. icaco (Barros 2025). calcada e sob_fiacao: sem_dados; Fortaleza (p. 120) lista a espécie para plantio na cidade, mas não diz calçada nem fiação para ela. As fontes de cultivo (luz, rega, crescimento, poda, estaquia) são da Flórida, onde a espécie também é nativa; não achei fonte brasileira de cultivo em jardim. rega: a UF/IFAS EP553 (p. 6) recomenda rega semanal em seca forte. crescimento: valor da forma costeira. propagacao: alporquia só em EP553 (p. 1), fora do valor. floracao_meses: em Belém não houve flor em maio e julho, mas no Espírito Santo há coletas o ano todo. frutificacao_meses: agosto e setembro só em Belém, junho e julho só no Espírito Santo, fora do valor; o resumo de 2016 da mesma equipe da Embrapa (doc 1053840) se contradiz sobre os meses sem fruto, usado o de 2017. abelhas: FNPS diz que atrai principalmente abelhas e EP553 (p. 7) que dá mel escuro, mas nenhuma nomeia espécies. aves: FNPS diz que aves comem os frutos, sem nomes; as únicas aves nomeadas são das Seicheles, onde a planta é invasora (Kueffer 2004, citado na HPWRA p. 7); ausente do ATLANTIC-FRUGIVORY. alertas: a invasão tem 2 fontes (GISD e HPWRA), os demais têm 1, por isso uma_fonte; geada — Aguiar 2011 cita resistência a geadas moderadas, contra os danos descritos pela UF/IFAS. AMEAÇADA: ausente de ameacadas.csv; Barros 2025 diz que não é considerada ameaçada no ES. O catálogo não registra Caatinga para a espécie (só Amazônia e Mata Atlântica).",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram abertas e todos os valores foram mantidos. Mudanças: crescimento passou a confirmado (a HPWRA, p. 7, cita outra instituição que também diz moderado); ajustados os textos de local em vaso_ou_chao, pets, floracao_meses e frutificacao_meses. pets: ausente das listas da ASPCA (cães e gatos) e da MSD; os 'plum' que aparecem nelas são Prunus e outras plantas, não esta. fotos: as 5 mostram a espécie, com licença cc-by conferida na API do iNaturalist. INVASORA fora da área nativa (GISD; HPWRA p. 1, 3 e 4), já em alertas; não achei registro de invasão no Brasil. Notas da extração, conferidas nas fontes, exceto a ausência no ATLANTIC-FRUGIVORY, não reaberta: DIVERGENTE: porte_m — usado o limite do manual de Fortaleza (até 5 m); a Flora do Espírito Santo (Barros 2025) descreve arbusto prostrado a ereto de até 1,5 m, e a UF/IFAS dá cerca de 1,8 m para a forma costeira e 4,5 a 7,5 m ou mais para a do interior da Flórida. No Brasil só ocorre a subsp. icaco (Barros 2025). calcada e sob_fiacao: sem_dados; Fortaleza (p. 120) lista a espécie para plantio na cidade, mas não diz calçada nem fiação para ela. As fontes de cultivo (luz, rega, crescimento, poda, estaquia) são da Flórida, onde a espécie também é nativa; não achei fonte brasileira de cultivo em jardim. rega: a UF/IFAS EP553 (p. 6) recomenda rega semanal em seca forte. crescimento: valor da forma costeira. propagacao: alporquia só em EP553 (p. 1), fora do valor. floracao_meses: em Belém não houve flor em maio e julho, mas no Espírito Santo há coletas o ano todo. frutificacao_meses: agosto e setembro só em Belém, junho e julho só no Espírito Santo, fora do valor; o resumo de 2016 da mesma equipe da Embrapa (doc 1053840) se contradiz sobre os meses sem fruto, usado o de 2017. abelhas: FNPS diz que atrai principalmente abelhas e EP553 (p. 7) que dá mel escuro, mas nenhuma nomeia espécies. aves: FNPS diz que aves comem os frutos, sem nomes; as únicas aves nomeadas são das Seicheles, onde a planta é invasora (Kueffer 2004, citado na HPWRA p. 7); ausente do ATLANTIC-FRUGIVORY. alertas: a invasão tem 2 fontes (GISD e HPWRA), os demais têm 1, por isso uma_fonte; geada — Aguiar 2011 cita resistência a geadas moderadas, contra os danos descritos pela UF/IFAS. AMEAÇADA: ausente de ameacadas.csv; Barros 2025 diz que não é considerada ameaçada no ES. O catálogo não registra Caatinga para a espécie (só Amazônia e Mata Atlântica).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo sobre o chá das folhas: o extrato aquoso das folhas, dado por 28 dias, alterou o fígado de camundongos (Ribeiro et al. 2020, lido o resumo). A dose única de 2000 mg/kg não causou mortes nem sinais. O estudo é das folhas; o fruto segue como comestível.",
   "nomes_populares": [
     {
       "nome": "ajuru",

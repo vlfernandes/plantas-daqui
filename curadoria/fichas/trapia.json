@@ -67,9 +67,33 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "spf-227885-crateva-tapia",
+        "local": "etiqueta de coleta: árvore de 4 m, heliófita (planta de sol), restinga seca (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-01050123-crateva-tapia",
+        "local": "etiqueta de coleta: arbusto heliófito (planta de sol), cerca de 2 m (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "iac-37259-crateva-tapia",
+        "local": "etiqueta de coleta: no parque do IAC, a pleno sol (planta cultivada; é o lugar onde estava, não recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00678614-crateva-tapia",
+        "local": "etiqueta de coleta: arvoreta de 3,5 m, semi-heliófila (de sol parcial) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00066622-crateva-tapia",
+        "local": "etiqueta de coleta: árvore de 8 m, semi-heliófila (de sol parcial) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -96,9 +120,36 @@
     "confianca": "sem_dados"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte médio; calçada de 2 m ou mais"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 3 e 6: médio porte, para calçada com mais de 2,0 m"
+      },
+      {
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "p. 5: Tabela C.1, espécies para calçadas do tipo 3"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte médio, e Figura 10: sob a rede comum, só pequeno porte"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 3 e 6: sob fiação aérea, só pequeno porte; a espécie está em médio porte"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -194,18 +245,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, conferidas de novo em 22/12/2026: Crateva/Crataeva ausente; da família Capparaceae só aparece Cleome hassleriana (spider flower), e na seção de não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "lista de plantas domésticas e ornamentais tóxicas para animais, conferida de novo em 22/12/2026: Crateva/Crataeva e Capparaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -235,6 +277,14 @@
       {
         "tipo": "outro",
         "texto": "Folhas, madeira e frutos têm cheiro forte de alho."
+      },
+      {
+        "tipo": "outro",
+        "texto": "A seiva é irritante e pode causar dermatite na pele."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada de pelo menos 2 m e sem fiação, segundo o manual de Campo Grande."
       }
     ],
     "citacoes": [
@@ -245,11 +295,19 @@
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 74 impressa (marcador 'página 72' do .txt), Crataeva tapia: folha, lenho e fruto têm odor de alho (daí 'pau-alho' no PR)"
+      },
+      {
+        "fonte_id": "bodd-capparaceae",
+        "local": "verbete Crateva tapia: seiva acre e cáustica, pode produzir dermatite (cita Allen 1943 e Blohm 1962)"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23, Tabela 1 e Figura 10: porte médio, calçada de 2 m ou mais"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026 (revisor independente). CONFIRMADOS na fonte: porte_m 10 m (Fortaleza 2020 p. 121 Tab. 13 médio porte + glossário p. 11 5–10 m; Sobral 2018 PDF p. 25 Anexo I médio porte + Anexo VIII PDF p. 58 5–10 m), solo (Pott & Pott p. 74: mata ciliar, solos argilosos férteis; guia MMA PDF p. 17: locais úmidos e beira de rio), propagação por semente (dissertação UFC 2014 p. 36, 57, 65; Rodrigues et al. 2025, abstract e highlights), floração ago–nov e frutificação jan–mai (Pott & Pott p. 74, Pantanal; Rodrigues 2025 diz que a floração e a frutificação são descontínuas), frutífera (Pott & Pott p. 74; UFC p. 23 citando Lorenzi), pets sem_relatos (ASPCA cães e gatos e MSD conferidos de novo: Crateva/Capparaceae ausentes como tóxicas; Cleome só na lista de não tóxicas da ASPCA), abelhas Plebeia e Trigona (guia MMA PDF p. 17), alerta de cheiro de alho (MMA p. 17; Pott & Pott p. 74). Fotos: as 5 mostram a planta (frutos e copa florida), licenças cc-by/cc-by-sa. Não consta em ameacadas.csv; nenhuma fonte a aponta como invasora. MUDANÇAS: (1) calcada: apta → sem_dados. A Tabela 13 de Fortaleza (p. 120–121) é a lista geral de 'espécies recomendadas' do manual, não uma lista de calçada, e a regra de passeios (p. 68) é só por porte; o Anexo I de Sobral é a lista geral de espécies prioritárias (não o anexo de calçadas, Anexo IV) e marca o trapiá como frutífera, e o art. 11 §1 do mesmo plano diz que 'é desencorajado o plantio de espécies frutíferas em ruas e calçadas'. Nenhuma fonte indica a espécie explicitamente para calçada. (2) frutifera: acrescentado Sobral Anexo I (coluna Frutífera). (3) resumo reescrito com outras palavras; 'toda a planta' cheira a alho virou folhas, madeira e frutos (é o que Pott & Pott diz). (4) locais das citações de pets atualizados. DIVERGENTE: calcada — Fortaleza põe o trapiá na lista geral do manual e admite médio porte (até 8 m) em passeios de 2,00–2,40 m (p. 68); Sobral o lista como frutífera e desencoraja frutíferas em ruas e calçadas (art. 11 §1); ficou sem_dados. DIVERGENTE: porte_m — manuais urbanos (Fortaleza, Sobral): médio porte, 5–10 m (usado 10); na natureza 2–6 m no Pantanal (Pott & Pott p. 74) e 5–12 m segundo Lorenzi 2002, citado pela dissertação UFC p. 23. luz segue sem_dados: só há ensaios com mudas (UFC 2014 p. 100; Oliveira et al. 2019, CONEFLOR), que não dizem a luz da árvore adulta; uma busca rápida na web não achou fonte confiável sobre isso. Por isso a ficha não fica curada. aves sem_dados: as fontes dizem só 'aves', sem nomear espécies; ausente no ATLANTIC-FRUGIVORY. sob_fiacao sem_dados: Fortaleza p. 68 e Sobral só limitam o porte sob a rede, sem citar a espécie. Nome: 'trapiá' (MMA, Fortaleza, Sobral, UFC); no Pantanal é 'cabaceira' (Pott & Pott p. 74)."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026 (revisor independente). CONFIRMADOS na fonte: porte_m 10 m (Fortaleza 2020 p. 121 Tab. 13 médio porte + glossário p. 11 5–10 m; Sobral 2018 PDF p. 25 Anexo I médio porte + Anexo VIII PDF p. 58 5–10 m), solo (Pott & Pott p. 74: mata ciliar, solos argilosos férteis; guia MMA PDF p. 17: locais úmidos e beira de rio), propagação por semente (dissertação UFC 2014 p. 36, 57, 65; Rodrigues et al. 2025, abstract e highlights), floração ago–nov e frutificação jan–mai (Pott & Pott p. 74, Pantanal; Rodrigues 2025 diz que a floração e a frutificação são descontínuas), frutífera (Pott & Pott p. 74; UFC p. 23 citando Lorenzi), pets sem_relatos (ASPCA cães e gatos e MSD conferidos de novo: Crateva/Capparaceae ausentes como tóxicas; Cleome só na lista de não tóxicas da ASPCA), abelhas Plebeia e Trigona (guia MMA PDF p. 17), alerta de cheiro de alho (MMA p. 17; Pott & Pott p. 74). Fotos: as 5 mostram a planta (frutos e copa florida), licenças cc-by/cc-by-sa. Não consta em ameacadas.csv; nenhuma fonte a aponta como invasora. MUDANÇAS: (1) calcada: apta → sem_dados. A Tabela 13 de Fortaleza (p. 120–121) é a lista geral de 'espécies recomendadas' do manual, não uma lista de calçada, e a regra de passeios (p. 68) é só por porte; o Anexo I de Sobral é a lista geral de espécies prioritárias (não o anexo de calçadas, Anexo IV) e marca o trapiá como frutífera, e o art. 11 §1 do mesmo plano diz que 'é desencorajado o plantio de espécies frutíferas em ruas e calçadas'. Nenhuma fonte indica a espécie explicitamente para calçada. (2) frutifera: acrescentado Sobral Anexo I (coluna Frutífera). (3) resumo reescrito com outras palavras; 'toda a planta' cheira a alho virou folhas, madeira e frutos (é o que Pott & Pott diz). (4) locais das citações de pets atualizados. DIVERGENTE: calcada — Fortaleza põe o trapiá na lista geral do manual e admite médio porte (até 8 m) em passeios de 2,00–2,40 m (p. 68); Sobral o lista como frutífera e desencoraja frutíferas em ruas e calçadas (art. 11 §1); ficou sem_dados. DIVERGENTE: porte_m — manuais urbanos (Fortaleza, Sobral): médio porte, 5–10 m (usado 10); na natureza 2–6 m no Pantanal (Pott & Pott p. 74) e 5–12 m segundo Lorenzi 2002, citado pela dissertação UFC p. 23. luz segue sem_dados: só há ensaios com mudas (UFC 2014 p. 100; Oliveira et al. 2019, CONEFLOR), que não dizem a luz da árvore adulta; uma busca rápida na web não achou fonte confiável sobre isso. Por isso a ficha não fica curada. aves sem_dados: as fontes dizem só 'aves', sem nomear espécies; ausente no ATLANTIC-FRUGIVORY. sob_fiacao sem_dados: Fortaleza p. 68 e Sobral só limitam o porte sob a rede, sem citar a espécie. Nome: 'trapiá' (MMA, Fortaleza, Sobral, UFC); no Pantanal é 'cabaceira' (Pott & Pott p. 74). | Resgate (23/12/2026): luz sem_dados → sol_pleno e meia_sombra, por cinco etiquetas de herbário. DIVERGENTE: luz — a grande maioria diz heliófila; duas pessoas a chamam de ciófila (Bovini 2937, RB00584183; Damasceno 815 e 1263, RB00066606 e RB00065780); sombra não entrou. PETS sem_relatos → sem_dados: a BoDD diz que a seiva da espécie é cáustica e pode causar dermatite, que a raiz é usada para formar bolhas na pele e que a semente libera óleo de mostarda; o NYBG (flora de Osa) registra que no Peru é tida como venenosa. Nada achado em cães ou gatos. ALERTAS: acrescentada a seiva irritante. Com luz, a ficha tem todos os campos obrigatórios.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Campo Grande, João Pessoa e Suzano. sob_fiacao: sem_dados → false, por Campo Grande e João Pessoa. DIVERGENTE: calcada — Sobral desencoraja frutíferas em ruas e calçadas; as listas novas nomeiam a espécie para calçada."
 }

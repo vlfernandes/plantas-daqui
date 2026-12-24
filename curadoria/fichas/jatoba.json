@@ -130,19 +130,24 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 06 — espécies de grande porte, potenciais, p. 36 impressa (PDF p. 34; marcações das colunas G na p. 37 impressa, PDF p. 35); Anexo I ('lista geral de espécies indicadas para arborização de calçadas', p. 21 impressa, PDF p. 19), grande porte, p. 74 impressa (PDF p. 72)"
+        "fonte_id": "itatiba-manual-arborizacao-2020",
+        "local": "p. 27 a 29: espécie inadequada em vias públicas, pelos frutos"
       }
     ],
     "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 52: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -274,18 +279,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Toxic and Non-Toxic Plant List' para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Hymenaea, jatobá e courbaril ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Hymenaea e jatobá ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -340,7 +336,15 @@
       },
       {
         "tipo": "outro",
-        "texto": "Quando adulta, tem raízes superficiais e compridas: plante longe de pisos, muros e encanamentos."
+        "texto": "Quando adulta, tem raízes superficiais e compridas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Do fruto, come-se só a polpa farinhenta em volta das sementes. Trabalhadores da floresta contam que a vagem causa diarreia forte e que engolir a resina causa embriaguez."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Cuidado com chá de casca: a casca do jatobá é parecida com a de outras árvores, algumas muito tóxicas."
       }
     ],
     "citacoes": [
@@ -351,13 +355,21 @@
       {
         "fonte_id": "plantas-futuro-norte",
         "local": "p. 1056 (PDF p. 1057), Características botânicas (até 15 a 20 m, tronco de até 1 m de diâmetro; quando adultas as raízes são superficiais e longas)"
+      },
+      {
+        "fonte_id": "plantas-futuro-norte",
+        "local": "p. 1057 (PDF p. 1058), relato sobre a vagem e a resina (Embrapa, 2004); p. 1058 (PDF p. 1059), polpa que envolve as sementes consumida ao natural ou em farinha"
+      },
+      {
+        "fonte_id": "shanley-frutiferas-amazonia",
+        "local": "p. 108 impressa (PDF p. 110), 'Jatobá é diferente de jutaí'"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz (Embrapa Arbóreas v1 p.605 semi-heliófila; PPF Norte p.1059; Guia Cerrado p.604), porte 20 m (SP Anexo I p.74 impr., 15–20 m; PPF Norte 15–20 m), calçada apta (SP Tabela 06 p.36 impr., marcada em uma coluna G de grande porte, e Anexo I p.74 impr. — lista de calçada; o porte grande restringe a calçada larga e sem fiação), solo, poda, propagação, floração, frutificação, frutífera, abelhas, aves, crescimento (UFMG e Guia Cerrado). pets: conferidas as duas listas em 20/12/2026 — ASPCA cães e gatos e tabela MSD sem Hymenaea/jatobá/courbaril; mantido sem_relatos. Fotos: as 5 mostram flores/ramos de Hymenaea. Embrapa Arbóreas v1 e Plantas do Pantanal tratam da var. stilbocarpa (infraespecífica de H. courbaril; 'jatobá-mirim' é nome dela, inclusive no BP91). Mudanças: local da floração em PPF Norte corrigido ('outubro e dezembro', não 'outubro a dezembro'); locais do BP91 explicitam a variedade; crescimento ganhou citação do Plantas do Pantanal; acrescentado alerta de raízes superficiais e longas na fase adulta (PPF Norte p.1056) e PPF Norte como 2ª fonte do alerta de porte. DIVERGENTE: crescimento — Guia Cerrado e UFMG dizem lento; Embrapa Arbóreas v1 (p.605) e PPF Norte (p.1060, mudas) dizem lento a moderado; mantido lento. DIVERGENTE: floracao_meses — Shanley (p.106) diz que no Pará floresce de março a maio; Embrapa v1, BP91 e PPF Norte indicam set–dez; mantido set–dez. frutificacao_meses varia muito por região (Embrapa v1: jun–dez SP, dez–abr MG; Shanley: fev–set Amazônia Central); valor jul–out segue Cerrado/Pará. Calçada: PPF Norte cita raízes superficiais e longas na árvore adulta; nenhuma fonte diz que levantam piso, por isso alerta 'outro' e não 'raiz_agressiva'; manter calçada apta só para calçadas largas, sem fiação. Outros: PPF Norte (p.1057) relata, por trabalhadores da floresta, que a vagem pode causar diarreia e que a resina em dose alta pode dar alergia — consumo tradicional é da polpa. Conservação: não consta da Portaria MMA (ameacadas.csv só traz H. parvifolia, VU); PPF Norte p.1060 a classifica como Pouco Preocupante; Embrapa v1 p.605 cita perigo de extinção local (Itoman et al. 1992) e o guia ICMBio (p.79 impr.) parece trazer 'Quase ameaçada' (texto extraído ambíguo entre as duas fichas da página). Não há registro de invasora.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz (Embrapa Arbóreas v1 p.605 semi-heliófila; PPF Norte p.1059; Guia Cerrado p.604), porte 20 m (SP Anexo I p.74 impr., 15–20 m; PPF Norte 15–20 m), calçada apta (SP Tabela 06 p.36 impr., marcada em uma coluna G de grande porte, e Anexo I p.74 impr. — lista de calçada; o porte grande restringe a calçada larga e sem fiação), solo, poda, propagação, floração, frutificação, frutífera, abelhas, aves, crescimento (UFMG e Guia Cerrado). pets: conferidas as duas listas em 20/12/2026 — ASPCA cães e gatos e tabela MSD sem Hymenaea/jatobá/courbaril; mantido sem_relatos. Fotos: as 5 mostram flores/ramos de Hymenaea. Embrapa Arbóreas v1 e Plantas do Pantanal tratam da var. stilbocarpa (infraespecífica de H. courbaril; 'jatobá-mirim' é nome dela, inclusive no BP91). Mudanças: local da floração em PPF Norte corrigido ('outubro e dezembro', não 'outubro a dezembro'); locais do BP91 explicitam a variedade; crescimento ganhou citação do Plantas do Pantanal; acrescentado alerta de raízes superficiais e longas na fase adulta (PPF Norte p.1056) e PPF Norte como 2ª fonte do alerta de porte. DIVERGENTE: crescimento — Guia Cerrado e UFMG dizem lento; Embrapa Arbóreas v1 (p.605) e PPF Norte (p.1060, mudas) dizem lento a moderado; mantido lento. DIVERGENTE: floracao_meses — Shanley (p.106) diz que no Pará floresce de março a maio; Embrapa v1, BP91 e PPF Norte indicam set–dez; mantido set–dez. frutificacao_meses varia muito por região (Embrapa v1: jun–dez SP, dez–abr MG; Shanley: fev–set Amazônia Central); valor jul–out segue Cerrado/Pará. Calçada: PPF Norte cita raízes superficiais e longas na árvore adulta; nenhuma fonte diz que levantam piso, por isso alerta 'outro' e não 'raiz_agressiva'; manter calçada apta só para calçadas largas, sem fiação. Outros: PPF Norte (p.1057) relata, por trabalhadores da floresta, que a vagem pode causar diarreia e que a resina em dose alta pode dar alergia — consumo tradicional é da polpa. Conservação: não consta da Portaria MMA (ameacadas.csv só traz H. parvifolia, VU); PPF Norte p.1060 a classifica como Pouco Preocupante; Embrapa v1 p.605 cita perigo de extinção local (Itoman et al. 1992) e o guia ICMBio (p.79 impr.) parece trazer 'Quase ameaçada' (texto extraído ambíguo entre as duas fichas da página). Não há registro de invasora.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: Plantas para o Futuro Norte (p. 1057) registra que a vagem é tida como tóxica por trabalhadores da floresta (diarreia forte), que a resina causa embriaguez e que doses altas podem dar reação alérgica. calcada apta → sem_dados: a única fonte era o manual de São Paulo, grupo 'potencial' (Tabela 06), que são espécies a testar; a Embrapa v1 (p. 607) só fala em estradas, parques e praças. alertas: dois novos (vagem e resina; casca parecida com a de árvores tóxicas) e saiu o conselho sobre pisos e muros, que a fonte não dá.\nÁrvores de rua (23/12/2026): calcada: sem_dados → nao_recomendada, por Itatiba. DIVERGENTE: calcada — Recife, Marabá e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife.",
   "nomes_populares": [
     {
       "nome": "jatobá-da-mata",

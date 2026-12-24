@@ -96,16 +96,24 @@
       {
         "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
         "local": "p. 106, item c: para vias estreitas sob rede elétrica, preferir as espécies de pequeno porte da Tabela 3, em calçada de pelo menos 1,9 m; p. 61, Tabela 3: barbatimão-verdadeiro, altura pequena; p. 200 do PDF (p. 203 impressa): usado em ruas estreitas"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 44: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": true,
+    "valor": false,
     "citacoes": [
       {
-        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
-        "local": "p. 106, item c, e p. 61, Tabela 3: entre as espécies de pequeno porte a preferir em vias estreitas sob rede elétrica"
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
       }
     ],
     "confianca": "uma_fonte"
@@ -265,7 +273,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 23/12/2026: todas as citações abertas e conferidas. MUDOU: calcada — continua apta, mas com outra base: o Goeldi, guia de arborização urbana, inclui a espécie na Tabela 3 (altura pequena) e na p. 106 manda preferir essas espécies em vias estreitas, com calçada de pelo menos 1,9 m. A frase 'ruas estreitas' do Goeldi e do IPÊ vem do mesmo livro (Lorenzi) e sozinha não bastaria; o IPÊ saiu da citação. Segue uma_fonte. sob_fiacao — sem_dados → true, pela mesma passagem. alertas — tirados os conselhos que as fontes não dão. Fotos: saíram três quase iguais da mesma planta; entraram a árvore inteira, as favas verdes e a flor. DIVERGENTE: porte_m — a Embrapa (Guia do Cerrado, p. 234) dá 4 a 6 m. DIVERGENTE: floracao_meses e frutificacao_meses — o Plantas para o Futuro dá períodos mais longos; ficaram os meses em que as fontes coincidem. tipo: a Flora dá arbusto e árvore. rega: nenhuma fonte fala de rega da planta adulta. pets: fora das listas ASPCA e MSD, mas as fontes dizem que é tóxico para animais, com casos em bovinos e sem falar em cães e gatos, por isso sem_dados. Paricarana também é nome de Stryphnodendron pulcherrimum. Não confundir com falso-barbatimao.json (Cassia leptophylla). Não consta de ameacadas.csv. Variedades: no RNC só há o registro da espécie (nº 24639).",
+  "revisao_notas": "Revisão 23/12/2026: todas as citações abertas e conferidas. MUDOU: calcada — continua apta, mas com outra base: o Goeldi, guia de arborização urbana, inclui a espécie na Tabela 3 (altura pequena) e na p. 106 manda preferir essas espécies em vias estreitas, com calçada de pelo menos 1,9 m. A frase 'ruas estreitas' do Goeldi e do IPÊ vem do mesmo livro (Lorenzi) e sozinha não bastaria; o IPÊ saiu da citação. Segue uma_fonte. sob_fiacao — sem_dados → true, pela mesma passagem. alertas — tirados os conselhos que as fontes não dão. Fotos: saíram três quase iguais da mesma planta; entraram a árvore inteira, as favas verdes e a flor. DIVERGENTE: porte_m — a Embrapa (Guia do Cerrado, p. 234) dá 4 a 6 m. DIVERGENTE: floracao_meses e frutificacao_meses — o Plantas para o Futuro dá períodos mais longos; ficaram os meses em que as fontes coincidem. tipo: a Flora dá arbusto e árvore. rega: nenhuma fonte fala de rega da planta adulta. pets: fora das listas ASPCA e MSD, mas as fontes dizem que é tóxico para animais, com casos em bovinos e sem falar em cães e gatos, por isso sem_dados. Paricarana também é nome de Stryphnodendron pulcherrimum. Não confundir com falso-barbatimao.json (Cassia leptophylla). Não consta de ameacadas.csv. Variedades: no RNC só há o registro da espécie (nº 24639).\nÁrvores de rua (23/12/2026): sob_fiacao: true → false, por Palmas. DIVERGENTE: sob_fiacao — Museu Goeldi e Clevelândia aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "barbatimão-vermelho",

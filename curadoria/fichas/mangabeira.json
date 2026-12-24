@@ -130,9 +130,14 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -272,18 +277,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Hancornia/mangaba ausente; as Apocynaceae listadas são de outros gêneros (Adenium, Apocynum, Carissa, Nerium, Thevetia, Vinca)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Hancornia/mangaba ausente (de Apocynaceae só Adenium, Allamanda, Catharanthus, Nerium e Thevetia)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -331,7 +327,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "Coma só a fruta bem madura: verde ela é indigesta e tem mais látex."
+        "texto": "Coma só a fruta bem madura: verde ela é indigesta e purgante, pode ser tóxica e tem mais látex."
       },
       {
         "tipo": "outro",
@@ -353,7 +349,7 @@
       },
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
-        "local": "p. 41 impressa (pdf p. 39), Utilização: fruto verde é indigesto e purgante"
+        "local": "p. 41 impressa (pdf p. 39), Utilização: fruto verde é indigesto e purgante e pode ser tóxico"
       },
       {
         "fonte_id": "embrapa-sdc249-polinizacao-mangabeira",
@@ -363,8 +359,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos nas fontes, página a página: luz, rega, porte, crescimento, vaso/chão, solo, poda, propagação, floração, frutífera, abelhas, borboletas e os 4 alertas (Plantas para o Futuro NE p. 177–184 e CO p. 238–243; Embrapa Recomposição do Cerrado p. 80; Manual de viveiro do Cerrado p. 74; Plantas do Pantanal p. 41; Embrapa SDC 249 p. 67–73; Darrault & Schlindwein 2002 p. 441) — todos confirmados. pets: ASPCA (cães e gatos) e MSD Vet reconferidas hoje, Hancornia ausente nas duas; mantido sem_relatos (o fruto verde é descrito como indigesto/purgante para pessoas no Plantas do Pantanal, sem menção a animais). Mudança: frutificação passou de out–dez para set–dez, acrescentando o Manual de viveiro do Cerrado (set–nov); ajustado o texto do local da ASPCA (Carissa também aparece entre as Apocynaceae listadas). Porte: 7 m é o típico (4–7 m NE; 3–7 m Recomposição), mas CO e Pantanal citam 2–10 m e até 15 m — calçada segue sem_dados (nenhum manual de arborização cita a espécie). aves segue sem_dados: CO p. 242 só diz que o fruto alimenta 'aves', sem nomes. Não consta em ameacadas.csv/Portaria MMA 1783/2026; nenhuma fonte a aponta como invasora fora da área natural. Fotos (5) conferidas: todas mostram a planta, licença cc-by. DIVERGENTE: frutificacao_meses (litoral do Nordeste) — PPF Nordeste p. 181 diz safras dez–abr e jun–jul; PPF Centro-Oeste p. 241 (Aguiar-Filho et al. 1998) diz colheitas jan–mar e jul–set; mantidos só os meses do Cerrado, com a região indicada nas citações.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos nas fontes, página a página: luz, rega, porte, crescimento, vaso/chão, solo, poda, propagação, floração, frutífera, abelhas, borboletas e os 4 alertas (Plantas para o Futuro NE p. 177–184 e CO p. 238–243; Embrapa Recomposição do Cerrado p. 80; Manual de viveiro do Cerrado p. 74; Plantas do Pantanal p. 41; Embrapa SDC 249 p. 67–73; Darrault & Schlindwein 2002 p. 441) — todos confirmados. pets: ASPCA (cães e gatos) e MSD Vet reconferidas hoje, Hancornia ausente nas duas; mantido sem_relatos (o fruto verde é descrito como indigesto/purgante para pessoas no Plantas do Pantanal, sem menção a animais). Mudança: frutificação passou de out–dez para set–dez, acrescentando o Manual de viveiro do Cerrado (set–nov); ajustado o texto do local da ASPCA (Carissa também aparece entre as Apocynaceae listadas). Porte: 7 m é o típico (4–7 m NE; 3–7 m Recomposição), mas CO e Pantanal citam 2–10 m e até 15 m — calçada segue sem_dados (nenhum manual de arborização cita a espécie). aves segue sem_dados: CO p. 242 só diz que o fruto alimenta 'aves', sem nomes. Não consta em ameacadas.csv/Portaria MMA 1783/2026; nenhuma fonte a aponta como invasora fora da área natural. Fotos (5) conferidas: todas mostram a planta, licença cc-by. DIVERGENTE: frutificacao_meses (litoral do Nordeste) — PPF Nordeste p. 181 diz safras dez–abr e jun–jul; PPF Centro-Oeste p. 241 (Aguiar-Filho et al. 1998) diz colheitas jan–mar e jul–set; mantidos só os meses do Cerrado, com a região indicada nas citações. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta do fruto verde reforçado: Pott & Pott 1994 (p. 41), já citado, diz que o fruto verde é purgante e pode ser tóxico; não achei relato em cães e gatos.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por IFS (Sergipe).",
   "nomes_populares": [
     {
       "nome": "mangava",

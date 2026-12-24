@@ -61,9 +61,17 @@
       {
         "fonte_id": "limeira-cartilha-arborizacao",
         "local": "p. 13, lista 'Árvores de calçadas com fiação': Ouratea spectabilis, folha-de-serra, pequeno (4-5 m), copa globosa"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": true,
@@ -71,9 +79,13 @@
       {
         "fonte_id": "limeira-cartilha-arborizacao",
         "local": "p. 13, lista 'Árvores de calçadas com fiação': Ouratea spectabilis, folha-de-serra, pequeno (4-5 m), copa globosa"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -214,5 +226,5 @@
     "confianca": "sem_dados"
   },
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão de 23/12/2026, com todas as fontes citadas abertas. CONFIRMADOS: luz, porte_m, crescimento, calcada, sob_fiacao, solo, propagacao, floracao_meses, frutificacao_meses, abelhas e aves. MUDOU: vaso_ou_chao passou de chao para sem_dados: a única citação era a lista de calçada de Limeira, que não fala de vaso; em frutificacao_meses, só o detalhe das citações da Embrapa e de Fidalgo. FOTOS: nenhuma, por isso a ficha não fica curada. Na API do iNaturalist (23/12/2026) há 33 observações; as 5 com grau de pesquisa (415119995, 314607601, 310563998, 252144244, 70299142) não têm foto com licença livre, e as com foto CC BY (62698567, 353915608, 338260176, 338243302, 200065153, 200065109, 200065102, 200065083, 154908738) ainda não têm grau de pesquisa. Os sinônimos da Flora também não trazem fotos. nome: folha-de-serra está em Limeira (p. 13), Montesinos & Oliveira (p. 80) e Embrapa (p. 827); a Embrapa (p. 734) usa tamanqueira, seca-ligeiro, tabocuva e pau-de-tamanco, e Leitão & Silva (p. 129), murici-bravo e batiputá. Outras plantas também são chamadas de folha-de-serra. luz: a Embrapa diz só que não tolera sombra; sol_pleno é a leitura disso. calcada e sob_fiacao: só Limeira indica (lista 'Árvores de calçadas com fiação'). pets: Ouratea e Ochnaceae não aparecem nas listas da ASPCA (cães e gatos) nem do MSD, mas fica sem_dados porque um estudo achou toxicidade moderada do extrato acetônico das folhas em Artemia salina, um microcrustáceo (Bioscience Journal 2023, https://seer.ufu.br/index.php/biosciencejournal/article/view/62323); não é teste em cães ou gatos. DIVERGENTE: floracao_meses — a lista usa julho a setembro; Leitão & Silva mostram flores já em junho e Fidalgo até outubro. O TCC de Itirapina, SP (Fernandes, Unesp 2017) tem pico de flores abertas em agosto (tabela 4), mas início em janeiro (tabela 3); a nota da extração dizia junho, que na tabela é início de frutos imaturos. DIVERGENTE: frutificacao_meses — setembro só em Fidalgo, que não separa frutos verdes de maduros; janeiro só no calendário da Embrapa (p. 734), cuja tabela (p. 827) dá novembro e dezembro. Fidalgo (p. 8) não viu frutos em 2012: pode falhar em alguns anos. DIVERGENTE: folhagem (fora da ficha) — Montesinos & Oliveira dizem que perde as folhas; o TCC da Unesp a dá como perene. aves: 11 linhas preenchidas na coluna da Tabela 2 (18 registros), mas o total impresso é 10 interações e 17 registros. Os nomes populares das aves não estão na fonte. rega, poda, frutifera, borboletas: nenhuma fonte encontrada. alertas: não consta em ameacadas.csv (Embrapa, p. 734: LC) e nenhum outro alerta com fonte."
+  "revisao_notas": "Revisão de 23/12/2026, com todas as fontes citadas abertas. CONFIRMADOS: luz, porte_m, crescimento, calcada, sob_fiacao, solo, propagacao, floracao_meses, frutificacao_meses, abelhas e aves. MUDOU: vaso_ou_chao passou de chao para sem_dados: a única citação era a lista de calçada de Limeira, que não fala de vaso; em frutificacao_meses, só o detalhe das citações da Embrapa e de Fidalgo. FOTOS: nenhuma, por isso a ficha não fica curada. Na API do iNaturalist (23/12/2026) há 33 observações; as 5 com grau de pesquisa (415119995, 314607601, 310563998, 252144244, 70299142) não têm foto com licença livre, e as com foto CC BY (62698567, 353915608, 338260176, 338243302, 200065153, 200065109, 200065102, 200065083, 154908738) ainda não têm grau de pesquisa. Os sinônimos da Flora também não trazem fotos. nome: folha-de-serra está em Limeira (p. 13), Montesinos & Oliveira (p. 80) e Embrapa (p. 827); a Embrapa (p. 734) usa tamanqueira, seca-ligeiro, tabocuva e pau-de-tamanco, e Leitão & Silva (p. 129), murici-bravo e batiputá. Outras plantas também são chamadas de folha-de-serra. luz: a Embrapa diz só que não tolera sombra; sol_pleno é a leitura disso. calcada e sob_fiacao: só Limeira indica (lista 'Árvores de calçadas com fiação'). pets: Ouratea e Ochnaceae não aparecem nas listas da ASPCA (cães e gatos) nem do MSD, mas fica sem_dados porque um estudo achou toxicidade moderada do extrato acetônico das folhas em Artemia salina, um microcrustáceo (Bioscience Journal 2023, https://seer.ufu.br/index.php/biosciencejournal/article/view/62323); não é teste em cães ou gatos. DIVERGENTE: floracao_meses — a lista usa julho a setembro; Leitão & Silva mostram flores já em junho e Fidalgo até outubro. O TCC de Itirapina, SP (Fernandes, Unesp 2017) tem pico de flores abertas em agosto (tabela 4), mas início em janeiro (tabela 3); a nota da extração dizia junho, que na tabela é início de frutos imaturos. DIVERGENTE: frutificacao_meses — setembro só em Fidalgo, que não separa frutos verdes de maduros; janeiro só no calendário da Embrapa (p. 734), cuja tabela (p. 827) dá novembro e dezembro. Fidalgo (p. 8) não viu frutos em 2012: pode falhar em alguns anos. DIVERGENTE: folhagem (fora da ficha) — Montesinos & Oliveira dizem que perde as folhas; o TCC da Unesp a dá como perene. aves: 11 linhas preenchidas na coluna da Tabela 2 (18 registros), mas o total impresso é 10 interações e 17 registros. Os nomes populares das aves não estão na fonte. rega, poda, frutifera, borboletas: nenhuma fonte encontrada. alertas: não consta em ameacadas.csv (Embrapa, p. 734: LC) e nenhum outro alerta com fonte.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor."
 }

@@ -55,9 +55,24 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-1609825-campomanesia-eugenioides",
+        "local": "RB 01609825, etiqueta de coleta (observações): arbusto de 2 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-1454924-campomanesia-eugenioides",
+        "local": "RB 01454924, etiqueta de coleta (observações): árvore de cerca de 6 m em pastagem, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hcf-26982-campomanesia-eugenioides",
+        "local": "HCF 26982, etiqueta de coleta (observações): árvore de cerca de 10 m em beira de rio, heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -204,18 +219,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães (dogs-plant-list) e para gatos (cats-plant-list), consultadas em 23/12/2026: gênero Campomanesia ausente; de Myrtaceae só Eucalyptus e Callistemon"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus a Zamia), consultada em 23/12/2026: Campomanesia, guabiroba e Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -238,5 +244,5 @@
     "confianca": "sem_dados"
   },
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão de 23/12/2026: todas as citações reabertas e conferidas nas fontes (IFS, Limeira, SP, Plantas do Pantanal, APTA 2013, Orellana 2021, ASPCA cães e gatos, MSD). Nenhum valor mudou; no resumo saiu 'ao natural', que a APTA só diz de C. xanthocarpa. DIVERGENTE: porte_m — IFS (p. 63-64) põe a espécie na classe de 6-10 m, sem altura própria; Limeira (p. 13), SP (Anexo II, p. 84), Aracaju (Plano de Arborização 2014, p. 32-33) e APTA (p. 4) dão 4-7 m; a APTA diz que pode chegar a 12 m; Pantanal (p. 213), 2-4 m. Ficou 10 m pela regra do maior valor entre manuais, que é também o mais conservador para calçada. DIVERGENTE: calcada — só Limeira a lista para calçada (com fiação); o IFS indica a classe dela para praças e parques; SP a põe no Anexo II (áreas internas), não no Anexo I. DIVERGENTE: sob_fiacao — Limeira a lista para calçada com fiação, mas a mesma cartilha (p. 4) limita a 6 m as árvores sob fiação e dá 4-7 m para ela. luz: nova busca na web sem fonte aceita para esta espécie (só para C. xanthocarpa e outras); segue sem_dados. nome_popular_principal: 'guabiroba' (SP e Flora do Brasil); 'guabirobeira' (Limeira, IFS, Aracaju) já é o principal de C. xanthocarpa. solo: cada termo vem de uma fonte. floracao/frutificacao: em Orellana 2021 (var. desertorum, Bahia) o campo dá flor em outubro e fruto em janeiro; o herbário, dezembro e fevereiro. aves: Pantanal e APTA dizem que aves comem ou dispersam o fruto, sem nomear espécies. abelhas: nada para esta espécie. crescimento: a APTA diz lento só para C. xanthocarpa. Folhas: SP diz perenifólia; APTA diz que caem no outono. Não consta em ameacadas.csv; nenhum relato de invasora encontrado. Fotos: licenças e identificação conferidas no iNaturalist (nível pesquisa); a primeira mostra folhas e fruto; as de Gabriel Fernandes são da var. desertorum. Ficha não curada: falta luz."
+  "revisao_notas": "Revisão de 23/12/2026: todas as citações reabertas e conferidas nas fontes (IFS, Limeira, SP, Plantas do Pantanal, APTA 2013, Orellana 2021, ASPCA cães e gatos, MSD). Nenhum valor mudou; no resumo saiu 'ao natural', que a APTA só diz de C. xanthocarpa. DIVERGENTE: porte_m — IFS (p. 63-64) põe a espécie na classe de 6-10 m, sem altura própria; Limeira (p. 13), SP (Anexo II, p. 84), Aracaju (Plano de Arborização 2014, p. 32-33) e APTA (p. 4) dão 4-7 m; a APTA diz que pode chegar a 12 m; Pantanal (p. 213), 2-4 m. Ficou 10 m pela regra do maior valor entre manuais, que é também o mais conservador para calçada. DIVERGENTE: calcada — só Limeira a lista para calçada (com fiação); o IFS indica a classe dela para praças e parques; SP a põe no Anexo II (áreas internas), não no Anexo I. DIVERGENTE: sob_fiacao — Limeira a lista para calçada com fiação, mas a mesma cartilha (p. 4) limita a 6 m as árvores sob fiação e dá 4-7 m para ela. luz: nova busca na web sem fonte aceita para esta espécie (só para C. xanthocarpa e outras); segue sem_dados. nome_popular_principal: 'guabiroba' (SP e Flora do Brasil); 'guabirobeira' (Limeira, IFS, Aracaju) já é o principal de C. xanthocarpa. solo: cada termo vem de uma fonte. floracao/frutificacao: em Orellana 2021 (var. desertorum, Bahia) o campo dá flor em outubro e fruto em janeiro; o herbário, dezembro e fevereiro. aves: Pantanal e APTA dizem que aves comem ou dispersam o fruto, sem nomear espécies. abelhas: nada para esta espécie. crescimento: a APTA diz lento só para C. xanthocarpa. Folhas: SP diz perenifólia; APTA diz que caem no outono. Não consta em ameacadas.csv; nenhum relato de invasora encontrado. Fotos: licenças e identificação conferidas no iNaturalist (nível pesquisa); a primeira mostra folhas e fruto; as de Gabriel Fernandes são da var. desertorum. Ficha não curada: falta luz.\nResgate (23/12/2026): luz sem_dados → sol_pleno, por etiquetas de herbário de vários coletores (três citados; muitas outras em GO e RJ). DIVERGENTE: luz — RB 00309316 (Ceará, 1971) anota \"meia sombra\", etiqueta única, por isso fora do valor. pets sem_relatos → sem_dados: em outra espécie do gênero, C. velutina, extratos de folhas e ramos fizeram mal a camundongos (diarreia, tremores, anemia e inflamação nos rins; araujo-2017-campomanesia-velutina, resumo), a mesma regra já usada nas outras fichas do gênero. Nada achado sobre esta espécie. Uma etiqueta (RB 01116242) diz que o fruto verde cortado solta substância cáustica aos lábios; é registro único e não virou alerta."
 }

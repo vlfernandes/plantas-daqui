@@ -109,14 +109,28 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 1: indicada para calçadas ou ruas, com fiação"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 55: Anexo 01, espécies adequadas para calçadas: porte médio a grande, permitida: sim"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 1: coluna de fiação nas calçadas: com"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -295,6 +309,10 @@
       {
         "tipo": "outro",
         "texto": "Há pés machos e pés fêmeas: só as plantas femininas dão frutos."
+      },
+      {
+        "tipo": "outro",
+        "texto": "As folhas têm cafeína (até 2,2%), substância que intoxica cães e outros animais."
       }
     ],
     "citacoes": [
@@ -305,6 +323,14 @@
       {
         "fonte_id": "plantas-futuro-sul",
         "local": "p. 632: flores de dois tipos, estaminadas e pistiladas por redução"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 466: cafeína de até 2,2% nas folhas novas"
+      },
+      {
+        "fonte_id": "msd-vet-chocolate",
+        "local": "seções Pathogenesis e introdução: a cafeína é uma das substâncias que intoxicam animais; dose letal média para cães de 100 a 200 mg/kg, com sinais graves em doses bem menores (trata de chocolate, não de erva-mate)"
       }
     ],
     "confianca": "confirmado"
@@ -431,8 +457,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). Confirmado nas fontes: luz (Carvalho, Espécies Arbóreas v1 p. 464–465; Goulart 2023 p. 11–12 — obras distintas, contam como duas), porte_m 8 m (Manual de SP, Anexo II área interna, pequeno porte 4–8 m), solo, propagação, floração set–dez, frutificação jan–mar, aves (ATLANTIC-Frugivory IDs 90–103 e 2395, conferido no CSV), abelhas (CT 450 Tabela 2 p. 6), alerta de planta dioica, 6 cultivares (Goulart 2023 p. 22–28), fotos (3 são fotos-padrão do táxon no iNaturalist; 2 da observação 260801833, Canela-RS, grau pesquisa). Mudanças: abelhas — removida a citação de Carvalho (só diz 'dípteros e himenópteros', sem nomear espécies); a citação de Plantas para o Futuro foi precisada (o Anexo 1 lista plantas usadas por Apis mellifera, então sustenta só A. mellifera; os meliponíneos vêm só do CT 450). Local da citação do Guia de mudas corrigido para p. 29 impressa (PDF p. 30). Mantidos sem_dados: calcada (SP põe a espécie só no Anexo II, área interna; não está em calcada-especies.csv; Curitiba só a cita no inventário e no viveiro), sob_fiacao, rega, poda, frutifera, borboletas, pets (ASPCA e MSD listam Ilex aquifolium/I. opaca como tóxicas — mesmo gênero, então não cabe 'sem relatos'). DIVERGENTE: porte_m — Manual de SP 4–8 m (usado pela regra); Carvalho p. 459: 3–5 m em cultivo (ervais podados), até 30 m na floresta; Guia de mudas Embrapa RS p. 29: 4–15 m, até 30 m; Plantas para o Futuro Sul p. 632: até 15 m. Solo: o Manual de SP (Anexo II p. 83) a classifica como 'seletiva higrófita', mas Carvalho (p. 462) e Goulart (p. 14) mandam evitar solo encharcado/úmido não permeável — mantido 'bem drenado'. crescimento 'lento' é de Carvalho no contexto de madeira (crescimento inicial pode chegar a 1 m/ano em condições ótimas); Guia de mudas diz lento em viveiro. Invasora: não consta como invasora no Brasil; a Hawaii-Pacific Weed Risk Assessment (hpwra-ilex-paraguariensis, 2008) a dá como naturalizada em Oʻahu (Havaí) e no Texas, com pontuação 8 (alto risco), sem impactos documentados — não virou alerta. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Carvalho p. 466 cita lista estadual antiga de SC (Klein 1993). Variedades botânicas var. vestita e var. sincorensis e os quatro 'tipos' de ervateiros (Carvalho p. 468) não foram incluídos. Foto 468422643 é uma vista de copa em mata onde a planta é pouco reconhecível (mantida por não ser claramente outra coisa).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (22/12/2026). Confirmado nas fontes: luz (Carvalho, Espécies Arbóreas v1 p. 464–465; Goulart 2023 p. 11–12 — obras distintas, contam como duas), porte_m 8 m (Manual de SP, Anexo II área interna, pequeno porte 4–8 m), solo, propagação, floração set–dez, frutificação jan–mar, aves (ATLANTIC-Frugivory IDs 90–103 e 2395, conferido no CSV), abelhas (CT 450 Tabela 2 p. 6), alerta de planta dioica, 6 cultivares (Goulart 2023 p. 22–28), fotos (3 são fotos-padrão do táxon no iNaturalist; 2 da observação 260801833, Canela-RS, grau pesquisa). Mudanças: abelhas — removida a citação de Carvalho (só diz 'dípteros e himenópteros', sem nomear espécies); a citação de Plantas para o Futuro foi precisada (o Anexo 1 lista plantas usadas por Apis mellifera, então sustenta só A. mellifera; os meliponíneos vêm só do CT 450). Local da citação do Guia de mudas corrigido para p. 29 impressa (PDF p. 30). Mantidos sem_dados: calcada (SP põe a espécie só no Anexo II, área interna; não está em calcada-especies.csv; Curitiba só a cita no inventário e no viveiro), sob_fiacao, rega, poda, frutifera, borboletas, pets (ASPCA e MSD listam Ilex aquifolium/I. opaca como tóxicas — mesmo gênero, então não cabe 'sem relatos'). DIVERGENTE: porte_m — Manual de SP 4–8 m (usado pela regra); Carvalho p. 459: 3–5 m em cultivo (ervais podados), até 30 m na floresta; Guia de mudas Embrapa RS p. 29: 4–15 m, até 30 m; Plantas para o Futuro Sul p. 632: até 15 m. Solo: o Manual de SP (Anexo II p. 83) a classifica como 'seletiva higrófita', mas Carvalho (p. 462) e Goulart (p. 14) mandam evitar solo encharcado/úmido não permeável — mantido 'bem drenado'. crescimento 'lento' é de Carvalho no contexto de madeira (crescimento inicial pode chegar a 1 m/ano em condições ótimas); Guia de mudas diz lento em viveiro. Invasora: não consta como invasora no Brasil; a Hawaii-Pacific Weed Risk Assessment (hpwra-ilex-paraguariensis, 2008) a dá como naturalizada em Oʻahu (Havaí) e no Texas, com pontuação 8 (alto risco), sem impactos documentados — não virou alerta. Ameaçada: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Carvalho p. 466 cita lista estadual antiga de SC (Klein 1993). Variedades botânicas var. vestita e var. sincorensis e os quatro 'tipos' de ervateiros (Carvalho p. 468) não foram incluídos. Foto 468422643 é uma vista de copa em mata onde a planta é pouco reconhecível (mantida por não ser claramente outra coisa). | Auditoria de risco (23/12/2026): alerta novo sobre a cafeína das folhas, sustentado por Carvalho (teor) e pelo Manual MSD (efeito em cães). pets segue sem_dados: nenhuma fonte achada diz que a erva-mate em si intoxicou animais.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Clevelândia e Jundiaí. sob_fiacao: sem_dados → true, por Clevelândia.",
   "nomes_populares": [
     {
       "nome": "caá",

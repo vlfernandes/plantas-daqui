@@ -79,22 +79,9 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 509, Plantio com finalidade ambiental (altamente resistente a prolongados períodos de estiagem, graças às túberas)"
-      },
-      {
-        "fonte_id": "mma-guia-abelhas-caatinga",
-        "local": "p. 18–19 (pdf p. 10), Umbuzeiro (raízes tuberosas armazenam água e permitem resistir a longos períodos de seca)"
-      },
-      {
-        "fonte_id": "embrapa-it24-cultivo-umbuzeiro",
-        "local": "p. 2 (túberas/xilopódios são órgãos de reserva de água que tornam o umbuzeiro resistente à seca)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 10,
@@ -264,18 +251,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 20/12/2026: Spondias/umbu/hog plum/mombin não constam entre as tóxicas, nem outra Anacardiaceae"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela Plantas domésticas e ornamentais tóxicas para animais, consultada em 20/12/2026: Spondias e Anacardiaceae não constam"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -328,8 +306,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão (20/12/2026). Conferidos na fonte: Espécies Arbóreas v3 p. 505–509, Plantas para o Futuro NE p. 304–311, Guia Cerrado 2023 p. 442, IT 24 Embrapa (p. 2–3), Kiill et al. 2016 (p. 55–73), UERN p. 72–74, Guia MMA abelhas da Caatinga, Ribeiro 2016 e resumo Cavalcanti & Resende (cancão). CONFIRMADOS sem mudança: tipo (Flora: Arbusto/Árvore), luz, crescimento, vaso_ou_chao, solo, poda, propagação, floração, frutificação, frutífera, abelhas (todas as 8 espécies em Kiill p. 70–72; abelha-branca p. 57; mandaçaia em Ribeiro 2016), aves e fotos (5, todas mostram a planta, licenças ok). pets sem_relatos reconferido: listas completas da ASPCA (cães e gatos) e tabela MSD Vet baixadas em 20/12/2026 — Spondias ausente; a única Anacardiaceae da ASPCA (Toxicodendron) está na lista de não tóxicas. MUDANÇAS: (1) porte_m 7 → 10 m (uma_fonte), valor mais conservador diante da divergência abaixo; (2) rega: retirada a citação de Plantas para o Futuro NE (só descreve o clima do habitat, não diz nada sobre rega) e acrescentadas Guia MMA abelhas e IT 24, que afirmam resistência à seca pelas túberas — continua confirmado. DIVERGENTE: porte_m — Plantas para o Futuro NE p. 304 e Guia Cerrado 2023 p. 442 dão 4–7 m; Espécies Arbóreas v3 p. 505 diz que as maiores chegam perto de 8 m; Kiill et al. 2016 p. 57 dá 4–10 m; UERN p. 72 cita Lorenzi (2006) e Mitchell & Daly (2015) com até 25 m (não consegui conferir Mitchell & Daly; o próprio UERN chama de divergente). Ressalvas sem mudança de valor: luz segue com uma fonte (Espécies Arbóreas: heliófila); o Guia Cerrado 2023 marca 'tolerância à sombra: parcial' (legenda não define 'parcial'), por isso não acrescentei meia_sombra. Floração varia por região (set na BA; out–fev no Sertão de PE/PB; jan–mar no Agreste de PE, Kiill p. 68) — set–out é o período citado por Plantas para o Futuro NE. O cancão é predador de frutos verdes e sementes, não dispersor. calcada continua sem_dados (nenhum manual de arborização da biblioteca cita S. tuberosa; o Guia MMA fala em paisagismo urbano, mas não em calçada). Não é ameaçada (ausente de ameacadas.csv/Portaria MMA 1.783/2026; as Spondias listadas são S. admirabilis e S. bahiensis, EN) e não achei registro de invasora fora da área natural. Nenhuma fonte nova.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/205909342, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão (20/12/2026). Conferidos na fonte: Espécies Arbóreas v3 p. 505–509, Plantas para o Futuro NE p. 304–311, Guia Cerrado 2023 p. 442, IT 24 Embrapa (p. 2–3), Kiill et al. 2016 (p. 55–73), UERN p. 72–74, Guia MMA abelhas da Caatinga, Ribeiro 2016 e resumo Cavalcanti & Resende (cancão). CONFIRMADOS sem mudança: tipo (Flora: Arbusto/Árvore), luz, crescimento, vaso_ou_chao, solo, poda, propagação, floração, frutificação, frutífera, abelhas (todas as 8 espécies em Kiill p. 70–72; abelha-branca p. 57; mandaçaia em Ribeiro 2016), aves e fotos (5, todas mostram a planta, licenças ok). pets sem_relatos reconferido: listas completas da ASPCA (cães e gatos) e tabela MSD Vet baixadas em 20/12/2026 — Spondias ausente; a única Anacardiaceae da ASPCA (Toxicodendron) está na lista de não tóxicas. MUDANÇAS: (1) porte_m 7 → 10 m (uma_fonte), valor mais conservador diante da divergência abaixo; (2) rega: retirada a citação de Plantas para o Futuro NE (só descreve o clima do habitat, não diz nada sobre rega) e acrescentadas Guia MMA abelhas e IT 24, que afirmam resistência à seca pelas túberas — continua confirmado. DIVERGENTE: porte_m — Plantas para o Futuro NE p. 304 e Guia Cerrado 2023 p. 442 dão 4–7 m; Espécies Arbóreas v3 p. 505 diz que as maiores chegam perto de 8 m; Kiill et al. 2016 p. 57 dá 4–10 m; UERN p. 72 cita Lorenzi (2006) e Mitchell & Daly (2015) com até 25 m (não consegui conferir Mitchell & Daly; o próprio UERN chama de divergente). Ressalvas sem mudança de valor: luz segue com uma fonte (Espécies Arbóreas: heliófila); o Guia Cerrado 2023 marca 'tolerância à sombra: parcial' (legenda não define 'parcial'), por isso não acrescentei meia_sombra. Floração varia por região (set na BA; out–fev no Sertão de PE/PB; jan–mar no Agreste de PE, Kiill p. 68) — set–out é o período citado por Plantas para o Futuro NE. O cancão é predador de frutos verdes e sementes, não dispersor. calcada continua sem_dados (nenhum manual de arborização da biblioteca cita S. tuberosa; o Guia MMA fala em paisagismo urbano, mas não em calçada). Não é ameaçada (ausente de ameacadas.csv/Portaria MMA 1.783/2026; as Spondias listadas são S. admirabilis e S. bahiensis, EN) e não achei registro de invasora fora da área natural. Nenhuma fonte nova.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/205909342, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: em Spondias mombin, do mesmo gênero, o extrato da folha causou aborto em ratas (Nworu et al. 2007, doi 10.1080/13880200701214755, trecho da busca; Offiah e Anyanwu 1989, pubmed 2615412, só o título), e outro estudo admite dano ao fígado e aos rins com uso prolongado (core.ac.uk/download/234653886.pdf, trecho da busca). DIVERGENTE: pets — Uchendu e Isek 2008 (pubmed 19357744) não viram aborto, e a casca de S. tuberosa não causou toxicidade aguda em ratos. (2) rega pouca → sem_dados: as fontes só falam de resistência à seca, não de rega.",
   "nomes_populares": [
     {
       "nome": "imbu",

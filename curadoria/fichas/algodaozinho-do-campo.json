@@ -231,18 +231,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 21/12/2026: Cochlospermum, Bixaceae e Cochlospermaceae ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Cochlospermum, Bixaceae e Cochlospermaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -277,13 +268,27 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Não use a raiz como remédio na gravidez: em um teste com ratas prenhes, o extrato diminuiu o número de filhotes vivos."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cunha-laura-2013-cochlospermum-regium",
+        "local": "resumo: extrato hidroetanólico dado por via oral do 6º ao 15º dia de prenhez; menos fetos vivos e menor taxa de nascimento, sem sinais de toxicidade nas mães"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "PDF p. 721, Toxicologia: recomenda cautela no uso do extrato das raízes, também na gravidez"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). CONFERIDO na fonte e mantido: tipo arbusto (Flora: arbusto/subarbusto); luz (Guia do Cerrado p. 140 e tabela p. 813: tolerância à sombra 'Parcial', legenda p. 834; mesma convenção das outras fichas → sol_pleno+meia_sombra; uma_fonte); porte_m 2 m (PPF p. 717 impressa, Guia do Cerrado p. 140, Plantas do Pantanal PDF p. 79 — 0,5–2 m); crescimento (Guia do Cerrado: moderado); solo (Guia do Cerrado BDPF; Pantanal: arenoso, não alagável; PPF: pedregoso); propagação por semente (PPF p. 725–726; Guia do Cerrado); floração mai–set (Pantanal; PPF; Embrapa Doc. 370 acrescentado — mesmo grupo do PPF, não muda a confiança); frutificação ago–set (calendário de sementes do Pantanal baixado e conferido nesta revisão: espécie nas listas de agosto p. 19 e setembro p. 21 e calendário p. 32; Guia do Cerrado; PPF); abelhas (Tabela 1 do PPF, cultivo no DF; Guia do Cerrado só diz 'abelhas'); rega pouca (PPF p. 725 impressa: plantio sem adubo e sem irrigação, 100% de pegamento; xilopódio rebrota após seca — uma_fonte). pets sem_relatos: listas completas da ASPCA (cães e gatos) e tabela do MSD baixadas e conferidas em 21/12/2026 — Cochlospermum, Bixaceae/Cochlospermaceae e urucum ausentes; o gênero não tem espécie tóxica conhecida. Observação: o PPF (p. 720) relata toxicidade aguda do extrato da raiz em camundongos por via intraperitoneal, baixa por via oral, e indícios de toxicidade em ratas prenhes — dado de laboratório, não de animais domésticos; não muda o valor, mas evita-se dizer 'segura'. MUDOU: resumo — 'grande valor ornamental' → 'grande potencial ornamental' (como dizem Plantas do Pantanal e Embrapa Doc. 370, p. 26) e 'abelhas nativas' → 'abelhas, inclusive nativas' (Apis mellifera é visitante frequente); floracao_meses ganhou citação do Doc. 370. DIVERGENTE: porte_m — os livros dão até 2 m (natureza/recomposição), mas no cultivo experimental da Embrapa no DF (Doc. 370, p. 23–24 impressas) alguns indivíduos chegaram a 1–2 m e outros a 2–3 m em 10 anos, com altura máxima estimada de 1,8 a 3,9 m conforme o grupo; não há manual de arborização para a espécie; mantido 2 m, mas a planta pode passar disso em cultivo. DIVERGENTE: crescimento — Guia do Cerrado: moderado; PPF (p. 726) e Doc. 370: muda cresce bem devagar em viveiro (10–12 meses) e o caule engrossa < 1 cm/ano; mantido medio por ser o dado de planta no campo. Alertas: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 da biblioteca; PPF (p. 727) cita 'Pouco Preocupante' na Flora do Brasil, mas sob pressão do extrativismo da raiz medicinal; nenhuma fonte a indica como invasora; sem alerta com fonte. Fotos: as 5 do iNaturalist (CC BY, nome do catálogo, sem sinônimo) mostram flores da espécie; mantidas. nome_popular_principal algodãozinho-do-cerrado é o usado pelo Guia do Cerrado, Plantas do Pantanal e calendário; o catálogo e o PPF trazem algodão-do-campo/algodãozinho-do-campo.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). CONFERIDO na fonte e mantido: tipo arbusto (Flora: arbusto/subarbusto); luz (Guia do Cerrado p. 140 e tabela p. 813: tolerância à sombra 'Parcial', legenda p. 834; mesma convenção das outras fichas → sol_pleno+meia_sombra; uma_fonte); porte_m 2 m (PPF p. 717 impressa, Guia do Cerrado p. 140, Plantas do Pantanal PDF p. 79 — 0,5–2 m); crescimento (Guia do Cerrado: moderado); solo (Guia do Cerrado BDPF; Pantanal: arenoso, não alagável; PPF: pedregoso); propagação por semente (PPF p. 725–726; Guia do Cerrado); floração mai–set (Pantanal; PPF; Embrapa Doc. 370 acrescentado — mesmo grupo do PPF, não muda a confiança); frutificação ago–set (calendário de sementes do Pantanal baixado e conferido nesta revisão: espécie nas listas de agosto p. 19 e setembro p. 21 e calendário p. 32; Guia do Cerrado; PPF); abelhas (Tabela 1 do PPF, cultivo no DF; Guia do Cerrado só diz 'abelhas'); rega pouca (PPF p. 725 impressa: plantio sem adubo e sem irrigação, 100% de pegamento; xilopódio rebrota após seca — uma_fonte). pets sem_relatos: listas completas da ASPCA (cães e gatos) e tabela do MSD baixadas e conferidas em 21/12/2026 — Cochlospermum, Bixaceae/Cochlospermaceae e urucum ausentes; o gênero não tem espécie tóxica conhecida. Observação: o PPF (p. 720) relata toxicidade aguda do extrato da raiz em camundongos por via intraperitoneal, baixa por via oral, e indícios de toxicidade em ratas prenhes — dado de laboratório, não de animais domésticos; não muda o valor, mas evita-se dizer 'segura'. MUDOU: resumo — 'grande valor ornamental' → 'grande potencial ornamental' (como dizem Plantas do Pantanal e Embrapa Doc. 370, p. 26) e 'abelhas nativas' → 'abelhas, inclusive nativas' (Apis mellifera é visitante frequente); floracao_meses ganhou citação do Doc. 370. DIVERGENTE: porte_m — os livros dão até 2 m (natureza/recomposição), mas no cultivo experimental da Embrapa no DF (Doc. 370, p. 23–24 impressas) alguns indivíduos chegaram a 1–2 m e outros a 2–3 m em 10 anos, com altura máxima estimada de 1,8 a 3,9 m conforme o grupo; não há manual de arborização para a espécie; mantido 2 m, mas a planta pode passar disso em cultivo. DIVERGENTE: crescimento — Guia do Cerrado: moderado; PPF (p. 726) e Doc. 370: muda cresce bem devagar em viveiro (10–12 meses) e o caule engrossa < 1 cm/ano; mantido medio por ser o dado de planta no campo. Alertas: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 da biblioteca; PPF (p. 727) cita 'Pouco Preocupante' na Flora do Brasil, mas sob pressão do extrativismo da raiz medicinal; nenhuma fonte a indica como invasora; sem alerta com fonte. Fotos: as 5 do iNaturalist (CC BY, nome do catálogo, sem sinônimo) mostram flores da espécie; mantidas. nome_popular_principal algodãozinho-do-cerrado é o usado pelo Guia do Cerrado, Plantas do Pantanal e calendário; o catálogo e o PPF trazem algodão-do-campo/algodãozinho-do-campo.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo sobre a raiz: o extrato, por via oral, reduziu o número de fetos vivos em ratas prenhes (Cunha-Laura et al. 2013), e Plantas para o Futuro Centro-Oeste pede cautela com ele; outra espécie do gênero, C. planchonii, alterou enzimas do fígado de ratos (ver ficha pacote). rega pouca mantida: a fonte fala do plantio no campo sem irrigação, com 100% de pegamento.",
   "nomes_populares": [
     {
       "nome": "algodãozinho",

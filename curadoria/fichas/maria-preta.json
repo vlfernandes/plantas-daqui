@@ -197,18 +197,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas tóxicas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 22/12/2026: Varronia, Cordia e Cordiaceae ausentes"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' (Abrus a Zamia), consultada em 22/12/2026: Varronia, Cordia e Boraginaceae/Cordiaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -252,8 +243,8 @@
     ],
     "confianca": "uma_fonte"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026: conferi todas as citações nas fontes e nada mudou de valor. IRC (luz sol a meia-sombra, rega média, 5-10 pés, crescimento rápido, solo calcário/arenoso bem drenado, semente, espalha por semente na Flórida); Machado 2010 (floração jan/fev a abr/mai em Alagoinha-PE; Trigona spinipes polinizadora ~30% das visitas, Xylocopa sp. esporádica; arbusto de 3-4 m); guia MMA p. 38 (moleque-duro; T. spinipes e Xylocopa; cita Machado 2010 como ref. 10, por isso abelhas segue uma_fonte); Melo 2018 p. 246 (até 3 m; solos arenosos e argissolos; fruto em junho); Paulino 2011 (estacas semilenhosas enraizaram 54-56%). Solo: 'arenoso' tem IRC e Melo 2018, mas 'bem drenado' só o IRC, então mantive uma_fonte. Pets: refiz a conferência nas listas completas da ASPCA (cães e gatos) e na tabela do MSD (Abrus a Zamia) em 22/12/2026: nenhuma Varronia ou Cordia. A ASPCA lista como tóxica a borragem (Borago officinalis, Boraginaceae), que é outro gênero, então mantive sem_relatos. Busca rápida na web: nenhum relato de toxicidade nem de invasão. Nome popular: 'moleque-duro' (guia MMA; Embrapa Ornamentais da Caatinga p. 53; Paulino 2011) já é o principal de moleque-duro.json (V. leucocephala). Mantive 'maria-preta', conferido em Agra et al. 2007 p. 123 ('Maria-preta, bamburral, pau-pretinho' para Cordia globosa) e em Paulino 2011. Atenção: 'maria-preta' também é nome de outras plantas (ex.: Diatenopteryx sorbifolia, na Embrapa Espécies Arbóreas), mas não é o principal de nenhuma outra ficha. Outros nomes: bamburral, pau-pretinho, chumbinho, piçarra (Paulino 2011). DIVERGENTE: porte_m — o IRC dá 1,5-3 m em paisagismo (Flórida, usei 3 m); na natureza Machado 2010 dá 3-4 m e Melo 2018 até 3 m. Floração: Melo 2018 (herbário RN) registra flor em jan-mar, jun e out; o IRC diz o ano todo na Flórida; o guia MMA só diz 'estação chuvosa'. Fiquei com Machado 2010. Abelhas: Machado 2010 aponta Apis mellifera (exótica) como principal polinizador; não entrou na lista. Borboletas: citadas como visitantes, mas nenhuma fonte dá espécie, então sem_dados. O alerta 'outro' (espalha por semente) é do IRC para a Flórida, onde a espécie também é nativa. É ameaçada no estado da Flórida (IRC), o que não vale para o Brasil; não consta em ameacadas.csv. As 5 fotos do iNaturalist (CC BY-SA, sinônimo Cordia globosa) mostram a planta. Nenhuma fonte nova.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão 22/12/2026: conferi todas as citações nas fontes e nada mudou de valor. IRC (luz sol a meia-sombra, rega média, 5-10 pés, crescimento rápido, solo calcário/arenoso bem drenado, semente, espalha por semente na Flórida); Machado 2010 (floração jan/fev a abr/mai em Alagoinha-PE; Trigona spinipes polinizadora ~30% das visitas, Xylocopa sp. esporádica; arbusto de 3-4 m); guia MMA p. 38 (moleque-duro; T. spinipes e Xylocopa; cita Machado 2010 como ref. 10, por isso abelhas segue uma_fonte); Melo 2018 p. 246 (até 3 m; solos arenosos e argissolos; fruto em junho); Paulino 2011 (estacas semilenhosas enraizaram 54-56%). Solo: 'arenoso' tem IRC e Melo 2018, mas 'bem drenado' só o IRC, então mantive uma_fonte. Pets: refiz a conferência nas listas completas da ASPCA (cães e gatos) e na tabela do MSD (Abrus a Zamia) em 22/12/2026: nenhuma Varronia ou Cordia. A ASPCA lista como tóxica a borragem (Borago officinalis, Boraginaceae), que é outro gênero, então mantive sem_relatos. Busca rápida na web: nenhum relato de toxicidade nem de invasão. Nome popular: 'moleque-duro' (guia MMA; Embrapa Ornamentais da Caatinga p. 53; Paulino 2011) já é o principal de moleque-duro.json (V. leucocephala). Mantive 'maria-preta', conferido em Agra et al. 2007 p. 123 ('Maria-preta, bamburral, pau-pretinho' para Cordia globosa) e em Paulino 2011. Atenção: 'maria-preta' também é nome de outras plantas (ex.: Diatenopteryx sorbifolia, na Embrapa Espécies Arbóreas), mas não é o principal de nenhuma outra ficha. Outros nomes: bamburral, pau-pretinho, chumbinho, piçarra (Paulino 2011). DIVERGENTE: porte_m — o IRC dá 1,5-3 m em paisagismo (Flórida, usei 3 m); na natureza Machado 2010 dá 3-4 m e Melo 2018 até 3 m. Floração: Melo 2018 (herbário RN) registra flor em jan-mar, jun e out; o IRC diz o ano todo na Flórida; o guia MMA só diz 'estação chuvosa'. Fiquei com Machado 2010. Abelhas: Machado 2010 aponta Apis mellifera (exótica) como principal polinizador; não entrou na lista. Borboletas: citadas como visitantes, mas nenhuma fonte dá espécie, então sem_dados. O alerta 'outro' (espalha por semente) é do IRC para a Flórida, onde a espécie também é nativa. É ameaçada no estado da Flórida (IRC), o que não vale para o Brasil; não consta em ameacadas.csv. As 5 fotos do iNaturalist (CC BY-SA, sinônimo Cordia globosa) mostram a planta. Nenhuma fonte nova. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o Botanical Dermatology Database (BORAGINACEAE, cópia do Internet Archive) diz que todos os gêneros da família podem ter alcaloides pirrolizidínicos tóxicos para o fígado e relata dermatite nas mãos de uma pessoa que mexia nas folhas de uma planta que pode ser V. curassavica, do mesmo gênero; nada achado sobre V. globosa.",
   "nomes_populares": [
     {
       "nome": "moleque-duro",

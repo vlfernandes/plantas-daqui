@@ -131,14 +131,27 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "Quadro 7, PDF p. 150 (impressa 148): Paubrasilia echinata indicada só para canteiro central ou condições especiais (área gramada que comporte toda a copa), não na lista de calçada (linha conferida no PDF renderizado)"
+      },
+      {
+        "fonte_id": "itatiba-manual-arborizacao-2020",
+        "local": "p. 27 a 29: espécie inadequada em vias públicas, pelos espinhos"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,5 a 3,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -291,7 +304,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "Muitas mudas vendidas como pau-brasil são de outra árvore (falso-pau-brasil); compre de viveiro confiável."
+        "texto": "Muitas mudas vendidas como pau-brasil são de outra árvore (falso-pau-brasil)."
       }
     ],
     "citacoes": [
@@ -315,8 +328,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Confirmados na fonte: Embrapa Arbóreas v1 (p. 722-727 do PDF, como Caesalpinia echinata), protocolo do JB Araribá (PDF da BGCI lido), Manual SP (PDF p. 104-105 renderizadas), Rio Anexo VII Tab. 1 (PDF p. 11 renderizada), Curitiba PMAU Quadro 7 (PDF p. 150 renderizada), Portaria MMA 1.783/2026 (CR), resumo de Borges et al. 2009 (Zenodo). Fotos: as 5 mostram a planta (flores, folhagem, tronco), licenças cc-by/cc-by-sa, refeitas com o nome aceito Paubrasilia echinata. MUDANÇAS: (1) calcada apta -> nao_recomendada: a linha do Manual SP está no Anexo II (área interna, PDF p. 77-118), não no Anexo I (calçada) como dizia a extração; o Anexo II reúne espécies excluídas da calçada por espinhos e outras razões, e o pau-brasil tem espinhos marcados; Curitiba (Quadro 7) a indica só para canteiro central. DIVERGENTE: calcada — Rio (Portaria FPJ 003/2025, Anexo VII Tab. 1) lista Caesalpinia echinata para calçadas, porte grande; SP e Curitiba não; mantido o valor mais conservador. (2) porte_m: citação do SP corrigida para Anexo II (vale para porte). (3) alerta de frio reescrito para o que a Embrapa diz (não tolera baixas temperaturas; 'geada' não está explícito). (4) resumo ajustado ('polinizadas principalmente por abelhas', como na Embrapa). DIVERGENTE: porte_m — Manual SP 10-20 m; Rio grande (>10 m); Curitiba PMAU porte médio; JB Araribá (citando Lorenzi) 8-12 m; Embrapa 5-15 m, até 30 m na natureza; mantido 15 m (meio da faixa do SP, compatível com o Rio). DIVERGENTE: luz — Embrapa: semi-heliófila, tolera sombreamento, plantio puro a pleno sol não recomendado (contexto florestal); JB Araribá: heliófita ou esciófita; mantido sol_pleno + meia_sombra. Solo: 'terrenos secos' no SP e no JB podem ter a mesma origem (Lorenzi); bem drenado/arenoso só da Embrapa (área natural). Abelhas: gêneros só de Borges et al. 2009 (resumo; o registro Zenodo é a mesma publicação, conta como uma fonte). pets: sem_dados mantido — Caesalpinia (gênero antigo) tem espécies na lista tóxica da ASPCA (C. gilliesii, C. pulcherrima), e a MSD não foi conferida. Ameaçada: CR na Portaria MMA 1.783/2026 (ameacadas.csv); IUCN 1998 e CNCFlora 2012 davam EN (JB Araribá). Não achei registro de invasora. Floração regional: em PE de dezembro a maio (Embrapa); meses do Sudeste usados.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Confirmados na fonte: Embrapa Arbóreas v1 (p. 722-727 do PDF, como Caesalpinia echinata), protocolo do JB Araribá (PDF da BGCI lido), Manual SP (PDF p. 104-105 renderizadas), Rio Anexo VII Tab. 1 (PDF p. 11 renderizada), Curitiba PMAU Quadro 7 (PDF p. 150 renderizada), Portaria MMA 1.783/2026 (CR), resumo de Borges et al. 2009 (Zenodo). Fotos: as 5 mostram a planta (flores, folhagem, tronco), licenças cc-by/cc-by-sa, refeitas com o nome aceito Paubrasilia echinata. MUDANÇAS: (1) calcada apta -> nao_recomendada: a linha do Manual SP está no Anexo II (área interna, PDF p. 77-118), não no Anexo I (calçada) como dizia a extração; o Anexo II reúne espécies excluídas da calçada por espinhos e outras razões, e o pau-brasil tem espinhos marcados; Curitiba (Quadro 7) a indica só para canteiro central. DIVERGENTE: calcada — Rio (Portaria FPJ 003/2025, Anexo VII Tab. 1) lista Caesalpinia echinata para calçadas, porte grande; SP e Curitiba não; mantido o valor mais conservador. (2) porte_m: citação do SP corrigida para Anexo II (vale para porte). (3) alerta de frio reescrito para o que a Embrapa diz (não tolera baixas temperaturas; 'geada' não está explícito). (4) resumo ajustado ('polinizadas principalmente por abelhas', como na Embrapa). DIVERGENTE: porte_m — Manual SP 10-20 m; Rio grande (>10 m); Curitiba PMAU porte médio; JB Araribá (citando Lorenzi) 8-12 m; Embrapa 5-15 m, até 30 m na natureza; mantido 15 m (meio da faixa do SP, compatível com o Rio). DIVERGENTE: luz — Embrapa: semi-heliófila, tolera sombreamento, plantio puro a pleno sol não recomendado (contexto florestal); JB Araribá: heliófita ou esciófita; mantido sol_pleno + meia_sombra. Solo: 'terrenos secos' no SP e no JB podem ter a mesma origem (Lorenzi); bem drenado/arenoso só da Embrapa (área natural). Abelhas: gêneros só de Borges et al. 2009 (resumo; o registro Zenodo é a mesma publicação, conta como uma fonte). pets: sem_dados mantido — Caesalpinia (gênero antigo) tem espécies na lista tóxica da ASPCA (C. gilliesii, C. pulcherrima), e a MSD não foi conferida. Ameaçada: CR na Portaria MMA 1.783/2026 (ameacadas.csv); IUCN 1998 e CNCFlora 2012 davam EN (JB Araribá). Não achei registro de invasora. Floração regional: em PE de dezembro a maio (Embrapa); meses do Sudeste usados.\nAuditoria de risco (23/12/2026): alertas: no das mudas trocadas, saiu o conselho de compra, que a fonte não dá. pets segue sem_dados: além do já anotado, há estudos que apontam toxicidade em extratos da planta (visto só em resultado de busca).\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Salvador, Cuiabá, Rio, Jundiaí e Campo Bom a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife e Cuiabá.",
   "nomes_populares": [
     {
       "nome": "ibirapitanga",

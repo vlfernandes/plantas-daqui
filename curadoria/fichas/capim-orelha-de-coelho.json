@@ -209,18 +209,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 23/12/2026; procurados Paspalum (gênero também dos sinônimos), dallis grass, bahia grass e os nomes com 'grass': Paspalum ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 23/12/2026; procurados Paspalum (gênero também dos sinônimos), Poaceae e capim: ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -242,19 +233,27 @@
       {
         "tipo": "outro",
         "texto": "Pode não aguentar o transplante: num teste pequeno, com 5 mudas, todas morreram ao mudar de lugar. Semear direto no local definitivo é mais seguro."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Em pastos, as espigas de capins deste grupo (Paspalum) podem ter um fungo que envenena bois, cavalos e ovelhas e causa tremores."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "unesp-germinacao-transplante-cerrado-2025",
         "local": "pp. 71-74 (Quadro 4, Tabela 2, Discussão e Conclusão): 3 de 5 mudas morreram no transplante para sacos e as 2 restantes após o plantio no canteiro; os autores indicam a semeadura direta"
+      },
+      {
+        "fonte_id": "msd-vet-paspalum-staggers",
+        "local": "texto principal: incoordenação e tremores em bovinos, equinos e ovinos que comem espigas de Paspalum spp. infestadas por Claviceps (nível de gênero)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram reabertas e conferidas (Plantas para o Futuro CO p. 1035-1038 impressas; Embrapa 2023 p. 366 e 829; TCC do IFB, inclusive Gráfico 02 e Tabelas 06 e 07, que são imagens; artigo da UNESP; ASPCA cães e gatos; MSD). Nenhum valor de cultivo mudou. MUDOU: alerta de transplante suavizado (o teste teve só 5 mudas, e no IFB a espécie foi plantada por mudas) e citação ampliada até a p. 74; resumo reescrito, sem a comparação com orelhas de coelho, que nenhuma fonte faz por extenso; citações de pets detalhadas. NOME: 'capim-orelha-de-coelho' é usado por Embrapa, IFB e UNESP; 'capim-estrela' (slug) consta em Plantas para o Futuro e na Flora do Brasil; nome principal não repetido em outra ficha. PETS: mantido sem_relatos, ausente nas duas listas. O Manual MSD descreve à parte o 'paspalum staggers', intoxicação por capins do gênero Paspalum infestados pelo fungo Claviceps (msd-vet-paspalum-staggers): a causa é o fungo nas sementes, não a planta, e o texto não cita P. stellatum; mesmo critério da ficha grama-batatais. REGA: a única fonte diz 'moderada a abundante'; usado 'media', o lado mais baixo da faixa. DIVERGENTE: porte_m — UNESP 0,40-0,80 m; Embrapa 0,7-1 m; no jardim do IFB as médias ficaram em até cerca de 50 cm (Gráfico 02, p. 13); mantido 0,8 m, dentro das duas faixas. DIVERGENTE: crescimento — Embrapa diz rápido; no teste da UNESP foi a mais lenta de quatro espécies (cerca de 10 cm em 4 meses, em vaso; p. 70 e 73). Mantido 'rapido' com uma fonte: no IFB, touceiras já formadas rebrotaram de 4 para quase 40 cm em cerca de 3 meses, mas só com tratamento do solo. DIVERGENTE: transplante — no IFB (p. 6) plantada por mudas; na UNESP todas morreram. DIVERGENTE: longevidade — Embrapa diz até 3 anos; Plantas para o Futuro a descreve como perene. PROPAGACAO: cada método tem uma fonte citada; na divisão, a própria fonte relata que o cultivo de touceiras sob telado foi bastante difícil. PODA: sem_dados; no IFB (p. 11-13) o corte a 4 cm matou parte das plantas e os autores sugerem testar corte mais alto. FRUTIFICACAO: no IFB os frutos maduros persistiram até o início de agosto. FOTOS: as cinco são da mesma observação do iNaturalist (160643739, grau de pesquisa) e mostram a planta. Não consta em ameacadas.csv; busca rápida na web não achou registro de invasora para esta espécie.",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram reabertas e conferidas (Plantas para o Futuro CO p. 1035-1038 impressas; Embrapa 2023 p. 366 e 829; TCC do IFB, inclusive Gráfico 02 e Tabelas 06 e 07, que são imagens; artigo da UNESP; ASPCA cães e gatos; MSD). Nenhum valor de cultivo mudou. MUDOU: alerta de transplante suavizado (o teste teve só 5 mudas, e no IFB a espécie foi plantada por mudas) e citação ampliada até a p. 74; resumo reescrito, sem a comparação com orelhas de coelho, que nenhuma fonte faz por extenso; citações de pets detalhadas. NOME: 'capim-orelha-de-coelho' é usado por Embrapa, IFB e UNESP; 'capim-estrela' (slug) consta em Plantas para o Futuro e na Flora do Brasil; nome principal não repetido em outra ficha. PETS: mantido sem_relatos, ausente nas duas listas. O Manual MSD descreve à parte o 'paspalum staggers', intoxicação por capins do gênero Paspalum infestados pelo fungo Claviceps (msd-vet-paspalum-staggers): a causa é o fungo nas sementes, não a planta, e o texto não cita P. stellatum; mesmo critério da ficha grama-batatais. REGA: a única fonte diz 'moderada a abundante'; usado 'media', o lado mais baixo da faixa. DIVERGENTE: porte_m — UNESP 0,40-0,80 m; Embrapa 0,7-1 m; no jardim do IFB as médias ficaram em até cerca de 50 cm (Gráfico 02, p. 13); mantido 0,8 m, dentro das duas faixas. DIVERGENTE: crescimento — Embrapa diz rápido; no teste da UNESP foi a mais lenta de quatro espécies (cerca de 10 cm em 4 meses, em vaso; p. 70 e 73). Mantido 'rapido' com uma fonte: no IFB, touceiras já formadas rebrotaram de 4 para quase 40 cm em cerca de 3 meses, mas só com tratamento do solo. DIVERGENTE: transplante — no IFB (p. 6) plantada por mudas; na UNESP todas morreram. DIVERGENTE: longevidade — Embrapa diz até 3 anos; Plantas para o Futuro a descreve como perene. PROPAGACAO: cada método tem uma fonte citada; na divisão, a própria fonte relata que o cultivo de touceiras sob telado foi bastante difícil. PODA: sem_dados; no IFB (p. 11-13) o corte a 4 cm matou parte das plantas e os autores sugerem testar corte mais alto. FRUTIFICACAO: no IFB os frutos maduros persistiram até o início de agosto. FOTOS: as cinco são da mesma observação do iNaturalist (160643739, grau de pesquisa) e mostram a planta. Não consta em ameacadas.csv; busca rápida na web não achou registro de invasora para esta espécie.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo: há intoxicação conhecida de bovinos, cavalos e ovelhas por espigas de Paspalum infestadas pelo fungo Claviceps (Manual MSD, 'Paspalum staggers'). A causa é o fungo, não o capim, e o texto trata do gênero, sem citar cães e gatos; ainda assim, não dá para dizer 'sem relatos'.",
   "nomes_populares": [
     {
       "nome": "orelha-de-coelho",

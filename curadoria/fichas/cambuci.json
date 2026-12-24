@@ -108,14 +108,52 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 44: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
+      },
+      {
+        "fonte_id": "caraguatatuba-cartilha-arborizacao",
+        "local": "p. 13 e 17: pequeno porte, para passeio de 1,90 m ou mais"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6 e 9: árvore de pequeno porte, para calçada estreita ou sob fiação"
+      },
+      {
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "p. 3: Tabela A.1, espécies para calçadas dos tipos 1 e 2"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
+      },
+      {
+        "fonte_id": "caraguatatuba-cartilha-arborizacao",
+        "local": "p. 13 e 17: pequeno porte, indicado com fiação"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6 e 9: pequeno porte, indicado sob fiação elétrica"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 19 e 53: porte pequeno, aceito sob a rede pela chave de escolha"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -242,18 +280,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 20/12/2026: Campomanesia phaea e o gênero Campomanesia ausentes; de Myrtaceae só Eucalyptus (tóxico) e Callistemon aparecem"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 20/12/2026: Campomanesia, cambuci e qualquer Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -298,8 +327,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes: luz (Forte 2021, PDF pp. 7, 46, 55), porte_m 5 m (SP Anexo II PDF p. 78 'Cambuci 3-5m'; ESALQ SPR31 PDF p. 20), crescimento, solo e propagação (ESALQ PDF pp. 21–22; Ronchi PDF pp. 25–27; Santoro pp. 2 e 5), poda (Ronchi PDF pp. 26–27), floração/frutificação (ESALQ PDF p. 21; ficha dos viveiros SP 'Cambucí' agosto/novembro e janeiro/fevereiro; Cordeiro PDF pp. 28–32; Forte PDF pp. 53–54), frutífera, aves (ESALQ PDF p. 21; Cidade Amiga da Fauna PDF p. 95), pets (ASPCA cães e gatos e MSD conferidas em 20/12/2026: Campomanesia ausente; de Myrtaceae só Eucalyptus tóxico e Callistemon não tóxico na ASPCA; nenhuma Myrtaceae na MSD). Fotos: as 5 mostram a planta (árvore e frutos), licenças cc0/cc-by do iNaturalist. MUDANÇAS: calcada apta → sem_dados: a ESALQ SPR31 (PDF p. 21) é boletim de produtor, não manual de arborização, e não fala em calçada/passeio, só em 'paisagismo urbano' e 'ruas estreitas'; o Manual de Arborização de SP põe o cambuci só no Anexo II (área interna, PDF pp. 77–78), cuja introdução diz que essas espécies ficaram fora da lista de passeio público (motivos como copa ou frutos grandes, sem detalhar por espécie); o cambuci não está no Anexo I nem nos guias de concessionárias da biblioteca (CEMIG, CPFL, EDP, Neoenergia) nem na cartilha do Rio. sob_fiacao true → sem_dados: a única fonte é a mesma frase da ESALQ, que não é manual de arborização nem concessionária (regra da extração). abelhas: corrigido o local (a lista das abelhas está no Resumo, PDF p. 8, não p. 9). DIVERGENTE: calcada — ESALQ SPR31 diz que o pequeno porte facilita o uso sob redes elétricas e em ruas estreitas; o Manual de SP só indica para área interna; ficou sem_dados (conservador). DIVERGENTE: porte_m — Forte 2021 (PDF p. 10) diz que na mata pode passar de 16 m; mantido 5 m dos manuais de cultivo (SP e ESALQ, 3–5 m). luz: só sol_pleno com uma fonte (cultivo experimental a pleno sol em Piracicaba); Forte também nota que na mata a espécie cresce sombreada, mas nenhuma fonte recomenda meia-sombra para cultivo; busca rápida na web não achou outra fonte (Embrapa/IAC). aves: ATLANTIC-FRUGIVORY só tem registros de anta, por isso não há espécies de aves nomeadas. Ameaçadas: C. phaea não consta em curadoria/pesquisa/ameacadas.csv (Portaria MMA 1.783/2026); um artigo na SciELO cita risco de extinção, mas sem lista oficial — sem alerta. Invasora: nenhum relato encontrado. Fontes do mesmo grupo contadas como uma: Forte 2021 e Santoro 2021 (ESALQ, S. R. Silva); sp-viveiros-arvores-c e sp-arborizacao (SVMA-SP). Nenhuma fonte nova adicionada.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/628427549, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidos nas fontes: luz (Forte 2021, PDF pp. 7, 46, 55), porte_m 5 m (SP Anexo II PDF p. 78 'Cambuci 3-5m'; ESALQ SPR31 PDF p. 20), crescimento, solo e propagação (ESALQ PDF pp. 21–22; Ronchi PDF pp. 25–27; Santoro pp. 2 e 5), poda (Ronchi PDF pp. 26–27), floração/frutificação (ESALQ PDF p. 21; ficha dos viveiros SP 'Cambucí' agosto/novembro e janeiro/fevereiro; Cordeiro PDF pp. 28–32; Forte PDF pp. 53–54), frutífera, aves (ESALQ PDF p. 21; Cidade Amiga da Fauna PDF p. 95), pets (ASPCA cães e gatos e MSD conferidas em 20/12/2026: Campomanesia ausente; de Myrtaceae só Eucalyptus tóxico e Callistemon não tóxico na ASPCA; nenhuma Myrtaceae na MSD). Fotos: as 5 mostram a planta (árvore e frutos), licenças cc0/cc-by do iNaturalist. MUDANÇAS: calcada apta → sem_dados: a ESALQ SPR31 (PDF p. 21) é boletim de produtor, não manual de arborização, e não fala em calçada/passeio, só em 'paisagismo urbano' e 'ruas estreitas'; o Manual de Arborização de SP põe o cambuci só no Anexo II (área interna, PDF pp. 77–78), cuja introdução diz que essas espécies ficaram fora da lista de passeio público (motivos como copa ou frutos grandes, sem detalhar por espécie); o cambuci não está no Anexo I nem nos guias de concessionárias da biblioteca (CEMIG, CPFL, EDP, Neoenergia) nem na cartilha do Rio. sob_fiacao true → sem_dados: a única fonte é a mesma frase da ESALQ, que não é manual de arborização nem concessionária (regra da extração). abelhas: corrigido o local (a lista das abelhas está no Resumo, PDF p. 8, não p. 9). DIVERGENTE: calcada — ESALQ SPR31 diz que o pequeno porte facilita o uso sob redes elétricas e em ruas estreitas; o Manual de SP só indica para área interna; ficou sem_dados (conservador). DIVERGENTE: porte_m — Forte 2021 (PDF p. 10) diz que na mata pode passar de 16 m; mantido 5 m dos manuais de cultivo (SP e ESALQ, 3–5 m). luz: só sol_pleno com uma fonte (cultivo experimental a pleno sol em Piracicaba); Forte também nota que na mata a espécie cresce sombreada, mas nenhuma fonte recomenda meia-sombra para cultivo; busca rápida na web não achou outra fonte (Embrapa/IAC). aves: ATLANTIC-FRUGIVORY só tem registros de anta, por isso não há espécies de aves nomeadas. Ameaçadas: C. phaea não consta em curadoria/pesquisa/ameacadas.csv (Portaria MMA 1.783/2026); um artigo na SciELO cita risco de extinção, mas sem lista oficial — sem alerta. Invasora: nenhum relato encontrado. Fontes do mesmo grupo contadas como uma: Forte 2021 e Santoro 2021 (ESALQ, S. R. Silva); sp-viveiros-arvores-c e sp-arborizacao (SVMA-SP). Nenhuma fonte nova adicionada.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/628427549, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em outra espécie do gênero, Campomanesia velutina, extratos de folhas e ramos deram sinais de toxicidade em camundongos (Araújo 2017, resumo já registrado na ficha gabiroba; página não reaberta, acesso negado). Mesma regra já usada em gabiroba. Não achei relato na própria C. phaea. Segue ausente das listas da ASPCA e do MSD (refeitas hoje).\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Museu Goeldi, IFS (Sergipe), Caraguatatuba e Suzano. sob_fiacao: sem_dados → true, por Museu Goeldi, Caraguatatuba, Suzano e Jundiaí.",
   "nomes_populares": [
     {
       "nome": "cambucizeiro",

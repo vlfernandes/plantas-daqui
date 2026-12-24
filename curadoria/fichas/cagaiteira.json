@@ -3,7 +3,7 @@
   "nome": "Eugenia dysenterica",
   "nome_popular_principal": "cagaiteira",
   "tipo": "arvore",
-  "resumo": "Árvore do Cerrado de tronco torto e casca grossa de cortiça, que perde as folhas e se cobre de flores brancas no fim da seca. Dá a cagaita, fruta amarela, suculenta e levemente ácida, boa para suco, sorvete e geleia, e suas flores recebem visitas de abelhas nativas. Cresce devagar, aguenta seca e solo pobre, e consta na lista de árvores de pequeno porte para calçadas do manual de São Paulo.",
+  "resumo": "Árvore do Cerrado de tronco torto e casca grossa de cortiça, que perde as folhas e se cobre de flores brancas no fim da seca. Dá a cagaita, fruta amarela, suculenta e levemente ácida, boa para suco, sorvete e geleia, e suas flores recebem visitas de abelhas nativas. Cresce devagar e aguenta seca e solo pobre.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93848641/medium.jpg",
@@ -120,8 +120,22 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "p. 31 (pdf p. 29), Tabela 04, espécies de pequeno porte para calçada — grupo 'Potenciais' (não 'Consagradas'); Anexo I p. 70 (pdf p. 68), Porte Pequeno, Potenciais, altura 4–8 m"
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte médio; calçada de 2 m ou mais"
+      },
+      {
+        "fonte_id": "limeira-cartilha-arborizacao",
+        "local": "p. 13: tabela de árvores para calçadas com fiação"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte médio, e Figura 10: sob a rede comum, só pequeno porte"
       }
     ],
     "confianca": "uma_fonte"
@@ -249,18 +263,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos, consultadas em 20/12/2026: Eugenia/cagaita não consta (da família Myrtaceae só Eucalyptus aparece como tóxica)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas, consultada em 20/12/2026: Eugenia e Myrtaceae não constam"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -296,17 +301,25 @@
       {
         "tipo": "outro",
         "texto": "Os frutos têm efeito laxante."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada de pelo menos 2 m e sem fiação, segundo o manual de Campo Grande."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "p. 217 (pdf p. 218), Usos (frutos com qualidades laxativas)"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23, Tabela 1 e Figura 10: porte médio, calçada de 2 m ou mais"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão de 20/12/2026. Conferidos na fonte e mantidos: luz, crescimento, calcada, vaso_ou_chao, solo, propagacao, floracao_meses (tabela da p. 1120 conferida pela imagem da página), frutificacao_meses, frutifera, pets (listas ASPCA cães/gatos e MSD conferidas em 20/12/2026: nenhuma Eugenia; da família só Eucalyptus consta como tóxico na ASPCA), abelhas, alertas, fotos (as 5 mostram a planta) e tipo (Flora: árvore/arbusto; Embrapa: árvore). Mudanças: porte_m de 9 para 11 m (valor mais conservador, ver DIVERGENTE), com 1 fonte; removida de abelhas a citação embrapa-recomposicao-cerrado-2023, que só diz 'abelhas' sem nomear espécies; alerta reescrito para 'Os frutos têm efeito laxante' (a fonte não fala em quantidade); resumo ajustado ('pede pouco cuidado' não tinha fonte; SP lista a espécie como 'potencial', não consagrada); locais de citação precisados. DIVERGENTE: porte_m — plantas-futuro-centro-oeste p. 216 diz 4–11 m; embrapa-recomposicao-cerrado-2023 p. 300 diz 4–9 m; sp-arborizacao Anexo I diz 4–8 m. Mantido 11 m; com isso o filtro de calçada só a aceita sem fiação e em calçada ≥ 5 m, apesar de SP indicá-la como pequeno porte. Conservação: não consta em ameacadas.csv (Portaria MMA); icmbio-germinacao-100 p. 73 a classifica como 'Quase ameaçada' (não é categoria de ameaça, sem alerta). Sem registro de invasora encontrado.\nFechamento (21/12/2026): porte_m 11 → 8 m (uma_fonte), pela regra de porte em cultivo: o único manual de arborização urbana com altura para a espécie é o de SP (Anexo I, pdf p. 68, porte pequeno 4-8 m; igual no quadro da pdf p. 82), e o manual tem prioridade sobre altura na natureza. Removida a citação de plantas-futuro-centro-oeste (altura na natureza). DIVERGENTE: porte_m — na natureza a espécie chega a 11 m (plantas-futuro-centro-oeste p. 216, 4-11 m) e 9 m (embrapa-recomposicao-cerrado-2023 p. 300, 4-9 m); em cultivo urbano SP dá 4-8 m. calcada 'apta' conferida e mantida (SP Tabela 04, pdf p. 29, pequeno porte para calçada); corrigido o local da citação, que apontava o Anexo I na pdf p. 82 — o Anexo I (calçada) com a cagaita está na pdf p. 68; a pdf p. 82 é o quadro de características."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão de 20/12/2026. Conferidos na fonte e mantidos: luz, crescimento, calcada, vaso_ou_chao, solo, propagacao, floracao_meses (tabela da p. 1120 conferida pela imagem da página), frutificacao_meses, frutifera, pets (listas ASPCA cães/gatos e MSD conferidas em 20/12/2026: nenhuma Eugenia; da família só Eucalyptus consta como tóxico na ASPCA), abelhas, alertas, fotos (as 5 mostram a planta) e tipo (Flora: árvore/arbusto; Embrapa: árvore). Mudanças: porte_m de 9 para 11 m (valor mais conservador, ver DIVERGENTE), com 1 fonte; removida de abelhas a citação embrapa-recomposicao-cerrado-2023, que só diz 'abelhas' sem nomear espécies; alerta reescrito para 'Os frutos têm efeito laxante' (a fonte não fala em quantidade); resumo ajustado ('pede pouco cuidado' não tinha fonte; SP lista a espécie como 'potencial', não consagrada); locais de citação precisados. DIVERGENTE: porte_m — plantas-futuro-centro-oeste p. 216 diz 4–11 m; embrapa-recomposicao-cerrado-2023 p. 300 diz 4–9 m; sp-arborizacao Anexo I diz 4–8 m. Mantido 11 m; com isso o filtro de calçada só a aceita sem fiação e em calçada ≥ 5 m, apesar de SP indicá-la como pequeno porte. Conservação: não consta em ameacadas.csv (Portaria MMA); icmbio-germinacao-100 p. 73 a classifica como 'Quase ameaçada' (não é categoria de ameaça, sem alerta). Sem registro de invasora encontrado.\nFechamento (21/12/2026): porte_m 11 → 8 m (uma_fonte), pela regra de porte em cultivo: o único manual de arborização urbana com altura para a espécie é o de SP (Anexo I, pdf p. 68, porte pequeno 4-8 m; igual no quadro da pdf p. 82), e o manual tem prioridade sobre altura na natureza. Removida a citação de plantas-futuro-centro-oeste (altura na natureza). DIVERGENTE: porte_m — na natureza a espécie chega a 11 m (plantas-futuro-centro-oeste p. 216, 4-11 m) e 9 m (embrapa-recomposicao-cerrado-2023 p. 300, 4-9 m); em cultivo urbano SP dá 4-8 m. calcada 'apta' conferida e mantida (SP Tabela 04, pdf p. 29, pequeno porte para calçada); corrigido o local da citação, que apontava o Anexo I na pdf p. 82 — o Anexo I (calçada) com a cagaita está na pdf p. 68; a pdf p. 82 é o quadro de características.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: frutos maduros de outra Eugenia, a uvaia (E. uvalha), intoxicaram e mataram ovinos (emmerich-2014-eugenia-uvalha-ovinos); não achei relato para a cagaita. calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', espécies pouco usadas ou ainda não plantadas, a testar em plantios futuros (pdf p. 65); a frase sobre calçada saiu do resumo.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por Campo Grande e Limeira. sob_fiacao: sem_dados → false, por Campo Grande. DIVERGENTE: sob_fiacao — Limeira aceita a espécie sob a rede; ficou o valor mais cauteloso."
 }

@@ -13,3 +13,9 @@ Para cada uma, veja o que falta e leia `revisao_notas`, que diz o que já foi te
 
 ## Resposta final (curta)
 Quais ficaram curadas, com o campo e a fonte que resolveu; quais não, e o que falta.
+
+## Etiqueta de herbário (GBIF) como fonte de `luz`
+- Vale só se pelo menos duas coletas, de coletores diferentes, classificam a planta com uma palavra de luz: heliófila, heliófita, umbrófila, ciófila, semi-heliófila, "a pleno sol". O nome tem de ser o da espécie ou de sinônimo dela na Flora. `confianca` fica em `uma_fonte`, mesmo com várias etiquetas.
+- Não vale: descrição do lugar ("campo aberto", "beira de estrada", "mata"), etiqueta única, duas do mesmo coletor. Se as etiquetas se contradizem, anote; se não dá para conciliar, `sem_dados`.
+- Etiqueta nunca serve para `rega`, `solo` ou `suporte`.
+- Cite o acervo e o número, e escreva que é habitat, não recomendação de cultivo.

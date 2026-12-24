@@ -82,15 +82,11 @@
     "valor": "pouca",
     "citacoes": [
       {
-        "fonte_id": "embrapa-abacaxi-500p-2013",
-        "local": "p. 16 do PDF, pergunta 2: resiste bem à seca (para produção comercial, chuvas de 1.000–1.500 mm/ano)"
-      },
-      {
         "fonte_id": "embrapa-abc-como-plantar-abacaxi",
         "local": "p. 8 do PDF (p. 7 impressa), Escolha da área: não gosta de muita água, terra não pode encharcar; p. 13 do PDF: regar se faltar chuva depois de dois meses do plantio"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": null,
@@ -194,18 +190,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Ananas/pineapple ausente (outras bromélias, como Neoregelia, Guzmania e Cryptanthus, aparecem como não tóxicas)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (completa até Zamia), consultada em 21/12/2026: Ananas, abacaxi e Bromeliaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -231,6 +218,10 @@
       {
         "tipo": "invasora_fora_da_area",
         "texto": "Fora da América do Sul, já escapou de plantações e invadiu afloramentos rochosos na África Ocidental (Costa do Marfim), tomando o lugar de plantas nativas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Comer muito abacaxi cru pode arder nos lábios e na boca, e a seiva pode desgastar a pele de quem corta muitas frutas."
       }
     ],
     "citacoes": [
@@ -249,9 +240,13 @@
       {
         "fonte_id": "porembski-inselbergs-2000",
         "local": "p. 131 (resumo) e p. 132–133 (texto e Prancha 6): Ananas comosus invade inselbergs em áreas úmidas da África Ocidental; na Costa do Marfim substituiu a ciperácea nativa Afrotrilepis pilosa como espécie dominante"
+      },
+      {
+        "fonte_id": "bodd-bromeliaceae",
+        "local": "verbete Ananas comosus: fruto cru em grande quantidade causa ardência nos lábios e na boca; bromelina da seiva associada à perda da camada externa da pele em quem corta abacaxis"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "variedades": [
     {
@@ -488,8 +483,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). PDFs da Embrapa conferidos em cópias locais (infoteca fora do ar para download novo; metadados batem com as publicações). Confirmados: luz sol_pleno (500 Perguntas p. 18, perg. 8–9), rega pouca (500P p. 16; ABC p. 8 e 13), propagacao, floracao 6–8 (500P p. 103, perg. 242, predomínio no inverno, varia por região), frutifera (ABC p. 11; Arca p. 50), pets sem_relatos (conferi as listas ASPCA de cães e gatos — toxic list completa, Adam-and-Eve a Yucca, sem Ananas/pineapple/bromélias; e a tabela MSD até Zamia, sem Ananas/Bromeliaceae; Ananas não é gênero de planta tóxica conhecida), alerta espinhos. ABC (compilado por CW Produções para a Embrapa Informação Tecnológica, 2006) e 500 Perguntas (editores Sanches e Matos, Embrapa Mandioca e Fruticultura, 2013) têm autoria e texto distintos; contei como duas fontes. Mudanças: (1) fotos 271955302 (iNat: A. comosus var. bracteatus = Ananas bracteatus, aceita à parte na Flora do Brasil) e 246422077/246422090 (obs. 143663967, planta silvestre do cerrado em Arinos-MG, identificada pelo autor como var. microstachys = A. ananassoides, que tem ficha própria) removidas — ficam 2 fotos; (2) alerta invasora_fora_da_area acrescentado: Porembski 2000 (J. R. Soc. West. Aust. 83, p. 131–133) relata A. comosus invadindo inselbergs na África Ocidental e dominando no lugar de Afrotrilepis pilosa na Costa do Marfim (fonte nova em fontes.d/abacaxi-revisao.yaml); a avaliação de risco do Havaí (PlantPono/HPWRA, 2013) dá nota 3 (baixo risco) e o USDA não o lista como invasor na América do Norte; (3) locais corrigidos: solo (500P p. 20–21, perg. 14–16), alertas (Pérola mais plantada também na p. 26, perg. 24; BP 56 Tabelas 1 e 2). Não é ameaçada (ausente em ameacadas.csv). DIVERGENTE: espinhos da Havaiana — o ABC (p. 11 do PDF) diz que a Havaiana não tem espinhos; o 500 Perguntas (p. 26 e 29 do PDF) diz que a Smooth Cayenne ('havaiano') tem espinhos só na base e perto da ponta da folha; por isso o alerta não cita a Havaiana. propagacao: coroa, filhote e rebentão são brotos/mudas separados da planta, mapeados como 'divisao'. Pistas não confirmadas: aves (Ananas ausente no ATLANTIC-FRUGIVORY), vaso (sem fonte institucional sobre cultivo em vaso).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/271955302, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). PDFs da Embrapa conferidos em cópias locais (infoteca fora do ar para download novo; metadados batem com as publicações). Confirmados: luz sol_pleno (500 Perguntas p. 18, perg. 8–9), rega pouca (500P p. 16; ABC p. 8 e 13), propagacao, floracao 6–8 (500P p. 103, perg. 242, predomínio no inverno, varia por região), frutifera (ABC p. 11; Arca p. 50), pets sem_relatos (conferi as listas ASPCA de cães e gatos — toxic list completa, Adam-and-Eve a Yucca, sem Ananas/pineapple/bromélias; e a tabela MSD até Zamia, sem Ananas/Bromeliaceae; Ananas não é gênero de planta tóxica conhecida), alerta espinhos. ABC (compilado por CW Produções para a Embrapa Informação Tecnológica, 2006) e 500 Perguntas (editores Sanches e Matos, Embrapa Mandioca e Fruticultura, 2013) têm autoria e texto distintos; contei como duas fontes. Mudanças: (1) fotos 271955302 (iNat: A. comosus var. bracteatus = Ananas bracteatus, aceita à parte na Flora do Brasil) e 246422077/246422090 (obs. 143663967, planta silvestre do cerrado em Arinos-MG, identificada pelo autor como var. microstachys = A. ananassoides, que tem ficha própria) removidas — ficam 2 fotos; (2) alerta invasora_fora_da_area acrescentado: Porembski 2000 (J. R. Soc. West. Aust. 83, p. 131–133) relata A. comosus invadindo inselbergs na África Ocidental e dominando no lugar de Afrotrilepis pilosa na Costa do Marfim (fonte nova em fontes.d/abacaxi-revisao.yaml); a avaliação de risco do Havaí (PlantPono/HPWRA, 2013) dá nota 3 (baixo risco) e o USDA não o lista como invasor na América do Norte; (3) locais corrigidos: solo (500P p. 20–21, perg. 14–16), alertas (Pérola mais plantada também na p. 26, perg. 24; BP 56 Tabelas 1 e 2). Não é ameaçada (ausente em ameacadas.csv). DIVERGENTE: espinhos da Havaiana — o ABC (p. 11 do PDF) diz que a Havaiana não tem espinhos; o 500 Perguntas (p. 26 e 29 do PDF) diz que a Smooth Cayenne ('havaiano') tem espinhos só na base e perto da ponta da folha; por isso o alerta não cita a Havaiana. propagacao: coroa, filhote e rebentão são brotos/mudas separados da planta, mapeados como 'divisao'. Pistas não confirmadas: aves (Ananas ausente no ATLANTIC-FRUGIVORY), vaso (sem fonte institucional sobre cultivo em vaso).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/271955302, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta novo: o Botanical Dermatology Database relata ardência na boca de pessoas que comem muito fruto cru e desgaste da pele de quem corta a fruta (bromelina da seiva). rega: mesmo valor, confirmado → uma_fonte: saiu o 500 Perguntas, cujo trecho só fala de resistência à seca. DIVERGENTE: rega — o mesmo livro (p. 87-88, pergunta 194) indica irrigação sempre, mas para produção comercial.",
   "nomes_populares": [
     {
       "nome": "curauá",

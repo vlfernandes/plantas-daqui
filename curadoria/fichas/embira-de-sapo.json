@@ -6,9 +6,20 @@
   "resumo": "Árvore pequena da Mata Atlântica do Sul e Sudeste, da família do feijão. A Prefeitura de Curitiba a indica para plantio em calçadas, por ser de porte pequeno e ter copa arredondada.",
   "fotos": [],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "hcf-15971-dahlstedtia-floribunda",
+        "local": "HCF 15971, etiqueta de coleta (observações): arvoreta de cerca de 5 m, heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "ufmt-38496-lonchocarpus-subglaucescens",
+        "local": "UFMT 38496, etiqueta de coleta (observações): árvore heliófita (planta de sol), sob o sinônimo Lonchocarpus subglaucescens (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -118,6 +129,6 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026. Confirmado: porte_m 8 (Curitiba PMAU 2026 Quadro 6 item 12 porte pequeno + Tabela 30 'até 8 m'; Caderno de Encargos p. 6 Anexo 4 'Pequeno porte (até 8 m)'), calcada apta (lista de plantio viário/calçada de Curitiba) e sob_fiacao true (porte pequeno + Tabela 31) — PMAU e Caderno são da mesma SMMA, então uma_fonte. nome_popular_principal 'embira-de-sapo' é usado por Curitiba e pela Flora do Brasil e não é principal de outra ficha (atenção: a Prefeitura de SP e Carvalho, Espécies Arbóreas v2 p. 535, usam 'embira-de-sapo' também para Lonchocarpus muehlbergianus = Dahlstedtia muehlbergiana, outra espécie; nada daquele capítulo foi usado). tipo arvore bate com a Flora do Brasil. Mudado: (1) pets sem_relatos → sem_dados: conferi as listas completas da ASPCA (cães e gatos) e a tabela do Manual MSD Veterinário em 22/12/2026 e Dahlstedtia/Lonchocarpus não aparecem; porém a espécie foi descrita como Lonchocarpus subglaucescens (sinônimo na Flora do Brasil), Carvalho (embrapa-arboreas-v2, p. 539) diz que árvores do gênero Lonchocarpus têm alto teor de rotenona nas raízes, e a espécie é chamada de 'timbó'/'timbó-graúdo' (nomes de plantas usadas como veneno de peixe) — pela regra do gênero tóxico, não aceito 'sem relatos'; nenhuma fonte achada sobre toxicidade desta espécie. (2) resumo: tirei 'inclusive nas mais estreitas', que ia além da fonte (Tabela 31 exige ≥1,8–2,5 m conforme recuo e fiação). DIVERGENTE: porte_m — Curitiba (cultivo urbano) dá porte pequeno, até 8 m; o CNCFlora (2018) cita árvore de até cerca de 20 m na natureza; mantido 8 m pela regra do manual urbano. Não ameaçada: LC no CNCFlora 2018 (cncflora-dahlstedtia-floribunda-2018) e ausente de ameacadas.csv (lá só D. bahiana, D. grandiflora e D. peckoltii, EN); nenhuma fonte a aponta como invasora. Nova busca na web (luz, solo, rega, floração, abelhas, crescimento, propagação; tese de M.J. Silva/Unicamp com a revisão de Dahlstedtia — repositório fora do ar, 503; Pinheiro et al. 2018 e Teixeira & Ranga 2004 tratam de outras espécies): nada confiável para esta espécie. CNCFlora só diz perenifólia, floresta ombrófila densa/mista e mata ciliar, sem luz nem fenologia. Fotos: fotos_licenciadas repetida 4 vezes (com esperas de 50–120 s), sempre com erro 429 do iNaturalist; ficha segue sem foto. Ficha NÃO curada: faltam foto e luz."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026. Confirmado: porte_m 8 (Curitiba PMAU 2026 Quadro 6 item 12 porte pequeno + Tabela 30 'até 8 m'; Caderno de Encargos p. 6 Anexo 4 'Pequeno porte (até 8 m)'), calcada apta (lista de plantio viário/calçada de Curitiba) e sob_fiacao true (porte pequeno + Tabela 31) — PMAU e Caderno são da mesma SMMA, então uma_fonte. nome_popular_principal 'embira-de-sapo' é usado por Curitiba e pela Flora do Brasil e não é principal de outra ficha (atenção: a Prefeitura de SP e Carvalho, Espécies Arbóreas v2 p. 535, usam 'embira-de-sapo' também para Lonchocarpus muehlbergianus = Dahlstedtia muehlbergiana, outra espécie; nada daquele capítulo foi usado). tipo arvore bate com a Flora do Brasil. Mudado: (1) pets sem_relatos → sem_dados: conferi as listas completas da ASPCA (cães e gatos) e a tabela do Manual MSD Veterinário em 22/12/2026 e Dahlstedtia/Lonchocarpus não aparecem; porém a espécie foi descrita como Lonchocarpus subglaucescens (sinônimo na Flora do Brasil), Carvalho (embrapa-arboreas-v2, p. 539) diz que árvores do gênero Lonchocarpus têm alto teor de rotenona nas raízes, e a espécie é chamada de 'timbó'/'timbó-graúdo' (nomes de plantas usadas como veneno de peixe) — pela regra do gênero tóxico, não aceito 'sem relatos'; nenhuma fonte achada sobre toxicidade desta espécie. (2) resumo: tirei 'inclusive nas mais estreitas', que ia além da fonte (Tabela 31 exige ≥1,8–2,5 m conforme recuo e fiação). DIVERGENTE: porte_m — Curitiba (cultivo urbano) dá porte pequeno, até 8 m; o CNCFlora (2018) cita árvore de até cerca de 20 m na natureza; mantido 8 m pela regra do manual urbano. Não ameaçada: LC no CNCFlora 2018 (cncflora-dahlstedtia-floribunda-2018) e ausente de ameacadas.csv (lá só D. bahiana, D. grandiflora e D. peckoltii, EN); nenhuma fonte a aponta como invasora. Nova busca na web (luz, solo, rega, floração, abelhas, crescimento, propagação; tese de M.J. Silva/Unicamp com a revisão de Dahlstedtia — repositório fora do ar, 503; Pinheiro et al. 2018 e Teixeira & Ranga 2004 tratam de outras espécies): nada confiável para esta espécie. CNCFlora só diz perenifólia, floresta ombrófila densa/mista e mata ciliar, sem luz nem fenologia. Fotos: fotos_licenciadas repetida 4 vezes (com esperas de 50–120 s), sempre com erro 429 do iNaturalist; ficha segue sem foto. Ficha NÃO curada: faltam foto e luz.\nResgate (23/12/2026): luz sem_dados → sol_pleno, por duas etiquetas de herbário de coletores diferentes (a segunda sob o sinônimo Lonchocarpus subglaucescens). Continua sem foto: no iNaturalist não há observação com grau de pesquisa e foto de licença livre, nem pelo sinônimo. NÃO curada: falta foto."
 }

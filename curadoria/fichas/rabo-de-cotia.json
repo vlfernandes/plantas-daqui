@@ -67,9 +67,33 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "hcf-43488-stifftia-chrysantha",
+        "local": "etiqueta de coleta: árvore de cerca de 5 m, heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-01378480-stifftia-chrysantha",
+        "local": "etiqueta de coleta: arbusto heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00429588-stifftia-chrysantha",
+        "local": "etiqueta de coleta: arbusto heliófilo (planta de sol), cerca de 3 m (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00425788-stifftia-chrysantha",
+        "local": "etiqueta de coleta: árvore de 4 m, semi-heliófila, isto é, de sol parcial, na borda de trilha (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-00429537-stifftia-chrysantha",
+        "local": "etiqueta de coleta: arbusto de cerca de 2 m, semiciófilo, isto é, de meia-sombra (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -122,6 +146,10 @@
       {
         "fonte_id": "paiva-2022-nativas-vias-lavras",
         "local": "Resultados e Discussão: características interessantes para uso em calçadas"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 46: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
       }
     ],
     "confianca": "confirmado"
@@ -140,6 +168,10 @@
       {
         "fonte_id": "joinville-pma-anexos",
         "local": "p. 1, Anexo I (nº 6): coluna 'com rede elétrica aérea, largura até 2 m'; poda de condução obrigatória"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 1: coluna de fiação nas calçadas: com"
       }
     ],
     "confianca": "confirmado"
@@ -259,6 +291,6 @@
     "citacoes": [],
     "confianca": "sem_dados"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão independente 22/12/2026: todas as citações conferidas nas fontes originais, nenhum valor alterado. porte_m 5 m: Jundiaí p. 60 (pequeno) + p. 15 (pequeno = até 5 m); Joinville Anexo II nº 6 (3–5 m; legenda porte pequeno < 5 m); Paiva 2022 Tab. 2 (3–5 m) e Tab. 3 (3,72 m aos 7 anos). calcada apta: Jundiaí Anexo 01 (p. 23 diz que é a lista para calçadas), Joinville Anexo I nº 6 (grafado 'Stifftia crysantha', mesmo nº e nome popular do Anexo II), Porto Ferreira 4.4 (vias públicas, pequeno). sob_fiacao true: Joinville Anexo I marca a coluna 'com rede elétrica aérea, até 2 m', com poda de condução obrigatória; Jundiaí e Porto Ferreira indicam pequeno porte sob rede. pets sem_relatos: listas completas da ASPCA (cães e gatos, A–Z, tóxicas e não tóxicas) e tabela do MSD conferidas em 22/12/2026, sem Stifftia (espécie nem gênero); gênero sem parente tóxico conhecido. Aves: Tab. III de Mendonça & Anjos 2005 confere as 7 espécies; 2006 é do mesmo grupo, por isso uma_fonte. Propagação por semente confirmada no resumo de Neves 2015. Floração: Mendonça & Anjos 2005 (Tab. I) registram mai–ago em Londrina-PR, mas o estudo só cobriu abril–agosto; não é contradição forte com jul–set (Joinville, Paiva/Lorenzi). A mesma tabela classifica o porte como arbustivo (arvoreta). Não ameaçada: só Stifftia fruticosa (VU) consta na Portaria MMA 1.783/2026. Não há registro de invasora; Joinville marca origem 'E' (fora da área natural em SC; a Flora do Brasil dá RJ, MG, SP, PR, BA). Luz segue sem fonte confiável (busca rápida na web também sem resultado), por isso a ficha não fica curada. Joinville marca umidade do solo 'seletiva higrófita', não convertido em 'solo'. Nome principal 'rabo-de-cotia' (Porto Ferreira, Jundiaí, catálogo); outros nomes: diadema (Jundiaí), esponja-de-ouro (Joinville, Paiva 2022). 5 fotos do iNaturalist conferidas (cc-by/cc-by-sa, todas mostram a planta)."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente 22/12/2026: todas as citações conferidas nas fontes originais, nenhum valor alterado. porte_m 5 m: Jundiaí p. 60 (pequeno) + p. 15 (pequeno = até 5 m); Joinville Anexo II nº 6 (3–5 m; legenda porte pequeno < 5 m); Paiva 2022 Tab. 2 (3–5 m) e Tab. 3 (3,72 m aos 7 anos). calcada apta: Jundiaí Anexo 01 (p. 23 diz que é a lista para calçadas), Joinville Anexo I nº 6 (grafado 'Stifftia crysantha', mesmo nº e nome popular do Anexo II), Porto Ferreira 4.4 (vias públicas, pequeno). sob_fiacao true: Joinville Anexo I marca a coluna 'com rede elétrica aérea, até 2 m', com poda de condução obrigatória; Jundiaí e Porto Ferreira indicam pequeno porte sob rede. pets sem_relatos: listas completas da ASPCA (cães e gatos, A–Z, tóxicas e não tóxicas) e tabela do MSD conferidas em 22/12/2026, sem Stifftia (espécie nem gênero); gênero sem parente tóxico conhecido. Aves: Tab. III de Mendonça & Anjos 2005 confere as 7 espécies; 2006 é do mesmo grupo, por isso uma_fonte. Propagação por semente confirmada no resumo de Neves 2015. Floração: Mendonça & Anjos 2005 (Tab. I) registram mai–ago em Londrina-PR, mas o estudo só cobriu abril–agosto; não é contradição forte com jul–set (Joinville, Paiva/Lorenzi). A mesma tabela classifica o porte como arbustivo (arvoreta). Não ameaçada: só Stifftia fruticosa (VU) consta na Portaria MMA 1.783/2026. Não há registro de invasora; Joinville marca origem 'E' (fora da área natural em SC; a Flora do Brasil dá RJ, MG, SP, PR, BA). Luz segue sem fonte confiável (busca rápida na web também sem resultado), por isso a ficha não fica curada. Joinville marca umidade do solo 'seletiva higrófita', não convertido em 'solo'. Nome principal 'rabo-de-cotia' (Porto Ferreira, Jundiaí, catálogo); outros nomes: diadema (Jundiaí), esponja-de-ouro (Joinville, Paiva 2022). 5 fotos do iNaturalist conferidas (cc-by/cc-by-sa, todas mostram a planta).\nResgate (23/12/2026): luz sem_dados → sol_pleno e meia_sombra (uma_fonte): etiquetas de herbário no GBIF que nomeiam a espécie. DIVERGENTE: luz — onze coletores a chamam de heliófila, cerca de doze de semi-heliófila, semiciófila ou semiumbrófila e sete de umbrófila ou ciófila (de sombra; ex.: G. Martinelli 2840, RJ, 1977; J. M. A. Braga 5406, RJ, 1999). A planta aparece do sol ao sub-bosque; ficaram os dois valores com mais coletas, e sombra não entrou. É habitat, não recomendação de cultivo. PETS: nova busca por toxicidade em Stifftia não achou relato; mantido.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor."
 }

@@ -3,7 +3,7 @@
   "nome": "Schinus terebinthifolia",
   "nome_popular_principal": "aroeira-pimenteira",
   "tipo": "arvore",
-  "resumo": "Árvore pequena ou arbusto grande, nativa de boa parte do Brasil, que dá cachos de frutinhos vermelhos usados como tempero (a pimenta-rosa). É bem rústica, cresce depressa a pleno sol e seus frutos atraem muitas espécies de aves, por isso é ótima para recuperar áreas e trazer passarinhos ao quintal; as flores também alimentam abelhas. Algumas pessoas sensíveis têm alergia às suas folhas, então convém plantá-la longe de janelas e locais de muita permanência.",
+  "resumo": "Árvore pequena ou arbusto grande, nativa de boa parte do Brasil, que dá cachos de frutinhos vermelhos usados como tempero (a pimenta-rosa). É bem rústica, cresce depressa a pleno sol e seus frutos atraem muitas espécies de aves, por isso é ótima para recuperar áreas e trazer passarinhos ao quintal; as flores também alimentam abelhas. Algumas pessoas têm alergia à planta, às vezes só de ficar perto.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209366969/medium.jpeg",
@@ -87,14 +87,9 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-doc294-aroeira",
-        "local": "p. 15, seção 6 Clima e solo (PDF p. 17)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 10.0,
@@ -146,9 +141,43 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Anexo II (área interna), p. 79 — espécies que não estavam na lista indicada para passeio público — e p. 82, porte 5–8 m (PDF p. 77 e 80)"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "3.4.3, Quadro 5, p. 107 impressa (PDF p. 109): espécie com princípios fitotóxicos ou alergênicos, não recomendada para vias públicas"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 9 e 10: espécies tóxicas, não indicadas para a arborização urbana"
+      },
+      {
+        "fonte_id": "itatiba-manual-arborizacao-2020",
+        "local": "p. 27 a 29: espécie inadequada em vias públicas, por ser tóxica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 2 (médio porte), PDF p. 47: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 3 e 6: sob fiação aérea, só pequeno porte; a espécie está em médio porte"
+      },
+      {
+        "fonte_id": "caraguatatuba-cartilha-arborizacao",
+        "local": "p. 14 e 17: médio porte, indicado só sem fiação"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -331,11 +360,11 @@
     "valor": [
       {
         "tipo": "invasora_fora_da_area",
-        "texto": "Levada como ornamental para a Flórida (EUA), a Austrália e outros países, virou planta invasora por lá. No Brasil é nativa e não causa esse problema."
+        "texto": "Levada como ornamental para a Flórida (EUA), a Austrália e outros países, virou planta invasora por lá. No Brasil é nativa."
       },
       {
         "tipo": "alergia",
-        "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Plante longe de janelas e de onde as pessoas ficam muito tempo."
+        "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Isso limita o plantio em lugares públicos. Use os frutos como tempero com cautela."
       }
     ],
     "citacoes": [
@@ -353,18 +382,26 @@
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 404 (PDF p. 405) — alquil-fenóis que podem causar dermatite alérgica"
+        "local": "p. 404 (PDF p. 405) — alquil-fenóis que podem causar dermatite alérgica; pede cautela no uso de frutos, folhas e cascas"
       },
       {
         "fonte_id": "nsw-weedwise-schinus",
         "local": "planta invasora em Nova Gales do Sul; seiva com urushiois causa coceira, erupções e dificuldade para respirar"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "PDF p. 232, Schinus terebinthifolius: a alergia, mesmo sem contato direto, pode restringir o uso no paisagismo de espaços públicos"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "3.4.3, Quadro 5, p. 107 impressa (PDF p. 109): espécie com princípios fitotóxicos ou alergênicos, não recomendada para vias públicas"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 2 (20/12/2026, regras novas). Reconferido nas fontes originais (capítulo v1 baixado e vol. 1 da biblioteca, Doc 294, folder 2008, Baggio 1988, guia de mudas, Manual SP, ATLANTIC-FRUGIVORY): luz, rega, porte, crescimento, solo, poda, propagação, fenologia, frutífera, abelhas e aves (18 espécies com ≥3 registros, recontadas no CSV do ATLANTIC-Frugivory) — valores mantidos. Tipo: Flora dá Arbusto e Árvore; mantido arvore. Acrescentadas citações: luz (Plantas p/ Futuro NE p. 407), porte 10 m (Guia Cerrado 2023 p. 62, PF NE p. 401 e Rio FPJ Anexo VII, todos 5–10 m), crescimento (Guia Cerrado p. 62: rápido). Rega segue uma_fonte (Doc 294); nenhuma outra fonte da biblioteca dá rega para cultivo. PETS mudou de sem_dados para toxica: ASPCA (listas completas de cães e gatos) e Manual MSD consultados hoje — Schinus ausente de ambas —, mas a NSW WeedWise (governo de Nova Gales do Sul) diz que a seiva tem urushiois e causa dermatite em cães, cavalos e bovinos; ficou o valor mais conservador. Também há relatos de toxicidade para gado (Baggio p. 31), aves na Flórida (v1 p. 167) e cavalos/bovinos (Agriculture Victoria, não citada). ALERTAS (campo novo): invasora fora da área natural e alergia, com fontes; não consta em ameacadas.csv (só Schinus ramboi, EN). DIVERGENTE: calcada — Manual SP (Anexo II) põe a espécie só em área interna, fora da lista para passeio público; a Portaria FPJ 003/2025 do Rio (Anexo VII, Tab. 1, p. 11) a lista para calçadas, porte médio; PF NE p. 404 diz que é muito usada na arborização urbana, e Carvalho v1 p. 167 diz que só a alergia impede o uso até sob fiação. Mantido nao_recomendada (mais conservador). DIVERGENTE: luz — Guia Cerrado 2023 p. 62 diz que tolera sombra e PF Sul p. 227/231 a chama de heliófita ou de luz difusa, resistente ao sombreamento; Carvalho, Doc 294 e PF NE mandam plantar a pleno sol. Mantido só sol_pleno. Fotos 4 e 5 mostram só um folíolo deformado, mas são da planta: mantidas.\nFechamento (21/12/2026): fotos refeitas com fotos_licenciadas (maximo=10); removidas as duas que mostravam só um folíolo deformado (205024033, 205024049) e a outra folha da mesma observação; ficaram 5, conferidas: ramos com frutos vermelhos, flores e copa.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 2 (20/12/2026, regras novas). Reconferido nas fontes originais (capítulo v1 baixado e vol. 1 da biblioteca, Doc 294, folder 2008, Baggio 1988, guia de mudas, Manual SP, ATLANTIC-FRUGIVORY): luz, rega, porte, crescimento, solo, poda, propagação, fenologia, frutífera, abelhas e aves (18 espécies com ≥3 registros, recontadas no CSV do ATLANTIC-Frugivory) — valores mantidos. Tipo: Flora dá Arbusto e Árvore; mantido arvore. Acrescentadas citações: luz (Plantas p/ Futuro NE p. 407), porte 10 m (Guia Cerrado 2023 p. 62, PF NE p. 401 e Rio FPJ Anexo VII, todos 5–10 m), crescimento (Guia Cerrado p. 62: rápido). Rega segue uma_fonte (Doc 294); nenhuma outra fonte da biblioteca dá rega para cultivo. PETS mudou de sem_dados para toxica: ASPCA (listas completas de cães e gatos) e Manual MSD consultados hoje — Schinus ausente de ambas —, mas a NSW WeedWise (governo de Nova Gales do Sul) diz que a seiva tem urushiois e causa dermatite em cães, cavalos e bovinos; ficou o valor mais conservador. Também há relatos de toxicidade para gado (Baggio p. 31), aves na Flórida (v1 p. 167) e cavalos/bovinos (Agriculture Victoria, não citada). ALERTAS (campo novo): invasora fora da área natural e alergia, com fontes; não consta em ameacadas.csv (só Schinus ramboi, EN). DIVERGENTE: calcada — Manual SP (Anexo II) põe a espécie só em área interna, fora da lista para passeio público; a Portaria FPJ 003/2025 do Rio (Anexo VII, Tab. 1, p. 11) a lista para calçadas, porte médio; PF NE p. 404 diz que é muito usada na arborização urbana, e Carvalho v1 p. 167 diz que só a alergia impede o uso até sob fiação. Mantido nao_recomendada (mais conservador). DIVERGENTE: luz — Guia Cerrado 2023 p. 62 diz que tolera sombra e PF Sul p. 227/231 a chama de heliófita ou de luz difusa, resistente ao sombreamento; Carvalho, Doc 294 e PF NE mandam plantar a pleno sol. Mantido só sol_pleno. Fotos 4 e 5 mostram só um folíolo deformado, mas são da planta: mantidas.\nFechamento (21/12/2026): fotos refeitas com fotos_licenciadas (maximo=10); removidas as duas que mostravam só um folíolo deformado (205024033, 205024049) e a outra folha da mesma observação; ficaram 5, conferidas: ramos com frutos vermelhos, flores e copa.\nAuditoria de risco (23/12/2026): (1) rega pouca → sem_dados: a fonte só fala de adaptação à falta de água no solo, não de rega. (2) alertas: saiu 'não causa esse problema' no Brasil, que nenhuma fonte diz (Plantas para o Futuro Sul cita grande agressividade sobre os campos), e o conselho sobre janelas, que as fontes não dão; entraram a restrição em espaços públicos e a cautela com os frutos. (3) resumo ajustado. (4) calcada nao_recomendada: mesmo valor, uma_fonte → confirmado, com o plano de Curitiba (Quadro 5). O centro de intoxicações de Queensland (poisonsinfo.health.qld.gov.au) diz que os frutos podem causar vômito e diarreia, mas a página recusou o acesso e ficou fora do alerta.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Palmas, Museu Goeldi, João Pessoa, Rio, Joinville, Caraguatatuba, Cubatão, Suzano, Jundiaí, Embu das Artes, Campo Bom e Embrapa a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife, Palmas, João Pessoa e Caraguatatuba. DIVERGENTE: sob_fiacao — Museu Goeldi, Joinville, Jundiaí e Embu das Artes aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "pimenta-rosa",

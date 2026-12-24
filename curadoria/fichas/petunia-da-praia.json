@@ -31,9 +31,20 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-01614816-calibrachoa-excellens",
+        "local": "etiqueta de coleta: erva heliófila (planta de sol), em terra ou sobre pedra (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "paca-95054-calibrachoa-excellens",
+        "local": "etiqueta de coleta: erva heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -157,6 +168,6 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026: confirmados na Embrapa Pampa (p. 232 impressa) o nome petúnia-da-praia, o hábito (subarbusto decumbente; tipo erva segue o padrão das outras fichas de subarbusto), floração out–jan e uso em canteiros, vasos e floreiras (vaso_ou_chao=ambos). pets=sem_relatos mantido: listas completas da ASPCA (cães 985 e gatos 983 entradas) sem Calibrachoa nem C. excellens (Petunia species só como não tóxica) e tabela do MSD sem Calibrachoa (de Solanaceae só Brunfelsia, Capsicum e Solanum); Calibrachoa não é gênero de planta tóxica conhecida. abelhas confirmada na ficha BIODAR (Callonychium petuniae oligolética em C. excellens, Cure & Wittmann 1990). Resumo: 'roxas' trocado por 'púrpura' (termo da fonte). Fotos conferidas no iNaturalist (obs. 36849578 e 261671735, identificadas como C. excellens), todas mostram a planta. Espécie não consta em ameacadas.csv (só outras Calibrachoa); nenhum registro de invasora encontrado. Busca na web não trouxe fonte confiável sobre luz, rega ou solo específica da espécie (só guias do gênero/híbridos de Calibrachoa), por isso luz e rega seguem sem_dados e a ficha não fica curada."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão 22/12/2026: confirmados na Embrapa Pampa (p. 232 impressa) o nome petúnia-da-praia, o hábito (subarbusto decumbente; tipo erva segue o padrão das outras fichas de subarbusto), floração out–jan e uso em canteiros, vasos e floreiras (vaso_ou_chao=ambos). pets=sem_relatos mantido: listas completas da ASPCA (cães 985 e gatos 983 entradas) sem Calibrachoa nem C. excellens (Petunia species só como não tóxica) e tabela do MSD sem Calibrachoa (de Solanaceae só Brunfelsia, Capsicum e Solanum); Calibrachoa não é gênero de planta tóxica conhecida. abelhas confirmada na ficha BIODAR (Callonychium petuniae oligolética em C. excellens, Cure & Wittmann 1990). Resumo: 'roxas' trocado por 'púrpura' (termo da fonte). Fotos conferidas no iNaturalist (obs. 36849578 e 261671735, identificadas como C. excellens), todas mostram a planta. Espécie não consta em ameacadas.csv (só outras Calibrachoa); nenhum registro de invasora encontrado. Busca na web não trouxe fonte confiável sobre luz, rega ou solo específica da espécie (só guias do gênero/híbridos de Calibrachoa), por isso luz e rega seguem sem_dados e a ficha não fica curada.\nResgate (23/12/2026): luz sem_dados → sol_pleno (uma_fonte): duas etiquetas de herbário no GBIF, de coletores diferentes. É habitat, não recomendação de cultivo. Continua NÃO curada: falta rega; nova busca só achou guias de Calibrachoa híbrida. PETS: nova busca não achou fonte séria de toxicidade em Calibrachoa; mantido."
 }

@@ -55,9 +55,20 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rb-01609847-mandevilla-illustris",
+        "local": "etiqueta de coleta (observações): heliófila (planta de sol), cerrado com afloramentos rochosos (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "ibge-36697-mandevilla-illustris",
+        "local": "etiqueta de coleta (observações): subarbusto heliófito (planta de sol), Cerrado (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -194,6 +205,6 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO no PPF Centro-Oeste (cap. 5, Appezzato-da-Glória; marcadores '=== página 1016–1019 ===' = p. 1015–1018 impressas): porte_m 0,8 (subarbusto até 80 cm, altura na natureza — não há fonte de cultivo; o próprio PPF diz que não há relatos de cultivo), propagacao semente+estaquia, floração 11–12 e frutificação 1–2 (Maroni et al. 2006), frutifera=false (fruto = dois folículos secos com sementes plumosas; partes usadas só ornamental/medicinal), alerta de látex/purgativo, nome popular (PPF: 'Jalapa, jalapa-do-campo'), tipo erva (Flora do Brasil: só Subarbusto; ramos aéreos herbáceos que secam todo inverno — hemicriptófita — por isso mantido erva). MUDADO: (1) pets sem_relatos → sem_dados. Conferi as listas completas (HTML inteiro baixado hoje) da ASPCA (cães e gatos) e da tabela do Manual MSD Veterinário: Mandevilla, Dipladenia e Echites não aparecem em nenhuma, tóxica ou não tóxica. Mas a própria espécie é descrita pelo PPF (p. 1016 impressa, cita Almeida et al. 1998) como 'purgativo drástico', com látex abundante, um sinônimo é Echites venenosus, e a família tem várias tóxicas nas duas listas (Nerium, Thevetia, Adenium, Allamanda, Catharanthus). Ausência nas listas não é relato de segurança; pelo espírito da regra de gênero, valor mais conservador. DIVERGENTE: pets — ASPCA e MSD: gênero ausente; PPF: planta purgativa drástica (efeito em pessoas, sem dado para cães/gatos). Buscas na web só acharam blogs/lojas sobre Mandevilla (não usados). (2) fotos: removidas 111752171 e 111752172 ('Swallowtail Garden Seeds') — não são fotos, são gravuras do séc. XIX rotuladas 'Dipladenia nobilis', com flores brancas/rosa-claro de centro vermelho, diferente da espécie (PPF: rosa intenso com centro amarelo); enganariam o leigo. Ficam 3 fotos de campo (nome do catálogo, sem sinônimo), todas mostrando a planta, cc-by. (3) resumo: 'florindo no começo do verão' → 'no fim da primavera' (floração nov–dez). NÃO CURADA: luz e rega continuam sem fonte (PPF só dá habitat: campos e cerrado típico; nada deduzido). Nada achado em outras fontes da biblioteca (só outras Mandevilla: M. coccinea, M. velame, M. tenuifolia). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (lá constam só M. crassinoda, M. rubra, M. semirii); o PPF (p. 1018 impressa) relata risco por coleta indiscriminada (Souza et al. 2009), sem categoria oficial → sem alerta 'ameacada'. Invasora: nenhum registro encontrado. Sem fontes novas (nenhum arquivo em fontes.d)."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO no PPF Centro-Oeste (cap. 5, Appezzato-da-Glória; marcadores '=== página 1016–1019 ===' = p. 1015–1018 impressas): porte_m 0,8 (subarbusto até 80 cm, altura na natureza — não há fonte de cultivo; o próprio PPF diz que não há relatos de cultivo), propagacao semente+estaquia, floração 11–12 e frutificação 1–2 (Maroni et al. 2006), frutifera=false (fruto = dois folículos secos com sementes plumosas; partes usadas só ornamental/medicinal), alerta de látex/purgativo, nome popular (PPF: 'Jalapa, jalapa-do-campo'), tipo erva (Flora do Brasil: só Subarbusto; ramos aéreos herbáceos que secam todo inverno — hemicriptófita — por isso mantido erva). MUDADO: (1) pets sem_relatos → sem_dados. Conferi as listas completas (HTML inteiro baixado hoje) da ASPCA (cães e gatos) e da tabela do Manual MSD Veterinário: Mandevilla, Dipladenia e Echites não aparecem em nenhuma, tóxica ou não tóxica. Mas a própria espécie é descrita pelo PPF (p. 1016 impressa, cita Almeida et al. 1998) como 'purgativo drástico', com látex abundante, um sinônimo é Echites venenosus, e a família tem várias tóxicas nas duas listas (Nerium, Thevetia, Adenium, Allamanda, Catharanthus). Ausência nas listas não é relato de segurança; pelo espírito da regra de gênero, valor mais conservador. DIVERGENTE: pets — ASPCA e MSD: gênero ausente; PPF: planta purgativa drástica (efeito em pessoas, sem dado para cães/gatos). Buscas na web só acharam blogs/lojas sobre Mandevilla (não usados). (2) fotos: removidas 111752171 e 111752172 ('Swallowtail Garden Seeds') — não são fotos, são gravuras do séc. XIX rotuladas 'Dipladenia nobilis', com flores brancas/rosa-claro de centro vermelho, diferente da espécie (PPF: rosa intenso com centro amarelo); enganariam o leigo. Ficam 3 fotos de campo (nome do catálogo, sem sinônimo), todas mostrando a planta, cc-by. (3) resumo: 'florindo no começo do verão' → 'no fim da primavera' (floração nov–dez). NÃO CURADA: luz e rega continuam sem fonte (PPF só dá habitat: campos e cerrado típico; nada deduzido). Nada achado em outras fontes da biblioteca (só outras Mandevilla: M. coccinea, M. velame, M. tenuifolia). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (lá constam só M. crassinoda, M. rubra, M. semirii); o PPF (p. 1018 impressa) relata risco por coleta indiscriminada (Souza et al. 2009), sem categoria oficial → sem alerta 'ameacada'. Invasora: nenhum registro encontrado. Sem fontes novas (nenhum arquivo em fontes.d).\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): etiquetas de herbário de equipes diferentes. DIVERGENTE: luz — UFG 51525 (Goiás, 2024) diz subumbrófila e R. M. Harley 26375 (Bahia, 1988) a achou à sombra de mata seca; a grande maioria das etiquetas diz planta de sol. Continua NÃO curada: falta rega, sem fonte. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo."
 }

@@ -3,7 +3,7 @@
   "nome": "Parkinsonia aculeata",
   "nome_popular_principal": "cina-cina",
   "tipo": "arvore",
-  "resumo": "Árvore pequena e espinhenta, de copa leve, ramos pendentes e muitas flores amarelas perfumadas que atraem abelhas. Gosta de sol pleno, aguenta bem a seca e já foi usada em cercas vivas fechadas. Por causa dos espinhos, plante longe da passagem de pessoas, e longe de rios e açudes, porque ela pode se espalhar.",
+  "resumo": "Árvore pequena e espinhenta, de copa leve, ramos pendentes e muitas flores amarelas perfumadas que atraem abelhas. Gosta de sol pleno, aguenta bem a seca e já foi usada em cercas vivas fechadas. Por causa dos espinhos, plante longe da passagem de pessoas. Ela também pode se espalhar, sobretudo em áreas que alagam.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363923370/medium.jpg",
@@ -91,22 +91,9 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "udelar-fagro-parkinsonia-aculeata",
-        "local": "p. 1, Tolerancias (tolera a seca depois de estabelecida)"
-      },
-      {
-        "fonte_id": "ufl-ifas-parkinsonia-aculeata",
-        "local": "p. 3, Culture (alta tolerância à seca)"
-      },
-      {
-        "fonte_id": "icraf-parkinsonia-aculeata",
-        "local": "p. 2, Ecology (extremamente resistente à seca)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 8,
@@ -156,9 +143,26 @@
     "confianca": "uma_fonte"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 46: indicada para calçada de 1,5 a 2,0 m, com ou sem fiação"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 19 e 58: porte pequeno, aceito sob a rede pela chave de escolha"
+      },
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 17 e 18: nativas de pequeno porte para calçadas com fiação"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -298,7 +302,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Tem espinhos duros nos ramos, que podem ferir pessoas e animais. Plante longe de passagens e de onde crianças brincam."
+        "texto": "Tem espinhos duros nos ramos, que podem ferir pessoas e animais. Plante longe de onde as pessoas passam."
       },
       {
         "tipo": "invasora_fora_da_area",
@@ -306,11 +310,11 @@
       },
       {
         "tipo": "outro",
-        "texto": "No semiárido do Nordeste, pesquisadores a tratam como invasora: ela se espalha e forma moitas densas, sobretudo em áreas que alagam. Evite plantar perto de rios e açudes."
+        "texto": "No semiárido do Nordeste, pesquisadores a tratam como invasora: ela se espalha e forma moitas densas, sobretudo em áreas que alagam, e pode fechar o acesso à água."
       },
       {
         "tipo": "outro",
-        "texto": "Há relato, no Paraguai, de folhas tóxicas, que às vezes contêm ácido cianídrico. Não deixe crianças nem animais comerem as folhas."
+        "texto": "Há relato, no Paraguai, de folhas tóxicas, que às vezes contêm ácido cianídrico."
       },
       {
         "tipo": "alergia",
@@ -351,5 +355,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes reabertas e conferidas: Embrapa Doc. 463, Guia de mudas da Embrapa, Plantas para o Futuro Sul, Udelar, UF/IFAS, ICRAF, Fabricante e Feitosa 2010, Agra 2015, NSW WeedWise e Moura 2003 (Tabela 8 vista na imagem da página). Mantidos: luz, rega, porte_m, crescimento, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, abelhas. Mudanças: (1) frutifera rebaixada de true para sem_dados: só o ICRAF (p. 3) diz que a polpa é comestível, e a mesma página relata folhas com ácido cianídrico e uso de decocções de folha, fruto e caule como abortivo; nenhuma fonte brasileira consultada trata o fruto como alimento. Não achei relato de intoxicação pelo fruto. (2) alertas: incluída a avaliação da UF/IFAS (p. 1: invasora e não recomendada em toda a Flórida), que faltava; texto do Nordeste agora diz que pesquisadores a tratam como invasora, com fonte nova (Fabricante et al. 2009). (3) fotos: nova primeira foto, com a árvore inteira florida (observação 205796186, Texas); as outras quatro vistas e mantidas (observações 75075067 e 172140467); todas com grau de pesquisa e licença conferidos na API do iNaturalist. nome_popular_principal: 'cina-cina' é usado para a espécie na Embrapa (Guia de mudas e Doc. 463), em Plantas para o Futuro Sul e na Flora do Brasil (Sul); no Nordeste o nome é 'turco'. pets: listas da ASPCA (cães e gatos) e tabela do MSD refeitas em 23/12/2026: Parkinsonia ausente; sem_dados pelo relato de folhas tóxicas (ICRAF, p. 3). DIVERGENTE: invasão no Brasil — a Flora do Brasil dá a espécie como nativa também no Nordeste, e Fabricante e Feitosa (2010, p. 6 e 8) dizem que ela ocorre ali naturalmente e que falta prova de que seja bioinvasão; Fabricante et al. (2009) e Agra et al. (2015) a chamam de invasora. Por isso o alerta é 'outro', e não 'invasora_no_brasil'. No Sul não há relato de invasão (2010, p. 8). DIVERGENTE: calcada — a apostila de arborização da Embrapa Semiárido (Drumond, 2005, p. 7-8) lista o turco para ruas estreitas, mas na p. 7 desaconselha espécies com espinhos em áreas urbanas; a UF/IFAS indica só rua sem calçada, com recuo do passeio. Ficou o mais cauteloso. DIVERGENTE: porte_m — 8 m (Embrapa Doc. 463 e Udelar); 4,5-6 m na UF/IFAS (p. 2) e 5-12 m no Guia de mudas da Embrapa. DIVERGENTE: crescimento — Doc. 463 diz moderado (p. 42); três fontes dizem rápido. DIVERGENTE: poda — a UF/IFAS pede poda para formar a copa e o ICRAF diz que rebrota bem até de poda drástica. DIVERGENTE: solo — a UF/IFAS diz que não tolera solo encharcado; fontes brasileiras e a NSW relatam que aguenta alagamento por parte do ano. frutificacao_meses: Fabricante e Feitosa dão os mesmos meses citando Lorenzi, provável origem também do Doc. 463; contou como uma fonte. alertas: 'confirmado' vale para espinhos e invasão; folhas tóxicas (ICRAF) e alergia (NSW) têm uma fonte cada. Não consta em ameacadas.csv."
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes reabertas e conferidas: Embrapa Doc. 463, Guia de mudas da Embrapa, Plantas para o Futuro Sul, Udelar, UF/IFAS, ICRAF, Fabricante e Feitosa 2010, Agra 2015, NSW WeedWise e Moura 2003 (Tabela 8 vista na imagem da página). Mantidos: luz, rega, porte_m, crescimento, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, abelhas. Mudanças: (1) frutifera rebaixada de true para sem_dados: só o ICRAF (p. 3) diz que a polpa é comestível, e a mesma página relata folhas com ácido cianídrico e uso de decocções de folha, fruto e caule como abortivo; nenhuma fonte brasileira consultada trata o fruto como alimento. Não achei relato de intoxicação pelo fruto. (2) alertas: incluída a avaliação da UF/IFAS (p. 1: invasora e não recomendada em toda a Flórida), que faltava; texto do Nordeste agora diz que pesquisadores a tratam como invasora, com fonte nova (Fabricante et al. 2009). (3) fotos: nova primeira foto, com a árvore inteira florida (observação 205796186, Texas); as outras quatro vistas e mantidas (observações 75075067 e 172140467); todas com grau de pesquisa e licença conferidos na API do iNaturalist. nome_popular_principal: 'cina-cina' é usado para a espécie na Embrapa (Guia de mudas e Doc. 463), em Plantas para o Futuro Sul e na Flora do Brasil (Sul); no Nordeste o nome é 'turco'. pets: listas da ASPCA (cães e gatos) e tabela do MSD refeitas em 23/12/2026: Parkinsonia ausente; sem_dados pelo relato de folhas tóxicas (ICRAF, p. 3). DIVERGENTE: invasão no Brasil — a Flora do Brasil dá a espécie como nativa também no Nordeste, e Fabricante e Feitosa (2010, p. 6 e 8) dizem que ela ocorre ali naturalmente e que falta prova de que seja bioinvasão; Fabricante et al. (2009) e Agra et al. (2015) a chamam de invasora. Por isso o alerta é 'outro', e não 'invasora_no_brasil'. No Sul não há relato de invasão (2010, p. 8). DIVERGENTE: calcada — a apostila de arborização da Embrapa Semiárido (Drumond, 2005, p. 7-8) lista o turco para ruas estreitas, mas na p. 7 desaconselha espécies com espinhos em áreas urbanas; a UF/IFAS indica só rua sem calçada, com recuo do passeio. Ficou o mais cauteloso. DIVERGENTE: porte_m — 8 m (Embrapa Doc. 463 e Udelar); 4,5-6 m na UF/IFAS (p. 2) e 5-12 m no Guia de mudas da Embrapa. DIVERGENTE: crescimento — Doc. 463 diz moderado (p. 42); três fontes dizem rápido. DIVERGENTE: poda — a UF/IFAS pede poda para formar a copa e o ICRAF diz que rebrota bem até de poda drástica. DIVERGENTE: solo — a UF/IFAS diz que não tolera solo encharcado; fontes brasileiras e a NSW relatam que aguenta alagamento por parte do ano. frutificacao_meses: Fabricante e Feitosa dão os mesmos meses citando Lorenzi, provável origem também do Doc. 463; contou como uma fonte. alertas: 'confirmado' vale para espinhos e invasão; folhas tóxicas (ICRAF) e alergia (NSW) têm uma fonte cada. Não consta em ameacadas.csv. | Auditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca; a única orientação de rega (Udelar, p. 2) é de mudas em viveiro. alertas e resumo: saíram conselhos que as fontes não dão (não plantar perto de rios e açudes, longe de onde crianças brincam, não deixar comer as folhas); os fatos ficaram.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Museu Goeldi, IFS (Sergipe), Jundiaí e Embu das Artes a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → true, por Recife, Museu Goeldi, Jundiaí e Embu das Artes."
 }

@@ -79,18 +79,9 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "pouca",
-    "citacoes": [
-      {
-        "fonte_id": "embrapa-doc199-licuri",
-        "local": "p. 10–11 impressas / 11–12 do PDF (Fisiologia: resiste às adversidades do Semiárido; Potencial: suporta secas prolongadas)"
-      },
-      {
-        "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 1063 impressa / 1064 do PDF (capítulo Syagrus coronata: considerável resistência à seca)"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "porte_m": {
     "valor": 10.0,
@@ -316,7 +307,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "O cabo das folhas tem pontas fibrosas parecidas com espinhos: cuidado ao manusear e ao podar."
+        "texto": "O cabo das folhas tem pontas fibrosas parecidas com espinhos."
       }
     ],
     "citacoes": [
@@ -328,8 +319,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente 20/12/2026. Conferidos nas fontes (Embrapa Doc. 199, MAPA 2012, Plantas para o Futuro NE, Plantas ornamentais da Caatinga, Alvarez & Kiill 2014): luz, rega, solo, poda, propagação, frutificação, frutífera, abelhas, aves, alerta de espinhos — mantidos. Alterações: porte_m ganhou a 2ª fonte (PFN: 8–12 m) → confirmado; frutifera ganhou citação do MAPA p. 9; vaso_ou_chao passou a citar a fonte original da lista urbana (Embrapa Doc. 243, Tabela 1) — Alvarez & Kiill 2014 repete a mesma lista e conta como a mesma fonte (confiança segue confirmado por Drumond 2007 via PFN + Doc. 243); pets: listas ASPCA e MSD conferidas de novo — Syagrus não tem espécie tóxica conhecida nas listas (a queen palm/jerivá não aparece; só há consultas a centro de intoxicação australiano por ingestão de frutos, sem toxicidade estabelecida), então mantido sem_relatos. calcada segue sem_dados: Doc. 243 e Alvarez & Kiill recomendam para arborização urbana, mas nenhuma fonte indica calçada/passeio nem consta em calcada-especies.csv. Observações de independência: o MAPA 2012 teve revisão técnica de M. A. Drumond (autor do Doc. 199) e o capítulo do PFN cita Drumond 2007 para seca e propagação, mas os textos trazem dados de outras referências (Bondar, Rocha 2009, Oliveira et al. 2016), por isso foram mantidos como fontes distintas. Não é ameaçada (ausente de ameacadas.csv) nem há registro de invasora. Fotos: as 5 mostram a palmeira (porte, estipe, frutos, flores), licença CC BY. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para o licuri; o valor 10 m é altura na natureza (Drumond 2007: até 10 m; PFN: 8–12 m). DIVERGENTE: floracao_meses — Embrapa Doc. 199 e MAPA dizem que floresce praticamente o ano todo (Doc. 199 p. 7: cachos de flores sobretudo de maio a agosto); PFN p. 1063 impressa / 1064 do PDF diz floração de julho a outubro; mantido o ano todo (2 fontes), com o pico variando conforme as chuvas de cada local. | Fechamento (21/12/2026): pets rebaixado para sem_dados pela regra de gênero (gênero Syagrus: coquinhos do jerivá relatados como nocivos a cães).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/29615752, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente 20/12/2026. Conferidos nas fontes (Embrapa Doc. 199, MAPA 2012, Plantas para o Futuro NE, Plantas ornamentais da Caatinga, Alvarez & Kiill 2014): luz, rega, solo, poda, propagação, frutificação, frutífera, abelhas, aves, alerta de espinhos — mantidos. Alterações: porte_m ganhou a 2ª fonte (PFN: 8–12 m) → confirmado; frutifera ganhou citação do MAPA p. 9; vaso_ou_chao passou a citar a fonte original da lista urbana (Embrapa Doc. 243, Tabela 1) — Alvarez & Kiill 2014 repete a mesma lista e conta como a mesma fonte (confiança segue confirmado por Drumond 2007 via PFN + Doc. 243); pets: listas ASPCA e MSD conferidas de novo — Syagrus não tem espécie tóxica conhecida nas listas (a queen palm/jerivá não aparece; só há consultas a centro de intoxicação australiano por ingestão de frutos, sem toxicidade estabelecida), então mantido sem_relatos. calcada segue sem_dados: Doc. 243 e Alvarez & Kiill recomendam para arborização urbana, mas nenhuma fonte indica calçada/passeio nem consta em calcada-especies.csv. Observações de independência: o MAPA 2012 teve revisão técnica de M. A. Drumond (autor do Doc. 199) e o capítulo do PFN cita Drumond 2007 para seca e propagação, mas os textos trazem dados de outras referências (Bondar, Rocha 2009, Oliveira et al. 2016), por isso foram mantidos como fontes distintas. Não é ameaçada (ausente de ameacadas.csv) nem há registro de invasora. Fotos: as 5 mostram a palmeira (porte, estipe, frutos, flores), licença CC BY. DIVERGENTE: porte_m — nenhum manual de arborização urbana dá porte para o licuri; o valor 10 m é altura na natureza (Drumond 2007: até 10 m; PFN: 8–12 m). DIVERGENTE: floracao_meses — Embrapa Doc. 199 e MAPA dizem que floresce praticamente o ano todo (Doc. 199 p. 7: cachos de flores sobretudo de maio a agosto); PFN p. 1063 impressa / 1064 do PDF diz floração de julho a outubro; mantido o ano todo (2 fontes), com o pico variando conforme as chuvas de cada local. | Fechamento (21/12/2026): pets rebaixado para sem_dados pela regra de gênero (gênero Syagrus: coquinhos do jerivá relatados como nocivos a cães).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/29615752, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca, não de rega. alertas: saiu o conselho sobre manusear e podar, que a fonte não dá.",
   "nomes_populares": [
     {
       "nome": "alicuri",

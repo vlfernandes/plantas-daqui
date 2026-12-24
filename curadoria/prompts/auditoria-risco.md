@@ -21,3 +21,11 @@ Não mexa no resto, a não ser que veja erro claro; nesse caso, corrija e anote.
 
 ## Resposta final (curta)
 Só o que mudou, uma linha por ficha: campo, de → para, motivo. Depois: quais deixaram de ser curadas, quais ficaram iguais (só os slugs) e o que não deu para conferir.
+
+## Critério comum entre os lotes
+- Derruba `sem_relatos`: caso relatado em animal ou pessoa; substância tóxica conhecida na planta; espécie do mesmo gênero em lista oficial de tóxicas; dano em animal vivo que recebeu a planta ou o extrato. Não derruba sozinho: ensaio só em células, em raiz de cebola ou em larva (anote).
+- A mesma prova sobre o gênero vale para todas as fichas do gênero. Se achar uma, diga na resposta final: "gênero X: motivo", para eu aplicar às outras.
+- `calcada`: o grupo "potencial" do manual de São Paulo são espécies a testar e não sustenta `apta`.
+- Largura de calçada: use o porte que a própria fonte dá à espécie. Em Curitiba, 1,8 a 2,5 m para porte pequeno, 3 m para médio e 5 m para grande; não calcule pelo `porte_m` se o plano classifica a planta.
+- Pó de madeira em quem trabalha com ela não derruba `sem_relatos` sozinho.
+- Se a ASPCA ou o MSD listam a **própria espécie** (ou sinônimo) como não tóxica, indício só do gênero não derruba `sem_relatos`. Indício na própria espécie derruba.

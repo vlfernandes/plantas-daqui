@@ -105,14 +105,27 @@
       {
         "fonte_id": "limeira-cartilha-arborizacao",
         "local": "pdf p. 7, lista 'Árvores para áreas livres' — sapucaia, grande (10-20 m); não consta das listas de calçada"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "Anexo I, p. 20: espécie não indicada para plantio em vias públicas"
+      },
+      {
+        "fonte_id": "itatiba-manual-arborizacao-2020",
+        "local": "p. 27 a 29: espécie inadequada em vias públicas, pelos frutos"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 12: grande porte, indicado só onde não há fiação elétrica"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -541,5 +554,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: alerta do chumbo reescrito a partir do artigo original (Carvalho et al., 2012), sem exagero; o artigo cita outro trabalho, de 1998, com teor maior, que não foi aberto. Nome 'sapucaiaçu' com a grafia da fonte. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: porte_m — na mata chega a 50 m (Embrapa v2, COM250); Limeira dá 10-20 m e o guia de Vinhedo, 8-12 m. Pets: ausente das listas ASPCA e MSD, mas a fonte Plantas para o Futuro levanta possível toxicidade das castanhas (chumbo), por isso sem_dados. Floração e frutificação variam muito por região (Embrapa v2, pdf p. 494: flores de janeiro a junho no PA; frutos de dezembro a abril em PE e SP). Embrapa v2 (p. 494) descreve raízes superficiais e grossas, sem falar em dano a piso. O COM250 também dá os nomes jequitibá e pau-d'arco-branco, deixados de fora por serem de outras árvores. Variedades: no RNC só aparecem nomes da espécie e do sinônimo L. paraensis, nenhuma cultivar."
+  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: alerta do chumbo reescrito a partir do artigo original (Carvalho et al., 2012), sem exagero; o artigo cita outro trabalho, de 1998, com teor maior, que não foi aberto. Nome 'sapucaiaçu' com a grafia da fonte. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: porte_m — na mata chega a 50 m (Embrapa v2, COM250); Limeira dá 10-20 m e o guia de Vinhedo, 8-12 m. Pets: ausente das listas ASPCA e MSD, mas a fonte Plantas para o Futuro levanta possível toxicidade das castanhas (chumbo), por isso sem_dados. Floração e frutificação variam muito por região (Embrapa v2, pdf p. 494: flores de janeiro a junho no PA; frutos de dezembro a abril em PE e SP). Embrapa v2 (p. 494) descreve raízes superficiais e grossas, sem falar em dano a piso. O COM250 também dá os nomes jequitibá e pau-d'arco-branco, deixados de fora por serem de outras árvores. Variedades: no RNC só aparecem nomes da espécie e do sinônimo L. paraensis, nenhuma cultivar.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Suzano."
 }

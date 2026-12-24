@@ -67,9 +67,20 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "iac-36909-cordia-leucocephala",
+        "local": "etiqueta de coleta (localidade): no parque do IAC, em Campinas-SP, a pleno sol (sob o sinônimo Cordia leucocephala)"
+      },
+      {
+        "fonte_id": "hcf-30809-varronia-leucocephala",
+        "local": "etiqueta de coleta (observações): arbusto de cerca de 1,50 m, heliófito (planta de sol) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -179,18 +190,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (dogs-plant-list, 985 itens) e gatos (cats-plant-list, 983 itens), consultadas em 20/12/2026: Varronia/Cordia/moleque-duro ausentes; da família só Borago officinalis (borage) aparece como tóxica"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' (Abrus a Zamia), consultada em 20/12/2026: Varronia, Cordia e Boraginaceae/Cordiaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -235,6 +237,6 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Confirmados nas fontes: solo arenoso (Machado 2010; Melo 2018: solos pedregosos e arenosos), floração fev-abr (Milet-Pinheiro 2010; Machado 2010; Melo 2018 fev-jul no RN), frutos em maio (Melo 2018, só coleta de herbário no RN; o mesmo tratamento diz 'drupa não vista' — dado fraco), Ceblurgus longipalpis como polinizador quase exclusivo (3 fontes; o guia MMA cita os dois artigos), pets sem_relatos (ASPCA cães e gatos: lista de tóxicas completa sem Cordia/Varronia, só Borago da família antiga; MSD Abrus–Zamia sem Cordia/Varronia/Boraginaceae; conferido em 20/12/2026), fotos (5, todas mostram a planta, licenças ok). Mudanças: resumo reescrito (tirei 'só encontrado no Nordeste': Melo 2018 cita também restingas do Nordeste e Sudeste; a Flora do Brasil dá endêmica da Caatinga, estados do NE); locais de porte_m, floracao_meses e propagacao reescritos para o que foi conferido. porte_m 3 m = máximo da faixa 1-3 m na natureza (Machado 2010); Melo 2018 dá ca. 2 m; não há fonte de cultivo/arborização urbana. propagacao: texto completo de Paulino 2011 inacessível na revisão (dialnet com conexão recusada); conferido só pelo resumo/trecho indexado (enraizamento difícil, solo de caatinga melhor) — o número 22% da extração não foi conferido e saiu do local. borboletas: Phoebis sennae com uma única visita observada (Milet-Pinheiro 2010); Machado 2010 não registrou borboletas nesta espécie — visitante ocasional, não polinizador. Nome popular: o guia MMA (p. 38-39) chama esta espécie de 'buquê-de-noiva' e reserva 'moleque-duro' para Varronia globosa; a Embrapa (Plantas ornamentais da Caatinga, p. 53) usa 'moleques-duros' para as duas — considerar mostrar 'buquê-de-noiva' como nome alternativo. Sem luz/rega: nenhuma fonte encontrada (busca na biblioteca e na web) — ficha não fica curada. Não consta em ameacadas.csv; sem registro de invasora. Nenhuma DIVERGENTE."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 20/12/2026. Confirmados nas fontes: solo arenoso (Machado 2010; Melo 2018: solos pedregosos e arenosos), floração fev-abr (Milet-Pinheiro 2010; Machado 2010; Melo 2018 fev-jul no RN), frutos em maio (Melo 2018, só coleta de herbário no RN; o mesmo tratamento diz 'drupa não vista' — dado fraco), Ceblurgus longipalpis como polinizador quase exclusivo (3 fontes; o guia MMA cita os dois artigos), pets sem_relatos (ASPCA cães e gatos: lista de tóxicas completa sem Cordia/Varronia, só Borago da família antiga; MSD Abrus–Zamia sem Cordia/Varronia/Boraginaceae; conferido em 20/12/2026), fotos (5, todas mostram a planta, licenças ok). Mudanças: resumo reescrito (tirei 'só encontrado no Nordeste': Melo 2018 cita também restingas do Nordeste e Sudeste; a Flora do Brasil dá endêmica da Caatinga, estados do NE); locais de porte_m, floracao_meses e propagacao reescritos para o que foi conferido. porte_m 3 m = máximo da faixa 1-3 m na natureza (Machado 2010); Melo 2018 dá ca. 2 m; não há fonte de cultivo/arborização urbana. propagacao: texto completo de Paulino 2011 inacessível na revisão (dialnet com conexão recusada); conferido só pelo resumo/trecho indexado (enraizamento difícil, solo de caatinga melhor) — o número 22% da extração não foi conferido e saiu do local. borboletas: Phoebis sennae com uma única visita observada (Milet-Pinheiro 2010); Machado 2010 não registrou borboletas nesta espécie — visitante ocasional, não polinizador. Nome popular: o guia MMA (p. 38-39) chama esta espécie de 'buquê-de-noiva' e reserva 'moleque-duro' para Varronia globosa; a Embrapa (Plantas ornamentais da Caatinga, p. 53) usa 'moleques-duros' para as duas — considerar mostrar 'buquê-de-noiva' como nome alternativo. Sem luz/rega: nenhuma fonte encontrada (busca na biblioteca e na web) — ficha não fica curada. Não consta em ameacadas.csv; sem registro de invasora. Nenhuma DIVERGENTE.\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): duas etiquetas de herbário, uma delas de planta no parque do IAC, fora da área nativa. DIVERGENTE: luz — a exsicata NY 400872 (G. P. Lewis 1929, Bahia, 1991) diz que crescia em áreas sombreadas da caatinga; por ser uma só, meia_sombra não entrou. PETS: nova busca por toxicidade em Varronia e Cordia não achou relato; mantido. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: o Botanical Dermatology Database (BORAGINACEAE, trecho visto na busca) diz que todos os gêneros da família podem ter alcaloides pirrolizidínicos, possivelmente tóxicos para o fígado; a leitura registrada em maria-preta traz ainda um caso de dermatite nas mãos com planta que pode ser Varronia curassavica, do mesmo gênero. DIVERGENTE: pets — V. multispicata não fez mal a ratas em dose única de 2.000 mg/kg (Frontiers in Pharmacology 2019, doi 10.3389/fphar.2019.01376, visto na busca). Prova fraca; nada achado sobre V. leucocephala."
 }

@@ -90,15 +90,11 @@
     "valor": "media",
     "citacoes": [
       {
-        "fonte_id": "uf-ifas-fps202-eugenia-uniflora",
-        "local": "p. 3, Culture — Drought tolerance: moderate"
-      },
-      {
         "fonte_id": "plantas-futuro-sul",
         "local": "p. 173 (pode ser cultivada em regiões mais secas desde que não sofra estresse hídrico, evitado com irrigação; desenvolve-se melhor em ambientes quentes e úmidos)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 12,
@@ -123,16 +119,24 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "p. 30 [impressa 32], Tabela 05 (médio porte, 'Potenciais'); p. 70 [72], Anexo I — espécies indicadas para calçada, Pitanga 6–12 m"
-      },
-      {
         "fonte_id": "curitiba-pmau-2026",
         "local": "p. 144 [impressa 142], Quadro 6 — Lista de espécies indicadas para plantio viário, item 28 Pitangueira, porte pequeno (faixa até 8 m, p. 141 [139])"
       },
       {
         "fonte_id": "rio-fpj-norma-plantio-anexos",
         "local": "p. 10, Anexo VII, Tabela 1 — Espécies para plantio em calçadas de logradouros públicos, Porte pequeno (até 5 m): Eugenia uniflora, pitanga (PDF só imagem; conferido na página renderizada)"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 105: ficha da espécie, indicada para ruas (o manual pede passeio de pelo menos 1,5 m)"
+      },
+      {
+        "fonte_id": "cuiaba-decreto-5144-2012",
+        "local": "p. 3: art. 2º, IV, a: espécies para calçada do lado com redes, até 5 m de altura"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 3 e 5: pequeno porte, para calçada de 1,5 a 2,0 m"
       }
     ],
     "confianca": "confirmado"
@@ -143,9 +147,13 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "PDF p. 30 — Tabela 05 potencial"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "ambos",
@@ -304,18 +312,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic to Dogs' e 'Toxic to Cats' (dogs-plant-list e cats-plant-list) conferidas em 20/12/2026: Eugenia uniflora e o gênero Eugenia ausentes; de Myrtaceae só Eucalyptus aparece como tóxico"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' conferida em 20/12/2026: nenhuma Eugenia nem outra Myrtaceae listada"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -389,6 +388,14 @@
       {
         "tipo": "frutos_sujam",
         "texto": "Os frutos maduros caem e podem sujar calçadas e lugares públicos; evite plantar sobre vagas de carro ou passagens muito usadas."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Come-se só a polpa: as sementes têm muita resina e não devem ser comidas. Cães que comeram frutos inteiros tiveram diarreia."
+      },
+      {
+        "tipo": "alergia",
+        "texto": "Na poda, a planta solta um cheiro forte que irrita a respiração de pessoas sensíveis."
       }
     ],
     "citacoes": [
@@ -403,6 +410,10 @@
       {
         "fonte_id": "embrapa-arboreas-v2-pitangueira",
         "local": "p. 472, Paisagístico (inconveniência dos frutos, que podem sujar lugares públicos)"
+      },
+      {
+        "fonte_id": "morton-1987-surinam-cherry",
+        "local": "seção Toxicity: sementes não devem ser comidas; diarreia em cães que comeram frutos inteiros; emanação da poda irrita as vias respiratórias de pessoas sensíveis"
       }
     ],
     "confianca": "confirmado"
@@ -430,8 +441,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (2ª, 20/12/2026, com as regras novas). tipo: 'arbusto' mantido — a Flora do Brasil (catálogo FB10560) dá só Arbusto. Ameaçada: Eugenia uniflora não consta em curadoria/pesquisa/ameacadas.csv (Portaria MMA 1.783/2026); Plantas p/ Futuro Sul (p. 176) diz que é muito comum e sem problemas de conservação — sem alerta. Alertas novos (antes só nas notas): invasora fora da área natural (UF/IFAS FPS-202, FISC cat. 1 na Flórida; IUCN GISD, área exótica no Pacífico, Caribe, EUA) e frutos que sujam (Carvalho, p. 472). Espinhos: FPS-202 diz 'no thorns'; alergia: nada achado. Calçada: ganhou Curitiba PMAU 2026 (Quadro 6, p. 144, plantio viário, porte pequeno) e Rio FPJ Anexo VII (p. 10, calçadas, porte pequeno até 5 m) → confirmado. O guia CPFL (p. 23) indica a pitangueira para praças e parques (altura média 10 m), não para calçada; SP a põe como 'potencial'. Rega 'media' ganhou Plantas p/ Futuro Sul (p. 173: cultivar sem estresse hídrico) → confirmado. Propagação ganhou alporquia (PFS p. 175). Frutificação e floração ganharam citações (PFS p. 175; Rio Anexo VII). Pets: regra nova cumprida — ASPCA (listas de tóxicas para cães e gatos) e MSD conferidas hoje, Eugenia ausente nas duas → sem_relatos, confirmado. FPS-202 mudou de endereço (edis → ask.ifas.ufl.edu, mesmo conteúdo); URL atualizada em fontes.d/pitangueira-revisao.yaml. DIVERGENTE: porte_m — Guia de mudas Embrapa (p. 115) e SP Anexo I: 6–12 m; SP Anexo II: 6–8 m; Carvalho: até ~15 m em mata; CPFL: média 10 m; Curitiba: porte pequeno (≤8 m), altura média medida nas ruas 4,33 m (Tab. 16, p. 94); Rio: porte pequeno (≤5 m); PFS Sul e NE: arbusto de 2–4 m, raramente 6–9 m; FPS-202: 8–20 pés (2,4–6 m). Mantido 12 m, o mais conservador para fiação e calçada estreita (as prefeituras de Curitiba e do Rio a aceitam como pequena). DIVERGENTE: rega — PFNE (p. 158) fala em certa tolerância à seca no semiárido; FPS-202 tolerância moderada; PFS (p. 173) pede evitar estresse hídrico; Carvalho e IPÊ citam solos úmidos; ficou 'media'. DIVERGENTE: crescimento — PFNE (p. 157) lento; IPÊ e FPS-202 moderado; Guia de mudas rápido só em viveiro; mantido sem_dados. Luz: FPS-202 diz que cresce em meia-sombra/meio-sol, mas recomenda sol pleno, como Carvalho e IPÊ; meia_sombra não incluída. Confirmados sem mudança: luz, solo, poda, frutífera, abelhas (Diniz 2014), aves (22 espécies, ATLANTIC-FRUGIVORY), fotos (todas mostram a planta, licenças CC BY-SA do iNaturalist). | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (2ª, 20/12/2026, com as regras novas). tipo: 'arbusto' mantido — a Flora do Brasil (catálogo FB10560) dá só Arbusto. Ameaçada: Eugenia uniflora não consta em curadoria/pesquisa/ameacadas.csv (Portaria MMA 1.783/2026); Plantas p/ Futuro Sul (p. 176) diz que é muito comum e sem problemas de conservação — sem alerta. Alertas novos (antes só nas notas): invasora fora da área natural (UF/IFAS FPS-202, FISC cat. 1 na Flórida; IUCN GISD, área exótica no Pacífico, Caribe, EUA) e frutos que sujam (Carvalho, p. 472). Espinhos: FPS-202 diz 'no thorns'; alergia: nada achado. Calçada: ganhou Curitiba PMAU 2026 (Quadro 6, p. 144, plantio viário, porte pequeno) e Rio FPJ Anexo VII (p. 10, calçadas, porte pequeno até 5 m) → confirmado. O guia CPFL (p. 23) indica a pitangueira para praças e parques (altura média 10 m), não para calçada; SP a põe como 'potencial'. Rega 'media' ganhou Plantas p/ Futuro Sul (p. 173: cultivar sem estresse hídrico) → confirmado. Propagação ganhou alporquia (PFS p. 175). Frutificação e floração ganharam citações (PFS p. 175; Rio Anexo VII). Pets: regra nova cumprida — ASPCA (listas de tóxicas para cães e gatos) e MSD conferidas hoje, Eugenia ausente nas duas → sem_relatos, confirmado. FPS-202 mudou de endereço (edis → ask.ifas.ufl.edu, mesmo conteúdo); URL atualizada em fontes.d/pitangueira-revisao.yaml. DIVERGENTE: porte_m — Guia de mudas Embrapa (p. 115) e SP Anexo I: 6–12 m; SP Anexo II: 6–8 m; Carvalho: até ~15 m em mata; CPFL: média 10 m; Curitiba: porte pequeno (≤8 m), altura média medida nas ruas 4,33 m (Tab. 16, p. 94); Rio: porte pequeno (≤5 m); PFS Sul e NE: arbusto de 2–4 m, raramente 6–9 m; FPS-202: 8–20 pés (2,4–6 m). Mantido 12 m, o mais conservador para fiação e calçada estreita (as prefeituras de Curitiba e do Rio a aceitam como pequena). DIVERGENTE: rega — PFNE (p. 158) fala em certa tolerância à seca no semiárido; FPS-202 tolerância moderada; PFS (p. 173) pede evitar estresse hídrico; Carvalho e IPÊ citam solos úmidos; ficou 'media'. DIVERGENTE: crescimento — PFNE (p. 157) lento; IPÊ e FPS-202 moderado; Guia de mudas rápido só em viveiro; mantido sem_dados. Luz: FPS-202 diz que cresce em meia-sombra/meio-sol, mas recomenda sol pleno, como Carvalho e IPÊ; meia_sombra não incluída. Confirmados sem mudança: luz, solo, poda, frutífera, abelhas (Diniz 2014), aves (22 espécies, ATLANTIC-FRUGIVORY), fotos (todas mostram a planta, licenças CC BY-SA do iNaturalist). | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (sp-arborizacao).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados e dois alertas novos (sementes e cheiro da poda): Morton 1987, seção Toxicity, relata diarreia em cães que comeram frutos inteiros desta espécie. Não virou toxica porque a fonte não chama a espécie de tóxica para cães. No gênero, frutos de Eugenia uvalha mataram ovinos (emmerich-2014-eugenia-uvalha-ovinos). calcada: apta mantida por Curitiba e Rio; saiu a citação de São Paulo, que só a põe entre as 'potenciais', a testar. rega: saiu a FPS-202, que só fala de tolerância à seca; confirmado → uma_fonte.\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Cuiabá, João Pessoa, Curitiba e Clevelândia aceitam a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "pitanga-vermelha",

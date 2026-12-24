@@ -110,14 +110,35 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Anexo I 'Lista de árvores — espécies indicadas para arborização de calçada' (p. 67 impressa, PDF p. 65), grupo 'potenciais', porte grande, 15–20 m, p. 74 impressa (PDF p. 72); Tabela 06 (grande porte, potenciais), p. 38 impressa (PDF p. 36)"
+      },
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, espécies indicadas para acompanhamento viário, porte grande; calçada com mais de 3,4 m"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 4: indicada para calçadas, sem fiação"
+      },
+      {
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 90: Anexo II, lista de espécies: aplicação em passeio público (PP)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 20 a 23: Tabela 1, porte grande, e Figura 10: sob a rede comum, só pequeno porte"
+      },
+      {
+        "fonte_id": "clevelandia-pmau-anexo3",
+        "local": "PDF p. 4: coluna de fiação nas calçadas: sem"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -322,6 +343,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Conferidos na fonte: porte_m (CPFL p. 21 PDF, item 20, altura média 10 m; Curitiba PMAU Quadro 7 p. 150 PDF, marca na coluna MÉDIO conferida por coordenadas do PDF, faixa 8–12 m na p. 141 PDF), crescimento (Embrapa guia de mudas p. 119; ESALQ SPR31 p. 33), calcada (SP Anexo I, Porte Grande, p. 74 impressa; grupo Potenciais na Tabela 06), solo (ESALQ p. 32; Guardia 2020 p. 2 do PDF), propagação, floração/frutificação (ESALQ p. 33, doc129 p. 44, ficha SVMA Guabiju), frutífera, abelhas (Guollo 2019: Apis mellifera 13% das visitas, Fig. 2A; doc129 p. 46), aves, alertas (espinho no ápice da folha em 3 fontes; cochonilhas doc129 p. 86, Fig. 26). pets: ASPCA (listas cães e gatos baixadas hoje: de Myrtaceae só Eucalyptus tóxica e Callistemon não tóxica; Myrcianthes ausente) e MSD (nenhuma Myrtaceae) — sem_relatos mantido; gênero sem parente tóxico conhecido. Mudanças: alertas uma_fonte→confirmado (3 fontes distintas no campo); resumo ajustado (ocorre também no Centro-Oeste segundo Plantas para o Futuro e Guardia; polpa 'adocicada e adstringente', não só doce; flores visitadas sobretudo por moscas e vespas, abelhas são minoria segundo Guollo). DIVERGENTE: porte_m — CPFL 10 m e Curitiba porte médio (8–12 m) contra SP Anexo I 15–20 m (grande porte); mantive 10 m porque os 15–20 m e o diâmetro 40–60 cm do manual de SP repetem a descrição da árvore na natureza (iguais à ESALQ SPR31 e à ficha SVMA), e o guia de mudas Embrapa (RS) dá 5–10 m; doc129 cita até 27 m na natureza. DIVERGENTE: calcada — 'apta' só pelo manual de SP, que a classifica como grande porte (pelo critério do projeto exigiria calçada ≥ 5 m sem fio); CPFL a lista só para praças e parques e Curitiba só para canteiro central/condições especiais (não está no Quadro 6 de plantio viário); nenhuma fonte a veta para calçada. Observação: a espécie consta no Anexo I de SP mas não está em curadoria/pesquisa/calcada-especies.csv. luz: sem_dados — busca rápida sem fonte de cultivo legível (dissertação UTFPR sobre mudas a sol pleno/telas devolveu 403; Guardia chama a espécie de esciófita, dado ecológico); por isso a ficha NÃO fica curada. Não é ameaçada (ausente de ameacadas.csv e da Portaria MMA 1783/2026 na biblioteca); sem registro de invasora (busca rápida; no Uruguai é nativa no noroeste e tida como exótica cultivada ao sul do Rio Negro). Fotos: 5, licenças cc-by/cc-by-sa conferidas com nativas.fotos, todas mostram a planta; nenhum sinônimo necessário. Nenhuma fonte nova (fontes.d/guabiju-revisao.yaml não foi criado).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/633685147, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta."
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 21/12/2026. Conferidos na fonte: porte_m (CPFL p. 21 PDF, item 20, altura média 10 m; Curitiba PMAU Quadro 7 p. 150 PDF, marca na coluna MÉDIO conferida por coordenadas do PDF, faixa 8–12 m na p. 141 PDF), crescimento (Embrapa guia de mudas p. 119; ESALQ SPR31 p. 33), calcada (SP Anexo I, Porte Grande, p. 74 impressa; grupo Potenciais na Tabela 06), solo (ESALQ p. 32; Guardia 2020 p. 2 do PDF), propagação, floração/frutificação (ESALQ p. 33, doc129 p. 44, ficha SVMA Guabiju), frutífera, abelhas (Guollo 2019: Apis mellifera 13% das visitas, Fig. 2A; doc129 p. 46), aves, alertas (espinho no ápice da folha em 3 fontes; cochonilhas doc129 p. 86, Fig. 26). pets: ASPCA (listas cães e gatos baixadas hoje: de Myrtaceae só Eucalyptus tóxica e Callistemon não tóxica; Myrcianthes ausente) e MSD (nenhuma Myrtaceae) — sem_relatos mantido; gênero sem parente tóxico conhecido. Mudanças: alertas uma_fonte→confirmado (3 fontes distintas no campo); resumo ajustado (ocorre também no Centro-Oeste segundo Plantas para o Futuro e Guardia; polpa 'adocicada e adstringente', não só doce; flores visitadas sobretudo por moscas e vespas, abelhas são minoria segundo Guollo). DIVERGENTE: porte_m — CPFL 10 m e Curitiba porte médio (8–12 m) contra SP Anexo I 15–20 m (grande porte); mantive 10 m porque os 15–20 m e o diâmetro 40–60 cm do manual de SP repetem a descrição da árvore na natureza (iguais à ESALQ SPR31 e à ficha SVMA), e o guia de mudas Embrapa (RS) dá 5–10 m; doc129 cita até 27 m na natureza. DIVERGENTE: calcada — 'apta' só pelo manual de SP, que a classifica como grande porte (pelo critério do projeto exigiria calçada ≥ 5 m sem fio); CPFL a lista só para praças e parques e Curitiba só para canteiro central/condições especiais (não está no Quadro 6 de plantio viário); nenhuma fonte a veta para calçada. Observação: a espécie consta no Anexo I de SP mas não está em curadoria/pesquisa/calcada-especies.csv. luz: sem_dados — busca rápida sem fonte de cultivo legível (dissertação UTFPR sobre mudas a sol pleno/telas devolveu 403; Guardia chama a espécie de esciófita, dado ecológico); por isso a ficha NÃO fica curada. Não é ameaçada (ausente de ameacadas.csv e da Portaria MMA 1783/2026 na biblioteca); sem registro de invasora (busca rápida; no Uruguai é nativa no noroeste e tida como exótica cultivada ao sul do Rio Negro). Fotos: 5, licenças cc-by/cc-by-sa conferidas com nativas.fotos, todas mostram a planta; nenhum sinônimo necessário. Nenhuma fonte nova (fontes.d/guabiju-revisao.yaml não foi criado).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/633685147, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Campo Grande e Clevelândia."
 }

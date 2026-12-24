@@ -232,18 +232,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos (dogs-plant-list e cats-plant-list), conferidas em 22/12/2026: Opuntia não aparece entre as tóxicas; 'Tree Cactus — Opuntia species (Cactaceae)' consta na seção de NÃO tóxicas para cães e para gatos"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', conferida em 22/12/2026: Opuntia e Cactaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -272,7 +263,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "No Brasil é rara na natureza, com poucas populações no oeste do RS e no MS; use mudas de cultivo e não retire plantas do campo."
+        "texto": "No Brasil é rara na natureza, com poucas populações no oeste do RS e no MS."
       }
     ],
     "citacoes": [
@@ -299,8 +290,8 @@
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). CONFIRMADO nas fontes: Embrapa Pampa p. 125 do PDF (porte médio 1,5 m/até 3 m, flores nov–mar, frutos comestíveis cor de vinho, vaso ou jardim, pouca irrigação, espinhos longos, afastar de caminhos e recreação infantil, campos e afloramentos rochosos); PF Sul p. 184–187 (arumbeva, gloquídeos, polpa verde doce, usos, propagação por semente e raquetes, solos bem drenados/arenosos, frutos maduros em agosto, raridade, Austrália); Carneiro 2016 p. 119 (PDF p. 120; ca. 1 m, flores out–mar, solos rochosos, gloquídios persistentes, fruto apreciado; DD no RS); NSW WeedWise (até 2 m, invasora, venda proibida em NSW); UA Arboretum (sol pleno ≥6 h, pouca água, solo bem drenado, estaca ou semente). MUDANÇAS: (1) removida a foto 61325984 — é a prancha XXVI de Britton & Rose em que as figuras maiores são O. bergeriana, O. elatior e O. boldinghii (só 4–5 são O. elata), induz a erro; (2) pets: local da ASPCA corrigido — 'Tree Cactus, Opuntia species' consta na lista de NÃO tóxicas para cães e gatos; MSD sem Opuntia/Cactaceae; mantido sem_relatos (gloquídios ferem mecanicamente, já no alerta de espinhos); (3) alerta de raridade: a Flora do Brasil registra a espécie em RS e MS (Fachardo & Sigrist 2020, Plant Biology 22: 487–493, também a estudaram no Chaco de MS), então tirei 'só no oeste do RS' e acrescentei a citação flora-brasil; (4) ajustes de 'local' em solo (UA) e alertas (PF Sul). LUZ: só UA Arboretum (página com erros evidentes — flores amarelas, origem andina, ~6 m); busca web (RHS, Embrapa, PF, Carneiro, NSW) não achou segunda fonte confiável; mantido sol_pleno, uma_fonte. DIVERGENTE: porte_m — Embrapa (paisagismo) média 1,5 m, até 3 m; PF Sul até 3 m, populações ~2 m; Carneiro ca. 1 m; NSW até 2 m; UA 6–10 pés (~2–3 m) no campo de dados e ~6 m no texto. Mantido 1,5 m (fonte de paisagismo). DIVERGENTE: frutificacao_meses — PF Sul só uma observação de frutos maduros em meados de agosto (RS, 2004); Embrapa diz que botões, flores e frutos maduros aparecem juntos por longo período (floração nov–mar), sem meses; mantido [8] uma_fonte, mas a época real deve ser mais ampla. Floração: Carneiro out–mar, Embrapa nov–mar (PF: registro em novembro). DIVERGENTE: invasora — UA Arboretum diz que fora da área natural há pouco risco de invadir; NSW DPI (órgão oficial) a trata como invasora e proíbe a venda em NSW; mantido o alerta. AMEAÇA: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026; Carneiro: dados insuficientes no RS; PF: Cactaceae na CITES (Anexo II) e sugestão de inclusão na lista do RS. NOME: 'arumbeva' (PF Sul, Nordeste, Norte; UA). O slug é palma-laranja (nome da Embrapa Pampa, mais específico, pois 'arumbeva' também designa O. monacantha e outras Opuntia nas tabelas de PF) — curador decide. ABELHAS: Fachardo & Sigrist 2020 (doi 10.1111/plb.13077) dizem no resumo que flores de O. elata são polinizadas por abelhas oligoléticas, sem nomear espécies; campo continua sem_dados. Aves: Carneiro só diz que a planta toda é comida pela fauna.\nFechamento da rodada 3 (23/12/2026): nome_popular_principal 'arumbeva' → 'palma-laranja' (nome da Embrapa Pampa; \"arumbeva\" também nomeia O. monacantha).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente (22/12/2026). CONFIRMADO nas fontes: Embrapa Pampa p. 125 do PDF (porte médio 1,5 m/até 3 m, flores nov–mar, frutos comestíveis cor de vinho, vaso ou jardim, pouca irrigação, espinhos longos, afastar de caminhos e recreação infantil, campos e afloramentos rochosos); PF Sul p. 184–187 (arumbeva, gloquídeos, polpa verde doce, usos, propagação por semente e raquetes, solos bem drenados/arenosos, frutos maduros em agosto, raridade, Austrália); Carneiro 2016 p. 119 (PDF p. 120; ca. 1 m, flores out–mar, solos rochosos, gloquídios persistentes, fruto apreciado; DD no RS); NSW WeedWise (até 2 m, invasora, venda proibida em NSW); UA Arboretum (sol pleno ≥6 h, pouca água, solo bem drenado, estaca ou semente). MUDANÇAS: (1) removida a foto 61325984 — é a prancha XXVI de Britton & Rose em que as figuras maiores são O. bergeriana, O. elatior e O. boldinghii (só 4–5 são O. elata), induz a erro; (2) pets: local da ASPCA corrigido — 'Tree Cactus, Opuntia species' consta na lista de NÃO tóxicas para cães e gatos; MSD sem Opuntia/Cactaceae; mantido sem_relatos (gloquídios ferem mecanicamente, já no alerta de espinhos); (3) alerta de raridade: a Flora do Brasil registra a espécie em RS e MS (Fachardo & Sigrist 2020, Plant Biology 22: 487–493, também a estudaram no Chaco de MS), então tirei 'só no oeste do RS' e acrescentei a citação flora-brasil; (4) ajustes de 'local' em solo (UA) e alertas (PF Sul). LUZ: só UA Arboretum (página com erros evidentes — flores amarelas, origem andina, ~6 m); busca web (RHS, Embrapa, PF, Carneiro, NSW) não achou segunda fonte confiável; mantido sol_pleno, uma_fonte. DIVERGENTE: porte_m — Embrapa (paisagismo) média 1,5 m, até 3 m; PF Sul até 3 m, populações ~2 m; Carneiro ca. 1 m; NSW até 2 m; UA 6–10 pés (~2–3 m) no campo de dados e ~6 m no texto. Mantido 1,5 m (fonte de paisagismo). DIVERGENTE: frutificacao_meses — PF Sul só uma observação de frutos maduros em meados de agosto (RS, 2004); Embrapa diz que botões, flores e frutos maduros aparecem juntos por longo período (floração nov–mar), sem meses; mantido [8] uma_fonte, mas a época real deve ser mais ampla. Floração: Carneiro out–mar, Embrapa nov–mar (PF: registro em novembro). DIVERGENTE: invasora — UA Arboretum diz que fora da área natural há pouco risco de invadir; NSW DPI (órgão oficial) a trata como invasora e proíbe a venda em NSW; mantido o alerta. AMEAÇA: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026; Carneiro: dados insuficientes no RS; PF: Cactaceae na CITES (Anexo II) e sugestão de inclusão na lista do RS. NOME: 'arumbeva' (PF Sul, Nordeste, Norte; UA). O slug é palma-laranja (nome da Embrapa Pampa, mais específico, pois 'arumbeva' também designa O. monacantha e outras Opuntia nas tabelas de PF) — curador decide. ABELHAS: Fachardo & Sigrist 2020 (doi 10.1111/plb.13077) dizem no resumo que flores de O. elata são polinizadas por abelhas oligoléticas, sem nomear espécies; campo continua sem_dados. Aves: Carneiro só diz que a planta toda é comida pela fauna.\nFechamento da rodada 3 (23/12/2026): nome_popular_principal 'arumbeva' → 'palma-laranja' (nome da Embrapa Pampa; \"arumbeva\" também nomeia O. monacantha).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em Opuntia ficus-indica, do mesmo gênero, a Universidade de Pretória registra oxalato solúvel e intoxicação com lesão nos rins de animais que comem muita palma (https://repository.up.ac.za/handle/2263/9659 e https://anipedia.up.ac.za/resources/urogenital-system/1243). DIVERGENTE: pets — a ASPCA lista 'Tree Cactus, Opuntia species' como não tóxica para cães e gatos. Nada achado sobre O. elata. alertas: saiu o conselho sobre a origem das mudas, que as fontes não dão.",
   "nomes_populares": [
     {
       "nome": "arumbeva",

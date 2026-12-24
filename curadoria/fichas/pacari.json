@@ -133,6 +133,14 @@
       {
         "fonte_id": "curitiba-caderno-encargos",
         "local": "p. 6, espécies indicadas para arborização viária, médio porte (de 8 a 12 m): dedaleiro, Lafoensia pacari"
+      },
+      {
+        "fonte_id": "cubatao-plano-arborizacao",
+        "local": "p. 63: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 56: Anexo 01, espécies adequadas para calçadas: porte médio a grande, permitida: sim"
       }
     ],
     "confianca": "confirmado"
@@ -143,9 +151,13 @@
       {
         "fonte_id": "curitiba-pmau-2026",
         "local": "PDF p. 143 — Quadro 6"
+      },
+      {
+        "fonte_id": "suzano-cartilha-arborizacao-2019",
+        "local": "p. 12: grande porte, indicado só onde não há fiação elétrica"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -242,18 +254,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas para cães e para gatos (seção Toxic completa, de Adam-and-Eve a Yucca), consultadas em 21/12/2026: Lafoensia ausente; da família Lythraceae só Lagerstroemia indica, listada como não tóxica"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus precatorius a Zamia pumila), consultada em 21/12/2026: espécie, gênero e família Lythraceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -295,6 +298,10 @@
       {
         "tipo": "outro",
         "texto": "As flores abrem à noite, têm cheiro desagradável e derrubam as pétalas pela manhã."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na rua, precisa de calçada larga: Curitiba pede no mínimo 3 m para árvores do porte dela, e só onde não há fiação."
       }
     ],
     "citacoes": [
@@ -305,13 +312,17 @@
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "p. 448 (impressa 446), Características Silviculturais e Métodos de regeneração: não tolera baixas temperaturas nos primeiros 3 anos; evitar plantio puro a pleno sol em locais de geadas severas; p. 446 (impressa 444) e p. 450 (impressa 448): odor desagradável das flores, que abrem ao cair da noite e perdem as pétalas ao amanhecer"
+      },
+      {
+        "fonte_id": "curitiba-pmau-2026",
+        "local": "p. 143 (impressa 141), Quadro 6: dedaleiro, porte médio; p. 154 (impressa 152), Tabela 31: porte médio pede calçada de 3,0 m e não é admitido com fiação"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO conferindo cada citação no texto: luz (Carvalho p. 448; PPF CO p. 830), crescimento (Guia do Cerrado p. 252/823, Pott p. 185, PPF CO p. 831), calcada apta (SP Tabela 06 p. 32 — lista de calçada, grande porte, consagradas; Curitiba Quadro 6 p. 143 e Caderno de encargos p. 6 — plantio viário; os dois documentos de Curitiba contam como uma fonte), vaso_ou_chao, solo, propagacao (Manual de viveiro do Cerrado conferido no PDF da URL registrada: ficha 56, p. 88 = PDF p. 90), floracao_meses, frutificacao_meses, abelhas (uma_fonte mantido: PPF CO repete Carvalho/Sazima & Sazima 1975), alertas (resina: só PPF CO; frio/geada: Carvalho, repetido por PPF CO; odor e pétalas: Carvalho e PPF CO) e pets sem_relatos (ASPCA, listas de cães e gatos, e MSD baixadas hoje: Lafoensia ausente; da família Lythraceae só Lagerstroemia indica, na seção não tóxica da ASPCA; o 'dedaleira' do MSD é Digitalis purpurea, outra planta). Fotos: as 5 conferidas, todas mostram a planta (flores, frutos, copa), cc-by, iNaturalist, nome do catálogo (sem sinônimo). MUDANÇA: porte_m 10 → 12. DIVERGENTE: porte_m — Curitiba PMAU 2026 (Quadro 6 e p. 154) e Caderno de encargos: porte médio, 8-12 m; SP (Anexo II p. 102): 10-18 m, e a Tabela 06 de calçada a classifica como grande porte. Como a divergência afeta a indicação para calçada, usei o valor mais conservador compatível com as duas fontes (12 m, limite de Curitiba e dentro da faixa de SP), que trata a árvore como de grande porte (só calçadas largas, sem fiação), como faz SP. Na natureza: Carvalho 5-15 m (até 25 m), Guia do Cerrado 2-10 m, Pott 3-10 m. O Anexo I de SP (p. 68) está com colunas desalinhadas ('Magnólia amarela 7-10m' na linha de L. pacari) — não usado. Ajustados também textos de 'local' (Curitiba: a faixa 8-12 m vem da definição da p. 154, não do Quadro 6). Mantidos da extração: DIVERGENTE: sob_fiacao — Carvalho (p. 450, Milano 1984) e PPF CO (p. 828, Seneme et al. 2010) dizem que tolera/convive com a rede elétrica em Curitiba, mas o PMAU 2026 de Curitiba a classifica como porte médio, que não admite fiação (Tab. 31), e SP só admite grande porte sob rede com poda de condução — fica sem_dados. luz: o Guia do Cerrado se contradiz (p. 252 tolera sombra; p. 823 não); Carvalho e PPF CO dizem que tolera sombra média só na fase jovem. crescimento: Carvalho diz 'lento a moderado'. floracao_meses é a do Cerrado (MG/GO); varia por região (abr DF; abr-jun MT; abr-ago MS/Pantanal; fev-jul SP; out-mar PR; out-jan SC; nov-jan RS). frutificacao_meses: só o Manual de viveiro (coleta em savana ago-out); Carvalho e PPF CO dão outros períodos por região. aves sem_dados: beija-flores visitam o néctar (Pott p. 185; PPF CO p. 830), mas sem espécie nomeada; sementes dispersas pelo vento. rega, poda, frutifera sem fonte. Ameaçada: não consta em ameacadas.csv (só L. glyptocarpa EN e L. nummularifolia VU, outras espécies do gênero); Carvalho cita 'vulnerável em Mato Grosso' (lista estadual de 1995) e PPF CO (p. 832) 'pouco preocupante' (Flora do Brasil 2014), com extração de casca medicinal reduzindo populações — sem alerta. Invasora: nenhum registro achado (busca rápida na web sem resultado). Nenhuma fonte nova registrada. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente em 21/12/2026. CONFIRMADO conferindo cada citação no texto: luz (Carvalho p. 448; PPF CO p. 830), crescimento (Guia do Cerrado p. 252/823, Pott p. 185, PPF CO p. 831), calcada apta (SP Tabela 06 p. 32 — lista de calçada, grande porte, consagradas; Curitiba Quadro 6 p. 143 e Caderno de encargos p. 6 — plantio viário; os dois documentos de Curitiba contam como uma fonte), vaso_ou_chao, solo, propagacao (Manual de viveiro do Cerrado conferido no PDF da URL registrada: ficha 56, p. 88 = PDF p. 90), floracao_meses, frutificacao_meses, abelhas (uma_fonte mantido: PPF CO repete Carvalho/Sazima & Sazima 1975), alertas (resina: só PPF CO; frio/geada: Carvalho, repetido por PPF CO; odor e pétalas: Carvalho e PPF CO) e pets sem_relatos (ASPCA, listas de cães e gatos, e MSD baixadas hoje: Lafoensia ausente; da família Lythraceae só Lagerstroemia indica, na seção não tóxica da ASPCA; o 'dedaleira' do MSD é Digitalis purpurea, outra planta). Fotos: as 5 conferidas, todas mostram a planta (flores, frutos, copa), cc-by, iNaturalist, nome do catálogo (sem sinônimo). MUDANÇA: porte_m 10 → 12. DIVERGENTE: porte_m — Curitiba PMAU 2026 (Quadro 6 e p. 154) e Caderno de encargos: porte médio, 8-12 m; SP (Anexo II p. 102): 10-18 m, e a Tabela 06 de calçada a classifica como grande porte. Como a divergência afeta a indicação para calçada, usei o valor mais conservador compatível com as duas fontes (12 m, limite de Curitiba e dentro da faixa de SP), que trata a árvore como de grande porte (só calçadas largas, sem fiação), como faz SP. Na natureza: Carvalho 5-15 m (até 25 m), Guia do Cerrado 2-10 m, Pott 3-10 m. O Anexo I de SP (p. 68) está com colunas desalinhadas ('Magnólia amarela 7-10m' na linha de L. pacari) — não usado. Ajustados também textos de 'local' (Curitiba: a faixa 8-12 m vem da definição da p. 154, não do Quadro 6). Mantidos da extração: DIVERGENTE: sob_fiacao — Carvalho (p. 450, Milano 1984) e PPF CO (p. 828, Seneme et al. 2010) dizem que tolera/convive com a rede elétrica em Curitiba, mas o PMAU 2026 de Curitiba a classifica como porte médio, que não admite fiação (Tab. 31), e SP só admite grande porte sob rede com poda de condução — fica sem_dados. luz: o Guia do Cerrado se contradiz (p. 252 tolera sombra; p. 823 não); Carvalho e PPF CO dizem que tolera sombra média só na fase jovem. crescimento: Carvalho diz 'lento a moderado'. floracao_meses é a do Cerrado (MG/GO); varia por região (abr DF; abr-jun MT; abr-ago MS/Pantanal; fev-jul SP; out-mar PR; out-jan SC; nov-jan RS). frutificacao_meses: só o Manual de viveiro (coleta em savana ago-out); Carvalho e PPF CO dão outros períodos por região. aves sem_dados: beija-flores visitam o néctar (Pott p. 185; PPF CO p. 830), mas sem espécie nomeada; sementes dispersas pelo vento. rega, poda, frutifera sem fonte. Ameaçada: não consta em ameacadas.csv (só L. glyptocarpa EN e L. nummularifolia VU, outras espécies do gênero); Carvalho cita 'vulnerável em Mato Grosso' (lista estadual de 1995) e PPF CO (p. 832) 'pouco preocupante' (Flora do Brasil 2014), com extração de casca medicinal reduzindo populações — sem alerta. Invasora: nenhum registro achado (busca rápida na web sem resultado). Nenhuma fonte nova registrada. | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: Ribeiro et al. 2021 (UFMG, repositorio.ufmg.br/items/c7452c40-6e9e-4c7d-91c6-1a7f4597120d) viram sinais de possível dano ao fígado em camundongos obesos que receberam extrato da planta. alertas: incluída a largura mínima de calçada (Curitiba, Tabela 31), porque a árvore está como apta e é de porte médio a grande.\nÁrvores de rua (23/12/2026): DIVERGENTE: sob_fiacao — Clevelândia aceita a espécie sob a rede; ficou o valor mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "amarelinho",

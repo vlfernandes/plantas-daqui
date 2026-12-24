@@ -37,9 +37,24 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rbr-44919-eugenia-candolleana",
+        "local": "RBR 00044919, etiqueta de coleta (observações): arvoreta de cerca de 3 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "ibge-44164-eugenia-candolleana",
+        "local": "IBGE 00044164, etiqueta de coleta (observações): subarbusto de cerca de 1,70 m, heliófita (planta de sol), no Cerrado (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "rb-306639-eugenia-candolleana",
+        "local": "RB 00306639, etiqueta de coleta (observações): árvore de cerca de 4 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -170,18 +185,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 23/12/2026: Eugenia candolleana e o gênero Eugenia ausentes; de Myrtaceae só Eucalyptus aparece como tóxico (Callistemon como não tóxico)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (Abrus precatorius a Zamia pumila), consultada em 23/12/2026: Eugenia e outras Myrtaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -205,5 +211,5 @@
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão em 23/12/2026. Conferidos na fonte: porte_m, calcada, sob_fiacao, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, nome popular (Limeira, Alonso 2018 e Horto do Museu Nacional usam ameixa-da-mata) e as 5 fotos (frutos, ramos com frutos e tronco avermelhado). Mudou: luz rebaixada para sem_dados — o valor meia_sombra era deduzido do grupo sucessional (secundária inicial em Brandão, UFRPE; classificação conferida no artigo de 2009 do mesmo autor), e nenhuma fonte aceita diz a luz da espécie; só Wikipédia e páginas não aceitas falam em sol pleno. Sem luz, a ficha não fica curada. aves rebaixado para sem_dados — Alonso 2019 repete uma preferência geral por frutos escuros; o estudo citado (Gagetti et al. 2016) usou frutos artificiais de massinha e só lista a espécie em um apêndice (fruto preto, dispersão biótica), sem registro de ave. frutificacao_meses ganhou maio e uma segunda fonte; fica uma_fonte porque as duas só coincidem em abril. resumo: retirada a indicação sob fiação, por causa da divergência abaixo. propagacao: texto da citação corrigido. DIVERGENTE: porte_m — Limeira 4-7 m (usado o limite superior, 7 m); Alonso 2018 (citando Lorenzi) e Valdemarin 2024 3-6 m; Horto do Museu Nacional 2-4 m; Lourenço 2012 arbustos de 2-3 m na restinga. DIVERGENTE: sob_fiacao — Limeira lista a espécie para calçadas com fiação (p. 13), mas a mesma cartilha limita esse uso a 6 m (p. 4) e a lista inclui árvores médias e grandes; com 7 m, o site não a indica sob fios. DIVERGENTE: floracao_meses — Valdemarin novembro a março (ES, em parte plantas cultivadas); Alonso (citando Lorenzi) dezembro-janeiro; Lourenço abril (PB/RN). Outros nomes nas fontes: cambuí-roxo, murta, murtinha, cereja-roxa. Não consta em ameacadas.csv; não achei fonte que a trate como invasora.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/357936270, escolhida a olho entre as da ficha."
+  "revisao_notas": "Revisão em 23/12/2026. Conferidos na fonte: porte_m, calcada, sob_fiacao, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, pets, nome popular (Limeira, Alonso 2018 e Horto do Museu Nacional usam ameixa-da-mata) e as 5 fotos (frutos, ramos com frutos e tronco avermelhado). Mudou: luz rebaixada para sem_dados — o valor meia_sombra era deduzido do grupo sucessional (secundária inicial em Brandão, UFRPE; classificação conferida no artigo de 2009 do mesmo autor), e nenhuma fonte aceita diz a luz da espécie; só Wikipédia e páginas não aceitas falam em sol pleno. Sem luz, a ficha não fica curada. aves rebaixado para sem_dados — Alonso 2019 repete uma preferência geral por frutos escuros; o estudo citado (Gagetti et al. 2016) usou frutos artificiais de massinha e só lista a espécie em um apêndice (fruto preto, dispersão biótica), sem registro de ave. frutificacao_meses ganhou maio e uma segunda fonte; fica uma_fonte porque as duas só coincidem em abril. resumo: retirada a indicação sob fiação, por causa da divergência abaixo. propagacao: texto da citação corrigido. DIVERGENTE: porte_m — Limeira 4-7 m (usado o limite superior, 7 m); Alonso 2018 (citando Lorenzi) e Valdemarin 2024 3-6 m; Horto do Museu Nacional 2-4 m; Lourenço 2012 arbustos de 2-3 m na restinga. DIVERGENTE: sob_fiacao — Limeira lista a espécie para calçadas com fiação (p. 13), mas a mesma cartilha limita esse uso a 6 m (p. 4) e a lista inclui árvores médias e grandes; com 7 m, o site não a indica sob fios. DIVERGENTE: floracao_meses — Valdemarin novembro a março (ES, em parte plantas cultivadas); Alonso (citando Lorenzi) dezembro-janeiro; Lourenço abril (PB/RN). Outros nomes nas fontes: cambuí-roxo, murta, murtinha, cereja-roxa. Não consta em ameacadas.csv; não achei fonte que a trate como invasora.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/357936270, escolhida a olho entre as da ficha.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: no mesmo gênero, frutos maduros da uvaia intoxicaram e mataram ovinos, e a doença foi reproduzida em experimento (emmerich-2014-eugenia-uvalha-ovinos, resumo), e Morton 1987 (hort.purdue.edu/newcrop/morton/surinam_cherry.html, seção Toxicity) relata diarreia em cães que comeram pitangas inteiras. Nada achado sobre esta espécie.\nResgate (23/12/2026): luz sem_dados → sol_pleno, por etiquetas de herbário que chamam a planta de heliófila (três coletores citados; há ainda RB 00722774 e RB 00722762). DIVERGENTE: luz — RB 00722742 e RB 00722771 (Barros, Niterói-RJ, 2007) dizem ciófila, embora o mesmo coletor, na mesma trilha, tenha anotado heliófila em RB 00722762; RB 00408146 (Marquete, 2005) diz semi-heliófilo. Ficou o que vários coletores repetem; sombra só vem de um coletor e a meia-sombra de uma etiqueta."
 }

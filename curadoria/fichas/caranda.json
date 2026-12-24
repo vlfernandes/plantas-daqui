@@ -232,18 +232,9 @@
     "confianca": "uma_fonte"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats' (dogs-plant-list e cats-plant-list), baixadas e conferidas em 20/12/2026: Copernicia, carandá e caranday palm ausentes; as 'palmeiras' tóxicas listadas são cicadáceas (Cycas, Zamia)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página 'Plantas domésticas e ornamentais tóxicas para animais', baixada e conferida em 20/12/2026: Copernicia ausente; as palmeiras tóxicas citadas são cicadáceas (palmeira-sagu), não Arecaceae"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -288,7 +279,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Os cabos das folhas têm espinhos. Cuidado ao manusear e ao limpar folhas secas."
+        "texto": "Os cabos das folhas têm espinhos, que dificultam chegar perto da planta."
       }
     ],
     "citacoes": [
@@ -300,8 +291,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente em 20/12/2026. Confirmados nas fontes: Pott & Pott 1994 (p. 228 do PDF: 8–20 m, flor jul–nov, fruto fev–mai, fruto comestível, apícola-pólen, alimento de periquitos e araras, acúleos nos pecíolos, solo alcalino/salino, tolera cheia); EDP p. 89 (Relação nº 2, palmeiras para áreas verdes, estipe de porte médio, folhas em leque, frutos pretos); NParks (Full Sun, prefere sol mas tolera meia sombra, Moderate Water, Moderate growth, solo úmido bem drenado rico em matéria orgânica, resiste a seca e encharcamento, sementes germinam em 2–4 meses, máx. 25 m); COT 78 (flor jul–dez, fruto jan–mai, Abobral); BP 91 p. 18 (flor jul–nov); calendário Embrapa/MMA 2018 (listas de março, abril e maio); Ragusa-Netto & Fecchio 2006 (frutos importantes para Brotogeris chiriri e Nandayus nenday; pico de frutos mar–mai); CT 110 p. 1–2 (palmeiras só por semente). Pets: listas completas ASPCA (cães e gatos) baixadas em 20/12/2026 — Copernicia ausente (o único 'caranda' é Jacaranda procera); MSD — Copernicia ausente, palmeiras tóxicas citadas são cicadáceas; gênero sem parente tóxico conhecido → sem_relatos mantido. Alterado: texto do alerta de espinhos (tirada a recomendação 'plante longe de passagens', que a fonte não faz); local da citação Masetto 2012 (o resumo só cita 20/30 °C, não 30 °C). Não ameaçada (ausente em ameacadas.csv e na Portaria MMA 1.783/2026); sem registro de invasora fora da área natural em busca rápida; Pott & Pott chamam de 'invasora' no Nabileque, mas dentro da área nativa (fogo favorece o carandazal) — sem alerta. calcada sem_dados: o guia EDP indica só para áreas verdes, não para calçada, e nenhuma fonte diz apta ou não recomendada. Fotos conferidas (5, todas mostram a palmeira, licenças cc-by/cc0). DIVERGENTE: porte_m — guia EDP (p. 89) põe o carandá entre palmeiras de estipe de porte médio (10 m pela regra); na natureza 8–20 m, até 25 m (Pott & Pott 1994; Embrapa CT 110, p. 2; NParks). Floração: Pott & Pott e BP 91 dizem jul–nov, COT 78 (campo, 1992–1993) jul–dez; mantida a união 7–12. COT 78 e BP 91 são da Embrapa Pantanal como Pott & Pott; COT 78 contado como fonte distinta por ser monitoramento de campo próprio.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão independente em 20/12/2026. Confirmados nas fontes: Pott & Pott 1994 (p. 228 do PDF: 8–20 m, flor jul–nov, fruto fev–mai, fruto comestível, apícola-pólen, alimento de periquitos e araras, acúleos nos pecíolos, solo alcalino/salino, tolera cheia); EDP p. 89 (Relação nº 2, palmeiras para áreas verdes, estipe de porte médio, folhas em leque, frutos pretos); NParks (Full Sun, prefere sol mas tolera meia sombra, Moderate Water, Moderate growth, solo úmido bem drenado rico em matéria orgânica, resiste a seca e encharcamento, sementes germinam em 2–4 meses, máx. 25 m); COT 78 (flor jul–dez, fruto jan–mai, Abobral); BP 91 p. 18 (flor jul–nov); calendário Embrapa/MMA 2018 (listas de março, abril e maio); Ragusa-Netto & Fecchio 2006 (frutos importantes para Brotogeris chiriri e Nandayus nenday; pico de frutos mar–mai); CT 110 p. 1–2 (palmeiras só por semente). Pets: listas completas ASPCA (cães e gatos) baixadas em 20/12/2026 — Copernicia ausente (o único 'caranda' é Jacaranda procera); MSD — Copernicia ausente, palmeiras tóxicas citadas são cicadáceas; gênero sem parente tóxico conhecido → sem_relatos mantido. Alterado: texto do alerta de espinhos (tirada a recomendação 'plante longe de passagens', que a fonte não faz); local da citação Masetto 2012 (o resumo só cita 20/30 °C, não 30 °C). Não ameaçada (ausente em ameacadas.csv e na Portaria MMA 1.783/2026); sem registro de invasora fora da área natural em busca rápida; Pott & Pott chamam de 'invasora' no Nabileque, mas dentro da área nativa (fogo favorece o carandazal) — sem alerta. calcada sem_dados: o guia EDP indica só para áreas verdes, não para calçada, e nenhuma fonte diz apta ou não recomendada. Fotos conferidas (5, todas mostram a palmeira, licenças cc-by/cc0). DIVERGENTE: porte_m — guia EDP (p. 89) põe o carandá entre palmeiras de estipe de porte médio (10 m pela regra); na natureza 8–20 m, até 25 m (Pott & Pott 1994; Embrapa CT 110, p. 2; NParks). Floração: Pott & Pott e BP 91 dizem jul–nov, COT 78 (campo, 1992–1993) jul–dez; mantida a união 7–12. COT 78 e BP 91 são da Embrapa Pantanal como Pott & Pott; COT 78 contado como fonte distinta por ser monitoramento de campo próprio.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: folhas de outra Copernicia, a carnaúba (C. prunifera), mataram bovinos e caprinos (andrade-2008-copernicia-prunifera-ruminantes, p. 396); não achei relato para o carandá. alertas: saiu o conselho sobre limpar folhas secas, que a fonte não dá.",
   "nomes_populares": [
     {
       "nome": "carandeiro",

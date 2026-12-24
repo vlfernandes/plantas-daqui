@@ -92,9 +92,21 @@
       {
         "fonte_id": "rio-fpj-norma-plantio-anexos",
         "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas de logradouros públicos), Porte Médio (acima de 5 a 10 m), PDF p. 10: Jacaranda micrantha (nome vulgar carobinha) (tabela em imagem, conferida na página renderizada)"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 2), item 53: calçada de até 3 m, sem rede elétrica aérea"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 56: Anexo 01, espécies adequadas para calçadas: porte médio a grande, permitida: sim"
+      },
+      {
+        "fonte_id": "campo-bom-plano-arborizacao",
+        "local": "PDF p. 90: Anexo II, lista de espécies: aplicação em passeio público (PP)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": false,
@@ -102,9 +114,13 @@
       {
         "fonte_id": "caraguatatuba-cartilha-arborizacao",
         "local": "p. 14, Tabela 4 (Espécies de grande porte): Caroba/Jacaranda micrantha, para avenidas e praças sem rede elétrica"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 2), item 53: indicada só na coluna sem rede elétrica aérea"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -188,18 +204,9 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães (dogs-plant-list) e para gatos (cats-plant-list), consultadas em 23/12/2026: Jacaranda micrantha ausente; o gênero aparece só na seção 'Non-Toxic' (Jacaranda procera)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: espécie, gênero Jacaranda e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -228,13 +235,27 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Fica muito alta, até 25 m: há prefeitura que só aceita árvores grandes em praças, e esta em avenidas e praças sem rede elétrica."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "sp-viveiros-arvores-c-cocao",
+        "local": "ficha técnica Carobão (Jacaranda micrantha): altura 10-25 m"
+      },
+      {
+        "fonte_id": "caraguatatuba-cartilha-arborizacao",
+        "local": "p. 14, Tabela 4 (grande porte): Jacaranda micrantha, para avenidas e praças sem rede elétrica; p. 17, Tabela 6: porte grande, plantio somente em praças"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Todas as citações foram abertas e conferidas: Embrapa Espécies Arbóreas v1 (p. 353-357 impressas), Guia de mudas (p. 43 impressa), ficha do viveiro da Prefeitura de SP, cartilha de Caraguatatuba (p. 11, 14 e 17), resumo de Rego et al. e Anexo VII da Portaria FPJ 003/2025 do Rio (página em imagem, renderizada: Tabela 1, 'Espécies para plantio em calçadas de logradouros públicos', porte médio, floração ago/set). MUDANÇAS: (1) frutificacao_meses de [6, 7, 8, 9] para [7, 8, 9], os meses comuns às duas fontes, mesmo critério da floração; junho só aparece na Embrapa (RS/SC). (2) Fotos: a 215335022 (galhos em contraluz) foi trocada pela 215334946, da mesma observação, que mostra ramo com folhas e frutos verdes. pets: lidas as listas completas da ASPCA para cães e para gatos (J. micrantha ausente; Jacaranda procera e Incarvillea delavayi, as únicas Bignoniaceae, estão na parte não tóxica) e a tabela do Manual MSD (sem Jacaranda nem Bignoniaceae); sem_relatos mantido. Nome: 'carobão' é o nome usado pela Embrapa v1 e pela Prefeitura de SP, e aparece no Guia de mudas; não é principal de outra ficha ('caroba' é o de Jacaranda cuspidifolia, 'carobinha' o de J. puberula). tipo árvore confere com a Flora do Brasil. DIVERGENTE: calcada — o Rio a lista para calçadas, como porte médio; Caraguatatuba a indica para avenidas e praças sem rede elétrica, mas a Tabela 6 da mesma cartilha (p. 17) diz que porte grande se planta somente em praças. Mantida apta pela indicação explícita do Rio para a espécie; com porte de 25 m o site só a sugere em calçada de 5 m ou mais e sem fio. DIVERGENTE: porte_m — viveiro da Prefeitura de SP 10-25 m (usado o limite superior, maior valor entre as fontes urbanas); Rio acima de 5 a 10 m; Caraguatatuba grande porte (acima de 12 m); Embrapa v1 e Guia de mudas 10-20 m, até 30 m; Rego et al. 3-10 m. DIVERGENTE: floracao_meses — Embrapa v1 dá agosto em SP e janeiro no PR; Rio ago/set; ficou out-dez, comum às duas fontes citadas. DIVERGENTE: frutificacao_meses — Embrapa v1 dá junho a setembro em RS/SC e outubro em SP; Rego et al. dispersão em janeiro e fevereiro (PR). crescimento segue sem_dados: o Guia de mudas diz rápido só em viveiro, a Apremavi diz médio só para a muda, a Embrapa fala em bom crescimento inicial em altura, e estudo da UTFPR (CONTECC 2024) mediu 0,7 m/ano em 4 árvores, sem dar categoria. Propagação: a Embrapa (p. 356) relata raízes em estacas com AIB e rebrota do toco, sem recomendar esses métodos; não incluídos. abelhas: uma_fonte, porque Rego et al. e o v1 são da mesma Embrapa Florestas; nenhuma identifica as espécies. alertas: ausente de ameacadas.csv (Portaria MMA 1.783/2026); a Embrapa v1 p. 356 relata que ficou pouco frequente no Alto Uruguai (RS). Uma busca rápida não achou relato de invasão. Fotos: 5 fotos de 3 observações do iNaturalist (411087217 e 126882456, Misiones, Argentina; 76280392, Chapecó-SC), com grau de pesquisa e licença conferidos na API e vistas uma a uma; a primeira mostra flores e folhas na árvore.",
+  "revisao_notas": "Revisão independente (23/12/2026). Todas as citações foram abertas e conferidas: Embrapa Espécies Arbóreas v1 (p. 353-357 impressas), Guia de mudas (p. 43 impressa), ficha do viveiro da Prefeitura de SP, cartilha de Caraguatatuba (p. 11, 14 e 17), resumo de Rego et al. e Anexo VII da Portaria FPJ 003/2025 do Rio (página em imagem, renderizada: Tabela 1, 'Espécies para plantio em calçadas de logradouros públicos', porte médio, floração ago/set). MUDANÇAS: (1) frutificacao_meses de [6, 7, 8, 9] para [7, 8, 9], os meses comuns às duas fontes, mesmo critério da floração; junho só aparece na Embrapa (RS/SC). (2) Fotos: a 215335022 (galhos em contraluz) foi trocada pela 215334946, da mesma observação, que mostra ramo com folhas e frutos verdes. pets: lidas as listas completas da ASPCA para cães e para gatos (J. micrantha ausente; Jacaranda procera e Incarvillea delavayi, as únicas Bignoniaceae, estão na parte não tóxica) e a tabela do Manual MSD (sem Jacaranda nem Bignoniaceae); sem_relatos mantido. Nome: 'carobão' é o nome usado pela Embrapa v1 e pela Prefeitura de SP, e aparece no Guia de mudas; não é principal de outra ficha ('caroba' é o de Jacaranda cuspidifolia, 'carobinha' o de J. puberula). tipo árvore confere com a Flora do Brasil. DIVERGENTE: calcada — o Rio a lista para calçadas, como porte médio; Caraguatatuba a indica para avenidas e praças sem rede elétrica, mas a Tabela 6 da mesma cartilha (p. 17) diz que porte grande se planta somente em praças. Mantida apta pela indicação explícita do Rio para a espécie; com porte de 25 m o site só a sugere em calçada de 5 m ou mais e sem fio. DIVERGENTE: porte_m — viveiro da Prefeitura de SP 10-25 m (usado o limite superior, maior valor entre as fontes urbanas); Rio acima de 5 a 10 m; Caraguatatuba grande porte (acima de 12 m); Embrapa v1 e Guia de mudas 10-20 m, até 30 m; Rego et al. 3-10 m. DIVERGENTE: floracao_meses — Embrapa v1 dá agosto em SP e janeiro no PR; Rio ago/set; ficou out-dez, comum às duas fontes citadas. DIVERGENTE: frutificacao_meses — Embrapa v1 dá junho a setembro em RS/SC e outubro em SP; Rego et al. dispersão em janeiro e fevereiro (PR). crescimento segue sem_dados: o Guia de mudas diz rápido só em viveiro, a Apremavi diz médio só para a muda, a Embrapa fala em bom crescimento inicial em altura, e estudo da UTFPR (CONTECC 2024) mediu 0,7 m/ano em 4 árvores, sem dar categoria. Propagação: a Embrapa (p. 356) relata raízes em estacas com AIB e rebrota do toco, sem recomendar esses métodos; não incluídos. abelhas: uma_fonte, porque Rego et al. e o v1 são da mesma Embrapa Florestas; nenhuma identifica as espécies. alertas: ausente de ameacadas.csv (Portaria MMA 1.783/2026); a Embrapa v1 p. 356 relata que ficou pouco frequente no Alto Uruguai (RS). Uma busca rápida não achou relato de invasão. Fotos: 5 fotos de 3 observações do iNaturalist (411087217 e 126882456, Misiones, Argentina; 76280392, Chapecó-SC), com grau de pesquisa e licença conferidos na API e vistas uma a uma; a primeira mostra flores e folhas na árvore.\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: a UC ANR (Universidade da Califórnia, 'Plant Safely', ucanr.edu/node/139628) diz que todas as partes de Jacaranda mimosifolia, do mesmo gênero, são tóxicas se ingeridas (lido no trecho da busca; a página devolveu erro 403); a ASPCA dá J. procera como não tóxica. DIVERGENTE: pets. (2) alerta novo de porte, porque calcada segue apta pela lista do Rio e a cartilha de Caraguatatuba só aceita porte grande em praças; nenhuma fonte dá a largura para esta espécie.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor.",
   "nomes_populares": [
     {
       "nome": "caixeta",

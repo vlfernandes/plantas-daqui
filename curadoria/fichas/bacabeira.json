@@ -251,13 +251,31 @@
     "confianca": "sem_dados"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Os cachos são bem pesados e podem cair na hora da colheita."
+      },
+      {
+        "tipo": "outro",
+        "texto": "O fruto é comido depois de cozido ou batido em bebida, como o açaí. Bacaba contaminada já foi ligada a surtos de doença de Chagas no Brasil."
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "shanley-frutiferas-amazonia",
+        "local": "Bacaba (Cymerys), p. 179 (PDF p. 181): cachos pesados, que podem cair facilmente; fruto comestível cozido ou como vinho"
+      },
+      {
+        "fonte_id": "santos-2018-chagas-para",
+        "local": "Introdução: surtos de doença de Chagas aguda por alimentos contaminados, entre eles açaí e bacaba"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "revisão independente (21/12/2026): nenhum valor alterado. Conferido na fonte: Shanley/Cymerys p. 177–180 (luz, solo, crescimento lento, flor jun–ago e fruto dez–abr no Pará, uso do fruto, tucano/papagaio/jacu); PPF Norte cap. Alimentícias p. 395, 398, 399, 401, 402, 406 impressas (= PDF p. 2, 5, 6, 8, 9, 13 do extrato Embrapa) e folder Embrapa RO 2005 (baixado: tronco até 20 m, propagação por sementes, vinho com farinha e açúcar). luz mantida confirmado: o trecho do PPF p. 401 é atribuído a Andrade 2001 e o de Shanley a FAO 1987/Clay & Clement 1993, livros e grupos distintos; ambos dizem que tolera sombra mas cresce/prefere áreas abertas — mantido só sol_pleno, sem deduzir meia_sombra. solo: argiloso e não alagado nas duas fontes; 'bem drenado' só no PPF. aves mantida uma_fonte (PPF p. 402 cita Cymerys 2005). crescimento uma_fonte (Shanley fala do crescimento após a germinação; RBAS 2018 só diz germinação lenta e desigual, não usado). pets: listas ASPCA cães e gatos baixadas em 21/12/2026 — Oenocarpus/Jessenia/bacaba ausente; as 'palms' tóxicas são cicadáceas, Cordyline e Schefflera, nenhuma Arecaceae; MSD-Vet: ausente (palmeiras citadas = Cycas, Zamia); gênero sem parente tóxico conhecido → sem_relatos mantido. DIVERGENTE: porte_m — sem manual de arborização urbana com Oenocarpus (calcada-especies.csv sem registro); valor de 20 m é altura na natureza (Embrapa RO até 20 m; PPF 7–22 m); Shanley: frutifica com 3–4 m. calcada sem_dados mantido (PPF p. 401 cita arborização de praças, ruas e avenidas e p. 404 'arborização', mas não é manual de arborização nem fala em calçada). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1783/2026 da biblioteca. Invasora: nada encontrado para O. bacaba (só análise de risco no Havaí para a parente O. bataua, não aplicável). Observação sem alerta: folder Embrapa RO recomenda cautela no consumo do vinho pelo alto teor de óleo; Shanley p. 179 diz que os cachos são pesados. Fotos: as 5 conferidas, todas mostram a palmeira (tronco, cachos, copa), licenças cc0/cc-by, nome do catálogo (sem sinônimo). resumo e nome popular conferidos.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "revisão independente (21/12/2026): nenhum valor alterado. Conferido na fonte: Shanley/Cymerys p. 177–180 (luz, solo, crescimento lento, flor jun–ago e fruto dez–abr no Pará, uso do fruto, tucano/papagaio/jacu); PPF Norte cap. Alimentícias p. 395, 398, 399, 401, 402, 406 impressas (= PDF p. 2, 5, 6, 8, 9, 13 do extrato Embrapa) e folder Embrapa RO 2005 (baixado: tronco até 20 m, propagação por sementes, vinho com farinha e açúcar). luz mantida confirmado: o trecho do PPF p. 401 é atribuído a Andrade 2001 e o de Shanley a FAO 1987/Clay & Clement 1993, livros e grupos distintos; ambos dizem que tolera sombra mas cresce/prefere áreas abertas — mantido só sol_pleno, sem deduzir meia_sombra. solo: argiloso e não alagado nas duas fontes; 'bem drenado' só no PPF. aves mantida uma_fonte (PPF p. 402 cita Cymerys 2005). crescimento uma_fonte (Shanley fala do crescimento após a germinação; RBAS 2018 só diz germinação lenta e desigual, não usado). pets: listas ASPCA cães e gatos baixadas em 21/12/2026 — Oenocarpus/Jessenia/bacaba ausente; as 'palms' tóxicas são cicadáceas, Cordyline e Schefflera, nenhuma Arecaceae; MSD-Vet: ausente (palmeiras citadas = Cycas, Zamia); gênero sem parente tóxico conhecido → sem_relatos mantido. DIVERGENTE: porte_m — sem manual de arborização urbana com Oenocarpus (calcada-especies.csv sem registro); valor de 20 m é altura na natureza (Embrapa RO até 20 m; PPF 7–22 m); Shanley: frutifica com 3–4 m. calcada sem_dados mantido (PPF p. 401 cita arborização de praças, ruas e avenidas e p. 404 'arborização', mas não é manual de arborização nem fala em calçada). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1783/2026 da biblioteca. Invasora: nada encontrado para O. bacaba (só análise de risco no Havaí para a parente O. bataua, não aplicável). Observação sem alerta: folder Embrapa RO recomenda cautela no consumo do vinho pelo alto teor de óleo; Shanley p. 179 diz que os cachos são pesados. Fotos: as 5 conferidas, todas mostram a palmeira (tronco, cachos, copa), licenças cc0/cc-by, nome do catálogo (sem sinônimo). resumo e nome popular conferidos. Auditoria de risco (23/12/2026): alertas, antes sem_dados: incluídos o peso dos cachos, a forma de comer o fruto (Shanley) e a doença de Chagas por bacaba contaminada (Santos et al. 2018). pets sem_relatos mantido: busca própria sem relato de toxicidade em Oenocarpus.",
   "nomes_populares": [
     {
       "nome": "bacaba-de-azeite",

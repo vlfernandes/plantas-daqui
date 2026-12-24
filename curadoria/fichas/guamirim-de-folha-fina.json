@@ -3,7 +3,7 @@
   "nome": "Myrcia splendens",
   "nome_popular_principal": "guamirim-de-folha-fina",
   "tipo": "arvore",
-  "resumo": "Arvoreta da família da pitanga, de folhas finas e pontudas e brotos avermelhados, que ocorre em quase todo o Brasil. Fica pequena e cresce depressa, por isso é indicada para calçadas estreitas e até sob a fiação. As flores brancas atraem abelhas e os frutinhos vermelhos a roxos alimentam muitas aves.",
+  "resumo": "Arvoreta da família da pitanga, de folhas finas e pontudas e brotos avermelhados, que ocorre em quase todo o Brasil. Fica pequena e cresce depressa, por isso é indicada para ruas; sob a fiação, os guias discordam. As flores brancas atraem abelhas e os frutinhos vermelhos a roxos alimentam muitas aves.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378217269/medium.jpeg",
@@ -115,47 +115,47 @@
     "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo I 'Lista de árvores – espécies indicadas para arborização de calçada', PDF p. 65 e 68 (impressas 67 e 70); Tabela 04, PDF p. 29 (impressa 31): Myrcia rostrata, potencial, pequeno porte"
-      },
-      {
         "fonte_id": "embrapa-arboreas-v3",
         "local": "p. 279, Produtos e Utilizações, Paisagístico: indicada para arborização urbana, principalmente em ruas estreitas (cita Lorenzi 1998)"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica para calçadas de 1,9 m ou mais"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 1), item 33: calçada de até 3 m, sem rede elétrica aérea"
+      },
+      {
+        "fonte_id": "cubatao-plano-arborizacao",
+        "local": "p. 63: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
+      },
+      {
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "p. 4: Tabela B.1, espécies para calçadas dos tipos 3 e 4"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": true,
+    "valor": false,
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v3",
-        "local": "p. 279, Paisagístico: indicada para ruas estreitas e sob redes elétricas (cita Lorenzi 1998)"
-      },
-      {
-        "fonte_id": "fortaleza-manual-arborizacao-2020",
-        "local": "p. 114-115, item 6.8.5 Rede elétrica e Tabela 11: sob a rede elétrica devem ser usadas espécies de pequeno porte; p. 68: passeios sob a rede (1,50 a 3,00 m) só pequeno porte; espécie listada como pequeno porte na Tabela 12, p. 120"
-      },
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "Tabela 02, PDF p. 25: sob rede aérea convencional admite porte P (pequeno) ou G conduzido; espécie de porte pequeno no Anexo I, PDF p. 68"
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (PDF p. 1), item 33: indicada só na coluna sem rede elétrica aérea"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo I, PDF p. 68: indicada para plantio em calçada"
-      },
-      {
         "fonte_id": "embrapa-arboreas-v3",
         "local": "p. 279, Características Silviculturais: recomendado plantio misto (em campo)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -339,8 +339,8 @@
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026: conferi cada citação na fonte. Confirmados: luz (Carvalho p. 279 heliófila; UFSC p. 16 áreas ensolaradas), porte_m 8 m (SP Anexo I, PDF p. 68, 4-8 m), crescimento, calçada (SP Anexo I = lista de calçada, PDF p. 65/68; Carvalho p. 279 indica para ruas estreitas), sob_fiacao, solo, propagação, floração, frutificação, abelhas, aves (as 12 primeiras em Carvalho p. 276; todas as 17 no ATLANTIC-FRUGIVORY, conferido no conjunto de dados), alertas (Myrcia rostrata é sinônimo na Flora do Brasil). Mudanças: calcada — tirei a citação do Manual de Fortaleza, porque a Tabela 12 (p. 120) lista espécies indicadas para plantio na cidade, sem dizer explicitamente calçada; continua confirmado com SP e Carvalho. sob_fiacao — corrigi o local de Fortaleza (p. 114-115, Tabela 11). aves — corrigi o local do ATLANTIC-FRUGIVORY (40 espécies de aves; Bufalo et al. 2016 é só de mamíferos). pets: conferi as listas completas da ASPCA para cães e para gatos (22/12/2026): Myrcia e M. splendens/M. rostrata ausentes; de Myrtaceae só Eucalyptus aparece como tóxico e Callistemon como não tóxico; no MSD (tabela de plantas tóxicas para animais) não há nenhuma Myrtaceae; Myrcia não é gênero de planta tóxica conhecida → sem_relatos mantido. DIVERGENTE: porte_m — 8 m = topo da faixa 4-8 m do Manual de SP; Fortaleza a põe em pequeno porte, que define como até 5 m (p. 11); na natureza 2 a 4 m quando adulta (Recomposição Cerrado p. 728) e as maiores até 10,5 m (Carvalho p. 275). DIVERGENTE: luz — Recomposição Cerrado (p. 728) marca 'tolerância à sombra: sim'; Carvalho (heliófila) e UFSC (áreas ensolaradas) indicam sol; mantido só sol_pleno. Nome: 'guamirim-de-folha-fina' no Guia do Cerrado (p. 728), Manual de SP e Carvalho (Paraná); Fortaleza usa 'viuvinha'. frutifera sem_dados (o Guia do Cerrado diz uso 'alimentício' sem dizer se é para pessoas). Não consta em ameacadas.csv nem na Portaria MMA; busca rápida na web não achou registro de invasora nem de toxicidade. Fotos (5, iNaturalist, cc-by/cc-by-sa) conferidas: todas mostram a planta.",
+  "revisado_em": "2026-12-23",
+  "revisao_notas": "Revisão 22/12/2026: conferi cada citação na fonte. Confirmados: luz (Carvalho p. 279 heliófila; UFSC p. 16 áreas ensolaradas), porte_m 8 m (SP Anexo I, PDF p. 68, 4-8 m), crescimento, calçada (SP Anexo I = lista de calçada, PDF p. 65/68; Carvalho p. 279 indica para ruas estreitas), sob_fiacao, solo, propagação, floração, frutificação, abelhas, aves (as 12 primeiras em Carvalho p. 276; todas as 17 no ATLANTIC-FRUGIVORY, conferido no conjunto de dados), alertas (Myrcia rostrata é sinônimo na Flora do Brasil). Mudanças: calcada — tirei a citação do Manual de Fortaleza, porque a Tabela 12 (p. 120) lista espécies indicadas para plantio na cidade, sem dizer explicitamente calçada; continua confirmado com SP e Carvalho. sob_fiacao — corrigi o local de Fortaleza (p. 114-115, Tabela 11). aves — corrigi o local do ATLANTIC-FRUGIVORY (40 espécies de aves; Bufalo et al. 2016 é só de mamíferos). pets: conferi as listas completas da ASPCA para cães e para gatos (22/12/2026): Myrcia e M. splendens/M. rostrata ausentes; de Myrtaceae só Eucalyptus aparece como tóxico e Callistemon como não tóxico; no MSD (tabela de plantas tóxicas para animais) não há nenhuma Myrtaceae; Myrcia não é gênero de planta tóxica conhecida → sem_relatos mantido. DIVERGENTE: porte_m — 8 m = topo da faixa 4-8 m do Manual de SP; Fortaleza a põe em pequeno porte, que define como até 5 m (p. 11); na natureza 2 a 4 m quando adulta (Recomposição Cerrado p. 728) e as maiores até 10,5 m (Carvalho p. 275). DIVERGENTE: luz — Recomposição Cerrado (p. 728) marca 'tolerância à sombra: sim'; Carvalho (heliófila) e UFSC (áreas ensolaradas) indicam sol; mantido só sol_pleno. Nome: 'guamirim-de-folha-fina' no Guia do Cerrado (p. 728), Manual de SP e Carvalho (Paraná); Fortaleza usa 'viuvinha'. frutifera sem_dados (o Guia do Cerrado diz uso 'alimentício' sem dizer se é para pessoas). Não consta em ameacadas.csv nem na Portaria MMA; busca rápida na web não achou registro de invasora nem de toxicidade. Fotos (5, iNaturalist, cc-by/cc-by-sa) conferidas: todas mostram a planta.\nAuditoria de risco (23/12/2026): calcada segue apta, mas confirmado → uma_fonte: o manual de SP só a lista entre as 'potenciais' (espécies a testar), que não sustentam apta; fica Embrapa (Carvalho, v. 3, p. 279), que a indica para arborização urbana em ruas estreitas. A mesma citação de SP saiu de sob_fiacao e de vaso_ou_chao (este → uma_fonte), e o resumo diz agora 'ruas estreitas', como a fonte. pets sem_relatos mantido: a busca não achou caso nem dano em animal no gênero; a Embrapa registra saponinas na casca e no lenho, sem falar em toxicidade.\nÁrvores de rua (23/12/2026): sob_fiacao: true → false, por Joinville. DIVERGENTE: sob_fiacao — Museu Goeldi aceita a espécie sob a rede; ficou o valor mais cauteloso. Resumo ajustado: dizia que servia sob a fiação.",
   "nomes_populares": [
     {
       "nome": "guamirim",
