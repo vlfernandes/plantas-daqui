@@ -1,4 +1,5 @@
 ---
+import { url } from '../lib/rotas';
 import { ClientRouter } from 'astro:transitions';
 import '@fontsource-variable/sofia-sans-condensed/wght.css';
 import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
@@ -56,6 +57,9 @@ const urlCanonica =
     {urlCanonica && !semIndice && <link rel="canonical" href={urlCanonica} />}
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#e2ebf0" />
+    <link rel="icon" href={url('favicon.ico')} sizes="48x48" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url('apple-touch-icon.png')} />
     <MetaSocial titulo={titulo} descricao={descricao} endereco={urlCanonica} imagem={imagem} />
     {dados && <script is:inline type="application/ld+json" set:html={serializar(dados)} />}
     <link rel="preload" href={fonteTitulo} as="font" type="font/woff2" crossorigin />
