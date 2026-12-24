@@ -1,0 +1,73 @@
+# Rodada 7, seleção A (Caatinga e Nordeste), lote 03. Trepadeiras de flor para cerca e treliça, e uma palmeira pequena.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie. Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 82879
+    nome: Centrosema virginianum
+    nome_popular: "jetirana"
+    tipo: trepadeira
+    bioma: Caatinga
+    motivos: [ornamental]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 302
+    fotos_livres_brasil: 57
+    porque: "Trepadeira fina de flor lilás virada para cima, presente nos seis estados."
+    alerta: "Jetirana também é nome de Ipomoea. Fácil de confundir com Centrosema brasilianum e com Clitoria. Nome: Plantas para o Futuro Nordeste, p. 511 do PDF."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/centrosema-virginianum/", titulo: "NC State Extension Gardener Plant Toolbox", local: "Light: Full sun, Partial Shade; 'twining around vertical structures. If grown without supports, it will sprawl over the ground'", sustenta: [luz, suporte]}
+  - id: 20883
+    nome: Cardiospermum corindum
+    nome_popular: "balãozinho"
+    tipo: trepadeira
+    bioma: Caatinga
+    motivos: [ornamental]
+    estados_fracos: [RN, PI, PB, AL, CE]
+    fotos_livres: 431
+    fotos_livres_brasil: 24
+    porque: "Trepadeira de gavinha com fruto inflado como um balão, para treliça ou cerca."
+    alerta: "A NC State avisa que pode se espalhar demais. Fácil de confundir com C. halicacabum e C. grandiflorum."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/cardiospermum-corindum/", titulo: "NC State Extension Gardener Plant Toolbox", local: "Light: Full sun; 'Use on a trellis, fence, or with care on larger trees'", sustenta: [luz, suporte]}
+      - {url: "https://www.fnps.org/plant/cardiospermum-corindum", titulo: "FNPS Plant Database (sociedade de plantas nativas da Flórida)", local: "Light: Full Sun; Form: Vine", sustenta: [luz]}
+  - id: 7041
+    nome: Ipomoea hederifolia
+    nome_popular: "jitirana-vermelha"
+    tipo: trepadeira
+    bioma: Caatinga
+    motivos: [ornamental, aves]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 409
+    fotos_livres_brasil: 72
+    porque: "Trepadeira anual de flor vermelha em tubo, para cerca ou treliça."
+    alerta: "Anual, semeia-se sozinha e é mato em lavoura. As sementes do gênero podem ser tóxicas: conferir. Separar de I. quamoclit, de folha em fios."
+    fontes:
+      - {url: "https://www.fnps.org/plant/ipomoea-hederifolia", titulo: "FNPS Plant Database (sociedade de plantas nativas da Flórida)", local: "Light: Full Sun, Part Sun; Recommended Uses: 'Grow on fence or trellis'; Size: to 10 ft", sustenta: [luz, suporte]}
+  - id: 7056
+    nome: Ipomoea quamoclit
+    nome_popular: "esqueleto (cardeal)"
+    tipo: trepadeira
+    bioma: Caatinga
+    motivos: [ornamental, aves]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 263
+    fotos_livres_brasil: 59
+    porque: "Trepadeira anual de folha em fios e flor vermelha em estrela, para sol pleno."
+    alerta: "Tóxica para cães, gatos e cavalos, segundo a NC State. Semeia-se sozinha e se espalha depressa. Parte das fontes a trata como mexicana; a Flora do Brasil a dá como nativa."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/ipomoea-quamoclit/", titulo: "NC State Extension Gardener Plant Toolbox", local: "Light: Full sun; 'requires support to grow upright'; 'It can be used on trellises'", sustenta: [luz, suporte]}
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/6/1/6193", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Water Preference: Moderate Water; 'climbing by twining its flexible stems around physical supports'", sustenta: [luz, rega, suporte]}
+  - id: 15746
+    nome: Syagrus schizophylla
+    nome_popular: "aricuriroba"
+    tipo: palmeira
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [ornamental, frutifera]
+    estados_fracos: [SE, AL]
+    fotos_livres: 6
+    fotos_livres_brasil: 6
+    porque: "Palmeira de 3,5 a 4,5 m do litoral de Alagoas e Sergipe, que aguenta seca e sal."
+    alerta: "Espinhos curvos na base das folhas. O NParks diz que o fruto maduro se come cru. Poucas fotos livres. Não é da Caatinga."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3345", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun, Semi-Shade; Water Preference: Moderate Water, Little Water; Maximum Height 3.5 m to 4.5 m", sustenta: [luz, rega, porte]}

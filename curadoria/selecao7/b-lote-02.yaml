@@ -1,0 +1,74 @@
+# Rodada 7, seleção B, lote 02. Ervas de folhagem e flor para meia-sombra, canteiro e vaso.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa, contadas no GBIF (base do iNaturalist): até 300 observações do mundo e até 600 do Brasil.
+# sustenta = o que cada fonte diz da espécie (luz, rega, porte, suporte). Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 23282
+    nome: Heliconia marginata
+    nome_popular: "pacova (cana-de-macaco)"
+    tipo: erva
+    bioma: Pantanal
+    motivos: [ornamental]
+    estados_fracos: [AC, AM]
+    fotos_livres: 31
+    fotos_livres_brasil: 0
+    porque: "Helicônia de cacho pendente que forma os pacovais na beira dos rios do Pantanal."
+    alerta: "Passa de 1 a 4 m: é para canteiro, não vaso. Cana-de-macaco também é nome de Costus. Nenhuma foto livre é do Brasil."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/0/2081", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Semi-Shade, Full Sun; Water Preference: Occasional Misting, Lots of Water; até 4 m", sustenta: [luz, rega]}
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/8/1/8141", titulo: "Flora & Fauna Web, NParks (Singapura), cultivar 'Lutea'", local: "Cultivation: solo úmido e drenado, sol pleno ou meia-sombra; Water Preference: Lots of Water", sustenta: [luz, rega]}
+      - {fonte_id: embrapa-plantas-do-pantanal-1994, local: "p. 124 do PDF: nomes pacova e cana-de-macaco; 1 a 2 m; tolera meia sombra (ecologia)", sustenta: []}
+  - id: 23283
+    nome: Heliconia metallica
+    nome_popular: "sororoquinha"
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental, vaso]
+    estados_fracos: [AC, AM]
+    fotos_livres: 62
+    fotos_livres_brasil: 0
+    porque: "Helicônia baixa, de folha com brilho e verso arroxeado, para canteiro de sombra ou vaso."
+    alerta: "No Brasil a Flora só a dá para dois estados, entre eles o AC. As páginas do NParks são da forma verde e do cultivar anão. Nenhuma foto livre é do Brasil."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/8/0/8034", titulo: "Flora & Fauna Web, NParks (Singapura), forma verde", local: "Light Preference: Semi-Shade; Water Preference: Moderate Water, Occasional Misting; até 1,5 m", sustenta: [luz, rega]}
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5732", titulo: "Flora & Fauna Web, NParks (Singapura), cultivar 'Dwarf Purple'", local: "Light Preference: Semi-Shade, Full Shade; Water Preference: Lots of Water, Moderate Water; Container Planting", sustenta: [luz, rega]}
+  - id: 139192
+    nome: Goeppertia villosa
+    nome_popular: ""
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental, vaso]
+    estados_fracos: [RR, AC, TO, SE, PI]
+    fotos_livres: 29
+    fotos_livres_brasil: 13
+    porque: "Parente das calateias, de folha verde manchada e flor amarela, até 80 cm, para vaso na sombra."
+    alerta: "Sem nome popular na Flora nem na fonte. Nomes antigos: Calathea villosa."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/5/3/5317", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Semi-Shade, Full Shade; Water Preference: Moderate Water, Occasional Misting; Container Planting", sustenta: [luz, rega]}
+  - id: 138988
+    nome: Goeppertia loeseneri
+    nome_popular: ""
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental]
+    estados_fracos: [AC, AM]
+    fotos_livres: 5
+    fotos_livres_brasil: 1
+    porque: "Calateia de flor em forma de estrela rosada, até 1,5 m, para canteiro de sombra."
+    alerta: "Poucas fotos livres: só 5 no GBIF, 1 do Brasil. No Brasil a Flora só a dá para dois estados, entre eles o AC. Sem nome popular com fonte."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1749", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Cultivation: solo sempre úmido e drenado, sol pleno queima a folha; Light Preference: Semi-Shade, Full Shade; Water Preference: Lots of Water", sustenta: [luz, rega]}
+  - id: 12712
+    nome: Peperomia serpens
+    nome_popular: ""
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental, vaso]
+    estados_fracos: [RR, AP, AC, AM]
+    fotos_livres: 78
+    fotos_livres_brasil: 11
+    porque: "Peperômia pendente de folha em coração, para vaso suspenso na meia-sombra."
+    alerta: "A RHS a chama Peperomia scandens, que a Flora trata como sinônimo. O único nome na Flora é indígena (tanas kuwe): decidir se serve. Folha parecida com a da jiboia. A NC State a marca como não tóxica para cães, gatos e cavalos."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/peperomia-serpens/", titulo: "NC State Extension, Plant Toolbox", local: "Light: Dappled Sunlight, Partial Shade; Description: luz clara indireta, não tolera excesso de água", sustenta: [luz]}
+      - {url: "https://www.rhs.org.uk/plants/12518/peperomia-scandens/details", titulo: "RHS, página da planta (como Peperomia scandens)", local: "How to Grow: luz clara indireta no crescimento; regar moderadamente no verão e pouco no inverno", sustenta: [luz, rega]}

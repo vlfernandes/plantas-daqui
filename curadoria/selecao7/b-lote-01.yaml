@@ -1,0 +1,74 @@
+# Rodada 7, seleção B, lote 01. Ervas aquáticas do Pantanal e do Norte, para laguinho, tanque ou aquário.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa, contadas no GBIF (base do iNaturalist): até 300 observações do mundo e até 600 do Brasil.
+# sustenta = o que cada fonte diz da espécie (luz, rega, porte, suporte). Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 4071
+    nome: Ludwigia sedioides
+    nome_popular: "cruz-de-malta"
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental, abelhas]
+    estados_fracos: [RR, AP, RO, AC, TO, AM, PI]
+    fotos_livres: 69
+    fotos_livres_brasil: 30
+    porque: "Rosetas de folhas em losango que boiam em mosaico, com flor amarela; muito frequente no Pantanal."
+    alerta: "A Embrapa e o iNaturalist escrevem Ludwigia sedoides: buscar as fotos por esse nome. A Embrapa registra cruz-de-malta, mas avisa que o nome não é usado no Pantanal. Precisa de lâmina d'água de 30 cm ou mais."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2203", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Semi-Shade, Full Sun; Water Preference: Lots of Water; tanque ou vaso com 30 a 60 cm de água", sustenta: [luz, rega]}
+      - {fonte_id: pott-pott-2000-aquaticas-pantanal, local: "p. 236 do PDF, Cultivo: tolera um pouco de sombra, mas prefere pleno sol; Ecologia: água permanente de 0,3 a 1,5 m", sustenta: [luz]}
+  - id: 83497
+    nome: Neptunia oleracea
+    nome_popular: "dorme-dorme"
+    tipo: erva
+    bioma: Pantanal
+    motivos: [ornamental, abelhas]
+    estados_fracos: [AM, PI]
+    fotos_livres: 95
+    fotos_livres_brasil: 75
+    porque: "Erva que boia, fecha as folhas ao toque e tem flor amarela; folha nova e vagem verde se comem."
+    alerta: "A Embrapa e o GBIF usam N. prostrata; a Flora aceita N. oleracea. Pode invadir canais de irrigação. Fácil de confundir com N. plena, que já tem ficha. A Flora só a dá, no recorte pedido, para MS."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4844", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Water Preference: Lots of Water; Cultivation: água lenta de 30 a 80 cm, sol pleno; a sombra prejudica", sustenta: [luz, rega]}
+      - {fonte_id: pott-pott-2000-aquaticas-pantanal, local: "p. 168 do PDF, Cultivo: adapta-se à sombra ou ao pleno sol; Utilização: comestível. DIVERGE do NParks na sombra", sustenta: [luz]}
+  - id: 40000
+    nome: Helanthium tenellum
+    nome_popular: "erva-do-pântano"
+    tipo: erva
+    bioma: Pantanal
+    motivos: [ornamental, abelhas]
+    estados_fracos: [RR, AP, RO, RN, TO, SE, AM, PI]
+    fotos_livres: 28
+    fotos_livres_brasil: 10
+    porque: "Graminha aquática de 5 a 15 cm que forma tapete em aquário ou beira de lago; ocorre em 26 estados."
+    alerta: "A Embrapa a chama Echinodorus tenellus. Planta miúda: conferir a identificação de cada foto."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5754", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Water Preference: Lots of Water; Cultivation: melhor sob luz forte", sustenta: [luz, rega]}
+      - {fonte_id: pott-pott-2000-aquaticas-pantanal, local: "p. 88 do PDF, Cultivo: necessita de muita luz, no mínimo meia hora de sol por dia", sustenta: [luz]}
+  - id: 33860
+    nome: Montrichardia arborescens
+    nome_popular: "aninga"
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental]
+    estados_fracos: [RO, AC, AM]
+    fotos_livres: 62
+    fotos_livres_brasil: 22
+    porque: "Arácea alta de beira de rio, com folha em forma de flecha, para lago grande."
+    alerta: "Tem espinhos no caule, segundo o NParks. Na irmã M. linifera a seiva queima a pele e pode cegar (Plantas para o Futuro Norte, p. 911 do PDF): procurar fonte para esta espécie. As duas se chamam aninga e se confundem; forma touceiras densas. Não serve para laguinho."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2236", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Water Preference: Lots of Water; até 3 m; Landscape Uses: Pond / Lake / River", sustenta: [luz, rega]}
+  - id: 5070
+    nome: Pistia stratiotes
+    nome_popular: "alface-d'água"
+    tipo: erva
+    bioma: Pantanal
+    motivos: [ornamental]
+    estados_fracos: [AP, AC, RN, SE, AM, PI]
+    fotos_livres: 205
+    fotos_livres_brasil: 205
+    porque: "Roseta flutuante parecida com alface, fácil de manter em vaso com água ou laguinho."
+    alerta: "INVASORA: cobre lagos inteiros; não soltar em rio, açude ou represa. Irrita a pele pelo oxalato (Embrapa) e a RHS a dá como nociva se ingerida. Água parada pede cuidado com mosquito. A origem da espécie é discutida, mas a Flora a dá como nativa."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/3/2343", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Semi-Shade, Full Sun; Water Preference: Lots of Water; Cultivation: basta pôr sobre a água e desbastar", sustenta: [luz, rega]}
+      - {fonte_id: pott-pott-2000-aquaticas-pantanal, local: "p. 99 do PDF, Cultivo: necessita de muita luz, embora favorecida por sombra leve; toxicidade na p. 98", sustenta: [luz]}

@@ -1,0 +1,78 @@
+# Rodada 7, seleção B, lote 04. Palmeira, arbusto e árvores pequenas para quintal e calçada.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa, contadas no GBIF (base do iNaturalist): até 300 observações do mundo e até 600 do Brasil.
+# sustenta = o que cada fonte diz da espécie (luz, rega, porte, suporte). Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 15668
+    nome: Allagoptera campestris
+    nome_popular: "licuri-rasteiro-do-campo (buri)"
+    tipo: palmeira
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental]
+    estados_fracos: [TO]
+    fotos_livres: 35
+    fotos_livres_brasil: 22
+    porque: "Palmeira anã, de tronco subterrâneo, que cabe em jardim pequeno de sol e solo arenoso."
+    alerta: "Cresce devagar e germina de forma irregular em 3 a 6 meses. A altura vem de plantas no campo (DF), não de cultivo. Buri é nome de outras palmeiras."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/5/2585", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Cultivation: melhor sob sol pleno, em solo drenado e seco; folhas de até 2 m; tronco subterrâneo", sustenta: [luz]}
+      - {url: "https://www.scielo.br/j/rbb/a/QvVFNPGL6whzPksDPmrjd4t/?format=pdf&lang=pt", titulo: "Revista Brasileira de Botânica 26(3), p. 361-370, 2003 (palmeiras do cerrado, Fazenda Água Limpa, DF)", local: "p. 3 do PDF: altura entre 20 e 94 cm, mediana 40", sustenta: [porte]}
+  - id: 8120
+    nome: Aegiphila verticillata
+    nome_popular: "tamanqueiro-do-cerrado (fruta-de-papagaio)"
+    tipo: arbusto
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [aves, abelhas]
+    estados_fracos: [AP, RO, TO, SE, AM, PI]
+    fotos_livres: 12
+    fotos_livres_brasil: 12
+    porque: "Arbusto de até 4 m, de fruto procurado por aves, listado para calçada em Campo Grande."
+    alerta: "O manual de Campo Grande a chama Aegiphila lhotzkiana, sinônimo na Flora. Tamanqueiro é nome de muitas plantas."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 248 do PDF, Tolerância à sombra: Não; Altura quando adulta: 0,5 m a 4 m", sustenta: [luz, porte]}
+      - {fonte_id: campo-grande-manual-arborizacao-2025, local: "p. 22 do PDF, Tabela 1: pequeno porte, indicada para calçada (como Aegiphila lhotzkiana)", sustenta: [porte]}
+  - id: 15563
+    nome: Himatanthus obovatus
+    nome_popular: "lírio-do-campo (tiborna)"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental]
+    estados_fracos: [RO, TO, AM]
+    fotos_livres: 17
+    fotos_livres_brasil: 17
+    porque: "Árvore estreita de flor branca, listada como pequena no plano de arborização de Palmas."
+    alerta: "Dá látex, como outras do gênero: procurar fonte de toxicidade. Fácil de confundir com H. drasticus, que já tem ficha. Lírio-do-campo é nome de outras flores. Altura diverge: 2 a 4 m em Palmas, 4 a 8 m na Embrapa."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 82 do PDF, Tolerância à sombra: Parcial; Altura quando adulta: 4 m a 8 m", sustenta: [luz, porte]}
+      - {fonte_id: palmas-plano-arborizacao, local: "p. 95 e 105 do PDF: nativa, porte pequeno, copa colunar", sustenta: [porte]}
+  - id: 8831
+    nome: Byrsonima coccolobifolia
+    nome_popular: "murici-rosa"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [frutifera, abelhas, aves]
+    estados_fracos: [RR, AP, RO, TO, SE, AM, PI]
+    fotos_livres: 61
+    fotos_livres_brasil: 56
+    porque: "Murici de fruto comestível, presente em seis dos sete estados da busca."
+    alerta: "Cresce devagar e a semente leva mais de 4 semanas para germinar. Há cinco Byrsonima com ficha: separar bem."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 258 do PDF, Tolerância à sombra: Não; Altura quando adulta: 1 m a 8 m; Usos: alimentício, melífero", sustenta: [luz, porte]}
+  - id: 23939
+    nome: Muntingia calabura
+    nome_popular: "calabura"
+    tipo: arvore
+    bioma: Amazônia
+    porte: medio
+    motivos: [frutifera, abelhas, aves]
+    estados_fracos: [RO, AC, AM]
+    fotos_livres: 134
+    fotos_livres_brasil: 125
+    porque: "Árvore pequena de frutinho doce, nativa do AC e de RO."
+    alerta: "No Brasil a Flora só a dá como nativa em quatro estados; fora deles é cultivada e pode se espalhar: procurar fonte. O decreto de Cuiabá (2012) a lista para canteiros largos e áreas verdes, não para calçada."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3036", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Maximum Height: 3 m to 12 m; frutos comestíveis", sustenta: [luz, porte]}

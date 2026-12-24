@@ -1,0 +1,78 @@
+# Rodada 7, seleção A (Caatinga e Nordeste), lote 01. Árvores pequenas para quintal, calçada e litoral.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie. Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 604679
+    nome: Monteverdia rigida
+    nome_popular: "bom-nome"
+    tipo: arvore
+    bioma: Caatinga
+    porte: medio
+    motivos: [ornamental, calcada]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 9
+    fotos_livres_brasil: 9
+    porque: "Árvore sempre verde de até 8 m, da Caatinga dos seis estados; a Embrapa a recomenda para ruas e avenidas."
+    alerta: "A Embrapa usa o nome antigo, Maytenus rigida. Poucas fotos livres."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v5, local: "p. 147 do PDF: 'Maytenus rigida é uma espécie heliófila' e 'arborização de ruas e de avenidas'; p. 143: 'próximas a 8 m de altura'", sustenta: [luz, porte]}
+  - id: 7337
+    nome: Curatella americana
+    nome_popular: "sambaíba (cajueiro-bravo)"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [ornamental, abelhas, aves]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 308
+    fotos_livres_brasil: 138
+    porque: "Árvore torta de 4 a 8 m, de folha áspera como lixa, para sol e solo pobre."
+    alerta: "Também se chama lixeira, nome que já é o principal de outra ficha (Aloysia virgata). Cresce devagar e germina mal. A fonte manda usar luvas ao colher os frutos, por causa dos pelos."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 170 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 4 m a 8 m'", sustenta: [luz, porte]}
+  - id: 8371
+    nome: Vitex polygama
+    nome_popular: "tarumã-do-cerrado (maria-preta, em Sergipe)"
+    tipo: arvore
+    bioma: Caatinga
+    porte: medio
+    motivos: [frutifera, aves, abelhas]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 18
+    fotos_livres_brasil: 18
+    porque: "Tarumã de 6 a 12 m com frutinho que se come e que atrai aves."
+    alerta: "Tarumã e maria-preta já são nomes principais de outras fichas. A copa é larga (6 a 8 m)."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 664 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 6 m a 12 m'; usos: alimentício, ornamental", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-arboreas-v5, local: "p. 537 do PDF: 'espécie heliófila'; p. 534: 'próximas a 10 m de altura'; p. 533: nomes por estado", sustenta: [luz, porte]}
+  - id: 6910
+    nome: Conocarpus erectus
+    nome_popular: "mangue-de-botão"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [ornamental, calcada]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 235
+    fotos_livres_brasil: 19
+    porque: "Arvoreta do litoral que aguenta sal; o manual do Recife a indica para calçada."
+    alerta: "As alturas divergem: 3 a 7 m no Recife, 20 a 40 pés (6 a 12 m) na Flórida, 15 m no NParks. O NParks descreve a forma de folha prateada. É planta de mangue: ver a regra de coleta e plantio em área protegida."
+    fontes:
+      - {fonte_id: recife-arborizacao-2013-copia, local: "p. 44 do PDF, tabela: 'Nativa, altura de 3 a 7,0 m'; colunas de calçada e fiação marcadas", sustenta: [porte]}
+      - {url: "https://www.fnps.org/plant/conocarpus-erectus", titulo: "FNPS Plant Database (sociedade de plantas nativas da Flórida)", local: "Light: Full Sun; Size: 20–40 (50) ft", sustenta: [luz, porte]}
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3372", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Maximum Height 15 m", sustenta: [luz, porte]}
+  - id: 114109
+    nome: Jacaranda brasiliana
+    nome_popular: "boca-de-sapo (caroba)"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [ornamental, abelhas, aves]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 4
+    fotos_livres_brasil: 4
+    porque: "Jacarandá de 4 a 10 m que se cobre de flor violeta sem folhas, nas encostas da Caatinga."
+    alerta: "Só 4 fotos livres, contando todas. A Flora não marca Caatinga, mas o livro de ornamentais da Embrapa (p. 51) a mostra lá. Caroba já é o principal de outra ficha. Fácil de confundir com outros jacarandás."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 496 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 4 m a 10 m'", sustenta: [luz, porte]}

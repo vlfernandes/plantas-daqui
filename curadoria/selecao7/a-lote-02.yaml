@@ -1,0 +1,77 @@
+# Rodada 7, seleção A (Caatinga e Nordeste), lote 02. Arbustos de sol para jardim, cerca e quintal.
+# Conferido em 24/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie. Nomes populares: da Flora ou da fonte citada; vazio = procurar fonte.
+bioma: tema
+candidatas:
+  - id: 14338
+    nome: Tocoyena formosa
+    nome_popular: "jenipapo-bravo (jenipapo-de-cavalo)"
+    tipo: arbusto
+    bioma: Caatinga
+    porte: pequeno
+    motivos: [ornamental, frutifera]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 93
+    fotos_livres_brasil: 93
+    porque: "Arbusto de 1,5 a 4 m, com flor amarela comprida visitada por mariposas."
+    alerta: "Não é o jenipapo comum (Genipa americana). O guia dá uso alimentício, sem dizer como: conferir antes de falar em comer. Cresce devagar."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 390 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 1,5 m a 4 m'", sustenta: [luz, porte]}
+  - id: 9106
+    nome: Melochia tomentosa
+    nome_popular: "candieiro"
+    tipo: arbusto
+    bioma: Caatinga
+    porte: pequeno
+    motivos: [ornamental, abelhas]
+    estados_fracos: [PI, PB, AL, CE]
+    fotos_livres: 582
+    fotos_livres_brasil: 13
+    porque: "Arbusto cinzento de flor rosa quase o ano todo, para sol ou meia-sombra."
+    alerta: "Só uma fonte dá luz e porte, e é da Flórida. O nome vem de um trabalho da UFPB (2022, https://repositorio.ufpb.br/jspui/handle/123456789/23478, p. 77 do PDF). Conferir toxicidade para o gado."
+    fontes:
+      - {url: "https://www.fnps.org/plant/melochia-tomentosa", titulo: "FNPS Plant Database (sociedade de plantas nativas da Flórida)", local: "Light: Full Sun, Part Sun; Size: 8–10 feet tall by 8–10 feet wide (2,4 a 3 m)", sustenta: [luz, porte]}
+  - id: 23163
+    nome: Senna pendula
+    nome_popular: ""
+    tipo: arbusto
+    bioma: Caatinga
+    porte: pequeno
+    motivos: [ornamental, abelhas]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 444
+    fotos_livres_brasil: 90
+    porque: "Arbusto de 1 a 4 m com cachos de flor amarela, nativo do Brasil inteiro."
+    alerta: "Invasora na Austrália e na Flórida. Fedegoso, nome em etiquetas de herbário de MG, serve a muitas sennas. O gênero tem espécies tóxicas para animais: conferir."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2451", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; Growth Form: 'Sprawling shrub, able to grow up to 1 - 4 m tall'", sustenta: [luz, porte]}
+  - id: 10971
+    nome: Ximenia americana
+    nome_popular: "ameixa-do-mato"
+    tipo: arbusto
+    bioma: Caatinga
+    porte: medio
+    motivos: [frutifera]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 392
+    fotos_livres_brasil: 14
+    porque: "Arbusto ou arvoreta de sol e seca, com flor perfumada e fruto amarelo."
+    alerta: "Tem espinhos. É hemiparasita (Flora): tira parte do alimento da raiz das vizinhas, então vaso é duvidoso. Conferir a toxicidade da semente. Nome em etiqueta de herbário da UFRN (UFRN00027863)."
+    fontes:
+      - {url: "https://www.fnps.org/plant/ximenia-americana", titulo: "FNPS Plant Database (sociedade de plantas nativas da Flórida)", local: "Light: Full Sun, Part Sun; Size: 10–20 (25) ft tall (3 a 6 m); uso como cerca", sustenta: [luz, porte]}
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/5/2562", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Full Sun; 'sprawling shrub or tree up to 10 m tall, with thorny branches'", sustenta: [luz, porte]}
+  - id: 114576
+    nome: Vachellia farnesiana
+    nome_popular: "esponjinha"
+    tipo: arbusto
+    bioma: Caatinga
+    porte: medio
+    motivos: [ornamental, cerca_viva, abelhas]
+    estados_fracos: [RN, PB, CE]
+    fotos_livres: 308
+    fotos_livres_brasil: 35
+    porque: "Arbusto de pompons amarelos muito cheirosos, que serve de cerca fechada."
+    alerta: "Tem espinhos no tronco e nos ramos; a fonte da Flórida manda plantar longe da passagem. Vira invasora em outros países. Poucas fotos do Brasil: conferir se são desta espécie."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 658 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 4 m a 7 m'", sustenta: [luz, porte]}
+      - {url: "https://www.fnps.org/plant/vachellia-farnesiana", titulo: "FNPS Plant Database (sociedade de plantas nativas da Flórida)", local: "Light: Full Sun; Size: 8–20 ft tall; Thorns on trunks and branches", sustenta: [luz, porte]}

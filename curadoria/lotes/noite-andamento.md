@@ -191,3 +191,27 @@ Lote 8 de índice (auditoria[8]) também em andamento.
 - R6 lote-04 escrito (6 completas); revisão lançada (última). Depois: conferir fotos no GBIF, publicação 3.
 - R6 lote-04 REVISADO (6 completas; nomes só do iNaturalist → científico: rhipsalis-paradoxa, rhipsalis-teres, aechmea-chantinii, maxillaria-picta). ripsalis: porte → sem_dados. Pendência: Brasiliorchis picta fora dos sinônimos (sem id do aceito na Flora).
 - R6 lote-05 REVISADO (3 completas; maracuja-folha-de-uva, maracuja-poranga e bons-dias sem suporte). RODADA 6 REVISADA: 43/48 completas. Começa publicação 3.
+- PUBLICAÇÃO 3 montada e testada em plantas-daqui-pub (506 fichas; commits prontos). Falta: fim da conferência das fotos (tarefa bwegegwxg) → push.
+- PUBLICAÇÃO 3 NO AR: b5cfe1c, 506 fichas (02h45). Fotos da rodada 6 conferidas na API.
+- RODADA 7 (até 40 espécies): 7A Caatinga/Nordeste (selecao7/a-lote-NN.yaml), 7B Pantanal/Norte/Cerrado do TO (selecao7/b-lote-NN.yaml). Depois: escrita, revisão, conferência de fotos, publicação 4. ATENÇÃO: perto de 550 fichas a busca/curadas chega no limite de 90 KB; dividir o arquivo.
+- R7 seleção A pronta (20 espécies, a-lote-01..04); escrita lançada (prompt fichas-rodada7.md). Falta seleção B.
+- R7 seleção B pronta (20 espécies, b-lote-01..04); escrita lançada. 8 lotes de escrita em andamento. Reservas: Guettarda viburnoides, Siparuna guianensis.
+- R7 a-lote-03 escrito (3 completas; jetirana sem suporte; Ipomoea quamoclit barrada por origem); revisão lançada (prompt revisao-rodada7.md).
+- R7 a-lote-04 escrito (4 completas; baririco-verdadeiro sem rega); revisão lançada.
+- R7 b-lote-02 escrito (4 completas; carrapatinho sem rega); revisão lançada (reabrir TODAS as fotos).
+- R7 a-lote-02 escrito (5 completas); revisão lançada.
+- R7 a-lote-01 escrito (5 completas, 3 para calçada); revisão lançada. Em escrita: b-01, b-03, b-04.
+- R7 b-lote-03 escrito (5 completas); revisão lançada. Em escrita: b-01, b-04.
+- R7 a-lote-03 REVISADO (3 completas; jetirana sem suporte). Para o dono: regra única de rega quando o NParks marca duas faixas (major-gomes media, murici pouca).
+- R7 b-lote-04 escrito (4 completas); revisão lançada. Ruling: Muntingia calabura ENTRA (Flora + Kew nativa; contrárias falam do Sudeste), com alerta; escrita pedida ao mesmo autor.
+- R7 b-lote-02 REVISADO (4 completas; cana-de-macaco → heliconia-marginata; carrapatinho sem rega).
+- R7 b-lote-01 escrito (5 completas); revisão lançada. Falta só a ficha da calabura.
+- R7 a-lote-02 REVISADO (5 completas; candieiro → malva-vermelha; ameixa-brava sem frutifera). PROBLEMA: contagem de etiquetas do GBIF somava formulário em branco ("Cor da flor: .") → refazer meses das fichas com contagem automática depois das revisões. Lista de ameaçadas é curadoria/pesquisa/ameacadas.csv.
+- R7 calabura escrita; incluída na revisão do b-lote-04. Recontagem de meses minha: scratchpad/meses7.py → meses7.json (regra: ≥2 coletores e ≥25% do mês mais forte, união com fontes publicadas). Aplicar DEPOIS das revisões.
+- R7 b-lote-03 REVISADO (5 completas; bignonia-corymbosa → cipo-tai; feijao-saca-rolha → cochliasanthus-caracalla). Cardiospermum halicacabum fica (Flora + Kew).
+- Meses recontados aplicados em 13 fichas (scratchpad/aplica7.py). Faltam fruta-de-papagaio-do-cerrado e aninga (em revisão).
+- R7 b-lote-01 REVISADO (5 completas; cruz-de-malta → ludwigia-sedioides). Aninga: meses lidos à mão, ficam. Site: tirar "depois de estabelecida" quando a rega é muita.
+- R7 a-lote-01 REVISADO (5 completas). taruma (V. cymosa): pets → sem_dados. Faltam revisões A4 e B4.
+- R7 b-lote-04 REVISADO (5 completas com calabura; pau-de-leite → tiborna-do-cerrado). Falta revisão A4. Para o dono: relato de dor de estômago em pessoas com Butia purpurascens (Martins 2014) — butiás seguem sem_relatos.
+- Conferido: nenhum nome principal repetido. Regra dos meses gravada nos prompts da rodada 7. Fotos da R7 em conferência (fotos6.py, tarefa bve2e7fbs; as 5 fichas do lote A4 ficaram fora dela e precisam de outra passada). Depois: 4ª publicação.
+- R7 a-lote-04 REVISADO (4 completas; bromelia-coral → aechmea-fulgens; baririco-verdadeiro incompleto: luz e rega; pista não confirmada de veneno, UCLA). REVISÕES DA R7 ENCERRADAS. Falta: fotos → 4ª publicação.
