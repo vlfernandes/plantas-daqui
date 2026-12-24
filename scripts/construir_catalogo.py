@@ -15,7 +15,7 @@ import httpx
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nativas.catalogo import construir_catalogo  # noqa: E402
+from nativas.catalogo import construir_catalogo, impressao_curadoria  # noqa: E402
 from nativas.ficha import (ids_curados, nomes_populares_das_fichas, outros_nomes_das_fichas,  # noqa: E402
                            variedades_das_fichas)
 from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
@@ -74,6 +74,7 @@ def main() -> None:
         arquivos["Bioma_Predominante_por_Municipio_2024.csv"],
     )
     meta = {
+        "curadoria": impressao_curadoria(RAIZ / "curadoria"),
         "construido_em": dt.datetime.now().isoformat(timespec="seconds"),
         "flora_baixada_em": dt.datetime.fromtimestamp(arquivos["flora.zip"].stat().st_mtime).isoformat(timespec="seconds"),
         "flora_fonte": FONTES["flora.zip"],

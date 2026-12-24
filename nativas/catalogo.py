@@ -1,6 +1,7 @@
 """Catálogo SQLite das espécies nativas + municípios, e consultas."""
 from __future__ import annotations
 
+import hashlib
 import json
 import sqlite3
 import unicodedata
@@ -52,6 +53,25 @@ def carregar_nomes_populares(path: Path) -> dict[str, dict]:
 
 def _conectar(db_path: Path) -> sqlite3.Connection:
     return sqlite3.connect(str(db_path))
+
+
+def impressao_curadoria(curadoria: Path) -> str:
+    """Resumo dos arquivos da curadoria que entram no catálogo (nomes, biomas e fichas)."""
+    curadoria = Path(curadoria)
+    h = hashlib.sha256()
+    for arq in [*(curadoria / n for n in ("biomas-extra.json", "nomes-coletados.json", "nomes-ofensivos.json")),
+                *sorted((curadoria / "fichas").glob("*.json"))]:
+        h.update(f"{arq.name}\0".encode())
+        h.update(arq.read_bytes() if arq.exists() else b"")
+    return h.hexdigest()
+
+
+def conferir_catalogo(db_path: Path, curadoria: Path) -> None:
+    """Catálogo montado antes da última mudança na curadoria publicaria biomas e nomes antigos: é erro."""
+    with closing(_conectar(db_path)) as con:
+        linha = con.execute("SELECT valor FROM meta WHERE chave = 'curadoria'").fetchone()
+    if not linha or linha[0] != impressao_curadoria(curadoria):
+        raise ValueError("o catálogo é mais velho que a curadoria: rode antes scripts/construir_catalogo.py")
 
 
 def construir_catalogo(

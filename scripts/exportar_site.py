@@ -15,7 +15,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nativas.catalogo import get_especie  # noqa: E402
+from nativas.catalogo import conferir_catalogo, get_especie  # noqa: E402
 from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  # noqa: E402
                               exportar_fontes_regras, exportar_trocas, registrar_enderecos)
 from nativas.geo import (PROJECAO, carregar_centroides, montar_malha_estados,  # noqa: E402
@@ -185,6 +185,7 @@ def main() -> int:
         tamanhos = gerar_malhas(args.raw, args.saida)
         print(f"{len(tamanhos)} arquivos de malha, {sum(tamanhos.values())} bytes")
         return 0
+    conferir_catalogo(args.catalogo, args.curadoria)
     ameacadas = carregar_ameacadas(args.curadoria / "pesquisa" / "ameacadas.csv")
     n = exportar(args.curadoria / "fichas", args.curadoria / "fontes.yaml", args.saida,
                  partial(get_especie, args.catalogo), ameacadas)

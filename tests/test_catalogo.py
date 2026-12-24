@@ -165,3 +165,25 @@ def test_homonimo_de_outra_especie_aceita_nao_e_sinonimo(tmp_path):
         f.write("")
     assert load_synonyms(tmp_path / "flora") == {10560: ["Eugenia brasiliana"]}
     assert load_synonym_vernaculars(tmp_path / "flora") == load_synonym_vernaculars(FIX / "flora")
+
+
+def test_catalogo_velho_e_recusado(tmp_path):
+    from nativas.catalogo import conferir_catalogo, impressao_curadoria
+    cur = tmp_path / "curadoria"
+    (cur / "fichas").mkdir(parents=True)
+    (cur / "biomas-extra.json").write_text("{}")
+    (cur / "fichas" / "a.json").write_text('{"nome": "A"}')
+    db = tmp_path / "c.sqlite"
+    construir_catalogo([], [], db, {"curadoria": impressao_curadoria(cur)})
+    conferir_catalogo(db, cur)
+    (cur / "biomas-extra.json").write_text('{"1": 2}')
+    with pytest.raises(ValueError, match="construir_catalogo.py"):
+        conferir_catalogo(db, cur)
+
+
+def test_catalogo_sem_impressao_e_recusado(tmp_path):
+    from nativas.catalogo import conferir_catalogo
+    db = tmp_path / "c.sqlite"
+    construir_catalogo([], [], db)
+    with pytest.raises(ValueError, match="construir_catalogo.py"):
+        conferir_catalogo(db, tmp_path)
