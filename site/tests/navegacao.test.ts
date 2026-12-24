@@ -10,6 +10,7 @@ describe('abaAtual', () => {
         expect(abaAtual(p('/'), base)).toBe('inicio');
         expect(abaAtual(p('/onde/'), base)).toBe('inicio');
         expect(abaAtual(p('/arvore-na-calcada/'), base)).toBe('inicio');
+        expect(abaAtual(p('/troque-por-nativa/'), base)).toBe('inicio');
         expect(abaAtual(p('/planta/pitangueira/'), base)).toBe('inicio');
       });
       it('explorar, favoritos e busca', () => {

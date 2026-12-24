@@ -34,7 +34,7 @@ const inicio = absoluta('');
         Coloque seu CEP e veja as plantas nativas da sua região, como cuidar delas e que bichos elas
         alimentam. Tudo com fonte.
       </p>
-      <p class="atalho"><a href={url('arvore-na-calcada/')}>Árvore para a minha calçada</a></p>
+      <p class="atalho"><a href={url('arvore-na-calcada/')}>Árvore para a minha calçada</a><a href={url('troque-por-nativa/')}>Troque esta por uma nativa</a></p>
     </div>
     <div class="carta">
       <Mapa />
@@ -75,6 +75,11 @@ const inicio = absoluta('');
     max-width: 38ch;
   }
 
+  .atalho {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--e-5);
+  }
   .atalho a {
     display: inline-flex;
     align-items: center;

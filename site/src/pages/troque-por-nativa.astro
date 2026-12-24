@@ -1,0 +1,285 @@
+---
+// "Troque esta por uma nativa": plantas de fora comuns no Brasil e as nativas que fazem o mesmo papel.
+// Tudo já vem no HTML, uma planta de fora por <details>; o script só filtra, abre pelo endereço (#id) e,
+// com a cidade lembrada, põe as nativas do estado na frente (scripts/trocas.ts).
+import Base from '../layouts/Base.astro';
+import NotasFonte from '../components/NotasFonte.astro';
+import RefNotas from '../components/RefNotas.astro';
+import curadasJson from '../../dados/curadas.json';
+import trocasJson from '../../dados/trocas.json';
+import { criarNotas } from '../lib/ficha';
+import { fotoNossa } from '../lib/fotoNossa';
+import { url } from '../lib/rotas';
+import { fotoPequena, soCientifico } from '../lib/rotulos';
+import { avisoPets, falaDePets, PAPEIS, textoDeBusca, textoTroca, type DadosTrocas } from '../lib/trocas';
+import type { PlantaCompleta, PlantaResumo } from '../lib/tipos';
+
+const { trocas, fontes } = trocasJson as unknown as DadosTrocas;
+const fichas = new Map((curadasJson as PlantaResumo[]).map((p) => [p.slug, p]));
+const completas = import.meta.glob<{ default: PlantaCompleta }>('../../dados/plantas/*.json', { eager: true });
+const pets = (slug: string) => completas[`../../dados/plantas/${slug}.json`].default.campos.pets?.valor;
+const notas = criarNotas();
+const lista = trocas.map((t) => ({
+  ...t,
+  refsOrigem: notas.citar(t.origem.citacoes),
+  refsPapel: notas.citar(t.papel.citacoes),
+  refsPorQue: t.por_que && notas.citar(t.por_que.citacoes),
+  nativas: t.nativas.map((n) => ({ ...n, pets: avisoPets(pets(n.slug), falaDePets(t.por_que?.texto)), p: fichas.get(n.slug)!, refs: notas.citar(n.citacoes) })),
+}));
+---
+
+<Base
+  titulo="Troque esta por uma nativa"
+  descricao={`${lista.length} plantas de fora comuns nos jardins e calçadas do Brasil e as nativas que fazem o mesmo papel, com fonte.`}
+>
+  <div class="pagina" data-trocas>
+    <header class="topo">
+      <h1>Troque esta por uma nativa</h1>
+      <p class="explica">Ache uma planta de fora que você tem ou quer comprar e veja nativas para o mesmo lugar.</p>
+    </header>
+
+    <div class="procura" data-t-procura hidden>
+      <label for="t-termo">Qual planta?</label>
+      <input id="t-termo" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="ficus, buxinho, hera…" aria-describedby="t-conta" data-t-termo />
+      <p id="t-conta" role="status" aria-live="polite" data-t-conta>{lista.length} plantas de fora</p>
+    </div>
+
+    <div class="lista" data-t-lista>
+      {
+        lista.map((t) => (
+          <details id={t.id} data-busca={textoDeBusca(t)}>
+            <summary>
+              <h2>{t.nome}</h2>
+              <span class="cientifico">{t.cientifico}</span>
+              <span class="papel">{t.papel.valor.map((v) => PAPEIS[v]).join(', ')}</span>
+              <svg class="sinal" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4.5 7.5 10 13l5.5-5.5"></path></svg>
+            </summary>
+            <div class="dentro">
+              <p>
+                Vem de: {t.origem.texto}.<RefNotas refs={t.refsOrigem} />{' '}
+                {t.por_que && <>{t.por_que.texto}<RefNotas refs={t.refsPorQue!} />{' '}</>}
+                Uso: {t.papel.valor.map((v) => PAPEIS[v]).join(', ')}.<RefNotas refs={t.refsPapel} />
+              </p>
+              <h3>No lugar, plante</h3>
+              <ul class="nativas">
+                {t.nativas.map((n) => (
+                  <li data-uf={n.p.estados.join(' ')}>
+                    {n.p.foto && (
+                      <img
+                        src={fotoNossa(n.p.foto.url, 'mini') ?? fotoPequena(n.p.foto.url)}
+                        onerror={`this.onerror=null;this.src='${fotoPequena(n.p.foto.url)}'`}
+                        alt="" width="88" height="88" loading="lazy" decoding="async"
+                      />
+                    )}
+                    <div>
+                      <a class="nome" href={url(`planta/${n.slug}/`)} data-l-link>
+                        {soCientifico(n.p.popular, n.p.cientifico) ? <i>{n.p.cientifico}</i> : n.p.popular}
+                      </a>
+                      <p>{n.texto}<RefNotas refs={n.refs} /></p>
+                      <p class="marcas">
+                        <span>{textoTroca(n.tipo)}</span>
+                        {n.pets && <span>{n.pets}</span>}
+                        <span class="daqui" data-t-daqui hidden></span>
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </details>
+        ))
+      }
+      <p class="vazio" data-t-vazio hidden>
+        Ainda não temos troca para essa planta. <a href={url('busca/')}>Veja se ela é nativa na busca</a>.
+      </p>
+    </div>
+
+    <NotasFonte notas={notas.lista()} fontes={fontes}>
+      <p>O número ao lado de cada texto leva à fonte dele.</p>
+    </NotasFonte>
+  </div>
+</Base>
+
+<script>
+  import '../scripts/trocas';
+</script>
+
+<style>
+  .pagina {
+    display: grid;
+    gap: var(--e-5);
+    padding-block: var(--e-5) 0;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .topo {
+    display: grid;
+    gap: var(--e-3);
+  }
+  .topo h1 {
+    max-width: 16ch;
+    font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem);
+    line-height: 0.95;
+  }
+  .explica {
+    max-width: 46ch;
+    font-size: var(--t-lead);
+  }
+  .procura {
+    display: grid;
+    gap: var(--e-2);
+    max-width: 40rem;
+  }
+  .procura label {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.1875rem;
+  }
+  .procura input {
+    width: 100%;
+    min-height: 3.5rem;
+    padding: 0 var(--e-4);
+    border: var(--fio-grosso);
+    border-radius: 0;
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font: inherit;
+    font-size: 1.25rem;
+    appearance: none;
+  }
+  .procura input::placeholder {
+    color: var(--tinta-suave);
+    opacity: 1;
+  }
+  .procura input:focus-visible {
+    outline: 3px solid var(--bioma-forte);
+    outline-offset: 3px;
+  }
+  .procura p {
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+
+  .lista {
+    max-width: 56rem;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  details + details {
+    border-top: var(--fio);
+  }
+  details {
+    scroll-margin-top: calc(var(--topo-livre, 0px) + var(--e-3));
+  }
+  summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1.5rem;
+    column-gap: var(--e-4);
+    align-items: center;
+    padding: var(--e-3) var(--e-4);
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:hover,
+  details[open] > summary {
+    background: var(--bioma-claro);
+  }
+  summary:focus-visible {
+    outline-offset: -5px;
+  }
+  summary > :not(.sinal) {
+    grid-column: 1;
+  }
+  summary h2 {
+    font-size: var(--t-h3);
+    line-height: 1.15;
+  }
+  .cientifico {
+    font-size: var(--t-pequeno);
+    font-style: italic;
+    color: var(--tinta-suave);
+  }
+  .papel {
+    font-size: var(--t-pequeno);
+  }
+  .sinal {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    width: 1.5rem;
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 2;
+    transition: transform var(--dur-curta) var(--ease-saida);
+  }
+  details[open] .sinal {
+    transform: rotate(180deg);
+  }
+  .dentro {
+    display: grid;
+    gap: var(--e-3);
+    padding: var(--e-4);
+    border-top: var(--fio);
+  }
+  .dentro h3 {
+    font-size: 1.1875rem;
+  }
+  .nativas {
+    display: grid;
+    gap: var(--e-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .nativas li {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: var(--e-4);
+    align-items: start;
+  }
+  .nativas li > div {
+    grid-column: 2;
+  }
+  .nativas img {
+    display: block;
+    width: 5.5rem;
+    height: 5.5rem;
+    border: var(--fio);
+    background: var(--bioma-claro);
+    object-fit: cover;
+  }
+  .nome {
+    display: inline-block;
+    padding-block: var(--e-1);
+    font-size: 1.1875rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .nome::first-letter {
+    text-transform: uppercase;
+  }
+  .marcas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--e-1) var(--e-3);
+    margin-top: var(--e-1);
+    font-size: var(--t-pequeno);
+    color: var(--tinta-suave);
+  }
+  .daqui {
+    padding-inline: var(--e-2);
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+  .vazio {
+    padding: var(--e-5) var(--e-4);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sinal {
+      transition: none;
+    }
+  }
+</style>

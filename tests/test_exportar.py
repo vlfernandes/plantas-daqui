@@ -329,6 +329,38 @@ def test_fontes_regras_resolve_ids_na_ordem_de_id():
     assert set(lista[0]) == {"id", "titulo", "autor", "ano", "url", "licenca"}
 
 
+def _troca(**k):
+    c = [{"fonte_id": "t1", "local": "p. 1"}]
+    return {"id": "x", "nome": "x", "outros_nomes": [], "cientifico": "X x", "origem": "Ásia", "papel": "cerca_viva",
+            "origem_citacoes": c, "papel_citacoes": c, "por_que": None, "sem_ficha": [],
+            "nativas": [{"slug": "a", "tipo": "papel", "texto": "t", "citacoes": c},
+                        {"slug": "b", "tipo": "fonte", "texto": "t", "citacoes": [{"fonte_id": "t2", "local": ""}]}], **k}
+
+
+def test_trocas_citacoes_por_indice_e_fonte_primeiro():
+    from nativas.exportar import trocas_exportadas
+    r = trocas_exportadas([_troca()], FONTES, {"a", "b"})
+    assert [f["id"] for f in r["fontes"]] == ["t1", "t2"]
+    [t] = r["trocas"]
+    assert t["papel"]["valor"] == ["cerca_viva"] and "sem_ficha" not in t
+    assert [(n["slug"], n["citacoes"][0]["fonte"]) for n in t["nativas"]] == [("b", 1), ("a", 0)]
+
+
+@pytest.mark.parametrize("troca", [_troca(origem_citacoes=[]), _troca(nativas=[]), _troca(papel="outro"),
+                                   _troca(por_que={"texto": "t", "citacoes": []}),
+                                   _troca(papel_citacoes=[{"fonte_id": "nao-existe", "local": ""}])])
+def test_trocas_sem_fonte_ou_papel_desconhecido_e_erro(troca):
+    from nativas.exportar import trocas_exportadas
+    with pytest.raises(ValueError):
+        trocas_exportadas([troca], FONTES, {"a", "b"})
+
+
+def test_trocas_nativa_sem_ficha_e_erro():
+    from nativas.exportar import trocas_exportadas
+    with pytest.raises(ValueError, match="ficha publicada"):
+        trocas_exportadas([_troca()], FONTES, {"a"})
+
+
 def test_fontes_regras_id_desconhecido_e_erro():
     from nativas.exportar import fontes_regras
     with pytest.raises(ValueError, match="nao-existe"):

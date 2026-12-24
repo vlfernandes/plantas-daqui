@@ -18,7 +18,7 @@ export const ABAS: readonly { id: Aba; rotulo: string; caminho: string }[] = [
 ];
 
 /**
- * Aba da barra que corresponde ao caminho. `/onde/`, `/arvore-na-calcada/` e `/planta/…` pertencem ao Início (vêm do
+ * Aba da barra que corresponde ao caminho. `/onde/`, `/arvore-na-calcada/`, `/troque-por-nativa/` e `/planta/…` pertencem ao Início (vêm do
  * lugar da pessoa); `/especie/…` pertence à Busca (o catálogo só se alcança por ela).
  * Rotas sem aba (Sobre, 404) e caminhos fora da base → null.
  */
@@ -32,6 +32,7 @@ export function abaAtual(pathname: string, base: string): Aba | null {
     case 'index.html':
     case 'onde':
     case 'arvore-na-calcada':
+    case 'troque-por-nativa':
     case 'planta':
       return 'inicio';
     case 'explorar':

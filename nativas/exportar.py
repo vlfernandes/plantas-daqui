@@ -183,6 +183,70 @@ def exportar_fontes_regras(fontes_path: Path, saida: Path, ids=FONTES_REGRAS) ->
     return len(lista)
 
 
+# ---- página "Troque esta por uma nativa" ----
+
+PAPEIS_TROCA = frozenset({"arvore_calcada", "arvore_jardim", "cerca_viva", "arbusto_florido", "trepadeira", "forracao",
+                          "gramado", "folhagem_sombra", "vaso_interno", "palmeira"})
+
+
+def trocas_exportadas(trocas: list[dict], registro: dict[str, Fonte], slugs: set[str]) -> dict:
+    """{trocas, fontes}: citações por índice em `fontes`. Troca sem fonte ou nativa sem ficha publicada é erro."""
+    def ids(cits, onde):
+        if not cits:
+            raise ValueError(f"trocas: {onde} sem fonte")
+        faltam = [c["fonte_id"] for c in cits if c["fonte_id"] not in registro]
+        if faltam:
+            raise ValueError(f"trocas: {onde}: fontes fora do registro: {', '.join(faltam)}")
+        return cits
+
+    usadas: set[str] = set()
+    for t in trocas:
+        for campo in ("origem_citacoes", "papel_citacoes"):
+            usadas.update(c["fonte_id"] for c in ids(t[campo], f"{t['id']} {campo}"))
+        if t["por_que"]:
+            usadas.update(c["fonte_id"] for c in ids(t["por_que"]["citacoes"], f"{t['id']} por_que"))
+        if not t["nativas"]:
+            raise ValueError(f"trocas: {t['id']} sem nativa")
+        for n in t["nativas"]:
+            if n["slug"] not in slugs:
+                raise ValueError(f"trocas: {t['id']}: {n['slug']} não tem ficha publicada")
+            if n["tipo"] not in ("fonte", "papel"):
+                raise ValueError(f"trocas: {t['id']}: tipo {n['tipo']}")
+            usadas.update(c["fonte_id"] for c in ids(n["citacoes"], f"{t['id']} {n['slug']}"))
+    lista, indice = indice_fontes({i: registro[i] for i in usadas})
+
+    def cit(cits):
+        return [{"fonte": indice[c["fonte_id"]], "local": c["local"]} for c in cits]
+
+    saida = []
+    for t in trocas:
+        papeis = [t["papel"]] if isinstance(t["papel"], str) else list(t["papel"])
+        if not papeis or not set(papeis) <= PAPEIS_TROCA:
+            raise ValueError(f"trocas: {t['id']}: papel {papeis}")
+        saida.append({
+            "id": t["id"], "nome": t["nome"], "outros_nomes": t["outros_nomes"], "cientifico": t["cientifico"],
+            "origem": {"texto": t["origem"], "citacoes": cit(t["origem_citacoes"])},
+            "papel": {"valor": papeis, "citacoes": cit(t["papel_citacoes"])},
+            "por_que": t["por_que"] and {"texto": t["por_que"]["texto"], "citacoes": cit(t["por_que"]["citacoes"])},
+            "nativas": [{"slug": n["slug"], "tipo": n["tipo"], "texto": n["texto"], "citacoes": cit(n["citacoes"])}
+                        # quem tem fonte falando da troca vem primeiro
+                        for n in sorted(t["nativas"], key=lambda n: n["tipo"] != "fonte")],
+        })
+    saida.sort(key=lambda t: normalizar(t["nome"]))
+    return {"trocas": saida, "fontes": lista}
+
+
+def exportar_trocas(curadoria: Path, saida: Path) -> int:
+    """curadoria/trocas/ → trocas.json. Precisa de curadas.json já exportado em `saida`."""
+    curadoria, saida = Path(curadoria), Path(saida)
+    registro = {**carregar_fontes(curadoria / "fontes.yaml"), **carregar_fontes(curadoria / "trocas" / "fontes.yaml")}
+    slugs = {c["slug"] for c in json.loads((saida / "curadas.json").read_text(encoding="utf-8"))}
+    trocas = json.loads((curadoria / "trocas" / "trocas.json").read_text(encoding="utf-8"))
+    r = trocas_exportadas(trocas, registro, slugs)
+    _escrever(saida / "trocas.json", r)
+    return len(r["trocas"])
+
+
 # ---- catálogo completo, municípios e busca ----
 
 def slug_cientifico(nome: str, usados: set[str], especie_id: int | None = None) -> str:

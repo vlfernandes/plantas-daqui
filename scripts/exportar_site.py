@@ -17,7 +17,7 @@ sys.path.insert(0, str(RAIZ))
 
 from nativas.catalogo import get_especie  # noqa: E402
 from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  # noqa: E402
-                              exportar_fontes_regras, registrar_enderecos)
+                              exportar_fontes_regras, exportar_trocas, registrar_enderecos)
 from nativas.geo import (PROJECAO, carregar_centroides, montar_malha_estados,  # noqa: E402
                          montar_malha_uf, montar_mapa)
 from nativas.ibge import UF_POR_CODIGO  # noqa: E402
@@ -190,6 +190,7 @@ def main() -> int:
                  partial(get_especie, args.catalogo), ameacadas)
     print(f"{n} fichas curadas exportadas para {args.saida}")
     print(f"{exportar_fontes_regras(args.curadoria / 'fontes.yaml', args.saida)} fontes das regras (Sobre)")
+    print(f"{exportar_trocas(args.curadoria, args.saida)} trocas (Troque por uma nativa)")
     curadas = json.loads((args.saida / "curadas.json").read_text(encoding="utf-8"))
     fotos_path = args.raw / "fotos_catalogo.json"
     fotos = ({k: v for k, v in json.loads(fotos_path.read_text(encoding="utf-8")).items() if not k.startswith("_")}

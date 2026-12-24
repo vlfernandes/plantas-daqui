@@ -8,7 +8,7 @@ import { join, resolve } from 'node:path';
 const LIMITE_MB = 600;
 const OBRIGATORIAS = [
   'index.html', 'onde/index.html', 'busca/index.html', 'explorar/index.html',
-  'favoritos/index.html', 'sobre/index.html', 'mudas/index.html', 'arvore-na-calcada/index.html', '404.html',
+  'favoritos/index.html', 'sobre/index.html', 'mudas/index.html', 'arvore-na-calcada/index.html', 'troque-por-nativa/index.html', '404.html',
 ];
 
 const dist = resolve(process.argv[2] ?? 'dist');
@@ -65,7 +65,7 @@ function verificarBusca() {
     c.n += 1;
     contagem.set(erro, c);
   };
-  const paginas = ['', 'explorar', 'busca', 'sobre', 'mudas', 'arvore-na-calcada', 'onde', 'favoritos'];
+  const paginas = ['', 'explorar', 'busca', 'sobre', 'mudas', 'arvore-na-calcada', 'troque-por-nativa', 'onde', 'favoritos'];
   for (const sub of ['planta', 'especie']) {
     for (const e of readdirSync(join(dist, sub), { withFileTypes: true })) if (e.isDirectory()) paginas.push(`${sub}/${e.name}`);
   }

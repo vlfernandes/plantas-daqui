@@ -25,6 +25,7 @@ Ao citar:
 - [Explorar](${link('explorar/')}): todas as plantas com ficha
 - [Buscar](${link('busca/')}): busca por nome popular ou científico
 - [Árvore para a minha calçada](${link('arvore-na-calcada/')}): nativas que cabem na calçada, pela cidade, pela largura e pelo fio
+- [Troque esta por uma nativa](${link('troque-por-nativa/')}): plantas de fora comuns no Brasil e as nativas que fazem o mesmo papel
 - [Onde conseguir mudas](${link('mudas/')}): programas públicos que doam ou vendem mudas e sementes, por estado
 - [Como funciona e fontes](${link('sobre/')}): regras de pets e calçada e a lista de fontes
 `;
