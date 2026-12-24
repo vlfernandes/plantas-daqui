@@ -215,3 +215,5 @@ Lote 8 de índice (auditoria[8]) também em andamento.
 - R7 b-lote-04 REVISADO (5 completas com calabura; pau-de-leite → tiborna-do-cerrado). Falta revisão A4. Para o dono: relato de dor de estômago em pessoas com Butia purpurascens (Martins 2014) — butiás seguem sem_relatos.
 - Conferido: nenhum nome principal repetido. Regra dos meses gravada nos prompts da rodada 7. Fotos da R7 em conferência (fotos6.py, tarefa bve2e7fbs; as 5 fichas do lote A4 ficaram fora dela e precisam de outra passada). Depois: 4ª publicação.
 - R7 a-lote-04 REVISADO (4 completas; bromelia-coral → aechmea-fulgens; baririco-verdadeiro incompleto: luz e rega; pista não confirmada de veneno, UCLA). REVISÕES DA R7 ENCERRADAS. Falta: fotos → 4ª publicação.
+- 4ª publicação PRONTA no plantas-daqui-pub (e99a09d, 542 fichas; testes, montagem e navegador ok). Só falta a conferência das fotos (bve2e7fbs e bowco6mbb) para dar push.
+- 4ª PUBLICAÇÃO NO AR (main e99a09d, 542 fichas; 197 fotos conferidas). Noite encerrada. A autorização de publicar valia só para esta noite.
