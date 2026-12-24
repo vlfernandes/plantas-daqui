@@ -139,3 +139,29 @@ def test_popular_de_sinonimo_forma_apelido_de_variedade(tmp_path):
                        populares_de_sinonimos=load_synonym_vernaculars(FIX / "flora"))
     assert [e.id for e in buscar_por_nome(db, "pitanga do mato tropicana")] == [10560]
     assert [e.id for e in buscar_por_nome(db, "pitanga tropicana")] == [10560]
+
+
+def test_homonimo_de_outra_especie_aceita_nao_e_sinonimo(tmp_path):
+    """"Annona muricata Vell." é sinônimo de A. montana, mas "Annona muricata" é a graviola:
+    sem o autor, o nome levaria à planta errada."""
+    import csv
+    import shutil
+
+    from nativas.flora import load_synonym_vernaculars, load_synonyms
+
+    shutil.copytree(FIX / "flora", tmp_path / "flora")
+    taxon = tmp_path / "flora" / "taxon.txt"
+    with taxon.open(encoding="utf-8") as f:
+        campos = next(csv.reader(f, delimiter="\t"))
+    linhas = [
+        {"id": "99001", "taxonRank": "ESPECIE", "taxonomicStatus": "NOME_ACEITO", "genus": "Eugenia", "specificEpithet": "alheia"},
+        {"id": "99002", "taxonRank": "ESPECIE", "taxonomicStatus": "SINONIMO", "genus": "Eugenia", "specificEpithet": "alheia",
+         "acceptedNameUsageID": "10560"},
+    ]
+    with taxon.open("a", encoding="utf-8") as f:
+        for linha in linhas:
+            f.write("\t".join(linha.get(c, "") for c in campos) + "\n")
+    with (tmp_path / "flora" / "vernacularname.txt").open("a", encoding="utf-8") as f:
+        f.write("")
+    assert load_synonyms(tmp_path / "flora") == {10560: ["Eugenia brasiliana"]}
+    assert load_synonym_vernaculars(tmp_path / "flora") == load_synonym_vernaculars(FIX / "flora")

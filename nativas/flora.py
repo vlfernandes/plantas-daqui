@@ -116,8 +116,17 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
     ]
 
 
+def _nomes_aceitos(dwca_dir: Path) -> set[str]:
+    return {
+        f'{r["genus"]} {r["specificEpithet"]}'.strip()
+        for r in _linhas(dwca_dir / "taxon.txt")
+        if r["taxonRank"] == "ESPECIE" and r["taxonomicStatus"] == "NOME_ACEITO"
+    }
+
+
 def load_synonyms(dwca_dir: Path) -> dict[int, list[str]]:
     """Sinônimos de espécie (sem autor), agrupados pelo id do nome aceito."""
+    aceitos = _nomes_aceitos(Path(dwca_dir))
     sinonimos: dict[int, list[str]] = defaultdict(list)
     for r in _linhas(Path(dwca_dir) / "taxon.txt"):
         if r["taxonRank"] != "ESPECIE" or r["taxonomicStatus"] != "SINONIMO":
@@ -125,6 +134,8 @@ def load_synonyms(dwca_dir: Path) -> dict[int, list[str]]:
         aceito = (r["acceptedNameUsageID"] or "").strip()
         nome = f'{r["genus"]} {r["specificEpithet"]}'.strip()
         if "_" in nome:  # epíteto com sufixo de variedade colado (dado sujo da Flora)
+            continue
+        if nome in aceitos:  # homônimo: sem o autor, este nome é o de outra espécie
             continue
         if aceito.isdigit() and nome and nome not in sinonimos[int(aceito)]:
             sinonimos[int(aceito)].append(nome)
