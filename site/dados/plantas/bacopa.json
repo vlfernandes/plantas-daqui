@@ -1,0 +1,338 @@
+{
+ "id": 12885,
+ "slug": "bacopa",
+ "popular": "bacopa",
+ "cientifico": "Bacopa monnieri",
+ "tipo": "erva",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721448147/medium.jpg",
+  "autor": "(c) fmunoz, some rights reserved (CC BY)",
+  "licenca": "cc-by",
+  "origem": "https://www.inaturalist.org/photos/721448147"
+ },
+ "estados": [
+  "BA",
+  "SP",
+  "RJ",
+  "CE",
+  "SC",
+  "PE",
+  "ES",
+  "PR",
+  "RS"
+ ],
+ "biomas": [
+  "Caatinga",
+  "Mata Atlântica"
+ ],
+ "luz": [
+  "sol_pleno",
+  "meia_sombra"
+ ],
+ "porte_m": 0.15,
+ "vaso_ou_chao": "ambos",
+ "frutifera": null,
+ "abelhas": false,
+ "aves": false,
+ "borboletas": true,
+ "pets_sem_relatos": false,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 1,
+ "ameacada": null,
+ "endemica": false,
+ "espinhos": false,
+ "cresce_rapido": true,
+ "nomes": [
+  "bacopinha",
+  "bacopa-de-monnier",
+  "hissopo-d'água"
+ ],
+ "resumo": "Rasteira de brejo, de folhas pequenas e carnudas e florzinhas brancas ou lilás-claras. Forma tapetes na beira de lagos e serve para vaso, cesta suspensa e aquário. Gosta de solo sempre molhado.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721448147/medium.jpg",
+   "autor": "(c) fmunoz, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/721448147"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111158797/medium.jpg",
+   "autor": "(c) B. Phalan, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/111158797"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736755273/medium.jpg",
+   "autor": "(c) William G. Borges, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/736755273"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736755309/medium.jpg",
+   "autor": "(c) William G. Borges, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/736755309"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347146112/medium.jpg",
+   "autor": "(c) Gabriel Jovêncio Ribeiro, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/347146112"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1178,
+     "local": "Description e Light: sol pleno a sombra parcial (Carolina do Norte, EUA)"
+    },
+    {
+     "fonte": 725,
+     "local": "Light: sol pleno ou parte do dia (Flórida)"
+    },
+    {
+     "fonte": 1272,
+     "local": "Light Preference: Full Sun (Singapura)"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "muita",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1272,
+     "local": "Water Preference: Lots of Water (Singapura)"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 0.15,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 725,
+     "local": "Size: até 6 polegadas (cerca de 15 cm) de altura, em tapetes largos (Flórida)"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "rapido",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1272,
+     "local": "Plant Growth Rate: Fast"
+    },
+    {
+     "fonte": 1178,
+     "local": "Growth Rate: Rapid"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1272,
+     "local": "Landscape Uses: vaso, cesta suspensa, forração, brejo, lago e aquário"
+    },
+    {
+     "fonte": 1178,
+     "local": "Description e Landscape Location: jardim de brejo ou de água, cesta suspensa, borda de vaso"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "úmido",
+    "encharcado"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1178,
+     "local": "Description: solo úmido a molhado, beira de riacho e lago"
+    },
+    {
+     "fonte": 1272,
+     "local": "Rootzone Tolerance: solo encharcado"
+    }
+   ]
+  },
+  "poda": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "estaquia",
+    "divisao"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1178,
+     "local": "Recommended Propagation Strategy: divisão e estaca de caule"
+    },
+    {
+     "fonte": 725,
+     "local": "Propagation: semente, divisão e estaca"
+    },
+    {
+     "fonte": 1272,
+     "local": "Propagation Method: estaca de caule"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2186,
+     "local": "Floração: praticamente o ano todo, com pico de outubro até o fim do verão"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "abelhas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "aves": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "borboletas": {
+   "valor": [
+    "Anartia jatrophae"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1178,
+     "local": "Description: alimento das lagartas (observação dos EUA)"
+    },
+    {
+     "fonte": 725,
+     "local": "Wildlife: planta das lagartas; adultos buscam o néctar (Flórida)"
+    }
+   ]
+  }
+ },
+ "alertas": {
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "É vendida como suplemento, mas o Manual MSD não recomenda o uso: pode causar enjoo, diarreia e dor de estômago e atrapalhar outros remédios. Grávidas devem evitar."
+   },
+   {
+    "tipo": "invasora_fora_da_area",
+    "texto": "Alastra depressa em lugar molhado. É tratada como invasora em Portugal, na Espanha e nas Ilhas Cayman."
+   }
+  ],
+  "confianca": "confirmado",
+  "citacoes": [
+   {
+    "fonte": 1143,
+    "local": "Efeitos colaterais, Interações medicamentosas e Recomendações"
+   },
+   {
+    "fonte": 1178,
+    "local": "Description: espalha-se rápido em solo úmido ou água rasa"
+   },
+   {
+    "fonte": 617,
+    "local": "item Bacopa monnieri: considerada invasora em Portugal e na Espanha"
+   },
+   {
+    "fonte": 767,
+    "local": "Summary: listada como invasora em Grand Cayman"
+   }
+  ]
+ },
+ "nomes_citacoes": [
+  {
+   "nome": "bacopinha",
+   "citacoes": [
+    {
+     "fonte": 2186,
+     "local": "Conhecida popularmente como"
+    }
+   ]
+  },
+  {
+   "nome": "bacopa-de-monnier",
+   "citacoes": [
+    {
+     "fonte": 2186,
+     "local": "Conhecida popularmente como"
+    }
+   ]
+  },
+  {
+   "nome": "hissopo-d'água",
+   "citacoes": [
+    {
+     "fonte": 2186,
+     "local": "Conhecida popularmente como"
+    }
+   ]
+  }
+ ]
+}
