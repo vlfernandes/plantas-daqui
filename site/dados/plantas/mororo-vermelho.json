@@ -1,0 +1,335 @@
+{
+ "id": 22831,
+ "slug": "mororo-vermelho",
+ "popular": "mororó-vermelho",
+ "cientifico": "Bauhinia ungulata",
+ "tipo": "arvore",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710107309/medium.jpg",
+  "autor": "(c) Alexis López Hernández, some rights reserved (CC BY)",
+  "licenca": "cc-by",
+  "origem": "https://www.inaturalist.org/photos/710107309"
+ },
+ "estados": [
+  "TO",
+  "DF",
+  "AC",
+  "RO",
+  "AM",
+  "MT",
+  "PA",
+  "RR",
+  "MS",
+  "GO",
+  "MG",
+  "PI",
+  "AP",
+  "MA",
+  "SP",
+  "CE"
+ ],
+ "biomas": [
+  "Amazônia",
+  "Cerrado",
+  "Mata Atlântica"
+ ],
+ "luz": [
+  "sol_pleno"
+ ],
+ "porte_m": 6.0,
+ "vaso_ou_chao": "chao",
+ "frutifera": null,
+ "abelhas": true,
+ "aves": true,
+ "borboletas": false,
+ "pets_sem_relatos": false,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": 3.0,
+ "fauna": 4,
+ "ameacada": null,
+ "endemica": false,
+ "espinhos": false,
+ "cresce_rapido": false,
+ "nomes": [
+  "mororó-vermelho",
+  "mororó-do-litoral",
+  "capa-bode",
+  "mororó-verdadeiro"
+ ],
+ "resumo": "Pata-de-vaca de porte baixo, sem espinhos, com folhas de duas pontas agudas e flores brancas de pétalas finas. As flores recebem beija-flores e morcegos. É indicada para ruas estreitas e sob a rede elétrica.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710107309/medium.jpg",
+   "autor": "(c) Alexis López Hernández, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/710107309"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67995745/medium.jpeg",
+   "autor": "(c) Alexis López Hernández, some rights reserved (CC BY), uploaded by Alexis López Hernández",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/67995745"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710118181/medium.jpg",
+   "autor": "(c) Alexis López Hernández, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/710118181"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419136529/medium.jpeg",
+   "autor": "(c) Douglas Lopes, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/419136529"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419136672/medium.jpeg",
+   "autor": "(c) Douglas Lopes, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/419136672"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377, Sistemas de plantio: pode ser plantado a pleno sol, em plantio misto"
+    }
+   ]
+  },
+  "rega": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "porte_m": {
+   "valor": 6.0,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 820,
+     "local": "PDF p. 44-45: lista de árvores nativas de pequeno porte (3 a 6 m)"
+    },
+    {
+     "fonte": 1504,
+     "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 45: 3 a 5 m"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "lento",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377, Crescimento e Produção"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": "apta",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377, Paisagístico: recomendada para ruas estreitas"
+    },
+    {
+     "fonte": 1504,
+     "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 45: passeio de 1,5 a 2,0 m"
+    },
+    {
+     "fonte": 820,
+     "local": "PDF p. 44-45: lista de árvores nativas de pequeno porte, indicadas para calçadas estreitas e canteiros centrais"
+    }
+   ]
+  },
+  "sob_fiacao": {
+   "valor": true,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377, Paisagístico: recomendada para locais sob rede elétrica"
+    },
+    {
+     "fonte": 1504,
+     "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 45: com e sem fiação"
+    }
+   ]
+  },
+  "vaso_ou_chao": {
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377: plantio a pleno sol; parques, jardins e ruas estreitas"
+    },
+    {
+     "fonte": 1504,
+     "local": "Anexo II, Tabela 1, PDF p. 45: plantio em passeio"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "fértil",
+    "argiloso",
+    "arenoso",
+    "pedregoso"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 376, Solos: suporta solo pedregoso, argiloso ou arenoso; cresce mais em solo fértil e argiloso"
+    }
+   ]
+  },
+  "poda": {
+   "valor": "leve",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377, Hábito: precisa de poda de condução e dos galhos"
+    }
+   ]
+  },
+  "propagacao": {
+   "valor": [
+    "semente"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 376, Tecnologia de Sementes e Produção de Mudas"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    2,
+    3,
+    7,
+    8,
+    9,
+    10
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 374, Floração: fevereiro a março no MA; julho a outubro no CE"
+    },
+    {
+     "fonte": 1504,
+     "local": "Anexo II, Tabela 1, PDF p. 45: julho a outubro (Recife)"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 374, Frutificação: janeiro a março no CE; março a julho no MA"
+    }
+   ]
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "abelhas": {
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 377, Apícola: grande potencial melífero, com néctar e pólen"
+    }
+   ]
+  },
+  "aves": {
+   "valor": [
+    "beija-flores (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 374, Vetor de polinização: flores visitadas por beija-flores e morcegos"
+    }
+   ]
+  },
+  "borboletas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  }
+ },
+ "alertas": {
+  "valor": null,
+  "confianca": "sem_dados",
+  "citacoes": []
+ },
+ "nomes_citacoes": [
+  {
+   "nome": "mororó-do-litoral",
+   "citacoes": [
+    {
+     "fonte": 1504,
+     "local": "Anexo II, Tabela 1, PDF p. 45"
+    }
+   ]
+  },
+  {
+   "nome": "capa-bode",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 373 (Maranhão)"
+    }
+   ]
+  },
+  {
+   "nome": "mororó-verdadeiro",
+   "citacoes": [
+    {
+     "fonte": 365,
+     "local": "p. 373 (Piauí)"
+    }
+   ]
+  }
+ ]
+}

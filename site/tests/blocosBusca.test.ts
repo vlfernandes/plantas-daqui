@@ -194,7 +194,8 @@ describe('arquivos publicados', () => {
   });
 
   it('nenhuma chave passa do limite, e a primeira busca é leve', () => {
-    for (const k of json.keys()) expect(gz(k), k).toBeLessThan(k.startsWith('familia/') ? 60_000 : k === 'busca/nomes' ? 110_000 : 30_000 + 40_000 * Number(k === 'busca/curadas'));
+    // busca/curadas cresce uns 160 bytes por ficha; perto de 550 fichas, dividir o arquivo em vez de subir o teto
+    for (const k of json.keys()) expect(gz(k), k).toBeLessThan(k.startsWith('familia/') ? 60_000 : k === 'busca/nomes' ? 110_000 : 30_000 + 60_000 * Number(k === 'busca/curadas'));
   });
 
   it('não multiplica os arquivos do site', () => expect(json.size).toBeLessThan(1400));
