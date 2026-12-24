@@ -121,10 +121,16 @@ describe('o que o dono pediu', () => {
   });
 
   it.each([
-    ['guabiroba', 'Campomanesia xanthocarpa'],
     ['jenipapo', 'Genipa americana'],
     ['cajazeira', 'Spondias mombin'],
   ])('a árvore pela fruta e outra grafia, com ficha primeiro: %j', async (t, nome) => expect(ci(await buscar(t), 1)).toEqual([nome]));
+
+  // duas fichas têm direito ao nome: a que se chama guabiroba e a guabirobeira, a mais conhecida
+  it('"guabiroba": a ficha com esse nome e a guabirobeira no topo', async () => {
+    const topo = ci(await buscar('guabiroba'), 3);
+    expect(topo[0]).toBe('Campomanesia eugenioides');
+    expect(topo).toContain('Campomanesia xanthocarpa');
+  });
 
   it('"pequi" não vira "pequeno"', async () =>
     expect((await buscar('pequi')).itens.some((x) => x.nome?.n.includes('pequeno'))).toBe(false));

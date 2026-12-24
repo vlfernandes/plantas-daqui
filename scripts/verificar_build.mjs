@@ -94,7 +94,7 @@ function verificarBusca() {
         anotar('JSON-LD inválido', p);
       }
     }
-    if (p.startsWith('planta/') && !c.jsonld.length) anotar('ficha sem JSON-LD', p);
+    if (p.startsWith('planta/') && !c.noindex && !c.jsonld.length) anotar('ficha sem JSON-LD', p);
     if (c.noindex) continue;
     if (c.canonica !== endereco) anotar('canônica diferente do endereço', p);
     canonicas.add(c.canonica);

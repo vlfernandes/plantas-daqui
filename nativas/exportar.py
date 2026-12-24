@@ -229,6 +229,16 @@ def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[
 AREAS_NAO_MUNICIPAIS = {4300001: "Lagoa Mirim", 4300002: "Lagoa dos Patos"}
 
 
+def registrar_enderecos(saida: Path, atuais: dict[str, str]) -> int:
+    """Junta as fichas de agora a enderecos-fichas.json: {slug da ficha: slug da espécie}. O arquivo nunca
+    perde entrada: ficha que sai do site continua levando à página da espécie. Devolve quantas estão fora."""
+    path = Path(saida) / "enderecos-fichas.json"
+    antigos = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    todos = dict(sorted({**antigos, **atuais}.items()))
+    path.write_text(json.dumps(todos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return len(todos.keys() - atuais.keys())
+
+
 def municipios_exportados(db: Path, centroides: dict[int, tuple[float, float]]) -> list[dict]:
     """Municipio (g, n, uf, b, lat, lon) por geocódigo; biomas na ordem de `municipio_bioma.ordem`."""
     with closing(sqlite3.connect(str(db))) as con:

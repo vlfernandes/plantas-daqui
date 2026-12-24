@@ -17,7 +17,7 @@ sys.path.insert(0, str(RAIZ))
 
 from nativas.catalogo import get_especie  # noqa: E402
 from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  # noqa: E402
-                              exportar_fontes_regras)
+                              exportar_fontes_regras, registrar_enderecos)
 from nativas.geo import (PROJECAO, carregar_centroides, montar_malha_estados,  # noqa: E402
                          montar_malha_uf, montar_mapa)
 from nativas.ibge import UF_POR_CODIGO  # noqa: E402
@@ -199,6 +199,9 @@ def main() -> int:
                                ameacadas, centroides, args.saida, fotos,
                                populares_curadas={c["id"]: c["popular"] for c in curadas},
                                coletados=carregar_coletados(args.curadoria / "nomes-coletados.json"))
+    enderecos = {e["curada"]: e["slug"] for bloco in (args.saida / "catalogo").glob("[0-9]*.json")
+                 for e in json.loads(bloco.read_text(encoding="utf-8")) if e.get("curada")}
+    print(f"{registrar_enderecos(args.saida, enderecos)} endereços de ficha levam à página da espécie")
     padrao, _ = carregar_ofensivos(args.curadoria / "nomes-ofensivos.json")  # a busca acha por eles, mas não os escreve
     (args.saida / "nomes-ofensivos.json").write_text(json.dumps({"padrao": padrao.pattern}) + "\n", encoding="utf-8")
     (args.saida / "biomas-extra.json").write_text(json.dumps(

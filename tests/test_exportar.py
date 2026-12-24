@@ -467,3 +467,13 @@ def test_catalogo_antigo_pede_para_reconstruir(tmp_path):
     con.close()
     with pytest.raises(RuntimeError, match="construir_catalogo"):
         entradas_busca(db, cat)
+
+
+def test_enderecos_de_ficha_nunca_se_perdem(tmp_path):
+    """Ficha que deixa de estar completa sai do site, mas o endereço dela já foi compartilhado."""
+    from nativas.exportar import registrar_enderecos
+
+    registrar_enderecos(tmp_path, {"xique-xique": "xiquexique-gounellei", "ipe": "handroanthus-albus"})
+    assert registrar_enderecos(tmp_path, {"ipe": "handroanthus-albus", "caju": "anacardium-occidentale"}) == 1
+    assert json.loads((tmp_path / "enderecos-fichas.json").read_text(encoding="utf-8")) == {
+        "caju": "anacardium-occidentale", "ipe": "handroanthus-albus", "xique-xique": "xiquexique-gounellei"}

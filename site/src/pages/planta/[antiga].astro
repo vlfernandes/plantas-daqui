@@ -1,0 +1,40 @@
+---
+// Endereço de uma ficha que já esteve no ar e deixou de estar completa: leva à página da espécie.
+// Se a ficha voltar, [slug].astro reassume o endereço.
+import MetaSocial from '../../components/MetaSocial.astro';
+import curadas from '../../../dados/curadas.json';
+import enderecos from '../../../dados/enderecos-fichas.json';
+import { lerCatalogo } from '../../lib/catalogo';
+import { url } from '../../lib/rotas';
+import { descricaoEspecie, tituloEspecie } from '../../lib/seo';
+import type { EspecieCatalogo } from '../../lib/tipos';
+
+export function getStaticPaths() {
+  const noAr = new Set(curadas.map((p) => p.slug));
+  const fora = new Map(Object.entries(enderecos).filter(([ficha]) => !noAr.has(ficha)).map(([ficha, especie]) => [especie, ficha]));
+  return Array.from(lerCatalogo())
+    .filter((e) => fora.has(e.slug))
+    .map((e) => ({ params: { antiga: fora.get(e.slug) }, props: { e } }));
+}
+
+interface Props {
+  e: EspecieCatalogo;
+}
+const { e } = Astro.props;
+const destino = url(`especie/${e.slug}/`);
+const completo = Astro.site ? new URL(destino, Astro.site).href : destino;
+---
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>{e.cientifico} · Plantas Daqui</title>
+    <meta http-equiv="refresh" content={`0; url=${destino}`} />
+    <link rel="canonical" href={completo} />
+    <meta name="robots" content="noindex" />
+    <MetaSocial titulo={tituloEspecie(e)} descricao={descricaoEspecie(e)} endereco={Astro.site && completo} />
+  </head>
+  <body>
+    <p>Esta planta mudou de página: <a href={destino}>abrir a página de {e.cientifico}</a>.</p>
+  </body>
+</html>
