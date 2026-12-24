@@ -2,7 +2,9 @@
 // Foto da planta num quadro de mapa, sempre com crédito, licença e link para a origem.
 // A principal compartilha o nome de transição com a linha da lista (foto-<slug>).
 // Sem foto: o quadro fica, com o nome da planta como rótulo de carta, nunca imagem quebrada.
+import nossasJson from '../../dados/fotos-nossas.json';
 import { gerarCurvas } from '../lib/curvas';
+import { fotoNossa, idFoto } from '../lib/fotoNossa';
 import { creditoFoto, fotoNoTamanho, soCientifico, srcsetFoto } from '../lib/rotulos';
 import type { Foto } from '../lib/tipos';
 
@@ -27,7 +29,9 @@ const ligacao = foto && ampliar ? { href: fotoNoTamanho(foto.url, 'large'), 'dat
 
 // iNaturalist: medium ≈ 500 px, large ≈ 1024 px, original ≈ 2048 px no lado maior
 // Miniatura da ficha: só a medium; a grande vem ao abrir
-const srcset = foto && (principal || !ampliar) ? srcsetFoto(foto.url) : undefined;
+// A principal das fichas tem cópia leve no próprio site; se ela falhar, volta a do iNaturalist
+const nossa = foto && principal && (nossasJson as number[]).includes(Number(idFoto(foto.url))) ? fotoNossa(foto.url) : null;
+const srcset = foto && !nossa && (principal || !ampliar) ? srcsetFoto(foto.url) : undefined;
 const sizes = tamanhos ?? (principal ? '(min-width: 60rem) 40rem, 100vw' : '(min-width: 60rem) 14rem, 45vw');
 const nomeTransicao = principal ? `foto-${slug}` : undefined;
 // Sem foto: um relevo próprio da planta (semente pelo slug), no mesmo desenho do fundo do site
@@ -40,7 +44,8 @@ const relevo = foto || semRelevo ? null : gerarCurvas({ largura: 400, altura: 30
     foto ? (
       <Moldura class="quadro" {...ligacao}>
         <img
-          src={foto.url}
+          src={nossa ?? foto.url}
+          onerror={nossa ? `this.onerror=null;this.src='${fotoNoTamanho(foto.url, 'large')}'` : undefined}
           srcset={srcset}
           sizes={srcset ? sizes : undefined}
           alt={principal ? (soCientifico(nome, cientifico) ? nome : `${nome} (${cientifico})`) : `Outra foto de ${nome}`}

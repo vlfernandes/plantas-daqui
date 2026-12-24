@@ -10,7 +10,8 @@ import { marcarVisto, vistos } from '../lib/aparelho';
 import { BIOMAS } from '../lib/biomas';
 import { abrirSelos, LOTE_EXPLORAR, ordemExplorar, quantosMontar, sessaoExplorar, type CartaoExplorar } from '../lib/explorar';
 import { abrirFoto, indiceVisivel, passar, textoContador, vizinhas } from '../lib/galeria';
-import { fotoNoTamanho, soCientifico, srcsetFoto } from '../lib/rotulos';
+import { usarFotoNossa } from '../lib/fotoNossa';
+import { fotoNoTamanho, soCientifico } from '../lib/rotulos';
 import { q } from './lugar';
 
 const CHAVE_ESTADO = 'explorar';
@@ -91,8 +92,7 @@ function montar(molde: HTMLTemplateElement, c: CartaoExplorar, fichas: string): 
   const img = e<HTMLImageElement>('[data-x-foto]');
   if (c.fotos.length) {
     const { url } = abrirFoto(c.fotos[0]);
-    img.srcset = srcsetFoto(url) ?? '';
-    img.src = fotoNoTamanho(url, 'large');
+    usarFotoNossa(img, url, 'grande', fotoNoTamanho(url, 'large'));
     e('[data-x-sem-foto]').remove();
     e('[data-x-foto-de]').textContent = ` (foto de ${c.nome})`;
     legendar(li, c, 0);

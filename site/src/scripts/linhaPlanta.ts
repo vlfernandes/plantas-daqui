@@ -1,6 +1,7 @@
 // Preenche uma linha de components/LinhaPlanta.astro (clone do <template data-tpl-linha>) com uma
 // planta: foto e crédito, nomes, selos que valem para ela (calçada sempre com a condição), porte e luz.
 import { textoSeloCalcada, type Calcada } from '../lib/calcada';
+import { usarFotoNossa } from '../lib/fotoNossa';
 import { creditoFoto, fotoPequena, soCientifico, textoLuz, textoPorte } from '../lib/rotulos';
 import { seloAmeacada } from '../lib/selos';
 import type { PlantaResumo } from '../lib/tipos';
@@ -21,7 +22,7 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
   const img = q<HTMLImageElement>(li, '[data-l-foto]');
   const credito = q<HTMLElement>(li, '[data-l-credito]');
   if (p.foto) {
-    img.src = fotoPequena(p.foto.url);
+    usarFotoNossa(img, p.foto.url, 'mini', fotoPequena(p.foto.url));
     credito.textContent = creditoFoto(p.foto);
   } else {
     img.remove();
