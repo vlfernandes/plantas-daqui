@@ -112,6 +112,13 @@ describe('foto da prévia', () => {
 
 describe('JSON-LD', () => {
   const urls = { pagina: 'https://a.br/planta/x/', inicio: 'https://a.br/', explorar: 'https://a.br/explorar/' };
+  it('ficha só com nome científico não repete o nome', () => {
+    const p = { ...plantas[0], popular: 'Monstera dubia', cientifico: 'Monstera dubia', nomes: ['Monstera dubia'] };
+    expect(descricaoFicha(p)).toMatch(/^Monstera dubia, /);
+    const urls = { pagina: 'https://x/p/', inicio: 'https://x/', explorar: 'https://x/e/' };
+    expect(dadosFicha({ planta: p, fotos: [], fontes: [], urls }).about).toEqual({ '@type': 'Taxon', name: 'Monstera dubia' });
+  });
+
   it('imagem: licença, crédito e a página da foto', () => {
     expect(dadosImagem(foto)).toEqual({
       '@type': 'ImageObject', contentUrl: foto.url, license: 'https://creativecommons.org/licenses/by/4.0/',

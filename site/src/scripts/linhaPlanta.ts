@@ -1,7 +1,7 @@
 // Preenche uma linha de components/LinhaPlanta.astro (clone do <template data-tpl-linha>) com uma
 // planta: foto e crédito, nomes, selos que valem para ela (calçada sempre com a condição), porte e luz.
 import { textoSeloCalcada, type Calcada } from '../lib/calcada';
-import { creditoFoto, fotoPequena, textoLuz, textoPorte } from '../lib/rotulos';
+import { creditoFoto, fotoPequena, soCientifico, textoLuz, textoPorte } from '../lib/rotulos';
 import { seloAmeacada } from '../lib/selos';
 import type { PlantaResumo } from '../lib/tipos';
 import { q } from './lugar';
@@ -27,7 +27,7 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
     img.remove();
   }
   q<HTMLElement>(li, '[data-l-popular]').textContent = p.popular;
-  q<HTMLElement>(li, '[data-l-cientifico]').textContent = p.cientifico;
+  q<HTMLElement>(li, '[data-l-cientifico]').textContent = soCientifico(p.popular, p.cientifico) ? '' : p.cientifico;
 
   const vale: Record<string, boolean> = {
     abelhas: p.abelhas,

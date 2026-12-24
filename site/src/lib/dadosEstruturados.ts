@@ -1,7 +1,7 @@
 // JSON-LD (schema.org). Só o que está visível na página: nada de datas, autores ou notas que a
 // pessoa não vê. Todas as URLs são completas; sem SITE_URL as páginas saem sem JSON-LD.
 import { maiuscula, tituloFicha } from './ficha';
-import { nomeFotografo } from './rotulos';
+import { nomeFotografo, soCientifico } from './rotulos';
 import { NOME_SITE } from './seo';
 import type { Fonte, Foto, PlantaCompleta } from './tipos';
 
@@ -47,6 +47,7 @@ type Ficha = {
 export function dadosFicha({ planta: p, fotos, fontes, urls }: Ficha): JsonLd {
   const nome = maiuscula(p.popular);
   const outros = p.nomes.filter((n) => n.toLocaleLowerCase('pt-BR') !== p.popular.toLocaleLowerCase('pt-BR'));
+  const nomesPopulares = [p.popular, ...outros].filter((n) => !soCientifico(n, p.cientifico));
   const imagens = fotos.map(dadosImagem);
   const degrau = (position: number, name: string, item: string) => ({ '@type': 'ListItem', position, name, item });
   return {
@@ -57,7 +58,7 @@ export function dadosFicha({ planta: p, fotos, fontes, urls }: Ficha): JsonLd {
     ...(p.resumo ? { description: p.resumo } : {}),
     inLanguage: 'pt-BR',
     isPartOf: { '@type': 'WebSite', name: NOME_SITE, url: urls.inicio },
-    about: { '@type': 'Taxon', name: p.cientifico, alternateName: [p.popular, ...outros] },
+    about: { '@type': 'Taxon', name: p.cientifico, ...(nomesPopulares.length ? { alternateName: nomesPopulares } : {}) },
     ...(imagens.length ? { primaryImageOfPage: imagens[0] } : {}),
     ...(imagens.length > 1 ? { image: imagens.slice(1) } : {}),
     citation: fontes.map((f) => ({

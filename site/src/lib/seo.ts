@@ -4,7 +4,7 @@
 import medidasJson from '../../dados/fotos-previa.json';
 import { BIOMAS, doBioma } from './biomas';
 import { nomeCategoriaAmeaca } from './catalogo';
-import { maiuscula } from './ficha';
+import { maiuscula, tituloFicha } from './ficha';
 import { creditoFoto, fotoNoTamanho, textoLuz, textoPorte } from './rotulos';
 import { url } from './rotas';
 import type { Bioma, EspecieCatalogo, Foto, PlantaCompleta } from './tipos';
@@ -64,7 +64,7 @@ export function descricaoFicha(p: DadosDescricao): string {
     oferece && `${maiuscula(oferece)}.`,
     p.pets_sem_relatos && 'Sem relatos de toxicidade para pets nas fontes.',
   ].filter((x): x is string => Boolean(x));
-  let texto = `${maiuscula(p.popular)} (${p.cientifico}), ${TIPO_NATIVO[p.tipo] ?? 'planta nativa'} ${dosBiomas(p.biomas)}.`;
+  let texto = `${tituloFicha(p)}, ${TIPO_NATIVO[p.tipo] ?? 'planta nativa'} ${dosBiomas(p.biomas)}.`;
   if (p.campos.pets?.valor === 'toxica') texto += ' Tóxica para pets.'; // aviso nunca fica de fora
   for (const f of frases) if (texto.length + 1 + f.length <= MAX_DESCRICAO) texto += ` ${f}`;
   return texto;

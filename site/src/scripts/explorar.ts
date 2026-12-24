@@ -10,7 +10,7 @@ import { marcarVisto, vistos } from '../lib/aparelho';
 import { BIOMAS } from '../lib/biomas';
 import { abrirSelos, LOTE_EXPLORAR, ordemExplorar, quantosMontar, sessaoExplorar, type CartaoExplorar } from '../lib/explorar';
 import { abrirFoto, indiceVisivel, passar, textoContador, vizinhas } from '../lib/galeria';
-import { fotoNoTamanho, srcsetFoto } from '../lib/rotulos';
+import { fotoNoTamanho, soCientifico, srcsetFoto } from '../lib/rotulos';
 import { q } from './lugar';
 
 const CHAVE_ESTADO = 'explorar';
@@ -85,7 +85,7 @@ function montar(molde: HTMLTemplateElement, c: CartaoExplorar, fichas: string): 
   if (c.biomas[0]) li.dataset.bioma = c.biomas[0];
   e<HTMLAnchorElement>('a.ligacao').href = `${fichas}${c.slug}/`;
   e('[data-x-nome]').textContent = c.nome;
-  e('[data-x-cientifico]').textContent = c.cientifico;
+  e('[data-x-cientifico]').textContent = soCientifico(c.nome, c.cientifico) ? '' : c.cientifico;
   e('[data-x-estados]').textContent = c.estados;
 
   const img = e<HTMLImageElement>('[data-x-foto]');

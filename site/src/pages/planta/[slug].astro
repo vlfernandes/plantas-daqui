@@ -37,6 +37,7 @@ import { selosDestaque, type SeloTexto } from '../../lib/selos';
 import { linkGoogleImagens } from '../../lib/galeria';
 import { absoluta, descricaoFicha, fotoDaPrevia, imagemDaFoto } from '../../lib/seo';
 import { url } from '../../lib/rotas';
+import { soCientifico } from '../../lib/rotulos';
 import type { Campo, Fonte, PlantaCompleta } from '../../lib/tipos';
 
 export function getStaticPaths() {
@@ -217,7 +218,7 @@ const dados = pagina
 
       <div class="identidade">
         <h1>{p.popular}</h1>
-        <p class="cientifico-grande">{p.cientifico}</p>
+        {!soCientifico(p.popular, p.cientifico) && <p class="cientifico-grande">{p.cientifico}</p>}
         {
           outros.length > 0 && (
             <p class="outros">

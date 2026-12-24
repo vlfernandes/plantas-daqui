@@ -7,6 +7,7 @@ import {
 } from '../lib/busca';
 import { carregarJson } from '../lib/dados';
 import { url } from '../lib/rotas';
+import { soCientifico } from '../lib/rotulos';
 import { q } from './lugar';
 
 const ESPERA_MS = 120;
@@ -83,7 +84,7 @@ function iniciar() {
     a.href = url(rotaResultado(e)) + (bioma && e.c ? `?b=${bioma.slug}` : '');
     const popular = q<HTMLElement>(li, '[data-r-popular]');
     escrever(popular, e.p || e.ci, consulta);
-    if (e.p) escrever(q<HTMLElement>(li, '[data-r-cientifico]'), e.ci, consulta);
+    if (e.p && !soCientifico(e.p, e.ci)) escrever(q<HTMLElement>(li, '[data-r-cientifico]'), e.ci, consulta);
     else popular.classList.add('so-cientifico');
     const daFamilia = Object.assign(document.createElement(e.f === familia ? 'mark' : 'span'), { textContent: e.f });
     q<HTMLElement>(li, '[data-r-familia]').append(daFamilia);

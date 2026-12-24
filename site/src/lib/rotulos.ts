@@ -57,3 +57,7 @@ export function srcsetFoto(u: string): string | undefined {
   if (!TAMANHO_INAT.test(u)) return undefined;
   return `${u} 375w, ${fotoNoTamanho(u, 'large')} 768w, ${fotoNoTamanho(u, 'original')} 1536w`;
 }
+
+/** Sem nome popular com fonte, a ficha usa o científico como nome: aí ele aparece uma vez só. */
+export const soCientifico = (nome: string, cientifico: string) =>
+  nome.toLocaleLowerCase('pt-BR') === cientifico.toLocaleLowerCase('pt-BR');

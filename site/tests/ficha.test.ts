@@ -226,6 +226,8 @@ describe('calçada explicada', () => {
 describe('rótulos', () => {
   it('título da ficha e alertas', () => {
     expect(tituloFicha(base)).toBe('Pitangueira (Eugenia uniflora)');
+    // Sem nome popular com fonte, o científico é o nome da ficha: aparece uma vez só.
+    expect(tituloFicha({ popular: 'Monstera dubia', cientifico: 'Monstera dubia' })).toBe('Monstera dubia');
     expect(rotuloAlerta('invasora_fora_da_area')).toBe('Invasora fora da área natural');
     expect(rotuloAlerta('espinhos')).toBe('Espinhos');
     expect(rotuloAlerta('qualquer')).toBe('Atenção');

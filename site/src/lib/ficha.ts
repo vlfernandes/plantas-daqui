@@ -1,7 +1,7 @@
 // Textos da ficha da planta e notas de fonte numeradas, como as notas de uma carta.
 // Cada dado leva as notas das suas citações; "sem dados" sempre escrito; nunca "segura" para pets.
 import { textoSeloCalcada } from './calcada';
-import { textoLuz, textoPorte } from './rotulos';
+import { soCientifico, textoLuz, textoPorte } from './rotulos';
 import type { Campo, Citacao, PlantaCompleta } from './tipos';
 
 export const SEM_DADOS = 'sem dados';
@@ -246,7 +246,7 @@ const maiuscula = (s: string) => (s ? s[0].toLocaleUpperCase('pt-BR') + s.slice(
 
 /** "Pitangueira (Eugenia uniflora)" — o título da página leva " · Plantas Daqui" no layout. */
 export const tituloFicha = (p: Pick<PlantaCompleta, 'popular' | 'cientifico'>) =>
-  `${maiuscula(p.popular)} (${p.cientifico})`;
+  soCientifico(p.popular, p.cientifico) ? p.cientifico : `${maiuscula(p.popular)} (${p.cientifico})`;
 export { maiuscula };
 
 /**
