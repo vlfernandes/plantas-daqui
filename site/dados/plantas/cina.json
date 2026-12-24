@@ -1,0 +1,399 @@
+{
+ "id": 20885,
+ "slug": "cina",
+ "popular": "cina",
+ "cientifico": "Cardiospermum halicacabum",
+ "tipo": "trepadeira",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681839072/medium.jpg",
+  "autor": "(c) Frankie Simmons, some rights reserved (CC BY)",
+  "licenca": "cc-by",
+  "origem": "https://www.inaturalist.org/photos/681839072"
+ },
+ "estados": [
+  "MS",
+  "PR",
+  "PE",
+  "AM",
+  "ES",
+  "PB",
+  "MA",
+  "RS",
+  "RJ",
+  "BA",
+  "SC",
+  "SE",
+  "PA",
+  "SP",
+  "MT",
+  "AL",
+  "MG"
+ ],
+ "biomas": [
+  "Amazônia",
+  "Caatinga",
+  "Cerrado",
+  "Mata Atlântica",
+  "Pampa",
+  "Pantanal"
+ ],
+ "luz": [
+  "sol_pleno",
+  "meia_sombra"
+ ],
+ "porte_m": 3.0,
+ "vaso_ou_chao": "ambos",
+ "frutifera": null,
+ "abelhas": false,
+ "aves": false,
+ "borboletas": true,
+ "pets_sem_relatos": false,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 1,
+ "ameacada": null,
+ "endemica": false,
+ "espinhos": false,
+ "cresce_rapido": true,
+ "nomes": [
+  "camapu",
+  "balãozinho",
+  "cina",
+  "poca",
+  "chocalho-de-vaqueiro",
+  "saco-de-padre"
+ ],
+ "resumo": "Trepadeira leve, de flores brancas miúdas e frutos inflados que parecem balõezinhos de papel. Cada semente preta traz o desenho de um coração branco.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681839072/medium.jpg",
+   "autor": "(c) Frankie Simmons, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/681839072"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597588272/medium.jpg",
+   "autor": "(c) Pablo Cauã da Silva Toledo, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/597588272"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176421406/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/176421406"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467716981/medium.jpeg",
+   "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/467716981"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Cultivation: sol pleno a meia-sombra (Singapura)"
+    },
+    {
+     "fonte": 1306,
+     "local": "Light: Full sun, Partial Shade (EUA)"
+    },
+    {
+     "fonte": 1889,
+     "local": "Position: Full sun (Reino Unido; só sol pleno)"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "media",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Water Preference: Moderate Water (Singapura)"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 3.0,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Maximum Height: 1 a 3 m; Growth Form: até 3 m com suporte"
+    },
+    {
+     "fonte": 1889,
+     "local": "Max Height: 2,5 a 4 m (Reino Unido)"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": true,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1889,
+     "local": "Cultivation: dar apoio para as gavinhas (ou deixar cair de um vaso)"
+    },
+    {
+     "fonte": 1411,
+     "local": "Cultivation: amarrar a um suporte para conter o espalhamento"
+    }
+   ]
+  },
+  "crescimento": {
+   "valor": "rapido",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Plant Growth Rate: Fast"
+    },
+    {
+     "fonte": 1306,
+     "local": "Growth Rate: Rapid"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1889,
+     "local": "Cultivation: plantar fora, no solo, ou deixar cair de um vaso; Patio/Container Plants"
+    },
+    {
+     "fonte": 1411,
+     "local": "Landscape Uses: Container Planting, Hanging Baskets, Vertical Greenery"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "bem drenado"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Cultivation: prefere solo bem drenado; tolera solo pobre"
+    },
+    {
+     "fonte": 1889,
+     "local": "Cultivation: fértil, úmido e bem drenado"
+    }
+   ]
+  },
+  "poda": {
+   "valor": "leve",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Cultivation: tirar as pontas novas para conter o espalhamento"
+    },
+    {
+     "fonte": 1306,
+     "local": "Description: tirar as pontas novas para conter o espalhamento"
+    }
+   ]
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "estaquia"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Propagation Method: Seed, Stem Cutting"
+    },
+    {
+     "fonte": 1306,
+     "local": "Recommended Propagation Strategy: Seed, Stem Cutting"
+    },
+    {
+     "fonte": 1889,
+     "local": "Propagation: semente (só semente)"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 808,
+     "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 6, fev 20, mar 26, abr 11, mai 18, jun 11, jul 32, ago 16, set 12, out 10, nov 11, dez 3)"
+    },
+    {
+     "fonte": 611,
+     "local": "p. 256 do PDF: flor em várias épocas (Pantanal; não dá os meses)"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 808,
+     "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 4, fev 9, mar 24, abr 10, mai 17, jun 11, jul 17, ago 15, set 10, out 6, nov 12, dez 6)"
+    },
+    {
+     "fonte": 611,
+     "local": "p. 256 do PDF: fruto em várias épocas (Pantanal; não dá os meses)"
+    }
+   ]
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "abelhas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "aves": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "borboletas": {
+   "valor": [
+    "Chlorostrymon simaethis"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1411,
+     "local": "Associated Fauna: a lagarta se alimenta das sementes"
+    }
+   ]
+  }
+ },
+ "alertas": {
+  "valor": [
+   {
+    "tipo": "invasora_fora_da_area",
+    "texto": "Em outros países, como nas Ilhas Cook e no sul dos Estados Unidos, ela invade e pode sufocar as plantas locais."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Não é planta de comer: um guia médico de Hong Kong lista raízes, folhas e sementes como venenosas. Podem causar vômito, diarreia, dor de barriga e, em casos graves, convulsão."
+   },
+   {
+    "tipo": "outro",
+    "texto": "No Sul do Brasil, é mato em lavoura de soja: os ramos se enrolam nas outras plantas."
+   }
+  ],
+  "confianca": "confirmado",
+  "citacoes": [
+   {
+    "fonte": 1306,
+    "local": "Description: erva nociva no sul e sudeste dos EUA; pode sufocar e matar a vegetação nativa"
+   },
+   {
+    "fonte": 1632,
+    "local": "tabela de presença: Ilhas Cook, Mitiaro, citada como invasora; avaliação de risco alto"
+   },
+   {
+    "fonte": 1411,
+    "local": "Usage Hazard: considerada erva invasora em várias partes do mundo"
+   },
+   {
+    "fonte": 907,
+    "local": "Poisonous parts, Toxicity: raízes, folhas e sementes; vômito, diarreia, dor abdominal e convulsão em caso grave"
+   },
+   {
+    "fonte": 387,
+    "local": "itens 1, 4 e 5: a planta tem substâncias que soltam cianeto, sobretudo no óleo das sementes, e é daí que vem o risco de veneno"
+   },
+   {
+    "fonte": 164,
+    "local": "p. 1-2 do PDF: ocorrência crescente em soja no RS, PR e SC; ramos se entrelaçam em outras plantas"
+   }
+  ]
+ },
+ "nomes_citacoes": [
+  {
+   "nome": "poca",
+   "citacoes": [
+    {
+     "fonte": 611,
+     "local": "p. 256 do PDF (258 impressa)"
+    }
+   ]
+  },
+  {
+   "nome": "chocalho-de-vaqueiro",
+   "citacoes": [
+    {
+     "fonte": 808,
+     "local": "etiqueta UFERSA MOSS 1950 (Ceará, 1981)"
+    }
+   ]
+  },
+  {
+   "nome": "saco-de-padre",
+   "citacoes": [
+    {
+     "fonte": 808,
+     "local": "etiqueta PUCPR HUCP 25877 (Paraná, 1979)"
+    }
+   ]
+  }
+ ]
+}

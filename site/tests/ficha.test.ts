@@ -51,6 +51,8 @@ describe('formatarCampo', () => {
 
   it('textos dos demais campos', () => {
     expect(formatarCampo('rega', campo('media')).texto).toBe('média, depois de estabelecida');
+    // Planta aquática ou de brejo: água sempre, não só até pegar.
+    expect(formatarCampo('rega', campo('muita')).texto).toBe('muita, sempre');
     expect(formatarCampo('porte_m', campo(12)).texto).toBe('até 12 m');
     expect(formatarCampo('porte_m', campo(0.5)).texto).toBe('até 0,5 m');
     expect(formatarCampo('crescimento', campo('rapido')).texto).toBe('rápido');

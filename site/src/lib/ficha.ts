@@ -70,7 +70,7 @@ const TEXTOS: Record<string, Record<string, string>> = {
   rega: {
     pouca: 'pouca, depois de estabelecida',
     media: 'média, depois de estabelecida',
-    muita: 'muita, depois de estabelecida',
+    muita: 'muita, sempre',
   },
   crescimento: { lento: 'lento', medio: 'médio', rapido: 'rápido' },
   vaso_ou_chao: { vaso: 'vaso', chao: 'chão', ambos: 'vaso ou chão' },
