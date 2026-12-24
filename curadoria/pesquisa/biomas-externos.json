@@ -1,0 +1,3730 @@
+{
+ "metodo": "Caminho 1: textos da biblioteca que declaram o bioma da espécie, lidos na página citada. Caminho 2: registros de herbário do GBIF (PRESERVED_SPECIMEN, Brasil, com coordenada e sem problema geoespacial), pelo nome aceito e pelos sinônimos da Flora, com nome e autor conferidos. Ficam de fora: sinais de cultivo; coordenada que não bate com o estado da etiqueta ou cai em estado que a Flora não dá; bioma que não existe no município da etiqueta; coordenada com menos de 2 casas e perto da divisa, ou com incerteza acima de 20 km; pontos a menos de 5 km de outro bioma; duplicatas (mesmo coletor e número, ou mesmo lugar e data). O bioma vem do polígono completo do IBGE (1:250.000). Um bioma é afirmado com 4 locais distintos (células de ~5 km) e 10% dos locais da espécie; 5 locais se a Flora não dá os estados. Mata Atlântica e Caatinga não são afirmadas quando 80% ou mais das coletas vêm da Serra do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam por causa dos campos rupestres. O corte foi escolhido na calibração e medido uma vez no teste. A lista de biomas pode estar incompleta: diz onde a espécie ocorre, não onde ela falta.",
+ "gerado_em": "2026-12-23",
+ "validacao": {
+  "calibracao": {
+   "com_estados": {
+    "todas_200": {
+     "especies": 200,
+     "com_resposta": 106,
+     "afirmacoes_certas": 153,
+     "afirmacoes_erradas": 3,
+     "precisao": 0.981,
+     "especies_sem_nenhum_erro": 103,
+     "especies_com_lista_identica": 62,
+     "biomas_da_flora_encontrados": 0.651,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 25,
+       "errados": 0,
+       "perdidos": 10
+      },
+      "Caatinga": {
+       "certos": 7,
+       "errados": 0,
+       "perdidos": 18
+      },
+      "Cerrado": {
+       "certos": 42,
+       "errados": 3,
+       "perdidos": 10
+      },
+      "Mata Atlântica": {
+       "certos": 56,
+       "errados": 0,
+       "perdidos": 7
+      },
+      "Pampa": {
+       "certos": 12,
+       "errados": 0,
+       "perdidos": 22
+      },
+      "Pantanal": {
+       "certos": 11,
+       "errados": 0,
+       "perdidos": 15
+      }
+     }
+    },
+    "so_as_150_pareadas": {
+     "especies": 150,
+     "com_resposta": 65,
+     "afirmacoes_certas": 72,
+     "afirmacoes_erradas": 3,
+     "precisao": 0.96,
+     "especies_sem_nenhum_erro": 62,
+     "especies_com_lista_identica": 52,
+     "biomas_da_flora_encontrados": 0.8,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 18,
+       "errados": 0,
+       "perdidos": 2
+      },
+      "Caatinga": {
+       "certos": 4,
+       "errados": 0,
+       "perdidos": 6
+      },
+      "Cerrado": {
+       "certos": 21,
+       "errados": 3,
+       "perdidos": 5
+      },
+      "Mata Atlântica": {
+       "certos": 26,
+       "errados": 0,
+       "perdidos": 3
+      },
+      "Pampa": {
+       "certos": 1,
+       "errados": 0,
+       "perdidos": 2
+      },
+      "Pantanal": {
+       "certos": 2,
+       "errados": 0,
+       "perdidos": 0
+      }
+     }
+    },
+    "erros": [
+     "Ludwigia lagunae: Cerrado (Flora: Mata Atlântica, Pantanal)",
+     "Copaifera martii: Cerrado (Flora: Amazônia, Caatinga)",
+     "Manihot janiphoides: Cerrado (Flora: Caatinga, Mata Atlântica)"
+    ]
+   },
+   "sem_estados": {
+    "todas_200": {
+     "especies": 200,
+     "com_resposta": 103,
+     "afirmacoes_certas": 150,
+     "afirmacoes_erradas": 6,
+     "precisao": 0.962,
+     "especies_sem_nenhum_erro": 98,
+     "especies_com_lista_identica": 58,
+     "biomas_da_flora_encontrados": 0.649,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 24,
+       "errados": 1,
+       "perdidos": 10
+      },
+      "Caatinga": {
+       "certos": 8,
+       "errados": 1,
+       "perdidos": 17
+      },
+      "Cerrado": {
+       "certos": 39,
+       "errados": 4,
+       "perdidos": 11
+      },
+      "Mata Atlântica": {
+       "certos": 56,
+       "errados": 0,
+       "perdidos": 7
+      },
+      "Pampa": {
+       "certos": 12,
+       "errados": 0,
+       "perdidos": 21
+      },
+      "Pantanal": {
+       "certos": 11,
+       "errados": 0,
+       "perdidos": 15
+      }
+     }
+    },
+    "so_as_150_pareadas": {
+     "especies": 150,
+     "com_resposta": 62,
+     "afirmacoes_certas": 69,
+     "afirmacoes_erradas": 6,
+     "precisao": 0.92,
+     "especies_sem_nenhum_erro": 57,
+     "especies_com_lista_identica": 48,
+     "biomas_da_flora_encontrados": 0.802,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 17,
+       "errados": 1,
+       "perdidos": 2
+      },
+      "Caatinga": {
+       "certos": 5,
+       "errados": 1,
+       "perdidos": 5
+      },
+      "Cerrado": {
+       "certos": 18,
+       "errados": 4,
+       "perdidos": 6
+      },
+      "Mata Atlântica": {
+       "certos": 26,
+       "errados": 0,
+       "perdidos": 3
+      },
+      "Pampa": {
+       "certos": 1,
+       "errados": 0,
+       "perdidos": 1
+      },
+      "Pantanal": {
+       "certos": 2,
+       "errados": 0,
+       "perdidos": 0
+      }
+     }
+    },
+    "erros": [
+     "Ludwigia lagunae: Cerrado (Flora: Mata Atlântica, Pantanal)",
+     "Celtis brasiliensis: Caatinga, Cerrado (Flora: Mata Atlântica)",
+     "Copaifera martii: Cerrado (Flora: Amazônia, Caatinga)",
+     "Eugenia neomattogrossensis: Amazônia (Flora: Cerrado)",
+     "Manihot janiphoides: Cerrado (Flora: Caatinga, Mata Atlântica)"
+    ]
+   }
+  },
+  "teste": {
+   "com_estados": {
+    "todas_200": {
+     "especies": 200,
+     "com_resposta": 110,
+     "afirmacoes_certas": 151,
+     "afirmacoes_erradas": 6,
+     "precisao": 0.962,
+     "especies_sem_nenhum_erro": 104,
+     "especies_com_lista_identica": 61,
+     "biomas_da_flora_encontrados": 0.624,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 33,
+       "errados": 0,
+       "perdidos": 11
+      },
+      "Caatinga": {
+       "certos": 8,
+       "errados": 1,
+       "perdidos": 16
+      },
+      "Cerrado": {
+       "certos": 36,
+       "errados": 1,
+       "perdidos": 14
+      },
+      "Mata Atlântica": {
+       "certos": 53,
+       "errados": 2,
+       "perdidos": 9
+      },
+      "Pampa": {
+       "certos": 13,
+       "errados": 0,
+       "perdidos": 22
+      },
+      "Pantanal": {
+       "certos": 8,
+       "errados": 2,
+       "perdidos": 19
+      }
+     }
+    },
+    "so_as_150_pareadas": {
+     "especies": 150,
+     "com_resposta": 67,
+     "afirmacoes_certas": 75,
+     "afirmacoes_erradas": 5,
+     "precisao": 0.938,
+     "especies_sem_nenhum_erro": 62,
+     "especies_com_lista_identica": 51,
+     "biomas_da_flora_encontrados": 0.781,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 23,
+       "errados": 0,
+       "perdidos": 5
+      },
+      "Caatinga": {
+       "certos": 4,
+       "errados": 1,
+       "perdidos": 5
+      },
+      "Cerrado": {
+       "certos": 18,
+       "errados": 1,
+       "perdidos": 6
+      },
+      "Mata Atlântica": {
+       "certos": 28,
+       "errados": 2,
+       "perdidos": 3
+      },
+      "Pampa": {
+       "certos": 2,
+       "errados": 0,
+       "perdidos": 2
+      },
+      "Pantanal": {
+       "certos": 0,
+       "errados": 1,
+       "perdidos": 0
+      }
+     }
+    },
+    "erros": [
+     "Aniseia argentina: Pantanal (Flora: Cerrado, Pampa)",
+     "Vantanea obovata: Mata Atlântica (Flora: Cerrado)",
+     "Encyclia dichroma: Caatinga (Flora: Mata Atlântica)",
+     "Ephedranthus pisocarpus: Cerrado (Flora: Amazônia, Caatinga)",
+     "Euphorbia papillosa: Mata Atlântica (Flora: Cerrado, Pampa)",
+     "Echinodorus grandiflorus: Pantanal (Flora: Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa)"
+    ]
+   },
+   "sem_estados": {
+    "todas_200": {
+     "especies": 200,
+     "com_resposta": 105,
+     "afirmacoes_certas": 145,
+     "afirmacoes_erradas": 13,
+     "precisao": 0.918,
+     "especies_sem_nenhum_erro": 94,
+     "especies_com_lista_identica": 52,
+     "biomas_da_flora_encontrados": 0.614,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 32,
+       "errados": 2,
+       "perdidos": 10
+      },
+      "Caatinga": {
+       "certos": 8,
+       "errados": 3,
+       "perdidos": 15
+      },
+      "Cerrado": {
+       "certos": 37,
+       "errados": 2,
+       "perdidos": 16
+      },
+      "Mata Atlântica": {
+       "certos": 49,
+       "errados": 4,
+       "perdidos": 8
+      },
+      "Pampa": {
+       "certos": 12,
+       "errados": 0,
+       "perdidos": 22
+      },
+      "Pantanal": {
+       "certos": 7,
+       "errados": 2,
+       "perdidos": 20
+      }
+     }
+    },
+    "so_as_150_pareadas": {
+     "especies": 150,
+     "com_resposta": 62,
+     "afirmacoes_certas": 69,
+     "afirmacoes_erradas": 7,
+     "precisao": 0.908,
+     "especies_sem_nenhum_erro": 55,
+     "especies_com_lista_identica": 44,
+     "biomas_da_flora_encontrados": 0.767,
+     "por_bioma": {
+      "Amazônia": {
+       "certos": 21,
+       "errados": 2,
+       "perdidos": 5
+      },
+      "Caatinga": {
+       "certos": 3,
+       "errados": 1,
+       "perdidos": 5
+      },
+      "Cerrado": {
+       "certos": 20,
+       "errados": 1,
+       "perdidos": 7
+      },
+      "Mata Atlântica": {
+       "certos": 24,
+       "errados": 2,
+       "perdidos": 2
+      },
+      "Pampa": {
+       "certos": 1,
+       "errados": 0,
+       "perdidos": 2
+      },
+      "Pantanal": {
+       "certos": 0,
+       "errados": 1,
+       "perdidos": 0
+      }
+     }
+    },
+    "erros": [
+     "Aniseia argentina: Pantanal (Flora: Cerrado, Pampa)",
+     "Vantanea obovata: Mata Atlântica (Flora: Cerrado)",
+     "Encyclia dichroma: Caatinga (Flora: Mata Atlântica)",
+     "Manihot compositifolia: Amazônia (Flora: Mata Atlântica)",
+     "Ephedranthus pisocarpus: Cerrado (Flora: Amazônia, Caatinga)",
+     "Vernonanthura membranacea: Amazônia (Flora: Cerrado)",
+     "Euphorbia papillosa: Mata Atlântica (Flora: Cerrado, Pampa)",
+     "Echinodorus grandiflorus: Pantanal (Flora: Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa)",
+     "Sida hassleri: Caatinga, Cerrado, Mata Atlântica (Flora: Pantanal)",
+     "Paspalum denticulatum: Mata Atlântica (Flora: Amazônia, Caatinga, Cerrado, Pampa, Pantanal)",
+     "Celtis chichape: Caatinga (Flora: Cerrado, Mata Atlântica, Pampa, Pantanal)"
+    ]
+   }
+  }
+ },
+ "especies": {
+  "4162": {
+   "nome": "Justicia plumbaginifolia",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3771578"
+   },
+   "evidencia": "21 coletas de herbário aproveitadas. Mata Atlântica: 21 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "5574": {
+   "nome": "Begonia arborescens",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7303446&taxon_key=4158787"
+   },
+   "evidencia": "48 coletas de herbário aproveitadas. Mata Atlântica: 48 coletas em 25 locais.",
+   "caminho": "gbif"
+  },
+  "9336": {
+   "nome": "Ctenanthe kummeriana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2762404&taxon_key=9580673"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Mata Atlântica: 7 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "9339": {
+   "nome": "Ctenanthe luschnathiana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2762418"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "10860": {
+   "nome": "Psidium cupreum",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8385262&taxon_key=3187732"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Mata Atlântica: 5 coletas em 5 locais; Cerrado: 4 coletas em 4 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "11381": {
+   "nome": "Comparettia coccinea",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2796011&taxon_key=7069653"
+   },
+   "evidencia": "29 coletas de herbário aproveitadas. Mata Atlântica: 25 coletas em 16 locais; Cerrado: 2 coletas em 2 locais; Caatinga: 2 coletas em 1 local. Poucos locais para afirmar: Cerrado, Caatinga.",
+   "caminho": "gbif"
+  },
+  "11765": {
+   "nome": "Isochilus linearis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2797700"
+   },
+   "evidencia": "178 coletas de herbário aproveitadas. Mata Atlântica: 161 coletas em 128 locais; Caatinga: 7 coletas em 6 locais; Cerrado: 6 coletas em 5 locais; Pantanal: 2 coletas em 2 locais; Pampa: 2 coletas em 2 locais. Poucos locais para afirmar: Caatinga, Cerrado, Pantanal, Pampa.",
+   "caminho": "gbif"
+  },
+  "11869": {
+   "nome": "Myoxanthus punctatus",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2801872"
+   },
+   "evidencia": "36 coletas de herbário aproveitadas. Mata Atlântica: 36 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "12188": {
+   "nome": "Sarcoglottis acaulis",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2797213&taxon_key=2797193&taxon_key=2797152&taxon_key=2797198&taxon_key=2797144&taxon_key=2797189&taxon_key=2797190&taxon_key=2797161"
+   },
+   "evidencia": "111 coletas de herbário aproveitadas. Mata Atlântica: 90 coletas em 73 locais; Caatinga: 14 coletas em 11 locais; Amazônia: 5 coletas em 4 locais; Cerrado: 2 coletas em 2 locais. Poucos locais para afirmar: Amazônia, Cerrado.",
+   "caminho": "gbif"
+  },
+  "18807": {
+   "nome": "Mimosa hirsutissima",
+   "biomas": [
+    "Caatinga",
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2969510&taxon_key=7224636&taxon_key=2969515"
+   },
+   "evidencia": "144 coletas de herbário aproveitadas. Cerrado: 118 coletas em 102 locais; Caatinga: 18 coletas em 13 locais; Mata Atlântica: 6 coletas em 6 locais; Amazônia: 1 coleta em 1 local; Pantanal: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica, Amazônia, Pantanal.",
+   "caminho": "gbif"
+  },
+  "18813": {
+   "nome": "Mimosa hypoglauca",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2969342"
+   },
+   "evidencia": "77 coletas de herbário aproveitadas. Cerrado: 41 coletas em 34 locais; Caatinga: 36 coletas em 26 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "18846": {
+   "nome": "Mimosa polycephala",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2969549&taxon_key=3796374"
+   },
+   "evidencia": "41 coletas de herbário aproveitadas. Cerrado: 38 coletas em 29 locais; Amazônia: 2 coletas em 1 local; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Amazônia, Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "19243": {
+   "nome": "Zollernia glabra",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2943583"
+   },
+   "evidencia": "170 coletas de herbário aproveitadas. Mata Atlântica: 169 coletas em 91 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "20255": {
+   "nome": "Passiflora quadrangularis",
+   "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2874183"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 9 coletas em 9 locais; Amazônia: 6 coletas em 6 locais; Cerrado: 1 coleta em 1 local; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Caatinga.",
+   "caminho": "gbif"
+  },
+  "21295": {
+   "nome": "Trigonia fasciculata",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5687698"
+   },
+   "evidencia": "43 coletas de herbário aproveitadas. Caatinga: 31 coletas em 29 locais; Cerrado: 11 coletas em 10 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "23092": {
+   "nome": "Mimosa setosa",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2970176&taxon_key=2970178"
+   },
+   "evidencia": "90 coletas de herbário aproveitadas. Cerrado: 87 coletas em 48 locais; Mata Atlântica: 3 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "23660": {
+   "nome": "Ischnosiphon leucophaeus",
+   "biomas": [
+    "Amazônia",
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2761089"
+   },
+   "evidencia": "64 coletas de herbário aproveitadas. Amazônia: 56 coletas em 49 locais; Cerrado: 8 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "25928": {
+   "nome": "Trichocentrum pumilum",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2846498"
+   },
+   "evidencia": "190 coletas de herbário aproveitadas. Mata Atlântica: 167 coletas em 132 locais; Pampa: 10 coletas em 10 locais; Cerrado: 9 coletas em 9 locais; Caatinga: 4 coletas em 4 locais. Poucos locais para afirmar: Pampa, Cerrado, Caatinga.",
+   "caminho": "gbif"
+  },
+  "27145": {
+   "nome": "Lepidaploa persericea",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3099717"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 16 coletas em 13 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "28040": {
+   "nome": "Chamaecrista potentilla",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2950453"
+   },
+   "evidencia": "33 coletas de herbário aproveitadas. Cerrado: 31 coletas em 21 locais; Mata Atlântica: 2 coletas em 2 locais. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "29895": {
+   "nome": "Swartzia multijuga",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5352110"
+   },
+   "evidencia": "31 coletas de herbário aproveitadas. Cerrado: 20 coletas em 18 locais; Mata Atlântica: 11 coletas em 10 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "30660": {
+   "nome": "Lavoisiera confertiflora",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3868302"
+   },
+   "evidencia": "86 coletas de herbário aproveitadas. Cerrado: 82 coletas em 42 locais; Mata Atlântica: 4 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "31091": {
+   "nome": "Mimosa calocephala",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2970166&taxon_key=3796233"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Cerrado: 5 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "31309": {
+   "nome": "Mimosa radula",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2970240"
+   },
+   "evidencia": "211 coletas de herbário aproveitadas. Cerrado: 194 coletas em 125 locais; Mata Atlântica: 15 coletas em 13 locais; Caatinga: 1 coleta em 1 local; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica, Caatinga, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "31574": {
+   "nome": "Myrcia florida",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3175142&taxon_key=3174226&taxon_key=9272050"
+   },
+   "evidencia": "286 coletas de herbário aproveitadas. Mata Atlântica: 245 coletas em 144 locais; Caatinga: 40 coletas em 24 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "33075": {
+   "nome": "Vellozia barbata",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2863621"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Cerrado: 8 coletas em 7 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "35204": {
+   "nome": "Rhynchospora pilulifera",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2721262&taxon_key=10901000"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 17 coletas em 13 locais.",
+   "caminho": "gbif"
+  },
+  "36015": {
+   "nome": "Dalechampia schenckiana",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3055793"
+   },
+   "evidencia": "39 coletas de herbário aproveitadas. Caatinga: 32 coletas em 25 locais; Mata Atlântica: 7 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "36018": {
+   "nome": "Dalechampia subintegra",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3055748"
+   },
+   "evidencia": "25 coletas de herbário aproveitadas. Mata Atlântica: 15 coletas em 14 locais; Caatinga: 10 coletas em 9 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "36046": {
+   "nome": "Euphorbia dioeca",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3065218"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Caatinga: 4 coletas em 4 locais; Mata Atlântica: 2 coletas em 2 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica, Cerrado.",
+   "caminho": "gbif"
+  },
+  "37420": {
+   "nome": "Cleistes rodriguesii",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2785896&taxon_key=2785873&taxon_key=2785927"
+   },
+   "evidencia": "24 coletas de herbário aproveitadas. Mata Atlântica: 19 coletas em 15 locais; Cerrado: 5 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "38388": {
+   "nome": "Trichocentrum sprucei",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2846515"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Amazônia: 9 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "43262": {
+   "nome": "Didymopanax malmei",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3038478"
+   },
+   "evidencia": "13 coletas de herbário aproveitadas. Cerrado: 12 coletas em 9 locais; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Amazônia.",
+   "caminho": "gbif"
+  },
+  "43285": {
+   "nome": "Didymopanax vinosus",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3038127"
+   },
+   "evidencia": "346 coletas de herbário aproveitadas. Cerrado: 146 coletas em 115 locais; Mata Atlântica: 109 coletas em 71 locais; Caatinga: 91 coletas em 56 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "44278": {
+   "nome": "Geonoma blanchetiana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2734353"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Mata Atlântica: 9 coletas em 8 locais; Caatinga: 3 coletas em 2 locais. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "48466": {
+   "nome": "Commelina robusta",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2764340&taxon_key=2764348&taxon_key=7513418&taxon_key=2764183"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Cerrado: 6 coletas em 6 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "49000": {
+   "nome": "Bulbostylis sphaerolepis",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5292415&taxon_key=5292402&taxon_key=2719824"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Mata Atlântica: 12 coletas em 12 locais; Pampa: 4 coletas em 4 locais; Cerrado: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "51705": {
+   "nome": "Rhynchospora foliosa",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2712066"
+   },
+   "evidencia": "101 coletas de herbário aproveitadas. Mata Atlântica: 100 coletas em 81 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "51706": {
+   "nome": "Rhynchospora gaudichaudii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2712101"
+   },
+   "evidencia": "164 coletas de herbário aproveitadas. Mata Atlântica: 163 coletas em 123 locais; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "53444": {
+   "nome": "Paepalanthus falcatus",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286672&taxon_key=5286791"
+   },
+   "evidencia": "57 coletas de herbário aproveitadas. Cerrado: 51 coletas em 37 locais; Mata Atlântica: 6 coletas em 6 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "55525": {
+   "nome": "Gymnanthes serrata",
+   "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5380602"
+   },
+   "evidencia": "42 coletas de herbário aproveitadas. Mata Atlântica: 33 coletas em 27 locais; Pampa: 7 coletas em 6 locais; Cerrado: 1 coleta em 1 local; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "56970": {
+   "nome": "Sapium sceleratum",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5379858"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Caatinga: 8 coletas em 8 locais.",
+   "caminho": "gbif"
+  },
+  "65063": {
+   "nome": "Cattleya bradei",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2812109&taxon_key=3655832&taxon_key=9537274"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Cerrado: 20 coletas em 14 locais.",
+   "caminho": "gbif"
+  },
+  "65137": {
+   "nome": "Cattleya harpophylla",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2812264"
+   },
+   "evidencia": "26 coletas de herbário aproveitadas. Mata Atlântica: 26 coletas em 9 locais.",
+   "caminho": "gbif"
+  },
+  "65247": {
+   "nome": "Cattleya pygmaea",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2812013"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Mata Atlântica: 10 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "68517": {
+   "nome": "Pachygenium itatiayae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2817932"
+   },
+   "evidencia": "21 coletas de herbário aproveitadas. Mata Atlântica: 21 coletas em 11 locais.",
+   "caminho": "gbif"
+  },
+  "68525": {
+   "nome": "Pachygenium orobanchoides",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2817970"
+   },
+   "evidencia": "11 coletas de herbário aproveitadas. Mata Atlântica: 8 coletas em 7 locais; Cerrado: 3 coletas em 3 locais. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "68527": {
+   "nome": "Pachygenium parvum",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2817909&taxon_key=2817835"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Cerrado: 4 coletas em 4 locais; Mata Atlântica: 4 coletas em 2 locais. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "68529": {
+   "nome": "Pachygenium pteryganthum",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2817880&taxon_key=2817962&taxon_key=2817819&taxon_key=2817992&taxon_key=2817820&taxon_key=2817993&taxon_key=2817821&taxon_key=11359964&taxon_key=9629039"
+   },
+   "evidencia": "15 coletas de herbário aproveitadas. Cerrado: 11 coletas em 4 locais; Mata Atlântica: 4 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "70704": {
+   "nome": "Zygostates greeniana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5317797&taxon_key=5317800"
+   },
+   "evidencia": "11 coletas de herbário aproveitadas. Mata Atlântica: 11 coletas em 10 locais.",
+   "caminho": "gbif"
+  },
+  "73587": {
+   "nome": "Palicourea hispidula",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2923312"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 5 coletas em 5 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "73648": {
+   "nome": "Palicourea violacea",
+   "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2921742"
+   },
+   "evidencia": "391 coletas de herbário aproveitadas. Mata Atlântica: 209 coletas em 110 locais; Cerrado: 101 coletas em 80 locais; Amazônia: 67 coletas em 63 locais; Caatinga: 14 coletas em 11 locais. Poucos locais para afirmar: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "75477": {
+   "nome": "Chloroluma viridis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8022392"
+   },
+   "evidencia": "66 coletas de herbário aproveitadas. Mata Atlântica: 66 coletas em 53 locais.",
+   "caminho": "gbif"
+  },
+  "77589": {
+   "nome": "Xyris dusenii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2693015"
+   },
+   "evidencia": "23 coletas de herbário aproveitadas. Mata Atlântica: 23 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "78924": {
+   "nome": "Mimosa pseudoradula",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7266229"
+   },
+   "evidencia": "80 coletas de herbário aproveitadas. Cerrado: 79 coletas em 57 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "78985": {
+   "nome": "Stryphnodendron platyspicum",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3795697"
+   },
+   "evidencia": "63 coletas de herbário aproveitadas. Cerrado: 63 coletas em 20 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "81837": {
+   "nome": "Haploclathra paniculata",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7330014"
+   },
+   "evidencia": "11 coletas de herbário aproveitadas. Amazônia: 11 coletas em 11 locais.",
+   "caminho": "gbif"
+  },
+  "82902": {
+   "nome": "Chamaecrista glandulosa",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2949573"
+   },
+   "evidencia": "21 coletas de herbário aproveitadas. Mata Atlântica: 17 coletas em 13 locais; Cerrado: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "83146": {
+   "nome": "Elizabetha coccinea",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2947965&taxon_key=2947968"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Amazônia: 8 coletas em 6 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "83465": {
+   "nome": "Mimosa skinneri",
+   "biomas": [
+    "Amazônia",
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2970136&taxon_key=3795887&taxon_key=3795885"
+   },
+   "evidencia": "122 coletas de herbário aproveitadas. Cerrado: 69 coletas em 63 locais; Amazônia: 49 coletas em 37 locais; Caatinga: 2 coletas em 2 locais; Mata Atlântica: 2 coletas em 2 locais. Poucos locais para afirmar: Caatinga, Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "83802": {
+   "nome": "Swartzia racemosa",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5352126"
+   },
+   "evidencia": "25 coletas de herbário aproveitadas. Amazônia: 25 coletas em 23 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "90924": {
+   "nome": "Dennstaedtia obtusifolia",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2650778"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "102495": {
+   "nome": "Vasconcellea microcarpa",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7269680&taxon_key=7269698&taxon_key=8435305"
+   },
+   "evidencia": "24 coletas de herbário aproveitadas. Amazônia: 24 coletas em 24 locais.",
+   "caminho": "gbif"
+  },
+  "103152": {
+   "nome": "Aristolochia rumicifolia",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7473737"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "104622": {
+   "nome": "Smallanthus connatus",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3145292"
+   },
+   "evidencia": "65 coletas de herbário aproveitadas. Mata Atlântica: 61 coletas em 56 locais; Pampa: 4 coletas em 4 locais. Poucos locais para afirmar: Pampa.",
+   "caminho": "gbif"
+  },
+  "105095": {
+   "nome": "Vernonanthura catharinensis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3124409"
+   },
+   "evidencia": "25 coletas de herbário aproveitadas. Mata Atlântica: 25 coletas em 23 locais.",
+   "caminho": "gbif"
+  },
+  "105586": {
+   "nome": "Chamaecrista transversa",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8016933"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Cerrado: 6 coletas em 6 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "110358": {
+   "nome": "Duguetia trunciflora",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3157534"
+   },
+   "evidencia": "19 coletas de herbário aproveitadas. Amazônia: 19 coletas em 13 locais.",
+   "caminho": "gbif"
+  },
+  "110573": {
+   "nome": "Xylopia langsdorffiana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3157249&taxon_key=3157274"
+   },
+   "evidencia": "49 coletas de herbário aproveitadas. Mata Atlântica: 49 coletas em 34 locais.",
+   "caminho": "gbif"
+  },
+  "111260": {
+   "nome": "Athenaea brasiliana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5581522"
+   },
+   "evidencia": "30 coletas de herbário aproveitadas. Mata Atlântica: 30 coletas em 20 locais.",
+   "caminho": "gbif"
+  },
+  "111676": {
+   "nome": "Bauhinia hagenbeckii",
+   "biomas": [
+    "Pantanal"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2953636"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Pantanal: 12 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "114161": {
+   "nome": "Jacaranda densicoma",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=4092723"
+   },
+   "evidencia": "18 coletas de herbário aproveitadas. Amazônia: 18 coletas em 12 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "114926": {
+   "nome": "Oenothera longiflora",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8340805&taxon_key=3664446"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Mata Atlântica: 5 coletas em 5 locais; Pampa: 3 coletas em 3 locais. Poucos locais para afirmar: Pampa.",
+   "caminho": "gbif"
+  },
+  "116718": {
+   "nome": "Ouratea orgyalis",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3696549"
+   },
+   "evidencia": "4 coletas de herbário aproveitadas. Cerrado: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "122054": {
+   "nome": "Gomesa forbesii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5826476&taxon_key=5322548&taxon_key=3652121&taxon_key=8514412&taxon_key=10879465"
+   },
+   "evidencia": "26 coletas de herbário aproveitadas. Mata Atlântica: 25 coletas em 22 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "122260": {
+   "nome": "Gomesa pubes",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5826464"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "124742": {
+   "nome": "Mimosa calycina",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2969994&taxon_key=2970108"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Cerrado: 12 coletas em 11 locais; Mata Atlântica: 8 coletas em 8 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "124745": {
+   "nome": "Mimosa imbricata",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2969281&taxon_key=2969900"
+   },
+   "evidencia": "21 coletas de herbário aproveitadas. Cerrado: 20 coletas em 11 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "125096": {
+   "nome": "Petunia guarapuavensis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3803139"
+   },
+   "evidencia": "49 coletas de herbário aproveitadas. Mata Atlântica: 49 coletas em 44 locais.",
+   "caminho": "gbif"
+  },
+  "125401": {
+   "nome": "Zornia vichadana",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7546379"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Amazônia: 5 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "126685": {
+   "nome": "Baccharis leptospermoides",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3129181&taxon_key=3129279"
+   },
+   "evidencia": "31 coletas de herbário aproveitadas. Mata Atlântica: 29 coletas em 26 locais; Cerrado: 2 coletas em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "127370": {
+   "nome": "Solanum cylindricum",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2930745"
+   },
+   "evidencia": "50 coletas de herbário aproveitadas. Mata Atlântica: 50 coletas em 40 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "128199": {
+   "nome": "Angelonia micrantha",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7333356"
+   },
+   "evidencia": "18 coletas de herbário aproveitadas. Caatinga: 15 coletas em 13 locais; Mata Atlântica: 2 coletas em 2 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica, Cerrado. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "128962": {
+   "nome": "Herpetacanthus neesianus",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7688381"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Mata Atlântica: 9 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "129101": {
+   "nome": "Cordia fusca",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8098126"
+   },
+   "evidencia": "4 coletas de herbário aproveitadas. Mata Atlântica: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "129847": {
+   "nome": "Mimosa sobralii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7888715"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Mata Atlântica: 10 coletas em 9 locais.",
+   "caminho": "gbif"
+  },
+  "130703": {
+   "nome": "Swartzia alagoensis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7944403"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 16 coletas em 11 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "130705": {
+   "nome": "Swartzia revoluta",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8065328"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Mata Atlântica: 10 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "130931": {
+   "nome": "Quiina maracaensis",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7608925"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Amazônia: 6 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "131531": {
+   "nome": "Ibatia cordata",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7482418"
+   },
+   "evidencia": "47 coletas de herbário aproveitadas. Caatinga: 46 coletas em 33 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "134018": {
+   "nome": "Muellera virgilioides",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7552623"
+   },
+   "evidencia": "33 coletas de herbário aproveitadas. Mata Atlântica: 31 coletas em 18 locais; Caatinga: 2 coletas em 2 locais. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "134195": {
+   "nome": "Lychnophora candelabrum",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5396203"
+   },
+   "evidencia": "43 coletas de herbário aproveitadas. Cerrado: 43 coletas em 21 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "134197": {
+   "nome": "Lychnophora damazioi",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5396205"
+   },
+   "evidencia": "25 coletas de herbário aproveitadas. Cerrado: 24 coletas em 10 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "134216": {
+   "nome": "Muellera grazielae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7364760"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Mata Atlântica: 12 coletas em 12 locais.",
+   "caminho": "gbif"
+  },
+  "135538": {
+   "nome": "Muellera leptobotrys",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7491446"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Caatinga: 7 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "135991": {
+   "nome": "Lonchocarpus pluvialis",
+   "biomas": [
+    "Pantanal"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2968976"
+   },
+   "evidencia": "16 coletas de herbário aproveitadas. Pantanal: 13 coletas em 12 locais; Cerrado: 3 coletas em 3 locais. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "136749": {
+   "nome": "Azolla caroliniana",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2650105"
+   },
+   "evidencia": "14 coletas de herbário aproveitadas. Caatinga: 6 coletas em 6 locais; Mata Atlântica: 5 coletas em 5 locais; Pampa: 3 coletas em 3 locais. Poucos locais para afirmar: Pampa.",
+   "caminho": "gbif"
+  },
+  "136838": {
+   "nome": "Capanemia therezae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2847965&taxon_key=7986456&taxon_key=2847982&taxon_key=2847978&taxon_key=5324750"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "138064": {
+   "nome": "Stromanthe bahiensis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8234627"
+   },
+   "evidencia": "13 coletas de herbário aproveitadas. Mata Atlântica: 13 coletas em 12 locais.",
+   "caminho": "gbif"
+  },
+  "582936": {
+   "nome": "Goniopteris amazonica",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8471332"
+   },
+   "evidencia": "13 coletas de herbário aproveitadas. Amazônia: 13 coletas em 10 locais.",
+   "caminho": "gbif"
+  },
+  "583317": {
+   "nome": "Jacquemontia gabrielii",
+   "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9174620"
+   },
+   "evidencia": "22 coletas de herbário aproveitadas. Mata Atlântica: 13 coletas em 11 locais; Amazônia: 9 coletas em 8 locais.",
+   "caminho": "gbif"
+  },
+  "596593": {
+   "nome": "Celtis tala",
+   "biomas": [
+    "Pampa"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7141607"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Pampa: 4 coletas em 4 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "599420": {
+   "nome": "Dichaea calyculata",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2790005"
+   },
+   "evidencia": "11 coletas de herbário aproveitadas. Mata Atlântica: 10 coletas em 9 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "600116": {
+   "nome": "Gurania sellowiana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3622825&taxon_key=7317516"
+   },
+   "evidencia": "75 coletas de herbário aproveitadas. Mata Atlântica: 75 coletas em 64 locais.",
+   "caminho": "gbif"
+  },
+  "600425": {
+   "nome": "Capsicum rabenii",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3798192"
+   },
+   "evidencia": "16 coletas de herbário aproveitadas. Mata Atlântica: 8 coletas em 7 locais; Cerrado: 8 coletas em 5 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "602587": {
+   "nome": "Parablechnum glaziovii",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8933342"
+   },
+   "evidencia": "38 coletas de herbário aproveitadas. Mata Atlântica: 25 coletas em 24 locais; Cerrado: 12 coletas em 12 locais; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Amazônia.",
+   "caminho": "gbif"
+  },
+  "602610": {
+   "nome": "Amauropelta burkartii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8555928"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Mata Atlântica: 7 coletas em 7 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "602611": {
+   "nome": "Amauropelta eriosorus",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8461241"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Mata Atlântica: 20 coletas em 14 locais.",
+   "caminho": "gbif"
+  },
+  "602612": {
+   "nome": "Amauropelta heineri",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8984830"
+   },
+   "evidencia": "19 coletas de herbário aproveitadas. Mata Atlântica: 10 coletas em 10 locais; Cerrado: 9 coletas em 9 locais.",
+   "caminho": "gbif"
+  },
+  "602613": {
+   "nome": "Amauropelta ireneae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8676626"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 17 coletas em 13 locais.",
+   "caminho": "gbif"
+  },
+  "602615": {
+   "nome": "Amauropelta metteniana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8565882"
+   },
+   "evidencia": "27 coletas de herbário aproveitadas. Mata Atlântica: 27 coletas em 24 locais.",
+   "caminho": "gbif"
+  },
+  "602678": {
+   "nome": "Steiropteris villosa",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8681015"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Mata Atlântica: 5 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "602891": {
+   "nome": "Vernonanthura polyanthes",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8245828&taxon_key=3110512"
+   },
+   "evidencia": "295 coletas de herbário aproveitadas. Mata Atlântica: 208 coletas em 164 locais; Cerrado: 51 coletas em 46 locais; Caatinga: 36 coletas em 33 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "603334": {
+   "nome": "Caraipa caespitosa",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9604060"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Amazônia: 5 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "603465": {
+   "nome": "Anemia mynsseniana",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8721117"
+   },
+   "evidencia": "40 coletas de herbário aproveitadas. Cerrado: 37 coletas em 32 locais; Mata Atlântica: 2 coletas em 2 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica, Caatinga.",
+   "caminho": "gbif"
+  },
+  "603468": {
+   "nome": "Anemia lancea",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7923414"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Cerrado: 5 coletas em 5 locais; Amazônia: 3 coletas em 3 locais. Poucos locais para afirmar: Amazônia.",
+   "caminho": "gbif"
+  },
+  "603914": {
+   "nome": "Distimake digitatus",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9622815"
+   },
+   "evidencia": "177 coletas de herbário aproveitadas. Cerrado: 129 coletas em 75 locais; Caatinga: 40 coletas em 35 locais; Mata Atlântica: 8 coletas em 7 locais. Poucos locais para afirmar: Mata Atlântica. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "603946": {
+   "nome": "Gyptis tanacetifolia",
+   "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9625744"
+   },
+   "evidencia": "63 coletas de herbário aproveitadas. Mata Atlântica: 42 coletas em 33 locais; Pampa: 21 coletas em 14 locais.",
+   "caminho": "gbif"
+  },
+  "604210": {
+   "nome": "Lepidaploa opposita",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8954861"
+   },
+   "evidencia": "16 coletas de herbário aproveitadas. Mata Atlântica: 16 coletas em 10 locais.",
+   "caminho": "gbif"
+  },
+  "604407": {
+   "nome": "Lycianthes rantonnetii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3799026"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 16 coletas em 8 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "604546": {
+   "nome": "Monteverdia ebenifolia",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9795884"
+   },
+   "evidencia": "18 coletas de herbário aproveitadas. Amazônia: 18 coletas em 15 locais.",
+   "caminho": "gbif"
+  },
+  "604575": {
+   "nome": "Eumachia chaenotricha",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9666999&taxon_key=2921052"
+   },
+   "evidencia": "323 coletas de herbário aproveitadas. Mata Atlântica: 292 coletas em 198 locais; Caatinga: 28 coletas em 23 locais; Cerrado: 3 coletas em 3 locais. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "604577": {
+   "nome": "Eumachia cymuligera",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9786542&taxon_key=2921700&taxon_key=2923303&taxon_key=2922271&taxon_key=2923304&taxon_key=2923306"
+   },
+   "evidencia": "79 coletas de herbário aproveitadas. Mata Atlântica: 77 coletas em 48 locais; Cerrado: 2 coletas em 2 locais. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "604877": {
+   "nome": "Distimake hirsutus",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9688556"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 11 coletas em 5 locais; Cerrado: 6 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "604974": {
+   "nome": "Hildaea tenuis",
+   "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2704499"
+   },
+   "evidencia": "158 coletas de herbário aproveitadas. Mata Atlântica: 70 coletas em 54 locais; Cerrado: 50 coletas em 42 locais; Amazônia: 29 coletas em 27 locais; Caatinga: 8 coletas em 7 locais; Pampa: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga, Pampa.",
+   "caminho": "gbif"
+  },
+  "605007": {
+   "nome": "Pavonia stenopetala",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5618125"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Mata Atlântica: 8 coletas em 8 locais.",
+   "caminho": "gbif"
+  },
+  "605107": {
+   "nome": "Protium goudotianum",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3992710"
+   },
+   "evidencia": "124 coletas de herbário aproveitadas. Amazônia: 123 coletas em 94 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "605388": {
+   "nome": "Scleria amazonica",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2712365"
+   },
+   "evidencia": "15 coletas de herbário aproveitadas. Amazônia: 15 coletas em 11 locais.",
+   "caminho": "gbif"
+  },
+  "605492": {
+   "nome": "Vernonanthura spathulata",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10597793"
+   },
+   "evidencia": "13 coletas de herbário aproveitadas. Mata Atlântica: 13 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "606399": {
+   "nome": "Athenaea tomentosa",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9971135"
+   },
+   "evidencia": "25 coletas de herbário aproveitadas. Mata Atlântica: 25 coletas em 20 locais.",
+   "caminho": "gbif"
+  },
+  "606400": {
+   "nome": "Athenaea wettsteiniana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10742845"
+   },
+   "evidencia": "111 coletas de herbário aproveitadas. Mata Atlântica: 111 coletas em 89 locais.",
+   "caminho": "gbif"
+  },
+  "606401": {
+   "nome": "Athenaea velutina",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8336163"
+   },
+   "evidencia": "74 coletas de herbário aproveitadas. Mata Atlântica: 50 coletas em 37 locais; Cerrado: 14 coletas em 13 locais; Caatinga: 10 coletas em 7 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga, Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "606637": {
+   "nome": "Lophogyne royenella",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10680891"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Amazônia: 16 coletas em 15 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "606839": {
+   "nome": "Crepinella spruceana",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10935886"
+   },
+   "evidencia": "24 coletas de herbário aproveitadas. Amazônia: 21 coletas em 17 locais; Cerrado: 3 coletas em 3 locais. Poucos locais para afirmar: Cerrado. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "606841": {
+   "nome": "Crepinella varisiana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11073963"
+   },
+   "evidencia": "34 coletas de herbário aproveitadas. Mata Atlântica: 20 coletas em 13 locais; Caatinga: 12 coletas em 9 locais; Cerrado: 1 coleta em 1 local; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Amazônia. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "606844": {
+   "nome": "Sciodaphyllum duidae",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10994196"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Amazônia: 8 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "607179": {
+   "nome": "Hymenopus prismatocarpus",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10760847"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Amazônia: 20 coletas em 9 locais.",
+   "caminho": "gbif"
+  },
+  "608141": {
+   "nome": "Faramea marginata",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2897930&taxon_key=2898165&taxon_key=2897932"
+   },
+   "evidencia": "118 coletas de herbário aproveitadas. Cerrado: 61 coletas em 42 locais; Caatinga: 41 coletas em 29 locais; Mata Atlântica: 16 coletas em 15 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "608143": {
+   "nome": "Faramea subsessilis",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2897918&taxon_key=2897896"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Amazônia: 7 coletas em 6 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "608452": {
+   "nome": "Palicourea alba",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9334557"
+   },
+   "evidencia": "18 coletas de herbário aproveitadas. Amazônia: 18 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "608480": {
+   "nome": "Bertolonia michelangeliana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9667194"
+   },
+   "evidencia": "15 coletas de herbário aproveitadas. Mata Atlântica: 15 coletas em 9 locais.",
+   "caminho": "gbif"
+  },
+  "608607": {
+   "nome": "Rhynchospora unguinux",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10887656"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Amazônia: 8 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "608948": {
+   "nome": "Lychnophora hatschbachii",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10823838"
+   },
+   "evidencia": "13 coletas de herbário aproveitadas. Cerrado: 13 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "609820": {
+   "nome": "Urvillea oliveirae",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9605004"
+   },
+   "evidencia": "53 coletas de herbário aproveitadas. Caatinga: 53 coletas em 40 locais.",
+   "caminho": "gbif"
+  },
+  "611224": {
+   "nome": "Kielmeyera cataractae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10881081"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "611636": {
+   "nome": "Terminalia grandis",
+   "biomas": [
+    "Amazônia",
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9392612"
+   },
+   "evidencia": "50 coletas de herbário aproveitadas. Amazônia: 42 coletas em 35 locais; Cerrado: 7 coletas em 7 locais; Pantanal: 1 coleta em 1 local. Poucos locais para afirmar: Pantanal.",
+   "caminho": "gbif"
+  },
+  "611696": {
+   "nome": "Thaumatocaryon sellowianum",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=4066750&taxon_key=5661713"
+   },
+   "evidencia": "15 coletas de herbário aproveitadas. Mata Atlântica: 15 coletas em 14 locais.",
+   "caminho": "gbif"
+  },
+  "611837": {
+   "nome": "Dalechampia margarethiae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10670433"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Mata Atlântica: 7 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "612307": {
+   "nome": "Palicourea deflexa",
+   "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7579870"
+   },
+   "evidencia": "612 coletas de herbário aproveitadas. Mata Atlântica: 407 coletas em 258 locais; Amazônia: 113 coletas em 87 locais; Cerrado: 67 coletas em 44 locais; Caatinga: 25 coletas em 16 locais. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "613780": {
+   "nome": "Manihot striata",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10680213"
+   },
+   "evidencia": "21 coletas de herbário aproveitadas. Amazônia: 21 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "613814": {
+   "nome": "Lavoisiera belinelloi",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8868779"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Cerrado: 17 coletas em 12 locais.",
+   "caminho": "gbif"
+  },
+  "613815": {
+   "nome": "Manihot lourdesii",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10701289"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Cerrado: 6 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "614598": {
+   "nome": "Dalechampia erythrostyla",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10874792"
+   },
+   "evidencia": "15 coletas de herbário aproveitadas. Caatinga: 7 coletas em 7 locais; Mata Atlântica: 8 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "616552": {
+   "nome": "Attalea cephalotus",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2732839"
+   },
+   "evidencia": "4 coletas de herbário aproveitadas. Amazônia: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "616953": {
+   "nome": "Adenocalymma alboaurantiacum",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10795215"
+   },
+   "evidencia": "18 coletas de herbário aproveitadas. Cerrado: 10 coletas em 7 locais; Mata Atlântica: 8 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "617413": {
+   "nome": "Xiquexique tuberculatus",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "Plantas ornamentais da Caatinga (Embrapa Semiárido, 2013)",
+    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/969169/1/Plantas-ornamentais-da-caatinga.pdf"
+   },
+   "evidencia": "Página 93 do PDF, sob o nome Pilosocereus tuberculatus (sinônimo na Flora): ocorrência registrada na Caatinga, da Paraíba ao norte de Minas Gerais e sul do Piauí.",
+   "caminho": "texto"
+  },
+  "617516": {
+   "nome": "Palicourea swartziana",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8298610&taxon_key=7646521&taxon_key=2922312&taxon_key=5340642&taxon_key=2922308"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Amazônia: 5 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "617841": {
+   "nome": "Cerradicola boavista",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11026023"
+   },
+   "evidencia": "65 coletas de herbário aproveitadas. Mata Atlântica: 42 coletas em 22 locais; Cerrado: 19 coletas em 18 locais; Pantanal: 4 coletas em 2 locais. Poucos locais para afirmar: Pantanal.",
+   "caminho": "gbif"
+  },
+  "618404": {
+   "nome": "Securidaca divaricata",
+   "biomas": [
+    "Amazônia",
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5658161&taxon_key=7511766"
+   },
+   "evidencia": "90 coletas de herbário aproveitadas. Caatinga: 44 coletas em 33 locais; Amazônia: 21 coletas em 21 locais; Cerrado: 19 coletas em 19 locais; Mata Atlântica: 6 coletas em 6 locais. Poucos locais para afirmar: Mata Atlântica. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "618419": {
+   "nome": "Securidaca martiana",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5658123&taxon_key=5658186&taxon_key=5658188"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Amazônia: 7 coletas em 7 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "618577": {
+   "nome": "Myriopus subsessilis",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10976095&taxon_key=4064425"
+   },
+   "evidencia": "40 coletas de herbário aproveitadas. Mata Atlântica: 34 coletas em 24 locais; Caatinga: 6 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "618915": {
+   "nome": "Matourea pratensis",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3727616&taxon_key=11102414"
+   },
+   "evidencia": "149 coletas de herbário aproveitadas. Caatinga: 92 coletas em 68 locais; Mata Atlântica: 53 coletas em 36 locais; Cerrado: 4 coletas em 3 locais. Poucos locais para afirmar: Cerrado. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "619949": {
+   "nome": "Cinnamomum microneurum",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=4180664"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Mata Atlântica: 10 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "620017": {
+   "nome": "Justicia brandegeeana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3173122"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 16 coletas em 15 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "620133": {
+   "nome": "Centratherum repens",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9371586"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Mata Atlântica: 4 coletas em 4 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "621530": {
+   "nome": "Schwannia anisandra",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5634576"
+   },
+   "evidencia": "82 coletas de herbário aproveitadas. Caatinga: 76 coletas em 60 locais; Mata Atlântica: 3 coletas em 3 locais; Cerrado: 1 coleta em 1 local; Amazônia: 2 coletas em 1 local. Poucos locais para afirmar: Mata Atlântica, Cerrado, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "622196": {
+   "nome": "Sarcomphalus joazeiro",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "Espécies Arbóreas Brasileiras, vol. 2 (Embrapa Florestas, 2006)",
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf"
+   },
+   "evidencia": "Página 322 do PDF, item Biomas, sob o nome Ziziphus joazeiro (sinônimo na Flora): lista os biomas Mata Atlântica e Caatinga.",
+   "caminho": "texto"
+  },
+  "622356": {
+   "nome": "Anemopaegma carajasense",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10297540"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Amazônia: 17 coletas em 15 locais.",
+   "caminho": "gbif"
+  },
+  "622687": {
+   "nome": "Ocotea squarrosa",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7957544"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Mata Atlântica: 7 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "622970": {
+   "nome": "Rhodocalyx riedelii",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9637545"
+   },
+   "evidencia": "49 coletas de herbário aproveitadas. Mata Atlântica: 32 coletas em 28 locais; Cerrado: 17 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "623307": {
+   "nome": "Glicophyllum maranhamense",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11196322"
+   },
+   "evidencia": "22 coletas de herbário aproveitadas. Amazônia: 22 coletas em 18 locais.",
+   "caminho": "gbif"
+  },
+  "623309": {
+   "nome": "Glicophyllum paludosum",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11194651"
+   },
+   "evidencia": "19 coletas de herbário aproveitadas. Caatinga: 18 coletas em 17 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "623356": {
+   "nome": "Myrcia depauperata",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11374847"
+   },
+   "evidencia": "15 coletas de herbário aproveitadas. Cerrado: 15 coletas em 10 locais.",
+   "caminho": "gbif"
+  },
+  "623558": {
+   "nome": "Pelazoneuron patens",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11560516"
+   },
+   "evidencia": "85 coletas de herbário aproveitadas. Mata Atlântica: 66 coletas em 58 locais; Cerrado: 13 coletas em 12 locais; Amazônia: 4 coletas em 4 locais; Pantanal: 1 coleta em 1 local; Pampa: 1 coleta em 1 local. Poucos locais para afirmar: Amazônia, Pantanal, Pampa.",
+   "caminho": "gbif"
+  },
+  "623677": {
+   "nome": "Wedelia monantha",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11767291&taxon_key=5386556"
+   },
+   "evidencia": "33 coletas de herbário aproveitadas. Mata Atlântica: 32 coletas em 26 locais; Cerrado: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "623760": {
+   "nome": "Piper jaramilloae",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11417672"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Mata Atlântica: 9 coletas em 9 locais.",
+   "caminho": "gbif"
+  },
+  "623888": {
+   "nome": "Gwilymia coriacea",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2951748"
+   },
+   "evidencia": "120 coletas de herbário aproveitadas. Cerrado: 110 coletas em 95 locais; Caatinga: 10 coletas em 10 locais. Poucos locais para afirmar: Caatinga.",
+   "caminho": "gbif"
+  },
+  "623890": {
+   "nome": "Gwilymia occhioniana",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2951731"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Amazônia: 10 coletas em 10 locais.",
+   "caminho": "gbif"
+  },
+  "623891": {
+   "nome": "Gwilymia paniculata",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2951749"
+   },
+   "evidencia": "16 coletas de herbário aproveitadas. Amazônia: 16 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "623892": {
+   "nome": "Gwilymia polystachya",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2951732"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Amazônia: 9 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "623893": {
+   "nome": "Gwilymia racemifera",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2951710"
+   },
+   "evidencia": "35 coletas de herbário aproveitadas. Amazônia: 35 coletas em 19 locais.",
+   "caminho": "gbif"
+  },
+  "623901": {
+   "nome": "Dichorisandra rhizantha",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11705809"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Mata Atlântica: 6 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "624099": {
+   "nome": "Ruehssia montana",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10712943"
+   },
+   "evidencia": "5 coletas de herbário aproveitadas. Mata Atlântica: 4 coletas em 4 locais; Pampa: 1 coleta em 1 local. Poucos locais para afirmar: Pampa.",
+   "caminho": "gbif"
+  },
+  "624204": {
+   "nome": "Bacopa scoparioides",
+   "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "Plantas para o Futuro, Região Norte (MMA, 2022)",
+    "url": "https://www.gov.br/mma/pt-br/livro-especies-nativas-da-flora-brasileira-de-valor-economico-atual-ou-potencial-2013-plantas-para-o-futuro-2013-regiao-norte.pdf"
+   },
+   "evidencia": "Página 585 do PDF, item Habitat, sob o nome Conobea scoparioides (sinônimo na Flora): Amazônia, Caatinga, Cerrado e Mata Atlântica, citando Souza et al., 2017.",
+   "caminho": "texto"
+  },
+  "624206": {
+   "nome": "Umbraria veronicoides",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12208318"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Mata Atlântica: 19 coletas em 13 locais; Pantanal: 1 coleta em 1 local. Poucos locais para afirmar: Pantanal. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "624207": {
+   "nome": "Umbraria microphylla",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12253709"
+   },
+   "evidencia": "43 coletas de herbário aproveitadas. Cerrado: 38 coletas em 28 locais; Mata Atlântica: 5 coletas em 5 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "624454": {
+   "nome": "Odontadenia semidigyna",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10525151"
+   },
+   "evidencia": "55 coletas de herbário aproveitadas. Amazônia: 55 coletas em 50 locais.",
+   "caminho": "gbif"
+  },
+  "624970": {
+   "nome": "Senega matogrossensis",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8225956"
+   },
+   "evidencia": "4 coletas de herbário aproveitadas. Cerrado: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "624976": {
+   "nome": "Senega densifolia",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8311755"
+   },
+   "evidencia": "33 coletas de herbário aproveitadas. Cerrado: 29 coletas em 15 locais; Mata Atlântica: 4 coletas em 4 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "624995": {
+   "nome": "Senega aphylla",
+   "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=4051279"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 12 coletas em 11 locais; Pampa: 5 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "625063": {
+   "nome": "Senega paganuccii",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11427494"
+   },
+   "evidencia": "55 coletas de herbário aproveitadas. Caatinga: 45 coletas em 31 locais; Cerrado: 6 coletas em 5 locais; Mata Atlântica: 4 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "625066": {
+   "nome": "Senega pseudovariabilis",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=4051194"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Cerrado: 17 coletas em 16 locais.",
+   "caminho": "gbif"
+  },
+  "625077": {
+   "nome": "Senega distans",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12322314&taxon_key=4050698"
+   },
+   "evidencia": "7 coletas de herbário aproveitadas. Cerrado: 4 coletas em 4 locais; Mata Atlântica: 3 coletas em 1 local. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "630753": {
+   "nome": "Vanilla phaeantha",
+   "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "Plantas para o Futuro, Região Centro-Oeste (MMA, 2016)",
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1073295/1/regiocentrooeste260720171.pdf"
+   },
+   "evidencia": "Página 355 do PDF, sob o nome Vanilla bahiana (sinônimo na Flora): encontrada na Caatinga, no Cerrado e na Mata Atlântica.",
+   "caminho": "texto"
+  },
+  "631017": {
+   "nome": "Ameroglossum xukuruorum",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11197063"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Caatinga: 6 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "631053": {
+   "nome": "Senega tamariscea",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=7781109"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Cerrado: 12 coletas em 12 locais.",
+   "caminho": "gbif"
+  },
+  "632804": {
+   "nome": "Croton pluriglandulosus",
+   "biomas": [
+    "Caatinga"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12258744"
+   },
+   "evidencia": "4 coletas de herbário aproveitadas. Caatinga: 4 coletas em 4 locais.",
+   "caminho": "gbif"
+  },
+  "632967": {
+   "nome": "Erythroxylum nummularia",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=3694033"
+   },
+   "evidencia": "112 coletas de herbário aproveitadas. Caatinga: 79 coletas em 70 locais; Mata Atlântica: 31 coletas em 20 locais; Cerrado: 1 coleta em 1 local; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "633016": {
+   "nome": "Schwannia hexandra",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5634553"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Mata Atlântica: 8 coletas em 7 locais; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "633018": {
+   "nome": "Schwannia occhionii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5634542"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Mata Atlântica: 7 coletas em 7 locais; Cerrado: 2 coletas em 2 locais; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "633020": {
+   "nome": "Schwannia prancei",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5634541"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Amazônia: 12 coletas em 7 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "633021": {
+   "nome": "Schwannia schwannioides",
+   "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5634538"
+   },
+   "evidencia": "22 coletas de herbário aproveitadas. Caatinga: 15 coletas em 15 locais; Mata Atlântica: 6 coletas em 6 locais; Pampa: 1 coleta em 1 local. Poucos locais para afirmar: Pampa. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "633391": {
+   "nome": "Actinocephalus brevifolius",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11993408"
+   },
+   "evidencia": "13 coletas de herbário aproveitadas. Cerrado: 13 coletas em 8 locais.",
+   "caminho": "gbif"
+  },
+  "633769": {
+   "nome": "Vianaea effusa",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=4106624"
+   },
+   "evidencia": "45 coletas de herbário aproveitadas. Cerrado: 25 coletas em 19 locais; Mata Atlântica: 16 coletas em 14 locais; Caatinga: 4 coletas em 4 locais. Poucos locais para afirmar: Caatinga. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "634998": {
+   "nome": "Piparea spruceana",
+   "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10847894"
+   },
+   "evidencia": "37 coletas de herbário aproveitadas. Amazônia: 29 coletas em 25 locais; Mata Atlântica: 8 coletas em 7 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635287": {
+   "nome": "Krenakia comata",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12259027"
+   },
+   "evidencia": "10 coletas de herbário aproveitadas. Cerrado: 5 coletas em 5 locais; Mata Atlântica: 5 coletas em 4 locais. Poucos locais para afirmar: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635290": {
+   "nome": "Krenakia junciforme",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5292953"
+   },
+   "evidencia": "11 coletas de herbário aproveitadas. Mata Atlântica: 7 coletas em 6 locais; Cerrado: 3 coletas em 3 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635291": {
+   "nome": "Krenakia minarum",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12225325"
+   },
+   "evidencia": "57 coletas de herbário aproveitadas. Mata Atlântica: 35 coletas em 28 locais; Cerrado: 22 coletas em 19 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635292": {
+   "nome": "Krenakia polyphylla",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12224316"
+   },
+   "evidencia": "28 coletas de herbário aproveitadas. Caatinga: 13 coletas em 11 locais; Mata Atlântica: 15 coletas em 5 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635293": {
+   "nome": "Krenakia subaphylla",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12187053"
+   },
+   "evidencia": "18 coletas de herbário aproveitadas. Mata Atlântica: 17 coletas em 8 locais; Caatinga: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635294": {
+   "nome": "Krenakia triquetra",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12173057"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Mata Atlântica: 17 coletas em 16 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635656": {
+   "nome": "Coracoralina erectifolia",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5287001"
+   },
+   "evidencia": "48 coletas de herbário aproveitadas. Cerrado: 32 coletas em 27 locais; Caatinga: 13 coletas em 11 locais; Mata Atlântica: 3 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "635678": {
+   "nome": "Floralia cassiae",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=10296821"
+   },
+   "evidencia": "25 coletas de herbário aproveitadas. Cerrado: 25 coletas em 12 locais.",
+   "caminho": "gbif"
+  },
+  "635679": {
+   "nome": "Floralia elongata",
+   "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5287225"
+   },
+   "evidencia": "228 coletas de herbário aproveitadas. Cerrado: 115 coletas em 79 locais; Mata Atlântica: 70 coletas em 47 locais; Caatinga: 43 coletas em 22 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "635686": {
+   "nome": "Floralia nigra",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=9959800"
+   },
+   "evidencia": "29 coletas de herbário aproveitadas. Cerrado: 29 coletas em 19 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635691": {
+   "nome": "Floralia vaginata",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286431"
+   },
+   "evidencia": "17 coletas de herbário aproveitadas. Cerrado: 14 coletas em 10 locais; Mata Atlântica: 3 coletas em 3 locais. Poucos locais para afirmar: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635699": {
+   "nome": "Giuliettia bifida",
+   "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286718"
+   },
+   "evidencia": "275 coletas de herbário aproveitadas. Mata Atlântica: 168 coletas em 118 locais; Cerrado: 40 coletas em 28 locais; Amazônia: 33 coletas em 27 locais; Caatinga: 34 coletas em 25 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635702": {
+   "nome": "Giuliettia fasciculata",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286695"
+   },
+   "evidencia": "53 coletas de herbário aproveitadas. Amazônia: 53 coletas em 44 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635703": {
+   "nome": "Giuliettia fasciculoides",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5287243"
+   },
+   "evidencia": "45 coletas de herbário aproveitadas. Amazônia: 45 coletas em 25 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635704": {
+   "nome": "Giuliettia microcaulon",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286709"
+   },
+   "evidencia": "11 coletas de herbário aproveitadas. Cerrado: 8 coletas em 6 locais; Caatinga: 2 coletas em 2 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga, Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635715": {
+   "nome": "Giuliettia sessiliflora",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286976"
+   },
+   "evidencia": "22 coletas de herbário aproveitadas. Caatinga: 11 coletas em 8 locais; Mata Atlântica: 7 coletas em 6 locais; Cerrado: 3 coletas em 2 locais; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Cerrado, Amazônia. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635716": {
+   "nome": "Giuliettia singularia",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286834"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Amazônia: 8 coletas em 7 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635717": {
+   "nome": "Giuliettia subtilis",
+   "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286845"
+   },
+   "evidencia": "136 coletas de herbário aproveitadas. Amazônia: 49 coletas em 42 locais; Cerrado: 38 coletas em 31 locais; Mata Atlântica: 34 coletas em 29 locais; Caatinga: 15 coletas em 13 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635718": {
+   "nome": "Giuliettia supina",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286667"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Cerrado: 7 coletas em 6 locais; Mata Atlântica: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635734": {
+   "nome": "Gnomus echinoides",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=8882263"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Cerrado: 12 coletas em 7 locais.",
+   "caminho": "gbif"
+  },
+  "635735": {
+   "nome": "Gnomus exiguus",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286808"
+   },
+   "evidencia": "20 coletas de herbário aproveitadas. Mata Atlântica: 18 coletas em 15 locais; Cerrado: 2 coletas em 2 locais. Poucos locais para afirmar: Cerrado.",
+   "caminho": "gbif"
+  },
+  "635736": {
+   "nome": "Gnomus leucocephalus",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286920"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Cerrado: 6 coletas em 5 locais.",
+   "caminho": "gbif"
+  },
+  "635738": {
+   "nome": "Gnomus scleranthus",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5287269"
+   },
+   "evidencia": "8 coletas de herbário aproveitadas. Cerrado: 6 coletas em 5 locais; Mata Atlântica: 2 coletas em 2 locais. Poucos locais para afirmar: Mata Atlântica.",
+   "caminho": "gbif"
+  },
+  "635739": {
+   "nome": "Gnomus sphaerocephalus",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5287321"
+   },
+   "evidencia": "87 coletas de herbário aproveitadas. Cerrado: 37 coletas em 26 locais; Caatinga: 50 coletas em 20 locais. Não afirmado por vir quase só do Espinhaço ou da Chapada Diamantina: Caatinga.",
+   "caminho": "gbif"
+  },
+  "635740": {
+   "nome": "Hydriade distichophylla",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286799"
+   },
+   "evidencia": "22 coletas de herbário aproveitadas. Cerrado: 20 coletas em 12 locais; Mata Atlântica: 1 coleta em 1 local; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Mata Atlântica, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "635742": {
+   "nome": "Hydriade scandens",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5286777"
+   },
+   "evidencia": "24 coletas de herbário aproveitadas. Cerrado: 22 coletas em 17 locais; Caatinga: 1 coleta em 1 local; Amazônia: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga, Amazônia. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "639211": {
+   "nome": "Moeroris minutula",
+   "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=5381943"
+   },
+   "evidencia": "47 coletas de herbário aproveitadas. Amazônia: 20 coletas em 17 locais; Cerrado: 17 coletas em 17 locais; Mata Atlântica: 7 coletas em 7 locais; Caatinga: 2 coletas em 2 locais; Pantanal: 1 coleta em 1 local. Poucos locais para afirmar: Caatinga, Pantanal.",
+   "caminho": "gbif"
+  },
+  "639495": {
+   "nome": "Cephalocarpus montanus",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=12222965"
+   },
+   "evidencia": "14 coletas de herbário aproveitadas. Amazônia: 14 coletas em 8 locais. A Flora não dá os estados desta espécie, então esse filtro não foi aplicado.",
+   "caminho": "gbif"
+  },
+  "639536": {
+   "nome": "Rhynchospora maguireana",
+   "biomas": [
+    "Amazônia"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2720617"
+   },
+   "evidencia": "12 coletas de herbário aproveitadas. Amazônia: 12 coletas em 10 locais.",
+   "caminho": "gbif"
+  },
+  "639549": {
+   "nome": "Rhynchospora sellowii",
+   "biomas": [
+    "Mata Atlântica"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=2712059"
+   },
+   "evidencia": "9 coletas de herbário aproveitadas. Mata Atlântica: 9 coletas em 6 locais.",
+   "caminho": "gbif"
+  },
+  "642112": {
+   "nome": "Symphyllophyton horologium",
+   "biomas": [
+    "Cerrado"
+   ],
+   "fonte": {
+    "titulo": "GBIF, registros de herbário",
+    "url": "https://www.gbif.org/occurrence/search?country=BR&basis_of_record=PRESERVED_SPECIMEN&has_coordinate=true&has_geospatial_issue=false&taxon_key=11431137"
+   },
+   "evidencia": "6 coletas de herbário aproveitadas. Cerrado: 6 coletas em 4 locais.",
+   "caminho": "gbif"
+  }
+ },
+ "sem_resposta": {
+  "6025": "Nenhum registro de herbário com coordenada no GBIF.",
+  "6136": "Nenhum registro de herbário com coordenada no GBIF.",
+  "6402": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "7145": "Nenhum dos 8 registros passou nos filtros: estado não confere com a coordenada (8).",
+  "12199": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "12489": "Nenhum dos 1 registros passou nos filtros: cultivo (1).",
+  "17409": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "21638": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 3 coletas em 3 locais; Mata Atlântica: 1 coleta em 1 local.",
+  "23238": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 3 coletas em 3 locais.",
+  "25136": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 1 coleta em 1 local; Caatinga: 1 coleta em 1 local.",
+  "26973": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "28630": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "29526": "Nenhum registro de herbário com coordenada no GBIF.",
+  "29539": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 4 coletas em 1 local; Cerrado: 1 coleta em 1 local.",
+  "31717": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "33518": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34221": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34241": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34365": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34377": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34455": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34603": "Nenhum registro de herbário com coordenada no GBIF.",
+  "34605": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "34805": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35220": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 1 coleta em 1 local; Mata Atlântica: 1 coleta em 1 local.",
+  "35302": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35310": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35320": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35335": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35782": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35897": "Nenhum registro de herbário com coordenada no GBIF.",
+  "35963": "Nenhum registro de herbário com coordenada no GBIF.",
+  "36256": "Nenhum registro de herbário com coordenada no GBIF.",
+  "36773": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37176": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37208": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37210": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37505": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37790": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37803": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37814": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "37845": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "37894": "Nenhum registro de herbário com coordenada no GBIF.",
+  "37925": "Nenhum registro de herbário com coordenada no GBIF.",
+  "38060": "Nenhum registro de herbário com coordenada no GBIF.",
+  "38095": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "38198": "Nenhum dos 1 registros passou nos filtros: perto da divisa ou coordenada imprecisa (1).",
+  "38377": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local; Pantanal: 1 coleta em 1 local.",
+  "38825": "Nenhum registro de herbário com coordenada no GBIF.",
+  "39099": "Nenhum registro de herbário com coordenada no GBIF.",
+  "39137": "Nenhum registro de herbário com coordenada no GBIF.",
+  "39577": "Nenhum registro de herbário com coordenada no GBIF.",
+  "40262": "Nenhum registro de herbário com coordenada no GBIF.",
+  "43614": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "52818": "Nenhum registro de herbário com coordenada no GBIF.",
+  "54252": "Nenhum registro de herbário com coordenada no GBIF.",
+  "62228": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "64579": "Nenhum registro de herbário com coordenada no GBIF.",
+  "65049": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais.",
+  "65064": "Nenhum registro de herbário com coordenada no GBIF.",
+  "65196": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 47 coletas em 33 locais; Cerrado: 1 coleta em 1 local.",
+  "65285": "Nenhum registro de herbário com coordenada no GBIF.",
+  "67618": "Nenhum registro de herbário com coordenada no GBIF.",
+  "67997": "Nenhum registro de herbário com coordenada no GBIF.",
+  "68448": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 2 coletas em 1 local.",
+  "68506": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "68512": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais; Pampa: 1 coleta em 1 local.",
+  "68524": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 2 coletas em 2 locais.",
+  "68526": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "68532": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "68533": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 6 coletas em 2 locais.",
+  "68534": "Nenhum registro de herbário com coordenada no GBIF.",
+  "68546": "Nenhum registro de herbário com coordenada no GBIF.",
+  "69397": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "73562": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "73579": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "77922": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 4 coletas em 4 locais; Mata Atlântica: 2 coletas em 2 locais.",
+  "78134": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "78807": "Nenhum registro de herbário com coordenada no GBIF.",
+  "82072": "Nenhum registro de herbário com coordenada no GBIF.",
+  "84692": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "84834": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais; Caatinga: 1 coleta em 1 local.",
+  "86306": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "86402": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "92323": "O GBIF não reconhece o nome nem os sinônimos.",
+  "103189": "Nenhum registro de herbário com coordenada no GBIF.",
+  "105135": "O GBIF não reconhece o nome nem os sinônimos.",
+  "106095": "Nenhum registro de herbário com coordenada no GBIF.",
+  "106898": "Nenhum registro de herbário com coordenada no GBIF.",
+  "108276": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 2 coletas em 1 local.",
+  "108418": "Nenhum registro de herbário com coordenada no GBIF.",
+  "108433": "Nenhum dos 2 registros passou nos filtros: estado que a Flora não dá (2).",
+  "110346": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 4 coletas em 3 locais; Cerrado: 1 coleta em 1 local.",
+  "111334": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "111438": "Nenhum dos 1 registros passou nos filtros: estado não confere com a coordenada (1).",
+  "111924": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "112065": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "113538": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 3 coletas em 3 locais.",
+  "114629": "Nenhum registro de herbário com coordenada no GBIF.",
+  "116139": "Nenhum registro de herbário com coordenada no GBIF.",
+  "116177": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "116716": "Nenhum dos 2 registros passou nos filtros: estado que a Flora não dá (2).",
+  "116719": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "116796": "Nenhum dos 2 registros passou nos filtros: estado que a Flora não dá (2).",
+  "118172": "Nenhum registro de herbário com coordenada no GBIF.",
+  "119769": "Nenhum registro de herbário com coordenada no GBIF.",
+  "119779": "Nenhum registro de herbário com coordenada no GBIF.",
+  "119889": "Nenhum registro de herbário com coordenada no GBIF.",
+  "121999": "Nenhum registro de herbário com coordenada no GBIF.",
+  "122279": "Nenhum registro de herbário com coordenada no GBIF.",
+  "123048": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "124400": "Nenhum registro de herbário com coordenada no GBIF.",
+  "125091": "Abaixo do mínimo de 4 locais e 10%. Pampa: 2 coletas em 2 locais; Mata Atlântica: 1 coleta em 1 local.",
+  "127847": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "128289": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 1 coleta em 1 local; Pampa: 1 coleta em 1 local.",
+  "129217": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 2 coletas em 2 locais.",
+  "129997": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "130717": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "130718": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "131193": "Nenhum registro de herbário com coordenada no GBIF.",
+  "131537": "Abaixo do mínimo de 5 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "131543": "Abaixo do mínimo de 5 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "131993": "Nenhum registro de herbário com coordenada no GBIF.",
+  "132036": "Nenhum registro de herbário com coordenada no GBIF.",
+  "132555": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "132578": "Nenhum registro de herbário com coordenada no GBIF.",
+  "133192": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "134019": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "134215": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "135091": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "135537": "Nenhum registro de herbário com coordenada no GBIF.",
+  "135539": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "136120": "O GBIF não reconhece o nome nem os sinônimos.",
+  "137940": "Nenhum registro de herbário com coordenada no GBIF.",
+  "138087": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 1 local.",
+  "139754": "Nenhum registro de herbário com coordenada no GBIF.",
+  "581794": "Nenhum dos 11 registros passou nos filtros: estado que a Flora não dá (8), estado não confere com a coordenada (3).",
+  "581916": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 4 coletas em 1 local.",
+  "582316": "Nenhum registro de herbário com coordenada no GBIF.",
+  "582318": "Nenhum registro de herbário com coordenada no GBIF.",
+  "582331": "Nenhum registro de herbário com coordenada no GBIF.",
+  "582352": "Nenhum registro de herbário com coordenada no GBIF.",
+  "582359": "Nenhum registro de herbário com coordenada no GBIF.",
+  "582363": "Nenhum registro de herbário com coordenada no GBIF.",
+  "582887": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "583080": "Nenhum registro de herbário com coordenada no GBIF.",
+  "583082": "Nenhum dos 21 registros passou nos filtros: outra espécie na Flora (21).",
+  "583383": "Nenhum registro de herbário com coordenada no GBIF.",
+  "593662": "Nenhum registro de herbário com coordenada no GBIF.",
+  "593947": "Nenhum registro de herbário com coordenada no GBIF.",
+  "595724": "Nenhum registro de herbário com coordenada no GBIF.",
+  "595805": "O GBIF não reconhece o nome nem os sinônimos.",
+  "595848": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "595930": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "596232": "Nenhum registro de herbário com coordenada no GBIF.",
+  "596239": "Nenhum registro de herbário com coordenada no GBIF.",
+  "597230": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 4 coletas em 3 locais.",
+  "598670": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "599057": "Nenhum dos 1 registros passou nos filtros: estado não confere com a coordenada (1).",
+  "599764": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "600056": "Nenhum registro de herbário com coordenada no GBIF.",
+  "600080": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "602617": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Mata Atlântica: 5 coletas em 5 locais.",
+  "602688": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "602692": "Nenhum registro de herbário com coordenada no GBIF.",
+  "602915": "Abaixo do mínimo de 5 locais e 10%. Pantanal: 4 coletas em 2 locais.",
+  "602929": "Abaixo do mínimo de 4 locais e 10%. Pampa: 1 coleta em 1 local.",
+  "603119": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 6 coletas em 4 locais; Mata Atlântica: 1 coleta em 1 local; Caatinga: 1 coleta em 1 local.",
+  "603193": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 4 coletas em 3 locais.",
+  "603462": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "603464": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais; Cerrado: 2 coletas em 2 locais.",
+  "603467": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "603491": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "603573": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 3 coletas em 3 locais; Cerrado: 1 coleta em 1 local.",
+  "603783": "Nenhum registro de herbário com coordenada no GBIF.",
+  "604099": "Nenhum registro de herbário com coordenada no GBIF.",
+  "604303": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "604311": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 6 coletas em 6 locais; Cerrado: 3 coletas em 3 locais.",
+  "604399": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 6 coletas em 4 locais.",
+  "604508": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "604542": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "604543": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "604602": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "604655": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "604839": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 3 coletas em 3 locais.",
+  "605018": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 18 coletas em 12 locais.",
+  "605161": "O GBIF não reconhece o nome nem os sinônimos.",
+  "605316": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "605425": "Nenhum registro de herbário com coordenada no GBIF.",
+  "605549": "Nenhum registro de herbário com coordenada no GBIF.",
+  "605574": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "605691": "Nenhum registro de herbário com coordenada no GBIF.",
+  "606053": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "606111": "Nenhum registro de herbário com coordenada no GBIF.",
+  "606297": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "606414": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "606463": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "606696": "O GBIF não reconhece o nome nem os sinônimos.",
+  "606742": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "606790": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 3 coletas em 1 local.",
+  "606834": "Nenhum registro de herbário com coordenada no GBIF.",
+  "606836": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "606838": "Nenhum registro de herbário com coordenada no GBIF.",
+  "606842": "Nenhum registro de herbário com coordenada no GBIF.",
+  "606843": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "606846": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 3 coletas em 1 local.",
+  "606882": "Nenhum registro de herbário com coordenada no GBIF.",
+  "607016": "Nenhum registro de herbário com coordenada no GBIF.",
+  "607204": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais; Cerrado: 3 coletas em 3 locais; Pantanal: 4 coletas em 3 locais.",
+  "607234": "Nenhum registro de herbário com coordenada no GBIF.",
+  "607255": "Nenhum registro de herbário com coordenada no GBIF.",
+  "607666": "Nenhum registro de herbário com coordenada no GBIF.",
+  "607895": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 4 coletas em 3 locais.",
+  "608378": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 1 local.",
+  "608394": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "608694": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "609027": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "609821": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "609822": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais.",
+  "610692": "Nenhum registro de herbário com coordenada no GBIF.",
+  "611167": "Nenhum registro de herbário com coordenada no GBIF.",
+  "611255": "Nenhum registro de herbário com coordenada no GBIF.",
+  "611339": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "611351": "Nenhum registro de herbário com coordenada no GBIF.",
+  "611916": "Nenhum registro de herbário com coordenada no GBIF.",
+  "612183": "O GBIF não reconhece o nome nem os sinônimos.",
+  "612643": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "612645": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "612734": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 2 coletas em 2 locais; Mata Atlântica: 2 coletas em 1 local.",
+  "612736": "Nenhum registro de herbário com coordenada no GBIF.",
+  "612768": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "612983": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "613596": "Nenhum registro de herbário com coordenada no GBIF.",
+  "613789": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 4 coletas em 1 local.",
+  "613802": "Nenhum registro de herbário com coordenada no GBIF.",
+  "613817": "Nenhum registro de herbário com coordenada no GBIF.",
+  "613838": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "613842": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "613899": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "614000": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 4 coletas em 3 locais.",
+  "614002": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 6 coletas em 2 locais.",
+  "614010": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 3 coletas em 2 locais.",
+  "614108": "Nenhum registro de herbário com coordenada no GBIF.",
+  "614114": "Nenhum registro de herbário com coordenada no GBIF.",
+  "614116": "Nenhum registro de herbário com coordenada no GBIF.",
+  "614120": "Nenhum dos 3 registros passou nos filtros: cultivo (3).",
+  "614230": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 2 locais; Pantanal: 1 coleta em 1 local.",
+  "614274": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 5 coletas em 3 locais.",
+  "614281": "Nenhum dos 2 registros passou nos filtros: estado que a Flora não dá (2).",
+  "614542": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "615627": "Nenhum registro de herbário com coordenada no GBIF.",
+  "615767": "Nenhum registro de herbário com coordenada no GBIF.",
+  "616600": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "616601": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "617207": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "617415": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 4 coletas em 2 locais.",
+  "617514": "Nenhum registro de herbário com coordenada no GBIF.",
+  "617528": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "617588": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "617593": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "618000": "Nenhum dos 23 registros passou nos filtros: outra espécie na Flora (23).",
+  "618359": "Nenhum registro de herbário com coordenada no GBIF.",
+  "618908": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "618961": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 5 coletas em 2 locais.",
+  "619064": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 4 coletas em 3 locais.",
+  "619065": "Nenhum registro de herbário com coordenada no GBIF.",
+  "619146": "Nenhum dos 15 registros passou nos filtros: perto da divisa ou coordenada imprecisa (15).",
+  "619155": "Nenhum registro de herbário com coordenada no GBIF.",
+  "619272": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 2 locais.",
+  "619308": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais.",
+  "619494": "Nenhum dos 2 registros passou nos filtros: estado que a Flora não dá (2).",
+  "619501": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "619948": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 3 locais; Mata Atlântica: 1 coleta em 1 local.",
+  "620022": "Nenhum registro de herbário com coordenada no GBIF.",
+  "620088": "Nenhum dos 4 registros passou nos filtros: estado que a Flora não dá (3), estado não confere com a coordenada (1).",
+  "620705": "Nenhum registro de herbário com coordenada no GBIF.",
+  "620707": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 2 locais; Pampa: 1 coleta em 1 local.",
+  "621262": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "621533": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 4 coletas em 4 locais; Amazônia: 1 coleta em 1 local.",
+  "621534": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais.",
+  "621791": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 10 coletas em 9 locais.",
+  "621797": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "622065": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 4 coletas em 3 locais; Mata Atlântica: 2 coletas em 2 locais.",
+  "622237": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "622461": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "622594": "Nenhum dos 4 registros passou nos filtros: estado que a Flora não dá (4).",
+  "622608": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "622892": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "622914": "O GBIF não reconhece o nome nem os sinônimos.",
+  "623359": "Nenhum dos 2 registros passou nos filtros: perto da divisa ou coordenada imprecisa (1), estado não confere com a coordenada (1).",
+  "623360": "Nenhum registro de herbário com coordenada no GBIF.",
+  "623361": "Nenhum dos 4 registros passou nos filtros: perto da divisa ou coordenada imprecisa (4).",
+  "623374": "Abaixo do mínimo de 4 locais e 10%. Pantanal: 3 coletas em 3 locais.",
+  "623546": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 6 coletas em 3 locais.",
+  "623674": "Nenhum registro de herbário com coordenada no GBIF.",
+  "623761": "Nenhum registro de herbário com coordenada no GBIF.",
+  "623762": "Nenhum registro de herbário com coordenada no GBIF.",
+  "623813": "Nenhum dos 7 registros passou nos filtros: estado que a Flora não dá (7).",
+  "623889": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 2 coletas em 2 locais; Amazônia: 1 coleta em 1 local.",
+  "623899": "Nenhum registro de herbário com coordenada no GBIF.",
+  "623900": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "623925": "Nenhum dos 3 registros passou nos filtros: estado que a Flora não dá (2), perto da divisa ou coordenada imprecisa (1).",
+  "623953": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 1 local.",
+  "624000": "Abaixo do mínimo de 5 locais e 10%. Pampa: 2 coletas em 2 locais.",
+  "624082": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "624095": "Abaixo do mínimo de 4 locais e 10%. Pantanal: 1 coleta em 1 local.",
+  "624102": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 4 coletas em 3 locais.",
+  "624184": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "624188": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "624203": "Nenhum registro de herbário com coordenada no GBIF.",
+  "624208": "Abaixo do mínimo de 5 locais e 10%. Pantanal: 2 coletas em 2 locais.",
+  "625033": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 56 coletas em 29 locais; Mata Atlântica: 1 coleta em 1 local.",
+  "625067": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "625102": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "630570": "Nenhum registro de herbário com coordenada no GBIF.",
+  "630571": "Nenhum dos 3 registros passou nos filtros: cultivo (3).",
+  "630587": "Nenhum registro de herbário com coordenada no GBIF.",
+  "630702": "Nenhum registro de herbário com coordenada no GBIF.",
+  "630743": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "630814": "Nenhum registro de herbário com coordenada no GBIF.",
+  "630816": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "630915": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 11 coletas em 2 locais.",
+  "630916": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 2 locais.",
+  "630919": "O GBIF não reconhece o nome nem os sinônimos.",
+  "630931": "O GBIF não reconhece o nome nem os sinônimos.",
+  "630932": "O GBIF não reconhece o nome nem os sinônimos.",
+  "630945": "O GBIF não reconhece o nome nem os sinônimos.",
+  "630980": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Mata Atlântica: 8 coletas em 4 locais; Cerrado: 3 coletas em 2 locais.",
+  "630982": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 2 coletas em 1 local.",
+  "630985": "Nenhum registro de herbário com coordenada no GBIF.",
+  "630986": "O GBIF não reconhece o nome nem os sinônimos.",
+  "630988": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "630993": "Nenhum registro de herbário com coordenada no GBIF.",
+  "631008": "Nenhum registro de herbário com coordenada no GBIF.",
+  "631011": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 2 coletas em 1 local.",
+  "631012": "Nenhum dos 1 registros passou nos filtros: estado que a Flora não dá (1).",
+  "631013": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "631014": "Abaixo do mínimo de 4 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "631015": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "631016": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 2 locais.",
+  "631022": "O GBIF não reconhece o nome nem os sinônimos.",
+  "631155": "O GBIF não reconhece o nome nem os sinônimos.",
+  "631176": "O GBIF não reconhece o nome nem os sinônimos.",
+  "631195": "O GBIF não reconhece o nome nem os sinônimos.",
+  "631197": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 1 local.",
+  "631482": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "631735": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "631923": "Nenhum registro de herbário com coordenada no GBIF.",
+  "631924": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "631925": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632174": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632434": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "632444": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "632562": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632709": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632710": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632711": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632712": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632716": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632741": "O GBIF não reconhece o nome nem os sinônimos.",
+  "632782": "Nenhum registro de herbário com coordenada no GBIF.",
+  "632803": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "632957": "Nenhum registro de herbário com coordenada no GBIF.",
+  "633014": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais.",
+  "633015": "Nenhum registro de herbário com coordenada no GBIF.",
+  "633017": "O GBIF não reconhece o nome nem os sinônimos.",
+  "633019": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "633073": "Nenhum dos 6 registros passou nos filtros: estado que a Flora não dá (6).",
+  "633103": "Nenhum registro de herbário com coordenada no GBIF.",
+  "633113": "Nenhum registro de herbário com coordenada no GBIF.",
+  "633282": "Nenhum registro de herbário com coordenada no GBIF.",
+  "633291": "Nenhum dos 4 registros passou nos filtros: estado não confere com a coordenada (4).",
+  "633392": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 4 coletas em 3 locais.",
+  "633697": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "633775": "Abaixo do mínimo de 4 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "634470": "Nenhum registro de herbário com coordenada no GBIF.",
+  "634650": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 3 coletas em 2 locais.",
+  "635165": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 3 coletas em 2 locais.",
+  "635286": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 5 coletas em 4 locais; Caatinga: 2 coletas em 2 locais.",
+  "635289": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais; Mata Atlântica: 1 coleta em 1 local.",
+  "635295": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "635677": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 32 coletas em 14 locais.",
+  "635680": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635681": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635682": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635683": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635684": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635685": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635687": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635688": "Nenhum registro de herbário com coordenada no GBIF.",
+  "635689": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635690": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635700": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 3 coletas em 1 local.",
+  "635701": "Nenhum registro de herbário com coordenada no GBIF.",
+  "635705": "Nenhum registro de herbário com coordenada no GBIF.",
+  "635706": "Nenhum registro de herbário com coordenada no GBIF.",
+  "635707": "O GBIF não reconhece o nome nem os sinônimos.",
+  "635708": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "635709": "Abaixo do mínimo de 5 locais e 10%. Caatinga: 1 coleta em 1 local.",
+  "635710": "Abaixo do mínimo de 5 locais e 10%. Caatinga: 2 coletas em 1 local; Mata Atlântica: 1 coleta em 1 local.",
+  "635711": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 2 coletas em 2 locais.",
+  "635712": "Nenhum dos 5 registros passou nos filtros: perto da divisa ou coordenada imprecisa (5).",
+  "635713": "Nenhum dos 1 registros passou nos filtros: perto da divisa ou coordenada imprecisa (1).",
+  "635719": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 9 coletas em 4 locais; Caatinga: 2 coletas em 2 locais; Mata Atlântica: 1 coleta em 1 local.",
+  "635737": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 5 coletas em 3 locais.",
+  "635741": "Abaixo do mínimo de 5 locais e 10%. Cerrado: 2 coletas em 2 locais.",
+  "635743": "Nenhum registro de herbário com coordenada no GBIF.",
+  "635744": "Só coletas do Espinhaço ou da Chapada Diamantina, onde o IBGE e a Flora discordam. Caatinga: 27 coletas em 10 locais; Cerrado: 1 coleta em 1 local.",
+  "635745": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636000": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636001": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636002": "O GBIF não reconhece o nome nem os sinônimos.",
+  "636003": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636005": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636006": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636008": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636009": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 3 coletas em 3 locais.",
+  "636010": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 2 coletas em 2 locais.",
+  "636011": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636012": "O GBIF não reconhece o nome nem os sinônimos.",
+  "636040": "O GBIF não reconhece o nome nem os sinônimos.",
+  "636056": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636057": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 1 coleta em 1 local.",
+  "636091": "Abaixo do mínimo de 4 locais e 10%. Cerrado: 1 coleta em 1 local.",
+  "636246": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636357": "Abaixo do mínimo de 5 locais e 10%. Mata Atlântica: 1 coleta em 1 local; Cerrado: 1 coleta em 1 local.",
+  "636398": "Nenhum registro de herbário com coordenada no GBIF.",
+  "636420": "Abaixo do mínimo de 4 locais e 10%. Mata Atlântica: 1 coleta em 1 local; Pampa: 1 coleta em 1 local.",
+  "636722": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637170": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637541": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637544": "Nenhum registro de herbário com coordenada no GBIF.",
+  "637600": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637613": "Nenhum registro de herbário com coordenada no GBIF.",
+  "637637": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637685": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637686": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637699": "O GBIF não reconhece o nome nem os sinônimos.",
+  "637969": "O GBIF não reconhece o nome nem os sinônimos.",
+  "638057": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "638403": "O GBIF não reconhece o nome nem os sinônimos.",
+  "638404": "O GBIF não reconhece o nome nem os sinônimos.",
+  "638434": "Nenhum registro de herbário com coordenada no GBIF.",
+  "638626": "O GBIF não reconhece o nome nem os sinônimos.",
+  "638984": "O GBIF não reconhece o nome nem os sinônimos.",
+  "639265": "Nenhum registro de herbário com coordenada no GBIF.",
+  "639347": "Nenhum dos 5 registros passou nos filtros: estado não confere com a coordenada (3), estado que a Flora não dá (2).",
+  "639488": "O GBIF não reconhece o nome nem os sinônimos.",
+  "639493": "Abaixo do mínimo de 5 locais e 10%. Amazônia: 1 coleta em 1 local.",
+  "639535": "O GBIF não reconhece o nome nem os sinônimos.",
+  "639631": "O GBIF não reconhece o nome nem os sinônimos."
+ }
+}

@@ -59,6 +59,7 @@ function iniciar() {
   const vazioCamadasTexto = q<HTMLElement>(raiz, '[data-r-vazio-camadas-texto]');
   const limparVazio = q<HTMLButtonElement>(raiz, '[data-r-limpar]');
   const catalogo = q<HTMLAnchorElement>(raiz, '[data-r-catalogo]');
+  const mudas = q<HTMLAnchorElement>(raiz, '[data-r-mudas]');
   const catalogo2 = q<HTMLAnchorElement>(raiz, '[data-r-catalogo-2]');
 
   const detalhes = q<HTMLDetailsElement>(raiz, '[data-camadas]');
@@ -406,6 +407,7 @@ function iniciar() {
     rTotal.textContent = plantas(total);
     const busca = url(`busca/?b=${slug}`);
     catalogo.href = busca;
+    mudas.hash = m.uf.toLowerCase();
     catalogo2.href = busca;
 
     const visiveis = filtrar(regiao, filtro.camadas);

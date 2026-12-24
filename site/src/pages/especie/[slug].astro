@@ -4,7 +4,8 @@
 import Base from '../../layouts/Base.astro';
 import FotoComCredito from '../../components/FotoComCredito.astro';
 import MetaSocial from '../../components/MetaSocial.astro';
-import { BIOMAS, slugBioma } from '../../lib/biomas';
+import FonteBioma from '../../components/FonteBioma.astro';
+import { BIOMAS } from '../../lib/biomas';
 import { lerCatalogo, textoAmeaca } from '../../lib/catalogo';
 import { dadosImagem } from '../../lib/dadosEstruturados';
 import { url } from '../../lib/rotas';
@@ -88,6 +89,7 @@ const dados = e.foto && absoluta('') ? { '@context': 'https://schema.org', ...da
                 ))}
               </ul>
             )}
+            <FonteBioma id={e.id} />
             <p class="estados">{estados.length ? `Estados: ${estados.join(', ')}` : 'Estados: sem dados'}</p>
           </section>
         </div>

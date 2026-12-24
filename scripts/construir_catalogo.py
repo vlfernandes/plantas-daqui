@@ -19,6 +19,7 @@ from nativas.catalogo import construir_catalogo  # noqa: E402
 from nativas.ficha import (ids_curados, nomes_populares_das_fichas, outros_nomes_das_fichas,  # noqa: E402
                            variedades_das_fichas)
 from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
+from nativas.biomas import aplicar_biomas_extra, carregar_biomas_extra  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
 from nativas.nomes import aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_ofensivos  # noqa: E402
 
@@ -64,6 +65,7 @@ def main() -> None:
         so_busca[i] = [*nomes, *so_busca.get(i, [])]
     padrao, das_fichas = carregar_ofensivos(RAIZ / "curadoria" / "nomes-ofensivos.json")
     especies, ofensivos = arrumar_nomes(especies, padrao)
+    especies = aplicar_biomas_extra(especies, carregar_biomas_extra(RAIZ / "curadoria" / "biomas-extra.json"))
     for extra in (ofensivos, das_fichas):
         for i, nomes in extra.items():
             so_busca[i] = [*so_busca.get(i, []), *nomes]

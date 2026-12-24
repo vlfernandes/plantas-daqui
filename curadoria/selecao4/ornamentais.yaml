@@ -1,0 +1,318 @@
+# Rodada 4: ornamentais conhecidas (jardim e garden center) que faltavam no site.
+# Conferidas no catálogo em 23/12/2026. Páginas = página do PDF. Petunia axillaris já tem ficha.
+bioma: tema
+candidatas:
+  - id: 13039
+    nome: Axonopus compressus
+    nome_popular: "grama-são-carlos"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [forracao, ornamental]
+    porque: "É a grama de folha larga vendida em tapete que aguenta meia-sombra, onde a grama-esmeralda falha."
+    alerta: "O nome grama-são-carlos também é dado a A. obtusifolius e A. fissifolius, conforme a fonte; explicar isso na ficha e buscar os dois nomes. Não atribuir a A. compressus os dados de mercado que a Embrapa dá para A. obtusifolius."
+    fontes:
+      - {url: "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/971090/1/CPFranciscoSouza.pdf", titulo: "Os gramados e a forração vegetal permanente, Embrapa Pecuária Sudeste", local: "p. 2"}
+      - {url: "https://repositorio.unesp.br/bitstreams/3d6796d3-ac66-49df-b1a5-f37653a08c80/download", titulo: "Seletividade de herbicidas em espécies de grama, Unesp Botucatu, 2018", local: "p. 25 do PDF, item 2.2.4 (Grama São Carlos)"}
+      - {url: "https://www.scielo.br/j/oh/a/rWQPCDH5kfzfBLtmCp4WWGC/?lang=en", titulo: "Humic acid in the production of ornamental lawn plugs and shading levels in the development of Carpet grass, Ornamental Horticulture", local: "sombreamento até 50%; o artigo chama a são-carlos de A. fissifolius"}
+  - id: 8352
+    nome: Salvia splendens
+    nome_popular: "alegria-dos-jardins (sálvia-vermelha)"
+    tipo: arbusto
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Flor vermelha clássica de canteiro e praça, fácil de achar em bandeja de mudas, e atrai beija-flor."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/salvia-splendens/", titulo: "Salvia splendens, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 5718
+    nome: Begonia semperflorens
+    nome_popular: "begônia-de-canteiro (begônia-sempre-florida)"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso, forracao]
+    porque: "É a begônia de canteiro mais vendida: fica baixa, florida quase o ano todo e vai bem em vaso."
+    alerta: "O que se vende são cultivares e híbridos (Begonia x semperflorens-cultorum). O registro de cultivares trata o nome como sinônimo de Begonia cucullata, mas a Flora aceita as duas espécies em separado: dizer isso na ficha."
+    fontes:
+      - {url: "https://www.teses.usp.br/teses/disponiveis/11/11136/tde-11092023-142154/publico/Juliana_Elias_de_Oliveira_versao_revisada.pdf", titulo: "Crescimento e anatomia de 'Begonia Megawatt' sob telas de sombreamento, Esalq/USP", local: "introdução, p. 11 do PDF; trata do híbrido"}
+  - id: 10906
+    nome: Bougainvillea glabra
+    nome_popular: "primavera (três-marias)"
+    tipo: trepadeira
+    bioma: Mata Atlântica
+    motivos: [ornamental, cerca_viva, vaso]
+    porque: "É uma das primaveras mais plantadas em muro, pérgola e vaso; o site só tem a outra, Bougainvillea spectabilis."
+    alerta: "Tem espinhos."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/bougainvillea-glabra/", titulo: "Bougainvillea glabra, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 9354
+    nome: Maranta leuconeura
+    nome_popular: "maranta-pena-de-pavão (planta-que-reza)"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso, forracao]
+    porque: "Folhagem de vaso muito conhecida, com folhas desenhadas que se fecham à noite; vai bem dentro de casa."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/maranta-leuconeura/", titulo: "Maranta leuconeura, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 11340
+    nome: Cattleya labiata
+    nome_popular: "catleia (rainha-do-nordeste)"
+    tipo: erva
+    bioma: Caatinga
+    motivos: [ornamental, vaso]
+    porque: "Orquídea brasileira das mais famosas, de flor grande e perfumada, cultivada em vaso ou em árvore."
+    alerta: "Ameaçada (VU na Portaria MMA 1.783/2026): comprar só muda de orquidário, nunca tirada do mato."
+    fontes:
+      - {fonte_id: plantas-futuro-nordeste, local: "p. 1101-1105 do PDF"}
+      - {url: "https://plants.ces.ncsu.edu/plants/cattleya-labiata/", titulo: "Cattleya labiata, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 91718
+    nome: Phlebodium aureum
+    nome_popular: "samambaia-azul (samambaia-jamaica)"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Samambaia de folha azulada vendida para vaso; serve a quem procura samambaia, já que a samambaia-americana comum não é nativa."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/phlebodium-aureum/", titulo: "Phlebodium aureum, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 4111
+    nome: Aphelandra squarrosa
+    nome_popular: "afelandra (planta-zebra)"
+    tipo: arbusto
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Planta de vaso com folhas listradas de branco e espiga de flores amarelas, só do Sudeste do Brasil."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/aphelandra-squarrosa/", titulo: "Aphelandra squarrosa, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 12681
+    nome: Peperomia obtusifolia
+    nome_popular: "peperômia"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Folhagem pequena e gordinha, das mais vendidas para dentro de casa, e pede pouca manutenção."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/peperomia-obtusifolia/", titulo: "Peperomia obtusifolia, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 138851
+    nome: Goeppertia makoyana
+    nome_popular: "maranta-pavão (calateia-pavão)"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Uma das calateias mais procuradas, com folha que parece pena de pavão; só existe naturalmente no Espírito Santo."
+    alerta: "Ainda é vendida como Calathea makoyana."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/goeppertia-makoyana/", titulo: "Goeppertia makoyana, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 14603
+    nome: Brunfelsia pauciflora
+    nome_popular: "manacá-graúdo (manacá-de-jardim)"
+    tipo: arbusto
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso, cerca_viva]
+    porque: "Arbusto de jardim cujas flores abrem roxas e vão clareando até o branco no mesmo pé."
+    alerta: "Tóxica para gente e animais se ingerida."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/brunfelsia-pauciflora/", titulo: "Brunfelsia pauciflora, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+      - {fonte_id: curitiba-pmau-2026, local: "p. 297 do PDF (só na lista de espécies)"}
+  - id: 5899
+    nome: Alcantarea imperialis
+    nome_popular: "bromélia-imperial"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "A bromélia gigante dos jardins de paisagista, que vira o centro do canteiro."
+    alerta: "Ameaçada (VU na Portaria MMA 1.783/2026): comprar só muda produzida em viveiro. Junta água na roseta."
+    fontes:
+      - {url: "https://scielo.br/j/cagro/a/7hJ7HhFmwxqJFGXTLCvb4br/abstract/?lang=en", titulo: "Desenvolvimento de mudas de bromélia-imperial (Alcantarea imperialis) em diferentes substratos, Ciência e Agrotecnologia, 2004", local: "resumo"}
+      - {fonte_id: sp-arbustivas, local: "p. 5 do PDF (lista)"}
+  - id: 4675
+    nome: Mandevilla splendens
+    nome_popular: "dipladênia"
+    tipo: trepadeira
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Trepadeira de flor rosa em trombeta, boa para vaso com treliça e varanda de sol."
+    alerta: "Boa parte do que se vende como dipladênia é Mandevilla sanderi ou híbrido, e a Flora não dá M. sanderi como nativa: avisar na ficha."
+    fontes:
+      - {url: "https://www.rhs.org.uk/plants/81610/mandevilla-splendens/details", titulo: "Mandevilla splendens, Royal Horticultural Society", local: "página toda"}
+      - {url: "https://plants.ces.ncsu.edu/plants/mandevilla/", titulo: "Mandevilla (gênero), NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 90947
+    nome: Dicksonia sellowiana
+    nome_popular: "xaxim (samambaiaçu)"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [ornamental, vaso]
+    porque: "O xaxim que todo mundo conhece pelo vaso é uma samambaia-árvore viva, linda em canto úmido e sombreado de clima fresco."
+    alerta: "Ameaçada (EN na Portaria MMA 1.783/2026): só muda de viveiro legalizado; nunca comprar vaso ou fibra de xaxim."
+    fontes:
+      - {url: "https://scielo.br/j/babt/a/Km6nZMsqx4KtBc64fjq3Bdm/?lang=en", titulo: "Variability in the germination of spores of the endangered tree fern Dicksonia sellowiana, BABT", local: "página toda"}
+      - {url: "https://revistas.ufpr.br/academica/article/download/31867/20968/122312", titulo: "Dicksonia sellowiana: uma revisão, Visão Acadêmica, UFPR, 2013", local: "página toda"}
+  - id: 33560
+    nome: Zephyranthes candida
+    nome_popular: "lírio-do-vento"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, forracao, vaso]
+    porque: "Bulbo pequeno de flor branca, muito usado em bordadura de canteiro."
+    alerta: "Confirmar a toxicidade do bulbo em fonte própria antes de escrever."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/zephyranthes-candida/", titulo: "Zephyranthes candida, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 582751
+    nome: Schlumbergera gaertneri
+    nome_popular: "cacto-da-páscoa"
+    tipo: cacto_suculenta
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Parente da flor-de-maio, sem espinhos agressivos e de flor vermelha, para vaso pendente em meia-sombra."
+    alerta: "Aparece nas fontes como Rhipsalidopsis gaertneri ou Hatiora gaertneri."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/rhipsalidopsis-gaertneri/", titulo: "Rhipsalidopsis gaertneri, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 8056
+    nome: Neomarica gracilis
+    nome_popular: "falsa-íris (íris-da-praia)"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, forracao, vaso]
+    porque: "Forma touceira em lugar sombreado e solta mudinhas na ponta da haste, que se plantam sozinhas."
+    alerta: "Muito confundida com Neomarica northiana."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2260", titulo: "Neomarica gracilis, NParks Flora & Fauna Web", local: "página toda"}
+      - {url: "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/walking-iris/", titulo: "Walking Iris, UF/IFAS Gardening Solutions", local: "página toda"}
+  - id: 12499
+    nome: Oxalis triangularis
+    nome_popular: "trevo-roxo"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso, forracao]
+    porque: "Folhagem roxa em forma de trevo, vendida em vasinho, que rebrota dos bulbinhos."
+    alerta: "Baixa toxicidade se ingerida, segundo a NC State."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/oxalis-triangularis/", titulo: "Oxalis triangularis, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 5768
+    nome: Aechmea blanchetiana
+    nome_popular: "porto-seguro"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Bromélia grande de folhas alaranjadas, muito usada em jardim de praia e condomínio."
+    alerta: "Junta água na roseta."
+    fontes:
+      - {url: "https://journals.flvc.org/edis/article/view/113363", titulo: "Aechmea blanchetiana, EDIS, University of Florida", local: "página toda"}
+      - {url: "https://www.scielo.br/j/rod/a/Q3FYRnGG9rRrh76dSL5nrvR/?lang=pt", titulo: "Micropropagação de Aechmea miniata e Aechmea blanchetiana, Rodriguésia", local: "página toda"}
+  - id: 16908
+    nome: Callisia repens
+    nome_popular: "dinheiro-em-penca"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso, forracao]
+    porque: "Pendente miúda e muito popular, que pega de qualquer galhinho."
+    alerta: "Pode irritar a pele e fazer mal a animais se ingerida (conferir na fonte)."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/callisia-repens/", titulo: "Callisia repens, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+      - {fonte_id: plantas-futuro-nordeste, local: "p. 1122 do PDF (só a propagação)"}
+  - id: 5663
+    nome: Begonia maculata
+    nome_popular: "begônia-maculata (begônia-de-bolinhas)"
+    tipo: arbusto
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "A begônia de folhas com bolinhas brancas que virou moda em vaso; na natureza só existe no Rio de Janeiro."
+    alerta: ""
+    fontes:
+      - {url: "https://www.rhs.org.uk/plants/112222/begonia-maculata-c/details", titulo: "Begonia maculata, Royal Horticultural Society", local: "página toda"}
+  - id: 139537
+    nome: Pontederia crassipes
+    nome_popular: "aguapé"
+    tipo: erva
+    bioma: Pantanal
+    motivos: [ornamental]
+    porque: "A flutuante de flor lilás mais conhecida para laguinho."
+    alerta: "Multiplica-se depressa e toma o espelho d'água; usar só em lago fechado e nunca soltar em rio ou represa."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/pontederia-crassipes/", titulo: "Pontederia crassipes, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 13635
+    nome: Stenotaphrum secundatum
+    nome_popular: "grama-santo-agostinho"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [forracao, ornamental]
+    porque: "Grama de folha larga para gramado, usada em jardim e no litoral."
+    alerta: "A Flora a dá como nativa, mas um texto da Embrapa (doc 971090, p. 2) a chama de exótica: citar a divergência."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/stenotaphrum-secundatum/", titulo: "Stenotaphrum secundatum, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+      - {fonte_id: embrapa-pampa-gramineas, local: "p. 41 do PDF"}
+  - id: 582441
+    nome: Cattleya purpurata
+    nome_popular: "lélia-purpurata"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Orquídea do litoral do Sul e Sudeste, muito querida por colecionadores e boa para vaso ou árvore."
+    alerta: "Ameaçada (VU na Portaria MMA 1.783/2026): comprar só de orquidário. Ainda é vendida como Laelia purpurata."
+    fontes:
+      - {url: "https://prefeitura.sp.gov.br/documents/d/meio_ambiente/cursoorquideas_final_21dez-pdf", titulo: "Curso de orquídeas, Escola Municipal de Jardinagem de São Paulo, 2012", local: "p. 8 do PDF em diante (cultivo de orquídeas em geral)"}
+  - id: 606652
+    nome: Goeppertia insignis
+    nome_popular: "maranta-cascavel"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Calateia de folha comprida e ondulada, manchada como cascavel, para canto sombreado."
+    alerta: "Ainda é vendida como Calathea lancifolia ou Calathea insignis."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/goeppertia-insignis/", titulo: "Goeppertia insignis, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 20626
+    nome: Portulaca umbraticola
+    nome_popular: "onze-horas-de-folha-larga"
+    tipo: erva
+    bioma: Caatinga
+    motivos: [ornamental, vaso, forracao]
+    porque: "A onze-horas de folha chata, colorida, para vaso pendente e canteiro de sol forte."
+    alerta: "Muitas das vendidas são híbridas. O site já tem a outra onze-horas, Portulaca grandiflora."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/6/9/6949", titulo: "Portulaca umbraticola cultivar, NParks Flora & Fauna Web", local: "página toda"}
+      - {url: "https://www.depts.ttu.edu/plantresources/Pages/directories/landscape-info-sheets/herbaceous-info/Portulaca_umbraticola.php", titulo: "Wingpod Purslane, Texas Tech University", local: "página toda"}
+  - id: 6625
+    nome: Parodia magnifica
+    nome_popular: "cacto-bola"
+    tipo: cacto_suculenta
+    bioma: Pampa
+    motivos: [ornamental, vaso]
+    porque: "Cacto redondo azulado de espinhos dourados, comum em coleção e em garden center."
+    alerta: "Tem espinhos. Comprar só planta de viveiro, nunca colhida no campo."
+    fontes:
+      - {url: "https://www.rhs.org.uk/plants/236185/parodia-magnifica/details", titulo: "Parodia magnifica, Royal Horticultural Society", local: "página toda"}
+      - {url: "https://plants.ces.ncsu.edu/plants/parodia/", titulo: "Parodia (gênero), NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 30036
+    nome: Egeria densa
+    nome_popular: "elódea"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental]
+    porque: "Planta submersa das mais comuns em aquário e fácil para quem está começando."
+    alerta: "Invasora em outros países: nunca jogar restos de aquário em rio, lago ou esgoto."
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/egeria-densa/", titulo: "Elodea densa, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 5996
+    nome: Cryptanthus bivittatus
+    nome_popular: "bromélia-estrela"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso, forracao]
+    porque: "Bromélia pequena e rasteira de folhas listradas, boa para vaso raso e terrário."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/cryptanthus-bivittatus/", titulo: "Cryptanthus bivittatus, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}
+  - id: 7852
+    nome: Nematanthus gregarius
+    nome_popular: "peixinho (columeia-peixinho)"
+    tipo: erva
+    bioma: Mata Atlântica
+    motivos: [ornamental, vaso]
+    porque: "Pendente de folha brilhante e flor laranja em forma de peixinho, para varanda clara."
+    alerta: ""
+    fontes:
+      - {url: "https://plants.ces.ncsu.edu/plants/nematanthus-gregarius/", titulo: "Nematanthus gregarius, NC State Extension Gardener Plant Toolbox", local: "página da espécie"}

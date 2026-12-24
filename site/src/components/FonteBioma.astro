@@ -1,0 +1,27 @@
+---
+// De onde vem o bioma que a Flora e Funga do Brasil não informa. Sem isso, nada aparece.
+import extras from '../../dados/biomas-extra.json';
+
+interface Props {
+  id: number;
+}
+const f = (extras as Record<string, { titulo: string; url: string; biomas: string[]; calculado: boolean }>)[Astro.props.id];
+---
+
+{
+  f && (
+    <p>
+      {f.biomas.join(', ')}: {f.calculado ? 'pelo lugar das coletas, em ' : 'segundo '}
+      <a href={f.url} rel="noopener">{f.titulo}</a>
+      {f.calculado && '. Pode ocorrer em outros biomas.'}
+    </p>
+  )
+}
+
+<style>
+  p {
+    margin-top: var(--e-2);
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+</style>

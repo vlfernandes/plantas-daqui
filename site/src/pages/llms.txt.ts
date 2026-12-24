@@ -24,6 +24,7 @@ Ao citar:
 
 - [Explorar](${link('explorar/')}): todas as plantas com ficha
 - [Buscar](${link('busca/')}): busca por nome popular ou científico
+- [Onde conseguir mudas](${link('mudas/')}): programas públicos que doam ou vendem mudas e sementes, por estado
 - [Como funciona e fontes](${link('sobre/')}): regras de pets e calçada e a lista de fontes
 `;
   return new Response(texto, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

@@ -1,0 +1,419 @@
+{
+ "id": 9354,
+ "slug": "maranta",
+ "popular": "maranta",
+ "cientifico": "Maranta leuconeura",
+ "tipo": "erva",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462400332/medium.jpeg",
+  "autor": "(c) Gustavo Sandres, some rights reserved (CC BY-SA)",
+  "licenca": "cc-by-sa",
+  "origem": "https://www.inaturalist.org/photos/462400332"
+ },
+ "estados": [
+  "RJ",
+  "BA",
+  "MS",
+  "ES",
+  "MG",
+  "SP",
+  "CE",
+  "GO"
+ ],
+ "biomas": [
+  "Caatinga",
+  "Cerrado",
+  "Mata Atlântica"
+ ],
+ "luz": [
+  "meia_sombra",
+  "sombra"
+ ],
+ "porte_m": 0.3,
+ "vaso_ou_chao": "ambos",
+ "frutifera": null,
+ "abelhas": true,
+ "aves": false,
+ "borboletas": true,
+ "pets_sem_relatos": true,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 3,
+ "ameacada": null,
+ "endemica": true,
+ "espinhos": false,
+ "cresce_rapido": false,
+ "nomes": [
+  "maranta",
+  "maranta-pena-de-pavão"
+ ],
+ "resumo": "Erva baixa nativa do Brasil, de folhas desenhadas que se fecham à noite. Vive bem na sombra, dentro de casa ou forrando o chão do jardim, desde que o ar e o solo fiquem úmidos. Sol direto desbota as folhas.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462400332/medium.jpeg",
+   "autor": "(c) Gustavo Sandres, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/462400332"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341601373/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/341601373"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30465012/medium.jpg",
+   "autor": "(c) alessandradalia, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/30465012"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30464934/medium.jpg",
+   "autor": "(c) alessandradalia, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/30464934"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680423305/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/680423305"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "meia_sombra",
+    "sombra"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 862,
+     "local": "Culture: meia-sombra a sombra; sem sol forte direto"
+    },
+    {
+     "fonte": 1320,
+     "local": "Position: Full shade, Partial shade"
+    },
+    {
+     "fonte": 950,
+     "local": "Description: luz indireta; não tolera sol direto"
+    }
+   ]
+  },
+  "rega": {
+   "valor": "media",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 862,
+     "local": "Water: Medium; solo sempre úmido na fase de crescimento e menos água no inverno"
+    },
+    {
+     "fonte": 1320,
+     "local": "Cultivation: regar moderadamente; menos no inverno"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 0.3,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 950,
+     "local": "Dimensions, Height: 6 a 12 polegadas (0,15–0,3 m)"
+    },
+    {
+     "fonte": 862,
+     "local": "Height: 0.50 to 1.00 feet (0,15–0,3 m)"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "lento",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1578,
+     "local": "p. 1, Growth rate: slow"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1578,
+     "local": "p. 1: forração ou vaso"
+    },
+    {
+     "fonte": 950,
+     "local": "Description: vasos, cestas suspensas e forração"
+    },
+    {
+     "fonte": 1151,
+     "local": "p. 65 da revista: usada como forração em jardins"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "úmido",
+    "bem drenado",
+    "rico em matéria orgânica"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 862,
+     "local": "Culture: solo úmido, com húmus e bem drenado"
+    },
+    {
+     "fonte": 1578,
+     "local": "p. 3: solo rico, orgânico, úmido e bem drenado"
+    }
+   ]
+  },
+  "poda": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "propagacao": {
+   "valor": [
+    "divisao",
+    "estaquia",
+    "semente"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 862,
+     "local": "Culture: estacas ou divisão"
+    },
+    {
+     "fonte": 1320,
+     "local": "Propagation: estacas da base, divisão ou semente"
+    },
+    {
+     "fonte": 1578,
+     "local": "p. 3: divisão das touceiras"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1151,
+     "local": "PDF p. 3: outubro a março, Serra do Mendanha, Rio de Janeiro (RJ)"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1151,
+     "local": "PDF p. 3: novembro a abril, Serra do Mendanha, Rio de Janeiro (RJ)"
+    }
+   ]
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": "sem_relatos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 58,
+     "local": "listas completas para cães e gatos, consultadas em 23/12/2026: Maranta leuconeura ausente pelo nome; os itens ligados a Maranta (Prayer Plant e Calathea Lancifolia) aparecem como não tóxicos"
+    },
+    {
+     "fonte": 897,
+     "local": "lista de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Maranta e Marantaceae ausentes"
+    }
+   ]
+  },
+  "abelhas": {
+   "valor": [
+    "Plebeia remota",
+    "Trigonopedia sp.",
+    "Tetragonisca angustula (jataí)",
+    "Trigona sp."
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1151,
+     "local": "PDF p. 6–7, Quadro 1: as duas primeiras são polinizadoras; as outras duas, polinizadoras ocasionais"
+    }
+   ]
+  },
+  "aves": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "borboletas": {
+   "valor": [
+    "Urbanus sp.",
+    "Plebeus sp."
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1151,
+     "local": "PDF p. 6, Quadro 1: visitam as flores em busca de néctar, sem polinizar"
+    }
+   ]
+  }
+ },
+ "alertas": {
+  "valor": null,
+  "confianca": "sem_dados",
+  "citacoes": []
+ },
+ "variedades": [
+  {
+   "nome": "Espinho de Peixe",
+   "nota": null,
+   "citacoes": [
+    {
+     "fonte": 823,
+     "local": "registro nº 13304"
+    }
+   ]
+  },
+  {
+   "nome": "Kikker buik",
+   "nota": null,
+   "citacoes": [
+    {
+     "fonte": 823,
+     "local": "registro nº 52261"
+    }
+   ]
+  },
+  {
+   "nome": "Pendula Yellow",
+   "nota": "Registrada como Maranta leuconeura Erythroneura.",
+   "citacoes": [
+    {
+     "fonte": 823,
+     "local": "registro nº 13237"
+    }
+   ]
+  },
+  {
+   "nome": "kerchoveana",
+   "nota": "Folhas verdes com manchas marrons dos dois lados da nervura do meio.",
+   "citacoes": [
+    {
+     "fonte": 1319,
+     "local": "descrição"
+    }
+   ]
+  },
+  {
+   "nome": "erythroneura",
+   "nota": "Folhas verde-escuras com nervuras vermelhas; até 30 cm.",
+   "citacoes": [
+    {
+     "fonte": 1317,
+     "local": "descrição"
+    }
+   ]
+  },
+  {
+   "nome": "Fascinator",
+   "nota": "Folhas verde-escuras com nervuras vermelhas e marcas verde-amareladas no meio.",
+   "citacoes": [
+    {
+     "fonte": 1318,
+     "local": "descrição"
+    }
+   ]
+  },
+  {
+   "nome": "Lemon Lime",
+   "nota": null,
+   "citacoes": [
+    {
+     "fonte": 950,
+     "local": "Cultivars / Varieties"
+    }
+   ]
+  },
+  {
+   "nome": "Silver Band",
+   "nota": null,
+   "citacoes": [
+    {
+     "fonte": 950,
+     "local": "Cultivars / Varieties"
+    }
+   ]
+  }
+ ],
+ "nomes_citacoes": [
+  {
+   "nome": "maranta",
+   "citacoes": [
+    {
+     "fonte": 823,
+     "local": "registro nº 13304"
+    },
+    {
+     "fonte": 823,
+     "local": "registro nº 52261"
+    }
+   ]
+  },
+  {
+   "nome": "maranta-pena-de-pavão",
+   "citacoes": [
+    {
+     "fonte": 185,
+     "local": "Tabela 1: Maranta leuconeura 'Kerchoveana'"
+    }
+   ]
+  }
+ ]
+}

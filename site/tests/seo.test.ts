@@ -44,7 +44,8 @@ describe('descrição da ficha', () => {
     expect(new Set(textos).size).toBe(plantas.length);
     for (const t of textos) {
       expect(t.length).toBeLessThanOrEqual(190);
-      expect(t).not.toMatch(/segur[ao]|undefined|null/i);
+      // "porto-seguro" é o nome popular de uma bromélia
+      expect(t.replace(/^Porto-seguro/, '')).not.toMatch(/segur[ao]|undefined|null/i);
     }
   });
 });

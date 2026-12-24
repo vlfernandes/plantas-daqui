@@ -1,0 +1,245 @@
+---
+// Onde conseguir mudas e sementes: programas públicos, por estado, com a página oficial e a data da conferência.
+import Base from '../layouts/Base.astro';
+import mudasJson from '../../dados/mudas.json';
+import { dataCurta, linhasPrograma, porEstado, rotuloAcao, type ProgramaMudas } from '../lib/mudas';
+
+const programas = mudasJson as ProgramaMudas[];
+const { estados, sem } = porEstado(programas);
+---
+
+<Base
+  titulo="Onde conseguir mudas de plantas nativas"
+  descricao="Viveiros públicos e prefeituras que doam ou vendem mudas e sementes, por estado: quem pode pedir, quantas e como."
+>
+  <div class="mudas">
+    <header class="topo">
+      <h1>Onde conseguir mudas</h1>
+      <p class="explica">
+        Viveiros públicos e prefeituras que doam ou vendem mudas e sementes. O Plantas Daqui não vende nem faz
+        parte deles.
+      </p>
+      <p class="antes">Confirme com o viveiro antes de ir e peça plantas nativas: muitos também têm plantas de fora.</p>
+      <nav class="indice" aria-label="Estados">
+        <ul>
+          {estados.map((e) => <li><a href={`#${e.ancora}`}>{e.nome}</a></li>)}
+        </ul>
+      </nav>
+    </header>
+
+    {
+      estados.map((e) => (
+        <section class="estado" id={e.ancora} aria-labelledby={`t-${e.ancora}`}>
+          <h2 id={`t-${e.ancora}`}>{e.nome}</h2>
+          <ul class="programas">
+            {e.programas.map((p) => (
+              <li>
+                <details>
+                  <summary>
+                    <span class="lugar">{p.municipio ?? 'Todo o estado'}</span>
+                    <span class="acao">{rotuloAcao(p.acao)}</span>
+                    <span class="nome">{p.nome}</span>
+                    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" /></svg>
+                  </summary>
+                  <div class="dentro">
+                    {p.aviso && <p class="aviso">{p.aviso}</p>}
+                    <dl>
+                      {linhasPrograma(p).map((l) => (
+                        <div>
+                          <dt>{l.rotulo}</dt>
+                          <dd class:list={{ falta: l.falta }}>{l.texto}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                    <p class="fonte">
+                      <a href={p.url} rel="noopener">Página oficial</a>
+                      <span>
+                        {p.orgao}. Conferido em <time datetime={p.conferido_em}>{dataCurta(p.conferido_em)}</time>
+                      </span>
+                    </p>
+                  </div>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+
+    <section class="estado" aria-labelledby="t-outros">
+      <h2 id="t-outros">Não achou sua cidade?</h2>
+      <p>
+        Pergunte na secretaria de meio ambiente da prefeitura.
+        {sem.length > 0 && ` Ainda não achamos programa em: ${sem.join(', ')}.`}
+      </p>
+      <p>
+        <a href="https://oqueplantar.org.br/" rel="noopener">O Que Plantar</a> tem um mapa de viveiros de plantas
+        nativas.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .mudas {
+    display: grid;
+    gap: var(--e-7);
+    max-width: 52rem;
+    padding-block: var(--e-6) 0;
+  }
+  .topo {
+    display: grid;
+    gap: var(--e-4);
+  }
+  .topo h1 {
+    font-size: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  }
+  .explica {
+    font-size: var(--t-lead);
+    line-height: 1.45;
+  }
+  .indice ul {
+    display: flex;
+    flex-wrap: wrap;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .indice li {
+    margin: 0 -1px -1px 0;
+    border-right: var(--fio);
+    border-bottom: var(--fio);
+  }
+  .indice a {
+    display: flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding: 0 var(--e-4);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    text-decoration: none;
+  }
+  .indice a:hover {
+    background: var(--bioma-claro);
+  }
+  .indice a:focus-visible,
+  summary:focus-visible {
+    outline-offset: -4px;
+  }
+
+  .estado {
+    display: grid;
+    gap: var(--e-3);
+    scroll-margin-top: 5rem;
+  }
+  .estado h2 {
+    font-size: var(--t-h2);
+  }
+  .programas {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: var(--fio);
+    background: var(--papel-claro);
+  }
+  .programas li + li {
+    border-top: var(--fio);
+  }
+  summary {
+    display: grid;
+    grid-template-columns: 1fr auto 1.25rem;
+    align-items: center;
+    gap: 0 var(--e-3);
+    min-height: var(--alvo);
+    padding: var(--e-3) var(--e-4);
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:hover {
+    background: var(--bioma-claro);
+  }
+  .lugar {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+  .acao {
+    font-weight: 600;
+    font-size: var(--t-pequeno);
+  }
+  .nome {
+    grid-area: 2 / 1 / 3 / 3;
+    color: var(--tinta-suave);
+    font-size: var(--t-pequeno);
+  }
+  summary svg {
+    grid-area: 1 / 3 / 3 / 4;
+    width: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    transition: rotate var(--dur-curta) var(--ease-saida);
+  }
+  details[open] summary svg {
+    rotate: 180deg;
+  }
+  .dentro {
+    display: grid;
+    gap: var(--e-4);
+    padding: var(--e-2) var(--e-4) var(--e-4);
+    overflow-wrap: anywhere;
+  }
+  .aviso {
+    padding: var(--e-3);
+    border: var(--fio);
+    background: var(--papel);
+  }
+  dl {
+    display: grid;
+    gap: var(--e-3);
+    margin: 0;
+  }
+  dt {
+    font-weight: 600;
+    font-size: var(--t-pequeno);
+  }
+  dd {
+    margin: 0;
+  }
+  .falta {
+    color: var(--tinta-suave);
+  }
+  .fonte {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--e-4);
+    font-size: var(--t-pequeno);
+  }
+  .fonte a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+  }
+  @media (min-width: 40rem) {
+    dl > div {
+      display: grid;
+      grid-template-columns: 8rem 1fr;
+      gap: var(--e-4);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    summary svg {
+      transition: none;
+    }
+  }
+</style>

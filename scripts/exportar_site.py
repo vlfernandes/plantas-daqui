@@ -21,6 +21,8 @@ from nativas.exportar import (carregar_ameacadas, exportar, exportar_catalogo,  
 from nativas.geo import (PROJECAO, carregar_centroides, montar_malha_estados,  # noqa: E402
                          montar_malha_uf, montar_mapa)
 from nativas.ibge import UF_POR_CODIGO  # noqa: E402
+from nativas.biomas import carregar_biomas_extra, fontes_de_bioma  # noqa: E402
+from nativas.mudas import carregar_mudas  # noqa: E402
 from nativas.nomes import carregar_coletados, carregar_ofensivos  # noqa: E402
 
 
@@ -199,6 +201,12 @@ def main() -> int:
                                coletados=carregar_coletados(args.curadoria / "nomes-coletados.json"))
     padrao, _ = carregar_ofensivos(args.curadoria / "nomes-ofensivos.json")  # a busca acha por eles, mas não os escreve
     (args.saida / "nomes-ofensivos.json").write_text(json.dumps({"padrao": padrao.pattern}) + "\n", encoding="utf-8")
+    (args.saida / "biomas-extra.json").write_text(json.dumps(
+        fontes_de_bioma(carregar_biomas_extra(args.curadoria / "biomas-extra.json")), ensure_ascii=False, indent=1) + "\n",
+        encoding="utf-8")
+    mudas = carregar_mudas(args.curadoria / "mudas")
+    (args.saida / "mudas.json").write_text(json.dumps(mudas, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(mudas)} programas de mudas")
     print(f"{ne} espécies e {nm} municípios exportados")
     print(f"mapa.json: {gerar_mapa(args.raw, args.saida)} bytes")
     print(f"versoes.json: {len(gerar_versoes(RAIZ, args.catalogo, args.raw, args.curadoria, args.saida))} bases")

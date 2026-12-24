@@ -6,6 +6,7 @@ import Base from '../../layouts/Base.astro';
 import Calendario, { type LinhaCalendario } from '../../components/Calendario.astro';
 import ComoCuidar, { type LinhaCuidado } from '../../components/ComoCuidar.astro';
 import NomesPopulares from '../../components/NomesPopulares.astro';
+import FonteBioma from '../../components/FonteBioma.astro';
 import Favoritar from '../../components/Favoritar.astro';
 import FotoComCredito from '../../components/FotoComCredito.astro';
 import NotasFonte from '../../components/NotasFonte.astro';
@@ -265,6 +266,7 @@ const dados = pagina
                   ))
                 }
               </ul>
+              <FonteBioma id={p.id} />
             </dd>
           </div>
           <div>
@@ -357,6 +359,7 @@ const dados = pagina
         {!faunaVazia && <QuemAlimenta grupos={grupos} />}
         {variedades.length > 0 && <Variedades variedades={variedades} />}
         {todosOsNomes.length > 0 && <NomesPopulares nomes={todosOsNomes} />}
+        <p><a href={url('mudas/')}>Onde conseguir mudas de plantas nativas</a></p>
         {
           semFonte && (
             <p class="sem-fonte">
