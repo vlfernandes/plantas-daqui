@@ -20,6 +20,7 @@ from nativas.ficha import (ids_curados, nomes_populares_das_fichas, outros_nomes
                            variedades_das_fichas)
 from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
 from nativas.biomas import aplicar_biomas_extra, carregar_biomas_extra  # noqa: E402
+from nativas.fora import carregar_fora, tirar_de_fora  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
 from nativas.nomes import aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_ofensivos  # noqa: E402
 
@@ -58,7 +59,9 @@ def main() -> None:
     with zipfile.ZipFile(arquivos["flora.zip"]) as z:
         z.extractall(flora_dir)
 
-    especies, so_busca = aplicar_coletados(load_native_species(flora_dir),
+    nativas = tirar_de_fora(load_native_species(flora_dir),
+                            carregar_fora(RAIZ / "curadoria" / "fora-do-catalogo.json"))
+    especies, so_busca = aplicar_coletados(nativas,
                                            carregar_coletados(RAIZ / "curadoria" / "nomes-coletados.json"),
                                            ids_curados(RAIZ / "curadoria" / "fichas"))
     for i, nomes in outros_nomes_das_fichas(RAIZ / "curadoria" / "fichas").items():

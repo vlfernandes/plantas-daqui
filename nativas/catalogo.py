@@ -56,10 +56,11 @@ def _conectar(db_path: Path) -> sqlite3.Connection:
 
 
 def impressao_curadoria(curadoria: Path) -> str:
-    """Resumo dos arquivos da curadoria que entram no catálogo (nomes, biomas e fichas)."""
+    """Resumo dos arquivos da curadoria que entram no catálogo (nomes, biomas, fichas e o que fica de fora)."""
     curadoria = Path(curadoria)
     h = hashlib.sha256()
-    for arq in [*(curadoria / n for n in ("biomas-extra.json", "nomes-coletados.json", "nomes-ofensivos.json")),
+    for arq in [*(curadoria / n for n in ("biomas-extra.json", "fora-do-catalogo.json", "nomes-coletados.json",
+                                      "nomes-ofensivos.json")),
                 *sorted((curadoria / "fichas").glob("*.json"))]:
         h.update(f"{arq.name}\0".encode())
         h.update(arq.read_bytes() if arq.exists() else b"")
