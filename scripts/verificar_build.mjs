@@ -66,7 +66,8 @@ function verificarBusca() {
     contagem.set(erro, c);
   };
   const paginas = ['', 'explorar', 'busca', 'sobre', 'mudas', 'arvore-na-calcada', 'troque-por-nativa', 'onde', 'favoritos'];
-  for (const sub of ['planta', 'especie']) {
+  for (const sub of ['planta', 'especie', 'nome']) {
+    if (!existsSync(join(dist, sub))) continue;
     for (const e of readdirSync(join(dist, sub), { withFileTypes: true })) if (e.isDirectory()) paginas.push(`${sub}/${e.name}`);
   }
   // a raiz publicada (domínio + BASE_PATH) é a canônica do início

@@ -20,6 +20,7 @@ describe('abaAtual', () => {
       });
       it('espécie do catálogo → buscar', () => {
         expect(abaAtual(p('/especie/eugenia-uniflora/'), base)).toBe('buscar');
+        expect(abaAtual(p('/nome/inga/'), base)).toBe('buscar');
       });
       it('aceita caminho sem barra final', () => {
         expect(abaAtual(p('/explorar'), base)).toBe('explorar');

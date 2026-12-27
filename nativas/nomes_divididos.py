@@ -1,0 +1,73 @@
+"""Nomes populares que várias espécies dividem (curadoria/nomes-divididos.json) → site/dados/nomes.json, uma página cada.
+
+Só conta a espécie em que outra fonte além do iNaturalist dá o nome."""
+from __future__ import annotations
+
+import json
+import re
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+
+from nativas.catalogo import normalizar
+
+FLORA = {"titulo": "Flora e Funga do Brasil", "url": "https://floradobrasil.jbrj.gov.br/"}
+MINIMO = 3
+
+
+def _chave(nome: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", normalizar(nome)).strip()
+
+
+def _fontes(nome: str, e: dict, coletados: dict, ficha: dict | None, fontes: list[dict]) -> list[dict]:
+    """Quem dá esse nome à espécie, sem o iNaturalist. Na ficha, nome sem citação própria é da Flora."""
+    k = _chave(nome)
+    if ficha:
+        if k not in map(_chave, [*ficha["nomes"], ficha["popular"]]):
+            return []
+        cit = [c for x in ficha.get("nomes_citacoes") or [] if _chave(x["nome"]) == k for c in x["citacoes"]]
+        return [{"titulo": fontes[c["fonte"]]["titulo"], "url": fontes[c["fonte"]]["url"], "local": c["local"]}
+                for c in cit] or [FLORA]
+    if k not in map(_chave, e["populares"]):
+        return []
+    codigos = [c for n, c in coletados["especies"].get(str(e["id"]), {}).items() if _chave(n) == k]
+    if not codigos:
+        return [FLORA]
+    return [coletados["fontes"][c] for c in codigos if not c.startswith("inat")]
+
+
+def montar_nome(nome: str, catalogo: list[dict], coletados: dict, fichas: dict[int, dict], fontes: list[dict],
+                minimo: int = MINIMO) -> dict:
+    especies = []
+    for e in catalogo:
+        ficha = fichas.get(e["id"])
+        quem = _fontes(nome, e, coletados, ficha, fontes)
+        if not quem:
+            continue
+        # o título da linha: outro nome da espécie, também com fonte; sem ele, só o científico
+        popular = ficha["popular"] if ficha else next(
+            (n for n in e["populares"] if _chave(n) != _chave(nome) and _fontes(n, e, coletados, None, fontes)), None)
+        especies.append({
+            **{c: e[c] for c in ("id", "slug", "cientifico", "familia", "biomas", "estados", "curada", "formas")},
+            "popular": popular, "foto": ficha["foto"] if ficha else e["foto"],
+            "porte_m": ficha["porte_m"] if ficha else None, "fontes": quem})
+    if len(especies) < minimo:
+        raise ValueError(f"nome dividido por menos de {minimo} espécies: {nome} ({len(especies)})")
+    especies.sort(key=lambda x: (not x["curada"], not x["foto"], -len(x["estados"]), x["cientifico"]))
+    return {"slug": _chave(nome).replace(" ", "-"), "nome": nome, "especies": especies}
+
+
+def exportar_nomes(curadoria: Path, db: Path, coletados: dict, saida: Path) -> int:
+    """Precisa do catálogo, das fichas e de fontes.json já exportados em `saida`."""
+    ler = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))  # noqa: E731
+    with closing(sqlite3.connect(str(db))) as con:
+        formas = {i: json.loads(f) for i, f in con.execute("SELECT id, formas_vida FROM especie")}
+    catalogo = [{**e, "formas": formas[e["id"]]} for b in sorted((saida / "catalogo").glob("[0-9]*.json")) for e in ler(b)]
+    fichas = {int(f["id"]): f for f in map(ler, (saida / "plantas").glob("*.json"))}
+    nomes = [montar_nome(n, catalogo, coletados, fichas, ler(saida / "fontes.json"))
+             for n in ler(Path(curadoria) / "nomes-divididos.json")]
+    nomes.sort(key=lambda n: n["slug"])
+    if len({n["slug"] for n in nomes}) != len(nomes):
+        raise ValueError("nomes-divididos: nome repetido")
+    (saida / "nomes.json").write_text(json.dumps(nomes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return len(nomes)

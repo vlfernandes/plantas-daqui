@@ -1,0 +1,221 @@
+---
+// Um nome popular que várias espécies dividem: todas numa lista, separadas por família quando não são parentes.
+// Tudo no HTML; o script só filtra por estado.
+import Base from '../../layouts/Base.astro';
+import nomesJson from '../../../dados/nomes.json';
+import { maiuscula } from '../../lib/ficha';
+import { fotoNossa } from '../../lib/fotoNossa';
+import { descricaoNome, fontesDoNome, nomeFamilia, parentesco, porFamilia, textoForma, textoLugar, tituloNome, type NomeDividido } from '../../lib/nomes';
+import { url } from '../../lib/rotas';
+import { creditoFoto, fotoPequena } from '../../lib/rotulos';
+import { imagemDaFoto } from '../../lib/seo';
+import { NOME_UF } from '../../lib/ufs';
+
+export function getStaticPaths() {
+  return (nomesJson as unknown as NomeDividido[]).map((n) => ({ params: { slug: n.slug }, props: { n } }));
+}
+interface Props {
+  n: NomeDividido;
+}
+const { n } = Astro.props;
+const grupos = porFamilia(n.especies);
+const laco = parentesco(n.especies);
+const ufs = Object.keys(NOME_UF)
+  .map((uf) => ({ uf, total: n.especies.filter((e) => e.estados.includes(uf)).length }))
+  .filter((x) => x.total > 0)
+  .sort((a, b) => NOME_UF[a.uf].localeCompare(NOME_UF[b.uf], 'pt-BR'));
+const comFoto = n.especies.find((e) => e.foto);
+const fontes = fontesDoNome(n.especies);
+---
+
+<Base titulo={tituloNome(n)} descricao={descricaoNome(n)} imagem={comFoto && imagemDaFoto(comFoto.foto!, comFoto.popular ?? comFoto.cientifico)}>
+  <div class="pagina" data-nome={n.nome}>
+    <header class="topo">
+      <h1>{maiuscula(n.nome)}</h1>
+      <p class="explica">
+        No Brasil, {n.especies.length} plantas nativas têm esse nome. {laco.antes}{laco.genero && <i>{laco.genero}</i>}{laco.depois}
+      </p>
+    </header>
+
+    <div class="filtro" data-n-filtro hidden>
+      <label for="n-uf">Onde você está?</label>
+      <select id="n-uf" data-n-uf>
+        <option value="">Brasil todo ({n.especies.length})</option>
+        {ufs.map(({ uf, total }) => <option value={uf}>{NOME_UF[uf]} ({total})</option>)}
+      </select>
+      <p class="visualmente-oculto" role="status" data-n-conta></p>
+    </div>
+
+    {
+      grupos.map((g) => (
+        <section data-n-grupo>
+          {grupos.length > 1 && <h2>{nomeFamilia(g.familia)}</h2>}
+          <ul class="lista">
+            {g.especies.map((e) => (
+              <li data-uf={e.estados.join(' ')} class:list={{ 'sem-foto': !e.foto }}>
+                {e.foto && (
+                  <img
+                    src={(e.curada && fotoNossa(e.foto.url, 'mini')) || fotoPequena(e.foto.url)}
+                    onerror={`this.onerror=null;this.src='${fotoPequena(e.foto.url)}'`}
+                    alt="" width="112" height="112" loading="lazy" decoding="async"
+                  />
+                )}
+                <div>
+                  <a class="planta" href={url(e.curada ? `planta/${e.curada}/` : `especie/${e.slug}/`)}>
+                    {e.popular ? <><span class="popular">{e.popular}</span> <i>{e.cientifico}</i></> : <i class="popular">{e.cientifico}</i>}
+                  </a>
+                  {textoForma(e) && <p>{textoForma(e)}</p>}
+                  <p>{textoLugar(e)}</p>
+                  {e.curada && <p class="ficha">Tem ficha: como plantar e cuidar</p>}
+                  {e.foto && <p class="credito"><a href={e.foto.origem} rel="noopener">{creditoFoto(e.foto)}</a></p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+
+    <section class="fontes" aria-labelledby="fontes-nome">
+      <h2 id="fontes-nome">Quem usa esse nome</h2>
+      <ul>
+        {fontes.map(({ fonte, especies }) => (
+          <li>
+            <a href={fonte.url} rel="noopener">{fonte.titulo}</a>{fonte.local && `, ${fonte.local}`}:{' '}
+            {especies.length > 4 ? `${especies.length} espécies` : especies.map((c, i) => <>{i > 0 && ', '}<i>{c}</i></>)}
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import '../../scripts/nome';
+</script>
+
+<style>
+  .pagina {
+    display: grid;
+    gap: var(--e-5);
+    padding-block: var(--e-5) 0;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .topo {
+    display: grid;
+    gap: var(--e-3);
+  }
+  .topo h1 {
+    font-size: clamp(2.75rem, 1.4rem + 5vw, 5rem);
+    line-height: 0.95;
+    overflow-wrap: anywhere;
+  }
+  .explica {
+    max-width: 52ch;
+    font-size: var(--t-lead);
+  }
+  .filtro {
+    display: grid;
+    gap: var(--e-2);
+    max-width: 24rem;
+  }
+  .filtro label {
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.1875rem;
+  }
+  .filtro select {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0 var(--e-3);
+    border: var(--fio-grosso);
+    border-radius: 0;
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font: inherit;
+  }
+  section {
+    display: grid;
+    gap: var(--e-3);
+  }
+  section h2 {
+    font-size: var(--t-h2);
+    line-height: 1.05;
+  }
+  .lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+    gap: 1px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .lista li {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: var(--e-4);
+    align-items: start;
+    padding: var(--e-4);
+    background: var(--papel-claro);
+    outline: var(--fio);
+  }
+  .lista li.sem-foto {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lista img {
+    display: block;
+    width: 7rem;
+    height: 7rem;
+    border: var(--fio);
+    background: var(--bioma-claro);
+    object-fit: cover;
+  }
+  .lista p {
+    margin: 0;
+    font-size: var(--t-pequeno);
+  }
+  .planta {
+    display: inline-block;
+    padding-block: var(--e-1);
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .planta i:not(.popular) {
+    font-size: var(--t-pequeno);
+  }
+  .popular {
+    font-size: 1.1875rem;
+    font-weight: 700;
+  }
+  span.popular {
+    display: block;
+  }
+  .popular::first-letter {
+    text-transform: uppercase;
+  }
+  .ficha {
+    font-weight: 700;
+  }
+  .lista .credito {
+    font-size: var(--t-rotulo);
+  }
+  .credito a {
+    display: inline-block;
+    padding-block: var(--e-1);
+    color: var(--tinta-suave);
+  }
+  .fontes ul {
+    display: grid;
+    gap: var(--e-2);
+    max-width: var(--medida);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--t-pequeno);
+  }
+  .fontes h2 {
+    font-size: var(--t-h3);
+  }
+</style>

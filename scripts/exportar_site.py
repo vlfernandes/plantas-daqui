@@ -24,6 +24,7 @@ from nativas.ibge import UF_POR_CODIGO  # noqa: E402
 from nativas.biomas import carregar_biomas_extra, fontes_de_bioma  # noqa: E402
 from nativas.mudas import carregar_mudas  # noqa: E402
 from nativas.nomes import carregar_coletados, carregar_ofensivos  # noqa: E402
+from nativas.nomes_divididos import exportar_nomes  # noqa: E402
 
 
 URL_BIOMAS = "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/vetores/Biomas_250mil.zip"
@@ -197,10 +198,12 @@ def main() -> int:
     fotos = ({k: v for k, v in json.loads(fotos_path.read_text(encoding="utf-8")).items() if not k.startswith("_")}
              if fotos_path.exists() else None)
     centroides = carregar_centroides(args.raw / "centroides.json")
+    coletados = carregar_coletados(args.curadoria / "nomes-coletados.json")
     ne, nm = exportar_catalogo(args.catalogo, {c["id"]: c["slug"] for c in curadas},
                                ameacadas, centroides, args.saida, fotos,
                                populares_curadas={c["id"]: c["popular"] for c in curadas},
-                               coletados=carregar_coletados(args.curadoria / "nomes-coletados.json"))
+                               coletados=coletados)
+    print(f"{exportar_nomes(args.curadoria, args.catalogo, coletados, args.saida)} nomes divididos")
     enderecos = {e["curada"]: e["slug"] for bloco in (args.saida / "catalogo").glob("[0-9]*.json")
                  for e in json.loads(bloco.read_text(encoding="utf-8")) if e.get("curada")}
     print(f"{registrar_enderecos(args.saida, enderecos)} endereços de ficha levam à página da espécie")

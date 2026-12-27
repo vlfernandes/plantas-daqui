@@ -2,6 +2,7 @@
 // Fora dele: /onde/ e /favoritos/ (dependem do lugar e do aparelho da pessoa), a 404 e as espécies
 // do catálogo que noSitemap (lib/seo.ts) deixa de lado.
 import curadas from '../../dados/curadas.json';
+import nomes from '../../dados/nomes.json';
 import { lerCatalogo } from '../lib/catalogo';
 import { absoluta, noSitemap } from '../lib/seo';
 import { gerarSitemaps } from '../lib/sitemap';
@@ -15,6 +16,7 @@ export function getStaticPaths() {
     {
       paginas: ['', 'explorar/', 'busca/', 'arvore-na-calcada/', 'troque-por-nativa/', 'mudas/', 'sobre/'].map(completa),
       fichas: curadas.map((p) => completa(`planta/${p.slug}/`)).sort(),
+      nomes: nomes.map((n) => completa(`nome/${n.slug}/`)),
       especies: especies.sort(),
     },
     completa,
