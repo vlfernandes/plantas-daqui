@@ -5,6 +5,7 @@
 import Base from '../../layouts/Base.astro';
 import Calendario, { type LinhaCalendario } from '../../components/Calendario.astro';
 import ComoCuidar, { type LinhaCuidado } from '../../components/ComoCuidar.astro';
+import NomesDivididos from '../../components/NomesDivididos.astro';
 import NomesPopulares from '../../components/NomesPopulares.astro';
 import FonteBioma from '../../components/FonteBioma.astro';
 import Favoritar from '../../components/Favoritar.astro';
@@ -232,6 +233,7 @@ const dados = pagina
             </p>
           )
         }
+        <NomesDivididos id={p.id} />
 
         {
           selos.length > 0 && (

@@ -47,13 +47,17 @@ def montar_nome(nome: str, catalogo: list[dict], coletados: dict, fichas: dict[i
         # o título da linha: outro nome da espécie, também com fonte; sem ele, só o científico
         popular = ficha["popular"] if ficha else next(
             (n for n in e["populares"] if _chave(n) != _chave(nome) and _fontes(n, e, coletados, None, fontes)), None)
+        if popular and _chave(popular) == _chave(e["cientifico"]):
+            popular = None
+        principal = ficha["popular"] if ficha else next(iter(e["populares"]), "")
         especies.append({
             **{c: e[c] for c in ("id", "slug", "cientifico", "familia", "biomas", "estados", "curada", "formas")},
-            "popular": popular, "foto": ficha["foto"] if ficha else e["foto"],
+            "popular": popular, "principal": _chave(principal) == _chave(nome),
+            "foto": ficha["foto"] if ficha else e["foto"],
             "porte_m": ficha["porte_m"] if ficha else None, "fontes": quem})
     if len(especies) < minimo:
         raise ValueError(f"nome dividido por menos de {minimo} espécies: {nome} ({len(especies)})")
-    especies.sort(key=lambda x: (not x["curada"], not x["foto"], -len(x["estados"]), x["cientifico"]))
+    especies.sort(key=lambda x: (not x["curada"], not x["principal"], not x["foto"], -len(x["estados"]), x["cientifico"]))
     return {"slug": _chave(nome).replace(" ", "-"), "nome": nome, "especies": especies}
 
 
@@ -64,7 +68,13 @@ def exportar_nomes(curadoria: Path, db: Path, coletados: dict, saida: Path) -> i
         formas = {i: json.loads(f) for i, f in con.execute("SELECT id, formas_vida FROM especie")}
     catalogo = [{**e, "formas": formas[e["id"]]} for b in sorted((saida / "catalogo").glob("[0-9]*.json")) for e in ler(b)]
     fichas = {int(f["id"]): f for f in map(ler, (saida / "plantas").glob("*.json"))}
-    nomes = [montar_nome(n, catalogo, coletados, fichas, ler(saida / "fontes.json"))
+    por_chave: dict[str, list[dict]] = {}
+    for e in catalogo:
+        f = fichas.get(e["id"])
+        for k in {_chave(n) for n in ([*f["nomes"], f["popular"]] if f else e["populares"])}:
+            por_chave.setdefault(k, []).append(e)
+    fontes = ler(saida / "fontes.json")
+    nomes = [montar_nome(n, por_chave.get(_chave(n), []), coletados, fichas, fontes)
              for n in ler(Path(curadoria) / "nomes-divididos.json")]
     nomes.sort(key=lambda n: n["slug"])
     if len({n["slug"] for n in nomes}) != len(nomes):

@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import nomesJson from '../../../dados/nomes.json';
 import { maiuscula } from '../../lib/ficha';
 import { fotoNossa } from '../../lib/fotoNossa';
-import { descricaoNome, fontesDoNome, nomeFamilia, parentesco, porFamilia, textoForma, textoLugar, tituloNome, type NomeDividido } from '../../lib/nomes';
+import { descricaoNome, fontesDoNome, nomeFamilia, parecidos, parentesco, porFamilia, textoForma, textoLugar, temNomeComum, tituloNome, type NomeDividido } from '../../lib/nomes';
 import { url } from '../../lib/rotas';
 import { creditoFoto, fotoPequena } from '../../lib/rotulos';
 import { imagemDaFoto } from '../../lib/seo';
@@ -26,6 +26,7 @@ const ufs = Object.keys(NOME_UF)
   .sort((a, b) => NOME_UF[a.uf].localeCompare(NOME_UF[b.uf], 'pt-BR'));
 const comFoto = n.especies.find((e) => e.foto);
 const fontes = fontesDoNome(n.especies);
+const outrosNomes = parecidos(n, nomesJson as unknown as NomeDividido[]);
 ---
 
 <Base titulo={tituloNome(n)} descricao={descricaoNome(n)} imagem={comFoto && imagemDaFoto(comFoto.foto!, comFoto.popular ?? comFoto.cientifico)}>
@@ -33,7 +34,7 @@ const fontes = fontesDoNome(n.especies);
     <header class="topo">
       <h1>{maiuscula(n.nome)}</h1>
       <p class="explica">
-        No Brasil, {n.especies.length} plantas nativas têm esse nome. {laco.antes}{laco.genero && <i>{laco.genero}</i>}{laco.depois}
+        Nas nossas fontes, {n.especies.length} plantas nativas do Brasil têm esse nome. {laco.antes}{laco.genero && <i>{laco.genero}</i>}{laco.depois}
       </p>
     </header>
 
@@ -49,7 +50,12 @@ const fontes = fontesDoNome(n.especies);
     {
       grupos.map((g) => (
         <section data-n-grupo>
-          {grupos.length > 1 && <h2>{nomeFamilia(g.familia)}</h2>}
+          {grupos.length > 1 && (
+            <h2>
+              {g.familia ? nomeFamilia(g.familia) : 'Outras famílias'}
+              {g.familia && temNomeComum(g.familia) && <>{' '}<span class="latim">{g.familia}</span></>}
+            </h2>
+          )}
           <ul class="lista">
             {g.especies.map((e) => (
               <li data-uf={e.estados.join(' ')} class:list={{ 'sem-foto': !e.foto }}>
@@ -66,6 +72,7 @@ const fontes = fontesDoNome(n.especies);
                   </a>
                   {textoForma(e) && <p>{textoForma(e)}</p>}
                   <p>{textoLugar(e)}</p>
+                  {!g.familia && <p>{nomeFamilia(e.familia)}</p>}
                   {e.curada && <p class="ficha">Tem ficha: como plantar e cuidar</p>}
                   {e.foto && <p class="credito"><a href={e.foto.origem} rel="noopener">{creditoFoto(e.foto)}</a></p>}
                 </div>
@@ -74,6 +81,14 @@ const fontes = fontesDoNome(n.especies);
           </ul>
         </section>
       ))
+    }
+
+    {
+      outrosNomes.length > 0 && (
+        <p class="parecidos">
+          Nomes parecidos: {outrosNomes.map((o, i) => <>{i > 0 && ', '}<a href={url(`nome/${o.slug}/`)}>{o.nome}</a></>)}
+        </p>
+      )
     }
 
     <section class="fontes" aria-labelledby="fontes-nome">
@@ -143,6 +158,17 @@ const fontes = fontesDoNome(n.especies);
   section h2 {
     font-size: var(--t-h2);
     line-height: 1.05;
+  }
+  .latim {
+    font-family: var(--fonte-texto);
+    font-size: var(--t-pequeno);
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--tinta-suave);
+  }
+  .parecidos {
+    line-height: 2;
   }
   .lista {
     display: grid;

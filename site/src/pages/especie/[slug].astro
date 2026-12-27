@@ -4,6 +4,7 @@
 import Base from '../../layouts/Base.astro';
 import FotoComCredito from '../../components/FotoComCredito.astro';
 import MetaSocial from '../../components/MetaSocial.astro';
+import NomesDivididos from '../../components/NomesDivididos.astro';
 import FonteBioma from '../../components/FonteBioma.astro';
 import { BIOMAS } from '../../lib/biomas';
 import { lerCatalogo, textoAmeaca } from '../../lib/catalogo';
@@ -61,6 +62,7 @@ const dados = e.foto && absoluta('') ? { '@context': 'https://schema.org', ...da
           <h1>{popular ?? e.cientifico}</h1>
           {popular && <p class="cientifico">{e.cientifico}</p>}
           {e.populares.length > 1 && <p class="outros">Também: {e.populares.slice(1).join(', ')}</p>}
+          <NomesDivididos id={e.id} />
           <p class="familia">Família {e.familia}</p>
           {(e.endemica || e.ameacada) && (
             <ul class="avisos">

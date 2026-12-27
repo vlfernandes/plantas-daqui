@@ -6,6 +6,7 @@ import {
   type Busca, type Consulta, type Resposta, type Resultado,
 } from '../lib/busca';
 import { carregarJson } from '../lib/dados';
+import { nomeDigitado, type IndiceNomes } from '../lib/nomeBusca';
 import { url } from '../lib/rotas';
 import { soCientifico } from '../lib/rotulos';
 import { q } from './lugar';
@@ -37,7 +38,11 @@ function iniciar() {
 
   const nPorBioma = JSON.parse(raiz.dataset.biomas ?? '{}') as Record<string, number>;
 
+  const nomes = JSON.parse(raiz.dataset.nomes ?? '{}') as IndiceNomes;
+
   const form = q<HTMLFormElement>(raiz, '[data-b-form]');
+  const mesmoNome = q<HTMLElement>(raiz, '[data-b-nome]');
+  const linkNome = q<HTMLAnchorElement>(raiz, '[data-b-nome-link]');
   const termo = q<HTMLInputElement>(raiz, '[data-b-termo]');
   const campoBioma = q<HTMLInputElement>(raiz, '[data-b-campo-bioma]');
   const titulo = q<HTMLElement>(raiz, '[data-b-titulo]');
@@ -129,7 +134,18 @@ function iniciar() {
     history.replaceState(history.state, '', `${location.pathname}${busca ? `?${busca}` : ''}`);
   }
 
+  /** O nome inteiro que várias plantas dividem tem página própria, com todas lado a lado. */
+  function mostrarNome(texto: string) {
+    const achado = nomeDigitado(texto, nomes);
+    mesmoNome.hidden = !achado;
+    if (!achado) return;
+    const [slug, nome, quantas] = achado;
+    linkNome.href = url(`nome/${slug}/`);
+    linkNome.textContent = `${quantas} plantas se chamam ${nome}: ver onde ocorre cada uma`;
+  }
+
   function estadoInicial() {
+    mostrarNome('');
     lista.replaceChildren();
     mostrarSaida([]);
     if (bioma) {
@@ -170,6 +186,7 @@ function iniciar() {
 
   function mostrar(r: Resposta, texto: string, quantas = POR_VEZ) {
     atual = { r, consulta: preparar(r.aproximado ?? texto), quantas: 0 };
+    mostrarNome(r.aproximado ?? texto);
     lista.replaceChildren();
     desenharMais(quantas);
     if (r.itens.length) dizer(resumo(r, texto));
@@ -213,6 +230,7 @@ function iniciar() {
     const r = motor.imediata(texto, indiceBioma);
     if (!r.itens.length) return;
     resultados.hidden = false;
+    mostrarNome(texto);
     atual = { r, consulta: preparar(texto), quantas: 0 };
     lista.replaceChildren();
     desenharMais();
@@ -230,6 +248,7 @@ function iniciar() {
       atual = null;
       if (letras === 0 && !texto) return estadoInicial();
       resultados.hidden = false;
+      mostrarNome('');
       lista.replaceChildren();
       mostrarSaida([]);
       return dizer(`Digite pelo menos ${MIN_TERMO} letras`);

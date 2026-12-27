@@ -38,6 +38,13 @@ def test_ficha_vale_pela_citacao_e_vem_primeiro():
     assert primeira["fontes"] == [{"titulo": "Livro", "url": "https://l.br", "local": "p. 299"}]
 
 
+def test_na_ficha_o_nome_principal_vem_na_frente_e_o_cientifico_nao_vira_popular():
+    f = lambda pop: {"slug": pop, "popular": pop, "nomes": ["ingá"], "foto": None, "porte_m": None}  # noqa: E731
+    r = montar_nome("ingá", [esp(1, [], curada="a", estados="ABC"), esp(2, [], curada="b"), esp(3, ["ingá"])], COLETADOS,
+                    {1: f("Inga 1"), 2: f("ingá")}, [], minimo=2)
+    assert [(e["id"], e["popular"]) for e in r["especies"]] == [(2, "ingá"), (1, None), (3, None)]
+
+
 def test_nome_de_poucas_especies_e_erro():
     with pytest.raises(ValueError):
         montar_nome("ingá", [esp(1, ["ingá"]), esp(2, ["ingá"])], COLETADOS, {}, [], minimo=2)

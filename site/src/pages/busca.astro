@@ -4,7 +4,9 @@
 // nativas daquele bioma. Sem JS, um aviso e o caminho do explorar (que funciona sem JS).
 import Base from '../layouts/Base.astro';
 import { BIOMAS } from '../lib/biomas';
+import nomes from '../../dados/nomes.json';
 import { lerCatalogo } from '../lib/catalogo';
+import { indiceDeNomes } from '../lib/nomeBusca';
 import { url } from '../lib/rotas';
 
 let total = 0;
@@ -22,7 +24,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
   descricao={`Procure pelo nome popular, científico ou pela família entre as ${n(total)} espécies nativas do Brasil.`}
 >
   <link rel="preload" href={url('dados/busca/curadas.json')} as="fetch" crossorigin="anonymous" />
-  <div class="busca" data-busca data-biomas={JSON.stringify(biomas)}>
+  <div class="busca" data-busca data-biomas={JSON.stringify(biomas)} data-nomes={JSON.stringify(indiceDeNomes(nomes))}>
     <script is:inline>
       // ?b=: a página se tinge do bioma antes de pintar (o script da ilha confere o resto).
       (function () {
@@ -86,6 +88,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
     <p class="visualmente-oculto" role="status" data-b-anuncio></p>
     <section class="resultados" aria-labelledby="b-status" data-b-resultados hidden>
       <p class="status" id="b-status" data-b-status></p>
+      <p class="mesmo-nome" data-b-nome hidden><a data-b-nome-link></a></p>
       <ol class="lista" id="b-lista" data-b-lista></ol>
       <div class="saida" data-b-saida hidden></div>
     </section>
@@ -119,6 +122,13 @@ const n = (x: number) => x.toLocaleString('pt-BR');
   }
   [hidden] {
     display: none !important;
+  }
+
+  .mesmo-nome {
+    padding: var(--e-3) var(--e-4);
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    font-weight: 700;
   }
 
   .topo {

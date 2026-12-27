@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import nomesJson from '../dados/nomes.json';
-import { descricaoNome, fontesDoNome, parentesco, porFamilia, textoForma, textoLugar, type EspecieDoNome, type NomeDividido } from '../src/lib/nomes';
+import { descricaoNome, fontesDoNome, nomesPorEspecie, parecidos, parentesco, porFamilia, textoForma, textoLugar, type EspecieDoNome, type NomeDividido } from '../src/lib/nomes';
 
 const nomes = nomesJson as unknown as NomeDividido[];
 const e = (cientifico: string, familia = 'Fabaceae', mais: Partial<EspecieDoNome> = {}): EspecieDoNome => ({
-  id: 1, slug: 'x', cientifico, familia, biomas: [], estados: [], curada: null, formas: [], popular: null, foto: null, porte_m: null, fontes: [], ...mais,
+  id: 1, slug: 'x', cientifico, familia, biomas: [], estados: [], curada: null, formas: [], popular: null, foto: null, porte_m: null, fontes: [], principal: false, ...mais,
 });
 
 describe('nomes divididos', () => {
@@ -15,6 +15,17 @@ describe('nomes divididos', () => {
   });
   it('agrupa pela família na ordem da lista', () => {
     expect(porFamilia([e('A a', 'X'), e('B b', 'Y'), e('A c', 'X')]).map((g) => [g.familia, g.especies.length])).toEqual([['X', 2], ['Y', 1]]);
+  });
+  it('junta no fim as famílias de uma espécie só, menos a de quem tem o nome como principal', () => {
+    const g = porFamilia([e('A a', 'X'), e('B b', 'Y'), e('C c', 'Z'), e('D d', 'W'), e('D e', 'W'), e('F f', 'V', { principal: true, curada: 'f' })]);
+    expect(g.map((x) => [x.familia, x.especies.length])).toEqual([['V', 1], ['W', 2], [null, 3]]);
+  });
+  it('acha nomes parecidos e os nomes de uma espécie', () => {
+    const n = (slug: string) => ({ slug, nome: slug, especies: [e('Ipe a')] });
+    const [ipe, amarelo, inga] = [n('ipe'), n('ipe-amarelo'), n('inga')];
+    expect(parecidos(ipe, [ipe, amarelo, inga])).toEqual([amarelo]);
+    expect(parecidos(amarelo, [ipe, amarelo, inga])).toEqual([ipe]);
+    expect(nomesPorEspecie([ipe, inga]).get(1)).toEqual([ipe, inga]);
   });
   it('escreve forma e lugar', () => {
     expect(textoForma({ formas: ['Arbusto', 'Árvore'], porte_m: 7 })).toBe('Arbusto ou árvore, até 7\u00a0m');

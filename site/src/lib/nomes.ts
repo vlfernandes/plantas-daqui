@@ -19,23 +19,76 @@ export type EspecieDoNome = {
   foto: Foto | null;
   porte_m: number | null;
   fontes: FonteNome[];
+  /** O nome da página é o principal desta espécie. */
+  principal: boolean;
 };
 export type NomeDividido = { slug: string; nome: string; especies: EspecieDoNome[] };
 
-/** Só as famílias que têm um nome conhecido do público; as outras saem em latim. */
+/** A família por uma planta que todo mundo conhece; as que não estão aqui saem só em latim. */
 const FAMILIAS: Record<string, string> = {
-  Fabaceae: 'Família do feijão',
-  Cactaceae: 'Família dos cactos',
+  Anacardiaceae: 'do caju',
+  Annonaceae: 'da graviola',
+  Araceae: 'dos antúrios',
+  Arecaceae: 'das palmeiras',
+  Asteraceae: 'das margaridas',
+  Bignoniaceae: 'dos ipês',
+  Bromeliaceae: 'das bromélias',
+  Cactaceae: 'dos cactos',
+  Convolvulaceae: 'da batata-doce',
+  Euphorbiaceae: 'da mandioca',
+  Fabaceae: 'do feijão',
+  Heliconiaceae: 'das helicônias',
+  Lamiaceae: 'da hortelã',
+  Lauraceae: 'do abacate',
+  Lecythidaceae: 'da castanha-do-pará',
+  Malpighiaceae: 'da acerola',
+  Malvaceae: 'do hibisco',
+  Melastomataceae: 'das quaresmeiras',
+  Moraceae: 'do figo',
+  Myrtaceae: 'da goiaba',
+  Orchidaceae: 'das orquídeas',
+  Passifloraceae: 'do maracujá',
+  Piperaceae: 'da pimenta-do-reino',
+  Poaceae: 'dos capins',
+  Rosaceae: 'das rosas',
+  Rubiaceae: 'do café',
+  Rutaceae: 'da laranja',
+  Sapindaceae: 'do guaraná',
+  Solanaceae: 'do tomate',
+  Vitaceae: 'da uva',
 };
-export const nomeFamilia = (f: string) => FAMILIAS[f] ?? `Família ${f}`;
+export const nomeFamilia = (f: string) => `Família ${FAMILIAS[f] ?? f}`;
+export const temNomeComum = (f: string) => f in FAMILIAS;
 
 const genero = (e: Pick<EspecieDoNome, 'cientifico'>) => e.cientifico.split(' ')[0];
 
-/** Famílias na ordem da primeira espécie de cada uma (as com ficha já vêm na frente). */
-export function porFamilia(especies: readonly EspecieDoNome[]): { familia: string; especies: EspecieDoNome[] }[] {
-  const grupos = new Map<string, EspecieDoNome[]>();
-  for (const e of especies) grupos.set(e.familia, [...(grupos.get(e.familia) ?? []), e]);
-  return [...grupos].map(([familia, lista]) => ({ familia, especies: lista }));
+/**
+ * Na frente, a família de quem tem este como nome principal e ficha; depois, da maior para a menor. Três ou mais
+ * famílias de uma espécie só vão juntas no fim (`familia: null`), cada linha com a sua.
+ */
+export function porFamilia(especies: readonly EspecieDoNome[]): { familia: string | null; especies: EspecieDoNome[] }[] {
+  const mapa = new Map<string, EspecieDoNome[]>();
+  for (const e of especies) mapa.set(e.familia, [...(mapa.get(e.familia) ?? []), e]);
+  const daVez = (l: EspecieDoNome[]) => Number(l.some((e) => e.principal && e.curada));
+  const grupos = [...mapa].map(([familia, lista]) => ({ familia: familia as string | null, especies: lista }));
+  grupos.sort((a, b) => daVez(b.especies) - daVez(a.especies) || b.especies.length - a.especies.length);
+  const sozinhas = grupos.filter((g) => g.especies.length === 1 && !daVez(g.especies));
+  if (sozinhas.length < 3 || sozinhas.length === grupos.length) return grupos;
+  return [...grupos.filter((g) => !sozinhas.includes(g)), { familia: null, especies: sozinhas.flatMap((g) => g.especies) }];
+}
+
+const palavrasDe = (n: NomeDividido) => n.slug.split('-');
+/** Os nomes que contêm este ou estão contidos nele: ipê e ipê-amarelo. */
+export function parecidos(n: NomeDividido, todos: readonly NomeDividido[]): NomeDividido[] {
+  const contem = (a: string[], b: string[]) => b.every((p) => a.includes(p));
+  return todos.filter((o) => o !== n && (contem(palavrasDe(o), palavrasDe(n)) || contem(palavrasDe(n), palavrasDe(o))));
+}
+
+/** Espécie → os nomes dela que têm página. */
+export function nomesPorEspecie(todos: readonly NomeDividido[]): Map<number, NomeDividido[]> {
+  const mapa = new Map<number, NomeDividido[]>();
+  for (const n of todos) for (const e of n.especies) mapa.set(e.id, [...(mapa.get(e.id) ?? []), n]);
+  return mapa;
 }
 
 /** O parentesco em uma frase. `genero` vem separado para a página pôr em itálico. */
@@ -84,6 +137,6 @@ export function fontesDoNome(especies: readonly EspecieDoNome[]): { fonte: Fonte
 export const tituloNome = (n: NomeDividido) => `${maiuscula(n.nome)}: ${n.especies.length} plantas nativas com esse nome`;
 
 export function descricaoNome(n: NomeDividido): string {
-  const comNome = n.especies.filter((e) => e.popular).slice(0, 3).map((e) => `${e.popular} (${e.cientifico})`);
-  return `${n.especies.length} plantas nativas do Brasil são chamadas de ${n.nome}, como ${listaE(comNome)}. Veja fotos e onde cada uma ocorre.`;
+  const exemplos = n.especies.slice(0, 3).map((e) => (e.popular && e.popular !== n.nome ? `${e.popular} (${e.cientifico})` : e.cientifico));
+  return `${n.especies.length} plantas nativas do Brasil são chamadas de ${n.nome}, como ${listaE(exemplos)}. Veja onde cada uma ocorre.`;
 }

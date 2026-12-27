@@ -1,0 +1,33 @@
+---
+// Na ficha e na página da espécie: os nomes dela que outras plantas também têm, com o caminho para a página do nome.
+import nomesJson from '../../dados/nomes.json';
+import { nomesPorEspecie, type NomeDividido } from '../lib/nomes';
+import { url } from '../lib/rotas';
+
+const porEspecie = nomesPorEspecie(nomesJson as unknown as NomeDividido[]);
+interface Props {
+  id: number;
+}
+const nomes = porEspecie.get(Number(Astro.props.id)) ?? [];
+---
+
+{
+  nomes.length > 0 && (
+    <p>
+      Outras plantas também se chamam{' '}
+      {nomes.map((n, i) => (
+        <>{i > 0 && (i === nomes.length - 1 ? ' e ' : ', ')}<a href={url(`nome/${n.slug}/`)}>{n.nome}</a></>
+      ))}
+      .
+    </p>
+  )
+}
+
+<style>
+  p {
+    margin: 0;
+    font-size: var(--t-pequeno);
+    line-height: 1.8;
+    color: var(--tinta-suave);
+  }
+</style>
