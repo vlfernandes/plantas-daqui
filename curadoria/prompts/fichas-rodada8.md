@@ -11,3 +11,11 @@ Leia inteiro e siga `curadoria/prompts/fichas-rodada7.md` (e os arquivos que ele
 - **Rega**: se a fonte diz quando regar (terra seca ao toque, vezes por semana), ponha isso no `local` da citação.
 
 Temporários em `pasta temporária da sessão`. Sem git, sem outros agentes. No fim, rode o validador.
+
+## Regras acertadas depois dos primeiros lotes da rodada 8
+
+- Cada alerta leva `para`: "pessoas" (faz mal a quem toca ou come), "pets" (cães, gatos ou criação), "remedio" (só a quem toma como chá ou remédio); lista vazia quando não é toxicidade.
+- `pets.valor` aceita "nao_toxica" quando uma lista traz a espécie entre as não tóxicas; `confirmado` com 2 listas.
+- `rega_quando` (opcional): frase de até 110 caracteres que diz quando regar, só se a fonte disser. Nada de estação do ano vinda de fonte de fora do Brasil, nem de água parada na planta.
+- Meses de flor e fruto são a união das fontes brasileiras citadas, com todos os meses escritos no `local`.
+- Luz por etiqueta de herbário: só com 3 coletores ou mais que descrevam a luz do lugar da planta, e com isso dito na citação. Sem luz, a ficha não sai: diga na resposta em vez de completar.

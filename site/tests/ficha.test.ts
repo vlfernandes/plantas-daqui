@@ -207,6 +207,16 @@ describe('calçada explicada', () => {
     ]);
   });
 
+  it('manual aceita sob a rede, mas o porte passa do limite do site: não diz que pode', () => {
+    const p: PlantaCompleta = {
+      ...base,
+      calcada_fio_ok: false,
+      calcada_largura_min: 3,
+      campos: { calcada: campo('apta'), porte_m: campo(8), sob_fiacao: campo(true) },
+    };
+    expect(explicarCalcada(p, criarNotas()).frases).toHaveLength(1);
+  });
+
   it('não recomendada', () => {
     const p: PlantaCompleta = { ...base, calcada_largura_min: null, campos: { calcada: campo('nao_recomendada') } };
     expect(explicarCalcada(p, criarNotas()).frases[0].texto).toBe('Não recomendada para calçada.');

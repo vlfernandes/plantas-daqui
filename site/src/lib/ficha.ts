@@ -1,6 +1,6 @@
 // Textos da ficha da planta e notas de fonte numeradas, como as notas de uma carta.
 // Cada dado leva as notas das suas citações; "sem dados" sempre escrito; nunca "segura" para pets.
-import { textoSeloCalcada } from './calcada';
+import { PORTE_PEQUENO_M, textoSeloCalcada } from './calcada';
 import { soCientifico, textoLuz, textoPorte } from './rotulos';
 import type { Campo, Citacao, PlantaCompleta } from './tipos';
 
@@ -196,8 +196,11 @@ export function explicarCalcada(p: PlantaCompleta, notas: Notas): { semDados: bo
     frases.push({ texto: 'Não recomendada para calçada.', ...refCalcada });
   }
 
-  const fio = formatarCampo('sob_fiacao', p.campos.sob_fiacao ?? vazio, notas);
-  if (!fio.semDados) {
+  // Um manual pode aceitar sob a rede uma árvore que passa do limite do site: vale o mais cauteloso, sem se contradizer
+  const sobFio = p.campos.sob_fiacao ?? vazio;
+  const alta = Number(p.campos.porte_m?.valor ?? Infinity) > PORTE_PEQUENO_M;
+  if (sobFio.valor !== null && !(sobFio.valor === true && alta)) {
+    const fio = formatarCampo('sob_fiacao', sobFio, notas);
     frases.push({ texto: `${fio.texto[0].toUpperCase()}${fio.texto.slice(1)}.`, notas: fio.notas, primeiras: fio.primeiras });
   }
   return { semDados, frases };

@@ -51,3 +51,10 @@ Resposta final curta: quantas de cada valor, as fontes que mais renderam, contra
 - **Média do inventário:** compare a espécie com a média das outras espécies, sem ela. Quando ela é grande parte das árvores contadas, puxa a média e esconde o próprio dano.
 - Estudo com menos de 30 árvores da espécie que afirma dano dá no máximo `precisa_de_espaco`.
 - **Broto de raiz que se espalha** não é dano a piso: vai para a nota ou a descrição.
+
+## Regras acertadas depois do lote 01
+
+- Descrição de raiz de **muda** não vale para a árvore adulta: fica na nota.
+- **"Agressiva"** só quando a fonte liga a raiz a dano em piso, muro ou cano. "Aggressive" no sentido de raiz que se espalha, sem dano, vai para a descrição.
+- Levantamento com uma ou poucas árvores da espécie, sem outra fonte, dá `sem_dados`.
+- Antes de `confirmado`, veja se as duas fontes não repetem o mesmo autor. Confira sempre o nome científico completo.

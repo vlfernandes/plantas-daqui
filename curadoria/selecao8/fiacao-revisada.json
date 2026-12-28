@@ -1,0 +1,455 @@
+[
+  {
+    "slug": "araca-guineense",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": true,
+      "citacoes": [
+        {
+          "fonte_id": "campo-grande-manual-arborizacao-2025",
+          "local": "p. 22, Tabela 1, pequeno porte, outras sugestões para plantio: 'Araçá (Psidium guineense)'; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "O manual dá o porte e a regra da rede; não há lista própria de fiação. ATENÇÃO: porte_m da ficha é 6 m, acima de 5 m, mas dentro da faixa de pequeno porte do manual (4 a 6 m), então não contradiz."
+  },
+  {
+    "slug": "mamaozinho-do-mato",
+    "decisao": "derrubar",
+    "sob_fiacao": null,
+    "por_que": "Limeira põe a espécie na lista 'Árvores de calçadas com fiação' (PDF p. 14, Pequeno, 4-8m), mas a mesma cartilha limita a calçada sob fiação a espécies de até 6 m (PDF p. 4). A ficha dá porte_m de 8 m, que contradiz o true. Nenhum manual conferido veta a espécie, então também não vira false."
+  },
+  {
+    "slug": "fedegoso-da-praia",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": true,
+      "citacoes": [
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 88, Anexo II: 'Sesbanea, Sesbania punicea', 5 m, porte P, aplicação PP (passeio público); p. 26: sob redes não compactas e não isoladas, porte pequeno; p. 67: ali, só pequeno porte, até 6 m"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Porte e regra estão no mesmo manual, sem lista própria de fiação. A ficha dá 4 m, sem contradição. O valor trata só da rede: não muda os alertas de toxicidade da ficha."
+  },
+  {
+    "slug": "quaresmeira-do-cerrado",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "porto-ferreira-manual-arborizacao",
+          "local": "p. 7: 'Tibouchina candolleana' (sinônimo), porte Médio; p. 3 e 4: na calçada com rede elétrica, pequeno porte; médio porte vai na calçada oposta à rede"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "O valor fica; sai a citação de Limeira, que diz o contrário e não sustenta o false. DIVERGENTE: sob_fiacao — Limeira (PDF p. 14) lista 'Tibouchina candolleana, Pequeno (4-6m)' em calçadas com fiação; vale o mais cauteloso. A ficha dá 9 m."
+  },
+  {
+    "slug": "pequizeiro",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-grande-manual-arborizacao-2025",
+          "local": "p. 27, Tabela 2 (praças e parques): 'Caryocar brasiliense, Pequi', porte Médio; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+        },
+        {
+          "fonte_id": "palmas-plano-arborizacao",
+          "local": "p. 43, Quadro 2 (parques, praças e jardins): 'Caryocar brasiliense, Pequi', porte Médio; p. 61: sob rede elétrica convencional, só espécies de pequeno porte"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "O valor fica; sai a citação de Limeira, que diz o contrário, e entra Palmas. DIVERGENTE: sob_fiacao — Limeira (PDF p. 13) lista 'Caryocar brasiliense, Pequeno (6-10m)' em calçadas com fiação, embora limite esse uso a 6 m (PDF p. 4); vale o mais cauteloso. A ficha dá 12 m."
+  },
+  {
+    "slug": "faveira",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "palmas-plano-arborizacao",
+          "local": "p. 44, Quadro 2: 'Parkia platycephala, Fava de bolotas', porte Grande; p. 61: sob rede elétrica convencional, só espécies de pequeno porte"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "A proposta não trazia a regra de rede de Palmas, que foi achada na p. 61. Sai a citação do Goeldi, que diz o contrário. DIVERGENTE: sob_fiacao — o Goeldi (p. 61 e 106) a põe entre as pequenas, indicadas sob rede; vale o mais cauteloso. A ficha dá 18 m."
+  },
+  {
+    "slug": "assacurana",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-grande-manual-arborizacao-2025",
+          "local": "p. 27, Tabela 2 (praças e parques): 'Erythrina fusca, Abobreira', porte Grande; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+        },
+        {
+          "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+          "local": "p. 108, Tabela 19: 'Erythrina fusca, assacurana', grande porte; p. 58: árvores grandes são descartadas para uso sob fiação elétrica"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "O Goeldi traz Erythrina fusca duas vezes: 'suinã' como pequena (p. 60) e 'assacurana' como grande (p. 108). A proposta só viu a primeira. DIVERGENTE: sob_fiacao — o guia se contradiz (p. 60 e 106 a indicam sob rede); vale o mais cauteloso. A ficha dá 30 m."
+  },
+  {
+    "slug": "capororoca",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 88, Anexo II: 'Capororocão, Myrsine umbellata', 12 m, porte M; p. 26: sob redes não compactas e não isoladas, porte pequeno ou nenhuma vegetação"
+        },
+        {
+          "fonte_id": "campo-grande-manual-arborizacao-2025",
+          "local": "p. 23, Tabela 1, grande porte: 'Capororoca (Myrsine umbelata)'; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "O valor fica; sai a citação de Clevelândia, que diz o contrário, e entra Campo Grande. DIVERGENTE: sob_fiacao — Clevelândia (PDF p. 5) marca 'Com' na coluna de fiação nas calçadas; vale o mais cauteloso. A ficha dá 15 m."
+  },
+  {
+    "slug": "mama-cadela",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "limeira-cartilha-arborizacao",
+          "local": "PDF p. 12, lista 'Árvores de calçadas sem fiação': 'Brosimum gaudichaudii, Maminha-cadela, Médio (4-10m)'; PDF p. 4: calçada sob fiação, espécies de até 6 m"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Nome e lista conferidos na imagem da página; não está na lista com fiação. A ficha dá 4 m, menos que o manual, mas o veto é da fonte."
+  },
+  {
+    "slug": "cajueiro",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "limeira-cartilha-arborizacao",
+          "local": "PDF p. 12, lista 'Árvores de calçadas sem fiação': 'Anacardium occidentale, Caju, Pequeno-Médio (5-10m)'"
+        },
+        {
+          "fonte_id": "joao-pessoa-cartilha-arborizacao",
+          "local": "PDF p. 5: 'Anacardium occidentale L.', porte Grande; PDF p. 3: na fiação aérea, usar plantas de pequeno porte"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "Os dois conferem e concordam."
+  },
+  {
+    "slug": "espinilho",
+    "decisao": "derrubar",
+    "sob_fiacao": null,
+    "por_que": "Lista errada: em Limeira (PDF p. 11), 'Vachellia caven, Espinilho, Pequeno (4-7m)' está no fim da tabela 'Árvores para áreas livres', que começa na PDF p. 10. A lista 'sem fiação' só começa na PDF p. 12. A faixa de 4 a 7 m fica dos dois lados do limite de 6 m sob fiação (PDF p. 4), e a cartilha aceita outras de 4-7 m com fiação: o false seria dedução nossa. Nenhum outro manual conferido cita a espécie."
+  },
+  {
+    "slug": "mogno",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "joao-pessoa-cartilha-arborizacao",
+          "local": "PDF p. 6: 'Swietenia macrophylla King', porte Grande; PDF p. 3: na fiação aérea, usar plantas de pequeno porte"
+        },
+        {
+          "fonte_id": "limeira-cartilha-arborizacao",
+          "local": "PDF p. 11, tabela 'Árvores para áreas livres' (começa na PDF p. 10): 'Swietenia macrophylla, Mogno, Grande (25-30m)'; PDF p. 4: calçada sob fiação, espécies de até 6 m"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "O valor fica, mas a citação de Limeira estava errada: a tabela é a de áreas livres, não a de calçadas sem fiação. Ela ainda sustenta o false pelo porte e pelo limite escrito de 6 m."
+  },
+  {
+    "slug": "calabura",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "clevelandia-pmau-anexo3",
+          "local": "PDF p. 7, Quadro 2: 'Muntingia calabura, Calabura', 'Sem' na coluna F/C (fiação nas calçadas); alturas entre 7 e 12 m"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Conferido na imagem. O PDF traz a marca 'MINUTA' nessa página."
+  },
+  {
+    "slug": "boca-de-sapo",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "clevelandia-pmau-anexo3",
+          "local": "PDF p. 1, Quadro 1: 'Jacaranda brasiliana, Caroba, Jacarandá-boca-de-sapo', 'Sem' na coluna F/C (fiação nas calçadas)"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Conferido na imagem. Campo Grande (p. 23) concorda: porte médio."
+  },
+  {
+    "slug": "sambaiba",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-grande-manual-arborizacao-2025",
+          "local": "p. 22, Tabela 1, médio porte: 'Lixeira (Curatella americana)'; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Porte e regra conferidos. DIVERGENTE: sob_fiacao — o guia do Goeldi (p. 62 e 107) a classifica como média (6 a 12 m), porte que indica para vias amplas sob rede elétrica; vale o mais cauteloso."
+  },
+  {
+    "slug": "aroeira-do-sertao",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-grande-manual-arborizacao-2025",
+          "local": "p. 22, Tabela 1, médio porte: 'Aroeira (Astronium urundeuva)'; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Porte e regra conferidos. DIVERGENTE: sob_fiacao — o guia do Goeldi (p. 62 e 107) a classifica como média (6 a 12 m), porte que indica para vias amplas sob rede elétrica; vale o mais cauteloso. Lá aparece como Myracrodruon urundeuva."
+  },
+  {
+    "slug": "cumaru",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 18, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Amburana cearensis, Cumaru/cerejeira'"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Nome e lista conferidos."
+  },
+  {
+    "slug": "jequitiba-rosa",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 18, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Cariniana legalis, Jequitiba rosa'"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Nome e lista conferidos. DIVERGENTE: sob_fiacao — o manual de São Paulo a lista entre as grandes, porte que aceita sob a rede com poda de condução; vale o mais cauteloso."
+  },
+  {
+    "slug": "paineira",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 18, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Chorisia speciosa, Paineira' (sinônimo); PDF p. 11: o plantio de paineiras deve ser evitado em calçadas e sob fiação"
+        },
+        {
+          "fonte_id": "joao-pessoa-cartilha-arborizacao",
+          "local": "PDF p. 6: 'Chorisia speciosa', porte Grande; PDF p. 3: na fiação aérea, usar plantas de pequeno porte"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "Os dois conferem e concordam."
+  },
+  {
+    "slug": "chicha",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 21, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Sterculia striata, Chichá do cerrado'"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Nome e lista conferidos. DIVERGENTE: sob_fiacao — o guia do Goeldi (p. 62 e 107) a classifica como média (6 a 12 m), porte que indica para vias amplas sob rede elétrica; vale o mais cauteloso."
+  },
+  {
+    "slug": "jaracatia",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 19, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Jacaratia spinosa, Mamãozinho'"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Nome e lista conferidos."
+  },
+  {
+    "slug": "inga-feijao",
+    "decisao": "corrigir",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 19, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Inga marginata, Ingá-feijão'"
+        },
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 90, Anexo II: 'Ingá-feijão, Inga marginata', 15 m, porte G; p. 26: sob redes não compactas e não isoladas, porte pequeno ou nenhuma vegetação"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "O valor fica. A citação da CPFL só a indica para praças e parques, sem falar da rede: sai, e entra Campo Bom. DIVERGENTE: sob_fiacao — o guia do Goeldi (p. 62 e 107) a classifica como média (6 a 12 m), porte que indica para vias amplas sob rede elétrica; vale o mais cauteloso."
+  },
+  {
+    "slug": "guapuruvu",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 20, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Schizolobium parahyba, guapuruvu'"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Nome e lista conferidos."
+  },
+  {
+    "slug": "quaresmeira-da-serra",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 21, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Tibouchina sellowiana, Quaresmeira' (sinônimo)"
+        },
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 89, Anexo II: 'Manacá-da-serra, Tibouchina sellowiana', 7 m, porte M; p. 26: sob redes não compactas e não isoladas, porte pequeno ou nenhuma vegetação"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "Os dois conferem e concordam."
+  },
+  {
+    "slug": "salseiro",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+          "local": "PDF p. 20, relação de nativas de médio a grande porte 'indicadas para calçadas sem fiação de rede elétrica, praças e jardins' (começa na PDF p. 18): 'Salix humboldtiana, Salseiro chorão'"
+        },
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 90, Anexo II: 'Salseiro, Salix humboldtiana', 18 m, porte G; p. 26: sob redes não compactas e não isoladas, porte pequeno ou nenhuma vegetação"
+        }
+      ],
+      "confianca": "confirmado"
+    },
+    "por_que": "Os dois conferem e concordam."
+  },
+  {
+    "slug": "sete-capotes",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 89, Anexo II: 'Sete-capotes, Campomanesia guazumifolia', 8 m, porte M; p. 26: sob redes não compactas e não isoladas, porte pequeno ou nenhuma vegetação"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Porte e regra conferidos no mesmo manual."
+  },
+  {
+    "slug": "pinheiro-bravo",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 89, Anexo II: 'Pinheiro-bravo, Podocarpus lambertii', 12 m, porte M; p. 26: sob redes não compactas e não isoladas, porte pequeno ou nenhuma vegetação"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Porte e regra conferidos no mesmo manual."
+  },
+  {
+    "slug": "pau-mulato",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "recife-arborizacao-2013-copia",
+          "local": "PDF p. 53, Anexo II, grande porte: 'Pau-mulato (Calycophyllum spruceanum)', 20 a 30 m; coluna de fiação: 'Sem' marcada, 'Com' vazia"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Conferido na imagem. DIVERGENTE: sob_fiacao — o manual de São Paulo a lista entre as grandes, porte que aceita sob a rede com poda de condução; vale o mais cauteloso."
+  },
+  {
+    "slug": "pau-formiga",
+    "decisao": "manter",
+    "sob_fiacao": {
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "joao-pessoa-cartilha-arborizacao",
+          "local": "PDF p. 6: 'Triplaris americana L.', porte Médio; PDF p. 3: na fiação aérea, usar plantas de pequeno porte"
+        }
+      ],
+      "confianca": "uma_fonte"
+    },
+    "por_que": "Porte e regra conferidos no mesmo manual."
+  }
+]
