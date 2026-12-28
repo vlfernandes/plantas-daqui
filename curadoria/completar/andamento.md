@@ -12,3 +12,4 @@ Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lot
 - Antes de publicar ficha que estava fora do site: preencher `para` nos alertas de toxicidade (lista em c05f3f4 em diante).
 - Lemos et al. 2007 (Embrapa): Thracides phidon em helicônias (pendente, papagaio, bananeira-do-mato).
 - `para` já preenchido: maracuja-poranga, maracuja-folha-de-uva, bons-dias, jetirana. No fim, passar em todas as fichas curadas com alerta de toxicidade sem `para` (philodendron-mayoi, philodendron-brandtianum, imbe-veruga, amarilis, bertalha-coracao, miomiquinho, balaozinho e outras).
+- Reabrir na Embrapa: CT178 (lagartas em butiás; Opsiphanes invirae na carnaúba), docs 1138178 e 1138180 (lagartas de palmeiras, jerivá), 1144463 (polinização do maracujá-azedo), 500 Perguntas Abacaxi, 1171684 (sete-cascas), Doc. 243 (arborização no semiárido, imburana-de-cambão).
