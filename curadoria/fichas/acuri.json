@@ -88,9 +88,14 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 420 (impressa 388): palmeiras só em espaços abertos com pouca gente passando, pelas folhas grandes que caem; cita Attalea phalerata. PDF p. 386 (MT) e p. 423 (MS), tabelas: só espaços abertos"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
     "valor": null,
@@ -98,9 +103,18 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 347, tabela de Goiás e DF, Attalea phalerata: avenidas, praças e parques"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 453, tabela do Tocantins (legenda na p. 474), Attalea phalerata: avenidas, praças, parques e quintais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -216,9 +230,16 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 476, ficha Attalea phalerata, Polinização: abelhas, besouros; Usos: melífero"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
@@ -254,6 +275,11 @@
       {
         "tipo": "outro",
         "texto": "Nasce devagar e mal: menos de 1 em cada 10 sementes germina. Plantar só a amêndoa, fora do caroço, melhora bastante."
+      },
+      {
+        "tipo": "outro",
+        "texto": "As folhas são grandes e podem machucar quando caem. Plante longe de onde passa gente.",
+        "para": []
       }
     ],
     "citacoes": [
@@ -264,13 +290,17 @@
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 476: germinação menor que 10%; extrair e plantar a amêndoa aumenta a germinação"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 420 (impressa 388): palmeiras só em espaços abertos com pouca gente passando, citando Attalea phalerata e Attalea speciosa"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: floração e frutificação passaram a ser a união das fontes brasileiras. DIVERGENTE: frutificacao_meses — o ano todo é a soma de lugares e condições, não uma planta com fruto maduro sempre: no Pantanal da Nhecolândia, abril a outubro ao sol e julho a janeiro à sombra (Salis); no Cerrado, coleta de novembro a março (Guia do Cerrado). Porte: mantidos 12 m, o maior valor; nenhuma das fontes é de cultivo. Queda de cachos ou folhas: nenhuma fonte lida trata disso, sem alerta. Pets: óleo da polpa dado a ratos (Lima, UFGD) não causou morte nem lesão; nada contra a espécie ou o gênero. DIVERGENTE: porte_m — 2 a 12 m (Plantas do Pantanal, mantido o máximo); 5 a 10 m no Guia do Cerrado p. 476; o PACSOA diz que o tronco raramente passa de 4 m; nenhum manual de arborização urbana dá altura. DIVERGENTE: floracao_meses — Plantas do Pantanal dá junho a outubro e Salis, julho a fevereiro; à sombra começa um a dois meses depois (Salis). Scheelea phalerata é sinônimo. Luz: a sombra vem de tolerância (Guia do Cerrado) e de plantas nativas sombreadas (Salis). Abelhas: Plantas do Pantanal diz apícola, também para abelhas nativas, sem citar espécie; sem_dados. Rega e calçada: sem fonte. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: floração e frutificação passaram a ser a união das fontes brasileiras. DIVERGENTE: frutificacao_meses — o ano todo é a soma de lugares e condições, não uma planta com fruto maduro sempre: no Pantanal da Nhecolândia, abril a outubro ao sol e julho a janeiro à sombra (Salis); no Cerrado, coleta de novembro a março (Guia do Cerrado). Porte: mantidos 12 m, o maior valor; nenhuma das fontes é de cultivo. Queda de cachos ou folhas: nenhuma fonte lida trata disso, sem alerta. Pets: óleo da polpa dado a ratos (Lima, UFGD) não causou morte nem lesão; nada contra a espécie ou o gênero. DIVERGENTE: porte_m — 2 a 12 m (Plantas do Pantanal, mantido o máximo); 5 a 10 m no Guia do Cerrado p. 476; o PACSOA diz que o tronco raramente passa de 4 m; nenhum manual de arborização urbana dá altura. DIVERGENTE: floracao_meses — Plantas do Pantanal dá junho a outubro e Salis, julho a fevereiro; à sombra começa um a dois meses depois (Salis). Scheelea phalerata é sinônimo. Luz: a sombra vem de tolerância (Guia do Cerrado) e de plantas nativas sombreadas (Salis). Abelhas: Plantas do Pantanal diz apícola, também para abelhas nativas, sem citar espécie; sem_dados. Rega e calçada: sem fonte. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. | Completar (28/12/2026): calcada, vaso_ou_chao, alerta_novo, abelhas.",
   "nomes_populares": [
     {
       "nome": "urucuri",

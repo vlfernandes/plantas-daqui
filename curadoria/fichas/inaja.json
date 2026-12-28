@@ -158,6 +158,8 @@
       2,
       3,
       7,
+      8,
+      9,
       10,
       11,
       12
@@ -166,6 +168,10 @@
       {
         "fonte_id": "shanley-frutiferas-amazonia",
         "local": "PDF p. 192 (impressa 190), Época de flor e fruto: outubro a março no Pará; meados de julho no Acre"
+      },
+      {
+        "fonte_id": "macambira-jardim-1997-inaja-insetos",
+        "local": "p. 88 (PDF p. 3), Resultados: flor em todos os meses do estudo, agosto, setembro, outubro, novembro, dezembro, janeiro e fevereiro, com pico em julho e novembro (Igarapé-Açu, PA)"
       }
     ],
     "confianca": "uma_fonte"
@@ -225,14 +231,38 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Melipona puncticollis",
+      "Melipona melanoventer",
+      "Trigona recursa",
+      "Augochloropsis illustris",
+      "Halictus nigromarginatus",
+      "Apis mellifera (abelha-europeia)",
+      "Xylocopa sp. (mamangava)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "macambira-jardim-1997-inaja-insetos",
+        "local": "Tabela 1, p. 89 (PDF p. 3): visitantes ocasionais das flores, região bragantina, Pará; planta citada como Maximiliana maripa"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 221, Tabela 11.1, Attalea maripa: flor atrai abelhas e besouros"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Psarocolius decumanus (japu; come o fruto)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "fernandes-2019-palmeiras-vertebrados",
+        "local": "p. 117 (Tabela 2) e Figura 2: japu comendo frutos de inajá em mata urbana de Manaus"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -283,8 +313,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: luz perdeu a citação da Embrapa, que só fala de mudas em viveiro (seguem duas fontes); solo passou a uma_fonte, porque só \"pobre\" tem duas; entrou o alerta do peso dos cachos e da queda dos frutos. Nenhuma fonte lida fala em queda de folha como perigo. Pets: busca por espécie e gênero sem achado de toxicidade. DIVERGENTE: porte_m — 20 m é o máximo natural; o mais comum é 10 a 12 m (Plantas para o Futuro Norte) e Shanley dá até 14 m; nenhum manual de arborização urbana dá altura. DIVERGENTE: floracao_meses e frutificacao_meses — mudam muito com a região; os meses são a soma de Pará, Acre e Roraima, não uma planta frutificando o ano todo; no Acre a fonte só dá o mês de início. Rega: nenhuma fonte fala em regar; a Embrapa diz pouco exigente em água, o que não é regra de rega. Abelhas: polinizadores prováveis são besouros (Embrapa 2015, PDF p. 260). Aves: nenhuma fonte lida cita espécie. A Embrapa e Shanley usam também Maximiliana maripa, sinônimo. A Embrapa diz que ainda não há plantio racional. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. O ano do trabalho de Antoniassi não foi confirmado.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: luz perdeu a citação da Embrapa, que só fala de mudas em viveiro (seguem duas fontes); solo passou a uma_fonte, porque só \"pobre\" tem duas; entrou o alerta do peso dos cachos e da queda dos frutos. Nenhuma fonte lida fala em queda de folha como perigo. Pets: busca por espécie e gênero sem achado de toxicidade. DIVERGENTE: porte_m — 20 m é o máximo natural; o mais comum é 10 a 12 m (Plantas para o Futuro Norte) e Shanley dá até 14 m; nenhum manual de arborização urbana dá altura. DIVERGENTE: floracao_meses e frutificacao_meses — mudam muito com a região; os meses são a soma de Pará, Acre e Roraima, não uma planta frutificando o ano todo; no Acre a fonte só dá o mês de início. Rega: nenhuma fonte fala em regar; a Embrapa diz pouco exigente em água, o que não é regra de rega. Abelhas: polinizadores prováveis são besouros (Embrapa 2015, PDF p. 260). Aves: nenhuma fonte lida cita espécie. A Embrapa e Shanley usam também Maximiliana maripa, sinônimo. A Embrapa diz que ainda não há plantio racional. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. O ano do trabalho de Antoniassi não foi confirmado. | Completar (28/12/2026): abelhas, aves, floracao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "anajaí",

@@ -91,9 +91,18 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+        "local": "PDF p. 357 (impressa 327): evitar em calçadas e em passagem de pedestres e carros; sem bancos num raio de 5 m, pela queda de frutos e folhas"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 420 (impressa 388): palmeiras só em espaços abertos com pouca gente passando; cita Attalea speciosa"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "sob_fiacao": {
     "valor": null,
@@ -101,9 +110,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 347, tabela de Goiás e DF, Attalea speciosa: avenidas, praças, parques e quintais; p. 420: espaços abertos"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -223,9 +237,20 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 478, ficha Attalea speciosa, Polinização: abelhas"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "PDF p. 1021: planta melífera, atrai abelhas"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "aves": {
     "valor": [
@@ -240,9 +265,20 @@
     "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Brassolis sophorae (a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 118, item 5.17, hospedeiros: Attalea speciosa"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+        "local": "PDF p. 87, item 5.3.1, hospedeiros: Attalea speciosa"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -276,8 +312,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026. Todos os campos com valor foram conferidos nas fontes e mantidos. Mudou só o alerta da queda de cocos: saiu o conselho de plantar longe de casas, que nenhuma fonte dá, e ficou o do capacete, que Plantas para o Futuro Nordeste e o MAPA dão. DIVERGENTE: luz — o Guia do Cerrado p. 478 dá tolerância parcial à sombra; Plantas para o Futuro Norte diz que não se desenvolve bem na floresta fechada; mantido só sol_pleno. DIVERGENTE: porte_m — 20 m (Guia do Cerrado, Plantas para o Futuro Nordeste, MAPA); até 30 m em Plantas para o Futuro Norte e Embrapa Palmeiras Nativas; nenhuma fonte de cultivo urbano dá altura. DIVERGENTE: crescimento — Guia do Cerrado: lento; Plantas para o Futuro fala em avanço rápido do babaçual depois do desmatamento, isto é, da população. DIVERGENTE: polinização — besouro Mystrops mexicana e vento (Norte, Palmeiras Nativas) ou abelhas (Nordeste, Guia do Cerrado), sem espécie de abelha, então sem_dados. Calçada: Plantas para o Futuro Norte p. 1167 só fala em potencial na arborização urbana e rural, sem dizer calçada; sem_dados. Orbignya phalerata, O. martiana e O. speciosa são sinônimos. A cartilha do MAPA cobre babaçu como Attalea spp. Não consta na lista oficial de ameaçadas. Ausente das listas ASPCA e MSD. Fotos conferidas. A Embrapa (Palmeiras Nativas) trata A. vitrivir como espécie à parte; usado só o que é de A. speciosa. Produz a partir de 8 anos (Nordeste) ou 10 a 12 (MAPA).",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026. Todos os campos com valor foram conferidos nas fontes e mantidos. Mudou só o alerta da queda de cocos: saiu o conselho de plantar longe de casas, que nenhuma fonte dá, e ficou o do capacete, que Plantas para o Futuro Nordeste e o MAPA dão. DIVERGENTE: luz — o Guia do Cerrado p. 478 dá tolerância parcial à sombra; Plantas para o Futuro Norte diz que não se desenvolve bem na floresta fechada; mantido só sol_pleno. DIVERGENTE: porte_m — 20 m (Guia do Cerrado, Plantas para o Futuro Nordeste, MAPA); até 30 m em Plantas para o Futuro Norte e Embrapa Palmeiras Nativas; nenhuma fonte de cultivo urbano dá altura. DIVERGENTE: crescimento — Guia do Cerrado: lento; Plantas para o Futuro fala em avanço rápido do babaçual depois do desmatamento, isto é, da população. DIVERGENTE: polinização — besouro Mystrops mexicana e vento (Norte, Palmeiras Nativas) ou abelhas (Nordeste, Guia do Cerrado), sem espécie de abelha, então sem_dados. Calçada: Plantas para o Futuro Norte p. 1167 só fala em potencial na arborização urbana e rural, sem dizer calçada; sem_dados. Orbignya phalerata, O. martiana e O. speciosa são sinônimos. A cartilha do MAPA cobre babaçu como Attalea spp. Não consta na lista oficial de ameaçadas. Ausente das listas ASPCA e MSD. Fotos conferidas. A Embrapa (Palmeiras Nativas) trata A. vitrivir como espécie à parte; usado só o que é de A. speciosa. Produz a partir de 8 anos (Nordeste) ou 10 a 12 (MAPA). | Completar (28/12/2026): calcada, vaso_ou_chao, abelhas, borboletas.",
   "nomes_populares": [
     {
       "nome": "auaçu",
