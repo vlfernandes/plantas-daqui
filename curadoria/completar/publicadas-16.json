@@ -1,0 +1,507 @@
+{
+ "propostas": [
+  {
+   "slug": "chal-chal",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "jbca-ficha-allophylus-edulis",
+     "local": "Características de uso: riego moderado"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Características de uso: (…) Media sombra, Pleno Sol, Riego moderado",
+   "nota": "A ficha é de um viveiro público, mas a rega está no quadro de características de uso da planta, à parte da seção de viveiro.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "chal-chal",
+   "campo": "borboletas",
+   "valor": [
+    "Haematera pyramus",
+    "Myscelus amystis"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Allophylus edulis: Haematera pyramus (Neotrópico) e Myscelus amystis (Brasil); a lagarta come a planta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Haematera pyramus, Allophylus edulis, Neotropical; Myscelus amystis, Allophylus edulis, Brazil",
+   "nota": "A lagarta come a planta. Reabrir PMC4212852 (C. pygas) e PMC3465927 (D. candrena) quando o site deixar.",
+   "revisao": "corrigida",
+   "motivo": "Callicore pygas e Diaethria candrena saem: os dois artigos não abriram (o PMC pede verificação de navegador, o BioOne recusa) e a biblioteca não os tem. Ficam as duas da HOSTS."
+  },
+  {
+   "slug": "guacatonga",
+   "campo": "borboletas",
+   "valor": [
+    "Siderone galanthis",
+    "Zaretis strigosus",
+    "Mysoria barcastus",
+    "Pyrrhopyge charybdis"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "dias-2015-zaretis-siderone-imaturos",
+     "local": "Resumo e Biology: lagartas das duas primeiras colhidas em Casearia sylvestris em Curitiba (PR) e Balneário Barra do Sul (SC)"
+    },
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Casearia sylvestris: Siderone marthesia (hoje em S. galanthis), Mysoria barcastus e Pyrrhopyge charybdis, registros do Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Immatures were collected on Casearia sylvestris (Salicaceae) in Curitiba, Paraná, and Balneário Barra do Sul, Santa Catarina",
+   "nota": "As lagartas comem a folha. Ficaram fora da lista do HOSTS as mariposas, Phoebis sennae (lagarta de leguminosas, registro estranho) e Mitoura thornei (família trocada na base).",
+   "revisao": "corrigida",
+   "motivo": "Zaretis itys sai: os registros da HOSTS nesta planta são da Argentina e do \"Neotrópico\", nenhum do Brasil, e o nome já foi usado para outras espécies do gênero, como Z. strigosus, que já está na lista."
+  },
+  {
+   "slug": "embauba",
+   "campo": "borboletas",
+   "valor": [
+    "Colobura dirce",
+    "Adelpha isis"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Cecropia pachystachya: Colobura dirce e Adelpha isis, com registros do Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Colobura dirce, Cecropia pachystachya, Brazil; Adelpha isis, Cecropia pachystachya, Brazil",
+   "nota": "As lagartas comem a folha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "abieiro",
+   "campo": "borboletas",
+   "valor": [
+    "Evenus regalis"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Pouteria caimito: Evenus regalis (Lycaenidae), Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Evenus regalis, Lycaenidae, Pouteria caimito, Brazil",
+   "nota": "A lagarta come a planta. Os outros registros da base são de mariposas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "abieiro",
+   "campo": "rega_quando",
+   "valor": "Regue na seca prolongada, sobretudo da flor ao fruto. Planta nova pede duas regas por semana na seca.",
+   "citacoes": [
+    {
+     "fonte_id": "ufifas-hs1507-abiu-jardim",
+     "local": "Irrigación (riego): nos 3 primeiros anos, regar bem duas vezes por semana na seca; depois, rega ajuda em seca prolongada e da floração ao desenvolvimento do fruto"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "los árboles recién plantados y jóvenes (primeros 3 años) deben regarse bien dos veces por semana",
+   "nota": "É guia de jardim de casa. A mesma fonte diz que a água que a árvore adulta pede não foi medida: por isso rega segue vazia.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "saboneteira",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-sapindus-saponaria",
+     "local": "p. 2, Pruning requirement e Use and Management: só alguma poda inicial, para dirigir o crescimento e formar galhos fortes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "They require little care other than some initial pruning to direct growth and to develop a strong branch structure",
+   "nota": "A fonte não usa a palavra leve; fala em poda de formação em jardim.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: poda de formação já entra como leve, e a UF diz que fora ela a árvore pede pouco cuidado. Sai a Embrapa, que fala de plantio florestal."
+  },
+  {
+   "slug": "saboneteira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-sapindus-saponaria",
+     "local": "p. 1, Uses: canteiro gramado e canteiro central; p. 2, Use and Management: jardins de pouca manutenção, com arbustos e forração plantados embaixo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Soapberry can be planted in low maintenance landscapes",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "salseiro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 829, Paisagístico: ornamental em cemitérios, parques e jardins e na arborização de rodovias"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "espécie utilizada como ornamental, especialmente em cemitérios, parques, jardins e em arborização de rodovias",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-viola",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 875, Paisagístico: recomendado para praças, parques e jardins de lençol freático superficial"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "o plantio dessa espécie é recomendado em áreas de praças, parques e jardins",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "salseiro",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "conabio-salix-humboldtiana",
+     "local": "p. 237, Cultivo, Aspectos del cultivo: fazer só poda sanitária"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Realizar solo poda sanitaria",
+   "nota": "A frase vem na parte de plantio da ficha, junto do espaçamento.",
+   "revisao": "recusada",
+   "motivo": "\"Solo poda sanitaria\" vem junto do espaçamento de plantio, que é manejo de plantação, e só manda tirar ramo doente. Não diz a intensidade nem fala de jardim."
+  },
+  {
+   "slug": "abieiro",
+   "campo": "abelhas",
+   "valor": [
+    "Eulaema mocsaryi",
+    "Melipona seminigra",
+    "Oxytrigona obscura",
+    "Ptilotrigona lurida",
+    "Trigona spinipes (irapuá)",
+    "Trigona dallatorreana",
+    "Xylocopa frontalis"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "falcao-clement-1999-abiu",
+     "local": "PDF p. 8, Tabela 2: abelhas capturadas em abieiros em flor, em Manaus, em 1980"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Insetos visitantes capturados em abieiros (Pouteria caimito, Sapotaceae) em floração em Manaus",
+   "nota": "A fonte diz que algumas pareciam polinizar e também destruíam botões. Grafia dos nomes como na tabela.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "saboneteira",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "alergia",
+    "texto": "O contato com o fruto pode irritar a pele de algumas pessoas.",
+    "para": [
+     "pessoas"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "asu-sapindus-saponaria",
+     "local": "Biochemical factoids: a saponina do fruto pode causar dermatite em algumas pessoas pelo contato com a pele"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "can cause a dermatitis for some people upon skin contact",
+   "nota": "A página inclui a variedade drummondii, dos Estados Unidos.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "guacatonga",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; poda na Embrapa v2 (p. 123) é de plantio para madeira"
+  },
+  {
+   "slug": "salseiro",
+   "campos": [
+    "rega",
+    "rega_quando"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; a CONABIO fala de solo úmido e seca, não de regar"
+  },
+  {
+   "slug": "salseiro",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "fontes em conflito: a CONABIO (p. 237 e 238) a cita como ornato em ruas, mas diz que invade drenos; a Embrapa também restringe pelas raízes"
+  },
+  {
+   "slug": "salseiro",
+   "campos": [
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; na HOSTS só há mariposas"
+  },
+  {
+   "slug": "chal-chal",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "pets"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; a ficha de Buenos Aires só diz rega moderada"
+  },
+  {
+   "slug": "saboneteira",
+   "campos": [
+    "rega",
+    "rega_quando"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; UF/IFAS só fala de tolerância à seca e a ASU, de deserto"
+  },
+  {
+   "slug": "saboneteira",
+   "campos": [
+    "pets",
+    "borboletas"
+   ],
+   "onde": "fontes falam de fruto venenoso, sem cão nem gato; na HOSTS, a única borboleta é dos Estados Unidos"
+  },
+  {
+   "slug": "pitombeira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "embrapa fora do ar: Frutíferas, pomar e paisagismo (Boa Vista, 1998, infoteca doc 688321); nada em biblioteca, Embrapa, HOSTS e buscas na web"
+  },
+  {
+   "slug": "abieiro",
+   "campos": [
+    "rega"
+   ],
+   "onde": "UF/IFAS HS1507 diz que a necessidade de água da árvore adulta não foi medida"
+  },
+  {
+   "slug": "abieiro",
+   "campos": [
+    "crescimento",
+    "pets",
+    "aves"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web"
+  },
+  {
+   "slug": "quixabeira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "pets"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; poda na Embrapa v5 (p. 486) é para madeira, e arborização urbana não diz calçada"
+  },
+  {
+   "slug": "marupa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; na HOSTS só há mariposa; o fruto comestível citado é de Simarouba glauca"
+  },
+  {
+   "slug": "fruta-de-sabia",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "pets"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web"
+  },
+  {
+   "slug": "quina-de-sao-paulo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web"
+  },
+  {
+   "slug": "embauba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "pets"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web"
+  },
+  {
+   "slug": "mapati",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; Plantas para o Futuro Norte (p. 472) cita poda por indígenas, sem dizer qual"
+  },
+  {
+   "slug": "taruma-de-espinho",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda"
+   ],
+   "onde": "a ficha da Fagro/UdelaR traz poda de formação e rega sem água alcalina na tabela de produção de mudas, que não vale para o jardim"
+  },
+  {
+   "slug": "taruma-de-espinho",
+   "campos": [
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web; as fontes só falam de parques e praças; o catálogo do Jardim Botânico de Montevidéu recusou o acesso"
+  },
+  {
+   "slug": "pau-viola",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "frutifera"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web"
+  },
+  {
+   "slug": "pau-terra-liso",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "biblioteca, Embrapa, HOSTS e buscas na web"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "saboneteira",
+   "campo": "luz",
+   "problema": "Incompleto: a fonte de cultivo pede sol pleno, e a própria Embrapa v5 (p. 494) a chama de exigente em luz.",
+   "fonte": "uf-ifas-sapindus-saponaria",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "p. 494: secundária inicial ou clímax exigente em luz; p. 495, Características Silviculturais: luz difusa ou mesmo esciófila quando jovem, regenera-se à sombra; inadequada para plantio a céu aberto"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 784 (Tolerância à sombra: Sim) e tabela de atributos p. 832; legenda p. 834: Sim = tolerante em todo o ciclo de vida"
+    },
+    {
+     "fonte_id": "uf-ifas-sapindus-saponaria",
+     "local": "p. 2, Light requirement: full sun; Use and Management: cultivar a pleno sol"
+    },
+    {
+     "fonte_id": "asu-sapindus-saponaria",
+     "local": "Light: full sun"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "pau-terra-liso",
+   "campo": "borboletas",
+   "problema": "Incompleto: falta a borboleta cuja lagarta come a planta.",
+   "fonte": "hosts-nhm-plantas-de-lagartas",
+   "valor": [
+    "Badecla badaca",
+    "Adelpha paraena"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "lima-2020-ufu-qualea",
+     "local": "Tabela 5, PDF p. 40: toma néctar das flores, Uberlândia (MG)"
+    },
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Qualea multiflora: Adelpha paraena (Nymphalidae), Brasil; a lagarta come a planta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}
