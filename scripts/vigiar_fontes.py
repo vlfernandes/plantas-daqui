@@ -10,6 +10,7 @@ Código de saída: 0 sem mudança, 10 com mudança (ou, com --links, link quebra
 from __future__ import annotations
 
 import argparse
+import concurrent.futures as cf
 import json
 import sys
 from pathlib import Path
@@ -73,7 +74,8 @@ def main(argv: list[str] | None = None, get=None) -> int:
         cliente = httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=45, follow_redirects=True)
         get = get_http(cliente)
     try:
-        marcas = {f.id: checar(f, get) for f in fontes}
+        with cf.ThreadPoolExecutor(8) as ex:
+            marcas = dict(zip([f.id for f in fontes], ex.map(lambda f: checar(f, get), fontes)))
         mudancas = comparar(estado, marcas, {f.id: f.fonte_id for f in fontes})
         afetadas = fichas_afetadas(mudancas, fontes_json, fichas)
         quebrados = links_quebrados(fontes_json, get) if a.links else None

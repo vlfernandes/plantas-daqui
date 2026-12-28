@@ -11,10 +11,10 @@ Leia `REGRAS.md` (na raiz) inteiro. Ele diz o que vale como fonte e o que cada c
 Prioridade: o que impede a ficha de aparecer; depois rega, pets, calçada e o resto.
 
 ## Ficha nova
-Grave `curadoria/fichas/<slug>.json` e as fontes novas em `curadoria/fontes.d/<slug>.yaml`. O id e o nome vêm do catálogo (`nativas.catalogo.get_especie`). Fotos: `nativas.fotos.fotos_licenciadas`, e olhe cada uma. `revisao_notas`: `extração inicial — aguardando revisão`. Rode `scripts/validar_fichas.py` até dar `ok`.
+Grave `curadoria/fichas/<slug>.json` e as fontes novas em `curadoria/fontes.d/<slug>.yaml` (com `lida_em`, o dia de hoje). O id e o nome vêm do catálogo (`nativas.catalogo.get_especie`). Fotos: `nativas.fotos.fotos_licenciadas`, e olhe cada uma. `revisao_notas`: `extração inicial — aguardando revisão`. Rode `scripts/validar_fichas.py` até dar `ok`.
 
 ## Completar fichas que já existem
-Não edite a ficha. Escreva `curadoria/completar/<lote>.json` e as fontes novas em `<lote>-fontes.yaml`:
+Não edite a ficha. Escreva `curadoria/completar/<lote>.json` e as fontes novas em `<lote>-fontes.yaml` (com `lida_em`):
 
 ```json
 {"propostas": [{"slug": "…", "campo": "rega", "valor": "media", "citacoes": [{"fonte_id": "…", "local": "p. 12: …"}],

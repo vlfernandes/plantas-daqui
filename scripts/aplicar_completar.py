@@ -51,7 +51,7 @@ def main(lotes: list[str], gravar: bool) -> int:
         arq = RAIZ / 'completar' / f'{lote}-fontes.yaml'
         novas = (yaml.safe_load(arq.read_text()) or []) if arq.exists() else []
         for x in novas:
-            if faltam := {'id', 'titulo', 'autor', 'url', 'licenca'} - set(x):
+            if faltam := {'id', 'titulo', 'autor', 'url', 'licenca', 'lida_em'} - set(x):
                 erros.append(f"{lote}: fonte {x.get('id')} sem {', '.join(sorted(faltam))}")
             elif x['id'] in registradas and registradas[x['id']] != x['url']:
                 erros.append(f"{lote}: id {x['id']} já existe com outra URL")

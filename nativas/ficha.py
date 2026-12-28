@@ -45,6 +45,8 @@ class Fonte(BaseModel):
     url: str
     licenca: str
     status: str = "ok"
+    lida_em: dt.date | None = None  # dia em que a fonte foi aberta e lida pela última vez (REGRAS.md, 1)
+    lida_aprox: bool = False  # data tirada do histórico do projeto, não anotada na hora
 
 
 class Citacao(BaseModel):

@@ -16,6 +16,9 @@ Quem lê o site é leigo. Um dado errado quebra uma calçada, adoece um cachorro
 - **Dedução não é fonte.** Clima, habitat, porte, "pioneira" ou "tolera seca" não viram conselho de cultivo.
 - Useful Tropical Plants é compilação: último recurso, e conta como uma fonte só. Global Biotic Interactions não basta: abra a tabela original.
 - **Manual com edição nova:** vale a mais nova, e a citação diz o ano e a edição.
+- **Toda fonte tem data.** `ano` é o ano do documento (`null` se ele não diz) e `lida_em` é o dia em que a fonte foi aberta e lida. Leu de novo e conferiu, atualize `lida_em`. `lida_aprox: true` marca só as fontes antigas, com a data tirada do histórico; fonte nova não usa.
+- **Toda fonte nova tem cópia guardada** com `scripts/guardar_fontes.py --ids <id>`. A cópia fica numa pasta privada, fora do repositório; em `curadoria/acervo.json` ficam o dia e a impressão digital (sha256), ou o motivo de não haver cópia.
+- **Documento que mudou:** leia a versão nova e confira os dados que o citam antes de trocar a data. A cópia antiga fica guardada.
 - Só fatos, com as nossas palavras. Nenhuma frase copiada.
 
 ## 2. Confiança e divergência

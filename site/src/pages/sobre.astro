@@ -8,7 +8,7 @@ import Selos from '../components/Selos.astro';
 import fontesJson from '../../dados/fontes.json';
 import fontesRegrasJson from '../../dados/fontes-regras.json';
 import versoesJson from '../../dados/versoes.json';
-import { criarNotas } from '../lib/ficha';
+import { criarNotas, mesCurto } from '../lib/ficha';
 import { url } from '../lib/rotas';
 import {
   agruparFontes,
@@ -288,7 +288,7 @@ const n = (x: number) => x.toLocaleString('pt-BR');
                     </a>
                     <span class="autoria">
                       {f.autor}
-                      {f.ano ? `, ${f.ano}` : ''}
+                      {f.ano ? `, ${f.ano}` : ''}{f.lida ? `. Acesso em ${mesCurto(f.lida)}` : ''}
                     </span>
                     <span class="licenca">{f.licenca}</span>
                   </li>

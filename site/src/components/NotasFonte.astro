@@ -1,7 +1,7 @@
 ---
 // Notas de fonte numeradas, como as notas de uma carta: título, autor, ano, onde na fonte
 // (página ou seção de cada citação), licença, link e a volta para o primeiro dado que a cita.
-import type { Nota } from '../lib/ficha';
+import { mesCurto, type Nota } from '../lib/ficha';
 import type { Fonte } from '../lib/tipos';
 
 interface Props {
@@ -48,7 +48,7 @@ const abertura = Astro.slots.has('default');
                     </p>
                     <p class="autoria">
                       {f.autor}
-                      {f.ano ? `, ${f.ano}` : ''}
+                      {f.ano ? `, ${f.ano}` : ''}{f.lida ? `. Acesso em ${mesCurto(f.lida)}` : ''}
                     </p>
                   </>
                 ) : (

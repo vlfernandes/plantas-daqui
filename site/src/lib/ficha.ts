@@ -136,6 +136,10 @@ export function formatarCampo(nome: string, campo: Campo<unknown>, notas: Notas 
   };
 }
 
+const MESES_CURTOS = ['jan.', 'fev.', 'mar.', 'abr.', 'maio', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
+/** "2026-12" → "dez. 2026" (como se cita a data de acesso). */
+export const mesCurto = (anoMes: string): string => `${MESES_CURTOS[Number(anoMes.slice(5, 7)) - 1]} ${anoMes.slice(0, 4)}`;
+
 /** Meses (1–12) em faixas contínuas, virando o ano: [8..12, 1..5] → "agosto a maio". */
 export function textoMeses(meses: readonly number[]): string {
   const tem = new Set(meses.filter((m) => m >= 1 && m <= 12));

@@ -68,7 +68,8 @@ def e_beija_flor(ave: str) -> bool:
 def indice_fontes(fontes: dict[str, Fonte]) -> tuple[list[dict], dict[str, int]]:
     """Lista de fontes (ordenada por id) e o índice de cada id nela."""
     ordenadas = [fontes[i] for i in sorted(fontes)]
-    lista = [{"id": f.id, "titulo": f.titulo, "autor": f.autor, "ano": f.ano, "url": f.url, "licenca": f.licenca}
+    lista = [{"id": f.id, "titulo": f.titulo, "autor": f.autor, "ano": f.ano, "url": f.url, "licenca": f.licenca,
+              "lida": f"{f.lida_em:%Y-%m}" if f.lida_em else None}
              for f in ordenadas]
     return lista, {f.id: n for n, f in enumerate(ordenadas)}
 

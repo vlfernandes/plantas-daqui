@@ -10,7 +10,7 @@ As regras estão em `REGRAS.md`, na parte de nomes e variedades. Aqui, o formato
    "nomes": [{"nome": "...", "citacoes": [{"fonte_id": "...", "local": "p. 123"}], "obs": "opcional"}],
    "variedades": [{"nome": "...", "nota": "...", "citacoes": [{"fonte_id": "...", "local": "p. 4"}]}],
    "sem_variedades": "onde procurei, se não achei"}},
- "fontes_novas": [{"id": "...", "titulo": "...", "autor": "...", "ano": 2020, "url": "https://...", "licenca": "..."}]}
+ "fontes_novas": [{"id": "...", "titulo": "...", "autor": "...", "ano": 2020, "url": "https://...", "licenca": "...", "lida_em": "AAAA-MM-DD"}]}
 ```
 Toda espécie do lote aparece. Grafia de hoje, em minúsculas, com hífens; cultivar com a grafia da fonte. Não repita nome já existente mudando só acento, hífen ou plural.
 

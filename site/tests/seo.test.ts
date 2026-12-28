@@ -129,7 +129,7 @@ describe('JSON-LD', () => {
   it('ficha: táxon, fontes e trilha em ordem', () => {
     const d = dadosFicha({
       planta: acai, fotos: [foto], urls,
-      fontes: [{ id: 'a', titulo: 'T', autor: 'A', ano: null, url: 'https://f/', licenca: '' }],
+      fontes: [{ id: 'a', titulo: 'T', autor: 'A', ano: null, url: 'https://f/', licenca: '', lida: null }],
     }) as any;
     expect(d.about).toMatchObject({ '@type': 'Taxon', name: 'Euterpe oleracea' });
     expect(d.about.alternateName.filter((n: string) => n === 'açaizeiro')).toHaveLength(1);

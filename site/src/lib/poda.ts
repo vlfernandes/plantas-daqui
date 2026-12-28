@@ -4,7 +4,7 @@ import type { Fonte } from './tipos';
 
 export const PODA_CONFERIDO_EM = '2026-12-28';
 
-const f = (id: string, titulo: string, autor: string, ano: number | null, url: string): Fonte => ({ id, titulo, autor, ano, url, licenca: '' });
+const f = (id: string, titulo: string, autor: string, ano: number | null, url: string): Fonte => ({ id, titulo, autor, ano, url, licenca: '', lida: PODA_CONFERIDO_EM.slice(0, 7) });
 
 export const FONTES_PODA: Fonte[] = [
   f('lei-9605', 'Lei 9.605/1998 (Lei de Crimes Ambientais)', 'Presidência da República', 1998, 'https://www.planalto.gov.br/ccivil_03/leis/l9605.htm'),
@@ -16,7 +16,7 @@ export const FONTES_PODA: Fonte[] = [
   f('enel', 'Guia de podas de árvores urbanas', 'Enel São Paulo', null, 'https://www.enel.com.br/content/dam/enel-br/megamenu/quem-somos/meio-ambiente/manejo-e-poda-de-arvores/guia-de-podas-de-arvores-urbanas.pdf'),
   f('neoenergia', 'Guia de Arborização Urbana', 'Neoenergia', null, 'https://www.neoenergia.com/documents/d/guest/guia-arborizacao-neoenergia-bx'),
   f('cpfl', 'Arborização Urbana Viária', 'CPFL Energia', null, 'https://www.grupocpfl.com.br/sites/default/files/GUIA_ARBORIZACAO_DIGITAL_FINAL%20(1)%20(2).pdf'),
-  f('sp-manual', 'Manual Técnico de Arborização Urbana', 'Prefeitura de São Paulo', null, 'https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/meio_ambiente/MANUALARBORURBrev.pdf'),
+  f('sp-manual', 'Manual Técnico de Arborização Urbana', 'Prefeitura de São Paulo', 2015, 'https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/meio_ambiente/MANUALARBORURBrev.pdf'),
   f('sp-lei', 'Lei 17.794/2022', 'Câmara Municipal de São Paulo', 2022, 'https://www.saopaulo.sp.leg.br/iah/fulltext/leis/L17794.pdf'),
   f('sp-decreto', 'Decreto 61.859/2022', 'Câmara Municipal de São Paulo', 2022, 'https://www.saopaulo.sp.leg.br/iah/fulltext/decretos/D61859.pdf'),
   f('rio-cartilha', 'Arborização na cidade do Rio de Janeiro', 'Fundação Parques e Jardins', 2026, 'https://parquesejardins.prefeitura.rio/wp-content/uploads/sites/76/2026/04/Cartilha-Arborizacao-na-cidade-do-Rio-de-Janeiro.pdf'),

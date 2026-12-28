@@ -141,3 +141,18 @@ def _alertas(d):
 def test_fichas_obedecem(regra, quebra):
     assert len(FICHAS) > 500
     assert not [s for s, d in FICHAS.items() if quebra(d)], regra
+
+
+def test_toda_fonte_tem_data_e_fonte_nova_tem_copia():
+    acervo = json.loads((RAIZ / "curadoria" / "acervo.json").read_text(encoding="utf-8"))
+    fontes = f.carregar_fontes(RAIZ / "curadoria" / "fontes.yaml").values()
+    assert [x.id for x in fontes if not x.lida_em] == [], "falta lida_em (REGRAS.md, 1)"
+    assert [x.id for x in fontes if not x.lida_aprox and x.id not in acervo] == [], \
+        "fonte nova sem cópia: rode scripts/guardar_fontes.py --ids <id>"
+    assert all("sha256" in x or "sem_copia" in x for x in acervo.values())
+
+
+def test_lida_aprox_so_nas_fontes_antigas():
+    """A data aproximada é um remendo do que já existia em 2026-12-28; fonte nova anota o dia."""
+    fontes = f.carregar_fontes(RAIZ / "curadoria" / "fontes.yaml").values()
+    assert [x.id for x in fontes if x.lida_aprox and str(x.lida_em) > "2026-12-28"] == []
