@@ -27,12 +27,12 @@
   "sol_pleno",
   "meia_sombra"
  ],
- "porte_m": 9.0,
+ "porte_m": 12.0,
  "vaso_ou_chao": "ambos",
  "frutifera": true,
  "abelhas": true,
- "aves": false,
- "beija_flor": false,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
@@ -52,7 +52,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 4,
+ "fauna": 6,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -134,11 +134,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Light: partial shade, full sun"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: plantar em sol pleno (só cita sol pleno)"
     }
    ]
@@ -148,27 +148,44 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Soil/Water: prefere solo úmido com boa drenagem"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: regar regularmente no verão"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
-  },
-  "porte_m": {
-   "valor": 9.0,
+   "valor": "No chão, regue uma vez por semana quando não chover. Em vaso, regue quando a terra secar por cima.",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2509,
-     "local": "Blue Passion Flower: chega a cerca de 30 ft (9 m)"
+     "fonte": 2414,
+     "local": "Ongoing Care, Watering: no jardim, uma vez por semana na estiagem; em vaso, assim que a superfície da terra parecer seca"
+    },
+    {
+     "fonte": 2412,
+     "local": "Cultivation: remete ao guia de cultivo do maracujá"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 12.0,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1698,
+     "local": "Description: 10 a 40 pés de altura (3 a 12 m); usado o limite superior"
+    },
+    {
+     "fonte": 2412,
+     "local": "Max Height: 8-12 metres"
+    },
+    {
+     "fonte": 2894,
+     "local": "Blue Passion Flower: cerca de 30 ft (9 m)"
     }
    ]
   },
@@ -177,11 +194,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Description/Landscape: precisa de suporte; gavinhas se prendem em treliças, caramanchões e cercas"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: plantar e fornecer suporte"
     }
    ]
@@ -191,11 +208,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Attributes: growth rate rapid"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: trepadeira de crescimento rápido"
     }
    ]
@@ -225,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Landscape: Landscape Location inclui Container e Patio, além de arbors/trellis, walls, fences"
     }
    ]
@@ -237,11 +254,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Soil: argiloso, franco ou arenoso, qualquer pH; precisa de boa drenagem"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: solo rico e bem drenado"
     }
    ]
@@ -251,7 +268,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Description: podar após a floração cortando cerca de metade do crescimento do ano; remover muita parte aérea de uma vez favorece doença fúngica na raiz"
     }
    ]
@@ -264,11 +281,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Propagation: semente ou estaca de caule"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: semente, estacas ou mergulhia no verão"
     }
    ]
@@ -287,7 +304,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1327,
+     "fonte": 1570,
      "local": "p. 13 (numeração impressa; PDF p. 11), tratamento de P. caerulea, Dados fenológicos: floresce de agosto a março (Rio Grande do Sul)"
     }
    ]
@@ -306,7 +323,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1327,
+     "fonte": 1570,
      "local": "p. 13 (numeração impressa; PDF p. 11), tratamento de P. caerulea, Dados fenológicos: frutifica de setembro a abril (Rio Grande do Sul)"
     }
    ]
@@ -316,19 +333,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Fruit: edible but bland-tasting"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "PDF p. 192, capítulo Passiflora actinia, Perspectivas e recomendações: P. caerulea com potencial alimentício, polpa vermelha, doce e saborosa"
     },
     {
-     "fonte": 1645,
+     "fonte": 1918,
      "local": "What does it look like?: polpa do fruto maduro comestível, mas sem graça"
     },
     {
-     "fonte": 2509,
+     "fonte": 2894,
      "local": "Blue Passion Flower: fruto amarelo comestível, pouco saboroso"
     }
    ]
@@ -338,7 +355,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1445,
+     "fonte": 1698,
      "local": "seção Poisonous to Humans: Poisonous to Animals/problema para gatos, cães e cavalos; partes tóxicas folhas e caules (glicosídeos cianogênicos)"
     }
    ]
@@ -350,25 +367,38 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 34,
+     "fonte": 40,
      "local": "resumo: P. caerulea (com P. mooreana e P. urnaefolia) visitada principalmente por abelhas grandes, entre elas seis espécies de Xylocopa (Argentina)"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
-  },
-  "borboletas": {
    "valor": [
-    "Heliconius erato phyllis"
+    "Hylocharis chrysura (beija-flor-dourado; come o fruto)",
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho; come o fruto)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1275,
+     "fonte": 1990,
+     "local": "Resumo, Tabela 1 e Results: dois H. chrysura e um C. lucidus comendo frutos de P. caerulea em Magdalena, Buenos Aires, Argentina"
+    }
+   ]
+  },
+  "borboletas": {
+   "valor": [
+    "Heliconius erato phyllis",
+    "Eueides isabella (lagarta usa a planta como alimento)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1505,
      "local": "p. 42, Tab. 1 (fêmeas aceitaram P. coerulea para pôr ovos em 50% dos testes) e p. 43, Tab. 2 (3 de 5 lagartas criadas nela chegaram a adulto); Rio Grande do Sul"
+    },
+    {
+     "fonte": 302,
+     "local": "Anexo 1, PDF p. 19: Passiflora caerulea [Brasil, Uruguai] entre as plantas hospedeiras de Eueides isabella"
     }
    ]
   }
@@ -391,15 +421,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1445,
+    "fonte": 1698,
     "local": "seção Poisonous to Humans: folhas e caules, glicosídeos cianogênicos; problema para crianças, gatos, cães e cavalos"
    },
    {
-    "fonte": 1645,
+    "fonte": 1918,
     "local": "Poisoning: folhas e fruto verde têm glicosídeos cianogênicos; náusea e vômito em pessoas e animais; What does it look like?: fruto maduro comestível; How does this weed affect you?: abafa plantas nativas; seção de distribuição: daninha também na Nova Zelândia, Havaí e EUA"
    },
    {
-    "fonte": 1670,
+    "fonte": 1947,
     "local": "Status: Environmental Weed (2024) e espécie do National Pest Plant Accord; naturalizada desde 1958"
    }
   ]
@@ -410,11 +440,11 @@
    "nota": "Flores brancas; também escrita Constance Elliott.",
    "citacoes": [
     {
-     "fonte": 2084,
+     "fonte": 2413,
      "local": "ficha da planta"
     },
     {
-     "fonte": 1348,
+     "fonte": 1594,
      "local": "Cultivars"
     }
    ]
@@ -424,7 +454,7 @@
    "nota": "Flores azul-claras, um pouco maiores que as da espécie.",
    "citacoes": [
     {
-     "fonte": 1348,
+     "fonte": 1594,
      "local": "Cultivars"
     }
    ]

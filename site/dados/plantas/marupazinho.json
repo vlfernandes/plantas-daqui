@@ -49,7 +49,15 @@
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  1,
+  2,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -96,7 +104,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "campo Light Preference: Full Sun; Cultivation: bright, direct sunlight"
     }
    ]
@@ -106,7 +114,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "campo Water Preference: Moderate Water; Cultivation: encharcar pode apodrecer os bulbos"
     }
    ]
@@ -121,7 +129,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "campo Maximum Height: 0.5 m to 0.6 m"
     }
    ]
@@ -136,7 +144,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "campo Plant Growth Rate: Moderate"
     }
    ]
@@ -166,11 +174,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "campo Landscape Uses: Parks & Gardens, Small Gardens, Container Planting"
     },
     {
-     "fonte": 2433,
+     "fonte": 2808,
      "local": "resumo: cultivo em vasos de 5 L"
     }
    ]
@@ -183,7 +191,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "Cultivation: fertile, well-draining soil"
     }
    ]
@@ -200,15 +208,28 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1531,
+     "fonte": 1789,
      "local": "campo Propagation Method: Division, Storage Organ (Bulb)"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 896,
+     "local": "p. 132 (PDF p. 6), Eleutherine bulbosa: coletada com flores de agosto a fevereiro (São Paulo)"
+    }
+   ]
   },
   "frutificacao_meses": {
    "valor": null,
@@ -253,17 +274,25 @@
     "para": [
      "remedio"
     ]
+   },
+   {
+    "tipo": "outro",
+    "texto": "Em alguns lugares ela se espalha como mato e é difícil de tirar."
    }
   ],
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1531,
+    "fonte": 1789,
     "local": "Cultivation; Ethnobotanical Uses"
    },
    {
-    "fonte": 2201,
+    "fonte": 2539,
     "local": "resumo: fibrose e necrose no fígado no teste de 30 dias"
+   },
+   {
+    "fonte": 896,
+    "local": "p. 132 (PDF p. 6), Eleutherine bulbosa: em algumas áreas vira planta infestante de difícil erradicação"
    }
   ]
  }

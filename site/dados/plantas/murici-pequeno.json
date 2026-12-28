@@ -29,6 +29,7 @@
   "Pantanal"
  ],
  "luz": [
+  "sol_pleno",
   "meia_sombra"
  ],
  "porte_m": 6.0,
@@ -38,7 +39,7 @@
  "aves": true,
  "beija_flor": false,
  "outras_aves": true,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -56,7 +57,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 4,
+ "fauna": 5,
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
@@ -132,13 +133,18 @@
  "campos": {
   "luz": {
    "valor": [
+    "sol_pleno",
     "meia_sombra"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, ficha Byrsonima intermedia, Plantio: tolerância à sombra: sim (sustenta só meia_sombra; não fala de sol)"
+    },
+    {
+     "fonte": 978,
+     "local": "heliófila (de sol) em etiquetas de mais de 8 coletores, entre eles JBRJ RB01620267 (MS), IBGE00086162 (GO), UTFPR-CP 16409 (MG), UFRN00024896 (SP) e UFJF 40801 (MG); três outras dizem semi-ciófila, semi-umbrófila ou umbrófila"
     }
    ]
   },
@@ -157,7 +163,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, ficha Byrsonima intermedia, Plantio: altura quando adulta: 1 m a 6 m"
     }
    ]
@@ -172,7 +178,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, Plantio: velocidade relativa de crescimento: moderado; p. 823, Tabela de atributos (crescimento: moderado)"
     }
    ]
@@ -210,7 +216,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, Plantio: solo ou substrato: bem-drenado fértil"
     }
    ]
@@ -227,7 +233,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, Sementes e Plantio: semente ortodoxa, germinação 20% a 49%, lenta; plantio por semeadura direta ou mudas (semear em sementeira e repicar)"
     }
    ]
@@ -249,7 +255,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2759,
+     "fonte": 3182,
      "local": "p. 26 do PDF, 3.1 Fenologia (Dourados-MS): pico de floração de dezembro a fevereiro; com flores em todos os meses menos agosto"
     }
    ]
@@ -269,11 +275,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 823, Tabela de atributos: coleta de sementes out.-jun. (colher os frutos quando amarelos, p. 262)"
     },
     {
-     "fonte": 2759,
+     "fonte": 3182,
      "local": "p. 26–27 do PDF, 3.1 Fenologia (Dourados-MS): primeiros frutos em outubro, mais plantas com frutos de fevereiro a março"
     }
    ]
@@ -303,39 +309,63 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1677,
+     "fonte": 1956,
      "local": "p. 756–757, Resultados e Discussão (Campo Grande-MS): 12 espécies de abelhas, 5 de Epicharis (polinizadoras efetivas); Arhysoceble sp. e Xanthopedia aff. larocai polinizadoras eventuais; Tetrapedia aff. diversipes, Paratrigona lineata e Trigona como pilhadoras de pólen/óleo"
     },
     {
-     "fonte": 2759,
+     "fonte": 3182,
      "local": "Resumo geral e p. 39–42 do PDF, Tabela de visitantes (Dourados-MS): 13 espécies; Epicharis (Triepicharis) sp2 principal polinizadora; também Centris (4 morfoespécies), Exomalopsis sp., Plebeia sp., Trigona sp. e Augochlorini sp."
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, Identificação: polinização: abelhas"
     }
    ]
   },
   "aves": {
    "valor": [
-    "aves (espécies não identificadas nas fontes)"
+    "Turdus leucomelas (come o fruto)",
+    "Tangara palmarum (come o fruto)",
+    "Elaenia cristata (come o fruto)",
+    "Pitangus sulphuratus (come o fruto)",
+    "Saltator similis (come o fruto)",
+    "Icterus pyrrhopterus (come o fruto)",
+    "Patagioenas picazuro (come o fruto)",
+    "Neothraupis fasciata (come o fruto)"
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 262, Identificação: dispersão: aves e morcegos"
     },
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "pdf p. 96, Lista das espécies vegetais atrativas à fauna, Arbustos: Byrsonima intermedia (murici) — insetos e aves"
+    },
+    {
+     "fonte": 2599,
+     "local": "PDF p. 24 a 26, Tabela 2, coluna B (Byrsonima intermedia): aves que comeram o fruto — Uberlândia, MG"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Cerconota achatina (mariposa)",
+    "Lasiothyris pervicax (mariposa)",
+    "Netechma formosa (mariposa)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 301,
+     "local": "PDF p. 89 e 91 (Anexo I): adultos obtidos de inflorescências de Byrsonima intermedia — DF"
+    },
+    {
+     "fonte": 218,
+     "local": "resumo: a lagarta de Cerconota achatina faz abrigos nas folhas de Byrsonima intermedia — Uberlândia, MG"
+    }
+   ]
   }
  },
  "alertas": {
@@ -348,11 +378,11 @@
    "nome": "murici",
    "citacoes": [
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "p. 96"
     },
     {
-     "fonte": 909,
+     "fonte": 1102,
      "local": "p. 4"
     }
    ]
@@ -361,7 +391,7 @@
    "nome": "semaneira",
    "citacoes": [
     {
-     "fonte": 909,
+     "fonte": 1102,
      "local": "p. 4"
     }
    ]
@@ -370,7 +400,7 @@
    "nome": "murici-pequeno",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 823 do PDF: nome popular da espécie"
     }
    ]

@@ -45,7 +45,7 @@
   "sol_pleno"
  ],
  "porte_m": 6.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -119,11 +119,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 800,
+     "fonte": 923,
      "local": "Light: Full Sun, Part Sun (Flórida)"
     },
     {
-     "fonte": 1630,
+     "fonte": 1903,
      "local": "Light Preference: Full Sun (Singapura)"
     }
    ]
@@ -133,7 +133,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1630,
+     "fonte": 1903,
      "local": "Water Preference: Little Water (Singapura)"
     }
    ]
@@ -148,7 +148,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 800,
+     "fonte": 923,
      "local": "Size: 10 a 20 pés de altura, isto é, 3 a 6 m (Flórida)"
     }
    ]
@@ -163,7 +163,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1630,
+     "fonte": 1903,
      "local": "Plant Growth Rate: Moderate (Singapura)"
     }
    ]
@@ -189,14 +189,36 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 923,
+     "local": "Landscaping: Hedge plant, wildlife plant; pode ser conduzida como árvore (Flórida)"
+    },
+    {
+     "fonte": 1219,
+     "local": "p. 3, Services: serve para cerca viva; folhagem e flores ornamentais"
+    }
+   ]
   },
   "solo": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "arenoso",
+    "argiloso",
+    "tolera solo pobre"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1219,
+     "local": "p. 2, Soil type: solos muitas vezes pobres e secos, de argila a areia"
+    },
+    {
+     "fonte": 923,
+     "local": "Soil or Other Substrate: Sand, Loam, Lime Rock, Organic; pH adaptável (só apoia o arenoso)"
+    }
+   ]
   },
   "poda": {
    "valor": null,
@@ -210,7 +232,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 800,
+     "fonte": 923,
      "local": "Propagation: Seed (Flórida)"
     }
    ]
@@ -227,11 +249,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 223 impressa (marcador 221 do texto): flor de agosto a outubro (Pantanal)"
     },
     {
-     "fonte": 863,
+     "fonte": 1051,
      "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 27, fev 13, mar 7, abr 12, mai 6, jun 5, jul 3, ago 17, set 45, out 62, nov 67, dez 43)"
     }
    ]
@@ -249,15 +271,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 223 impressa (marcador 221 do texto): fruto de outubro a dezembro (Pantanal)"
     },
     {
-     "fonte": 2230,
+     "fonte": 2576,
      "local": "PDF p. 20, item 2.1: frutos concentrados em dezembro e janeiro"
     },
     {
-     "fonte": 863,
+     "fonte": 1051,
      "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 32, fev 30, mar 9, abr 10, mai 2, jun 5, jul 2, ago 12, set 16, out 44, nov 37, dez 28)"
     }
    ]
@@ -285,7 +307,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 800,
+     "fonte": 923,
      "local": "Wildlife: abelhas registradas nas flores na Flórida (cita Deyrup et al. 2002)"
     }
    ]
@@ -297,7 +319,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 800,
+     "fonte": 923,
      "local": "Wildlife: aves e outros animais comem o fruto (Flórida)"
     }
    ]
@@ -333,23 +355,23 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 628,
+    "fonte": 727,
     "local": "p. 223 impressa (marcador 221 do texto): ácido cianídrico na noz; brotação tóxica ao gado; espinhos"
    },
    {
-    "fonte": 1016,
+    "fonte": 1219,
     "local": "p. 3, Food: ácido cianídrico na semente e na polpa do fruto; melhor não mastigar a semente"
    },
    {
-    "fonte": 337,
+    "fonte": 415,
     "local": "Natural History & Notes: folhas provavelmente venenosas para o gado; comer o fruto pode ser um risco importante"
    },
    {
-    "fonte": 800,
+    "fonte": 923,
     "local": "Considerations: Has thorns; General Comments: pode tirar alimento da raiz de outras plantas, o que dificulta o cultivo; melhor plantar perto de uma hospedeira, como o carvalho"
    },
    {
-    "fonte": 759,
+    "fonte": 877,
     "local": "Ximenia americana, substrato: Hemiparasita, Terrícola"
    }
   ]
@@ -359,7 +381,7 @@
    "nome": "limão-bravo",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 223 impressa"
     }
    ]
@@ -368,7 +390,7 @@
    "nome": "limãozinho",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 223 impressa"
     }
    ]
@@ -377,7 +399,7 @@
    "nome": "ameixa-silvestre",
    "citacoes": [
     {
-     "fonte": 305,
+     "fonte": 378,
      "local": "Introdução"
     }
    ]
@@ -386,7 +408,7 @@
    "nome": "amora-do-mato",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "Capítulo 5, Tabela 1 (PDF p. 117)"
     }
    ]
@@ -395,7 +417,7 @@
    "nome": "ameixa-brava",
    "citacoes": [
     {
-     "fonte": 2230,
+     "fonte": 2576,
      "local": "p. 8 do PDF: nome popular da espécie"
     }
    ]

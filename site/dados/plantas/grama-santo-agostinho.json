@@ -40,20 +40,26 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
-  10,
-  11,
-  12,
   1,
   2,
-  3
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -105,11 +111,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1464,
+     "fonte": 1717,
      "local": "Light e Description: sol pleno e sombra parcial; a grama de clima quente mais tolerante à sombra"
     },
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 1, Ventajas: algumas variedades resistem melhor à sombra que outras gramas; p. 2: 'Palmetto' cresce bem no sol e em sombra parcial, não em sombra intensa"
     }
    ]
@@ -119,11 +125,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 1, Desventajas: precisa de água para ficar verde e pode pedir rega em seca longa"
     },
     {
-     "fonte": 1464,
+     "fonte": 1717,
      "local": "Insects, Diseases, and Other Plant Problems: pouca tolerância à seca, perde a cor"
     }
    ]
@@ -133,7 +139,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 1, Desventajas: precisa de água para ficar verde e pode pedir rega em seca longa"
     }
    ]
@@ -178,11 +184,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 619,
+     "fonte": 718,
      "local": "PDF p. 41: entre as gramas usadas para gramado"
     },
     {
-     "fonte": 1464,
+     "fonte": 1717,
      "local": "Description: gramado e forração, inclusive sob árvores"
     }
    ]
@@ -195,11 +201,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 1, Ventajas: adaptada à maioria dos solos da Flórida e com boa resistência à salinidade"
     },
     {
-     "fonte": 1464,
+     "fonte": 1717,
      "local": "Description: cresce na maioria dos solos; Tags: salt tolerant"
     }
    ]
@@ -216,36 +222,63 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 3-4: só por mudas — tapete, pedaços (plugs) e ramos com nós"
     },
     {
-     "fonte": 1464,
+     "fonte": 1717,
      "local": "Description: vendida em tapete ou plugs, raramente por semente"
     }
    ]
   },
   "floracao_meses": {
    "valor": [
-    10,
-    11,
-    12,
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2563,
+     "fonte": 2951,
      "local": "Sobre essa espécie: outubro a março"
+    },
+    {
+     "fonte": 864,
+     "local": "PDF p. 266: flores de janeiro a novembro (São Paulo)"
     }
    ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 864,
+     "local": "PDF p. 266 (p. 240 impressa), 84.1 Stenotaphrum secundatum: coletada com flores e frutos em janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro e novembro (SP)"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -257,11 +290,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas de plantas para cães e para gatos, consultadas em 23/12/2026: Stenotaphrum e St. Augustine grass ausentes"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (até Zamia), consultada em 23/12/2026: Stenotaphrum e Poaceae ausentes"
     }
    ]
@@ -277,9 +310,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Hylephila phyleus (a lagarta come as folhas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2847,
+     "local": "p. 1, Introduction, e p. 3, Host Plants: a lagarta usa muito Stenotaphrum secundatum; a borboleta ocorre até a Argentina"
+    }
+   ]
   }
  },
  "alertas": {
@@ -300,23 +340,23 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1464,
+    "fonte": 1717,
     "local": "Insects, Diseases, and Other Plant Problems: expande para lugares indesejados; baixa tolerância ao desgaste"
    },
    {
-    "fonte": 2489,
+    "fonte": 2871,
     "local": "p. 1, Desventajas: não aguenta pisoteio nem tráfego (segundo alerta)"
    },
    {
-    "fonte": 759,
+    "fonte": 877,
     "local": "Stenotaphrum secundatum (id 13635): nativa (terceiro alerta)"
    },
    {
-    "fonte": 2563,
+    "fonte": 2951,
     "local": "Sobre essa espécie: nativa do litoral do Brasil (terceiro alerta)"
    },
    {
-    "fonte": 647,
+    "fonte": 746,
     "local": "PDF p. 2: listada entre as espécies exóticas cultivadas como gramado (terceiro alerta)"
    }
   ]
@@ -327,11 +367,11 @@
    "nota": "Um pouco mais baixa; vai bem no sol e na sombra parcial.",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 6006"
     },
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 2"
     }
    ]
@@ -341,11 +381,11 @@
    "nota": "De folhas listradas, usada por Burle Marx em gramados em xadrez com a grama-esmeralda.",
    "citacoes": [
     {
-     "fonte": 619,
+     "fonte": 718,
      "local": "PDF p. 41"
     },
     {
-     "fonte": 2563,
+     "fonte": 2951,
      "local": "Sobre essa espécie: há formas de folhas variegadas"
     }
    ]
@@ -355,7 +395,7 @@
    "nota": "A mais plantada na Flórida; precisa de pelo menos 6 horas de sol.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 2"
     }
    ]
@@ -365,7 +405,7 @@
    "nota": "Verde-azulada intensa, com boa tolerância à sombra e ao frio.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 2"
     }
    ]
@@ -375,7 +415,7 @@
    "nota": "Resistente ao frio.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 3"
     }
    ]
@@ -385,7 +425,7 @@
    "nota": "Baixa, de folha fina; vai bem no sol e na sombra.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 3"
     }
    ]
@@ -395,7 +435,7 @@
    "nota": "Verde-azulada, densa e mais resistente à seca que outras.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 3"
     }
    ]
@@ -405,7 +445,7 @@
    "nota": "Cresce mais devagar e pede menos corte.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 3"
     }
    ]
@@ -415,7 +455,7 @@
    "nota": "Verde intensa, com boa tolerância ao frio.",
    "citacoes": [
     {
-     "fonte": 2489,
+     "fonte": 2871,
      "local": "p. 2"
     }
    ]
@@ -426,7 +466,7 @@
    "nome": "grama-inglesa",
    "citacoes": [
     {
-     "fonte": 647,
+     "fonte": 746,
      "local": "PDF p. 2"
     }
    ]
@@ -435,7 +475,7 @@
    "nome": "grama-de-jardim",
    "citacoes": [
     {
-     "fonte": 2563,
+     "fonte": 2951,
      "local": "nomes populares"
     }
    ]

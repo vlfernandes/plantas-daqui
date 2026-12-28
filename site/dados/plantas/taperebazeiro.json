@@ -48,9 +48,9 @@
  "vaso_ou_chao": "chao",
  "frutifera": true,
  "abelhas": true,
- "aves": false,
+ "aves": true,
  "beija_flor": false,
- "outras_aves": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
@@ -60,7 +60,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -159,39 +159,49 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 131, Características silviculturais (espécie heliófila)"
     },
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 494 impressa (PDF p. 495), Aspectos ecológicos (heliófita)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440, Plantio (tolerância à sombra: não)"
     }
    ]
   },
   "rega": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "pouca",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2692,
+     "local": "p. 4, Irrigation (Watering): árvore adulta precisa de pouca ou nenhuma rega"
+    }
+   ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Muda nova: 1 a 2 vezes por semana. Até 3 anos: uma vez por semana na seca. Depois, quase não precisa.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2692,
+     "local": "p. 4, Irrigation (Watering): 1 a 2 vezes por semana nos primeiros meses; até 3 anos, uma vez por semana com 5 ou mais dias sem chuva"
+    }
+   ]
   },
   "porte_m": {
    "valor": 25.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, tabela Grande Porte, p. 112 impressa (PDF p. 110): cajá 18–25 m"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440, Plantio (altura quando adulta: 15 m a 25 m)"
     }
    ]
@@ -211,7 +221,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II (área interna — espécies que não estavam na lista indicada para passeio público), p. 79 impressa (PDF p. 77); Spondias mombin na tabela Grande Porte, p. 112 impressa (PDF p. 110); ausente do Anexo I (calçada)"
     }
    ]
@@ -226,11 +236,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 726,
+     "fonte": 835,
      "local": "PDF p. 236: raiz pivotante profunda nas mudas, que deve persistir na árvore adulta, e um sistema mais raso, perto da superfície"
     },
     {
-     "fonte": 1013,
+     "fonte": 1216,
      "local": "p. 1: mesma descrição"
     }
    ]
@@ -240,11 +250,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 726,
+     "fonte": 835,
      "local": "PDF p. 236: raiz pivotante profunda nas mudas, que deve persistir na árvore adulta, e um sistema mais raso, perto da superfície"
     },
     {
-     "fonte": 1013,
+     "fonte": 1216,
      "local": "p. 1: mesma descrição"
     }
    ]
@@ -254,11 +264,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 498 impressa (PDF p. 499): pelo alto porte, espaçamento de 10 x 10 m ou 9 x 9 m"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 132, Paisagístico (deve ser plantada principalmente em parques)"
     }
    ]
@@ -271,11 +281,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 497 impressa (PDF p. 498): cresce melhor em solos férteis e bem drenados"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440, Plantio (solo bem drenado e fértil)"
     }
    ]
@@ -285,11 +295,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 502 impressa (PDF p. 503): poda de formação, condução e limpeza recomendadas"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 131, Hábito (necessita de poda de condução e de galhos)"
     }
    ]
@@ -303,19 +313,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 498 e 500–501 impressas (PDF p. 499 e 501–502): por sementes, estaquia (estacas de caule e de raiz, enraizamento baixo) e enxertia; p. 494 impressa (PDF p. 495): regenera por sementes e rebrotas de raízes"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 130–131, Produção de mudas (semeadura) e Métodos de regeneração (brotações caulinares e radiciais)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440, Plantio (por mudas, propagação vegetativa, semeadura direta)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "PDF p. 31 (impressa 33), Cultivo: fácil por semente; também por estacas"
     }
    ]
@@ -328,15 +338,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 495 impressa (PDF p. 496): Bahia e Espírito Santo, floresce de outubro a novembro"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "PDF p. 31 (impressa 33), Spondias lutea (=S. mombin): Pantanal, flor out–nov"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 128, Floração: Mato Grosso do Sul, outubro a novembro (repete Pott e Pott 1994 — mesmo dado do Plantas do Pantanal)"
     }
    ]
@@ -350,15 +360,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 495 impressa (PDF p. 496): Bahia e Espírito Santo, frutos amadurecem de fevereiro a abril"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "PDF p. 31 (impressa 33), Spondias lutea (=S. mombin): Pantanal, fruto fev–abr"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 128, Frutificação: Mato Grosso do Sul, fevereiro a abril (repete Pott e Pott 1994 — mesmo dado do Plantas do Pantanal)"
     }
    ]
@@ -368,19 +378,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 131, Alimentação humana (fruto comestível)"
     },
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 493 impressa (PDF p. 494), Uso econômico; p. 494 impressa (PDF p. 495), Partes usadas (frutos como alimento)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "PDF p. 31 (impressa 33), Utilização (fruto comestível)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "cap. 5 Alimentícias, Tabela 1, p. 116 impressa (PDF p. 117): espécies tradicionalmente consumidas como alimento"
     }
    ]
@@ -401,19 +411,26 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 496 impressa (PDF p. 497): visitantes florais e polinizadores potenciais (Ramos 2009, Pará; Oliveira 2010, Limoeiro do Norte-CE)"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 128, Vetor de polinização (abelhas, notadamente Apis mellifera); p. 132, Apícola (flores melíferas)"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Ara macao (arara-canga), come o fruto ou a semente (visto na Costa Rica)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 76,
+     "local": "Tabela 1, p. 921 (PDF p. 4): Spondias mombin, fruto ou semente nov–dez, folha fev–mar (Costa Rica)"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -435,15 +452,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2305,
+    "fonte": 2658,
     "local": "Anexo II, Grande Porte, p. 112 impressa (PDF p. 110): 18–25 m"
    },
    {
-    "fonte": 635,
+    "fonte": 734,
     "local": "p. 440: altura adulta 15–25 m; colher os frutos quando iniciam a queda espontânea"
    },
    {
-    "fonte": 436,
+    "fonte": 533,
     "local": "p. 130, Colheita (frutos recolhidos no chão após a queda)"
    }
   ]
@@ -454,7 +471,7 @@
    "nota": "Clone de cajazeira avaliado pela Embrapa no Rio Grande do Norte; enxertado em cajazeira, deu as plantas mais altas do teste.",
    "citacoes": [
     {
-     "fonte": 457,
+     "fonte": 554,
      "local": "p. 5"
     }
    ]
@@ -464,7 +481,7 @@
    "nota": "Clone de cajazeira avaliado pela Embrapa no Rio Grande do Norte, de copa mais ramificada.",
    "citacoes": [
     {
-     "fonte": 457,
+     "fonte": 554,
      "local": "p. 5"
     }
    ]
@@ -474,7 +491,7 @@
    "nota": "Clone de cajazeira avaliado pela Embrapa no Rio Grande do Norte.",
    "citacoes": [
     {
-     "fonte": 457,
+     "fonte": 554,
      "local": "p. 5"
     }
    ]
@@ -484,7 +501,7 @@
    "nota": "Clone de cajazeira avaliado pela Embrapa no Rio Grande do Norte.",
    "citacoes": [
     {
-     "fonte": 457,
+     "fonte": 554,
      "local": "p. 5"
     }
    ]
@@ -495,11 +512,11 @@
    "nome": "acajá",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 288"
     },
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 493"
     }
    ]
@@ -508,11 +525,11 @@
    "nome": "acaíba",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 288"
     },
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 493"
     }
    ]
@@ -521,15 +538,15 @@
    "nome": "acaiá",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 31"
     }
    ]
@@ -538,15 +555,15 @@
    "nome": "caiá",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 31"
     }
    ]
@@ -555,11 +572,11 @@
    "nome": "cajá-miúdo",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 440"
     }
    ]
@@ -568,7 +585,7 @@
    "nome": "cajazeiro",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -577,7 +594,7 @@
    "nome": "cajazeira-brava",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -586,7 +603,7 @@
    "nome": "cajá-da-mata",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -595,7 +612,7 @@
    "nome": "cajazeiro-miúdo",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -604,7 +621,7 @@
    "nome": "cajá-pequeno",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -613,7 +630,7 @@
    "nome": "taperebá-de-anta",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -622,7 +639,7 @@
    "nome": "taperebá-de-veado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -631,7 +648,7 @@
    "nome": "taperibá",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -640,7 +657,7 @@
    "nome": "taberibá",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 127"
     }
    ]
@@ -649,7 +666,7 @@
    "nome": "taperebazeiro",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 501 do PDF: nome popular da espécie"
     }
    ]

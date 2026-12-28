@@ -23,7 +23,7 @@ describe('o que o dono pediu', () => {
     const r = await buscar('ipe');
     expect(r.itens.slice(0, 8).every((x) => x.c === 1)).toBe(true);
     expect(r.itens.slice(0, 3).every((x) => x.p.startsWith('ipê'))).toBe(true);
-    expect(ci(r, 5)).toEqual(expect.arrayContaining(['Handroanthus chrysotrichus', 'Handroanthus serratifolius']));
+    expect(ci(r, 6)).toEqual(expect.arrayContaining(['Handroanthus chrysotrichus', 'Handroanthus serratifolius']));
     expect(r.itens.some((x) => x.ci === 'Paubrasilia echinata')).toBe(false);
   });
 

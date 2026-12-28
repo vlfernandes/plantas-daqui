@@ -38,7 +38,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -50,7 +50,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -104,11 +104,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 331 do PDF, Características Silviculturais: exige muita luz quando adulta; nova, aceita um pouco de sombra"
     },
     {
-     "fonte": 1190,
+     "fonte": 1412,
      "local": "Invasiveness & Habitat: cresce com vigor a pleno sol"
     }
    ]
@@ -128,7 +128,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 179 do PDF: 6 a 15 m"
     }
    ]
@@ -143,7 +143,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 331 do PDF, Crescimento e Produção: moderado"
     }
    ]
@@ -163,11 +163,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas; raiz principal profunda em boas condições"
     },
     {
-     "fonte": 1007,
+     "fonte": 1207,
      "local": "p. 1: pode ter sapopemas, de 1 a 1,5 m em solo raso"
     }
    ]
@@ -177,11 +177,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas; raiz principal profunda em boas condições"
     },
     {
-     "fonte": 1007,
+     "fonte": 1207,
      "local": "p. 1: pode ter sapopemas, de 1 a 1,5 m em solo raso"
     }
    ]
@@ -200,11 +200,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 330 do PDF, Solos: profundos, de argilosos a arenosos; evita água parada"
     },
     {
-     "fonte": 1190,
+     "fonte": 1412,
      "local": "Invasiveness & Habitat: solos férteis e bem drenados"
     }
    ]
@@ -223,11 +223,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 330-331 do PDF: sementes e estacas enraizadas"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 59 do PDF, Cultivo: brotos de raiz ou semente"
     }
    ]
@@ -243,11 +243,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 328 do PDF: maio a agosto em MS, agosto e setembro no PA"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 59 do PDF: maio a agosto"
     }
    ]
@@ -261,7 +261,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 328 do PDF: setembro a novembro, no PA"
     }
    ]
@@ -283,11 +283,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 332 do PDF, Apícola: flores ricas em néctar, visitadas por abelhas nativas"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 59 do PDF, Utilização: apícola; gênero visitado por abelhas nativas"
     }
    ]
@@ -298,9 +298,20 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "mariposas e outros Lepidoptera, o grupo das borboletas e mariposas (espécies não identificadas nas fontes)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 533,
+     "local": "p. 328 do PDF, Vetor de polinização: mariposas (Bawa et al., 1985)"
+    },
+    {
+     "fonte": 1207,
+     "local": "PDF p. 1: flores atraem muitos insetos, sobretudo Lepidoptera"
+    }
+   ]
   }
  },
  "alertas": {
@@ -333,15 +344,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1190,
+    "fonte": 1412,
     "local": "Description: em geral 25 m, até 35 m; Spread e Impact: brotos de raiz; invasora em Vanuatu, Tonga (ʻEua) e Micronésia"
    },
    {
-    "fonte": 436,
+    "fonte": 533,
     "local": "p. 327-328 do PDF: até cerca de 45 m; raízes superficiais e galhos com formigas; p. 331: brotação de raízes muito abundante"
    },
    {
-    "fonte": 156,
+    "fonte": 203,
     "local": "verbete Cordia alliodora: cordiacromos A e B na madeira; formigas Pseudomyrmex nos galhos"
    }
   ]
@@ -351,7 +362,7 @@
    "nome": "freijó-branco",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 327 do PDF"
     }
    ]
@@ -360,7 +371,7 @@
    "nome": "freijorana",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 179 do PDF"
     }
    ]
@@ -369,7 +380,7 @@
    "nome": "freijó-de-formiga",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 179 do PDF"
     }
    ]
@@ -378,7 +389,7 @@
    "nome": "louro-freijó",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "p. 17 do PDF: nome popular da espécie"
     }
    ]

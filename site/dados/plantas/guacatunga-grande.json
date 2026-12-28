@@ -35,7 +35,9 @@
  "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
- "cuidado": [],
+ "cuidado": [
+  "pessoas"
+ ],
  "flor": [
   8,
   9,
@@ -90,23 +92,23 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774, Plantio: tolerância à sombra parcial (sustenta só meia-sombra)"
     },
     {
-     "fonte": 1106,
+     "fonte": 1319,
      "local": "etiqueta: árvore de 4 m, heliófila (planta de sol); habitat, não recomendação de cultivo"
     },
     {
-     "fonte": 2599,
+     "fonte": 2990,
      "local": "etiqueta: árvore heliófita; habitat, não recomendação de cultivo"
     },
     {
-     "fonte": 2573,
+     "fonte": 2962,
      "local": "etiqueta: arbusto heliófito; habitat, não recomendação de cultivo"
     },
     {
-     "fonte": 994,
+     "fonte": 1193,
      "local": "etiqueta: árvore de 6 m, heliófila; habitat, não recomendação de cultivo"
     }
    ]
@@ -126,15 +128,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "p. 13: pequeno, 4 a 7 m"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 209: 4 a 7 m"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "PDF p. 60: 4 a 7 m"
     }
    ]
@@ -149,7 +151,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774, Plantio: velocidade relativa de crescimento rápida"
     }
    ]
@@ -159,15 +161,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "p. 13, lista 'Árvores de calçadas com fiação'"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 209: arborização de ruas estreitas"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "PDF p. 60: ruas com calçadas estreitas; PDF p. 45: na lista de pequeno porte para calçadas estreitas"
     }
    ]
@@ -192,11 +194,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "p. 13: plantio em calçada"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "PDF p. 60: plantio em ruas"
     }
    ]
@@ -209,7 +211,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774, Plantio: bem-drenado fértil"
     }
    ]
@@ -226,7 +228,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774: semear em sementeira e depois repicar"
     }
    ]
@@ -240,27 +242,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1109,
+     "fonte": 1322,
      "local": "etiqueta: flor creme, agosto, Goiás"
     },
     {
-     "fonte": 1021,
+     "fonte": 1224,
      "local": "etiqueta: flores creme, agosto, São Paulo"
     },
     {
-     "fonte": 1110,
+     "fonte": 1323,
      "local": "etiqueta: flor creme, setembro, Goiás"
     },
     {
-     "fonte": 2591,
+     "fonte": 2981,
      "local": "etiqueta: corola creme, setembro, Minas Gerais"
     },
     {
-     "fonte": 2475,
+     "fonte": 2857,
      "local": "etiqueta: flores brancas, outubro, Mato Grosso do Sul"
     },
     {
-     "fonte": 2623,
+     "fonte": 3015,
      "local": "etiqueta: flor creme esverdeada, outubro, Mato Grosso do Sul"
     }
    ]
@@ -275,19 +277,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774, calendário de coleta de sementes: setembro a novembro"
     },
     {
-     "fonte": 1090,
+     "fonte": 1298,
      "local": "p. 29, Tabela 5: frutas em setembro e outubro"
     },
     {
-     "fonte": 1106,
+     "fonte": 1319,
      "local": "etiqueta: frutos imaturos verdes, dezembro, Mato Grosso do Sul"
     },
     {
-     "fonte": 2476,
+     "fonte": 2858,
      "local": "etiqueta: frutos imaturos verdes, dezembro, Goiás"
     }
    ]
@@ -297,15 +299,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "PDF p. 60: frutos comestíveis"
     },
     {
-     "fonte": 1090,
+     "fonte": 1298,
      "local": "p. 29, Tabela 5: frutíferas para pomar"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774, Usos: alimentício"
     }
    ]
@@ -335,14 +337,17 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "As fontes dizem que o fruto se come, mas não explicam qual parte nem como."
+    "texto": "Do fruto, só a polpa doce em volta das sementes é citada como comestível. Em algumas plantas do mesmo gênero, a casca do fruto, e talvez as sementes, é um pouco tóxica.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1034,
-    "local": "PDF p. 60: diz que os frutos são comestíveis, sem dizer a parte nem o preparo"
+    "fonte": 3052,
+    "local": "Edible Uses: come-se cru; as sementes ficam numa polpa pegajosa e doce. Known Hazards: em algumas espécies do gênero a casca do fruto, e talvez as sementes, é um tanto tóxica; o arilo desta espécie é comido"
    }
   ]
  },
@@ -351,11 +356,11 @@
    "nome": "bastão-de-velho",
    "citacoes": [
     {
-     "fonte": 1292,
+     "fonte": 1524,
      "local": "PDF p. 368, tabela de Goiás e DF"
     },
     {
-     "fonte": 1294,
+     "fonte": 1526,
      "local": "PDF p. 472, tabela do Tocantins"
     }
    ]
@@ -364,7 +369,7 @@
    "nome": "pau-de-espeto",
    "citacoes": [
     {
-     "fonte": 1292,
+     "fonte": 1524,
      "local": "PDF p. 368, tabela de Goiás e DF"
     }
    ]
@@ -373,7 +378,7 @@
    "nome": "pururuca",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 774"
     }
    ]
@@ -382,11 +387,11 @@
    "nome": "cafezeiro",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 209"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "PDF p. 65"
     }
    ]

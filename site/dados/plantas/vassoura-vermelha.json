@@ -39,8 +39,8 @@
   "sol_pleno"
  ],
  "porte_m": 5.0,
- "vaso_ou_chao": null,
- "frutifera": null,
+ "vaso_ou_chao": "ambos",
+ "frutifera": false,
  "abelhas": true,
  "aves": false,
  "beija_flor": false,
@@ -151,11 +151,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 525, Características Silviculturais (espécie heliófila; deve ser plantada a pleno sol)"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "seção Produção de mudas (exigência em luminosidade: exigente em luz; canteiros a pleno sol)"
     }
    ]
@@ -165,22 +165,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 68,
+     "fonte": 89,
      "local": "ficha da espécie, Water Use: Low; consultada em 23/12/2026"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue pouco ou moderado no começo e diminua depois que a planta pegar.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1117,
+     "local": "p. 1, Dodonaea viscosa, Moisture: rega moderada a leve, menor depois de estabelecida"
+    }
+   ]
   },
   "porte_m": {
    "valor": 5.0,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "p. 87, Relação nº 1 (espécies arbóreas e arbustivas para áreas verdes e calçadas com restrições de espaço), parágrafo das espécies nativas de porte baixo: 'Dodonaea viscosa: Sapindácea – vassoura-vermelha'; porte baixo → 5 m pela regra de porte"
     }
    ]
@@ -195,7 +200,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 525, Crescimento e Produção (seu crescimento é lento)"
     }
    ]
@@ -205,7 +210,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2199,
+     "fonte": 2537,
      "local": "p. 21: Tabela 03, espécies para calçada com fiação"
     }
    ]
@@ -215,7 +220,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2199,
+     "fonte": 2537,
      "local": "p. 21: Tabela 03, espécies para calçada com fiação"
     }
    ]
@@ -231,9 +236,22 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1118,
+     "local": "p. 6-7: cultivo em recipientes: sim, a partir de 2 galões; também usada como arbusto e cerca"
+    },
+    {
+     "fonte": 2069,
+     "local": "Characteristics: planta de vaso e cerca viva"
+    },
+    {
+     "fonte": 2113,
+     "local": "p. 9, tabela de espaçamento: maciços, 80 a 100 cm entre mudas"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -245,7 +263,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 524, Solos (pouco exigente; principalmente em solos muito arenosos e pobres; adapta-se inclusive a solos rochosos e secos)"
     }
    ]
@@ -255,11 +273,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 525, Características Silviculturais — Hábito (deve sofrer podas frequentes de condução e dos galhos)"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "seção Cuidados (poda de condução e de galhos: sim)"
     }
    ]
@@ -271,15 +289,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 524–525, Tecnologia de Sementes e Produção de Mudas"
     },
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 145 (PDF p. 146), quebra de dormência e semeadura em sementeira ou recipiente"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "seção Produção de mudas (obtenção de sementes, semeadura em canteiros)"
     }
    ]
@@ -298,19 +316,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 522, Floração (mai–ago em SC; jun–set no RS; jun em SP)"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "seção Ecologia & reprodução (floração de março a setembro; região não indicada)"
     },
     {
-     "fonte": 2554,
+     "fonte": 2941,
      "local": "ficha da espécie (floração de abril a julho; campos do RS)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 852, Cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul): floração mai–out, recomendada para PR, SC e RS"
     }
    ]
@@ -328,23 +346,28 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 522, Frutificação (ago–out em SP; set–out em SC; set–nov no ES; jan–fev no RS, segundo Kelling e Schneider 1996)"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "seção Ecologia & reprodução (frutificação de julho a outubro)"
     },
     {
-     "fonte": 2554,
+     "fonte": 2941,
      "local": "ficha da espécie (frutificação de agosto a outubro)"
     }
    ]
   },
   "frutifera": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2069,
+     "local": "Characteristics: não comestível; tóxica para pessoas"
+    }
+   ]
   },
   "pets": {
    "valor": null,
@@ -358,19 +381,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 525, Produtos e Utilizações — Apícola (flores melíferas); p. 522, polinização por diversos insetos pequenos"
     },
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 145 (PDF p. 146), Usos: apícola"
     },
     {
-     "fonte": 2554,
+     "fonte": 2941,
      "local": "ficha da espécie (flores melíferas)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 852, Cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul): Dodonaea viscosa listada"
     }
    ]
@@ -407,19 +430,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 439,
+    "fonte": 536,
     "local": "p. 523, Aspectos Ecológicos (espalhou-se em áreas degradadas, invadindo culturas e pastagens abandonadas; forma agrupamentos quase puros) e p. 522 (dispersão pelo vento)"
    },
    {
-    "fonte": 2554,
+    "fonte": 2941,
     "local": "ficha da espécie (agressiva, estabelece-se rápido e forma manchas homogêneas, os 'vassorais')"
    },
    {
-    "fonte": 2760,
+    "fonte": 3183,
     "local": "Resumo e Discussão (surto em vacas Jersey em Capão do Leão, RS, 2016: 3 mortes em 16; necrose hepática; folhas no rúmen e planta no piquete)"
    },
    {
-    "fonte": 68,
+    "fonte": 89,
     "local": "ficha da espécie: planta marcada como tóxica; fruto venenoso por conter saponina; consultada em 23/12/2026"
    }
   ]
@@ -430,11 +453,11 @@
    "nota": "Tem folhas arroxeadas, que ficam verdes na sombra total; de semente, a cor das mudas varia bastante.",
    "citacoes": [
     {
-     "fonte": 2459,
+     "fonte": 2838,
      "local": "p. 3"
     },
     {
-     "fonte": 2038,
+     "fonte": 2362,
      "local": "descrição"
     }
    ]
@@ -445,7 +468,7 @@
    "nome": "vassourão",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     }
    ]
@@ -454,7 +477,7 @@
    "nome": "vassoura-ferro",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     }
    ]
@@ -463,7 +486,7 @@
    "nome": "vassoura-viscosa",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     }
    ]
@@ -472,11 +495,11 @@
    "nome": "vassourinha-vermelha",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "nomes populares"
     }
    ]
@@ -485,11 +508,11 @@
    "nome": "erva-de-veado",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "nomes populares"
     }
    ]
@@ -498,11 +521,11 @@
    "nome": "faxina-vermelha",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     },
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 146"
     }
    ]
@@ -511,7 +534,7 @@
    "nome": "faxinha-vermelha",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     }
    ]
@@ -520,7 +543,7 @@
    "nome": "vassoura",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     }
    ]
@@ -529,11 +552,11 @@
    "nome": "vassoura-do-campo",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     },
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "nomes populares"
     }
    ]
@@ -542,7 +565,7 @@
    "nome": "vassourinha-do-campo",
    "citacoes": [
     {
-     "fonte": 439,
+     "fonte": 536,
      "local": "p. 521"
     }
    ]
@@ -551,7 +574,7 @@
    "nome": "erva-de-caieiras",
    "citacoes": [
     {
-     "fonte": 1066,
+     "fonte": 1272,
      "local": "nomes populares"
     }
    ]

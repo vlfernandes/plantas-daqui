@@ -31,13 +31,13 @@
   "meia_sombra"
  ],
  "porte_m": 3.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -51,7 +51,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
@@ -136,39 +136,49 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 228,
+     "fonte": 291,
      "local": "resumo (experimento de campo: crescimento igual a pleno sol e com 40% de sombra, menor com 80% de sombra)"
     }
    ]
   },
   "rega": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "pouca",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 44,
+     "local": "The Basics, Water: Very Low"
+    }
+   ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Depois que a planta pega, aguenta a seca; uma rega por semana a deixa mais bonita.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 446,
+     "local": "Watering and feeding: tolera seca depois de estabelecida; rega semanal ajuda na aparência"
+    }
+   ]
   },
   "porte_m": {
    "valor": 3.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1340,
+     "fonte": 1585,
      "local": "p. 2 (arbusto com até 3 m de altura)"
     },
     {
-     "fonte": 29,
+     "fonte": 35,
      "local": "p. 2 (arbusto que pode atingir 3 m)"
     },
     {
-     "fonte": 2211,
+     "fonte": 2553,
      "local": "p. 19 (porte arbustivo, até 3 m)"
     },
     {
-     "fonte": 2352,
+     "fonte": 2715,
      "local": "descrição (3 a 10 pés, 0,9 a 3 m de altura; Texas)"
     }
    ]
@@ -179,9 +189,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "medio",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 44,
+     "local": "Growth Rate: Moderate"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -204,19 +219,37 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 446,
+     "local": "Recommended use: cerca-viva informal ou fundo de canteiro no jardim"
+    }
+   ]
   },
   "solo": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "vários tipos de solo",
+    "tolera solo pobre"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 446,
+     "local": "Soil requirements: cresce naturalmente em solo pobre; serve qualquer solo"
+    }
+   ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "drastica",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 446,
+     "local": "Pruning: aceita poda forte em qualquer época do ano; pode formar moitas densas"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -226,7 +259,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2184,
+     "fonte": 2521,
      "local": "resumo (sementes coletadas em março; estacas herbáceas enraizaram 95–96%)"
     }
    ]
@@ -244,11 +277,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 813,
+     "fonte": 938,
      "local": "p. 15 (floresce de agosto a fevereiro, citando Castro & Chemale 1995, RS)"
     },
     {
-     "fonte": 2211,
+     "fonte": 2553,
      "local": "p. 20 (floração de agosto a fevereiro, citando Santos 2007)"
     }
    ]
@@ -275,7 +308,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 367,
+     "fonte": 456,
      "local": "resumo e seção 3 (Resultados): A. gratissima classificada como 'flora conversível' para Apis mellifera, primavera e outono, Uruguai"
     }
    ]
@@ -286,9 +319,20 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 446,
+     "local": "Description: as flores atraem muitas espécies de borboletas"
+    },
+    {
+     "fonte": 44,
+     "local": "Wildlife: borboletas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -305,15 +349,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2211,
+    "fonte": 2553,
     "local": "p. 19 (ramos com espinhos)"
    },
    {
-    "fonte": 29,
+    "fonte": 35,
     "local": "p. 2 (pode apresentar espinhos)"
    },
    {
-    "fonte": 2352,
+    "fonte": 2715,
     "local": "seção de toxicidade (venenosa para cavalos, mulas e burros; experimentos de alimentação com fraqueza, falta de coordenação e prostração)"
    }
   ]
@@ -323,15 +367,15 @@
    "nome": "alfazema-do-brasil",
    "citacoes": [
     {
-     "fonte": 1336,
+     "fonte": 1580,
      "local": "p. 2"
     },
     {
-     "fonte": 2707,
+     "fonte": 3121,
      "local": "p. 1"
     },
     {
-     "fonte": 813,
+     "fonte": 938,
      "local": "p. 15"
     }
    ]
@@ -340,11 +384,11 @@
    "nome": "erva-de-nossa-senhora",
    "citacoes": [
     {
-     "fonte": 1336,
+     "fonte": 1580,
      "local": "p. 2"
     },
     {
-     "fonte": 813,
+     "fonte": 938,
      "local": "p. 15"
     }
    ]
@@ -353,11 +397,11 @@
    "nome": "erva-santa",
    "citacoes": [
     {
-     "fonte": 1336,
+     "fonte": 1580,
      "local": "p. 2"
     },
     {
-     "fonte": 813,
+     "fonte": 938,
      "local": "p. 15"
     }
    ]
@@ -366,7 +410,7 @@
    "nome": "erva-da-colônia",
    "citacoes": [
     {
-     "fonte": 813,
+     "fonte": 938,
      "local": "p. 15"
     }
    ]
@@ -375,7 +419,7 @@
    "nome": "erva-da-graça",
    "citacoes": [
     {
-     "fonte": 813,
+     "fonte": 938,
      "local": "p. 15"
     }
    ]
@@ -384,7 +428,7 @@
    "nome": "garupá",
    "citacoes": [
     {
-     "fonte": 1340,
+     "fonte": 1585,
      "local": "p. 3 do PDF: nome popular da espécie"
     }
    ]

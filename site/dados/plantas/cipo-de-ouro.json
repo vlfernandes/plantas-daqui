@@ -33,7 +33,7 @@
  "porte_m": null,
  "vaso_ou_chao": "chao",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -56,7 +56,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -135,11 +135,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 833,
+     "fonte": 961,
      "local": "texto sobre cultivo ao ar livre: pede lugar ensolarado"
     },
     {
-     "fonte": 1726,
+     "fonte": 2022,
      "local": "observações da coleta (24/01/2023, borda de mata na beira da praia): planta anotada em sol pleno"
     }
    ]
@@ -164,11 +164,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 102,
+     "fonte": 138,
      "local": "verbete S. ciliatum: planta que se enrola, indicada para treliça ao ar livre"
     },
     {
-     "fonte": 912,
+     "fonte": 1105,
      "local": "p. 162 (lista de trepadeiras, Malpighiaceae) e p. 145 (resumo: trepadeiras dependem de outros suportes para se sustentar)"
     }
    ]
@@ -203,7 +203,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 102,
+     "fonte": 138,
      "local": "verbete S. ciliatum: rende pouco em vaso e só vai bem plantada no chão"
     }
    ]
@@ -217,11 +217,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 833,
+     "fonte": 961,
      "local": "texto sobre cultivo ao ar livre: solo profundo e bem adubado"
     },
     {
-     "fonte": 102,
+     "fonte": 138,
      "local": "verbete S. ciliatum: solo aberto (solto), sobre o sul da Califórnia"
     }
    ]
@@ -238,11 +238,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 102,
+     "fonte": 138,
      "local": "verbete S. ciliatum: estacas de ramos formados no começo da estação"
     },
     {
-     "fonte": 833,
+     "fonte": 961,
      "local": "parágrafo sobre propagação: estacas de ramos meio maduros, em areia"
     }
    ]
@@ -265,15 +265,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 41,
+     "fonte": 53,
      "local": "p. 12, 'Phenology': coletada com flores o ano todo (tratamento do México, América Central e Caribe)"
     },
     {
-     "fonte": 833,
+     "fonte": 961,
      "local": "descrição: floresce mais ou menos o ano todo, com auge no fim do verão e no outono (cultivo no hemisfério norte)"
     },
     {
-     "fonte": 21,
+     "fonte": 26,
      "local": "espécie 7, 'Material selecionado': coletas com flores no Espírito Santo em janeiro, março, maio, setembro, outubro e novembro"
     }
    ]
@@ -296,7 +296,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 41,
+     "fonte": 53,
      "local": "p. 12, 'Phenology': coletada com frutos o ano todo (tratamento do México, América Central e Caribe)"
     }
    ]
@@ -311,19 +311,26 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 23/12/2026: Stigmaphyllon, o sinônimo Banisteria e a família Malpighiaceae ausentes"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 23/12/2026: Stigmaphyllon, Banisteria e Malpighiaceae ausentes"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Centris nitida (coleta óleo na flor)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 264,
+     "local": "texto e legendas: Centris nitida coleta óleo nas flores de Stigmaphyllon ciliatum em Sarasota, Flórida; abelha identificada por Sam Droege"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -346,11 +353,11 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1852,
+    "fonte": 2167,
     "local": "ficha da espécie: 'Endemicity: Introduced'; 'Pest status: Environmental Weed'"
    },
    {
-    "fonte": 41,
+    "fonte": 53,
     "local": "p. 12, 'Distribution' (naturalizada em Barbados) e p. 13 (aparentemente escapou do cultivo)"
    }
   ]
@@ -360,7 +367,7 @@
    "nome": "erva-de-passarinho",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 19446"
     }
    ]

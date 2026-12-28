@@ -42,7 +42,7 @@
  "aves": true,
  "beija_flor": true,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -61,7 +61,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -103,15 +103,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14), item 2.6.2 H. hirsuta: cultivada a pleno sol e em locais levemente sombreados"
     },
     {
-     "fonte": 1552,
+     "fonte": 1817,
      "local": "Light Preference: Full Sun, Semi-Shade (cultivar 'Chumaniana')"
     },
     {
-     "fonte": 1318,
+     "fonte": 1559,
      "local": "texto de cultivo: pleno sol ou lugar levemente sombreado"
     }
    ]
@@ -121,30 +121,35 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1318,
+     "fonte": 1559,
      "local": "texto de cultivo, sobre a espécie: rega regular e abundante no verão, sem encharcar; mais espaçada no inverno, deixando a terra secar em parte"
     },
     {
-     "fonte": 1552,
+     "fonte": 1817,
      "local": "Water Preference: Lots of Water, Moderate Water, Occasional Misting (cultivar 'Chumaniana')"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue com bastante água e só regue de novo quando a terra secar em parte, sem deixar água parada.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1559,
+     "local": "texto de cultivo: rega regular e abundante, deixando o substrato secar em parte antes de regar de novo, sem água parada"
+    }
+   ]
   },
   "porte_m": {
    "valor": 3.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14): 0,5 a 3,0 m de altura"
     },
     {
-     "fonte": 231,
+     "fonte": 294,
      "local": "p. 372 (PDF p. 6), descrição de H. hirsuta: 2 a 3 m"
     }
    ]
@@ -159,7 +164,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1925,
      "local": "descrição: helicônia de crescimento rápido, que se multiplica depressa pelos rizomas"
     }
    ]
@@ -189,11 +194,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1318,
+     "fonte": 1559,
      "local": "texto de cultivo: usada em parques e jardins, e adapta-se bem ao vaso, onde floresce com facilidade"
     },
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14): uso em jardins, sobretudo perto de riachos e espelhos de água (sustenta só chão)"
     }
    ]
@@ -207,11 +212,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1552,
+     "fonte": 1817,
      "local": "Rootzone Tolerance: Moist Soils, Well-Drained Soils, Fertile Loamy Soils"
     },
     {
-     "fonte": 1318,
+     "fonte": 1559,
      "local": "texto de cultivo: solo rico em matéria orgânica, que drena bem, sempre úmido e sem água parada (sustenta úmido e bem drenado)"
     }
    ]
@@ -229,11 +234,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1318,
+     "fonte": 1559,
      "local": "texto de cultivo: por semente e, mais fácil, por divisão dos rizomas"
     },
     {
-     "fonte": 1552,
+     "fonte": 1817,
      "local": "Propagation Method: Division (sustenta só divisão)"
     }
    ]
@@ -256,7 +261,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14): floresce o ano todo"
     }
    ]
@@ -276,11 +281,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas de plantas para cães e para gatos, consultadas em 23/12/2026: Heliconia e lobster claw ausentes"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Heliconia ausente"
     }
    ]
@@ -297,15 +302,26 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1048,
+     "fonte": 1252,
      "local": "p. 57 (PDF p. 61), Figura 40: flores retas como as de H. hirsuta são polinizadas por beija-flores de bico reto"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Saliana longirostris (Hesperiidae; a lagarta come as folhas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 370,
+     "local": "p. 38, S. longirostris, e legenda da Plate 65: lagarta achada em H. hirsuta e criada até adulta, em Trinidad; a espécie vai do México ao sul do Brasil"
+    },
+    {
+     "fonte": 2686,
+     "local": "p. 29 (PDF p. 3), S. longirostris: H. hirsuta como planta hospedeira, citando Cock 2003"
+    }
+   ]
   }
  },
  "alertas": {
@@ -319,11 +335,11 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     },
     {
-     "fonte": 548,
+     "fonte": 647,
      "local": "p. 12"
     }
    ]
@@ -333,11 +349,11 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     },
     {
-     "fonte": 548,
+     "fonte": 647,
      "local": "p. 12, como 'Darrel'"
     }
    ]
@@ -347,11 +363,11 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     },
     {
-     "fonte": 548,
+     "fonte": 647,
      "local": "p. 12"
     }
    ]
@@ -361,11 +377,11 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     },
     {
-     "fonte": 548,
+     "fonte": 647,
      "local": "p. 12"
     }
    ]
@@ -375,11 +391,11 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     },
     {
-     "fonte": 548,
+     "fonte": 647,
      "local": "p. 12"
     }
    ]
@@ -389,11 +405,11 @@
    "nota": "Até 2 m, com brácteas amarelas na base e vermelhas na ponta.",
    "citacoes": [
     {
-     "fonte": 1552,
+     "fonte": 1817,
      "local": "Growth Form e Flowers"
     },
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14), como 'Chamaniana'"
     }
    ]
@@ -403,7 +419,7 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     }
    ]
@@ -413,7 +429,7 @@
    "nota": "Citada como cultivar comercial da espécie.",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 18 (PDF p. 14)"
     }
    ]
@@ -424,7 +440,7 @@
    "nome": "bananeirinha-falsa",
    "citacoes": [
     {
-     "fonte": 2704,
+     "fonte": 3118,
      "local": "nome comum na etiqueta: 'Bananeirinha falsa' (Linhares, ES, 2001)"
     }
    ]
@@ -433,7 +449,7 @@
    "nome": "helicônia",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 34634"
     }
    ]
@@ -442,7 +458,7 @@
    "nome": "pacová",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 34634"
     }
    ]
@@ -451,7 +467,7 @@
    "nome": "banana-de-macaco",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 34634"
     }
    ]
@@ -460,7 +476,7 @@
    "nome": "caeté-pacová",
    "citacoes": [
     {
-     "fonte": 2404,
+     "fonte": 2773,
      "local": "nome popular na etiqueta: 'Caeté-Paková' (Guaíra, PR, 1979)"
     }
    ]

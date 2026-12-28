@@ -49,10 +49,10 @@
  "porte_m": 14.0,
  "vaso_ou_chao": "ambos",
  "frutifera": true,
- "abelhas": false,
- "aves": false,
+ "abelhas": true,
+ "aves": true,
  "beija_flor": false,
- "outras_aves": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [
@@ -66,7 +66,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 1,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -149,35 +149,53 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1578,
+     "fonte": 1846,
      "local": "seção Plant Care and Propagation, Light Preference: Semi-Shade, Full Sun (consultado em 21/12/2026)"
     },
     {
-     "fonte": 1443,
+     "fonte": 1696,
      "local": "Light: Partial Shade (sol direto 2-6 h por dia); tags 'partial shade tolerant', 'shade tolerant' (consultado em 21/12/2026)"
     }
    ]
   },
   "rega": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "media",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1939,
+     "local": "Water and Humidity, para planta em vaso dentro de casa: rotina de umidade moderada; deixar a terra quase secar entre as regas, sem secar as raízes"
+    },
+    {
+     "fonte": 1696,
+     "local": "descrição, para planta em vaso: prefere terra úmida e bem drenada; não tolera água parada"
+    }
+   ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Em vaso: regue bem quando a terra estiver quase seca e tire a água do pratinho. Não deixe a raiz secar.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1939,
+     "local": "Water and Humidity, para planta em vaso: regar a fundo, tirar a água do prato e deixar a terra quase secar entre as regas, sem secar as raízes"
+    },
+    {
+     "fonte": 1696,
+     "local": "descrição e problemas, para planta em vaso: água parada apodrece a raiz; as folhas podem cair se a terra seca demais (não diz quando regar)"
+    }
+   ]
   },
   "porte_m": {
    "valor": 14.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo I (espécies para arborização de calçada), Consagradas, Porte Médio, p. 68 impressa (PDF p. 66): Pachira aquatica, Monguba, 6-14 m (usado o limite superior); tabela de características, Médio Porte, p. 94 impressa (PDF p. 92): 6-14 m, tronco 40-80 cm, copa globosa, perenifólia"
     },
     {
-     "fonte": 2228,
+     "fonte": 2574,
      "local": "p. 892 (PDF p. 3), Introdução: árvore perenifólia de copa densa, 6-14 m de altura, usada na arborização urbana de várias cidades"
     }
    ]
@@ -192,7 +210,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1578,
+     "fonte": 1846,
      "local": "seção Classifications and Characteristics, Growth Rate: Moderate (consultado em 21/12/2026)"
     }
    ]
@@ -202,15 +220,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2175,
+     "fonte": 2512,
      "local": "PDF p. 139: não deve ser plantada em vias públicas, pelas raízes agressivas"
     },
     {
-     "fonte": 224,
+     "fonte": 285,
      "local": "p. 51 do PDF: não recomendada em calçadas, pelas raízes e pelos frutos grandes e pesados"
     },
     {
-     "fonte": 886,
+     "fonte": 1074,
      "local": "Anexo I, p. 20: espécie não indicada para logradouros públicos"
     }
    ]
@@ -220,11 +238,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Tabela 02 (porte da árvore de acordo com o tipo de rede elétrica), p. 27 impressa (PDF p. 25): sob rede convencional ou compacta não isolada só porte G ou P; médio porte (M) só com rede ausente ou compacta isolada; a espécie está só na Tabela 05 (Médio Porte), p. 32-33 impressas (PDF p. 30-31)"
     },
     {
-     "fonte": 295,
+     "fonte": 366,
      "local": "PDF p. 3: coluna de fiação nas calçadas: sem"
     }
    ]
@@ -234,11 +252,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2175,
+     "fonte": 2512,
      "local": "PDF p. 139: Pachira aquatica entre as árvores com sistema radicular agressivo, que arrebentam passeios"
     },
     {
-     "fonte": 224,
+     "fonte": 285,
      "local": "PDF p. 51: não recomendada; o crescimento lateral das raízes pode danificar calçadas"
     }
    ]
@@ -248,11 +266,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2175,
+     "fonte": 2512,
      "local": "PDF p. 139: Pachira aquatica entre as árvores com sistema radicular agressivo, que arrebentam passeios"
     },
     {
-     "fonte": 224,
+     "fonte": 285,
      "local": "PDF p. 51: não recomendada; o crescimento lateral das raízes pode danificar calçadas"
     }
    ]
@@ -262,11 +280,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1578,
+     "fonte": 1846,
      "local": "seção Landscaping Features, Landscape Uses: Container Planting, Indoor Plant, General, Riverine, Shade Providing Tree / Palm (consultado em 21/12/2026)"
     },
     {
-     "fonte": 1443,
+     "fonte": 1696,
      "local": "Landscape Location: Container, Houseplants; Design Feature: Shade Tree, Street Tree; árvore cultivada chega a ~30 ft (consultado em 21/12/2026)"
     }
    ]
@@ -278,23 +296,32 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "tabela de características, Médio Porte, p. 95 impressa (PDF p. 93): condição de umidade do solo 'higrófita' (linha alinhada à da Pachira aquatica da p. 94 impressa pelas coordenadas do texto)"
     },
     {
-     "fonte": 1578,
+     "fonte": 1846,
      "local": "seção Plant Care and Propagation: Water Preference Moderate Water, Lots of Water; Rootzone Tolerance: Waterlogged Soils (consultado em 21/12/2026)"
     },
     {
-     "fonte": 1443,
+     "fonte": 1696,
      "local": "Soil Drainage: Good Drainage, Moist; Landscape Theme: Rain Garden; tolera solo úmido (consultado em 21/12/2026)"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "leve",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2409,
+     "local": "Pruning: cortar os ramos quando preciso para controlar o tamanho (planta cultivada dentro de casa)"
+    },
+    {
+     "fonte": 1939,
+     "local": "Pruning, para planta em vaso dentro de casa: tirar ramos mortos a qualquer hora; poda anual ajuda a manter forma e tamanho, sem tirar mais da metade de um ramo"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -304,19 +331,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1678,
+     "fonte": 1957,
      "local": "p. 841 (PDF p. 2), Resultados: sementes germinam a partir do 3º dia e emergem em média aos 12 dias"
     },
     {
-     "fonte": 2228,
+     "fonte": 2574,
      "local": "Material e métodos e Resultados (PDF p. 4-7): germinação de sementes e fases da plântula"
     },
     {
-     "fonte": 1578,
+     "fonte": 1846,
      "local": "seção Plant Care and Propagation, Propagation Method: Seed, Stem Cutting (consultado em 21/12/2026)"
     },
     {
-     "fonte": 1443,
+     "fonte": 1696,
      "local": "Propagation: Seed, Stem Cutting (softwood), Layering (consultado em 21/12/2026)"
     }
    ]
@@ -330,7 +357,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "tabela de características, Médio Porte, p. 95 impressa (PDF p. 93): época de floração set-nov (São Paulo); flores cremes e avermelhadas na p. 94 impressa"
     }
    ]
@@ -344,7 +371,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "tabela de características, Médio Porte, p. 95 impressa (PDF p. 93): frutificação 'atrai fauna', época abr-jun (São Paulo)"
     }
    ]
@@ -354,15 +381,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2228,
+     "fonte": 2574,
      "local": "p. 891-892 (PDF p. 2-3), Resumo e Introdução: 'frutífera'; castanhas consumidas in natura, mas em geral torradas"
     },
     {
-     "fonte": 1578,
+     "fonte": 1846,
      "local": "seção Description and Ethnobotany: sementes comestíveis cozidas, fritas ou torradas (consultado em 21/12/2026)"
     },
     {
-     "fonte": 1443,
+     "fonte": 1696,
      "local": "Edibility: sementes cruas, fritas ou torradas, ou moídas em farinha (consultado em 21/12/2026)"
     }
    ]
@@ -372,20 +399,39 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1443,
+     "fonte": 1696,
      "local": "Poison Severity: Low; Poison Symptoms: desconforto gastrointestinal leve a moderado em gatos; Problems: 'Problem for Cats' (consultado em 21/12/2026)"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (coletam pólen nas flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 58,
+     "local": "PDF p. 9: abelhas coletando pólen das anteras durante o dia, Amazônia Oriental"
+    }
+   ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; come sementes e flores)",
+    "Psittacara leucophthalmus (periquitão; a fonte não diz que parte come)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2150,
+     "local": "PDF p. 31, Tabela 1: B. chiriri comeu sementes e flores ou botões de Pachira aquatica em praças de Uberlândia"
+    },
+    {
+     "fonte": 2149,
+     "local": "Tabela 1: Pachira aquatica com 47 registros de B. chiriri e 15 de P. leucophthalmus, São Carlos"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -410,27 +456,27 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1675,
+    "fonte": 1954,
     "local": "resumo: cinco de seis ratos alimentados com a semente crua morreram em 6 a 8 dias"
    },
    {
-    "fonte": 1443,
+    "fonte": 1696,
     "local": "Poison Part: Seeds; ácidos graxos ciclopropenoides, possivelmente tóxicos e cancerígenos; diz que algumas fontes consideram as sementes tóxicas e aconselha pesquisar antes de comer"
    },
    {
-    "fonte": 1578,
+    "fonte": 1846,
     "local": "seção Description and Ethnobotany: sementes comestíveis cozidas, fritas ou torradas"
    },
    {
-    "fonte": 2175,
+    "fonte": 2512,
     "local": "PDF p. 139: não deve ser plantada em vias públicas, raízes agressivas e frutos grandes"
    },
    {
-    "fonte": 224,
+    "fonte": 285,
     "local": "p. 51 do PDF: raízes laterais e frutos grandes, lenhosos e pesados"
    },
    {
-    "fonte": 886,
+    "fonte": 1074,
     "local": "Anexo I, p. 20: suscetível ao ataque do besouro Euchroma gigantea"
    }
   ]
@@ -441,7 +487,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 49443"
     }
    ]
@@ -452,11 +498,11 @@
    "nome": "monguba",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "p. 30, 66 e 92"
     },
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "p. 58"
     }
    ]

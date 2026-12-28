@@ -30,13 +30,13 @@
   "meia_sombra"
  ],
  "porte_m": 16.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": true,
- "abelhas": false,
+ "abelhas": true,
  "aves": true,
  "beija_flor": false,
  "outras_aves": true,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -55,7 +55,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 6,
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
@@ -127,11 +127,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1307,
+     "fonte": 1540,
      "local": "Introduction: espécie adaptada a alta radiação solar (cultivo em campo, IAC, Campinas)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 482, ficha Syagrus oleracea, Plantio: tolerância à sombra parcial (também na tabela de atributos, p. 811)"
     }
    ]
@@ -151,7 +151,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II (área interna), tabela de palmeiras, p. 118 impressa (PDF p. 116): Syagrus oleraceae, palmito amargoso, altura 8-16 m, diâmetro do caule 15-30 cm (linha cinza = nativa de outros biomas brasileiros, legenda p. 79)"
     }
    ]
@@ -166,7 +166,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 482, ficha Syagrus oleracea, Plantio: velocidade relativa de crescimento lento (também na tabela de atributos, p. 811)"
     }
    ]
@@ -176,7 +176,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II 'espécies indicadas para a arborização de área interna' (espécies que não estavam na lista para passeio público), p. 79 impressa (PDF p. 77), e tabela de palmeiras, p. 118 impressa (PDF p. 116): Syagrus oleraceae"
     }
    ]
@@ -186,7 +186,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 224,
+     "fonte": 285,
      "local": "p. 27 do PDF: não plantar em calçada sob rede elétrica aérea"
     }
    ]
@@ -202,9 +202,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2057,
+     "local": "PDF p. 338: uso no paisagismo de parques, avenidas e jardins"
+    },
+    {
+     "fonte": 452,
+     "local": "PDF p. 73–74: plantada nos quintais, em volta da casa, para fazer sombra"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -214,7 +223,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 482, ficha Syagrus oleracea, Plantio: solo ou substrato bem-drenado fértil (tabela de atributos, p. 811: BDF)"
     }
    ]
@@ -231,15 +240,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "cap. Syagrus oleracea, Propagação, p. 339 impressa (PDF p. 340): semeadura direta no campo ou formação de mudas em sacos plásticos; p. 338: germinação inferior a 60%, emergência em até 120 dias; p. 341: a planta não rebrota nem perfilha"
     },
     {
-     "fonte": 659,
+     "fonte": 758,
      "local": "p. 116 impressa (PDF p. 118), ficha 84 Gueroba: semeadura em sementeira de areia; germinação a partir de 40-75 dias, até 50%; mudas prontas em 6 a 8 meses; recomendada para semeadura direta"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 482, ficha Syagrus oleracea: plantio por mudas ou semeadura direta; germinação 20% a 49%, lenta"
     }
    ]
@@ -262,7 +271,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "cap. Syagrus oleracea, Aspectos ecológicos, p. 338 impressa (PDF p. 339): floração feminina o ano todo no sudoeste de Goiás (Nunes, 2010), e floração o ano todo segundo Bovi (2000)"
     }
    ]
@@ -279,15 +288,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 659,
+     "fonte": 758,
      "local": "p. 116 impressa (PDF p. 118), ficha 84 Gueroba: coletar frutos de novembro a fevereiro, época de frutificação (viveiro da Embrapa Cerrados, DF)"
     },
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, Palmeiras, p. 119 impressa (PDF p. 117), época de frutificação: out-fev (São Paulo)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "PDF p. 811, tabela de atributos: coleta de sementes de setembro a novembro (Cerrado)"
     }
    ]
@@ -297,11 +306,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "cap. Syagrus oleracea, Alimentar, p. 335 impressa (PDF p. 336): além do palmito, os frutos são consumidos e a amêndoa vira o 'doce de taia'; Tabela 4 (polpa e amêndoa); também cap. 5, Tabela 1, p. 116 impressa (tradicionalmente consumida no Centro-Oeste) e Tabela 2, p. 117 impressa (priorizada)"
     },
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, Palmeiras, p. 119 impressa (PDF p. 117), coluna Frutificação: alimentação humana"
     }
    ]
@@ -312,26 +321,52 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
-  },
-  "aves": {
    "valor": [
-    "araras"
+    "Scaptotrigona sp. (mandaguari e bijuí)",
+    "Tetragona sp. (borá)",
+    "Tetragonisca angustula (jataí)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 452,
+     "local": "PDF p. 50: flores muito visitadas por mandaguari e bijuí (Scaptotrigona sp.), borá (Tetragona sp.) e jataí (Tetragonisca angustula), em Buriti de Goiás"
+    }
+   ]
+  },
+  "aves": {
+   "valor": [
+    "Ara ararauna (arara-canindé; come os cocos e as flores)",
+    "Ara sp. (arara-vermelha; come os cocos e as flores)",
+    "Pionus sp. (maitacas; comem os cocos e as flores)",
+    "Amazona sp. (papagaios; comem os cocos)",
+    "periquitos (comem os cocos e as flores)",
+    "Cariama cristata (seriema; come os cocos caídos)",
+    "Rhynchotus sp. (perdiz; come os cocos caídos)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 734,
      "local": "p. 482, ficha Syagrus oleracea, Identificação: dispersão por mamíferos e araras"
+    },
+    {
+     "fonte": 452,
+     "local": "PDF p. 50: periquitos, araras (Ara sp.) e maritacas (Pionus sp.) comem as flores; p. 58–59: araras, maritacas, papagaios (Amazona sp.) e periquitos comem os cocos; seriema (Cariama cristata) e perdiz (Rhynchotus sp.) comem os caídos. Relatos de agricultores de Buriti de Goiás. A arara vermelha está como Ara macao, só pela cor, e ficou como Ara sp."
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Brassolis sophorae (a lagarta come as folhas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 452,
+     "local": "PDF p. 66: lagarta que come as folhas da gueroba, identificada como Brassolis sophorae (citando Nogueira et al., 2005)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -344,11 +379,11 @@
    "nome": "palmito-amargoso",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 482"
     }
    ]
@@ -357,7 +392,7 @@
    "nome": "coco-amargoso",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     }
    ]
@@ -366,7 +401,7 @@
    "nome": "coco-babão",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     }
    ]
@@ -375,7 +410,7 @@
    "nome": "coco-catolé",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     }
    ]
@@ -384,7 +419,7 @@
    "nome": "catolé",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     }
    ]
@@ -393,7 +428,7 @@
    "nome": "guarirova",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     }
    ]
@@ -402,7 +437,7 @@
    "nome": "pati-amargoso",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 333"
     }
    ]
@@ -411,7 +446,7 @@
    "nome": "gabiroba",
    "citacoes": [
     {
-     "fonte": 1000,
+     "fonte": 1199,
      "local": "p. 59"
     }
    ]
@@ -420,7 +455,7 @@
    "nome": "guabiroba",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 39501"
     }
    ]

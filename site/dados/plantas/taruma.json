@@ -41,7 +41,7 @@
  "aves": true,
  "beija_flor": false,
  "outras_aves": true,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -53,7 +53,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 5,
+ "fauna": 6,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -133,19 +133,19 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1900,
+     "fonte": 2220,
      "local": "etiqueta de coleta (observações): arvoreta de 5 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1885,
+     "fonte": 2205,
      "local": "etiqueta de coleta (observações): árvore heliófila (planta de sol), cerca de 14 m (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1901,
+     "fonte": 2221,
      "local": "etiqueta de coleta (observações): árvore de 7 m, semi-heliófila, isto é, de sol parcial (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1891,
+     "fonte": 2211,
      "local": "etiqueta de coleta (observações): árvore de cerca de 12 m, semi-ciófila, isto é, de meia-sombra (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -165,11 +165,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): árvore até 20 m de altura (altura na natureza)"
     },
     {
-     "fonte": 213,
+     "fonte": 271,
      "local": "p. 146 (PDF p. 2), Introdução: árvore com, em média, 10–20 m de altura (cita Lorenzi 2002, Corrêa 1984, Almeida 1998)"
     }
    ]
@@ -217,15 +217,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): ocorre em solos arenosos ou argilosos, em mata ciliar inundável; tolera cheia rápida e água corrente"
     },
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 32, Tabela 1 (Lamiaceae, Vitex cymosa, 'tarumeiro'): solos arenosos ou argilosos, mata ciliar inundável (dado vindo de Pott e Pott 1994, letra c)"
     },
     {
-     "fonte": 2136,
+     "fonte": 2473,
      "local": "p. 4 (PDF p. 13), Introdução: V. cymosa coloniza florestas de várzea baixa da Amazônia e é bem tolerante ao alagamento (só confirma 'tolera alagamento', não o tipo de solo)"
     }
    ]
@@ -242,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): 'Cultivo por semente'"
     }
    ]
@@ -258,15 +258,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): floração set–nov, com a árvore sem folhas"
     },
     {
-     "fonte": 213,
+     "fonte": 271,
      "local": "p. 146 (PDF p. 2), Introdução: floresce de setembro a novembro, sem folhas"
     },
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 32, Tabela 1 (Lamiaceae, Vitex cymosa, 'tarumeiro'): floração jul–nov no Pantanal (jul–ago só nos dados de Donatti e col., letra f)"
     }
    ]
@@ -281,15 +281,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): fruto nov–fev"
     },
     {
-     "fonte": 213,
+     "fonte": 271,
      "local": "p. 146 (PDF p. 2), Introdução: frutos amadurecem entre novembro e janeiro"
     },
     {
-     "fonte": 622,
+     "fonte": 721,
      "local": "p. 25 (lista de novembro) e p. 27 (lista de dezembro): Vitex cymosa (tarumã) com frutos e sementes maduros (Pantanal)"
     }
    ]
@@ -299,11 +299,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): 'Fruto comestível'"
     },
     {
-     "fonte": 213,
+     "fonte": 271,
      "local": "p. 146 (PDF p. 2), Introdução: frutos comestíveis, consumidos in natura ou em geleias e licores"
     }
    ]
@@ -315,17 +315,26 @@
   },
   "abelhas": {
    "valor": [
-    "abelhas (espécies não identificadas nas fontes)"
+    "Apis mellifera (abelha-europeia)",
+    "Bombus sp. (mamangava)",
+    "Centris sp.",
+    "Plebeia sp. (mirim)",
+    "Tetragonisca fiebrigi (jataí)",
+    "Trigona sp."
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): 'Importante apícola', confirmado por análise de pólen em mel"
     },
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 32, Tabela 1 (Lamiaceae, Vitex cymosa, 'tarumeiro'): listada como espécie apícola do Pantanal"
+    },
+    {
+     "fonte": 2717,
+     "local": "Tabla 3: visitantes das flores de Vitex cymosa em Mariano Roque Alonso, Paraguai"
     }
    ]
   },
@@ -336,19 +345,26 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): fruto comido por lobinho, porco, aves e peixes"
     },
     {
-     "fonte": 213,
+     "fonte": 271,
      "local": "p. 146 (PDF p. 2), Introdução: frutos muito procurados por animais, aves e peixes"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas das famílias Hesperiidae e Nymphalidae (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2717,
+     "local": "Tabla 3: duas espécies de Hesperiidae e uma de Nymphalidae, em Mariano Roque Alonso, Paraguai"
+    }
+   ]
   }
  },
  "alertas": {
@@ -361,7 +377,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 628,
+    "fonte": 727,
     "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): 'O fruto, de cheiro forte, que se sente à distância'"
    }
   ]
@@ -371,7 +387,7 @@
    "nome": "tarumã",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 311 do PDF: nome popular da espécie"
     }
    ]

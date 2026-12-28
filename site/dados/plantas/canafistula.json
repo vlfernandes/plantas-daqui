@@ -38,13 +38,13 @@
   "sol_pleno"
  ],
  "porte_m": 25.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
- "aves": false,
+ "aves": true,
  "beija_flor": false,
- "outras_aves": false,
- "borboletas": false,
+ "outras_aves": true,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -63,7 +63,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -147,11 +147,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 290, Características Silviculturais — heliófila, plantio a pleno sol"
     },
     {
-     "fonte": 1065,
+     "fonte": 1271,
      "local": "PDF da ficha, p. 3 — exigente em luz"
     }
    ]
@@ -171,11 +171,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "pdf p. 102 — 15-25 m"
     },
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "pdf p. 7, árvores para áreas livres — grande (15-25 m)"
     }
    ]
@@ -190,11 +190,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 290, Crescimento e Produção"
     },
     {
-     "fonte": 1065,
+     "fonte": 1271,
      "local": "PDF da ficha, p. 1 — velocidade de desenvolvimento rápida"
     }
    ]
@@ -204,11 +204,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo V (PDF p. 10): espécie arbórea não recomendada: inadequada, galho quebradiço"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 292, Paisagístico — não indicada para arborização urbana por causa do porte"
     }
    ]
@@ -218,27 +218,32 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 349,
+     "fonte": 433,
      "local": "pdf p. 154, Tabela 31 — onde há fiação, só espécies de pequeno porte; a canafístula é de porte grande (pdf p. 143, Quadro 6)"
     },
     {
-     "fonte": 1989,
+     "fonte": 2310,
      "local": "Anexo II, Tabela 3 (grande porte), PDF p. 50: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
     },
     {
-     "fonte": 225,
+     "fonte": 286,
      "local": "p. 20 a 23: Tabela 1, porte grande, e Figura 10: sob a rede comum, só pequeno porte"
     },
     {
-     "fonte": 343,
+     "fonte": 423,
      "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
     }
    ]
   },
   "raiz": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "precisa_de_espaco",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 289,
+     "local": "seção Considerations (Peltophorum dubium): raízes em geral superficiais, madeira quebradiça, pouca resistência a vento forte; cautela ao plantar perto de construções, carros e pessoas"
+    }
+   ]
   },
   "raiz_texto": {
    "valor": null,
@@ -246,9 +251,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 531,
+     "local": "PDF p. 292, Paisagístico: praças, parques e jardins"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -259,11 +269,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 288, Solos — fertilidade média a alta, boa drenagem; evitar solos rasos, pedregosos ou muito úmidos"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "pdf p. 634 — solo fértil e bem drenado"
     }
    ]
@@ -273,7 +283,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 290, Hábito — poda corretiva e desramas periódicas"
     }
    ]
@@ -286,11 +296,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 289 — sementes (com dormência) e estacas de raiz"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "pdf p. 634 — também por propagação vegetativa"
     }
    ]
@@ -313,7 +323,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 286 — setembro a março em SP, outubro a março no RJ e em SC, dezembro a março no RS e no PR; março a agosto em PE"
     }
    ]
@@ -333,7 +343,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 286 — abril a outubro no RS, abril a agosto no PR, junho a agosto em SC, maio a dezembro em SP"
     }
    ]
@@ -348,11 +358,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas de plantas tóxicas para cães e para gatos, consultadas em 23/12/2026: espécie e gênero Peltophorum ausentes"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: espécie e gênero Peltophorum ausentes"
     }
    ]
@@ -365,25 +375,67 @@
     "Trigona spinipes (irapuá)",
     "Geotrigona mombuca",
     "Scaptotrigona depilis",
-    "Apis mellifera (abelha-europeia)"
+    "Apis mellifera (abelha-europeia)",
+    "Centris sp.",
+    "Epicharis sp.",
+    "Exomalopsis sp.",
+    "Mesoplia sp.",
+    "Melissoptila sp.",
+    "Thygater analis",
+    "Eufriesea sp.",
+    "Plebeia catamarcensis",
+    "Ceratina sp.",
+    "Augochloropsis sp.",
+    "Augochlorella sp.",
+    "Augochlora sp.",
+    "Pseudaugochlora sp.",
+    "Megachile sp.",
+    "Coelioxys sp.",
+    "Eulaema nigrita",
+    "Euglossa cordata",
+    "Exaerete smaragdina",
+    "Centris analis",
+    "Diadasina sp."
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2446,
+     "fonte": 2822,
      "local": "pdf pp. 6-7 e 16 — visitantes das flores em Dourados, MS; as três primeiras são os polinizadores legítimos"
+    },
+    {
+     "fonte": 2822,
+     "local": "PDF p. 35 e 36, Tabela IV: abelhas coletadas nas flores"
+    },
+    {
+     "fonte": 124,
+     "local": "registros de Peltophorum dubium em Araras e Ribeirão Preto (SP): Eulaema nigrita, Euglossa cordata, Exaerete smaragdina, Diadasina sp. e Centris analis"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Pionus maximiliani (maitaca-verde), abre a vagem e come a semente"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 288,
+     "local": "PDF p. 1 a 3 e 5: coluna assinada por Marcos Rodrigues, doutor em zoologia e professor da UFMG; bando de maitacas em duas árvores do jardim dele, em Minas Gerais"
+    }
+   ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2822,
+     "local": "PDF p. 15, 27 e 33 (Tabela II): borboletas coletadas nas flores em Dourados (MS)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -396,15 +448,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 434,
+    "fonte": 531,
     "local": "pdf p. 292, Paisagístico — não indicada para arborização urbana por causa do porte"
    },
    {
-    "fonte": 329,
+    "fonte": 406,
     "local": "pdf p. 20 — 20 m, para praças e parques"
    },
    {
-    "fonte": 1114,
+    "fonte": 1327,
     "local": "Anexo V (PDF p. 10), item 22: inadequada, galho quebradiço"
    }
   ]
@@ -414,15 +466,15 @@
    "nome": "acácia-amarela",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "pdf p. 634"
     },
     {
-     "fonte": 1065,
+     "fonte": 1271,
      "local": "PDF da ficha, p. 1"
     }
    ]
@@ -431,7 +483,7 @@
    "nome": "amendoim",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -440,7 +492,7 @@
    "nome": "amendoim-falso",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -449,7 +501,7 @@
    "nome": "amendoim-bravo",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -458,7 +510,7 @@
    "nome": "angico-bravo",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -467,7 +519,7 @@
    "nome": "angico",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -476,7 +528,7 @@
    "nome": "angico-amarelo",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -485,7 +537,7 @@
    "nome": "angico-cangalha",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -494,7 +546,7 @@
    "nome": "angico-vermelho",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -503,7 +555,7 @@
    "nome": "camurça",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -512,7 +564,7 @@
    "nome": "curucaia",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -521,7 +573,7 @@
    "nome": "monjoleiro",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -530,7 +582,7 @@
    "nome": "pororoca",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -539,7 +591,7 @@
    "nome": "barbatimão",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -548,7 +600,7 @@
    "nome": "cambuí",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -557,7 +609,7 @@
    "nome": "favinha",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -566,7 +618,7 @@
    "nome": "canela-de-veado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -575,7 +627,7 @@
    "nome": "caobi",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -584,11 +636,11 @@
    "nome": "cássia-amarela",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "pdf p. 507"
     }
    ]
@@ -597,11 +649,11 @@
    "nome": "faveiro",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     },
     {
-     "fonte": 1065,
+     "fonte": 1271,
      "local": "PDF da ficha, p. 1"
     }
    ]
@@ -610,7 +662,7 @@
    "nome": "jacarandá-de-flor-amarela",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -619,7 +671,7 @@
    "nome": "madeira-nova",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -628,7 +680,7 @@
    "nome": "pau-vermelho",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -637,7 +689,7 @@
    "nome": "tamboril",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -646,7 +698,7 @@
    "nome": "tamboril-branco",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]
@@ -655,7 +707,7 @@
    "nome": "tamburi",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "pdf p. 285"
     }
    ]

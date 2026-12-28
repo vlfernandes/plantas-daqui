@@ -23,7 +23,7 @@
   "meia_sombra"
  ],
  "porte_m": 4.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": false,
@@ -32,7 +32,8 @@
  "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
-  "pessoas"
+  "pessoas",
+  "pets"
  ],
  "flor": [
   1,
@@ -132,19 +133,24 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648, ficha Senna alata, Plantio: 'Tolerância à sombra: Parcial'; também na tabela de atributos, p. 821 (Sombra: Parcial)"
     },
     {
-     "fonte": 1746,
+     "fonte": 2048,
      "local": "seção Habitat/ecology: cresce melhor em locais ensolarados e solos úmidos (citando Weber, 2003); prefere áreas abertas e sol"
     }
    ]
   },
   "rega": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "media",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1877,
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+    }
+   ]
   },
   "rega_quando": {
    "valor": null,
@@ -156,7 +162,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 199 (impressa p. 202), tabela descritiva das espécies: Senna alata, matapasto grande, altura até 4 m ('arvoreta de até 4 m de altura'); na matriz de seleção, classificada como de altura pequena (menos de 6 m), Tabela 3, PDF p. 61"
     }
    ]
@@ -171,11 +177,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648, Plantio: 'Velocidade relativa de crescimento: Rápido'; também na tabela de atributos, p. 821"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 73, Tabela 7: entre as 40 espécies avaliadas pela matriz de seleção como de rápido crescimento (incremento em altura acima de 1 m/ano)"
     }
    ]
@@ -190,7 +196,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
     }
    ]
@@ -206,9 +212,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1801,
+     "local": "Sun and soil needs: vai melhor plantada direto no chão"
+    },
+    {
+     "fonte": 1877,
+     "local": "Landscape Uses: parques, jardins e jardins pequenos"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -218,29 +233,43 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648, Plantio: 'Solo ou substrato: Bem-drenado fértil'"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "drastica",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1801,
+     "local": "Growing: precisa de poda forte e regular; a poda controla o tamanho e areja a planta"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
-    "semente"
+    "semente",
+    "estaquia"
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648, Sementes e Plantio: plantio por mudas ou semeadura direta; semear em sementeira para repicagem, ou a lanço no campo"
     },
     {
-     "fonte": 1746,
+     "fonte": 2048,
      "local": "seção Propagation: por sementes, dispersas pela água ou por animais (citando Csurhes & Edwards, 1998)"
+    },
+    {
+     "fonte": 1801,
+     "local": "Propagation: semente ou estaca lenhosa com hormônio de enraizamento"
+    },
+    {
+     "fonte": 1877,
+     "local": "Cultivation: semente, divisão ou estaca semilenhosa"
     }
    ]
   },
@@ -259,7 +288,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 30, Tabela 1 (Pantanal): S. alata, mata-pasto, floração em jan–jun e out–dez"
     }
    ]
@@ -273,7 +302,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 821, tabela de atributos: coleta de sementes de julho a setembro (Cerrado)"
     }
    ]
@@ -295,11 +324,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648, Identificação: 'Polinização: Abelhas'"
     },
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 30, Tabela 1: S. alata (mata-pasto) na lista de espécies apícolas do Pantanal"
     }
    ]
@@ -316,7 +345,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2466,
+     "fonte": 2848,
      "local": "seção Hosts: Senna alata (candlestick plant) entre as plantas hospedeiras das lagartas (lista de espécies introduzidas na Flórida); seção Distribution: a borboleta ocorre do sul dos EUA até a Argentina"
     }
    ]
@@ -342,25 +371,40 @@
    {
     "tipo": "outro",
     "texto": "Tem raízes superficiais; o guia de arborização que registra isso lembra que esse tipo de raiz pode estragar calçadas, encanamentos e muros próximos."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Pode ser venenosa para animais de criação, aves e peixes, segundo uma base da FAO; outra fonte fala sobretudo em cabras. Nenhuma das duas descreve um caso.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1746,
+    "fonte": 2048,
     "local": "seções Risk assessment (Austrália: Reject; Pacífico: High risk), Habitat/ecology (forma moitas densas onde é invasora e sombreia as nativas; erva daninha agrícola; forma touceiras densas em pastos no Havaí), Presence (citada como invasora no Território do Norte e em Queensland, Austrália, e em ilhas do Pacífico, como Rarotonga) e Native range"
    },
    {
-    "fonte": 2460,
+    "fonte": 2839,
     "local": "seção Introduced Host Species: candlestick plant, Senna alata, 'should not be planted' e plantas existentes devem ser manejadas para evitar que escapem (avaliação UF/IFAS de plantas não nativas)"
    },
    {
-    "fonte": 628,
+    "fonte": 727,
     "local": "p. 141 impressa (marcador de página 139 do texto): mata-pasto, 'Invasora de pastagem'; semente produzida em grande quantidade fica anos submersa até nova seca; raiz 'purgante violento', folha jovem e semente purgantes, suspeita de abortiva"
    },
    {
-    "fonte": 884,
+    "fonte": 1072,
     "local": "PDF p. 82, Tabela 13: entre as nove espécies da matriz de seleção com sistema radicular superficial; PDF p. 52, item Sistema Radicular: raízes superficiais causam problemas em calçadas, encanamentos e muros"
+   },
+   {
+    "fonte": 491,
+    "local": "Further information: pode ser venenosa para gado, aves de criação e peixes"
+   },
+   {
+    "fonte": 2042,
+    "local": "Known Hazards: há relato de que é venenosa, sobretudo para cabras; a casca é usada para matar peixe"
    }
   ]
  },
@@ -370,7 +414,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 19026"
     }
    ]
@@ -381,7 +425,7 @@
    "nome": "fedegosão",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648"
     }
    ]
@@ -390,7 +434,7 @@
    "nome": "fedegoso",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648"
     }
    ]
@@ -399,11 +443,11 @@
    "nome": "manjerioba-grande",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 648"
     },
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 19026"
     }
    ]
@@ -412,7 +456,7 @@
    "nome": "maria-preta",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 19026"
     }
    ]
@@ -421,7 +465,7 @@
    "nome": "dartrial",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 19026"
     }
    ]
@@ -430,7 +474,7 @@
    "nome": "candelabro",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 19026"
     }
    ]

@@ -39,7 +39,7 @@
   "sol_pleno"
  ],
  "porte_m": 10.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -129,11 +129,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 349, Características Silviculturais — heliófila, plantio a pleno sol"
     },
     {
-     "fonte": 1073,
+     "fonte": 1279,
      "local": "PDF da ficha, p. 3 — exigente em luz"
     }
    ]
@@ -153,7 +153,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2733,
+     "fonte": 3151,
      "local": "pdf p. 36, mudas recomendadas, médio porte — cássia-aleluia, 6-10 m"
     }
    ]
@@ -168,15 +168,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "pdf p. 87 — crescimento rápido"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "pdf p. 650 — crescimento rápido"
     },
     {
-     "fonte": 1297,
+     "fonte": 1529,
      "local": "pdf p. 24 — crescimento rápido"
     }
    ]
@@ -186,23 +186,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "pdf p. 13, lista de árvores de calçadas com fiação — manduirana, pequeno (6-8 m)"
     },
     {
-     "fonte": 1023,
+     "fonte": 1226,
      "local": "p. 16 — médio porte, para calçadas com mais de 2,5 m"
     },
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "pdf pp. 86-87, Relação nº 1 — áreas verdes e calçadas com restrições de espaço"
     },
     {
-     "fonte": 655,
+     "fonte": 754,
      "local": "p. 15"
     },
     {
-     "fonte": 342,
+     "fonte": 422,
      "local": "p. 64: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
     }
    ]
@@ -212,15 +212,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1023,
+     "fonte": 1226,
      "local": "p. 16 — médio porte, para calçadas com mais de 2,5 m e sem fiação"
     },
     {
-     "fonte": 2348,
+     "fonte": 2708,
      "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
     },
     {
-     "fonte": 2199,
+     "fonte": 2537,
      "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
     }
    ]
@@ -236,9 +236,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 533,
+     "local": "PDF p. 350, Paisagístico: jardins e parques"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -248,11 +253,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 348, Solos — prefere solos férteis"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "pdf p. 650 — solo fértil e bem drenado"
     }
    ]
@@ -262,7 +267,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 349, Hábito — quando nova, tolera só podas pouco severas, e apenas em casos extremos"
     }
    ]
@@ -274,11 +279,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 349, Sementes e Produção de Mudas"
     },
     {
-     "fonte": 1000,
+     "fonte": 1199,
      "local": "pdf p. 55 — germinação de sementes"
     }
    ]
@@ -299,15 +304,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "pdf p. 87 — dezembro a abril"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 346 — dezembro a abril no RS, janeiro a abril no PR, março a junho em SP e no RJ, maio a setembro em MG"
     },
     {
-     "fonte": 655,
+     "fonte": 754,
      "local": "p. 15 — janeiro a maio"
     }
    ]
@@ -324,11 +329,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "pdf p. 87 — maio a agosto"
     },
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 346 — maio a agosto em MG, junho e julho no RS e no RJ; março e abril em SP"
     }
    ]
@@ -349,17 +354,34 @@
     "Centris dorsata",
     "Xylocopa frontalis (mamangava-de-toco)",
     "Exomalopsis sp.",
-    "Apis mellifera (abelha-europeia)"
+    "Apis mellifera (abelha-europeia)",
+    "Oxaea flavescens",
+    "Centris decipiens",
+    "Centris sp.",
+    "Eulaema cingulata",
+    "Xylocopa brasilianorum (mamangava-de-toco)",
+    "Augochloropsis sp.",
+    "Epicharis fasciata",
+    "Pseudaugochlora graminea",
+    "Tetragonisca angustula (jataí)"
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 346 — visitantes e polinizadores"
     },
     {
-     "fonte": 1297,
+     "fonte": 1529,
      "local": "pdf p. 24 — mamangavas dos gêneros Bombus e Xylocopa, que buscam pólen"
+    },
+    {
+     "fonte": 1382,
+     "local": "Tabela 3, Senna macranthera (Ubatuba, SP)"
+    },
+    {
+     "fonte": 124,
+     "local": "registros de Senna macranthera em Maracajá, Criciúma e Florianópolis (SC), Viamão (RS), Ribeirão Preto (SP), Ruy Barbosa e Itaberaba (BA); Tetragonisca angustula pelo pólen achado no mel e no pólen guardados no ninho (BA)"
     }
    ]
   },
@@ -372,7 +394,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 346 — aves registradas na planta em Lavras, MG"
     }
    ]
@@ -385,7 +407,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 350, Principais Pragas — as lagartas comem os frutos (a fonte grafa 'Phoebia philes')"
     }
    ]
@@ -405,15 +427,15 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 655,
+    "fonte": 754,
     "local": "p. 15 — odor desagradável na queda dos frutos"
    },
    {
-    "fonte": 1829,
+    "fonte": 2138,
     "local": "lista anexa, Categoria II — Senna macranthera, ambiente Estepe Gramíneo-Lenhosa (portaria revogada pela Portaria IAP 59/2015)"
    },
    {
-    "fonte": 1828,
+    "fonte": 2137,
     "local": "pdf p. 11, Tabela 1 — não recomendada para arborização urbana no Paraná"
    }
   ]
@@ -423,7 +445,7 @@
    "nome": "canjoão",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -432,7 +454,7 @@
    "nome": "fedegoso-bravo",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -441,7 +463,7 @@
    "nome": "amarelinho",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -450,7 +472,7 @@
    "nome": "canafístula",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -459,7 +481,7 @@
    "nome": "cássia",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -468,7 +490,7 @@
    "nome": "chuva-de-ouro",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -477,7 +499,7 @@
    "nome": "fedegosão",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -486,7 +508,7 @@
    "nome": "paratudo",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -495,7 +517,7 @@
    "nome": "cássia-médica",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -504,7 +526,7 @@
    "nome": "folha-de-pajé",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -513,7 +535,7 @@
    "nome": "lava-pratos",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -522,7 +544,7 @@
    "nome": "manjerioba",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -531,7 +553,7 @@
    "nome": "tararubu",
    "citacoes": [
     {
-     "fonte": 436,
+     "fonte": 533,
      "local": "pdf p. 345"
     }
    ]
@@ -540,11 +562,11 @@
    "nome": "são-joão",
    "citacoes": [
     {
-     "fonte": 1297,
+     "fonte": 1529,
      "local": "pdf p. 24"
     },
     {
-     "fonte": 611,
+     "fonte": 710,
      "local": "pdf p. 53"
     }
    ]
@@ -553,7 +575,7 @@
    "nome": "pau-de-besouro",
    "citacoes": [
     {
-     "fonte": 1297,
+     "fonte": 1529,
      "local": "pdf p. 24"
     }
    ]
@@ -562,7 +584,7 @@
    "nome": "cássia-aleluia",
    "citacoes": [
     {
-     "fonte": 2733,
+     "fonte": 3151,
      "local": "pdf p. 36"
     }
    ]
@@ -571,7 +593,7 @@
    "nome": "cássia-manduirana",
    "citacoes": [
     {
-     "fonte": 349,
+     "fonte": 433,
      "local": "pdf p. 296, Anexo R"
     }
    ]

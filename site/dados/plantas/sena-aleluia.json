@@ -51,13 +51,13 @@
   "sol_pleno"
  ],
  "porte_m": 4.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
  "beija_flor": false,
  "outras_aves": true,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -68,7 +68,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 4,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -118,7 +118,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1605,
+     "fonte": 1878,
      "local": "Light Preference: Full Sun (Singapura)"
     }
    ]
@@ -128,7 +128,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1605,
+     "fonte": 1878,
      "local": "Water Preference: Moderate Water (Singapura)"
     }
    ]
@@ -143,11 +143,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1605,
+     "fonte": 1878,
      "local": "Growth Form: arbusto espalhado de 1 a 4 m (Singapura)"
     },
     {
-     "fonte": 2474,
+     "fonte": 2856,
      "local": "Habit: arbusto de até 4 m de altura e de largura (Flórida)"
     }
    ]
@@ -162,7 +162,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1605,
+     "fonte": 1878,
      "local": "Plant Growth Rate: Moderate (Singapura)"
     }
    ]
@@ -188,9 +188,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1878,
+     "local": "Landscape Uses: Parks & Gardens, Small Gardens"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -200,7 +205,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1605,
+     "fonte": 1878,
      "local": "Rootzone Tolerance: Moist Soils, Well-Drained Soils (Singapura)"
     }
    ]
@@ -217,7 +222,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1605,
+     "fonte": 1878,
      "local": "Propagation Method: Seed (Singapura)"
     }
    ]
@@ -232,11 +237,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1750,
+     "fonte": 2053,
      "local": "flor de março a maio (Belo Horizonte, MG)"
     },
     {
-     "fonte": 860,
+     "fonte": 1041,
      "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 28, fev 37, mar 77, abr 307, mai 238, jun 92, jul 60, ago 38, set 25, out 26, nov 24, dez 13)"
     }
    ]
@@ -253,11 +258,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1750,
+     "fonte": 2053,
      "local": "fruto maduro de abril a julho (Belo Horizonte, MG)"
     },
     {
-     "fonte": 860,
+     "fonte": 1041,
      "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 1, fev 12, mar 16, abr 34, mai 69, jun 61, jul 67, ago 32, set 24, out 10, nov 14, dez 5)"
     }
    ]
@@ -286,7 +291,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1750,
+     "fonte": 2053,
      "local": "Resultados, visitantes das flores: abelhas grandes (Xylocopa, Bombus e Centris) são as polinizadoras; as menores também colhem pólen"
     }
    ]
@@ -298,15 +303,22 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 142 impressa (marcador 140 do texto), Utilização: aves buscam as sementes e as espalham"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Phoebis sennae"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2839,
+     "local": "Introduced Host Species: Senna pendula var. glabrata entre as plantas que alimentam as lagartas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -323,15 +335,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2474,
+    "fonte": 2856,
     "local": "Impacts: toma o lugar da vegetação nativa na Flórida; FISC Category 1, Invasive (variedade glabrata)"
    },
    {
-    "fonte": 173,
+    "fonte": 224,
     "local": "Impact: planta daninha ambiental importante em Nova Gales do Sul e Queensland, onde vence as nativas (variedade glabrata)"
    },
    {
-    "fonte": 1361,
+    "fonte": 1608,
     "local": "Senna obtusifolia: sementes causam lesão muscular em porcos e ruminantes (sudeste dos Estados Unidos)"
    }
   ]
@@ -341,7 +353,7 @@
    "nome": "fedegoso-bravo",
    "citacoes": [
     {
-     "fonte": 328,
+     "fonte": 405,
      "local": "etiqueta, nome comum"
     }
    ]
@@ -350,11 +362,11 @@
    "nome": "chuva-de-ouro",
    "citacoes": [
     {
-     "fonte": 2550,
+     "fonte": 2936,
      "local": "etiqueta, nome vulgar"
     },
     {
-     "fonte": 2393,
+     "fonte": 2762,
      "local": "etiqueta"
     }
    ]

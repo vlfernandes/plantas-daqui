@@ -34,8 +34,8 @@
  "vaso_ou_chao": "vaso",
  "frutifera": null,
  "abelhas": false,
- "aves": false,
- "beija_flor": false,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
@@ -56,7 +56,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -106,7 +106,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "Position: Partial shade; Cultivation: luz clara, mas difusa (condições do Reino Unido)"
     }
    ]
@@ -116,22 +116,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "Cultivation: da primavera ao outono, mergulhar em água de chuva 2 vezes por semana (mais no calor seco), escorrer bem e deixar secar"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Mergulhe a planta em água duas vezes por semana (mais, se estiver quente e seco), escorra e deixe secar.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2456,
+     "local": "Cultivation: da primavera ao outono, mergulhar em água de chuva 2 vezes por semana, mais se estiver quente e seco; escorrer bem e deixar secar (Reino Unido, em estufa; não fala do inverno)"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.15,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "descrição: em geral, cerca de 15 cm de altura e largura"
     }
    ]
@@ -171,7 +176,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "Suggested planting locations: Patio/Container Plants; Cultivation: sem substrato, colada ou amarrada a um suporte"
     }
    ]
@@ -183,11 +188,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "Cultivation: não precisa de substrato; colar ou amarrar com arame a um suporte"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 1224: mudas separadas e fixadas como epífitas"
     }
    ]
@@ -197,7 +202,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "Pruning: retirar as rosetas que morrem depois de florir"
     }
    ]
@@ -210,11 +215,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 1224, Propagação: brotos laterais com 2/3 do tamanho da planta-mãe, ou sementes"
     },
     {
-     "fonte": 2119,
+     "fonte": 2456,
      "local": "Propagation: semente ou separação de brotos com ao menos 1/3 do tamanho da planta-mãe"
     }
    ]
@@ -237,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 1224: floresce o ano todo"
     }
    ]
@@ -260,7 +265,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 1224: frutifica o ano todo"
     }
    ]
@@ -281,9 +286,16 @@
    "citacoes": []
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Thalurania watertonii (beija-flor-de-costas-violetas), visita a flor"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2613,
+     "local": "PDF p. 68, Figura 5, coluna Tb (T. bulbosa; sigla na Tabela 4, PDF p. 61): só T. watertonii (RPPN Frei Caneca, Pernambuco)"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -301,7 +313,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1755,
+    "fonte": 2058,
     "local": "PDF p. 1224: fixar de maneira inclinada para evitar o acúmulo de água entre as bainhas"
    }
   ]
@@ -311,7 +323,7 @@
    "nome": "tilândsia-bulbosa",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 1222, Nomes populares (grafado \"tilansia-bulbosa\")"
     }
    ]
@@ -320,7 +332,7 @@
    "nome": "bromélia-cabecinha",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1222 do PDF: nome popular da espécie"
     }
    ]

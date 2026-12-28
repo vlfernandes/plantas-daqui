@@ -50,8 +50,8 @@
  "luz": [
   "sol_pleno"
  ],
- "porte_m": 5.0,
- "vaso_ou_chao": null,
+ "porte_m": 8.0,
+ "vaso_ou_chao": "chao",
  "frutifera": false,
  "abelhas": false,
  "aves": true,
@@ -67,8 +67,8 @@
   8,
   12
  ],
- "calcada_fio_ok": true,
- "calcada_largura_min": 1.9,
+ "calcada_fio_ok": false,
+ "calcada_largura_min": 3.0,
  "fauna": 2,
  "ameacada": null,
  "endemica": false,
@@ -93,7 +93,7 @@
   "quinquina",
   "quina-quina"
  ],
- "resumo": "Árvore pequena, de copa arredondada, com flores em forma de trombeta, brancas, rosadas ou arroxeadas, que atraem beija-flores. Nasce em quase todo o Brasil, principalmente em matas perto de rios. Por ficar baixa, é indicada por cidades como Limeira e Joinville para calçadas com fiação elétrica.",
+ "resumo": "Árvore pequena, de copa arredondada, com flores em forma de trombeta, brancas, rosadas ou arroxeadas, que atraem beija-flores. Nasce em quase todo o Brasil, principalmente em matas perto de rios. É indicada por cidades como Limeira e Joinville para calçadas com fiação elétrica, com poda para não chegar aos fios.",
  "fotos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/medium.jpg",
@@ -164,7 +164,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "'Informações ecológicas': planta heliófita (de sol), secundária; consultada em 23/12/2026"
     }
    ]
@@ -180,24 +180,12 @@
    "citacoes": []
   },
   "porte_m": {
-   "valor": 5.0,
-   "confianca": "confirmado",
+   "valor": 8.0,
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1181,
-     "local": "p. 13 (PDF p. 13), lista 'Árvores de calçadas com fiação': Coutarea hexandra, quina, pequeno (4-5 m), copa globosa"
-    },
-    {
-     "fonte": 1114,
-     "local": "Anexo II, nº 16, PDF p. 4: altura até 5 m"
-    },
-    {
-     "fonte": 805,
-     "local": "p. 120-121, Tabela 12 (árvores de pequeno porte indicadas para plantio), nº 33: quina-quina; pequeno porte = altura de até 5 m, definição na p. 11"
-    },
-    {
-     "fonte": 1034,
-     "local": "p. 62 impressa (PDF p. 64): árvore de pequeno porte, com 4-5 m de altura"
+     "fonte": 2512,
+     "local": "PDF p. 107: porte pequeno, 4 a 8 m de altura"
     }
    ]
   },
@@ -216,23 +204,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "p. 13 (PDF p. 13), lista 'Árvores de calçadas com fiação': Coutarea hexandra, quina, pequeno (4-5 m), copa globosa"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo I (espécies para calçada x local), nº 16, PDF p. 1: quina-quina, coluna 'com rede elétrica aérea, largura entre 2 e 3 m', com poda de condução obrigatória (legenda na PDF p. 3)"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "p. 42 e 44 impressas (PDF p. 44 e 46): quina-quina na lista de árvores nativas de pequeno porte, grupo indicado para calçadas estreitas e canteiros centrais"
     },
     {
-     "fonte": 1989,
+     "fonte": 2310,
      "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 46: indicada para calçada de 1,5 a 2,0 m, com ou sem fiação"
     },
     {
-     "fonte": 2175,
+     "fonte": 2512,
      "local": "PDF p. 107: ficha da espécie, indicada para ruas (o manual pede passeio de pelo menos 1,5 m)"
     }
    ]
@@ -242,20 +230,16 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "p. 13 (PDF p. 13), lista 'Árvores de calçadas com fiação': Coutarea hexandra, quina, pequeno (4-5 m), copa globosa"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo I (espécies para calçada x local), nº 16, PDF p. 1: quina-quina, coluna 'com rede elétrica aérea, largura entre 2 e 3 m', com poda de condução obrigatória (legenda na PDF p. 3)"
     },
     {
-     "fonte": 1989,
+     "fonte": 2310,
      "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 46: indicada para calçada de 1,5 a 2,0 m, com ou sem fiação"
-    },
-    {
-     "fonte": 884,
-     "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
     }
    ]
   },
@@ -270,9 +254,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2512,
+     "local": "PDF p. 107: locais de plantio: ruas, praças e jardins"
+    },
+    {
+     "fonte": 1402,
+     "local": "p. 13: plantio em calçada"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -281,11 +274,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "'Informações ecológicas': seletiva higrófita, preferência por várzeas aluviais e beira de rios; consultada em 23/12/2026"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo II, nº 16, PDF p. 4: condição de umidade do solo: seletiva higrófita"
     }
    ]
@@ -295,7 +288,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo I (espécies para calçada x local), nº 16, PDF p. 1: quina-quina, coluna 'com rede elétrica aérea, largura entre 2 e 3 m', com poda de condução obrigatória (legenda na PDF p. 3)"
     }
    ]
@@ -308,11 +301,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1731,
+     "fonte": 2029,
      "local": "p. 74: estacas de ramos enraízam bem; as sementes dificilmente germinam e devem ser colhidas antes de o fruto abrir"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 885 impressa (PDF p. 886), 'Propagação': por sementes ou estacas de ramos; estaquia mais eficiente (citando Pereira 1984)"
     }
    ]
@@ -328,19 +321,19 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1731,
+     "fonte": 2029,
      "local": "p. 74: dezembro a fevereiro, flores por cerca de 20 dias — Distrito Federal"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 885 impressa (PDF p. 886): dezembro a fevereiro — cerrado do Distrito Federal (citando Pereira 1984)"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo II, nº 16, PDF p. 4: flores jul-ago — Joinville (SC)"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "p. 62 impressa (PDF p. 64): julho a agosto (citando Lorenzi 2009)"
     }
    ]
@@ -356,19 +349,19 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1731,
+     "fonte": 2029,
      "local": "p. 74: frutos amadurecem de maio a julho — Distrito Federal"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 885 impressa (PDF p. 886): maio a julho — cerrado do Distrito Federal (citando Pereira 1984)"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo II, nº 16, PDF p. 4: frutos set-out — Joinville (SC)"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "p. 62 impressa (PDF p. 64): setembro a outubro (citando Lorenzi 2009)"
     }
    ]
@@ -378,11 +371,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883 impressa (PDF p. 884): fruto é cápsula lenhosa que se abre, com sementes aladas; p. 885, 'Partes usadas': só casca (medicinal) e planta inteira (ornamental)"
     },
     {
-     "fonte": 1731,
+     "fonte": 2029,
      "local": "p. 74: cápsulas achatadas, escuras, que se abrem quando maduras, com sementes aladas"
     }
    ]
@@ -404,7 +397,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1731,
+     "fonte": 2029,
      "local": "p. 74-75: flores muito procuradas por beija-flores (espécies não identificadas) — Distrito Federal"
     }
    ]
@@ -423,13 +416,25 @@
     "para": [
      "remedio"
     ]
+   },
+   {
+    "tipo": "outro",
+    "texto": "Pode passar da altura dos fios: os manuais que a aceitam sob a rede elétrica contam com 4 a 5 m, mas Salvador diz que chega a 8 m. Joinville exige poda de condução."
    }
   ],
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1034,
+    "fonte": 1237,
     "local": "p. 62 impressa (PDF p. 64): chá da entrecasca usado como diurético e abortivo (citando Almeida et al. 1990)"
+   },
+   {
+    "fonte": 2512,
+    "local": "PDF p. 107: 4 a 8 m de altura"
+   },
+   {
+    "fonte": 1327,
+    "local": "Anexo I, nº 16, PDF p. 1 e 3: poda de condução obrigatória sob a rede"
    }
   ]
  },
@@ -438,11 +443,11 @@
    "nome": "amora-do-mato",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     }
    ]
@@ -451,7 +456,7 @@
    "nome": "murta-do-mato",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -460,7 +465,7 @@
    "nome": "paraíso",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -469,11 +474,11 @@
    "nome": "quina",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     }
    ]
@@ -482,11 +487,11 @@
    "nome": "quina-branca",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     }
    ]
@@ -495,7 +500,7 @@
    "nome": "quina-brava",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -504,7 +509,7 @@
    "nome": "quina-de-dom-diego",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -513,15 +518,15 @@
    "nome": "quina-de-pernambuco",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     },
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 23914"
     }
    ]
@@ -530,7 +535,7 @@
    "nome": "quina-do-brasil",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -539,7 +544,7 @@
    "nome": "quina-do-mato",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -548,11 +553,11 @@
    "nome": "quina-do-pará",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     }
    ]
@@ -561,11 +566,11 @@
    "nome": "quina-do-piauí",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     }
    ]
@@ -574,11 +579,11 @@
    "nome": "quineira",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     },
     {
-     "fonte": 2608,
+     "fonte": 2999,
      "local": "nomes populares"
     }
    ]
@@ -587,7 +592,7 @@
    "nome": "quinquina",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883"
     }
    ]
@@ -596,7 +601,7 @@
    "nome": "quina-quina",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 883 do PDF: nome popular da espécie"
     }
    ]

@@ -31,7 +31,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
   "pessoas",
@@ -53,7 +53,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -103,11 +103,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Description: sol pleno a sombra parcial; gosta de sombra à tarde em clima quente (Carolina do Norte, EUA)"
     },
     {
-     "fonte": 2078,
+     "fonte": 2405,
      "local": "Position e Cultivation: sol pleno ou meia-sombra (Reino Unido)"
     }
    ]
@@ -117,30 +117,35 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Description: não deixar o solo secar; manter sempre úmido (Carolina do Norte, EUA)"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue antes de a terra secar: a planta aguenta mal a falta de água.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1693,
+     "local": "Description: baixa tolerância à seca; cuidar para que o solo continue úmido (Carolina do Norte, EUA)"
+    }
+   ]
   },
   "porte_m": {
    "valor": 1.5,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Description e Dimensions: 3 a 5 pés (0,9 a 1,5 m)"
     },
     {
-     "fonte": 2078,
+     "fonte": 2405,
      "local": "descrição: até 1,5 m"
     },
     {
-     "fonte": 2728,
+     "fonte": 3145,
      "local": "p. 4 do PDF: 1 a 1,5 m (Rio Grande do Sul)"
     }
    ]
@@ -180,7 +185,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Description: em vaso, jardim de pedra, pátio ou canteiro"
     }
    ]
@@ -194,11 +199,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Description: úmido, bem drenado, com muita matéria orgânica"
     },
     {
-     "fonte": 2078,
+     "fonte": 2405,
      "local": "Cultivation: fértil, úmido e bem drenado"
     }
    ]
@@ -215,11 +220,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Description: semente, direto no jardim ou em sementeira"
     },
     {
-     "fonte": 2078,
+     "fonte": 2405,
      "local": "Propagation: semente na superfície, sem cobrir da luz"
     }
    ]
@@ -242,7 +247,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2728,
+     "fonte": 3145,
      "local": "p. 5 do PDF, Fenologia: o ano inteiro, mais de setembro a fevereiro (Rio Grande do Sul)"
     }
    ]
@@ -265,7 +270,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2728,
+     "fonte": 3145,
      "local": "p. 5 do PDF, Fenologia: frutifica quase junto com a flor, o ano inteiro (Rio Grande do Sul)"
     }
    ]
@@ -280,15 +285,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2078,
+     "fonte": 2405,
      "local": "Potentially harmful: faz mal a pessoas e a cães se comida; evitar contato com a pele"
     },
     {
-     "fonte": 1291,
+     "fonte": 1523,
      "local": "Special note: plantas de Nicotiana contêm nicotina e devem ser tratadas como venenosas para pessoas e animais; o texto trata das ornamentais, entre elas N. alata"
     },
     {
-     "fonte": 82,
+     "fonte": 109,
      "local": "Nicotiana glauca, do mesmo gênero: tóxica para cães, gatos e cavalos; nicotina"
     }
    ]
@@ -304,9 +309,21 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "mariposas da família Sphingidae (visitam a flor à noite; espécies não identificadas na fonte)",
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 404,
+     "local": "Introdução: esfingídeos (hawkmoths) são os principais polinizadores de Nicotiana alata"
+    },
+    {
+     "fonte": 1693,
+     "local": "Description: o perfume atrai polinizadores noturnos, como mariposas; Wildlife Value: Birds, butterflies, moths"
+    }
+   ]
   }
  },
  "alertas": {
@@ -338,19 +355,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2078,
+    "fonte": 2405,
     "local": "Potentially harmful: faz mal a pessoas e a cães se comida; evitar contato com a pele e usar luvas"
    },
    {
-    "fonte": 1291,
+    "fonte": 1523,
     "local": "Special note: plantas de Nicotiana contêm nicotina e devem ser tratadas como venenosas para pessoas e animais; o texto trata das ornamentais, entre elas N. alata"
    },
    {
-    "fonte": 1440,
+    "fonte": 1693,
     "local": "Description: não plantar perto de hortas com solanáceas, por causa de vírus; híbridos compactos sem perfume no comércio (EUA)"
    },
    {
-    "fonte": 82,
+    "fonte": 109,
     "local": "Nicotiana glauca, do mesmo gênero: nicotina; vômito, falta de coordenação, paralisia, morte possível em cães, gatos e cavalos"
    }
   ]
@@ -361,7 +378,7 @@
    "nota": "Flores grandes, branco-creme, muito perfumadas.",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Cultivars / Varieties (EUA)"
     }
    ]
@@ -371,7 +388,7 @@
    "nota": "Flores verde-limão.",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Cultivars / Varieties (EUA)"
     }
    ]
@@ -381,7 +398,7 @@
    "nota": "Flores vermelhas com verde.",
    "citacoes": [
     {
-     "fonte": 1440,
+     "fonte": 1693,
      "local": "Cultivars / Varieties (EUA)"
     }
    ]

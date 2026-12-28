@@ -34,7 +34,11 @@
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 2,
@@ -88,15 +92,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: tolerância à sombra: não; mesma indicação na tabela da p. 819"
     },
     {
-     "fonte": 2398,
+     "fonte": 2767,
      "local": "UEC 188403, etiqueta de coleta: árvore heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 923,
+     "fonte": 1119,
      "local": "HCF 12887, etiqueta de coleta: árvore de cerca de 5,5 m, heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -116,15 +120,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2348,
+     "fonte": 2708,
      "local": "p. 10: amendoim-falso (Acosmium subelegans), 4–7 m"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: altura quando adulta de 4 a 7 m"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 168, Apêndice 3: altura de 4 a 7 m"
     }
    ]
@@ -139,11 +143,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: velocidade de crescimento lenta (também na tabela da p. 819)"
     },
     {
-     "fonte": 395,
+     "fonte": 492,
      "local": "p. 87: chapadinha, crescimento lento"
     }
    ]
@@ -153,19 +157,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 660,
+     "fonte": 759,
      "local": "p. 17: lista de pequeno porte, para calçadas"
     },
     {
-     "fonte": 1122,
+     "fonte": 1335,
      "local": "p. 51, Anexo 01 (espécies para calçadas, ver p. 23): porte pequeno, permitida"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, para calçadas de 1,9 m ou mais"
     },
     {
-     "fonte": 2348,
+     "fonte": 2708,
      "local": "p. 10 e p. 6: porte médio, para calçadas com mais de 2 m, sem fiação"
     }
    ]
@@ -175,7 +179,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2348,
+     "fonte": 2708,
      "local": "p. 10 e p. 6: porte médio, só onde não há fiação"
     }
    ]
@@ -195,7 +199,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: plantio por mudas ou semeadura direta no campo"
     }
    ]
@@ -208,7 +212,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: bem-drenado pouco fértil"
     }
    ]
@@ -225,20 +229,42 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: germinação de 50% a 80%, em recipientes ou direto no campo"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1016,
+     "local": "com flor: outubro UFU 82669 e 82177 (MG), UNICAMP 214766 (SP), UFMT 14206 (MT); novembro MBM 430508 (Brotto, PR), UFSCar 9359 (Köhler, SP); dezembro UNESP-RC 76480 (Santos, SP) e 77087 (Moraes, SP). Equipes com flor aberta, por mês: set 8, out 54, nov 104, dez 31; nos outros meses, até 9"
+    }
+   ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    3,
+    4,
+    5
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 734,
+     "local": "p. 819, tabela de atributos: coleta de sementes de janeiro a maio"
+    },
+    {
+     "fonte": 1016,
+     "local": "fruto maduro: março 3 equipes (UCS 40312, Ribas, PR; UFMT 40823, Duarte, GO; UFU 9721, Guilherme, MG), abril 6 (entre elas UNICAMP 119466, Schütz Rodrigues, MS; UFMS 19062, Sartori, MS; UFPR 4388, Roderjan, PR), maio 4 (UTFPR-SL 930, Biral, SP; UFMS 36854, Fava, SP; UFU 9031, Guilherme, MG; UNESP-IS 2610, Caliente, MS)"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -257,7 +283,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618: polinização por abelhas e vespas"
     }
    ]
@@ -283,7 +309,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 2348,
+    "fonte": 2708,
     "local": "p. 6 e p. 10: porte médio, calçadas com mais de 2 m, sem fiação"
    }
   ]
@@ -293,7 +319,7 @@
    "nome": "genciana",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 618"
     }
    ]

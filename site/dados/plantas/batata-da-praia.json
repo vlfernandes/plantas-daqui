@@ -36,16 +36,17 @@
  "luz": [
   "sol_pleno"
  ],
- "porte_m": null,
- "vaso_ou_chao": null,
+ "porte_m": 0.4,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
+  "pessoas",
   "pets"
  ],
  "flor": [
@@ -64,7 +65,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -118,11 +119,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1561,
+     "fonte": 1828,
      "local": "Plant Care and Propagation, Light Preference: Full Sun (Singapura)"
     },
     {
-     "fonte": 2472,
+     "fonte": 2854,
      "local": "2º parágrafo: no interior, lugares ensolarados e bem drenados (Flórida)"
     }
    ]
@@ -132,7 +133,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2472,
+     "fonte": 2854,
      "local": "2º parágrafo: regar com regularidade só até a planta pegar; depois aguenta a seca (Flórida)"
     }
    ]
@@ -142,15 +143,20 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2472,
+     "fonte": 2854,
      "local": "2º parágrafo: regar com regularidade só até a planta pegar; depois aguenta a seca (Flórida)"
     }
    ]
   },
   "porte_m": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": 0.4,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2833,
+     "local": "PDF p. 2, Stems: a planta costuma ter de 6 a 16 polegadas de altura (15 a 40 cm)"
+    }
+   ]
   },
   "suporte": {
    "valor": null,
@@ -162,11 +168,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2583,
+     "fonte": 2973,
      "local": "p. 6 do PDF: espécie de crescimento rápido (viveiro em Florianópolis)"
     },
     {
-     "fonte": 1561,
+     "fonte": 1828,
      "local": "Plant Growth Rate: Fast (Singapura)"
     }
    ]
@@ -192,9 +198,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2854,
+     "local": "1º e 2º parágrafos: forração para jardins do litoral; no interior, em lugar com sol, bem drenado e com espaço"
+    },
+    {
+     "fonte": 2833,
+     "local": "PDF p. 4, Uses: forração de praias, dunas e jardins, com 60 cm a 1,5 m entre mudas"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -204,11 +219,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2472,
+     "fonte": 2854,
      "local": "1º e 2º parágrafos: tolera solo arenoso e maresia; lugares bem drenados"
     },
     {
-     "fonte": 1561,
+     "fonte": 1828,
      "local": "Habitat e Rootzone Tolerance: praias de areia; solo bem drenado e salino"
     }
    ]
@@ -218,11 +233,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2472,
+     "fonte": 2854,
      "local": "1º parágrafo: precisa de alguma poda para não passar do espaço"
     },
     {
-     "fonte": 1561,
+     "fonte": 1828,
      "local": "Landscaping: poda regular para renovar a planta"
     }
    ]
@@ -235,11 +250,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1561,
+     "fonte": 1828,
      "local": "Cultivation e Propagation Method: semente ou estaca de caule"
     },
     {
-     "fonte": 2583,
+     "fonte": 2973,
      "local": "p. 6 do PDF: produção de mudas por semente"
     }
    ]
@@ -262,11 +277,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2583,
+     "fonte": 2973,
      "local": "p. 6 do PDF: novembro a maio (Florianópolis)"
     },
     {
-     "fonte": 1176,
+     "fonte": 1397,
      "local": "Flowering & fruiting: janeiro a novembro (Paraíba)"
     }
    ]
@@ -285,15 +300,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2583,
+     "fonte": 2973,
      "local": "p. 6 do PDF: coleta de sementes de fevereiro a junho, mais em março e abril (Florianópolis)"
     },
     {
-     "fonte": 2197,
+     "fonte": 2535,
      "local": "p. 4 do PDF: frutos a partir de janeiro ou fevereiro, com máximo em março e abril (Florianópolis)"
     },
     {
-     "fonte": 1176,
+     "fonte": 1397,
      "local": "Flowering & fruiting: julho e agosto (Paraíba)"
     }
    ]
@@ -308,19 +323,26 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 77,
+     "fonte": 104,
      "local": "ficha Morning Glory (Ipomoea spp., nível de gênero; não cita I. pes-caprae), também nas listas de cães e de gatos conferidas em 24/12/2026: tóxica para cães, gatos e cavalos"
     },
     {
-     "fonte": 900,
+     "fonte": 1090,
      "local": "resumo: esta espécie causou tremores, falta de coordenação e quedas em bovinos no norte do RJ, com reprodução em um bezerro (não testa cães nem gatos)"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2833,
+     "local": "PDF p. 3, Flowers: as abelhas são os principais polinizadores (Flórida)"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -328,9 +350,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2833,
+     "local": "PDF p. 3, Flowers: borboletas e mariposas também podem visitar as flores (Flórida)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -345,25 +374,36 @@
    {
     "tipo": "outro",
     "texto": "Espalha-se muito: os ramos correm pelo chão e passam de 9 metros. Precisa de espaço e de alguma poda."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Não coma nenhuma parte desta planta: todas podem ser venenosas para pessoas.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 900,
+    "fonte": 1090,
     "local": "resumo: esta espécie causou tremores, falta de coordenação e quedas em bovinos no norte do RJ, com reprodução em um bezerro (não testa cães nem gatos)"
    },
    {
-    "fonte": 77,
+    "fonte": 104,
     "local": "ficha Morning Glory (Ipomoea spp., nível de gênero; não cita I. pes-caprae), também nas listas de cães e de gatos conferidas em 24/12/2026: tóxica para cães, gatos e cavalos"
    },
    {
-    "fonte": 2472,
+    "fonte": 2854,
     "local": "1º parágrafo: ramos chegam fácil a 30 pés (cerca de 9 m); alguma poda para conter"
    },
    {
-    "fonte": 1561,
+    "fonte": 1828,
     "local": "Growth Form: ramos de até 30 m"
+   },
+   {
+    "fonte": 2833,
+    "local": "PDF p. 1, Human Hazards: todas as partes podem ser venenosas se comidas (o NParks, de Singapura, lista as folhas como comestíveis; ficou o mais cauteloso)"
    }
   ]
  }

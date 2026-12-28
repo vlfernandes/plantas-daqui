@@ -40,7 +40,7 @@
  "porte_m": null,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -63,7 +63,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -115,11 +115,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1575,
+     "fonte": 1842,
      "local": "Cultivation e Light Preference: sol pleno (Singapura)"
     },
     {
-     "fonte": 360,
+     "fonte": 447,
      "local": "Sun tolerance: prefere sol pleno, aceita sombra leve (Arizona, EUA)"
     }
    ]
@@ -129,11 +129,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1575,
+     "fonte": 1842,
      "local": "Water Preference: Lots of Water (Singapura)"
     },
     {
-     "fonte": 360,
+     "fonte": 447,
      "local": "Growing conditions: alto uso de água (Arizona, EUA)"
     }
    ]
@@ -158,7 +158,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1575,
+     "fonte": 1842,
      "local": "Plant Growth Rate: Fast (Singapura)"
     }
    ]
@@ -188,7 +188,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 360,
+     "fonte": 447,
      "local": "Recommended use: vaso, margem de lago ou solta na água"
     }
    ]
@@ -200,11 +200,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1575,
+     "fonte": 1842,
      "local": "Cultivation: solo encharcado"
     },
     {
-     "fonte": 360,
+     "fonte": 447,
      "local": "Growing conditions: margem de riacho ou lago, ou sob poucos centímetros de água"
     }
    ]
@@ -214,7 +214,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 360,
+     "fonte": 447,
      "local": "Pruning: para controlar o tamanho"
     }
    ]
@@ -242,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 55,
+     "fonte": 69,
      "local": "p. 64 do PDF, Fenologia: no Brasil, praticamente o ano inteiro"
     }
    ]
@@ -265,7 +265,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 55,
+     "fonte": 69,
      "local": "p. 64 do PDF, Fenologia: no Brasil, praticamente o ano inteiro"
     }
    ]
@@ -281,9 +281,16 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1842,
+     "local": "Associated Fauna: Bee-Attracting Plant (planta que atrai abelhas; Singapura)"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -310,11 +317,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 174,
+    "fonte": 225,
     "local": "página Water mimosa (Neptunia oleracea e N. plena): matéria restrita em Queensland; seção Impact"
    },
    {
-    "fonte": 55,
+    "fonte": 69,
     "local": "p. 57 e 61 do PDF: chave que separa as duas espécies; consumo humano relatado para N. oleracea"
    }
   ]
@@ -324,7 +331,7 @@
    "nome": "malícia",
    "citacoes": [
     {
-     "fonte": 55,
+     "fonte": 69,
      "local": "p. 120 do PDF, anexo Flora de Alagoas: nomes populares"
     }
    ]
@@ -333,7 +340,7 @@
    "nome": "mimosa",
    "citacoes": [
     {
-     "fonte": 55,
+     "fonte": 69,
      "local": "p. 120 do PDF, anexo Flora de Alagoas: nomes populares"
     }
    ]
@@ -342,7 +349,7 @@
    "nome": "sensitiva",
    "citacoes": [
     {
-     "fonte": 55,
+     "fonte": 69,
      "local": "p. 120 do PDF, anexo Flora de Alagoas: nomes populares"
     }
    ]
@@ -351,11 +358,11 @@
    "nome": "jurema-d'água",
    "citacoes": [
     {
-     "fonte": 2436,
+     "fonte": 2811,
      "local": "nome popular na etiqueta"
     },
     {
-     "fonte": 2437,
+     "fonte": 2812,
      "local": "nome popular na etiqueta"
     }
    ]

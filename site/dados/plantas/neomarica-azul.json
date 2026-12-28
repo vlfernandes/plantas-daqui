@@ -30,7 +30,15 @@
  "borboletas": false,
  "pets_sem_relatos": true,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -86,11 +94,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2329,
+     "fonte": 2682,
      "local": "ficha Neomarica-azul (Neomarica caerulea) — Cultivo: meia sombra/pleno sol"
     },
     {
-     "fonte": 1572,
+     "fonte": 1839,
      "local": "seção Plant Care and Propagation — Light Preference: Semi-Shade, Full Shade"
     }
    ]
@@ -100,26 +108,31 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1572,
+     "fonte": 1839,
      "local": "seção Plant Care and Propagation — Water Preference: Moderate Water (precisa de bastante água durante a floração)"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Mantenha a terra úmida, mas não encharcada, e regue mais quando a planta estiver em flor.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1839,
+     "local": "Cultivation: cresce melhor em solo úmido e bem drenado e precisa de muita água na floração"
+    }
+   ]
   },
   "porte_m": {
    "valor": 1.2,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2329,
+     "fonte": 2682,
      "local": "ficha Neomarica-azul — Altura: 0,9-1,2 m"
     },
     {
-     "fonte": 1572,
+     "fonte": 1839,
      "local": "seção Classifications and Characteristics — Maximum Height: 1.2 m to 1.5 m"
     }
    ]
@@ -159,11 +172,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1572,
+     "fonte": 1839,
      "local": "seção Landscaping — Landscape Uses: Container Planting; usar só vasos bem fundos"
     },
     {
-     "fonte": 2507,
+     "fonte": 2889,
      "local": "seção Neomarica caerulea 'Regina' — cultivar da espécie citada como favorita para paisagismo (jardins) sombreados na Flórida; o uso em vasos/cestas e em plantios em massa está na seção Walking iris, que fala do gênero"
     }
    ]
@@ -178,7 +191,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1572,
+     "fonte": 1839,
      "local": "seção Plant Care and Propagation — Rootzone Tolerance: Moist Soils, Well-Drained Soils, Infertile Soils, Acidic Soils"
     }
    ]
@@ -195,20 +208,47 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1572,
+     "fonte": 1839,
      "local": "seção Plant Care and Propagation — Propagation Method: Seed"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 896,
+     "local": "p. 134 (PDF p. 8), Neomarica caerulea: coletada com flores de setembro a março (São Paulo)"
+    }
+   ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 896,
+     "local": "p. 134 (PDF p. 8), Neomarica caerulea: coletada com frutos de outubro a maio (São Paulo)"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -220,11 +260,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas Plants Toxic / Non-Toxic to Dogs e to Cats (dogs-plant-list e cats-plant-list), consultadas em 21/12/2026: Neomarica / Trimezia / Walking Iris ausentes da lista de tóxicas; da família Iridaceae só Iris spp. e Gladiolus spp. aparecem como tóxicas"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "página Plantas domésticas e ornamentais tóxicas para animais, consultada em 21/12/2026: Neomarica, Trimezia e Iridaceae ausentes"
     }
    ]
@@ -236,7 +276,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "apêndice 'Lista das espécies vegetais atrativas à fauna', Herbáceas, PDF p. 96 (p. 188-189 impressas): Neomarica caerulea (falso-íris, lírio-roxo-das-pedras) — besouros, abelhas"
     }
    ]
@@ -263,7 +303,7 @@
    "nota": "Passa de 1,2 m de altura, tem folhas largas e vai bem em jardins de sombra.",
    "citacoes": [
     {
-     "fonte": 2507,
+     "fonte": 2889,
      "local": "Walking iris"
     }
    ]
@@ -274,11 +314,11 @@
    "nome": "falso-íris",
    "citacoes": [
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "p. 96"
     },
     {
-     "fonte": 695,
+     "fonte": 798,
      "local": "verbete"
     }
    ]
@@ -287,7 +327,7 @@
    "nome": "lírio-roxo-das-pedras",
    "citacoes": [
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "p. 96"
     }
    ]
@@ -296,7 +336,7 @@
    "nome": "lírio-roxo-das-pedreiras",
    "citacoes": [
     {
-     "fonte": 695,
+     "fonte": 798,
      "local": "verbete"
     }
    ]
@@ -305,7 +345,7 @@
    "nome": "pseudo-íris-azul",
    "citacoes": [
     {
-     "fonte": 695,
+     "fonte": 798,
      "local": "verbete"
     }
    ]
@@ -314,7 +354,7 @@
    "nome": "neomárica-azul",
    "citacoes": [
     {
-     "fonte": 2329,
+     "fonte": 2682,
      "local": "nome popular da espécie"
     }
    ]

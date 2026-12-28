@@ -18,9 +18,10 @@
   "Amazônia"
  ],
  "luz": [
-  "meia_sombra"
+  "meia_sombra",
+  "sol_pleno"
  ],
- "porte_m": 1.5,
+ "porte_m": 3.0,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
  "abelhas": false,
@@ -44,7 +45,7 @@
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "sororoquinha"
  ],
@@ -84,21 +85,18 @@
  "campos": {
   "luz": {
    "valor": [
-    "meia_sombra"
+    "meia_sombra",
+    "sol_pleno"
    ],
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1319,
+     "fonte": 1820,
+     "local": "Light Preference: Full Sun, Semi-Shade (página da espécie, Singapura)"
+    },
+    {
+     "fonte": 1560,
      "local": "texto de cultivo: de preferência à meia-sombra, embora aguente sol pleno"
-    },
-    {
-     "fonte": 1556,
-     "local": "forma de folha verde, Light Preference: Semi-Shade (Singapura)"
-    },
-    {
-     "fonte": 1555,
-     "local": "cultivar 'Dwarf Purple', Light Preference: Semi-Shade, Full Shade (Singapura)"
     }
    ]
   },
@@ -107,30 +105,35 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1319,
+     "fonte": 1560,
      "local": "texto de cultivo: rega regular e abundante no verão, deixando a terra secar em parte antes de regar de novo; mais espaçada no inverno, sem secar de todo"
     },
     {
-     "fonte": 1555,
+     "fonte": 1821,
      "local": "cultivar 'Dwarf Purple', Water Preference: Lots of Water, Moderate Water (Singapura)"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
-  },
-  "porte_m": {
-   "valor": 1.5,
+   "valor": "Regue com bastante água e só regue de novo quando a terra secar em parte, sem deixar água parada.",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1556,
-     "local": "forma de folha verde, Growth Form: até 1,5 m (Singapura)"
+     "fonte": 1560,
+     "local": "texto de cultivo: rega regular e abundante, deixando o substrato secar em parte antes de regar de novo, sem água parada"
+    }
+   ]
+  },
+  "porte_m": {
+   "valor": 3.0,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1820,
+     "local": "Growth Form: até 3 m (página da espécie num guia de plantas para parques e jardins, Singapura)"
     },
     {
-     "fonte": 1319,
+     "fonte": 1560,
      "local": "descrição da espécie: touceiras de 1 a 3 m"
     }
    ]
@@ -141,9 +144,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1820,
+     "local": "Plant Care and Propagation, Plant Growth Rate: Fast (página da espécie, Singapura)"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -170,11 +178,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1319,
+     "fonte": 1560,
      "local": "texto de cultivo: em maciços e bordas; também em vaso grande"
     },
     {
-     "fonte": 1555,
+     "fonte": 1821,
      "local": "cultivar 'Dwarf Purple', Landscape Uses: Parks & Gardens, Indoor Plant, Container Planting"
     }
    ]
@@ -188,11 +196,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1319,
+     "fonte": 1560,
      "local": "texto de cultivo: solo rico em matéria orgânica, que drena bem, quase sempre úmido e sem água parada"
     },
     {
-     "fonte": 1556,
+     "fonte": 1822,
      "local": "forma de folha verde, Rootzone Tolerance: Moist Soils, Well-Drained Soils, Fertile Loamy Soils"
     }
    ]
@@ -210,11 +218,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1319,
+     "fonte": 1560,
      "local": "texto de cultivo: por semente e, mais fácil, por divisão dos rizomas na primavera"
     },
     {
-     "fonte": 1556,
+     "fonte": 1822,
      "local": "forma de folha verde, Propagation Method: Division"
     }
    ]
@@ -231,7 +239,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 246,
+     "fonte": 313,
      "local": "p. 17 (PDF p. 13), item 2.5.1 H. metallica: flores de agosto a janeiro onde é nativa (AM e AC)"
     }
    ]
@@ -251,11 +259,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 24/12/2026: Heliconia e lobster claw ausentes"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 24/12/2026: Heliconia e Heliconiaceae ausentes"
     }
    ]
@@ -272,7 +280,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1319,
+     "fonte": 1560,
      "local": "descrição: as flores são polinizadas por beija-flores"
     }
    ]
@@ -293,7 +301,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1319,
+    "fonte": 1560,
     "local": "texto de cultivo: posição abrigada do vento; água parada causa apodrecimento"
    }
   ]
@@ -304,7 +312,7 @@
    "nota": "mais baixa, até 1,2 m, com o verso da folha vermelho-arroxeado",
    "citacoes": [
     {
-     "fonte": 1555,
+     "fonte": 1821,
      "local": "nome da cultivar; Growth Form; Foliage"
     }
    ]

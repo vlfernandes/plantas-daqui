@@ -29,9 +29,9 @@
  "vaso_ou_chao": "vaso",
  "frutifera": null,
  "abelhas": false,
- "aves": false,
+ "aves": true,
  "beija_flor": false,
- "outras_aves": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": true,
  "cuidado": [],
@@ -51,7 +51,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
@@ -101,7 +101,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2106,
+     "fonte": 2442,
      "local": "Cultivation: luz indireta; Position: full sun, partial shade (cultivo em estufa no Reino Unido)"
     }
    ]
@@ -111,7 +111,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2106,
+     "fonte": 2442,
      "local": "Cultivation: regar moderadamente no crescimento e manter só levemente úmido no inverno (cultivo em estufa no Reino Unido)"
     }
    ]
@@ -161,7 +161,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2106,
+     "fonte": 2442,
      "local": "Suggested planting locations: pátio e vasos"
     }
    ]
@@ -173,7 +173,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2106,
+     "fonte": 2442,
      "local": "Moisture: well-drained; Cultivation: substrato para cactos epífitos"
     }
    ]
@@ -191,7 +191,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2106,
+     "fonte": 2442,
      "local": "Propagation: sementes ou pedaços de ramo"
     }
    ]
@@ -214,35 +214,35 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 120,
+     "fonte": 163,
      "local": "item 6.5: floresce de dezembro a julho (RS)"
     },
     {
-     "fonte": 1996,
+     "fonte": 2318,
      "local": "item 16: flor em fevereiro, maio e outubro (MG)"
     },
     {
-     "fonte": 1248,
+     "fonte": 1477,
      "local": "etiqueta de agosto de 2018: com flor (Paraná)"
     },
     {
-     "fonte": 2723,
+     "fonte": 3139,
      "local": "etiqueta de agosto de 2010: com flor (Espírito Santo)"
     },
     {
-     "fonte": 1971,
+     "fonte": 2291,
      "local": "etiqueta de setembro de 2013: com flor (Rio de Janeiro)"
     },
     {
-     "fonte": 274,
+     "fonte": 343,
      "local": "etiqueta de setembro de 2013: com flor (São Paulo)"
     },
     {
-     "fonte": 1979,
+     "fonte": 2299,
      "local": "etiqueta de novembro de 2023: com flor (Rio de Janeiro)"
     },
     {
-     "fonte": 1975,
+     "fonte": 2295,
      "local": "etiqueta de novembro de 2016: com flor (Rio de Janeiro)"
     }
    ]
@@ -263,11 +263,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 120,
+     "fonte": 163,
      "local": "item 6.5: frutifica de fevereiro a novembro (RS)"
     },
     {
-     "fonte": 1996,
+     "fonte": 2318,
      "local": "item 16: fruto em fevereiro (MG)"
     }
    ]
@@ -282,11 +282,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas de plantas para cães e para gatos, consultadas em 24/12/2026: espécie ausente; Rhipsalis só aparece entre as não tóxicas (Mistletoe Cactus, R. cassutha)"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 24/12/2026: Rhipsalis e Cactaceae ausentes"
     }
    ]
@@ -297,9 +297,22 @@
    "citacoes": []
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Turdus rufiventris (sabiá-laranjeira), come o fruto",
+    "Euphonia pectoralis (ferro-velho), come o fruto",
+    "Euphonia cyanocephala (gaturamo-rei), come o fruto",
+    "Coereba flaveola (cambacica), come o fruto",
+    "Cyanoloxia brissonii (azulão), come o fruto",
+    "Carpornis cucullata (corocoxó), come o fruto",
+    "Trichothraupis melanops (tiê-de-topete), come o fruto"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 125,
+     "local": "dados do pacote atlanticr (atlantic_frugivory), plant_species = Rhipsalis teres: ids 35-39 (registro inédito, Parque Estadual de Itapuã, RS) e 7952-7954 (Wesley et al. 2002, Parque Estadual Intervales, SP); Cyanoloxia brissonii está como Cyanocompsa brissonii"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -317,7 +330,7 @@
    "nome": "ripsális",
    "citacoes": [
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "p. 96 do PDF, lista de plantas que atraem a fauna, Epífitas: Rhipsalis teres, ripsális"
     }
    ]
@@ -326,7 +339,7 @@
    "nome": "comambaia",
    "citacoes": [
     {
-     "fonte": 864,
+     "fonte": 1052,
      "local": "observações da etiqueta: N. v. \"comambaia\" (Santa Catarina)"
     }
    ]

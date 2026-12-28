@@ -40,13 +40,26 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
@@ -132,11 +145,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2306,
+     "fonte": 2659,
      "local": "p. 16 (ficha Primavera, Bougainvillea spectabilis): Iluminação: sol direto"
     },
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Describe Your Garden, Light: Full sun (6 ou mais horas de sol direto)"
     }
    ]
@@ -146,7 +159,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Description: regar bem e deixar secar entre regas; resistente à seca depois de estabelecida; Landscape, Resistance: Drought, Dry Soil"
     }
    ]
@@ -156,7 +169,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Description: regar bem e deixar secar entre regas; resistente à seca depois de estabelecida; Landscape, Resistance: Drought, Dry Soil"
     }
    ]
@@ -166,7 +179,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 321,
+     "fonte": 397,
      "local": "p. 222, Introdução (citando Lorenzi e Souza 2005; 2008): ramos crescem de forma desordenada, podendo chegar a 9 m de altura"
     }
    ]
@@ -176,7 +189,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Description: trepadeira que se apoia com espinhos curvos e ramos que se enrolam; melhor amarrada a uma estrutura como cerca, muro ou pérgola"
     }
    ]
@@ -186,7 +199,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Whole Plant Traits, Growth Rate: Rapid"
     }
    ]
@@ -216,7 +229,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Landscape, Location: Container, Hanging Baskets, Patio, Slope/Bank, Vertical Spaces; Description: planta de vaso"
     }
    ]
@@ -229,7 +242,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Describe Your Garden, Soil Texture: Clay, High Organic Matter, Loam, Sand; Soil Drainage: Good Drainage, Occasionally Dry; Description: solo úmido mas não encharcado"
     }
    ]
@@ -239,7 +252,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Description (Tip): podar, se necessário, depois da floração"
     }
    ]
@@ -252,23 +265,45 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 321,
+     "fonte": 397,
      "local": "Resumo, p. 221: estacas lenhosas enraízam melhor, sobretudo com AIB 2000 mg/l; Introdução, p. 222: propagação por estaquia"
     },
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Attributes, Propagation: Root Cutting, Seed, Stem Cutting"
     },
     {
-     "fonte": 867,
+     "fonte": 1055,
      "local": "Summary: floresce muito em São Paulo e produz poucas sementes; mudas obtidas de sementes de cruzamentos artificiais"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 977,
+     "local": "etiquetas do Brasil que citam flor ou bráctea, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 13, fev 19, mar 21, abr 17, mai 29, jun 30, jul 25, ago 30, set 36, out 31, nov 29, dez 19); sem as marcadas como cultivadas, os 12 meses continuam acima desse corte (10 a 33 coletores por mês)"
+    },
+    {
+     "fonte": 2659,
+     "local": "p. 16, ficha Primavera: época de florescimento \"Outono primavera\""
+    }
+   ]
   },
   "frutificacao_meses": {
    "valor": null,
@@ -280,7 +315,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "Fruit: aquênio alado, seco, de 1–1,5 cm, com 1 semente, dispersado por vento e água"
     }
    ]
@@ -303,7 +338,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 57,
+     "fonte": 72,
      "local": "p. 401-402, Results and discussion, Fig. 2 e 3: seis espécies de abelhas visitando as flores em Campo Grande (MS); Trigona spinipes e Paratrigona lineata as mais frequentes, a maioria roubando néctar pela base da flor; Apis mellifera coletando néctar pela abertura da flor"
     }
    ]
@@ -314,9 +349,20 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas nas fontes)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1649,
+     "local": "Wildlife Value: polinizada por mariposas noturnas, abelhas e borboletas"
+    },
+    {
+     "fonte": 1985,
+     "local": "Resultados: borboleta entre os visitantes da planta de brácteas roxas (campus da UFMS, Campo Grande-MS, setembro de 2016)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -333,15 +379,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1397,
+    "fonte": 1649,
     "local": "Description, Stem e Landscape, Problems: espinhos curvos nas axilas das folhas; manter longe de áreas de passagem porque os espinhos machucam"
    },
    {
-    "fonte": 321,
+    "fonte": 397,
     "local": "p. 222, Introdução: tronco protegido por fortes espinhos; ramos crescem de forma desordenada até 9 m; a poda orienta e controla a forma"
    },
    {
-    "fonte": 701,
+    "fonte": 804,
     "local": "verbete Primavera 2: lenhosa e espinhenta"
    }
   ]
@@ -352,7 +398,7 @@
    "nota": "Tem \"flores\" (brácteas) amarelo-ouro.",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -362,7 +408,7 @@
    "nota": "Tem \"flores\" (brácteas) rosa-escuras.",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -372,7 +418,7 @@
    "nota": "Tem \"flores\" (brácteas) alaranjadas.",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -382,7 +428,7 @@
    "nota": "Tem folhas verdes e douradas e \"flores\" (brácteas) brancas ou rosadas.",
    "citacoes": [
     {
-     "fonte": 1397,
+     "fonte": 1649,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -392,7 +438,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51786"
     }
    ]
@@ -402,7 +448,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51833"
     }
    ]
@@ -412,7 +458,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51831"
     }
    ]
@@ -422,7 +468,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51830"
     }
    ]
@@ -432,7 +478,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51828"
     }
    ]
@@ -442,7 +488,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51791"
     }
    ]
@@ -452,7 +498,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51827"
     }
    ]
@@ -462,7 +508,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 51832"
     }
    ]
@@ -473,7 +519,7 @@
    "nome": "buganvília",
    "citacoes": [
     {
-     "fonte": 321,
+     "fonte": 397,
      "local": "p. 3"
     }
    ]
@@ -482,7 +528,7 @@
    "nome": "flor-de-papel",
    "citacoes": [
     {
-     "fonte": 321,
+     "fonte": 397,
      "local": "p. 3"
     }
    ]
@@ -491,11 +537,11 @@
    "nome": "ceboleiro",
    "citacoes": [
     {
-     "fonte": 321,
+     "fonte": 397,
      "local": "p. 3"
     },
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 56511"
     }
    ]
@@ -504,7 +550,7 @@
    "nome": "capa-garrote",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 56511"
     }
    ]

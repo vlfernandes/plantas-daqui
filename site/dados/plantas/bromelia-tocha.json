@@ -28,16 +28,29 @@
  "vaso_ou_chao": "ambos",
  "frutifera": null,
  "abelhas": false,
- "aves": false,
- "beija_flor": false,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": true,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
@@ -114,11 +127,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1501,
+     "fonte": 1756,
      "local": "seção Plant Care: Light Preference semi-shade"
     },
     {
-     "fonte": 2620,
+     "fonte": 3012,
      "local": "página da espécie: part shade to shade (meia-sombra a sombra)"
     }
    ]
@@ -128,7 +141,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1501,
+     "fonte": 1756,
      "local": "seção Plant Care: Water Preference moderate water; Cultivation: manter água no copo central sem deixar secar"
     }
    ]
@@ -143,7 +156,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2620,
+     "fonte": 3012,
      "local": "página da espécie: folhas com cerca de 12 polegadas (0,3 m) de altura"
     }
    ]
@@ -183,7 +196,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1501,
+     "fonte": 1756,
      "local": "seção Landscaping: Landscape Uses parks & gardens, small gardens, groundcover, container planting"
     }
    ]
@@ -195,11 +208,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1501,
+     "fonte": 1756,
      "local": "seção Plant Care: Rootzone Tolerance well-drained soils"
     },
     {
-     "fonte": 2620,
+     "fonte": 3012,
      "local": "página da espécie: precisa de solo bem drenado; tolera ampla faixa de pH"
     }
    ]
@@ -216,15 +229,33 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1501,
+     "fonte": 1756,
      "local": "seção Plant Care: Propagation Method division"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 975,
+     "local": "etiquetas do Brasil que descrevem a flor aberta, recontadas na revisão: pelo menos 5 equipes de coleta em cada mês, de janeiro a dezembro. Exemplos: janeiro: RB00167464 (Leme, E.M.C. 118C, 1978), RB00159065 (Fernandes, D. 664, 2002); fevereiro: RB00159119 (Sucre, D. 4692, 1969), RB00160127 (Wendt, T. 237, 1992); março: RB00158426 (D. Sucre 2580, 1968), RB00334170 (Fernandes, D. 583, 2001); abril: RB00160735 (Gurken, L.C., 1997), RB00650899 (E.M.Saddi 422, 2011); maio: RB00145034 (Sucre, D. 9125, 1972), RB00275730 (Carrijo, T.T. 60, 2004); junho: RB00145035 (Farney, C. 1401, 1987), RB00145033 (Fontoura, T. 175, 1990); julho: HUSC 3395 (Martins, S.E. 719, 2000), RB01466483 (C.M.F. Barbosa 28, 2022); agosto: HRCB 9078 (Ribeiro, J.E.L.S. 389, 1988), RB00162227 (Farney, C. 2408, 1990); setembro: RB00158982 (Martinelli, G. 12199, 1987), HRCB 10974 (Garcia, F.C.P. 480, 1989); outubro: RB00167762 (D. Sucre 3911, 1968), RB00346105 (Carvalho, A.M.V. de 1991, 1983); novembro: RB00167617 (Martinelli, G. 7801, 1981), UEC 67860 (Gardolinski, PC 29835, 1993); dezembro: RB00158863 (D. Sucre 4234, 1968), RB00347738 (Sylvestre, L. 1590, 2001)"
+    }
+   ]
   },
   "frutificacao_meses": {
    "valor": null,
@@ -241,11 +272,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos, seção de tóxicas (Adam-and-Eve a Yucca), consultadas em 21/12/2026: Billbergia e Bromeliaceae ausentes (bromélias como Neoregelia, Guzmania e Cryptanthus aparecem só entre as não tóxicas)"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (Abrus a Zamia), consultada em 21/12/2026: Billbergia e Bromeliaceae ausentes"
     }
    ]
@@ -256,9 +287,16 @@
    "citacoes": []
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Ramphodon naevius (beija-flor-rajado; visita a flor)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 925,
+     "local": "Table 1, p. 339: pólen de Billbergia pyramidalis no corpo de Ramphodon naevius, 1 indivíduo (Serra do Mar, SP)"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -276,7 +314,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1501,
+    "fonte": 1756,
     "local": "seção Landscaping: Usage Hazard - Cons: spines/thorns on leaves"
    }
   ]
@@ -287,7 +325,7 @@
    "nota": "Forma de folhas variegadas.",
    "citacoes": [
     {
-     "fonte": 2011,
+     "fonte": 2334,
      "local": "ficha da planta"
     }
    ]

@@ -34,7 +34,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -53,7 +53,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
@@ -135,7 +135,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 901,
+     "fonte": 1091,
      "local": "PDF p. 33 e 47: 10 das 20 plantas estudadas viviam a pleno sol; trata a espécie como pioneira, grupo que cresce melhor a pleno sol"
     }
    ]
@@ -155,11 +155,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 348: 1 a 8 m de altura (na natureza)"
     },
     {
-     "fonte": 2164,
+     "fonte": 2501,
      "local": "Description: arbusto de 1,5 a 8 m (na natureza)"
     }
    ]
@@ -174,11 +174,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 901,
+     "fonte": 1091,
      "local": "PDF p. 12: fácil propagação e rápido crescimento"
     },
     {
-     "fonte": 43,
+     "fonte": 55,
      "local": "p. 853 (Introduction): espécie de crescimento rápido"
     }
    ]
@@ -208,7 +208,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2142,
+     "fonte": 2479,
      "local": "p. 14-15: coleção plantada no campo, com mudas transplantadas para o solo"
     }
    ]
@@ -222,11 +222,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2164,
+     "fonte": 2501,
      "local": "Distribution and habitat, conservation status, and phenology: sobretudo solos argilosos e pedregosos, também arenosos e afloramentos de rocha"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 348: solo arenoso e argiloso com afloramento rochoso"
     }
    ]
@@ -244,15 +244,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 350: sementes (forma mais fácil e rápida) e estacas com hormônio enraizador, cerca de 50% de enraizamento"
     },
     {
-     "fonte": 639,
+     "fonte": 738,
      "local": "p. 140-141: até 53% das estacas enraizaram, com a maior dose de hormônio (AIB)"
     },
     {
-     "fonte": 2289,
+     "fonte": 2641,
      "local": "Material and Methods: mudas do ensaio obtidas de estacas"
     }
    ]
@@ -275,19 +275,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2164,
+     "fonte": 2501,
      "local": "Distribution and habitat, conservation status, and phenology: flores e frutos de outubro a julho"
     },
     {
-     "fonte": 43,
+     "fonte": 55,
      "local": "p. 853: em 2010, floração de fevereiro a julho, com pico em abril (Caatinga)"
     },
     {
-     "fonte": 382,
+     "fonte": 475,
      "local": "p. 66: plantas em floração de 21 de março a 26 de abril (Cuité-PB)"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 350: floresce de julho a dezembro (apoia julho e outubro a dezembro; agosto e setembro não foram incluídos)"
     }
    ]
@@ -309,15 +309,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "PDF p. 350: frutifica de janeiro a junho"
     },
     {
-     "fonte": 2164,
+     "fonte": 2501,
      "local": "Distribution and habitat, conservation status, and phenology: flores e frutos de outubro a julho"
     },
     {
-     "fonte": 43,
+     "fonte": 55,
      "local": "p. 853-854: em 2008, frutos de abril a agosto; em 2010, de fevereiro a julho; em 2011, início em janeiro (Caatinga)"
     }
    ]
@@ -340,7 +340,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 382,
+     "fonte": 475,
      "local": "p. 68-70, Tabelas 1 e 2: visitantes das flores em Cuité-PB"
     }
    ]
@@ -351,9 +351,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (visitam as flores de vez em quando; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 475,
+     "local": "Resumo e Tabela 1, p. 69: duas espécies de Lepidoptera não identificadas nas flores, visitantes ocasionais que tiram néctar (Cuité, PB, mar-abr/2016)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -366,15 +373,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1755,
+    "fonte": 2058,
     "local": "PDF p. 350: muitas sementes; forma populações densas, sobretudo em áreas alteradas"
    },
    {
-    "fonte": 2164,
+    "fonte": 2501,
     "local": "Distribution and habitat, conservation status, and phenology: populações densas, às vezes o único arbusto do lugar"
    },
    {
-    "fonte": 901,
+    "fonte": 1091,
     "local": "PDF p. 19-20: pode invadir pastagens e lavouras abandonadas"
    }
   ]
@@ -384,7 +391,7 @@
    "nome": "marmeleiro-branco",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 348"
     }
    ]
@@ -393,7 +400,7 @@
    "nome": "marmeleiro-preto",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 348"
     }
    ]

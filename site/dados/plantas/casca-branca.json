@@ -32,12 +32,12 @@
   "sol_pleno"
  ],
  "porte_m": 5.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": false,
- "aves": false,
+ "aves": true,
  "beija_flor": false,
- "outras_aves": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
@@ -52,7 +52,7 @@
  ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -114,19 +114,19 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 987,
+     "fonte": 1186,
      "local": "IBGE 38626, etiqueta de coleta: arvoreta heliófila (planta de sol), em ambiente seco (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 989,
+     "fonte": 1188,
      "local": "IBGE 56966, etiqueta de coleta: arvoreta heliófila (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 282,
+     "fonte": 351,
      "local": "CGMS 72057, etiqueta de coleta: heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 2715,
+     "fonte": 3131,
      "local": "VIC 25794, etiqueta de coleta: crescendo a pleno sol em solo seco (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -146,7 +146,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 198, Apêndice 3: altura de 4 a 5 m"
     }
    ]
@@ -166,15 +166,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 225,
+     "fonte": 286,
      "local": "p. 22, Tabela 1 (pequeno porte) e p. 21, Figura 10: calçadas de 2 m ou mais"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 61 e 106: Tabela 3, árvores de pequeno porte, para calçadas de 1,9 m ou mais; p. 198: para ruas estreitas"
     },
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "PDF p. 44: lista de pequeno porte, para calçadas estreitas e canteiros centrais"
     }
    ]
@@ -184,11 +184,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 225,
+     "fonte": 286,
      "local": "p. 21–22: pequeno porte, classe admitida sob a rede"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 61 e 106: pequeno porte, indicado sob a rede elétrica; p. 198: sob redes elétricas"
     }
    ]
@@ -204,9 +204,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 286,
+     "local": "p. 22, Tabela 1: plantio em calçada"
+    },
+    {
+     "fonte": 1072,
+     "local": "PDF p. 198 (201 impressa): plantio em ruas estreitas"
+    }
+   ]
   },
   "solo": {
    "valor": null,
@@ -219,9 +228,16 @@
    "citacoes": []
   },
   "propagacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "semente"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3063,
+     "local": "Propagation: semente, semeada logo que madura"
+    }
+   ]
   },
   "floracao_meses": {
    "valor": [
@@ -236,11 +252,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1842,
+     "fonte": 2157,
      "local": "p. 72: floresce mais de uma vez por ano, principalmente em agosto e setembro"
     },
     {
-     "fonte": 2764,
+     "fonte": 3187,
      "local": "p. 429: com flores de agosto a fevereiro em São Paulo"
     }
    ]
@@ -257,11 +273,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1842,
+     "fonte": 2157,
      "local": "p. 72: frutos maduros principalmente em junho e julho"
     },
     {
-     "fonte": 2764,
+     "fonte": 3187,
      "local": "p. 429: com frutos quase o ano todo, mais de março a agosto, em São Paulo"
     }
    ]
@@ -282,9 +298,18 @@
    "citacoes": []
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Turdus leucomelas (sabiá-barranco), come o fruto",
+    "Turdus amaurochalinus (sabiá-poca), come o fruto",
+    "Elaenia flavogaster (guaracava-de-barriga-amarela), come o fruto"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2182,
+     "local": "Resumo: seis aves exploraram os frutos no Cerrado paulista; estas três são as possíveis dispersoras"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -305,7 +330,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1331,
+    "fonte": 1574,
     "local": "Resumo e Discussão: infusão das folhas por 40 dias; acúmulo de gordura nas células do fígado, sem áreas degeneradas; Introdução: faltam estudos de efeitos tóxicos e estudos clínicos"
    }
   ]
@@ -315,7 +340,7 @@
    "nome": "congonha",
    "citacoes": [
     {
-     "fonte": 1842,
+     "fonte": 2157,
      "local": "p. 72"
     }
    ]

@@ -33,11 +33,11 @@
  "porte_m": 0.9,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": true,
  "beija_flor": true,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -55,7 +55,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -111,11 +111,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1413,
+     "fonte": 1666,
      "local": "Description e Light: sol pleno, tolera sombra parcial (Carolina do Norte)"
     },
     {
-     "fonte": 88,
+     "fonte": 116,
      "local": "Light: sol pleno; melhor com sombra parcial a oeste (Arizona)"
     }
    ]
@@ -125,7 +125,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 88,
+     "fonte": 116,
      "local": "Watering: água regular no verão; nos meses frios não precisa (Arizona, clima de deserto)"
     }
    ]
@@ -140,7 +140,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 88,
+     "fonte": 116,
      "local": "Growth Habit: até 3 pés, isto é, 0,9 m, e mais larga que alta (Arizona)"
     }
    ]
@@ -155,7 +155,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1413,
+     "fonte": 1666,
      "local": "Growth Rate: Medium"
     }
    ]
@@ -185,11 +185,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1413,
+     "fonte": 1666,
      "local": "Description: também em vasos e cestas suspensas"
     },
     {
-     "fonte": 88,
+     "fonte": 116,
      "local": "Landscape Use: bordaduras e cestas suspensas (Arizona)"
     }
    ]
@@ -201,11 +201,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1413,
+     "fonte": 1666,
      "local": "Description: solo médio e bem drenado"
     },
     {
-     "fonte": 88,
+     "fonte": 116,
      "local": "Soil: tolerante, desde que bem drenado"
     }
    ]
@@ -222,15 +222,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1413,
+     "fonte": 1666,
      "local": "Recommended Propagation Strategy: Stem Cutting"
     },
     {
-     "fonte": 1735,
+     "fonte": 2034,
      "local": "p. 74 (PDF p. 2), Introdução: multiplica-se por gajos (estacas; Argentina)"
     },
     {
-     "fonte": 88,
+     "fonte": 116,
      "local": "Propagation: estaca herbácea"
     }
    ]
@@ -252,11 +252,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1238,
+     "fonte": 1464,
      "local": "Resumo: junho a setembro (Catalão, GO)"
     },
     {
-     "fonte": 1223,
+     "fonte": 1449,
      "local": "PDF p. 6-8, material examinado: coletas com flor de novembro a julho e em setembro (RS)"
     }
    ]
@@ -276,37 +276,70 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas de plantas para cães e para gatos, consultadas em 24/12/2026: Dicliptera ausente; as Acanthaceae listadas estão como não tóxicas"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 24/12/2026: Dicliptera ausente"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
-  },
-  "aves": {
    "valor": [
-    "Thalurania furcata (beija-flor)",
-    "Phaethornis pretrei (beija-flor)"
+    "Trigona sp.",
+    "Xylocopa sp. (mamangava)",
+    "Augochloropsis sp.",
+    "Halictidae (espécie não identificada)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1238,
+     "fonte": 355,
+     "local": "p. 2, item 3.1: visitantes das flores em Capão do Leão (RS)"
+    },
+    {
+     "fonte": 1464,
+     "local": "Tabela 3, PDF p. 7: Augochloropsis sp. colhe pólen das flores (uma visita; Catalão, GO)"
+    }
+   ]
+  },
+  "aves": {
+   "valor": [
+    "Thalurania furcata (beija-flor)",
+    "Phaethornis pretrei (beija-flor)",
+    "Hylocharis chrysura (beija-flor)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1464,
      "local": "Tabela 3, PDF p. 7: visitantes e polinizadores (Catalão, GO)"
+    },
+    {
+     "fonte": 355,
+     "local": "p. 2, item 3.1: único polinizador efetivo em Capão do Leão (RS)"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Agraulis vanillae",
+    "Dryas iulia",
+    "Heraclides thoas",
+    "Heraclides astyalus"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 355,
+     "local": "p. 2, item 3.1: quatro espécies de borboleta nas flores, em Capão do Leão (RS)"
+    },
+    {
+     "fonte": 1666,
+     "local": "Wildlife Value e Attracts: atrai borboletas, sem dizer as espécies"
+    }
+   ]
   }
  },
  "alertas": {
@@ -319,7 +352,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1735,
+    "fonte": 2034,
     "local": "p. 74 (PDF p. 2), Introdução: citada entre as ervas daninhas de cultivos de verão; p. 77 (PDF p. 5): estolões e rizomas curtos ajudam a planta a se espalhar"
    }
   ]
@@ -329,7 +362,7 @@
    "nome": "junta-de-cobra-vermelha",
    "citacoes": [
     {
-     "fonte": 1223,
+     "fonte": 1449,
      "local": "p. 8 do PDF: nome popular da espécie"
     }
    ]

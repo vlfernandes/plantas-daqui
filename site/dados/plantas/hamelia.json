@@ -48,7 +48,7 @@
  "porte_m": 3.7,
  "vaso_ou_chao": "ambos",
  "frutifera": true,
- "abelhas": false,
+ "abelhas": true,
  "aves": true,
  "beija_flor": true,
  "outras_aves": false,
@@ -71,7 +71,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 4,
+ "fauna": 6,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -154,15 +154,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campo Light: Full sun; Partial Shade"
     },
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3, Use and Management: prefere sol pleno a meia-sombra; p. 1: tolera sombra, mas floresce bem menos"
     },
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "floresce melhor a sol pleno, mas aceita meia-sombra"
     }
    ]
@@ -172,30 +172,39 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campo Soil Drainage: Moist; Good Drainage"
     },
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3: Drought tolerance: moderate; cresce melhor bem suprido de umidade"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue com regularidade até a muda pegar; em vaso, ela pede mais água.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2864,
+     "local": "cultivo: regar com regularidade até a planta se estabelecer"
+    },
+    {
+     "fonte": 1682,
+     "local": "Description: em recipiente, precisa de mais água"
+    }
+   ]
   },
   "porte_m": {
    "valor": 3.7,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 2, Description: Height 6 to 12 feet (1,8–3,7 m); p. 1: 8 a 12 pés sem apoio (Flórida, cultivo)"
     },
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "Characteristics: pode chegar a 15 pés no sul da Flórida, mas é facilmente mantido entre 5 e 8 pés (1,5–2,4 m) com poda"
     }
    ]
@@ -210,7 +219,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 2, Description: Growth rate: fast; p. 1: muda de 1 pé plantada na primavera chega a 5 pés ou mais no inverno seguinte"
     }
    ]
@@ -240,11 +249,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campo Landscape Location: Container; Patio; tag container plant"
     },
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 2 e 3: usos em canteiro, bordadura, cerca-viva e plantio em massa"
     }
    ]
@@ -257,15 +266,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campos Soil Texture: High Organic Matter, Sand; Soil Drainage: Good Drainage"
     },
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3, Culture: Soil tolerances: occasionally wet; acidic; alkaline; sand; loam; clay"
     },
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "pode ser plantado em qualquer solo bem drenado"
     }
    ]
@@ -275,7 +284,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "podar forte ou com muita frequência pode reduzir a floração; normalmente não se poda abaixo de 5 a 8 pés"
     }
    ]
@@ -289,11 +298,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3: propagar por sementes (frescas), estacas ou alporquia"
     },
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campo Propagation: Stem Cutting"
     }
    ]
@@ -316,11 +325,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 1 e p. 3, Flower: year-round flowering (Flórida, EUA)"
     },
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "Description: floresce o ano todo no habitat tropical (como anual em clima temperado, só verão–outono)"
     }
    ]
@@ -343,7 +352,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3, Use and Management: produção contínua de frutos (Flórida, EUA)"
     }
    ]
@@ -353,11 +362,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3, Fruit: suited for human consumption; frutos podem ser comidos"
     },
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campos Edibility (frutos comestíveis, mas pouco usados pelo gosto residual) e Fruit Value To Gardener: Edible"
     }
    ]
@@ -367,19 +376,35 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas Plants Toxic / Non-Toxic to Dogs e to Cats (dogs-plant-list e cats-plant-list, 985 entradas), conferidas na revisão em 20/12/2026: Hamelia / firebush ausente; da família Rubiaceae só Gardenia aparece como tóxica e Ixora como não tóxica"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "página Plantas domésticas e ornamentais tóxicas para animais, conferida na revisão em 20/12/2026: Hamelia e Rubiaceae ausentes"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Apis mellifera (abelha-europeia, exótica; vista na Costa Rica)",
+    "Trigona fulviventris (vista na Costa Rica)",
+    "Trigona corvina (vista na Costa Rica)",
+    "Partamona orizabaensis (vista na Costa Rica)",
+    "Tetragonisca angustula (jataí; vista na Costa Rica)",
+    "Bombus pullatus (vista na Costa Rica)",
+    "Exaerete frontalis (vista na Costa Rica)",
+    "Euglossa viridissima (vista na Costa Rica)",
+    "Euglossa sp. (vista na Costa Rica)",
+    "Ceratina sp. (vista na Costa Rica)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2041,
+     "local": "p. 93 impressa (p. 105 do PDF), Tabela 3.1: abelhas coletadas nas flores de Hamelia patens no vale de San Luis, Costa Rica"
+    }
+   ]
   },
   "aves": {
    "valor": [
@@ -388,15 +413,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campo Wildlife Value: beija-flores visitam as flores; aves comem os frutos (sem citar espécies)"
     },
     {
-     "fonte": 2497,
+     "fonte": 2879,
      "local": "p. 3: beija-flores tomam o néctar; aves gostam muito dos frutos (sem citar espécies)"
     },
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "flores atraem beija-flores; pássaros comem os frutos"
     }
    ]
@@ -409,11 +434,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "Characteristics: flores atraem borboletas, incluindo zebra longwing e gulf fritillary (só nomes populares na fonte; correspondem a Heliconius charithonia e Agraulis/Dione vanillae), Flórida"
     },
     {
-     "fonte": 1429,
+     "fonte": 1682,
      "local": "campo Wildlife Value: borboletas visitam as flores (sem citar espécies)"
     }
    ]
@@ -430,7 +455,7 @@
    "nota": "Folhas e flores com cerca de metade do tamanho normal.",
    "citacoes": [
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "texto da página"
     }
    ]
@@ -440,7 +465,7 @@
    "nota": "Nome de viveiro, usado também como \"Dwarf\", para a forma anã (variedade glabra), mais baixa e de flores mais claras.",
    "citacoes": [
     {
-     "fonte": 2482,
+     "fonte": 2864,
      "local": "texto da página"
     }
    ]
@@ -450,7 +475,7 @@
    "nota": "Folhagem variegada em verde-claro e verde-limão com nervuras vermelhas; também registrada como \"Grelmsiz\".",
    "citacoes": [
     {
-     "fonte": 1189,
+     "fonte": 1411,
      "local": "texto da página"
     }
    ]
@@ -461,7 +486,7 @@
    "nome": "falsa-erva-de-rato",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 14583"
     }
    ]
@@ -470,7 +495,7 @@
    "nome": "amélia",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 14583"
     }
    ]

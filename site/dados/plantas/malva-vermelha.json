@@ -30,7 +30,7 @@
   "meia_sombra"
  ],
  "porte_m": 1.5,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -59,7 +59,7 @@
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "malva-rosa",
   "candieiro",
@@ -109,27 +109,45 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 796,
+     "fonte": 916,
      "local": "Light: Full Sun, Part Sun (Flórida)"
     }
    ]
   },
   "rega": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "pouca",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1292,
+     "local": "Drought Tolerance: alta; dispensa rega depois de estabelecida"
+    },
+    {
+     "fonte": 931,
+     "local": "texto: evitar rega demais; plantar junto das espécies de pouca irrigação"
+    }
+   ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue até a planta pegar; depois ela dispensa rega, e água demais apodrece a raiz.",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1292,
+     "local": "Drought Tolerance: dispensa rega depois de estabelecida"
+    },
+    {
+     "fonte": 931,
+     "local": "texto: cuidar da rega enquanto as raízes se firmam; excesso causa podridão"
+    }
+   ]
   },
   "porte_m": {
    "valor": 1.5,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 854,
+     "fonte": 1020,
      "local": "altura anotada em cerca de 500 etiquetas: metade até 1 m e três quartos até 1,5 m; é planta na natureza, não em cultivo"
     }
    ]
@@ -140,9 +158,18 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1292,
+     "local": "Growth Rate: Fast"
+    },
+    {
+     "fonte": 954,
+     "local": "texto: planta de crescimento rápido"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -165,14 +192,44 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1292,
+     "local": "Landscape uses: planta de destaque ou exemplar isolado no jardim"
+    },
+    {
+     "fonte": 954,
+     "local": "texto: exemplar ou destaque no paisagismo"
+    },
+    {
+     "fonte": 2546,
+     "local": "texto: melhor em jardins mais afastados do mar"
+    }
+   ]
   },
   "solo": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "bem drenado",
+    "arenoso",
+    "calcário"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1292,
+     "local": "Soils: solos arenosos ou calcários, úmidos e bem drenados"
+    },
+    {
+     "fonte": 954,
+     "local": "texto: solos arenosos ou calcários bem drenados"
+    },
+    {
+     "fonte": 2546,
+     "local": "texto: solos bem drenados"
+    }
+   ]
   },
   "poda": {
    "valor": null,
@@ -186,7 +243,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 796,
+     "fonte": 916,
      "local": "Propagation: Seed (Flórida)"
     }
    ]
@@ -209,11 +266,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1207,
+     "fonte": 1431,
      "local": "resumo: floresce o ano todo na Caatinga, com um pico na chuva e outro na seca"
     },
     {
-     "fonte": 854,
+     "fonte": 1020,
      "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 59, fev 66, mar 99, abr 112, mai 102, jun 79, jul 85, ago 67, set 57, out 67, nov 60, dez 39)"
     }
    ]
@@ -236,7 +293,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 854,
+     "fonte": 1020,
      "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 10, fev 4, mar 12, abr 12, mai 15, jun 5, jul 11, ago 6, set 2, out 4, nov 14, dez 4)"
     }
    ]
@@ -260,11 +317,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1207,
+     "fonte": 1431,
      "local": "resumo: Apis mellifera é a visitante mais comum; Centris e Xylocopa também ajudam a formar frutos"
     },
     {
-     "fonte": 7,
+     "fonte": 9,
      "local": "Resultados: 24 espécies de abelhas nas flores, entre elas Apis mellifera e várias dos grupos de Centris e Xylocopa"
     }
    ]
@@ -276,11 +333,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1207,
+     "fonte": 1431,
      "local": "resumo: a planta ajuda a manter beija-flores durante o ano"
     },
     {
-     "fonte": 796,
+     "fonte": 916,
      "local": "Wildlife: Hummingbirds (Flórida)"
     }
    ]
@@ -292,11 +349,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1207,
+     "fonte": 1431,
      "local": "resumo: a planta ajuda a manter borboletas durante o ano"
     },
     {
-     "fonte": 796,
+     "fonte": 916,
      "local": "Wildlife: muitas borboletas pequenas nas flores (Flórida)"
     }
    ]
@@ -319,19 +376,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1351,
+    "fonte": 1597,
     "local": "PDF p. 11, tabela: Melochia tomentosa, malva-rosa, folha, chá por cozimento (Gado Bravo, Paraíba)"
    },
    {
-    "fonte": 1259,
+    "fonte": 1488,
     "local": "PDF p. 32, item 5.1.5: folhas e flores usadas como remédio na Paraíba"
    },
    {
-    "fonte": 1672,
+    "fonte": 1949,
     "local": "resumo (lido no OpenAlex): a raiz de Melochia tomentosa produziu sarcomas em 100% dos ratos tratados, por injeção sob a pele"
    },
    {
-    "fonte": 2169,
+    "fonte": 2506,
     "local": "resumo: três bovinos intoxicados por Melochia pyramidata, com doença nervosa (México)"
    }
   ]
@@ -341,7 +398,7 @@
    "nome": "malva-rosa",
    "citacoes": [
     {
-     "fonte": 1351,
+     "fonte": 1597,
      "local": "PDF p. 11, tabela"
     }
    ]
@@ -350,7 +407,7 @@
    "nome": "candieiro",
    "citacoes": [
     {
-     "fonte": 1332,
+     "fonte": 1575,
      "local": "resumo (lido no OpenAlex)"
     }
    ]
@@ -359,7 +416,7 @@
    "nome": "capa-garrote",
    "citacoes": [
     {
-     "fonte": 2638,
+     "fonte": 3031,
      "local": "etiqueta, nome vulgar"
     }
    ]
@@ -368,7 +425,7 @@
    "nome": "capa-bode",
    "citacoes": [
     {
-     "fonte": 1060,
+     "fonte": 1264,
      "local": "etiqueta, nome vulgar"
     }
    ]
@@ -377,7 +434,7 @@
    "nome": "malva-vermelha",
    "citacoes": [
     {
-     "fonte": 2407,
+     "fonte": 2776,
      "local": "nome popular na etiqueta"
     }
    ]

@@ -30,7 +30,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -49,7 +49,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -97,7 +97,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Description: precisa de sol forte; Tags: aceita sol pleno; Light: sombra parcial, 2 a 6 h de sol direto; sol direto demais pode escurecer as folhas"
     }
    ]
@@ -107,22 +107,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Description: rega semanal nos meses quentes e menor nos frios; sem água parada e sem secar por completo"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue uma vez por semana no calor e menos quando esfriar, sem deixar secar por completo.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1670,
+     "local": "Description: rega semanal nos meses quentes e menor nos meses frios; não deixar secar por completo"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.9,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Description: até 3 pés (0,9 m); Dimensions: 2 a 4 pés"
     }
    ]
@@ -137,7 +142,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Growth Rate: Medium"
     }
    ]
@@ -167,7 +172,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Description e Landscape Location: vaso; em lugar sem geada, também canteiro"
     }
    ]
@@ -180,7 +185,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Description: em vaso, mistura para orquídeas que drene rápido"
     }
    ]
@@ -197,7 +202,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Recommended Propagation Strategy: Stem Cutting"
     }
    ]
@@ -220,7 +225,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1417,
+     "fonte": 1670,
      "local": "Flower Description: quase o ano todo em clima quente"
     }
    ]
@@ -240,11 +245,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas para cães e para gatos, consultadas em 23/12/2026: a própria espécie (Fiery Reed Orchid / Spice Orchid) está entre as não tóxicas"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela \"Plantas domésticas e ornamentais tóxicas para animais\", consultada em 23/12/2026: Epidendrum e orquídeas ausentes"
     }
    ]
@@ -260,9 +265,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1670,
+     "local": "Wildlife Value: borboletas são atraídas pelas flores"
+    }
+   ]
   }
  },
  "alertas": {
@@ -279,7 +291,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1417,
+    "fonte": 1670,
     "local": "Description (híbridos em cultivo e semelhança com E. radicans; sem água parada) e Problems (raiz apodrece com excesso de água)"
    }
   ]

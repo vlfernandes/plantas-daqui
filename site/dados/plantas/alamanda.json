@@ -49,11 +49,11 @@
  "porte_m": 5.8,
  "vaso_ou_chao": "ambos",
  "frutifera": false,
- "abelhas": false,
- "aves": false,
- "beija_flor": false,
+ "abelhas": true,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
   "pessoas",
@@ -75,7 +75,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -161,15 +161,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2306,
+     "fonte": 2659,
      "local": "p. 03 do catálogo (p. 9 do PDF), Alamanda-trepadeira: 'Iluminação: Sol direto'"
     },
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Describe Your Garden, Light: Full sun (6 or more hours of direct sunlight a day)"
     },
     {
-     "fonte": 1739,
+     "fonte": 2038,
      "local": "p. 27 (Alamanda): deve ser cultivada sob o sol"
     }
    ]
@@ -179,22 +179,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1739,
+     "fonte": 2038,
      "local": "p. 27 (Alamanda): 'regas regulares'"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue bem e deixe a terra secar um pouco, mas não de todo, antes de regar de novo.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3165,
+     "local": "cultivo: regar com regularidade e a fundo, deixando o solo secar um pouco entre as regas, mas não por completo, o que derruba as flores (Wisconsin, EUA)"
+    }
+   ]
   },
   "porte_m": {
    "valor": 5.8,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Description/Stem: os ramos se enrolam até 19 pés (~5,8 m) ou mais"
     }
    ]
@@ -204,7 +209,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Attributes: Climbing method: twining; precisa ser amarrada a uma treliça ou outro suporte; Landscape: pode ser conduzida em treliça como tela"
     }
    ]
@@ -214,15 +219,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Whole Plant Traits, Growth Rate: Rapid"
     },
     {
-     "fonte": 1767,
+     "fonte": 2074,
      "local": "p. 10, questão 407: cita Francis (2004, USDA Forest Service) — 'because of its rapid growth, pruning is often necessary'"
     },
     {
-     "fonte": 2631,
+     "fonte": 3024,
      "local": "Descrição: trepadeira de crescimento muito vigoroso"
     }
    ]
@@ -252,7 +257,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Landscape/Description: cultivada em vaso ou como planta de interior (Container: yes) e em treliça no jardim"
     }
    ]
@@ -266,19 +271,24 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Describe Your Garden, Soil: high organic matter, loam; Drainage: good drainage, occasionally wet"
     },
     {
-     "fonte": 1767,
+     "fonte": 2074,
      "local": "p. 10, questão 410: cita Francis (2004) — cresce melhor em solo bem drenado, úmido, arenoso e rico em matéria orgânica; não tolera solo salino nem muito alcalino"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "drastica",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3165,
+     "local": "cultivo: pode ser cortada até 1 ou 2 nós na primavera, pouco antes de voltar a crescer, para ficar compacta e florir (Wisconsin, EUA)"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -287,11 +297,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1739,
+     "fonte": 2038,
      "local": "p. 27 (Alamanda): a melhor forma de propagação é por estaquia"
     },
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Attributes, Propagation: Stem cutting"
     }
    ]
@@ -314,11 +324,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2631,
+     "fonte": 3024,
      "local": "Floração: flores podem ser vistas durante o ano todo (Rio de Janeiro)"
     },
     {
-     "fonte": 1767,
+     "fonte": 2074,
      "local": "p. 13, questão 606: cita Acevedo-Rodríguez (2005, Smithsonian) — 'blooms all year in most habitats' (Porto Rico)"
     }
    ]
@@ -333,11 +343,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Poisonous to Humans: partes tóxicas incluem frutos e sementes"
     },
     {
-     "fonte": 1767,
+     "fonte": 2074,
      "local": "p. 10, questão 407: cita Quattrocchi (2012) — comer os frutos pode causar mal-estar no estômago"
     }
    ]
@@ -347,29 +357,54 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela 'Plantas domésticas e ornamentais tóxicas', linha Allamanda cathartica: plumericina, irritante gastrointestinal na casca, folhas, frutos, sementes e seiva (desconforto abdominal, diarreia)"
     },
     {
-     "fonte": 1739,
+     "fonte": 2038,
      "local": "p. 27 (Alamanda): látex venenoso para o homem e animais"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1743,
+     "local": "texto de abertura e Associated Fauna: flores visitadas por abelhas; Bee-Attracting Plant (Singapura)"
+    }
+   ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Trochilidae (beija-flores, visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3165,
+     "local": "descrição: beija-flores visitam as flores (EUA)"
+    }
+   ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (visitam a flor; espécies não identificadas nas fontes)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1743,
+     "local": "texto de abertura e Associated Fauna: flores visitadas por borboletas; Butterfly-Attracting Plant (Singapura)"
+    },
+    {
+     "fonte": 1641,
+     "local": "Attracts: Butterflies; indicada para jardim de borboletas (EUA)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -389,23 +424,23 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2631,
+    "fonte": 3024,
     "local": "Toxicidade: contato pode causar dermatites e irritações oculares; ingestão causa cólicas, náuseas, vômitos e diarreia"
    },
    {
-    "fonte": 1390,
+    "fonte": 1641,
     "local": "Poisonous to Humans: tóxica por ingestão e dermatite; seiva irrita pele e olhos; partes tóxicas: casca, flores, frutos, folhas, raízes, sementes"
    },
    {
-    "fonte": 1739,
+    "fonte": 2038,
     "local": "p. 27 (Alamanda): látex venenoso; dermatites, irritação ocular; ingestão causa cólicas e diarreia"
    },
    {
-    "fonte": 2739,
+    "fonte": 3158,
     "local": "Environmental Impact: planta invasora ambiental no norte de Queensland (florestas tropicais, parques nacionais, beiras de estrada, margens de mata e de brejos de paperbark); Other Impacts: todas as partes tóxicas para gado e pessoas"
    },
    {
-    "fonte": 1767,
+    "fonte": 2074,
     "local": "p. 4–6, questões 301 e 304: naturalizada nos trópicos e invasora ambiental no norte de Queensland; resultado 12,0 (alto risco) para o Havaí"
    }
   ]
@@ -416,7 +451,7 @@
    "nota": "A alamanda mais cultivada no Havaí; quase nunca dá fruto e é propagada por estacas curtas. A própria avaliação lista A. hendersonii como sinônimo desta espécie.",
    "citacoes": [
     {
-     "fonte": 1767,
+     "fonte": 2074,
      "local": "p. 12, questão 602: cita Staples & Herbst (2005) — Allamanda cathartica 'Hendersonii'; p. 1: A. hendersonii entre os sinônimos"
     }
    ]
@@ -426,7 +461,7 @@
    "nota": "Tem flores semidobradas a dobradas.",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -436,7 +471,7 @@
    "nota": "Tem flores dobradas.",
    "citacoes": [
     {
-     "fonte": 2745,
+     "fonte": 3165,
      "local": "Cultivars of Golden Trumpet"
     }
    ]
@@ -446,11 +481,11 @@
    "nota": "Tem flores muito grandes.",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Cultivars / Varieties"
     },
     {
-     "fonte": 2745,
+     "fonte": 3165,
      "local": "Cultivars of Golden Trumpet"
     }
    ]
@@ -460,7 +495,7 @@
    "nota": "Planta pequena e compacta.",
    "citacoes": [
     {
-     "fonte": 1390,
+     "fonte": 1641,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -470,7 +505,7 @@
    "nota": "Trepadeira de flores dobradas, amarelo-ouro.",
    "citacoes": [
     {
-     "fonte": 1491,
+     "fonte": 1745,
      "local": "descrição"
     }
    ]
@@ -480,7 +515,7 @@
    "nota": "Dá flores dobradas e semidobradas.",
    "citacoes": [
     {
-     "fonte": 2745,
+     "fonte": 3165,
      "local": "Cultivars of Golden Trumpet"
     }
    ]
@@ -490,7 +525,7 @@
    "nota": "Tem flores maiores e mais abertas.",
    "citacoes": [
     {
-     "fonte": 2745,
+     "fonte": 3165,
      "local": "Cultivars of Golden Trumpet"
     }
    ]
@@ -500,7 +535,7 @@
    "nota": "As pétalas balançam ao vento como borboletas.",
    "citacoes": [
     {
-     "fonte": 2745,
+     "fonte": 3165,
      "local": "Cultivars of Golden Trumpet"
     }
    ]
@@ -510,7 +545,7 @@
    "nota": null,
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 14651"
     }
    ]
@@ -521,11 +556,11 @@
    "nome": "alamanda-amarela",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 14651"
     },
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 11"
     }
    ]
@@ -534,11 +569,11 @@
    "nome": "dedal-de-dama",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 14651"
     },
     {
-     "fonte": 2631,
+     "fonte": 3024,
      "local": "Nome popular"
     }
    ]
@@ -547,7 +582,7 @@
    "nome": "carolina",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 14651"
     }
    ]
@@ -556,7 +591,7 @@
    "nome": "alamanda-trepadeira",
    "citacoes": [
     {
-     "fonte": 2306,
+     "fonte": 2659,
      "local": "p. 9"
     }
    ]
@@ -565,7 +600,7 @@
    "nome": "alamanda",
    "citacoes": [
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 11 do PDF: nome popular da espécie"
     }
    ]

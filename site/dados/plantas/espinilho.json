@@ -22,13 +22,13 @@
   "sol_pleno"
  ],
  "porte_m": 7.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "ambos",
  "frutifera": null,
  "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -39,7 +39,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
@@ -118,7 +118,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2126,
+     "fonte": 2463,
      "local": "Position (Full sun)"
     }
    ]
@@ -138,11 +138,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 85 (PDF p. 86), Hábito e altura da planta adulta (árvore de 4 m a 7 m)"
     },
     {
-     "fonte": 2126,
+     "fonte": 2463,
      "local": "Size, Max Height (4–8 m)"
     }
    ]
@@ -178,9 +178,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "ambos",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2463,
+     "local": "How to Grow, Cultivation: em estufa, em vaso com substrato; ao ar livre, no solo, em lugar quente e abrigado"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -190,7 +195,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2126,
+     "fonte": 2463,
      "local": "Soil Types (Loam, Sand) e Moisture (Moist but well-drained, Well-drained)"
     }
    ]
@@ -208,11 +213,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 85 (PDF p. 86), Quebra de dormência (escarificação mecânica com lixa), Semeadura (direto em recipiente individual), germinação 97%"
     },
     {
-     "fonte": 2126,
+     "fonte": 2463,
      "local": "How to Grow, Propagation (sementes pré-embebidas; estacas semilenhosas)"
     }
    ]
@@ -227,15 +232,24 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul): Vachellia caven, recomendada para RS, floração jul–out"
     }
    ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1049,
+     "local": "fruto em etiquetas de 4 ou mais coletores em outubro, novembro e dezembro (RS e MS), quase sempre ainda verde"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -254,7 +268,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas usadas por Apis mellifera na Região Sul; critérios nas p. 842-844): Vachellia caven listada"
     }
    ]
@@ -265,9 +279,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Riodina lysippoides"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 963,
+     "local": "p. 31, Ejemplos de mariposas y su planta nutricia: Vachellia caven — Riodina lysippoides"
+    }
+   ]
   }
  },
  "alertas": {
@@ -280,11 +301,11 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 585,
+    "fonte": 684,
     "local": "p. 85 (PDF p. 86), Dicas para identificação da muda (espinhos em forma de agulha, sempre pareados)"
    },
    {
-    "fonte": 2556,
+    "fonte": 2944,
     "local": "texto da página (árvore de pequeno porte com tronco espinhoso; produtores se incomodam com os espinhos)"
    }
   ]
@@ -294,7 +315,7 @@
    "nome": "espinilho",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 87 do PDF: nome popular da espécie"
     }
    ]

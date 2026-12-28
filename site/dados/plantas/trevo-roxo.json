@@ -43,7 +43,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
   "pessoas",
@@ -65,7 +65,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -118,11 +118,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1303,
+     "fonte": 1536,
      "local": "Sun: sol pleno a meia-sombra"
     },
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Description: sol pleno a sombra parcial"
     }
    ]
@@ -132,30 +132,39 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1303,
+     "fonte": 1536,
      "local": "Water: Medium"
     },
     {
-     "fonte": 2386,
+     "fonte": 2755,
      "local": "Environment, Water: necessidade média (como Oxalis regnellii var. triangularis, sinônimo)"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Em vaso, espere a superfície da terra secar antes de regar de novo.",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1695,
+     "local": "Description: em vaso, deixar a superfície secar entre as regas"
+    },
+    {
+     "fonte": 1938,
+     "local": "Water and Humidity: regar bem, sem água no prato, e deixar o solo secar entre as regas"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.3,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2081,
+     "fonte": 2408,
      "local": "descrição: 15 a 30 cm quando em flor"
     },
     {
-     "fonte": 2386,
+     "fonte": 2755,
      "local": "Characteristics, Height: 6 a 12 polegadas (15 a 30 cm)"
     }
    ]
@@ -166,9 +175,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "medio",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1695,
+     "local": "Whole Plant Traits, Growth Rate: Medium"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -195,11 +209,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Description: bordadura, forração e vaso"
     },
     {
-     "fonte": 1303,
+     "fonte": 1536,
      "local": "Uses: maciços, jardins de pedra, pé de árvores e vasos"
     }
    ]
@@ -211,11 +225,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Description: solo bem drenado, também no vaso"
     },
     {
-     "fonte": 2081,
+     "fonte": 2408,
      "local": "Cultivation: solo bem drenado, arenoso ou rico em húmus"
     }
    ]
@@ -233,11 +247,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2081,
+     "fonte": 2408,
      "local": "Propagation: semente ou divisão"
     },
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Description: divisão do rizoma ou escamas destacadas (só divisão)"
     }
    ]
@@ -260,7 +274,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 778,
+     "fonte": 897,
      "local": "p. 13 do PDF (p. 313), Oxalis triangularis: coletada com flores praticamente o ano todo (São Paulo)"
     }
    ]
@@ -280,15 +294,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas para cães e para gatos, consultadas em 23/12/2026: Oxalis spp. (shamrock plant) entre as tóxicas"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "plantas com oxalatos solúveis, consultada em 23/12/2026: shamrock (Oxalis spp.)"
     },
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Tags: problema para gatos, cães e cavalos"
     }
    ]
@@ -304,9 +318,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1695,
+     "local": "Description e Wildlife Value: as flores atraem borboletas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -323,11 +344,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 81,
+    "fonte": 108,
     "local": "Toxic Principles e Clinical Signs: oxalatos solúveis de cálcio; falha renal (rara em cães e gatos), tremores e salivação (Oxalis spp.)"
    },
    {
-    "fonte": 1442,
+    "fonte": 1695,
     "local": "Tags: poisonous; problema para gatos, cães e cavalos"
    }
   ]
@@ -338,7 +359,7 @@
    "nota": "Folhas roxo-escuras com borda preta larga; flores rosa-claras.",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -348,7 +369,7 @@
    "nota": "Folhas roxo-escuras; flores brancas.",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -358,7 +379,7 @@
    "nota": "Folhas quase pretas; flores brancas que ficam rosadas.",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -368,7 +389,7 @@
    "nota": "Folhas verde-oliva com desenho prateado no centro; flores rosa-claras.",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -378,7 +399,7 @@
    "nota": "Folhas roxo-vivas; flores lavanda.",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -388,7 +409,7 @@
    "nota": "Folhas roxo-escuras; flores cor de malva.",
    "citacoes": [
     {
-     "fonte": 1442,
+     "fonte": 1695,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -399,11 +420,11 @@
    "nome": "azedinha",
    "citacoes": [
     {
-     "fonte": 778,
+     "fonte": 897,
      "local": "p. 13 do PDF (p. 313)"
     },
     {
-     "fonte": 762,
+     "fonte": 880,
      "local": "espécie 14, Oxalis triangularis"
     }
    ]
@@ -412,7 +433,7 @@
    "nome": "caruru-de-sapo",
    "citacoes": [
     {
-     "fonte": 778,
+     "fonte": 897,
      "local": "p. 13 do PDF (p. 313)"
     }
    ]
@@ -421,11 +442,11 @@
    "nome": "trevo",
    "citacoes": [
     {
-     "fonte": 778,
+     "fonte": 897,
      "local": "p. 13 do PDF (p. 313)"
     },
     {
-     "fonte": 762,
+     "fonte": 880,
      "local": "espécie 14, Oxalis triangularis"
     }
    ]
@@ -434,7 +455,7 @@
    "nome": "trevo-roxo",
    "citacoes": [
     {
-     "fonte": 2441,
+     "fonte": 2817,
      "local": "nome popular na etiqueta"
     }
    ]

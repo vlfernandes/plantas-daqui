@@ -31,9 +31,9 @@
   "meia_sombra"
  ],
  "porte_m": 12.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": true,
- "abelhas": false,
+ "abelhas": true,
  "aves": true,
  "beija_flor": false,
  "outras_aves": true,
@@ -53,7 +53,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -109,15 +109,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1699,
+     "fonte": 1980,
      "local": "seção Culture: posição ensolarada"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 476, Tolerância à sombra: sim"
     },
     {
-     "fonte": 2172,
+     "fonte": 2509,
      "local": "p. 101-102: palmeiras a pleno sol e sombreadas; as sombreadas dão menos cachos e menos cocos"
     }
    ]
@@ -137,7 +137,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 231: palmeira de 2 a 12 m de altura"
     }
    ]
@@ -152,15 +152,20 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 476, Velocidade relativa de crescimento: lento"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "nao_recomendada",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1524,
+     "local": "PDF p. 420 (impressa 388): palmeiras só em espaços abertos com pouca gente passando, pelas folhas grandes que caem; cita Attalea phalerata. PDF p. 386 (MT) e p. 423 (MS), tabelas: só espaços abertos"
+    }
+   ]
   },
   "sob_fiacao": {
    "valor": null,
@@ -178,9 +183,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1524,
+     "local": "PDF p. 347, tabela de Goiás e DF, Attalea phalerata: avenidas, praças e parques"
+    },
+    {
+     "fonte": 1526,
+     "local": "PDF p. 453, tabela do Tocantins (legenda na p. 474), Attalea phalerata: avenidas, praças, parques e quintais"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -190,7 +204,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 476, Solo ou substrato: bem-drenado fértil"
     }
    ]
@@ -207,7 +221,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 476, Germinação: menos de 10%, mais de 4 semanas; plantio por mudas ou semeadura direta"
     }
    ]
@@ -227,11 +241,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2172,
+     "fonte": 2509,
      "local": "p. 101: palmeiras ao sol, de julho/agosto/setembro a janeiro/fevereiro, na Nhecolândia, MS"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 231: inflorescências de junho a outubro"
     }
    ]
@@ -254,15 +268,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2172,
+     "fonte": 2509,
      "local": "p. 102: frutos maduros de abril/maio a setembro/outubro nas palmeiras ao sol e de julho/agosto a dezembro/janeiro nas sombreadas, na Nhecolândia, MS"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 231: o fruto cai no inverno"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 810, tabela: coleta de sementes de novembro a março, no Cerrado"
     }
    ]
@@ -272,11 +286,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 231: fruto e semente comestíveis"
     },
     {
-     "fonte": 1699,
+     "fonte": 1980,
      "local": "seção General: a camada fibrosa do fruto maduro é mascada"
     }
    ]
@@ -286,19 +300,26 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 23/12/2026: gênero Attalea (e Scheelea) ausente"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabelas de plantas tóxicas, consultadas em 23/12/2026: gênero Attalea (e Scheelea) ausente; as 'palmeiras' citadas são cicadáceas"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 734,
+     "local": "p. 476, ficha Attalea phalerata, Polinização: abelhas, besouros; Usos: melífero"
+    }
+   ]
   },
   "aves": {
    "valor": [
@@ -311,11 +332,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 117,
+     "fonte": 159,
      "local": "Introdução: a arara-azul come as sementes de A. phalerata no Pantanal"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 231: fruto comido por araras, periquitos, jaó e mutum"
     }
    ]
@@ -335,17 +356,25 @@
    {
     "tipo": "outro",
     "texto": "Nasce devagar e mal: menos de 1 em cada 10 sementes germina. Plantar só a amêndoa, fora do caroço, melhora bastante."
+   },
+   {
+    "tipo": "outro",
+    "texto": "As folhas são grandes e podem machucar quando caem. Plante longe de onde passa gente."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 628,
+    "fonte": 727,
     "local": "p. 231: 'bacuri' na Amazônia é de outra família"
    },
    {
-    "fonte": 635,
+    "fonte": 734,
     "local": "p. 476: germinação menor que 10%; extrair e plantar a amêndoa aumenta a germinação"
+   },
+   {
+    "fonte": 1524,
+    "local": "PDF p. 420 (impressa 388): palmeiras só em espaços abertos com pouca gente passando, citando Attalea phalerata e Attalea speciosa"
    }
   ]
  },
@@ -354,7 +383,7 @@
    "nome": "urucuri",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 476, Identificação"
     }
    ]
@@ -363,7 +392,7 @@
    "nome": "acurizeiro",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 231, nomes populares"
     }
    ]
@@ -372,7 +401,7 @@
    "nome": "acuri",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 307 do PDF: nome popular da espécie"
     }
    ]

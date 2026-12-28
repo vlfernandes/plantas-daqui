@@ -33,20 +33,29 @@
  "vaso_ou_chao": null,
  "frutifera": true,
  "abelhas": true,
- "aves": false,
- "beija_flor": false,
- "outras_aves": false,
+ "aves": true,
+ "beija_flor": true,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
   6,
   7,
-  8
+  8,
+  9,
+  10,
+  11,
+  12
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 5,
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
@@ -119,15 +128,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 740, ficha da espécie ('Tolerância à sombra: Parcial') e p. 827, tabela de atributos (legenda p. 834: Sim = tolerante em todo o ciclo, Não = pioneira típica, Parcial)"
     },
     {
-     "fonte": 475,
+     "fonte": 572,
      "local": "p. 4, Finalização das mudas para o plantio (mudas aclimatadas para a 'situação de pleno sol do campo') — só confirma o sol pleno"
     },
     {
-     "fonte": 474,
+     "fonte": 571,
      "local": "p. 4, Condução em espaldeira (mais exposição ao sol aumenta a produção) — só confirma o sol pleno"
     }
    ]
@@ -152,15 +161,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 474,
+     "fonte": 571,
      "local": "p. 2 (espaçamento para espaldeira/cerca e latada/parreira) e p. 4, Sistemas de condução (espaldeira com fio de arame e ramo tutorado; latada)"
     },
     {
-     "fonte": 319,
+     "fonte": 395,
      "local": "Material e métodos e Resultados (plantas conduzidas em latada e em espaldeira, Embrapa Cerrados, DF)"
     },
     {
-     "fonte": 1865,
+     "fonte": 2185,
      "local": "p. 3, Material and methods (plantas conduzidas em espaldeira/treliça a 1,8 m de altura, Seropédica, RJ)"
     }
    ]
@@ -170,7 +179,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 740 ('Velocidade relativa de crescimento: Rápido') e p. 827, tabela de atributos"
     }
    ]
@@ -208,15 +217,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 740 ('Solo ou substrato: Bem-drenado fértil')"
     },
     {
-     "fonte": 474,
+     "fonte": 571,
      "local": "p. 2, Exigências de clima e solo (solos profundos e bem drenados) e p. 3 (espécie sensível ao encharcamento do solo; plantar em camalhão)"
     },
     {
-     "fonte": 475,
+     "fonte": 572,
      "local": "p. 4, Irrigação (mudas não se adaptam ao encharcamento, que causa podridão de raízes)"
     }
    ]
@@ -226,7 +235,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 474,
+     "fonte": 571,
      "local": "p. 4, Condução em espaldeira (retirar por poda os ramos secundários até 50 cm de altura do ramo principal)"
     }
    ]
@@ -238,47 +247,82 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1129,
+     "fonte": 1342,
      "local": "p. 243 (propagação geralmente por sementes, que têm dormência) e p. 244-245 (orientações para produção de mudas)"
     },
     {
-     "fonte": 475,
+     "fonte": 572,
      "local": "p. 2-4 (produção de mudas por sementes com quebra de dormência)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 740 (plantio por mudas ou semeadura direta; semear em sementeira e repicar)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 274 e 278 (p. 275 e 279 do PDF: germinação das sementes muito baixa, o que dificulta a propagação)"
     }
    ]
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
     6,
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 276 (p. 277 do PDF; Distrito Federal, plantas silvestres: floresce intensamente de junho a agosto)"
+    },
+    {
+     "fonte": 2000,
+     "local": "p. 43: botões e flores o ano todo (janeiro a dezembro), mais de agosto a janeiro; Aragoiânia, GO, plantas cultivadas"
+    },
+    {
+     "fonte": 3149,
+     "local": "p. 152 (p. 156 do PDF): floresce e frutifica durante o ano inteiro (janeiro a dezembro)"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
     9,
-    10
+    10,
+    11,
+    12
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 275-276 (p. 276-277 do PDF; Distrito Federal: colheita de frutos de setembro a outubro)"
+    },
+    {
+     "fonte": 2000,
+     "local": "p. 43: frutos a partir de julho, mais de agosto a dezembro; Aragoiânia, GO, plantas cultivadas"
+    },
+    {
+     "fonte": 3149,
+     "local": "p. 152 (p. 156 do PDF): floresce e frutifica durante o ano inteiro (janeiro a dezembro)"
     }
    ]
   },
@@ -287,23 +331,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 274 (p. 275 do PDF), Uso econômico (consumo in natura, doces, geleias, sorvetes, sucos; frutos doces e aromáticos)"
     },
     {
-     "fonte": 1129,
+     "fonte": 1342,
      "local": "p. 243 (frutos saborosos, apreciados para doces)"
     },
     {
-     "fonte": 474,
+     "fonte": 571,
      "local": "p. 1, Informações gerais (frutos do BRS Pérola do Cerrado; polpa rica em antioxidantes)"
     },
     {
-     "fonte": 442,
+     "fonte": 539,
      "local": "p. 213 (cultivar BRS Pérola do Cerrado para consumo in natura e processamento)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 740, ficha da espécie ('Usos: Alimentício, ...')"
     }
    ]
@@ -316,22 +360,38 @@
   "abelhas": {
    "valor": [
     "Trigona sp. (abelha sem ferrão)",
+    "Trigona spinipes (irapuá)",
     "Tetragona sp. (abelha sem ferrão)",
     "Paratrigona sp. (abelha sem ferrão)",
-    "Augochloropsis sp."
+    "Augochloropsis sp.",
+    "Xylocopa grisescens (mamangava)",
+    "Apis mellifera (abelha-europeia)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 459,
+     "fonte": 556,
      "local": "p. 15 (6 espécies de abelhas pequenas na BRS Pérola do Cerrado, Trigona e Tetragona as mais frequentes; coletam néctar e pólen, mas o polinizador principal é o morcego) e p. 20 (Augochloropsis e Paratrigona na Embrapa Cerrados, DF)"
+    },
+    {
+     "fonte": 2000,
+     "local": "p. 49-51 e Tabela 4, p. 63: Apis mellifera e Trigona spinipes (tiram pólen e néctar) e Xylocopa grisescens (possível polinizadora); Aragoiânia, GO"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Eupetomena macroura (beija-flor-tesoura; visita as flores)",
+    "Coereba flaveola (cambacica; visita as flores)",
+    "Icterus jamacaii (corrupião; come as flores)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2000,
+     "local": "p. 51 e Tabela 4, p. 63 (Eupetomena macroura e Coereba flaveola tomam néctar); p. 74-75 (Icterus jamacaii destrói a flor); Aragoiânia, GO"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -350,7 +410,7 @@
    "nota": "Cultivar da Embrapa, obtida por cruzamentos e seleções dentro da própria espécie.",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 1093"
     }
    ]
@@ -361,7 +421,7 @@
    "nome": "maracujá-de-boi",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 273"
     }
    ]
@@ -370,7 +430,7 @@
    "nome": "maracujá-do-cerrado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 273"
     }
    ]
@@ -379,7 +439,7 @@
    "nome": "maracujá-pérola-do-cerrado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 740"
     }
    ]
@@ -388,7 +448,7 @@
    "nome": "maracujá-de-cobra",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 21714"
     }
    ]

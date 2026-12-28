@@ -49,12 +49,12 @@
  ],
  "porte_m": 0.9,
  "vaso_ou_chao": "ambos",
- "frutifera": null,
- "abelhas": false,
- "aves": false,
- "beija_flor": false,
+ "frutifera": false,
+ "abelhas": true,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
   "pessoas",
@@ -74,7 +74,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -112,7 +112,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Description e Light: sol pleno a sombra parcial"
     }
    ]
@@ -122,26 +122,31 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Description: em vaso, manter de úmido a encharcado; no jardim, local úmido"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Em vaso, mantenha a terra sempre de úmida a encharcada.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1664,
+     "local": "Description: em vaso, manter de úmido a encharcado"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.9,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Dimensions: 2 a 3 pés (0,6 a 0,9 m)"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "PDF p. 55: planta de 30 a 60 cm; hastes de flor de 60 a 90 cm"
     }
    ]
@@ -156,7 +161,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Growth Rate: Rapid"
     }
    ]
@@ -186,11 +191,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Description e Landscape Location: vaso, jardim úmido, beira de lago"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "PDF p. 55: maciços e bordaduras em terreno alagadiço"
     }
    ]
@@ -204,11 +209,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Description e Soil: solo rico, molhado e levemente ácido; aceita água parada com frequência"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "PDF p. 55: terrenos alagadiços e beira de corpos d’água"
     }
    ]
@@ -226,7 +231,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Description e Recommended Propagation Strategy: divisão ou semente"
     }
    ]
@@ -247,7 +252,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "PDF p. 55: entre setembro e junho (Pampa, RS)"
     }
    ]
@@ -258,34 +263,64 @@
    "citacoes": []
   },
   "frutifera": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1664,
+     "local": "Poison Part: inclui sementes, flores, folhas, raízes, seiva e hastes"
+    },
+    {
+     "fonte": 2837,
+     "local": "p. 3, Use and Management: a planta é venenosa e não deve ser comida"
+    }
+   ]
   },
   "pets": {
    "valor": "toxica",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Tags e Problems: venenosa se ingerida; problema para cães e gatos"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1664,
+     "local": "Description e Wildlife Value: as flores atraem abelhas (Estados Unidos)"
+    }
+   ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Trochilidae (beija-flores)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1664,
+     "local": "Description e Wildlife Value: beija-flores visitam as flores (Estados Unidos)"
+    }
+   ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1664,
+     "local": "Description e Wildlife Value: as flores atraem borboletas (Estados Unidos)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -306,7 +341,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1411,
+    "fonte": 1664,
     "local": "Problems, Poison Symptoms e Poison Part (folhas, flores, raízes, seiva, sementes e hastes); Description (não mexer nos bulbos)"
    }
   ]
@@ -317,7 +352,7 @@
    "nota": "Cultivar menor, de até uns 50 cm, com folhas verde-escuras brilhantes e flores brancas perfumadas.",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1664,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -328,7 +363,7 @@
    "nome": "lírio-do-banhado",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "PDF p. 55"
     }
    ]

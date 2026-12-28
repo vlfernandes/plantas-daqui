@@ -50,14 +50,14 @@
  "luz": [
   "sol_pleno"
  ],
- "porte_m": null,
- "vaso_ou_chao": null,
+ "porte_m": 12.0,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
  "beija_flor": true,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
   "pessoas"
@@ -75,7 +75,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 4,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -159,11 +159,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2492,
+     "fonte": 2874,
      "local": "p. 3, Use and Management (full sun to partial shade)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 791 (depende de constante insolação para florescer) e p. 793 (cultivar sempre a sol pleno)"
     }
    ]
@@ -173,7 +173,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 793, Aspectos ecológicos... para o cultivo (regas regulares)"
     }
    ]
@@ -184,24 +184,29 @@
    "citacoes": []
   },
   "porte_m": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": 12.0,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2439,
+     "local": "Size: Max Height 8-12 metres"
+    }
+   ]
   },
   "suporte": {
    "valor": true,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2492,
+     "fonte": 2874,
      "local": "p. 1, Introduction (sobe por gavinhas e cobre o que oferecer bom suporte; treliças, pérgolas, cercas) e p. 2, Description (altura e largura dependem da estrutura de suporte)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 791 (caramanchões, pérgolas, cercas-vivas), p. 792 (Fig. 1, apoiada em cerca de arame) e p. 793 (usada em cercas e muros)"
     },
     {
-     "fonte": 2307,
+     "fonte": 2660,
      "local": "p. 40, Cercas e muros (alambrados ou estruturas que permitam o desenvolvimento da trepadeira)"
     }
    ]
@@ -211,7 +216,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2492,
+     "fonte": 2874,
      "local": "p. 1, Introduction (grows rapidly); p. 2, Description (growth rate: fast)"
     }
    ]
@@ -237,9 +242,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1871,
+     "local": "Landscape Uses: Parks & Gardens, Trellis / Arbour / Pergola"
+    },
+    {
+     "fonte": 2061,
+     "local": "p. 793: já usada em cercas e muros de casas nas cidades"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -249,11 +263,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2492,
+     "fonte": 2874,
      "local": "p. 3, Culture (soil tolerances: clay, sand, loam, acidic, alkaline)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 791, Hábitat (preferencialmente solos argilosos, tolera outros tipos)"
     }
    ]
@@ -263,7 +277,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2492,
+     "fonte": 2874,
      "local": "p. 1, Introduction (heavy or frequent pruning para contê-la em treliças e pérgolas)"
     }
    ]
@@ -276,19 +290,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 552,
+     "fonte": 651,
      "local": "p. 1 (estacas enraízam; melhor coleta no inverno; sementes de viabilidade curta e pouca produção)"
     },
     {
-     "fonte": 2492,
+     "fonte": 2874,
      "local": "p. 3, Use and Management (estacas ou mergulhia)"
     },
     {
-     "fonte": 580,
+     "fonte": 679,
      "local": "p. 5, Resumo (germinação de 61% a 88%)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 793 (multiplica-se facilmente por sementes e por estacas)"
     }
    ]
@@ -308,23 +322,33 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1805,
+     "fonte": 2114,
      "local": "p. 46, Resumo; p. 48 (Ivinhema, MS: abril a setembro, pico em junho–julho)"
     },
     {
-     "fonte": 552,
+     "fonte": 651,
      "local": "p. 1 (Colombo, PR: abril a outubro)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 791 (principalmente no inverno, jul–set) e p. 857, Anexo 1 melíferas (Sul: abr–dez)"
     }
    ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1032,
+     "local": "etiquetas do Brasil que citam fruto, um registro por coletor e mês: jan 4, fev 2, mar 2, abr 3, mai 7, jun 8, jul 8, ago 27, set 31, out 35, nov 10, dez 8 (sem as de junho e novembro com cor de flor que não é a da espécie); entram os meses com pelo menos um quarto do mês mais forte"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -349,15 +373,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1805,
+     "fonte": 2114,
      "local": "p. 51, Tabela 2 (Ivinhema, MS)"
     },
     {
-     "fonte": 1215,
+     "fonte": 1439,
      "local": "resumo do capítulo (Colina, SP)"
     },
     {
-     "fonte": 2223,
+     "fonte": 2568,
      "local": "p. 73, Figura 2 (Apis mellifera; Toledo, PR)"
     }
    ]
@@ -372,15 +396,22 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1805,
+     "fonte": 2114,
      "local": "p. 54 (P. eurynome e H. chrysura observados coletando néctar em Ivinhema, MS) e p. 55 (P. eurynome, C. rubricauda e L. albicollis como polinizadores efetivos segundo Buzato et al. 2000)"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (visitam as flores em busca de néctar; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1439,
+     "local": "p. 93 do livro: cita Hortenci et al. 2012, São Carlos (SP), 37 visitas de borboletas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -408,19 +439,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2492,
+    "fonte": 2874,
     "local": "p. 1, Introduction (escapou de cultivo no centro da Flórida; pode cobrir e estrangular árvores; plantar com cautela) e p. 2 (invasive potential: ainda não considerada espécie-problema)"
    },
    {
-    "fonte": 1805,
+    "fonte": 2114,
     "local": "p. 46, Resumo, e p. 47 (uma das principais invasoras de pastagens nos Cerrados); p. 50 (invasora de ambientes degradados)"
    },
    {
-    "fonte": 580,
+    "fonte": 679,
     "local": "p. 8 do PDF, Introdução (espécie lianescente, invasora)"
    },
    {
-    "fonte": 2627,
+    "fonte": 3019,
     "local": "PDF p. 53-55 (Cipó-de-São-João, Pyrostegia venusta): partes tóxicas, flores e látex das flores; efeitos relatados em bovinos e em pessoas"
    }
   ]
@@ -430,7 +461,7 @@
    "nome": "flor-de-são-joão",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 791"
     }
    ]
@@ -439,11 +470,11 @@
    "nome": "cipó-de-são-joão-amarelo",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 791"
     },
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 25365"
     }
    ]
@@ -452,7 +483,7 @@
    "nome": "são-joão-amarelo",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 25365"
     }
    ]
@@ -461,7 +492,7 @@
    "nome": "cipó-de-fogo",
    "citacoes": [
     {
-     "fonte": 376,
+     "fonte": 469,
      "local": "p. 1"
     }
    ]
@@ -470,7 +501,7 @@
    "nome": "cipó-de-lagarto",
    "citacoes": [
     {
-     "fonte": 376,
+     "fonte": 469,
      "local": "p. 1"
     }
    ]

@@ -32,11 +32,11 @@
  "porte_m": 0.3,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -55,7 +55,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -139,15 +139,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 738, Aspectos ecológicos, agronômicos e silviculturais para o cultivo: planta rústica e de sol intenso"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 79 do PDF (p. 78 impressa), Asteraceae — Aspilia montevidensis: uso em jardins, canteiros, vasos e floreiras a pleno sol"
     },
     {
-     "fonte": 146,
+     "fonte": 191,
      "local": "p. 1473 (sob o sinônimo Aspilia setosa): forração em canteiros homogêneos a pleno sol"
     }
    ]
@@ -157,7 +157,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 146,
+     "fonte": 191,
      "local": "p. 1473-1474 (sob o sinônimo Aspilia setosa, citando Biondi et al. 2007): bastante rústica quanto às exigências de rega e fertilidade do solo; não exige grandes cuidados de manutenção"
     }
    ]
@@ -172,7 +172,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 737, Características botânicas: touceiras baixas de ramos prostrados, com cerca de 15-30 cm de altura (descrição da planta no campo)"
     }
    ]
@@ -212,7 +212,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 79 do PDF (p. 78 impressa): forração em canteiros ou cultivo em vasos e floreiras"
     }
    ]
@@ -225,11 +225,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 737, Hábitat: campos baixos rochosos, com seixos ou arenosos, até sobre saibro ou brita; não ocorre em campos úmidos; p. 738: em jardins, em solos de textura grosseira"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 79 do PDF (p. 78 impressa): erva comum em campos secos, afloramentos rochosos e beiras de estrada"
     }
    ]
@@ -247,15 +247,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 738: reproduz-se geralmente por estacas de ramos; também por sementes (dados ainda escassos); estacas pedem viveiro com estufa, evitando dessecação"
     },
     {
-     "fonte": 1231,
+     "fonte": 1457,
      "local": "p. 201-207: estacas de rizoma enraizaram até 73,6% (secção apical, verão); p. 202 cita Biondi, Leal e Wendling (2007): difícil enraizamento de estacas de caule e baixa germinação"
     },
     {
-     "fonte": 146,
+     "fonte": 191,
      "local": "p. 1472-1475 (sob o sinônimo Aspilia setosa): estacas caulinares e sementes testadas; germinação de 26-37%, enraizamento difícil"
     }
    ]
@@ -278,7 +278,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 79 do PDF (p. 78 impressa): flores surgem durante o ano todo (Pampa, RS)"
     }
    ]
@@ -299,9 +299,16 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Scaptotrigona aff. depilis (tubuna, canudo; abelha sem ferrão)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2307,
+     "local": "linha Aspilia montevidensis, visitedBy, Scaptotrigona aff. depilis, 0,28%; Ribeirão Preto-SP, área urbana (Faria et al. 2012)"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -309,9 +316,20 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Borboletas visitam as flores (espécies não identificadas na fonte)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1953,
+     "local": "Tabela 1, Aspilia montevidensis: B (9), Bu (11), Bt (6), F (7), W (2); Bu = borboletas"
+    },
+    {
+     "fonte": 2061,
+     "local": "PDF p. 738: as flores amarelas atraem borboletas e outros lepidópteros"
+    }
+   ]
   }
  },
  "alertas": {
@@ -324,7 +342,7 @@
    "nome": "mal-me-quer-amarelo",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 737"
     }
    ]
@@ -333,7 +351,7 @@
    "nome": "margarida-do-campo",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 737"
     }
    ]
@@ -342,7 +360,7 @@
    "nome": "aspília",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 737"
     }
    ]
@@ -351,7 +369,7 @@
    "nome": "bem-me-quer-do-campo",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 79"
     }
    ]
@@ -360,7 +378,7 @@
    "nome": "mal-me-quer-do-campo",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 730 do PDF: nome popular da espécie"
     }
    ]

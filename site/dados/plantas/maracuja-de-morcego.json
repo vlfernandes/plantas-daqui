@@ -26,7 +26,7 @@
   "meia_sombra"
  ],
  "porte_m": null,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "ambos",
  "frutifera": true,
  "abelhas": true,
  "aves": false,
@@ -50,7 +50,7 @@
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "maracujá-amarelo",
   "maracujá-de-morcego",
@@ -130,11 +130,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 189, cap. Passiflora actinia (Alimentícias), 'Hábitat': mais comum na borda de matas, sobe até a copa das árvores buscando sol; pode ser cultivada em espaldeiras a pleno sol ou intercalada em pomares"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 665, cap. Passiflora spp. (Medicinais), 'Hábitat' (citando Sacco 1980): espécie ciófita ou de luz difusa, sobretudo no interior da floresta"
     }
    ]
@@ -159,15 +159,20 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 190-191, cap. Passiflora actinia, 'Cultivo e manejo': hábito trepador, com gavinhas que se agarram a suportes; plantio em espaldeiras ou latadas (parreiras), ou ornamentando cercas e construções que sirvam de suporte"
     }
    ]
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3098,
+     "local": "General Information: crescimento bastante rápido; ficha: Growth Rate, Fast"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -190,9 +195,22 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "ambos",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 3149,
+     "local": "p. 85 impressa (PDF p. 89), Passiflora actinia, Etnobotânica: pode ir em vaso médio ou grande, ou direto no chão, onde fica maior e produz bem"
+    },
+    {
+     "fonte": 3098,
+     "local": "Cultivation Details: muito adequada para vaso, em jardim de inverno ou janela ensolarada"
+    },
+    {
+     "fonte": 2061,
+     "local": "p. 191, cap. Passiflora actinia, Cultivo e manejo: serve para ornamentar cercas; a muda passa do recipiente para o solo com cerca de 20 cm, em cova fértil e drenada"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -202,7 +220,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 191, cap. Passiflora actinia, 'Cultivo e manejo': a cova deve ter boa fertilidade e drenagem; rústica, serve para recuperar áreas degradadas"
     }
    ]
@@ -220,11 +238,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 191, cap. Passiflora actinia, 'Propagação': por sementes e vegetativamente, via estaquia; semear em bandejas e transplantar com cerca de 20 cm"
     },
     {
-     "fonte": 1124,
+     "fonte": 1337,
      "local": "p. 19, 'Germinação de sementes recém-colhidas': 63% aos 28 dias; sementes guardadas 1 mês em geladeira: 20% aos 72 dias (perdem viabilidade rápido)"
     }
    ]
@@ -240,15 +258,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 190, cap. Passiflora actinia, 'Fenologia': flores de setembro a novembro (SP, Bernacci 2003; região de Curitiba, Prazeres 1989)"
     },
     {
-     "fonte": 1327,
+     "fonte": 1570,
      "local": "p. 12 impressa (PDF p. 10), 'Dados fenológicos': floresce de setembro a dezembro (Rio Grande do Sul)"
     },
     {
-     "fonte": 2709,
+     "fonte": 3123,
      "local": "p. 427, Materials and methods: floração do início de agosto a novembro (Curitiba, PR)"
     }
    ]
@@ -266,15 +284,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 190, cap. Passiflora actinia, 'Fenologia': frutos de novembro a abril (Bernacci 2003); frutos maduros em fevereiro em São Francisco de Paula, RS"
     },
     {
-     "fonte": 1327,
+     "fonte": 1570,
      "local": "p. 12 impressa (PDF p. 10), 'Dados fenológicos': frutifica de novembro a março (Rio Grande do Sul)"
     },
     {
-     "fonte": 2709,
+     "fonte": 3123,
      "local": "p. 427, Materials and methods: frutificação de outubro a fevereiro, com picos em outubro e fevereiro (Curitiba, PR)"
     }
    ]
@@ -284,11 +302,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 189-190, cap. Passiflora actinia (Alimentícias), 'Partes usadas': frutos maduros de polpa suculenta e abundante, colhidos e consumidos em casa (Curitiba; Nova Friburgo, RJ)"
     },
     {
-     "fonte": 1124,
+     "fonte": 1337,
      "local": "p. 17: os frutos são usados para suco; p. 18: polpa de cheiro agradável, parecido com o de araçá"
     }
    ]
@@ -309,11 +327,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2709,
+     "fonte": 3123,
      "local": "p. 428-430 e Tab. 2 (p. 430): visitantes florais em Curitiba; polinizam X. augusti (principal), X. frontalis e B. pauloensis; A. mellifera e P. remota pilham néctar (A. mellifera poliniza só às vezes)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 191, cap. Passiflora actinia, 'Propagação' e 'Cultivo e manejo': principal polinizador é a mamangava Xylocopa (Neoxylocopa) 'angustii' (Prazeres 1989); atrai mamangavas"
     }
    ]
@@ -325,13 +343,18 @@
   },
   "borboletas": {
    "valor": [
-    "Heliconius erato phyllis (borboleta-do-maracujá)"
+    "Heliconius erato phyllis (borboleta-do-maracujá)",
+    "Heliconius ethilla (lagarta usa a planta como alimento)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1275,
+     "fonte": 1505,
      "local": "p. 42, Tab. 1: fêmeas puseram ovos em P. actinia em 33% dos testes (aceitação baixa); criação das lagartas nela não foi testada (p. 43, nota da Tab. 2); Rio Grande do Sul"
+    },
+    {
+     "fonte": 302,
+     "local": "Anexo 1, PDF p. 20: Passiflora actinia [Brasil] entre as plantas hospedeiras de Heliconius ethilla"
     }
    ]
   }
@@ -349,11 +372,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1758,
+    "fonte": 2061,
     "local": "p. 190, cap. Passiflora actinia, 'Partes usadas': frutos maduros, de polpa suculenta"
    },
    {
-    "fonte": 240,
+    "fonte": 304,
     "local": "Resumo, p. 1 do PDF: folhas frescas de Passiflora sp. (10 g/kg) causaram intoxicação em caprinos; planta cianogênica (outra espécie do gênero, não identificada)"
    }
   ]
@@ -363,7 +386,7 @@
    "nome": "maracujá-redondinho",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 189"
     }
    ]
@@ -372,7 +395,7 @@
    "nome": "maracujá-redondo",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 189"
     }
    ]

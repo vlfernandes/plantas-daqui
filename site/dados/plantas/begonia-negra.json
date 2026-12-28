@@ -24,7 +24,7 @@
   "meia_sombra"
  ],
  "porte_m": 0.5,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "ambos",
  "frutifera": null,
  "abelhas": false,
  "aves": false,
@@ -85,7 +85,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1518,
+     "fonte": 1775,
      "local": "Cultivation: luz do sol filtrada; Light Preference: Semi-Shade (Singapura)"
     }
    ]
@@ -95,22 +95,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1518,
+     "fonte": 1775,
      "local": "Water Preference: Moderate Water; Cultivation: rega regular, sem deixar o solo secar (Singapura)"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue com regularidade: a terra deve ficar sempre úmida, mas sem encharcar.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1775,
+     "local": "Cultivation: rega regular, solo úmido o tempo todo e bem drenado, senão as raízes apodrecem (Singapura)"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.5,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1518,
+     "fonte": 1775,
      "local": "Maximum Height: 0,5 m (Singapura)"
     }
    ]
@@ -146,9 +151,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "ambos",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2067,
+     "local": "texto: cultivada como planta de casa ou como destaque em jardins sombreados (Havaí)"
+    },
+    {
+     "fonte": 1158,
+     "local": "p. 3, item 301: citada como planta ornamental e de vaso nas Ilhas Marshall (Vander Velde 2003)"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -158,7 +172,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1518,
+     "fonte": 1775,
      "local": "Cultivation: solo sempre úmido, mas com boa drenagem (Singapura)"
     }
    ]
@@ -169,9 +183,21 @@
    "citacoes": []
   },
   "propagacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "estaquia",
+    "divisao"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1158,
+     "local": "p. 5, itens 602, 606 e 607: estacas de ramo e divisão da batata (Staples e Herbst 2005); estacas e bulbilhos (Whistler 2000)"
+    },
+    {
+     "fonte": 2067,
+     "local": "Reproduces Vegetatively: espalha-se com facilidade por estacas e divisão da batata (Havaí)"
+    }
+   ]
   },
   "floracao_meses": {
    "valor": null,
@@ -227,15 +253,15 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 868,
+    "fonte": 1056,
     "local": "texto da página: alguns cultivares de C. melittifolia causam irritação forte na pele (outra espécie do gênero)"
    },
    {
-    "fonte": 1518,
+    "fonte": 1775,
     "local": "Cultivation: precisa de solo bem drenado, senão as raízes tendem a apodrecer (Singapura)"
    },
    {
-    "fonte": 1725,
+    "fonte": 2021,
     "local": "texto da página: o tubérculo permite a dormência na estação seca"
    }
   ]
@@ -246,7 +272,7 @@
    "nota": "Nome usado para plantas de folhas mais escuras.",
    "citacoes": [
     {
-     "fonte": 1725,
+     "fonte": 2021,
      "local": "texto da página e legenda da foto"
     }
    ]
@@ -257,7 +283,7 @@
    "nome": "begônia-negra",
    "citacoes": [
     {
-     "fonte": 2405,
+     "fonte": 2774,
      "local": "nome popular na etiqueta"
     }
    ]

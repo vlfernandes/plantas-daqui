@@ -44,13 +44,13 @@
   "sol_pleno"
  ],
  "porte_m": 20.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
  "beija_flor": true,
  "outras_aves": true,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -62,7 +62,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
- "fauna": 4,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -179,31 +179,40 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 565 (impressa 563), Características Silviculturais (espécie heliófila; tolera sombra média só na fase jovem; pode ser plantada a pleno sol)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 805 (impressa 804) e p. 987 (impressa 986), Aspectos ecológicos (heliófita/heliófila; plantio a pleno sol)"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 756 (impressa 755), cap. Madeireiras (heliófila, cultivada a pleno sol); p. 1140 (impressa 1139), cap. Ornamentais (heliófita)"
     },
     {
-     "fonte": 659,
+     "fonte": 758,
      "local": "p. 79 (impressa 77), ficha 45 Ipê-roxo-da-mata (mudas mantidas a pleno sol no viveiro)"
     },
     {
-     "fonte": 1780,
+     "fonte": 2087,
      "local": "Low Risk Traits (requires full sun)"
     }
    ]
   },
   "rega": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "media",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 420,
+     "local": "p. 1, Cultural Requirements: irrigação média; tolera seca depois de estabelecida"
+    },
+    {
+     "fonte": 1814,
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+    }
+   ]
   },
   "rega_quando": {
    "valor": null,
@@ -215,11 +224,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, p. 100 (impressa 102), grande porte: altura 8–20 m"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 55 (impressa 57), Tabebuia impetiginosa (árvore ereta de 12–20 m)"
     }
    ]
@@ -234,19 +243,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 492, Plantio (velocidade relativa de crescimento: lento); tabela de atributos p. 812"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 808 (impressa 807) e p. 988–989 (impressa 987–988) (desenvolvimento das mudas no campo é lento)"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 565 (impressa 563), Crescimento e Produção (lento a moderado)"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 756 (impressa 755), cap. Madeireiras (crescimento das mudas no campo lento a moderado)"
     }
    ]
@@ -256,23 +265,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo I (espécies indicadas para arborização de calçada), p. 65–66 (impressa 67–68), consagradas de porte grande; Tabela 06, p. 32 (impressa 34), consagradas de grande porte"
     },
     {
-     "fonte": 349,
+     "fonte": 433,
      "local": "p. 143 (impressa 141), Quadro 6 — lista de espécies indicadas para plantio viário (item 17, Ipê-rosa, porte grande; faixas de porte definidas na p. 141)"
     },
     {
-     "fonte": 348,
+     "fonte": 432,
      "local": "p. 6, Anexo 4 — espécies para arborização pública viária, grande porte (acima de 12 m)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 986 (impressa 985), cap. Ornamentais, Uso econômico (pode ser usado em calçamentos; raízes não destroem calçadas)"
     },
     {
-     "fonte": 1989,
+     "fonte": 2310,
      "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
     }
    ]
@@ -282,19 +291,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 349,
+     "fonte": 433,
      "local": "PDF p. 143 — Quadro 6"
     },
     {
-     "fonte": 1989,
+     "fonte": 2310,
      "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
     },
     {
-     "fonte": 1705,
+     "fonte": 1991,
      "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
     },
     {
-     "fonte": 343,
+     "fonte": 423,
      "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
     }
    ]
@@ -304,19 +313,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "PDF p. 986 (impressa 985): pode ser usada em calçamentos, pois as raízes não destroem as calçadas (cita Lorenzi 2008 e IBF 2013)"
     },
     {
-     "fonte": 2431,
+     "fonte": 2806,
      "local": "p. 1, Uses: canteiro gramado de 0,9 a 1,2 m (tree lawn 3-4 feet wide); p. 2, Roots: 'not a problem'"
     },
     {
-     "fonte": 224,
+     "fonte": 285,
      "local": "PDF p. 31, ícone de raízes profundas (legenda na PDF p. 14: menor risco de danificar calçadas)"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 92, Tabela 15: Handroanthus impetiginosus, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)"
     }
    ]
@@ -326,27 +335,36 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "PDF p. 986 (impressa 985): pode ser usada em calçamentos, pois as raízes não destroem as calçadas (cita Lorenzi 2008 e IBF 2013)"
     },
     {
-     "fonte": 2431,
+     "fonte": 2806,
      "local": "p. 1, Uses: canteiro gramado de 0,9 a 1,2 m (tree lawn 3-4 feet wide); p. 2, Roots: 'not a problem'"
     },
     {
-     "fonte": 224,
+     "fonte": 285,
      "local": "PDF p. 31, ícone de raízes profundas (legenda na PDF p. 14: menor risco de danificar calçadas)"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "p. 92, Tabela 15: Handroanthus impetiginosus, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)"
     }
    ]
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2057,
+     "local": "p. 986 (impressa 985), Uso econômico: parques e canteiros centrais de avenidas"
+    },
+    {
+     "fonte": 531,
+     "local": "PDF p. 566 (impressa 564), Paisagístico: vias públicas, parques, praças e jardins"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -356,31 +374,40 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 564 (impressa 562), Solos (arenosos e úmidos, bem drenados; solos pobres limitam o crescimento)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 805 (impressa 804) e p. 987 (impressa 986) (solos arenosos, úmidos, com boa drenagem; solos pobres limitam o crescimento)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 492, Plantio (solo bem-drenado fértil)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 55 (impressa 57), Ocorrência (solos arenosos ou argilosos, férteis)"
     },
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 20, T. impetiginosa (solos férteis arenosos ou argilosos)"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "leve",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 420,
+     "local": "p. 1, Cultural Requirements: evitar poda severa, a não ser para dar forma; p. 2: pode pedir poda de formação cedo, para um tronco central forte, sobretudo na rua"
+    },
+    {
+     "fonte": 117,
+     "local": "Pruning: evitar levantar demais a copa quando nova e não ralear a copa com frequência; quanto menos poda, melhor (Phoenix, EUA)"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -390,23 +417,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 564 (impressa 562), Produção de Mudas (semeadura); p. 565 (impressa 563), Métodos de regeneração (brotação após corte)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 806 (impressa 805) (reprodução sexuada e assexuada por rebrota de cepas e raízes); p. 988 (impressa 987), Propagação (sementes)"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1140 (impressa 1139), cap. Ornamentais, Propagação (facilmente propagado por sementes)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 55 (impressa 57) (rebrota após corte; semente germina em 10 dias)"
     },
     {
-     "fonte": 659,
+     "fonte": 758,
      "local": "p. 79 (impressa 77), ficha 45 (semeadura direta em recipientes)"
     }
    ]
@@ -422,23 +449,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 453,
+     "fonte": 550,
      "local": "p. 20, T. impetiginosa, piúva-da-mata (meses 5 a 9; Pantanal)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 55 (impressa 57) (flor mai–set; Pantanal)"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 806 (impressa 805) e p. 987 (impressa 986) (no Cerrado, mai–set, picos em jul–ago)"
     },
     {
-     "fonte": 2220,
+     "fonte": 2564,
      "local": "p. 98 (impressa 96), Época de flor e fruto (floresce entre maio e setembro; Amazônia)"
     },
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, p. 101 (impressa 103), coluna Época [de floração] da linha de H. impetiginosus (mai–ago; São Paulo, SP; linha conferida pela posição no PDF)"
     }
    ]
@@ -455,15 +482,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 622,
+     "fonte": 721,
      "local": "listas mensais p. 17 (julho), 19 (agosto) e 21 (setembro), piuva-da-mata; quadro p. 34 (Pantanal)"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 562 (impressa 560), Frutificação (jun–set no Estado de São Paulo; ago no DF; set–out em MG)"
     },
     {
-     "fonte": 2220,
+     "fonte": 2564,
      "local": "p. 98 (impressa 96), Época de flor e fruto (frutifica entre julho e novembro; Amazônia)"
     }
    ]
@@ -481,55 +508,88 @@
   "abelhas": {
    "valor": [
     "Bombus morio (mamangava)",
-    "Trigona spinipes (irapuá, arapuá)"
+    "Trigona spinipes (irapuá, arapuá)",
+    "Xylocopa frontalis (mamangava-de-toco; tira néctar furando a flor)"
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 562 (impressa 560), Vetor de polinização (Bombus morio e Trigona spinipes)"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 756 (impressa 755), cap. Madeireiras (polinizada por mamangava e abelhas arapuá)"
+    },
+    {
+     "fonte": 1415,
+     "local": "p. 139, Figura 1b, e p. 140: Xylocopa frontalis em visita ilegítima, ladra de néctar"
     }
    ]
   },
   "aves": {
    "valor": [
-    "aracuãs",
-    "jacutingas",
-    "papagaios",
-    "Trochilidae (beija-flores)"
+    "aracuãs (comem a flor)",
+    "jacutingas (comem a flor)",
+    "papagaios (comem a flor)",
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; come a flor)",
+    "Eupsittula aurea (periquito-rei; come a flor)",
+    "Diopsittaca nobilis (maracanã-pequena; come a flor)",
+    "Psittacara leucophthalmus (periquitão; come a flor)",
+    "Eupetomena macroura (beija-flor-tesoura; visita a flor)",
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho; visita a flor)",
+    "Heliomaster squamosus (beija-flor; visita a flor)",
+    "Chrysolampis mosquitus (beija-flor; visita a flor)",
+    "Icterus cayanensis (inhapim; tira néctar e come pétalas)",
+    "Icterus pyrrhopterus (encontro; come partes da flor)",
+    "Coereba flaveola (cambacica; tira néctar e come pétalas)",
+    "Thraupis sayaca (sanhaço-cinzento; come partes da flor)",
+    "Pitangus sulphuratus (bem-te-vi; tira néctar e come pétalas)",
+    "Cyclarhis gujanensis (pitiguari; tira néctar e come pétalas)"
    ],
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 804 (impressa 803) e p. 987 (impressa 986) (flores servem de alimento a aracuãs, jacutingas e papagaios)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 55 (impressa 57) (flor é alimento de aves: aracuã, jacutinga)"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 755 (impressa 754), cap. Madeireiras (flores alimentam aracuãs, jacutingas e papagaios)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 492, Identificação (polinização: abelhas, beija-flores)"
     },
     {
-     "fonte": 1297,
+     "fonte": 1529,
      "local": "p. 12 do PDF (Árvores, pau-d'arco-roxo: néctar atrai beija-flores, mariposas, morcegos e abelhas)"
+    },
+    {
+     "fonte": 1309,
+     "local": "p. 15 a 18, Tabelas 4 e 5: nove aves nas flores de 12 árvores de Uberlândia (MG); periquitos arrancam a flor, as outras furam a base e comem pétalas"
+    },
+    {
+     "fonte": 1415,
+     "local": "p. 137 a 139: quatro aves nas flores em Mossoró (RN): E. macroura, C. lucidus, I. pyrrhopterus e Tangara (Thraupis) sayaca; p. 140: H. squamosus e C. mosquitus nas flores na Serra do Pará, PE (cita Las-Casas et al. 2012)"
     }
    ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1529,
+     "local": "p. 12 do PDF, pau-d'arco-roxo: o néctar atrai mariposas, morcegos, beija-flores e abelhas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -546,11 +606,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 349,
+    "fonte": 433,
     "local": "p. 152 (PDF p. 154), Tabela 31: calçada mínima de 5 m para espécies de grande porte, sem fiação; PDF p. 143, Quadro 6: a espécie é de grande porte"
    },
    {
-    "fonte": 155,
+    "fonte": 202,
     "local": "verbete Handroanthus impetiginosus (sinônimo Tabebuia palmeri): o pó da madeira na serraria causa uma forma leve de dermatite"
    }
   ]
@@ -560,11 +620,11 @@
    "nome": "ipê",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -573,11 +633,11 @@
    "nome": "ipeúna",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -586,11 +646,11 @@
    "nome": "ipê-rosa-de-folha-larga",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -599,11 +659,11 @@
    "nome": "ipê-roxo-da-casca-lisa",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -612,11 +672,11 @@
    "nome": "ipê-rosado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -625,11 +685,11 @@
    "nome": "ipê-róseo",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -638,11 +698,11 @@
    "nome": "ipê-roxo-do-grande",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -651,11 +711,11 @@
    "nome": "ipê-de-minas",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -664,11 +724,11 @@
    "nome": "pau-cachorro",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -677,11 +737,11 @@
    "nome": "pau-d'arco",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -690,11 +750,11 @@
    "nome": "pau-d'arco-rosa",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -703,11 +763,11 @@
    "nome": "pau-d'arco-roxo",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -716,11 +776,11 @@
    "nome": "piúna",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -729,15 +789,15 @@
    "nome": "piúna-roxa",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 492"
     }
    ]
@@ -746,7 +806,7 @@
    "nome": "ipê-de-flor-roxa",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     }
    ]
@@ -755,11 +815,11 @@
    "nome": "piúva",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     },
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1137"
     }
    ]
@@ -768,7 +828,7 @@
    "nome": "piúva-preta",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 561"
     }
    ]
@@ -777,7 +837,7 @@
    "nome": "cabroé",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -786,7 +846,7 @@
    "nome": "caixeta",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -795,7 +855,7 @@
    "nome": "ipê-cavatã",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -804,7 +864,7 @@
    "nome": "ipê-contra-sarna",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -813,7 +873,7 @@
    "nome": "ipê-comum",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -822,7 +882,7 @@
    "nome": "ipê-da-mata",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -831,7 +891,7 @@
    "nome": "ipê-de-impingem",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -840,7 +900,7 @@
    "nome": "ipê-roxo-da-mata",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -849,7 +909,7 @@
    "nome": "ipê-una",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -858,7 +918,7 @@
    "nome": "pau-caixeta",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -867,7 +927,7 @@
    "nome": "pau-d'arco-de-flores-roxas",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -876,7 +936,7 @@
    "nome": "pau-de-tamanco",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -885,7 +945,7 @@
    "nome": "pau-de-viola",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -894,7 +954,7 @@
    "nome": "peúva",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -903,7 +963,7 @@
    "nome": "piúna-rosa",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -912,7 +972,7 @@
    "nome": "piúna-folha-larga",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -921,7 +981,7 @@
    "nome": "piúna-preta",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -930,7 +990,7 @@
    "nome": "tamanqueira",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 802"
     }
    ]
@@ -939,7 +999,7 @@
    "nome": "piúva-roxa",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 492"
     }
    ]

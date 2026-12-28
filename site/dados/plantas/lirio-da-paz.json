@@ -28,7 +28,7 @@
  "porte_m": 0.5,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -49,7 +49,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -104,7 +104,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1608,
+     "fonte": 1881,
      "local": "Plant Care and Propagation, Light Preference: Semi-Shade; Cultivation: longe de sol forte, melhor em luz clara indireta (Singapura)"
     }
    ]
@@ -114,7 +114,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1608,
+     "fonte": 1881,
      "local": "Plant Care and Propagation, Water Preference: Lots of Water; Cultivation: regar com regularidade, sem exagero, que estraga as raízes (Singapura)"
     }
    ]
@@ -129,7 +129,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1608,
+     "fonte": 1881,
      "local": "Description, Growth Form: até 50 cm de altura e 60–90 cm de largura"
     }
    ]
@@ -169,7 +169,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1608,
+     "fonte": 1881,
      "local": "Landscape Uses: Parks & Gardens, Small Gardens, Indoor Plant, Container Planting"
     }
    ]
@@ -182,7 +182,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1608,
+     "fonte": 1881,
      "local": "Plant Care and Propagation, Rootzone Tolerance: Moist Soils, Well-Drained Soils"
     }
    ]
@@ -210,31 +210,31 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1925,
+     "fonte": 2245,
      "local": "etiqueta: espata e espádice alvos quando jovens; fevereiro (Rio de Janeiro)"
     },
     {
-     "fonte": 1909,
+     "fonte": 2229,
      "local": "etiqueta: espata e espádice alvos; abril (Amazonas)"
     },
     {
-     "fonte": 1889,
+     "fonte": 2209,
      "local": "etiqueta: espádice alvo, aromático; maio (Minas Gerais)"
     },
     {
-     "fonte": 1896,
+     "fonte": 2216,
      "local": "etiqueta: inflorescência ereta alva; junho (Rio de Janeiro)"
     },
     {
-     "fonte": 1061,
+     "fonte": 1265,
      "local": "etiqueta: inflorescência com bráctea branca por dentro; julho (Pernambuco)"
     },
     {
-     "fonte": 2336,
+     "fonte": 2693,
      "local": "etiqueta: flores com brácteas brancas; agosto (São Paulo)"
     },
     {
-     "fonte": 1890,
+     "fonte": 2210,
      "local": "etiqueta: espata branca por dentro, espádice creme; dezembro (Rio de Janeiro)"
     }
    ]
@@ -254,19 +254,34 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas de plantas para cães e para gatos, consultadas em 24/12/2026: Peace Lily e Mauna Loa Peace Lily, identificadas só como 'Spathiphyllum', entre as tóxicas (nível de gênero)"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "seção de plantas com oxalatos insolúveis, consultada em 24/12/2026: Spathiphyllum spp (lírio-da-paz) na lista (nível de gênero)"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Eulaema cingulata (abelha-das-orquídeas)",
+    "Eulaema nigrita (abelha-das-orquídeas)",
+    "Eufriesea pulchra (abelha-das-orquídeas)",
+    "Exaerete smaragdina (abelha-das-orquídeas)",
+    "Euglossa variabilis (abelha-das-orquídeas)",
+    "Euglossa analis (abelha-das-orquídeas)",
+    "Euglossa viridis (abelha-das-orquídeas)",
+    "Euglossa cordata (abelha-das-orquídeas)",
+    "Eufriesea purpurata (abelha-das-orquídeas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3164,
+     "local": "Tabela 1, p. 350-351, S. cannaefolium: Eulaema cingulata no Rio de Janeiro e em Belém; E. nigrita, Eufriesea pulchra e Exaerete smaragdina em Belém; Euglossa variabilis, E. analis, E. viridis, E. cordata e Euplusia (hoje Eufriesea) purpurata vistas na planta só na Venezuela e na Colômbia; p. 350: os machos raspam o perfume da espiga"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -301,23 +316,23 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 759,
+    "fonte": 877,
     "local": "Spathiphyllum wallisii, S. ortgiesii e S. floribundum: nome 'lírio-da-paz', origem 'Exótica'; S. cannifolium: 'Nativa' (primeiro alerta)"
    },
    {
-    "fonte": 1221,
+    "fonte": 1447,
     "local": "registros de 'Lírio da paz': as cultivares com nome são de S. wallisii ou de Spathiphyllum sem espécie informada; S. cannifolium (nº 34728) só tem registro sem nome de cultivar (primeiro alerta)"
    },
    {
-    "fonte": 1664,
+    "fonte": 1940,
     "local": "Common Poisonous Houseplants, linha Spathiphyllum: todas as partes têm oxalato de cálcio; irritação intensa das mucosas, com inchaço da boca (nível de gênero; segundo alerta)"
    },
    {
-    "fonte": 1363,
+    "fonte": 1610,
     "local": "seção de plantas com oxalatos insolúveis: Spathiphyllum spp (nível de gênero; segundo alerta)"
    },
    {
-    "fonte": 1608,
+    "fonte": 1881,
     "local": "Cultivation: excesso de rega estraga as raízes; solo bem drenado (terceiro alerta)"
    }
   ]
@@ -327,7 +342,7 @@
    "nome": "copo-de-leite",
    "citacoes": [
     {
-     "fonte": 967,
+     "fonte": 1166,
      "local": "nome comum na etiqueta: 'Copo de leite' (Pernambuco)"
     }
    ]

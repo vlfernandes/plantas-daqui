@@ -21,14 +21,14 @@
   "sol_pleno",
   "meia_sombra"
  ],
- "porte_m": 3.7,
- "vaso_ou_chao": null,
+ "porte_m": 7.6,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": false,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -38,11 +38,11 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "cipó-cruz"
  ],
@@ -118,11 +118,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2411,
+     "fonte": 2780,
      "local": "p. 66 impressa (PDF p. 77), Bignonia callistegioides: meia sombra ou pleno sol"
     },
     {
-     "fonte": 1499,
+     "fonte": 1754,
      "local": "Plant Care and Propagation, Light Preference: Semi-Shade, Full Sun"
     }
    ]
@@ -132,11 +132,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1499,
+     "fonte": 1754,
      "local": "Plant Care and Propagation, Water Preference: Moderate Water"
     },
     {
-     "fonte": 1156,
+     "fonte": 1371,
      "local": "Culture, Water: Moderate"
     }
    ]
@@ -147,11 +147,15 @@
    "citacoes": []
   },
   "porte_m": {
-   "valor": 3.7,
+   "valor": 7.6,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 3157,
+     "local": "Height: 15 a 25 pés (cerca de 4,6 a 7,6 m), em cultivo na Califórnia"
+    },
+    {
+     "fonte": 1371,
      "local": "Anatomy, Height Range: 6-12' (cerca de 1,8 a 3,7 m, em cultivo)"
     }
    ]
@@ -161,19 +165,28 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2411,
+     "fonte": 2780,
      "local": "p. 66 impressa (PDF p. 77), Bignonia callistegioides: precisa de apoio, como grades, muros ou árvores"
     },
     {
-     "fonte": 87,
+     "fonte": 115,
      "local": "Landscape Use: treliça, caramanchão, pérgola ou muro; Foliage: folha com gavinha"
     }
    ]
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2893,
+     "local": "tabela, linha Clytostoma callistegioides (sinônimo): Fast"
+    },
+    {
+     "fonte": 3157,
+     "local": "Growth Rate: Fast"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -196,9 +209,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2893,
+     "local": "tabela, linha Clytostoma callistegioides: precisa de muito espaço, melhor em cerca ou pérgola"
+    },
+    {
+     "fonte": 3157,
+     "local": "descrição: plantios residenciais e comerciais"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -208,7 +230,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1156,
+     "fonte": 1371,
      "local": "Culture, Soil Type: Sandy, Loam; Soil Condition: Average, Rich, Well-drained"
     }
    ]
@@ -218,7 +240,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 87,
+     "fonte": 115,
      "local": "Pruning: pouca poda, salvo para conter o espalhamento"
     }
    ]
@@ -231,11 +253,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2411,
+     "fonte": 2780,
      "local": "p. 66 impressa (PDF p. 77), Bignonia callistegioides: multiplica-se por sementes"
     },
     {
-     "fonte": 87,
+     "fonte": 115,
      "local": "Propagation: estacas semilenhosas no verão enraízam com facilidade"
     }
    ]
@@ -249,7 +271,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1760,
+     "fonte": 2064,
      "local": "Flowering: September–November (Nova Gales do Sul, Austrália, onde é cultivada; mesma estação da primavera do Sul do Brasil)"
     }
    ]
@@ -280,9 +302,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2893,
+     "local": "tabela, linha Clytostoma callistegioides: atrai borboletas e beija-flores"
+    }
+   ]
   }
  },
  "alertas": {
@@ -295,7 +324,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 87,
+    "fonte": 115,
     "local": "Growth Habit: ramos vigorosos de 20 a 50 pés (cerca de 6 a 15 m); Pruning: pode precisar de poda para conter o espalhamento"
    }
   ]
@@ -305,7 +334,7 @@
    "nome": "cipó-cruz",
    "citacoes": [
     {
-     "fonte": 764,
+     "fonte": 882,
      "local": "nome popular da espécie"
     }
    ]

@@ -42,7 +42,7 @@
   "meia_sombra"
  ],
  "porte_m": 30.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -131,15 +131,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 493 do PDF: plantio misto a pleno sol; sombra média na fase jovem"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 441 do PDF, cultivo"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 518, Plantio: tolera sombra"
     }
    ]
@@ -159,15 +159,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "PDF p. 72 (Anexo I, porte gigante, 20 a 30 m) e p. 106 (20 a 30 m, copa globosa)"
     },
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 175 (p. 178 impressa)"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 440 do PDF"
     }
    ]
@@ -182,15 +182,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 518, Plantio, e tabela p. 813: lento"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 494 do PDF: lento a moderado"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 441 do PDF: lento a moderado"
     }
    ]
@@ -200,19 +200,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 441 do PDF: pode ser plantada na arborização de ruas, avenidas e praças com suficiente espaço"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 495 do PDF, Paisagístico: usada em arborização de praças, ruas e avenidas"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "PDF p. 3, Anexo I, item 63: espécie para calçada sem rede elétrica aérea"
     },
     {
-     "fonte": 660,
+     "fonte": 759,
      "local": "PDF p. 18: médio a grande porte, para calçadas sem fiação, praças e jardins"
     }
    ]
@@ -222,39 +222,42 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "PDF p. 3, Anexo I, item 63: só na coluna sem rede elétrica aérea"
     },
     {
-     "fonte": 660,
+     "fonte": 759,
      "local": "PDF p. 18: lista para calçadas sem fiação"
     }
    ]
   },
   "raiz": {
-   "valor": "comportada",
-   "confianca": "uma_fonte",
-   "citacoes": [
-    {
-     "fonte": 2415,
-     "local": "p. 1, Uses: abertura na calçada (sidewalk cutout), rua e ilha de estacionamento; p. 3, Roots: 'not a problem'"
-    }
-   ]
-  },
-  "raiz_texto": {
-   "valor": "A raiz não costuma dar problema, segundo a Universidade da Flórida.",
-   "confianca": "uma_fonte",
-   "citacoes": [
-    {
-     "fonte": 2415,
-     "local": "p. 1, Uses: abertura na calçada (sidewalk cutout), rua e ilha de estacionamento; p. 3, Roots: 'not a problem'"
-    }
-   ]
-  },
-  "vaso_ou_chao": {
    "valor": null,
    "confianca": "sem_dados",
    "citacoes": []
+  },
+  "raiz_texto": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "vaso_ou_chao": {
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 531,
+     "local": "PDF p. 495, Paisagístico: arborização de praças, ruas e avenidas"
+    },
+    {
+     "fonte": 2061,
+     "local": "p. 441 do PDF: arborização de ruas, avenidas e praças, com espaço suficiente"
+    },
+    {
+     "fonte": 759,
+     "local": "PDF p. 18: calçadas sem fiação, praças e jardins"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -265,11 +268,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 492 e 496 do PDF, Solos"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 441-442 do PDF"
     }
    ]
@@ -279,11 +282,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 493 do PDF: desrama natural fraca, precisa de poda dos galhos"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 441 do PDF: necessária a poda dos galhos"
     }
    ]
@@ -295,11 +298,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 493 do PDF, Produção de mudas"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 442 do PDF, Propagação"
     }
    ]
@@ -320,11 +323,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 175 (p. 178 impressa): setembro a novembro"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 490 do PDF, Fenologia: setembro e outubro no DF, novembro a junho em SP, dezembro na PB, janeiro a março no PR"
     }
    ]
@@ -347,15 +350,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 884,
+     "fonte": 1072,
      "local": "PDF p. 175 (p. 178 impressa): abril a junho"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 490 do PDF, Fenologia: março a junho em MG, abril a maio no RJ, abril a outubro em SP, maio a junho no DF, maio a fevereiro no PR, julho a novembro em SC"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "tabela p. 813: coleta de sementes de maio a agosto"
     }
    ]
@@ -377,15 +380,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 490 e 495 do PDF: polinização por abelhas; flores melíferas"
     },
     {
-     "fonte": 1758,
+     "fonte": 2061,
      "local": "p. 440 do PDF"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 518, Identificação"
     }
    ]
@@ -399,11 +402,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 490 do PDF (gralha-azul) e p. 496 (tucanos)"
     },
     {
-     "fonte": 91,
+     "fonte": 125,
      "local": "registro de Calophyllum brasiliense: Penelope obscura"
     }
    ]
@@ -426,21 +429,40 @@
    {
     "tipo": "outro",
     "texto": "Fica muito grande: na rua, só onde há espaço suficiente e sem fiação."
+   },
+   {
+    "tipo": "outro",
+    "texto": "Não coma o fruto: a Universidade da Flórida o chama de venenoso. Ela pode estar falando de uma parente muito próxima, das Antilhas (Calophyllum antillanum), que lá às vezes leva o mesmo nome. Não achamos estudo com cães ou gatos.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1758,
+    "fonte": 2061,
     "local": "p. 441 do PDF: exsudato do tronco fortemente irritante, com manchas escuras na pele; arborização com suficiente espaço"
    },
    {
-    "fonte": 434,
+    "fonte": 531,
     "local": "p. 495 do PDF: látex do tronco vesicante"
    },
    {
-    "fonte": 660,
+    "fonte": 759,
     "local": "PDF p. 18: calçadas sem fiação"
+   },
+   {
+    "fonte": 2785,
+    "local": "PDF p. 3, Use and Management: o fruto é venenoso e duro; não diz para quem"
+   },
+   {
+    "fonte": 2784,
+    "local": "Synonyms: Calophyllum antillanum, \"Calophyllum brasiliense misapplied\" (nome mal aplicado)"
+   },
+   {
+    "fonte": 531,
+    "local": "PDF p. 496, Espécies Afins: muito próxima de Calophyllum antillanum, das Antilhas"
    }
   ]
  },
@@ -449,7 +471,7 @@
    "nome": "guanandi-amarelo",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -458,7 +480,7 @@
    "nome": "guanandi-rosa",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -467,7 +489,7 @@
    "nome": "guanandi-vermelho",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -476,7 +498,7 @@
    "nome": "guanandi-da-praia",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -485,7 +507,7 @@
    "nome": "guanandi-jaca",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -494,7 +516,7 @@
    "nome": "landi",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -503,7 +525,7 @@
    "nome": "lantim",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -512,7 +534,7 @@
    "nome": "cedro-do-pântano",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -521,7 +543,7 @@
    "nome": "cedro-mangue",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -530,7 +552,7 @@
    "nome": "pau-de-santa-maria",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -539,7 +561,7 @@
    "nome": "pau-de-maria",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]
@@ -548,7 +570,7 @@
    "nome": "bálsamo-jacareúba",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 489 do PDF, Nomes vulgares"
     }
    ]

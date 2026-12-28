@@ -22,13 +22,13 @@
   "sol_pleno"
  ],
  "porte_m": 2.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": true,
  "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [
   "pessoas"
@@ -40,11 +40,11 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 4,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "cocona",
   "maná",
@@ -123,15 +123,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "cap. Solanum sessiliflorum, p. 485 impressa (PDF p. 486), 'Aspectos ecológicos, agronômicos e silviculturais': espécie heliófila"
     },
     {
-     "fonte": 2345,
+     "fonte": 2703,
      "local": "p. 57 (Resultados): arbusto heliófilo"
     },
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 99 impressa (PDF p. 88), 'Exigências de clima e solos': necessita de luz; cresce na sombra, mas produz bem menos frutos"
     }
    ]
@@ -141,11 +141,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 100 impressa (PDF p. 89), 'Propagação e cultivo': manter a umidade do solo é muito importante; irrigar nos dias secos; não tolera estiagens prolongadas; usar cobertura morta na seca"
     },
     {
-     "fonte": 596,
+     "fonte": 695,
      "local": "seção 3.17 Cubiu, p. 72 impressa (PDF p. 74), 'Tratos culturais': na época seca, irrigar e usar cobertura morta"
     }
    ]
@@ -155,7 +155,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 100 impressa (PDF p. 89), 'Propagação e cultivo': manter a umidade do solo é muito importante; irrigar nos dias secos; não tolera estiagens prolongadas; usar cobertura morta na seca"
     }
    ]
@@ -165,19 +165,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "cap. Solanum sessiliflorum, p. 483 impressa (PDF p. 484), 'Características botânicas': arbusto ereto, de 80 cm a 2 m de altura"
     },
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 98 impressa (PDF p. 87), 'Características botânicas': arbusto de 1 m a 2 m de altura"
     },
     {
-     "fonte": 596,
+     "fonte": 695,
      "local": "seção 3.17 Cubiu, p. 71 impressa (PDF p. 73): arbusto ereto que cresce de 1,0 a 2,0 m"
     },
     {
-     "fonte": 285,
+     "fonte": 354,
      "local": "p. 2, Introdução: arbusto de 1 m a 2 m de altura (citando Cardoso, 1997)"
     }
    ]
@@ -188,9 +188,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 371,
+     "local": "PDF p. 9 (impressa 10), 2.1 De la planta: de rápido crescimento, até 2 m"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -213,9 +218,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2060,
+     "local": "PDF p. 486: cultivada como ornamental em jardins e quintais"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -227,15 +237,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "cap. Solanum sessiliflorum, p. 485 impressa (PDF p. 486): latossolo amarelo ou franco arenoso; não suporta solo encharcado"
     },
     {
-     "fonte": 596,
+     "fonte": 695,
      "local": "seção 3.17 Cubiu, p. 71–72 impressas (PDF p. 73–74), 'Clima e solo' e 'Preparo do solo': adaptado a solos ácidos e de baixa fertilidade; texturas de argilosa a arenosa; em área sujeita a encharcamento, covas altas"
     },
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 97 e 99–100 impressas (PDF p. 86 e 88–89): cresce em solos ácidos e pobres; se o solo encharca, plantar sobre leiras"
     }
    ]
@@ -252,19 +262,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "cap. Solanum sessiliflorum, p. 486 impressa (PDF p. 487), 'Propagação': por sementes (também enxertia e estaquia), semeadura a até 1 cm em substrato leve com matéria orgânica"
     },
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 99–100 impressas (PDF p. 88–89), 'Propagação e cultivo': propagado exclusivamente por sementes; germina a partir do 7º dia"
     },
     {
-     "fonte": 596,
+     "fonte": 695,
      "local": "seção 3.17 Cubiu, p. 72 impressa (PDF p. 74), 'Plantio': propagado por sementes, mudas em bandejas, copos ou saquinhos"
     },
     {
-     "fonte": 285,
+     "fonte": 354,
      "local": "p. 2–4: propagado por sementes; mudas em bandeja com substratos caseiros (terriço, esterco curtido, casca de guaraná) superaram o substrato comercial"
     }
    ]
@@ -278,7 +288,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2345,
+     "fonte": 2703,
      "local": "p. 57 (Resultados), Manaus-AM: floração de setembro a novembro"
     }
    ]
@@ -293,15 +303,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "cap. Solanum sessiliflorum, p. 484 impressa (PDF p. 485), 'Uso econômico': fruto consumido in natura, em sucos, doces e geleia, e como hortaliça em pratos de peixe"
     },
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "cap. Cubiu, p. 97 impressa (PDF p. 86): frutos consumidos in natura, em sucos, doces e geleias"
     },
     {
-     "fonte": 596,
+     "fonte": 695,
      "local": "seção 3.17 Cubiu, p. 73 impressa (PDF p. 75): fruto consumido ao natural ou em sucos, doces, geleias e sorvetes"
     }
    ]
@@ -323,11 +333,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2345,
+     "fonte": 2703,
      "local": "p. 57–59 e Tabela 2 (p. 63), Manaus-AM: abelhas visitantes das flores (polinizadoras: Eulaema nigrita e Euglossa sp.; eventuais: Exomalopsis sp. e Paratrigona impunctata; pilhadoras de pólen: Trigona fulviventris e Trigona (Tetragona) dorsalis); a flor oferece só pólen"
     },
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "cap. Solanum sessiliflorum, p. 486 impressa (PDF p. 487): polinizada por Eulaema nigrita"
     }
    ]
@@ -338,9 +348,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Mechanitis polymnia (as lagartas comem as folhas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2628,
+     "local": "PDF p. 5, tabela: Solanum sessiliflorum, Brasil (cita Silva et al. 1968 e Drummond & Brown 1987)"
+    }
+   ]
   }
  },
  "alertas": {
@@ -360,7 +377,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1757,
+    "fonte": 2060,
     "local": "cap. Solanum sessiliflorum, p. 485 impressa (PDF p. 486), 'Partes usadas': indumento do fruto pode causar coceira e irritação na pele; p. 483 (PDF p. 484): semiperene, duração de até três anos; p. 489 (PDF p. 490): produção até três anos"
    }
   ]
@@ -370,11 +387,11 @@
    "nome": "maná",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 484"
     },
     {
-     "fonte": 2254,
+     "fonte": 2602,
      "local": "p. 2"
     }
    ]
@@ -383,7 +400,7 @@
    "nome": "maná-cubiu",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 484"
     }
    ]
@@ -392,15 +409,15 @@
    "nome": "tomate-de-índio",
    "citacoes": [
     {
-     "fonte": 1757,
+     "fonte": 2060,
      "local": "p. 484"
     },
     {
-     "fonte": 586,
+     "fonte": 685,
      "local": "p. 86"
     },
     {
-     "fonte": 2254,
+     "fonte": 2602,
      "local": "p. 2"
     }
    ]
@@ -409,7 +426,7 @@
    "nome": "cubiu",
    "citacoes": [
     {
-     "fonte": 1754,
+     "fonte": 2057,
      "local": "p. 56 do PDF: nome popular da espécie"
     }
    ]

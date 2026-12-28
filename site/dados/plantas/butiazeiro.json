@@ -18,7 +18,8 @@
   "Pampa"
  ],
  "luz": [
-  "sol_pleno"
+  "sol_pleno",
+  "meia_sombra"
  ],
  "porte_m": 9.0,
  "vaso_ou_chao": "chao",
@@ -115,17 +116,22 @@
  "campos": {
   "luz": {
    "valor": [
-    "sol_pleno"
+    "sol_pleno",
+    "meia_sombra"
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 449,
+     "fonte": 546,
      "local": "p. 18 (Resultados e Discussão: depende de exposição plena à luz para crescer e se reproduzir)"
     },
     {
-     "fonte": 1399,
-     "local": "campo Light: full sun; texto: não tolera sombra total"
+     "fonte": 1651,
+     "local": "campo Light: full sun; texto: na meia-sombra as folhas ficam mais compridas e menos prateadas; não tolera sombra total"
+    },
+    {
+     "fonte": 2797,
+     "local": "texto: cresce bem em sol pleno ou sombra parcial"
     }
    ]
   },
@@ -144,7 +150,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 33 (hábito e altura: palmeira de 2 m a 9 m)"
     }
    ]
@@ -159,19 +165,24 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 33 (velocidade de crescimento em viveiro: lenta)"
     },
     {
-     "fonte": 1399,
+     "fonte": 1651,
      "local": "campo Growth Rate: slow"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "nao_recomendada",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2797,
+     "local": "texto: frutos sujam calçadas e pátios; plantar a pelo menos 10 pés (3 m) de piso pavimentado"
+    }
+   ]
   },
   "sob_fiacao": {
    "valor": null,
@@ -193,7 +204,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 104,
+     "fonte": 140,
      "local": "p. 42 (cultivado no pátio ou jardim das casas e em praças, parques e avenidas no Bioma Pampa)"
     }
    ]
@@ -206,19 +217,28 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1399,
+     "fonte": 1651,
      "local": "campo Soil Drainage: good drainage; texto: não tolera solo encharcado"
     },
     {
-     "fonte": 104,
+     "fonte": 140,
      "local": "p. 39 (ocorrência natural em restingas e solos arenosos do litoral médio e sul do RS)"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "leve",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2797,
+     "local": "texto: as folhas secas não caem sozinhas e podem precisar de poda"
+    },
+    {
+     "fonte": 2786,
+     "local": "seção Pruning: tirar só folhas secas, hastes de flor velhas e frutos verdes; nunca folhas verdes"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -227,11 +247,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 33 (semeadura em sementeira ou recipiente; quebra de dormência por escarificação)"
     },
     {
-     "fonte": 1399,
+     "fonte": 1651,
      "local": "campo Recommended Propagation Strategy: seed"
     }
    ]
@@ -247,7 +267,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 104,
+     "fonte": 140,
      "local": "p. 40 (maioria das plantas floresce de setembro a janeiro; Bioma Pampa, RS)"
     }
    ]
@@ -261,7 +281,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 104,
+     "fonte": 140,
      "local": "p. 40 (frutifica de fevereiro a abril; Bioma Pampa, RS)"
     }
    ]
@@ -271,15 +291,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 33 (usos: alimentício)"
     },
     {
-     "fonte": 497,
+     "fonte": 595,
      "local": "p. 1 (frutos consumidos e usados em doces, geleias, sucos, sorvetes e licores)"
     },
     {
-     "fonte": 104,
+     "fonte": 140,
      "local": "p. 39 (uso dos frutos na produção de alimentos e bebidas) e p. 43 (consumo tradicional dos butiás)"
     }
    ]
@@ -289,11 +309,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas de plantas para cães (985 entradas) e para gatos (983), consultadas em 20/12/2026: Butia, pindo palm e jelly palm ausentes; palmeiras listadas (Dypsis, Chamaedorea, Howea, Phoenix) são não tóxicas"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "plantas domésticas e ornamentais tóxicas, consultada em 20/12/2026: Butia ausente; as únicas 'palmeiras' citadas são cicadáceas (sago palm, Zamia), não Arecaceae"
     }
    ]
@@ -306,7 +326,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 450,
+     "fonte": 547,
      "local": "p. 5 (Resumo) e p. 22–23 (Tabela 1 e Resultados: visitantes florais em Herval, RS)"
     }
    ]
@@ -322,7 +342,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 882,
+     "fonte": 1070,
      "local": "Resultados (consumo de frutos por M. monachus e Z. capensis) e Discussão (espécies com mais eventos de frugivoria); Tapes, RS"
     }
    ]
@@ -342,25 +362,33 @@
    {
     "tipo": "ameacada",
     "texto": "Os butiazais nativos estão diminuindo: um estudo da Embrapa avaliou a espécie como Vulnerável e a lista do RS a põe Em Perigo. Ela não está na lista oficial nacional (MMA 2026). Plantar mudas de viveiro ajuda."
+   },
+   {
+    "tipo": "frutos_sujam",
+    "texto": "Os frutos maduros caem e sujam o piso. Plante a pelo menos 3 metros de calçadas e pátios."
    }
   ],
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1399,
+    "fonte": 1651,
     "local": "descrição: a base do pecíolo é armada com dentes (espinhos curtos)"
    },
    {
-    "fonte": 713,
+    "fonte": 816,
     "local": "p. 1740 (B. odorata entre as 11 espécies avaliadas como Vulneráveis, critérios IUCN) e p. 1749–1750 (item 3.9.15: VU; 'segundo FZB (2016), está em Perigo – EN' no RS)"
    },
    {
-    "fonte": 104,
+    "fonte": 140,
     "local": "p. 38 (as 8 espécies de Butia do RS, incluindo B. odorata, estão ameaçadas pela ação antrópica)"
    },
    {
-    "fonte": 1298,
+    "fonte": 1530,
     "local": "Anexo (biblioteca/mma-portaria-1783-2026.txt, nº 313–320): Butia odorata não consta; o 'Butia capitata VU' da lista é o coquinho-azedo do Cerrado, outra espécie"
+   },
+   {
+    "fonte": 2797,
+    "local": "texto: frutos sujam calçadas e pátios; plantar a pelo menos 10 pés (3 m)"
    }
   ]
  },
@@ -369,15 +397,15 @@
    "nome": "butiá",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 34"
     },
     {
-     "fonte": 104,
+     "fonte": 140,
      "local": "p. 2"
     },
     {
-     "fonte": 2555,
+     "fonte": 2943,
      "local": "ficha da espécie"
     }
    ]
@@ -386,7 +414,7 @@
    "nome": "palma-butiá",
    "citacoes": [
     {
-     "fonte": 2555,
+     "fonte": 2943,
      "local": "ficha da espécie"
     }
    ]
@@ -395,7 +423,7 @@
    "nome": "butiazeiro",
    "citacoes": [
     {
-     "fonte": 585,
+     "fonte": 684,
      "local": "p. 35 do PDF: nome popular da espécie"
     }
    ]

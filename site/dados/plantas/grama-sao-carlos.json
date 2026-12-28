@@ -58,17 +58,22 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  9,
+  1,
+  2,
+  3
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "curitibana",
   "capim-bananal",
@@ -110,15 +115,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1496,
+     "fonte": 1751,
      "local": "Plant Care and Propagation, Light Preference: Semi-Shade, Full Sun"
     },
     {
-     "fonte": 2610,
+     "fonte": 3001,
      "local": "item 2.2.4, PDF p. 25: boa adaptação a áreas sombreadas"
     },
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Light: cresce bem na sombra"
     }
    ]
@@ -128,11 +133,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1496,
+     "fonte": 1751,
      "local": "Plant Care and Propagation, Water Preference: Moderate Water; Rootzone Tolerance: Moist Soils"
     },
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Moisture: prefere solo úmido, não tolera seca nem encharcamento prolongado"
     }
    ]
@@ -147,11 +152,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1496,
+     "fonte": 1751,
      "local": "Growth Form: raramente passa de 15 cm"
     },
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Morphological description: folhagem de 15–20 cm; hastes com flor de 30–45 cm"
     }
    ]
@@ -162,9 +167,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2066,
+     "local": "texto de apresentação: espalha-se rapidamente e forma tapetes densos"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -191,11 +201,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2610,
+     "fonte": 3001,
      "local": "item 2.2.4, PDF p. 25: gramados de áreas residenciais"
     },
     {
-     "fonte": 1496,
+     "fonte": 1751,
      "local": "Ethnobotanical Uses: cobertura do solo e gramado"
     }
    ]
@@ -209,11 +219,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2610,
+     "fonte": 3001,
      "local": "item 2.2.4, PDF p. 25: vai bem em solo pobre; não se adapta a solo pesado e mal drenado"
     },
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Moisture e Strengths: prefere solo úmido; cresce em solo pobre; não aguenta encharcamento prolongado"
     }
    ]
@@ -231,28 +241,48 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2610,
+     "fonte": 3001,
      "local": "item 2.2.4, PDF p. 25: reprodução vegetativa e por sementes; caules rastejantes que enraízam"
     },
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Establishment: em geral por mudas; semente quando há"
     },
     {
-     "fonte": 1496,
+     "fonte": 1751,
      "local": "Propagation Method: Stolon / Runner"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    9,
+    1,
+    2,
+    3
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 864,
+     "local": "PDF p. 161 (p. 135 impressa), 60.11 Axonopus compressus: coletada com flores e frutos em setembro, janeiro, fevereiro e março (SP)"
+    }
+   ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    9,
+    1,
+    2,
+    3
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 864,
+     "local": "PDF p. 161 (p. 135 impressa), 60.11 Axonopus compressus: coletada com flores e frutos em setembro, janeiro, fevereiro e março (SP)"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -264,11 +294,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas para cães e gatos, consultadas em 23/12/2026: Axonopus ausente"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "lista de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Axonopus ausente"
     }
    ]
@@ -284,9 +314,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Hylephila phyleus (a lagarta come as folhas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2847,
+     "local": "p. 3, Host Plants: Axonopus compressus entre as plantas que a lagarta come; p. 1: a borboleta ocorre até a Argentina"
+    }
+   ]
   }
  },
  "alertas": {
@@ -307,23 +344,23 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 647,
+    "fonte": 746,
     "local": "PDF p. 2: A. obtusifolius e A. compressus chamadas de grama-são-carlos"
    },
    {
-    "fonte": 1221,
+    "fonte": 1447,
     "local": "registros nº 12058, 4793 e 3650: cultivares São Carlos registradas como A. fissifolius"
    },
    {
-    "fonte": 2610,
+    "fonte": 3001,
     "local": "item 2.2.4, PDF p. 25: baixa resistência ao pisoteio"
    },
    {
-    "fonte": 1761,
+    "fonte": 2066,
     "local": "High Risk, Score 15; naturalizada nas principais ilhas do Havaí"
    },
    {
-    "fonte": 2377,
+    "fonte": 2746,
     "local": "Weed potential"
    }
   ]
@@ -333,7 +370,7 @@
    "nome": "curitibana",
    "citacoes": [
     {
-     "fonte": 1209,
+     "fonte": 1433,
      "local": "Introduction: carpet grass or curitibana"
     }
    ]
@@ -342,7 +379,7 @@
    "nome": "capim-bananal",
    "citacoes": [
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Common names, Latin America (Brazil)"
     }
    ]
@@ -351,7 +388,7 @@
    "nome": "pasto-chato",
    "citacoes": [
     {
-     "fonte": 2377,
+     "fonte": 2746,
      "local": "Common names, Latin America (Brazil)"
     }
    ]

@@ -42,9 +42,9 @@
  "vaso_ou_chao": null,
  "frutifera": true,
  "abelhas": false,
- "aves": false,
+ "aves": true,
  "beija_flor": false,
- "outras_aves": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
@@ -54,7 +54,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
- "fauna": 1,
+ "fauna": 3,
  "ameacada": null,
  "endemica": true,
  "espinhos": false,
@@ -122,15 +122,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1944,
+     "fonte": 2264,
      "local": "RB 01609825, etiqueta de coleta (observações): arbusto de 2 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1942,
+     "fonte": 2262,
      "local": "RB 01454924, etiqueta de coleta (observações): árvore de cerca de 6 m em pastagem, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 931,
+     "fonte": 1127,
      "local": "HCF 26982, etiqueta de coleta (observações): árvore de cerca de 10 m em beira de rio, heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -150,7 +150,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1034,
+     "fonte": 1237,
      "local": "p. 63-64 impressas (PDF p. 65-66), lista 'Árvores nativas de médio porte' (6-10 m de altura): Guabirobeira, Campomanesia eugenioides"
     }
    ]
@@ -170,7 +170,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "p. 13 (PDF p. 13), lista 'Árvores de calçadas com fiação': Campomanesia eugenioides, guabirobeira, pequeno (4-7 m), copa globosa"
     }
    ]
@@ -203,11 +203,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, pequeno porte, p. 85 impressa (PDF p. 83), linha de Campomanesia eugenioides (nome na p. 84, PDF p. 82; conferido na imagem): condição de umidade do solo: seletiva higrófita (solo úmido)"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 213 impressa (PDF p. 211), Ocorrência: solos argilosos ou siltosos, borda interna de mata ciliar — Pantanal"
     }
    ]
@@ -224,7 +224,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 54,
+     "fonte": 68,
      "local": "p. 5: propagação basicamente por sementes, semeadas logo após tiradas do fruto; germinação baixa"
     }
    ]
@@ -237,15 +237,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, pequeno porte, p. 85 impressa (PDF p. 83), linha de Campomanesia eugenioides (nome na p. 84, PDF p. 82; conferido na imagem): flores out-nov"
     },
     {
-     "fonte": 54,
+     "fonte": 68,
      "local": "p. 4: floresce em outubro-novembro — Sudeste"
     },
     {
-     "fonte": 1695,
+     "fonte": 1976,
      "local": "Tabela 1, var. desertorum: floração em campo concentrada em outubro — Feira de Santana, Bahia"
     }
    ]
@@ -260,15 +260,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II, pequeno porte, p. 85 impressa (PDF p. 83), linha de Campomanesia eugenioides (nome na p. 84, PDF p. 82; conferido na imagem): frutos dez-jan"
     },
     {
-     "fonte": 54,
+     "fonte": 68,
      "local": "p. 4: frutos amadurecem entre dezembro e janeiro — Sudeste"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 213 impressa (PDF p. 211): fruto nov-fev — Pantanal"
     }
    ]
@@ -278,15 +278,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 54,
+     "fonte": 68,
      "local": "p. 4: frutos comestíveis, apreciados em sucos, sorvetes, geleias e compotas"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 213 impressa (PDF p. 211), Utilização: frutífera, comestível"
     },
     {
-     "fonte": 1695,
+     "fonte": 1976,
      "local": "Introdução: a var. desertorum produz frutos comestíveis"
     }
    ]
@@ -302,9 +302,17 @@
    "citacoes": []
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Ramphastos vitellinus (tucano-de-bico-preto; come o fruto)",
+    "Tangara cayana (saíra-amarela; come o fruto)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2158,
+     "local": "Tabela 1, linha Campomanesia eugenioides: fruto inteiro, comido por R. vitellinus e T. cayana (Barra do Garças, MT)"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,

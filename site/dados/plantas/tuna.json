@@ -51,7 +51,7 @@
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "mandacaru",
   "urumbeba",
@@ -128,11 +128,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1517,
+     "fonte": 1774,
      "local": "seção Plant Care and Propagation — Light Preference: Full Sun"
     },
     {
-     "fonte": 2389,
+     "fonte": 2758,
      "local": "seção Cultivation Notes (cresce melhor a pleno sol)"
     }
    ]
@@ -142,7 +142,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (rusticidade e baixa necessidade de irrigação)"
     }
    ]
@@ -157,7 +157,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (pode alcançar cerca de 6 m)"
     }
    ]
@@ -168,9 +168,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 45,
+     "local": "Growth Rate: Fast"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -197,7 +202,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1517,
+     "fonte": 1774,
      "local": "seção Landscaping Features — Landscape Uses: Indoor Plant, Container Planting; Thematic Landscaping: Rockery / Desert Garden"
     }
    ]
@@ -211,27 +216,32 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1517,
+     "fonte": 1774,
      "local": "seção Description and Ethnobotany — Cultivation (solo com boa drenagem)"
     },
     {
-     "fonte": 2389,
+     "fonte": 2758,
      "local": "seção Cultivation Notes (solo cascalhento)"
     },
     {
-     "fonte": 2557,
+     "fonte": 2945,
      "local": "seção Sobre essa espécie (solos arenosos e rochosos, afloramentos e paredões)"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (afloramentos rochosos ou restinga)"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "leve",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 118,
+     "local": "Pruning: nenhuma, a não ser tirar de vez em quando ramos mal colocados ou cruzados, para conter a largura"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -241,15 +251,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1517,
+     "fonte": 1774,
      "local": "seção Plant Care and Propagation — Propagation Method: Seed, Stem Cutting"
     },
     {
-     "fonte": 2389,
+     "fonte": 2758,
      "local": "seção Cultivation Notes (estacas de plantas adultas; também por sementes)"
     },
     {
-     "fonte": 522,
+     "fonte": 621,
      "local": "p. 3 e 10 (plantio de cladódios de 50 cm de 'mandacaru sem espinho', C. hildemannianus, com corte em cone na base e cicatrização à sombra por 15 dias; 95% de sobrevivência)"
     }
    ]
@@ -268,11 +278,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2557,
+     "fonte": 2945,
      "local": "campo Floração: outubro a fevereiro (RS)"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (floresce e frutifica entre setembro e abril; Pampa/RS)"
     }
    ]
@@ -291,11 +301,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2557,
+     "fonte": 2945,
      "local": "campo Frutificação: outubro a fevereiro (RS)"
     },
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (floresce e frutifica entre setembro e abril; Pampa/RS)"
     }
    ]
@@ -305,15 +315,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 620,
+     "fonte": 719,
      "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (frutos comestíveis)"
     },
     {
-     "fonte": 2557,
+     "fonte": 2945,
      "local": "seção Sobre essa espécie (frutos consumidos pelas pessoas)"
     },
     {
-     "fonte": 1517,
+     "fonte": 1774,
      "local": "seção Ethnobotanical Uses — Edible Fruits"
     }
    ]
@@ -332,7 +342,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 123,
+     "fonte": 166,
      "local": "seção 2.3 Pollinators, Pollinator Behavior, and Pollinator Frequency, parágrafo de Cereus hildmannianus (Caçapava do Sul e São Francisco de Assis, RS): 'honeybees', Bombus pauloensis e Trigona spinipes coletam pólen ao amanhecer, sem tocar o estigma (visitantes, não polinizadoras); 'honeybees' = Apis mellifera, a única abelha-melífera do RS"
     }
    ]
@@ -357,7 +367,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 91,
+     "fonte": 125,
      "local": "dados do pacote atlanticr (atlantic_frugivory.rda, ids 1066–1079), plant_species = Cereus hildmannianus e frug_class = Aves: 14 espécies, todas de Silva 1988 (Serra do Japi, SP; publicado como Cereus peruvianus); consultado em 21/12/2026"
     }
    ]
@@ -382,19 +392,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 620,
+    "fonte": 719,
     "local": "p. 123 do PDF (p. 122 impressa), Cactaceae — Cereus hildmannianus (caule recoberto de espinhos; afastar de caminhos e áreas de recreação infantil)"
    },
    {
-    "fonte": 1517,
+    "fonte": 1774,
     "local": "seção Landscaping Features — Usage Hazard: Spines/Thorns - Stem/Branch (espinhos de cerca de 5 cm)"
    },
    {
-    "fonte": 221,
+    "fonte": 282,
     "local": "seção 1. Introduction: introduzida como ornamental, forma infestações densas no Central Highlands de Queensland (praga prioritária local), sementes espalhadas por animais que comem os frutos; sinônimos C. peruvianus e C. hildmannianus"
    },
    {
-    "fonte": 1847,
+    "fonte": 2162,
     "local": "p. 1, Habitat and distribution e Methods of spread: nativa do sul do Brasil, Uruguai e nordeste da Argentina; ornamental comum em jardins de Queensland, aves levam as sementes dos jardins para a mata e áreas agrícolas; reduz pastagens (sob o nome C. uruguayanus)"
    }
   ]
@@ -405,7 +415,7 @@
    "nota": "Planta sem espinhos encontrada principalmente no Rio Grande do Norte e multiplicada por estaca; a Embrapa a classificou nesta espécie.",
    "citacoes": [
     {
-     "fonte": 642,
+     "fonte": 741,
      "local": "p. 2"
     }
    ]
@@ -416,11 +426,11 @@
    "nome": "mandacaru",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 68"
     },
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 34585"
     }
    ]
@@ -429,7 +439,7 @@
    "nome": "urumbeba",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 68"
     }
    ]
@@ -438,7 +448,7 @@
    "nome": "arumbeva",
    "citacoes": [
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 68"
     }
    ]

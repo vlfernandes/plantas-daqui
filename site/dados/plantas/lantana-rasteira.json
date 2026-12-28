@@ -26,7 +26,7 @@
  "porte_m": 0.5,
  "vaso_ou_chao": "ambos",
  "frutifera": false,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -36,10 +36,18 @@
   "pessoas",
   "pets"
  ],
- "flor": null,
+ "flor": [
+  1,
+  3,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 1,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -122,15 +130,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Description: sol pleno, tolera meia-sombra"
     },
     {
-     "fonte": 2621,
+     "fonte": 3013,
      "local": "Care Instructions, Light: full sun to part shade"
     },
     {
-     "fonte": 1563,
+     "fonte": 1830,
      "local": "Cultivation: sol pleno; tolera meia-sombra, mas floresce melhor no sol"
     }
    ]
@@ -140,34 +148,39 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2385,
+     "fonte": 2754,
      "local": "Environment, Water: low water requirement, drought-tolerant"
     },
     {
-     "fonte": 2621,
+     "fonte": 3013,
      "local": "Care Instructions, Water: muito tolerante à seca depois de estabelecida"
     },
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Description: tolerante à seca depois de estabelecida"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Em vaso, regue com regularidade: ali a planta aguenta menos a terra seca.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1830,
+     "local": "Cultivation: em recipiente tolera menos o solo seco e deve ser regada com regularidade"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.5,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1563,
+     "fonte": 1830,
      "local": "Growth Form: até cerca de 0,5 m de altura, espalhando-se por 2 a 3 m"
     },
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Dimensions, Height: 1 ft a 1 ft 6 in (cerca de 0,3 a 0,46 m)"
     }
    ]
@@ -182,15 +195,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Attributes, Growth Rate: Rapid"
     },
     {
-     "fonte": 1563,
+     "fonte": 1830,
      "local": "Plant Care and Propagation, Plant Growth Rate: Fast"
     },
     {
-     "fonte": 36,
+     "fonte": 46,
      "local": "Growth Rate: Fast"
     }
    ]
@@ -220,11 +233,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Description: forração, canteiro, cesta suspensa ou vaso"
     },
     {
-     "fonte": 1563,
+     "fonte": 1830,
      "local": "Landscaping: jardineiras e vasos; Landscape Uses: Groundcover, Container Planting"
     }
    ]
@@ -237,11 +250,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Description: solo arenoso e bem drenado"
     },
     {
-     "fonte": 1563,
+     "fonte": 1830,
      "local": "Cultivation: solo bem drenado; tolera solo arenoso"
     }
    ]
@@ -251,7 +264,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 361,
+     "fonte": 448,
      "local": "Pruning: a poda tira os botões de flor, por isso deve ser limitada"
     }
    ]
@@ -264,19 +277,32 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Description e Recommended Propagation Strategy: sementes e estacas de ramo"
     },
     {
-     "fonte": 2067,
+     "fonte": 2394,
      "local": "Propagation: sementes na primavera ou estacas semilenhosas no verão"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    3,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1013,
+     "local": "etiquetas do Brasil que citam flor, sem contar campo em branco, planta cultivada nem coleta repetida (coletores por mês): entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 5, fev 3, mar 6, abr 2, mai 4, jun 3, jul 2, ago 5, set 8, out 17, nov 8, dez 7)"
+    }
+   ]
   },
   "frutificacao_meses": {
    "valor": null,
@@ -288,11 +314,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Edibility: Toxic if ingested"
     },
     {
-     "fonte": 1639,
+     "fonte": 1912,
      "local": "seção sobre envenenamento: todas as partes, sobretudo os frutos verdes, são venenosas para pessoas"
     }
    ]
@@ -302,19 +328,26 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Description: tóxica para cães, gatos e cavalos se ingerida"
     },
     {
-     "fonte": 2067,
+     "fonte": 2394,
      "local": "Potentially harmful: faz mal a animais de estimação (cães, coelhos, roedores) se comida"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1686,
+     "local": "Wildlife Value: atrai borboletas e abelhas (EUA)"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -328,7 +361,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 361,
+     "fonte": 448,
      "local": "Description: excelente fonte de néctar para as hespérias ('skippers'); observação no Arizona, EUA"
     }
    ]
@@ -359,19 +392,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1433,
+    "fonte": 1686,
     "local": "Description: tóxica para pessoas e animais; folhas e seiva irritam a pele"
    },
    {
-    "fonte": 1639,
+    "fonte": 1912,
     "local": "introdução, Human health e Livestock poisoning: invade pastagens e vegetação nativa; venenosa para pessoas e bezerros; o contato pode irritar pele e olhos"
    },
    {
-    "fonte": 36,
+    "fonte": 46,
     "local": "Allergenic, Irritation: as folhas podem irritar a pele"
    },
    {
-    "fonte": 180,
+    "fonte": 232,
     "local": "Impact: erva daninha ambiental importante em Queensland"
    }
   ]
@@ -382,7 +415,7 @@
    "nota": "flores brancas de centro amarelo",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -392,7 +425,7 @@
    "nota": "flores lavanda e brancas",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -402,7 +435,7 @@
    "nota": "flores roxo-escuras; tolera seca",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -412,7 +445,7 @@
    "nota": "flores brancas; atrai mariposas noturnas",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -422,7 +455,7 @@
    "nota": "Tem hábito pendente e flores cor de lavanda.",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -432,7 +465,7 @@
    "nota": "Fica baixa, com ramos que se espalham e flores roxas vivas.",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -442,7 +475,7 @@
    "nota": "Híbrido de Lantana camara com Lantana montevidensis, de flores amarelo-ouro.",
    "citacoes": [
     {
-     "fonte": 1433,
+     "fonte": 1686,
      "local": "seção Cultivars / Varieties"
     }
    ]
@@ -453,7 +486,7 @@
    "nome": "mini-lantana",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 58984"
     }
    ]
@@ -462,7 +495,7 @@
    "nome": "cambará",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 58984"
     }
    ]
@@ -471,7 +504,7 @@
    "nome": "lantana-rasteira",
    "citacoes": [
     {
-     "fonte": 1221,
+     "fonte": 1447,
      "local": "registro nº 58984"
     }
    ]
@@ -480,7 +513,7 @@
    "nome": "camará",
    "citacoes": [
     {
-     "fonte": 112,
+     "fonte": 148,
      "local": "resumo: nome popular da espécie (e de Lantana camara)"
     }
    ]

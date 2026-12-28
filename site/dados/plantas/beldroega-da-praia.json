@@ -43,7 +43,7 @@
  "porte_m": 0.3,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -66,7 +66,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -119,15 +119,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1606,
+     "fonte": 1879,
      "local": "Light Preference: Full Sun (Singapura)"
     },
     {
-     "fonte": 2114,
+     "fonte": 2450,
      "local": "Position e How to Grow: sol pleno (Reino Unido)"
     },
     {
-     "fonte": 1837,
+     "fonte": 2147,
      "local": "Management: cresce a pleno sol (África tropical)"
     }
    ]
@@ -137,7 +137,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1606,
+     "fonte": 1879,
      "local": "Water Preference: Moderate Water (Singapura)"
     }
    ]
@@ -152,11 +152,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1837,
+     "fonte": 2147,
      "local": "Botany: até 30 cm de altura"
     },
     {
-     "fonte": 2114,
+     "fonte": 2450,
      "local": "Max Height: 0,1 a 0,5 m"
     }
    ]
@@ -171,7 +171,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1606,
+     "fonte": 1879,
      "local": "Plant Growth Rate: Moderate (Singapura)"
     }
    ]
@@ -201,7 +201,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2114,
+     "fonte": 2450,
      "local": "How to Grow: jardim de praia; vasos, recipientes ou cesta suspensa"
     }
    ]
@@ -214,11 +214,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2114,
+     "fonte": 2450,
      "local": "How to Grow e Moisture: solo arenoso; aceita drenagem boa ou ruim"
     },
     {
-     "fonte": 1837,
+     "fonte": 2147,
      "local": "Management: de preferência solo arenoso bem drenado"
     }
    ]
@@ -236,15 +236,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1606,
+     "fonte": 1879,
      "local": "Cultivation: semente ou estaca de caule"
     },
     {
-     "fonte": 2114,
+     "fonte": 2450,
      "local": "Propagation: semente ou estaca"
     },
     {
-     "fonte": 1837,
+     "fonte": 2147,
      "local": "Management: semente ou estaca enraizada"
     }
    ]
@@ -267,11 +267,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 769,
+     "fonte": 887,
      "local": "comentários de S. portulacastrum: coletada com flores e frutos durante todo o ano (Rio de Janeiro)"
     },
     {
-     "fonte": 1837,
+     "fonte": 2147,
      "local": "Ecology: flor e fruto o ano todo (África tropical)"
     }
    ]
@@ -294,11 +294,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 769,
+     "fonte": 887,
      "local": "comentários de S. portulacastrum: coletada com flores e frutos durante todo o ano (Rio de Janeiro)"
     },
     {
-     "fonte": 1837,
+     "fonte": 2147,
      "local": "Ecology: flor e fruto o ano todo (África tropical)"
     }
    ]
@@ -314,9 +314,20 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies do Brasil não identificadas; registros da Austrália e da Flórida)"
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2140,
+     "local": "seção Sesuvium portulacastrum: abelhas pequenas colhem o pólen das flores (Queensland, Austrália)"
+    },
+    {
+     "fonte": 919,
+     "local": "Ecology, Wildlife: atrai abelhas nativas (Flórida)"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -343,23 +354,23 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 769,
+    "fonte": 887,
     "local": "comentários de S. portulacastrum: folhas cruas ou cozidas usadas na alimentação (Brasil, citando Reitz 1984)"
    },
    {
-    "fonte": 1837,
+    "fonte": 2147,
     "local": "Uses: comida como verdura em muitos países; muito salgada, precisa de fervuras repetidas em água doce"
    },
    {
-    "fonte": 2765,
+    "fonte": 3188,
     "local": "seções sobre uso como verdura e segurança: brotos e folhas tenros, crus ou cozidos; sem relato de efeito ruim em pessoas; não comer plantas de solo contaminado por metais"
    },
    {
-    "fonte": 767,
+    "fonte": 885,
     "local": "comentários de S. portulacastrum: diferenças para Portulaca"
    },
    {
-    "fonte": 770,
+    "fonte": 888,
     "local": "p. 2 do PDF: confundida com Portulaca quando em fruto; diferenças nas folhas e nos pelos"
    }
   ]

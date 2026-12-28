@@ -30,7 +30,7 @@
   "sol_pleno"
  ],
  "porte_m": 10.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": false,
  "aves": false,
@@ -134,15 +134,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2334,
+     "fonte": 2689,
      "local": "SPF 00048576, etiqueta de coleta (observações): arvoreta de cerca de 2 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 2726,
+     "fonte": 3142,
      "local": "VIES 66432, etiqueta de coleta (observações): arvoreta de 5 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1953,
+     "fonte": 2273,
      "local": "RB 00674048, etiqueta de coleta (observações): árvore de cerca de 5 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -162,7 +162,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "PDF p. 5 (folha impressa p. 12), lista 'Árvores de calçadas sem fiação': 'Ardente', Médio (4-10 m)"
     }
    ]
@@ -173,32 +173,37 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "medio",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3057,
+     "local": "Cultivation Details: crescimento moderado, perto de 2 m em 2 anos"
+    }
+   ]
   },
   "calcada": {
    "valor": "apta",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "p. 29 [31], Tabela 04 (espécies para passeio público), consagradas, porte pequeno"
     },
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "PDF p. 5 (folha impressa p. 12), lista 'Árvores de calçadas sem fiação'"
     },
     {
-     "fonte": 1122,
+     "fonte": 1335,
      "local": "p. 54, Anexo 01 (lista de espécies recomendadas para o plantio em calçadas, ver p. 23): porte pequeno, permitida"
     },
     {
-     "fonte": 1114,
+     "fonte": 1327,
      "local": "Anexo I (PDF p. 1), item 19: calçada de 2 a 3 m, também sob rede elétrica aérea, com poda de condução"
     },
     {
-     "fonte": 2348,
+     "fonte": 2708,
      "local": "p. 6, 10 e 11: médio porte, para calçadas com mais de 2 m de largura"
     }
    ]
@@ -208,19 +213,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1181,
+     "fonte": 1402,
      "local": "PDF p. 4: 'Espécies com porte de até: calçada sob fiação 6 metros' (Lei Municipal 5.999/2018) + PDF p. 5 (folha impressa p. 12): espécie só na lista 'Árvores de calçadas sem fiação', Médio (4-10 m)"
     },
     {
-     "fonte": 2348,
+     "fonte": 2708,
      "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
     },
     {
-     "fonte": 295,
+     "fonte": 366,
      "local": "PDF p. 5: coluna de fiação nas calçadas: sem"
     },
     {
-     "fonte": 2199,
+     "fonte": 2537,
      "local": "p. 22: Tabela 04, espécies para calçada sem fiação"
     }
    ]
@@ -236,9 +241,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1402,
+     "local": "PDF p. 5: plantio em calçada"
+    },
+    {
+     "fonte": 1327,
+     "local": "Anexo I (PDF p. 1), item 19: plantio em calçada"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -247,20 +261,32 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "p. 83 [85], Anexo I (tabela de características, pequeno porte): condição de umidade do solo 'seletiva higrófita'"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "leve",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1327,
+     "local": "Anexo I, nº 19, PDF p. 1, e legenda na p. 3: poda de condução obrigatória"
+    }
+   ]
   },
   "propagacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "semente"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3057,
+     "local": "Propagation: semente, semeada logo que madura; germinação acima de 30%"
+    }
+   ]
   },
   "floracao_meses": {
    "valor": [
@@ -271,25 +297,32 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "p. 83 [85], Anexo I (tabela de características): floração fev-abr (São Paulo)"
     },
     {
-     "fonte": 2323,
+     "fonte": 2676,
      "local": "ficha Tingui-preto: flores brancas, fevereiro/abril (São Paulo)"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
+    3,
+    4,
+    5,
     7,
     8
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2323,
+     "fonte": 2676,
      "local": "ficha Tingui-preto: frutos julho/agosto (São Paulo)"
+    },
+    {
+     "fonte": 1327,
+     "local": "Anexo II, nº 18, PDF p. 4: frutos em março, abril e maio"
     }
    ]
   },
@@ -329,7 +362,7 @@
    "nome": "tingui-preto",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "p. 29 do PDF: nome popular da espécie"
     }
    ]

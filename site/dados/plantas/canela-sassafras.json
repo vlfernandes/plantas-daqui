@@ -27,7 +27,7 @@
   "meia_sombra"
  ],
  "porte_m": 25.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -106,11 +106,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 322, Características Silviculturais: exige sombreamento de baixa a média intensidade quando jovem"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 666: tolerância à sombra parcial"
     }
    ]
@@ -130,11 +130,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "PDF p. 72 e 102: 15 a 25 m"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 666: 8 a 25 m quando adulta"
     }
    ]
@@ -149,11 +149,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 323, Crescimento e Produção: muito lento"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 666: lento"
     }
    ]
@@ -179,9 +179,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 531,
+     "local": "PDF p. 325, Paisagístico: recomendada para arborização de praças e parques"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -191,11 +196,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 322, Solos: férteis, profundos, com boa drenagem e textura argilosa"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 666: bem drenado e fértil"
     }
    ]
@@ -205,7 +210,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 322, Hábito: precisa de desrama artificial, principalmente poda dos galhos"
     }
    ]
@@ -217,11 +222,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 322, Sementes e Produção de Mudas; a estaca nem sempre enraíza"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 666: por mudas; semear em sementeira"
     }
    ]
@@ -241,11 +246,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 320, Floração: ago–set em SP; ago–dez em MG; out–dez no RS; dez–fev em SC; dez–abr no PR"
     },
     {
-     "fonte": 223,
+     "fonte": 284,
      "local": "PDF p. 90: outubro a janeiro (RS)"
     }
    ]
@@ -264,7 +269,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 320, Frutificação: mai–jun em MG; mai–nov em SP; jun–set no PR e em SC; jun–dez no RS"
     }
    ]
@@ -286,11 +291,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 320, Vetor de polinização: principalmente as abelhas"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 666: polinização por abelhas"
     }
    ]
@@ -303,11 +308,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 91,
+     "fonte": 125,
      "local": "registros de Ocotea odorifera na base de interações: dois do corocoxó e um do araçari-poca"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 320: sementes espalhadas principalmente por aves, macacos e roedores"
     }
    ]
@@ -335,19 +340,19 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 2166,
+    "fonte": 2503,
     "local": "PDF p. 16: Lauraceae, Ocotea odorifera, CR"
    },
    {
-    "fonte": 1298,
+    "fonte": 1530,
     "local": "anexo, família Lauraceae: Ocotea odorifera ausente"
    },
    {
-    "fonte": 434,
+    "fonte": 531,
     "local": "PDF p. 324, Constituintes químicos, Óleo essencial e Medicinal: óleo com safrol no Sul e no sul de Minas; em outras regiões, metil-eugenol; uso popular de cascas e flores"
    },
    {
-    "fonte": 1653,
+    "fonte": 1926,
     "local": "p. 1, Carcinogenicity: 'reasonably anticipated to be a human carcinogen'; tumores de fígado em roedores"
    }
   ]
@@ -357,7 +362,7 @@
    "nome": "louro-sassafrás",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]
@@ -366,7 +371,7 @@
    "nome": "sassafrás-do-brasil",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]
@@ -375,7 +380,7 @@
    "nome": "sassafrás-do-paraná",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]
@@ -384,7 +389,7 @@
    "nome": "sassafrás-brasileiro",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]
@@ -393,7 +398,7 @@
    "nome": "sassafrás-funcho",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]
@@ -402,7 +407,7 @@
    "nome": "casca-preciosa",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319: RJ e SP"
     }
    ]
@@ -411,7 +416,7 @@
    "nome": "pau-funcho",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]
@@ -420,7 +425,7 @@
    "nome": "canela-mulungu",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 319"
     }
    ]

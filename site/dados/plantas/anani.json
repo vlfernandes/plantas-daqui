@@ -41,7 +41,7 @@
  "porte_m": 30.0,
  "vaso_ou_chao": null,
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": true,
  "beija_flor": true,
  "outras_aves": true,
@@ -64,7 +64,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -130,7 +130,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 101: espécie heliófila; p. 102: plantio misto a pleno sol, evitando plantio só dela a pleno sol, e com menos perdas em sombra seletiva; p. 100: tolerante a sombra"
     }
    ]
@@ -150,7 +150,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 102: em plantio de 40 anos em Belém (PA), 15 m a 30 m (usado o limite superior)"
     }
    ]
@@ -161,16 +161,21 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "lento",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2711,
+     "local": "PDF p. 1 (p. 732 impressa): árvore de crescimento lento"
+    }
+   ]
   },
   "calcada": {
    "valor": "nao_recomendada",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 102, Paisagístico: as raízes tabulares têm o mesmo inconveniente das do figo-benjamim, que destroem calçadas"
     }
    ]
@@ -185,7 +190,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 102, Paisagístico: raízes que destroem calçadas"
     }
    ]
@@ -195,7 +200,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 102, Paisagístico: raízes que destroem calçadas"
     }
    ]
@@ -213,7 +218,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 101, Solos: ocorre em terrenos úmidos, de várzea ou alagadiços, de arenosos a argilosos (é o ambiente natural)"
     }
    ]
@@ -231,7 +236,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 101: semeadura; brota da touça"
     }
    ]
@@ -254,7 +259,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 98, Floração: ao longo do ano no RJ (janeiro a dezembro); junho a fevereiro no PA; setembro a novembro em PE"
     }
    ]
@@ -271,7 +276,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 98, Frutificação: janeiro a junho no PA; fevereiro a março em SE; março a maio em PE"
     }
    ]
@@ -287,9 +292,17 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Tetragonisca angustula (jataí)",
+    "Trigona spp. (três espécies não identificadas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2710,
+     "local": "PDF p. 4, Tabela 1: visitantes filmados nas flores, na Costa Rica"
+    }
+   ]
   },
   "aves": {
    "valor": [
@@ -301,11 +314,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 98, Vetor de polinização: Ramphocelus carbo, Thraupis episcopus e beija-flores"
     },
     {
-     "fonte": 730,
+     "fonte": 841,
      "local": "Floresta Nacional do Tapajós (PA): pica-pau do gênero Celeus e Ramphocelus carbo nas flores"
     }
    ]
@@ -317,7 +330,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 98, Vetor de polinização: lepidópteros"
     }
    ]
@@ -348,11 +361,11 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 440,
+    "fonte": 537,
     "local": "p. 102, Paisagístico (raízes que destroem calçadas) e Crescimento (15 m a 30 m aos 40 anos); p. 101: não tolera baixas temperaturas"
    },
    {
-    "fonte": 2347,
+    "fonte": 2707,
     "local": "resumo: planta de uso medicinal; menos movimento e menos resposta ao toque em camundongos, após injeção do extrato; 'harmful, but not toxic' em dose adequada"
    }
   ]
@@ -362,7 +375,7 @@
    "nome": "bulandi",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -371,7 +384,7 @@
    "nome": "bulandi-amarelo",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -380,7 +393,7 @@
    "nome": "bulandi-de-leite",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -389,7 +402,7 @@
    "nome": "gulandi",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -398,7 +411,7 @@
    "nome": "landi",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -407,7 +420,7 @@
    "nome": "landirana",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -416,7 +429,7 @@
    "nome": "olandi",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -425,7 +438,7 @@
    "nome": "pau-breu",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -434,7 +447,7 @@
    "nome": "pitiá-de-lagoa",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -443,7 +456,7 @@
    "nome": "anani-da-várzea",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -452,7 +465,7 @@
    "nome": "anani-do-igapó",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -461,7 +474,7 @@
    "nome": "anani-da-terra-firme",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -470,7 +483,7 @@
    "nome": "bacurizinho",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]
@@ -479,7 +492,7 @@
    "nome": "musserengue-branco",
    "citacoes": [
     {
-     "fonte": 440,
+     "fonte": 537,
      "local": "p. 97, Nomes vulgares por Unidades da Federação"
     }
    ]

@@ -53,7 +53,15 @@
   "pessoas",
   "pets"
  ],
- "flor": null,
+ "flor": [
+  10,
+  11,
+  12,
+  1,
+  2,
+  3,
+  4
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -139,11 +147,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1184 (PDF p. 1185), Propagação: cultivo sempre na sombra ou a meia-sombra (Souza; Lorenzi, 2008); Aspectos ecológicos: na natureza, locais parcial ou totalmente sombreados"
     },
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description e Light: luz indireta clara, sol direto queima as folhas; Partial Shade"
     }
    ]
@@ -153,7 +161,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description: solo úmido e bem drenado; Insects, Diseases: excesso de rega apodrece as raízes"
     }
    ]
@@ -168,7 +176,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description e Dimensions: 3 a 8 pés (0,9–2,4 m) em vaso dentro de casa com tutor; 10 a 13 pés (até ~4 m) ao ar livre"
     }
    ]
@@ -178,11 +186,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1184 (PDF p. 1185), Propagação: em vaso amarrada a um tutor ou no solo apoiada em suportes, paredes, muros ou troncos; p. 1184, Uso: ocupa espaços sobre árvores, troncos ou muros"
     },
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description: colocar estaca, treliça ou tutor de musgo para a planta subir"
     }
    ]
@@ -192,7 +200,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description e Growth Rate: Rapid"
     }
    ]
@@ -222,7 +230,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1184 (PDF p. 1185), Uso e Propagação: planta de vaso em ambientes internos ou plantada diretamente no solo com apoio"
     }
    ]
@@ -236,15 +244,20 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description: solo úmido, bem drenado, pH levemente ácido; Soil Drainage: Good Drainage, Moist"
     }
    ]
   },
   "poda": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "leve",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1800,
+     "local": "texto de cuidados: a poda regular deixa a planta mais cheia (Singapura)"
+    }
+   ]
   },
   "propagacao": {
    "valor": [
@@ -254,24 +267,55 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1755,
+     "fonte": 2058,
      "local": "p. 1184 (PDF p. 1185), Propagação: multiplica-se facilmente por estacas do caule; sementes também viáveis (recalcitrantes, germinam fácil)"
     },
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "Recommended Propagation Strategy: Stem Cutting"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1471,
+     "local": "PDF p. 17 e 19 (p. 23 e 25 impressas), Phenology: subsp. blanchetii, flores de outubro a abril; subsp. klotzschiana, de dezembro a abril: meses 10, 11, 12, 1, 2, 3 e 4 (estudo da Bahia)"
+    }
+   ]
   },
   "frutificacao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1471,
+     "local": "PDF p. 17 e 19 (p. 23 e 25 impressas), Phenology: frutos o ano todo nas subsp. blanchetii e klotzschiana: meses 1 a 12 (estudo da Bahia)"
+    }
+   ]
   },
   "frutifera": {
    "valor": null,
@@ -283,7 +327,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "seção Description e Problems: tóxica para pessoas e animais de estimação se ingerida; Problem for Cats, Problem for Dogs; princípio tóxico: cristais de oxalato de cálcio"
     }
    ]
@@ -300,7 +344,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 91,
+     "fonte": 125,
      "local": "registros ID 2642 e 2643 do CSV ATLANTIC-Frugivory: Habia rubica × Monstera adansonii, interação mutualística (MAPizo, dados não publicados); única ave para esta espécie no conjunto"
     }
    ]
@@ -329,11 +373,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1438,
+    "fonte": 1691,
     "local": "seção Description e Poison: tóxica se ingerida (oxalato de cálcio), dermatite de contato; evitar temperaturas abaixo de 10 °C (50 °F)"
    },
    {
-    "fonte": 1755,
+    "fonte": 2058,
     "local": "p. 1184 (PDF p. 1185), Aspectos ecológicos: não tolera baixas temperaturas no inverno; só em clima tropical e subtropical"
    }
   ]
@@ -344,7 +388,7 @@
    "nota": "Tem folhas variegadas (manchadas).",
    "citacoes": [
     {
-     "fonte": 1438,
+     "fonte": 1691,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -355,7 +399,7 @@
    "nome": "imbé",
    "citacoes": [
     {
-     "fonte": 1244,
+     "fonte": 1471,
      "local": "p. 16"
     }
    ]
@@ -364,7 +408,7 @@
    "nome": "sapata-rota",
    "citacoes": [
     {
-     "fonte": 1244,
+     "fonte": 1471,
      "local": "p. 19"
     }
    ]

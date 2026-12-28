@@ -28,13 +28,13 @@
   "meia_sombra"
  ],
  "porte_m": 15.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
- "aves": false,
- "beija_flor": false,
- "outras_aves": false,
- "borboletas": false,
+ "aves": true,
+ "beija_flor": true,
+ "outras_aves": true,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -50,7 +50,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 5,
  "ameacada": "CR",
  "endemica": true,
  "espinhos": true,
@@ -149,11 +149,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 724 (impressa 722), Características Silviculturais: espécie semi-heliófila, que tolera sombreamento; plantio puro a pleno sol não recomendado (contexto florestal)"
     },
     {
-     "fonte": 1100,
+     "fonte": 1312,
      "local": "p. 2, Ecologia: planta semidecídua, heliófita ou esciófita"
     }
    ]
@@ -173,11 +173,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II ('lista de árvores — espécies indicadas para a arborização de área interna', PDF p. 77, impressa 79), Grande Porte, PDF p. 104 (impressa 106): Caesalpinia echinata, Pau Brasil, altura 10-20 m, tronco 40-70 cm, copa globosa (linha conferida no PDF renderizado)"
     },
     {
-     "fonte": 2147,
+     "fonte": 2484,
      "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas de logradouros públicos), PDF p. 11, seção PORTE GRANDE (acima de 10 m de altura): Caesalpinia echinata, pau-brasil; página girada, conferida renderizando o PDF"
     }
    ]
@@ -192,11 +192,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 725 (impressa 723), Crescimento e Produção: crescimento lento e irregular"
     },
     {
-     "fonte": 1100,
+     "fonte": 1312,
      "local": "p. 2, Recomendações para o cultivo: desenvolvimento no campo moderado a lento, não passando de 2,5 m em 2 anos"
     }
    ]
@@ -206,15 +206,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo II (PDF p. 77, impressa 79): lista de área interna reúne espécies que, por espinhos, desrama, copa, raízes ou frutos grandes, não entraram na lista de passeio público (Anexo I); Caesalpinia echinata está no Anexo II, Grande Porte, PDF p. 104-105 (impressa 106-107), com espinhos marcados; ausente do Anexo I"
     },
     {
-     "fonte": 349,
+     "fonte": 433,
      "local": "Quadro 7, PDF p. 150 (impressa 148): Paubrasilia echinata indicada só para canteiro central ou condições especiais (área gramada que comporte toda a copa), não na lista de calçada (linha conferida no PDF renderizado)"
     },
     {
-     "fonte": 1091,
+     "fonte": 1299,
      "local": "p. 27 a 29: espécie inadequada em vias públicas, pelos espinhos"
     }
    ]
@@ -224,11 +224,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1989,
+     "fonte": 2310,
      "local": "Anexo II, Tabela 2 (médio porte), PDF p. 48: indicada para calçada de 2,5 a 3,0 m, só sem fiação"
     },
     {
-     "fonte": 343,
+     "fonte": 423,
      "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
     }
    ]
@@ -238,7 +238,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 722: na floresta primária, fuste com pequenas sapopemas na base"
     }
    ]
@@ -248,15 +248,24 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "PDF p. 722: na floresta primária, fuste com pequenas sapopemas na base"
     }
    ]
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2014,
+     "local": "Local no Jardim"
+    },
+    {
+     "fonte": 531,
+     "local": "PDF p. 726, Paisagístico: parques, praças e jardins"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -267,15 +276,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo I, tabela de características, Grande Porte, PDF p. 105 (impressa 107), coluna 'Condição de umidade do solo' na linha de Caesalpinia echinata: terrenos secos (linha conferida no PDF renderizado)"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 724 (impressa 722), Solos: ocorre em tabuleiros de solos bem drenados, de baixa fertilidade, textura arenosa a franca"
     },
     {
-     "fonte": 1100,
+     "fonte": 1312,
      "local": "p. 2, Ecologia: ocorre preferencialmente em terrenos secos"
     }
    ]
@@ -285,7 +294,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 724 (impressa 722), Características Silviculturais: desrama natural insatisfatória; necessita de poda de condução e dos galhos"
     }
    ]
@@ -298,11 +307,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 724 (impressa 722), Produção de Mudas: semeadura em sacos ou tubetes; Propagação vegetativa: também por estacas de raízes"
     },
     {
-     "fonte": 1100,
+     "fonte": 1312,
      "local": "p. 2-4, Recomendações para o cultivo e Observações de campo: semear as sementes logo após a colheita, germinação em 8-15 dias"
     }
    ]
@@ -322,19 +331,19 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2305,
+     "fonte": 2658,
      "local": "Anexo I, tabela de características, Grande Porte, PDF p. 105 (impressa 107), 1ª coluna 'Época' (floração) na linha de Caesalpinia echinata: set-out (SP)"
     },
     {
-     "fonte": 2147,
+     "fonte": 2484,
      "local": "Anexo VII, Tabela 1, PDF p. 11, coluna Floração: Set/Out (Rio de Janeiro)"
     },
     {
-     "fonte": 1100,
+     "fonte": 1312,
      "local": "p. 2, Fenologia: floração do final de setembro a meados de outubro"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 722 (impressa 720), Floração: setembro a dezembro em SP; setembro a novembro no RJ; outubro a novembro em SE; dezembro a maio em PE; setembro a março em plantios no PR"
     }
    ]
@@ -350,11 +359,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1100,
+     "fonte": 1312,
      "local": "p. 2, Fenologia: maturação dos frutos de novembro a janeiro"
     },
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 722 (impressa 720), Frutificação: outubro a fevereiro em SP; outubro a janeiro em PE e SE; novembro a dezembro no RJ e MG"
     }
    ]
@@ -371,31 +380,64 @@
   },
   "abelhas": {
    "valor": [
-    "Centris spp.",
-    "Xylocopa spp. (mamangavas)",
-    "Apis mellifera (abelha-europeia)"
+    "Apis mellifera (abelha-europeia)",
+    "Centris aenea",
+    "Centris analis",
+    "Xylocopa frontalis (mamangava)",
+    "Xylocopa grisescens (mamangava)",
+    "Xylocopa suspecta (mamangava)",
+    "Frieseomelitta doederleini",
+    "Trigona spinipes (irapuá)",
+    "Trigona sp.",
+    "Augochlora sp.",
+    "Pseudaugochlora sp."
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 167,
+     "fonte": 216,
      "local": "resumo (Estação Ecológica de Tapacurá, PE): polinizadores efetivos são principalmente abelhas médias e grandes dos gêneros Centris e Xylocopa, além da introduzida Apis mellifera; texto completo não consultado"
     },
     {
-     "fonte": 168,
+     "fonte": 217,
      "local": "resumo (Estação Ecológica de Tapacurá, PE, 2004-2006): polinizadores efetivos principalmente abelhas médias e grandes de Centris e Xylocopa; Apis mellifera também visita"
+    },
+    {
+     "fonte": 2013,
+     "local": "PDF p. 44, Tabela 2: visitantes florais em São Lourenço da Mata (PE): 11 espécies de abelha"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Amazilia cf. fimbriata (beija-flor-de-garganta-verde, identificação provável), visita a flor",
+    "Phaethornis ruber (rabo-branco-rubro), visita a flor",
+    "Forpus xanthopterygius (tuim), registrado comendo na árvore"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2013,
+     "local": "PDF p. 44, Tabela 2, e p. 32 e 33: beija-flores nas flores em São Lourenço da Mata (PE), cada um visto em uma só ocasião (abril e dezembro de 2005)"
+    },
+    {
+     "fonte": 2149,
+     "local": "Tabela 1: Paubrasilia echinata, 2 registros de alimentação de Forpus xanthopterygius (São Carlos, SP)"
+    }
+   ]
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Proteides mercurius (visita a flor)",
+    "Panoquina sp. (visita a flor)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2013,
+     "local": "PDF p. 32 e p. 44, Tabela 2: visitantes das flores em São Lourenço da Mata (PE), família Hesperiidae; as duas tomam néctar; Proteides mercurius vista em um só dia"
+    }
+   ]
   }
  },
  "alertas": {
@@ -420,19 +462,19 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1298,
+    "fonte": 1530,
     "local": "Anexo (lista oficial de espécies da flora ameaçadas): Paubrasilia echinata, CR"
    },
    {
-    "fonte": 434,
+    "fonte": 531,
     "local": "p. 722 (impressa 720), Descrição: tronco aculeado, ramos aculeados, fruto coberto de cerdas rígidas; p. 724 (impressa 722): não é tolerante a baixas temperaturas; p. 727 (impressa 725), Espécies Afins: é comum a venda de mudas de Caesalpinia spinosa (falso-pau-brasil) como se fossem do pau-brasil verdadeiro"
    },
    {
-    "fonte": 2305,
+    "fonte": 2658,
     "local": "Anexo I, tabela de características, Grande Porte, PDF p. 105 (impressa 107), coluna Espinhos marcada (X) na linha de Caesalpinia echinata"
    },
    {
-    "fonte": 1100,
+    "fonte": 1312,
     "local": "p. 2, Morfologia: planta espinhenta; frutos espinhosos; ramos jovens com acúleos pontiagudos"
    }
   ]
@@ -443,7 +485,7 @@
    "nota": "Uma das três formas reconhecidas pelo tamanho da folha, também chamada de folha-de-arruda; os folíolos têm de 1 a 2 cm.",
    "citacoes": [
     {
-     "fonte": 2617,
+     "fonte": 3008,
      "local": "p. 6"
     }
    ]
@@ -453,7 +495,7 @@
    "nota": "Uma das três formas de pau-brasil reconhecidas pelo tamanho da folha.",
    "citacoes": [
     {
-     "fonte": 2617,
+     "fonte": 3008,
      "local": "p. 6"
     }
    ]
@@ -463,7 +505,7 @@
    "nota": "Uma das três formas de pau-brasil reconhecidas pelo tamanho da folha.",
    "citacoes": [
     {
-     "fonte": 2617,
+     "fonte": 3008,
      "local": "p. 6"
     }
    ]
@@ -474,7 +516,7 @@
    "nome": "brasilete",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -483,7 +525,7 @@
    "nome": "árvore-do-brasil",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -492,7 +534,7 @@
    "nome": "ibiripitinga",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -501,7 +543,7 @@
    "nome": "imirá-piranga",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -510,7 +552,7 @@
    "nome": "orabutã",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -519,7 +561,7 @@
    "nome": "pau-rosado",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -528,7 +570,7 @@
    "nome": "pau-vermelho",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -537,7 +579,7 @@
    "nome": "pau-de-pernambuco",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -546,7 +588,7 @@
    "nome": "sapão",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -555,7 +597,7 @@
    "nome": "muirapiranga",
    "citacoes": [
     {
-     "fonte": 434,
+     "fonte": 531,
      "local": "p. 721"
     }
    ]
@@ -564,7 +606,7 @@
    "nome": "pau-brasil-de-folha-miúda",
    "citacoes": [
     {
-     "fonte": 2617,
+     "fonte": 3008,
      "local": "p. 6"
     }
    ]

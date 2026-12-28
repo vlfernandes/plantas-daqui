@@ -30,7 +30,10 @@
  "borboletas": false,
  "pets_sem_relatos": false,
  "cuidado": [],
- "flor": null,
+ "flor": [
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -77,11 +80,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Description: luz clara indireta; sol direto nas horas quentes queima os ramos"
     },
     {
-     "fonte": 1314,
+     "fonte": 1555,
      "local": "texto de cultivo: muita luz difusa, sem sol direto"
     }
    ]
@@ -91,26 +94,31 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2112,
+     "fonte": 2448,
      "local": "Cultivation: regar moderadamente no crescimento; no inverno, só manter úmido"
     },
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Description: substrato úmido sem encharcar; menos água no inverno"
     }
    ]
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Espere secar só a camada de cima da terra antes de regar de novo.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1555,
+     "local": "texto de cultivo: entre uma rega e outra, deixar secar só as primeiras camadas do substrato"
+    }
+   ]
   },
   "porte_m": {
    "valor": 0.3,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Description e Dimensions: 6 a 12 polegadas (15 a 30 cm) de altura"
     }
    ]
@@ -125,7 +133,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Whole Plant Traits, Growth Rate: Slow"
     }
    ]
@@ -155,11 +163,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Description: planta de interior ou de vaso no pátio"
     },
     {
-     "fonte": 2112,
+     "fonte": 2448,
      "local": "Suggested planting locations: pátio e vasos"
     }
    ]
@@ -171,11 +179,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Description: substrato para cactos, úmido e bem drenado"
     },
     {
-     "fonte": 1314,
+     "fonte": 1555,
      "local": "texto de cultivo: substrato muito drenante e arejado"
     }
    ]
@@ -193,19 +201,31 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2112,
+     "fonte": 2448,
      "local": "Propagation: sementes ou estacas"
     },
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Recommended Propagation Strategy: estaca de ramo (só estaquia)"
     }
    ]
   },
   "floracao_meses": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    10,
+    11
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1038,
+     "local": "etiquetas do Paraná e de Santa Catarina que descrevem flor em planta silvestre: outubro (mais de 10 equipes) e novembro (mais de 10 equipes)"
+    },
+    {
+     "fonte": 2629,
+     "local": "S. gaertneri, material selecionado com flor em novembro: Quatro Barras, Tijucas do Sul e São José dos Pinhais, PR (há ainda uma coleta isolada em 1 de setembro, em Morretes, não usada)"
+    }
+   ]
   },
   "frutificacao_meses": {
    "valor": null,
@@ -248,7 +268,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1314,
+    "fonte": 1555,
     "local": "texto: a espécie é pouco comum em cultivo; no comércio predominam híbridos e variedades (Hatiora × graeseri, cruzamento com H. rosea)"
    }
   ]
@@ -259,7 +279,7 @@
    "nota": "Flores alaranjadas.",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -269,7 +289,7 @@
    "nota": "Flores vermelho-vivas.",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -279,7 +299,7 @@
    "nota": "Flores brancas.",
    "citacoes": [
     {
-     "fonte": 1455,
+     "fonte": 1708,
      "local": "Cultivars / Varieties"
     }
    ]
@@ -290,7 +310,7 @@
    "nome": "cacto-da-primavera",
    "citacoes": [
     {
-     "fonte": 1314,
+     "fonte": 1555,
      "local": "Common names: nome do português do Brasil"
     }
    ]
@@ -299,7 +319,7 @@
    "nome": "flor-de-outubro",
    "citacoes": [
     {
-     "fonte": 1314,
+     "fonte": 1555,
      "local": "Common names, português do Brasil"
     }
    ]

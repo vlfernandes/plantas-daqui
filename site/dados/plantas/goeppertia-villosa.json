@@ -37,7 +37,7 @@
  "porte_m": 0.8,
  "vaso_ou_chao": "ambos",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -58,7 +58,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -114,15 +114,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1547,
+     "fonte": 1809,
      "local": "Light Preference: Semi-Shade, Full Shade (cultivo em Singapura)"
     },
     {
-     "fonte": 1902,
+     "fonte": 2222,
      "local": "etiqueta de coleta: ciófila (de sombra) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1932,
+     "fonte": 2252,
      "local": "etiqueta de coleta: ciófila (de sombra) (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -132,7 +132,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1547,
+     "fonte": 1809,
      "local": "Water Preference: Moderate Water, Occasional Misting (cultivo em Singapura)"
     }
    ]
@@ -147,7 +147,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1547,
+     "fonte": 1809,
      "local": "Growth Form: até 80 cm de altura"
     }
    ]
@@ -162,7 +162,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1547,
+     "fonte": 1809,
      "local": "Plant Growth Rate: Moderate (Singapura)"
     }
    ]
@@ -192,7 +192,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1547,
+     "fonte": 1809,
      "local": "Landscape Uses: Small Gardens, Indoor Plant, Container Planting"
     }
    ]
@@ -214,7 +214,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1547,
+     "fonte": 1809,
      "local": "Propagation Method: Division"
     }
    ]
@@ -235,7 +235,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2171,
+     "fonte": 2508,
      "local": "p. 210, 211 e 213 (PDF p. 233, 234 e 236), 'Material examinado selecionado': meses com flores em coletas do Brasil, com pelo menos dois coletores em cada mês"
     }
    ]
@@ -247,7 +247,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2171,
+     "fonte": 2508,
      "local": "p. 210 (PDF p. 233), 'Material examinado selecionado': frutos em maio em três coletas do Ceará, de coletores diferentes"
     }
    ]
@@ -262,19 +262,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 79,
+     "fonte": 106,
      "local": "listas completas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 24/12/2026: G. villosa (e Calathea villosa) ausente pelo nome; o gênero, como Calathea spp., está só na seção de não tóxicas"
     },
     {
-     "fonte": 1363,
+     "fonte": 1610,
      "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 24/12/2026: Goeppertia, Calathea e Marantaceae ausentes"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Eufrisea cf. mussitans (abelha-das-orquídeas)",
+    "Exaerete smaragdina (abelha-das-orquídeas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2721,
+     "local": "p. 80 impressa (PDF p. 81), Tabela 2, coluna Calathea villosa: as duas polinizam as flores, a primeira com muita frequência; p. 51 (PDF p. 52)"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -297,7 +305,7 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 2171,
+    "fonte": 2508,
     "local": "p. 208 (PDF p. 231), descrição: ervas que perdem as folhas na estação seca"
    }
   ]
@@ -307,7 +315,7 @@
    "nome": "caeté",
    "citacoes": [
     {
-     "fonte": 1902,
+     "fonte": 2222,
      "local": "etiqueta de coleta: nome comum \"Caeté\" (Goiás)"
     }
    ]

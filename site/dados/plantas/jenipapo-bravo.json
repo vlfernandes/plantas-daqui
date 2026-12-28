@@ -46,7 +46,7 @@
  ],
  "porte_m": 4.0,
  "vaso_ou_chao": null,
- "frutifera": null,
+ "frutifera": true,
  "abelhas": false,
  "aves": true,
  "beija_flor": false,
@@ -64,7 +64,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 4,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -117,7 +117,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390: 'Tolerância à sombra: Não'"
     }
    ]
@@ -137,7 +137,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390: altura quando adulta de 1,5 m a 4 m"
     }
    ]
@@ -152,7 +152,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390: velocidade relativa de crescimento lenta"
     }
    ]
@@ -190,7 +190,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390, Solo ou substrato: bem-drenado fértil"
     }
    ]
@@ -207,7 +207,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390: plantio por mudas ou semeadura direta; no viveiro, a semente vai direto no recipiente"
     }
    ]
@@ -224,7 +224,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 861,
+     "fonte": 1047,
      "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 135, fev 101, mar 85, abr 48, mai 21, jun 11, jul 18, ago 11, set 47, out 215, nov 256, dez 152)"
     }
    ]
@@ -244,19 +244,28 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 861,
+     "fonte": 1047,
      "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 94, fev 113, mar 196, abr 143, mai 103, jun 71, jul 67, ago 39, set 30, out 30, nov 77, dez 57)"
     },
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 822, tabela: coleta de sementes em março e abril"
     }
    ]
   },
   "frutifera": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": true,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1614,
+     "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce, com potencial para geleias, conservas, licores e xaropes"
+    },
+    {
+     "fonte": 734,
+     "local": "p. 390, Usos: alimentício, medicinal"
+    }
+   ]
   },
   "pets": {
    "valor": null,
@@ -275,7 +284,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 91,
+     "fonte": 125,
      "local": "registro de Tocoyena formosa: Cyanocorax cyanomelas come o fruto (M. A. Pizo, não publicado)"
     }
    ]
@@ -289,11 +298,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 249,
+     "fonte": 317,
      "local": "resumo: três mariposas polinizam a planta no interior de São Paulo: Agrius cingulata, Manduca rustica e Manduca paphus"
     },
     {
-     "fonte": 1225,
+     "fonte": 1451,
      "local": "PDF p. 27, Agrius cingulata, Plantas polinizadas: Tocoyena formosa"
     }
    ]
@@ -303,14 +312,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não é o jenipapo comum, de comer. Um livro sobre o Pantanal diz que o fruto deste é bonito, mas tem péssimo sabor. Não achamos fonte que explique se é seguro comer."
+    "texto": "Não é o jenipapo comum. Come-se a polpa do fruto maduro, mas as fontes discordam do gosto: o Museu do Cerrado diz que é muito doce; um livro sobre o Pantanal, que tem péssimo sabor."
    }
   ],
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 628,
+    "fonte": 727,
     "local": "p. 255 impressa (marcador 253 do texto), Utilização: fruto de aspecto atrativo, cor laranja, com péssimo sabor"
+   },
+   {
+    "fonte": 1614,
+    "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce"
    }
   ]
  },
@@ -319,7 +332,7 @@
    "nome": "jenipapo-de-cavalo",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390, Identificação"
     }
    ]
@@ -328,11 +341,11 @@
    "nome": "olho-de-boi",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390, Identificação"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 255 impressa"
     }
    ]
@@ -341,11 +354,11 @@
    "nome": "marmelada-preta",
    "citacoes": [
     {
-     "fonte": 635,
+     "fonte": 734,
      "local": "p. 390, Identificação"
     },
     {
-     "fonte": 628,
+     "fonte": 727,
      "local": "p. 255 impressa"
     }
    ]
@@ -354,7 +367,7 @@
    "nome": "jenipapo-bravo",
    "citacoes": [
     {
-     "fonte": 861,
+     "fonte": 1047,
      "local": "etiquetas UFPB 64487 e IBGE 73158: nome popular"
     }
    ]

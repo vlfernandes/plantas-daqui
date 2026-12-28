@@ -36,24 +36,33 @@
  ],
  "porte_m": null,
  "vaso_ou_chao": "vaso",
- "frutifera": null,
+ "frutifera": true,
  "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
- "cuidado": [],
+ "cuidado": [
+  "pessoas"
+ ],
  "flor": [
+  1,
   2,
   3,
   4,
   5,
-  6
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 4,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -139,7 +148,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 50, ficha Passiflora amethystina (conferida na imagem do PDF): 'Ambiente: ocorre em Mata Ciliar à meia sombra'"
     }
    ]
@@ -164,7 +173,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 50, ficha Passiflora amethystina: trepadeira herbácea com ascensão por gavinhas; indicação de uso: treliças, planta de interior, vasos e floreiras"
     }
    ]
@@ -199,7 +208,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 50, ficha Passiflora amethystina: indicação de uso: treliças, planta de interior, vasos e floreiras"
     }
    ]
@@ -221,44 +230,85 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 50, calendário circular (conferido na imagem do PDF; Cerrado/DF): flores fev–mai"
     },
     {
-     "fonte": 1148,
+     "fonte": 1363,
      "local": "p. 120, Tabela 1 (Reserva Santa Genebra, Campinas/SP): floração abr–jun"
     },
     {
-     "fonte": 377,
+     "fonte": 470,
      "local": "p. 2, Resultados (cerrado da Estação Ecológica do Panga, Uberlândia/MG): algumas flores de março a maio de 2009"
+    },
+    {
+     "fonte": 3149,
+     "local": "p. 89 impressa (PDF p. 93): floresce e frutifica de junho a setembro (junho, julho, agosto e setembro)"
+    },
+    {
+     "fonte": 1026,
+     "local": "etiquetas do Brasil que citam flor, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 25, fev 34, mar 58, abr 74, mai 56, jun 28, jul 14, ago 12, set 22, out 25, nov 22, dez 19)"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
-    5
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 651,
+     "fonte": 750,
      "local": "p. 50, calendário circular (conferido na imagem do PDF; Cerrado/DF): flores/frutos em mai"
+    },
+    {
+     "fonte": 3149,
+     "local": "p. 89 impressa (PDF p. 93): floresce e frutifica de junho a setembro (junho, julho, agosto e setembro)"
+    },
+    {
+     "fonte": 1026,
+     "local": "etiquetas do Brasil que citam fruto, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 9, fev 15, mar 18, abr 26, mai 30, jun 17, jul 12, ago 8, set 8, out 8, nov 6, dez 5)"
     }
    ]
   },
   "frutifera": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": true,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 3149,
+     "local": "p. 89 impressa (PDF p. 93), Passiflora amethystina: frutos comestíveis, muito amargos antes do ponto; Tabela 4.1: uso alimentar e ornamental"
+    },
+    {
+     "fonte": 3099,
+     "local": "texto inicial e Edible Uses: fruto comido cru, colhido na natureza, pouco apreciado"
+    }
+   ]
   },
   "pets": {
    "valor": null,
@@ -275,11 +325,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1148,
+     "fonte": 1363,
      "local": "p. 121 (texto sobre P. amethystina) e Tabela 3 (p. 123), Reserva Santa Genebra, Campinas/SP: abelhas foram os únicos visitantes; Xylocopa brasilianorum poliniza, Centris sp. (porte médio) não toca os órgãos reprodutivos, Eulaema nigrita macho coleta substâncias odoríferas"
     },
     {
-     "fonte": 377,
+     "fonte": 470,
      "local": "p. 2, Resultados: uma abelha Epicharis sp. visitou a flor em busca de néctar, possível polinizadora (Uberlândia/MG)"
     }
    ]
@@ -297,23 +347,40 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 238,
+     "fonte": 302,
      "local": "Anexo 1, p. 18–20: Passiflora amethystina [Brasil] na lista de plantas hospedeiras de Eueides isabella e de Heliconius ethilla"
     }
    ]
   }
  },
  "alertas": {
-  "valor": null,
-  "confianca": "sem_dados",
-  "citacoes": []
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "Coma só o fruto maduro: antes disso é muito amargo, e o ponto é difícil de ver, porque a casca continua clara. As folhas podem fazer mal: em teste, as de um maracujá de espécie não identificada intoxicaram cabras.",
+    "para": [
+     "pessoas"
+    ]
+   }
+  ],
+  "confianca": "uma_fonte",
+  "citacoes": [
+   {
+    "fonte": 3149,
+    "local": "p. 89 impressa (PDF p. 93), Passiflora amethystina: fruto muito amargo fora do ponto, que é difícil de determinar porque a cor segue clara mesmo maduro"
+   },
+   {
+    "fonte": 304,
+    "local": "Resumo, p. 1 do PDF: folhas frescas de Passiflora sp. intoxicaram caprinos; planta cianogênica (outra espécie do gênero, não identificada)"
+   }
+  ]
  },
  "nomes_citacoes": [
   {
    "nome": "maracujá-da-serra",
    "citacoes": [
     {
-     "fonte": 697,
+     "fonte": 800,
      "local": "verbete"
     }
    ]
@@ -322,7 +389,7 @@
    "nome": "maracujá-ametista",
    "citacoes": [
     {
-     "fonte": 697,
+     "fonte": 800,
      "local": "verbete"
     }
    ]
