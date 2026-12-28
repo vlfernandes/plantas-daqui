@@ -39,3 +39,15 @@ Resposta final curta: quantas de cada valor, as fontes que mais renderam, contra
 - **Busca no texto da biblioteca.** As linhas quebram e a Embrapa também escreve "radicial": procure `radic`, `sapopem` e `tabular` dentro do capítulo da espécie.
 - **Onde olhar primeiro.** Curitiba, PMAU 2026 (PDF p. 114-118, Tabelas 26 a 28); Embrapa, Espécies Arbóreas, vol. 1 a 5 ("Tronco" e "Paisagístico"); Cemig 2011; Lima Neto et al. 2010 (figuras 6 e 7, que são imagem); listas de raiz inadequada de Itatiba, Goiânia, Salvador, Cubatão, Joinville e Campo Bom; Clevelândia (Anexo 3); Guizzo e Jasper 2005; ICRAF.
 - Reaproveite as fontes já registradas em `curadoria/raizes/lote-*-fontes.yaml` com o mesmo id.
+
+## Regras acertadas depois do lote 03
+
+- **Coletânea Brasileira de Arborização Urbana (MMA, 2026)** só marca a raiz como "apropriada" ou "não apropriada" por estado, sem descrever nem medir, e se contradiz entre estados. Nunca decide o valor sozinha nem conta como segunda fonte para `confirmado`. Pode ser citada na nota.
+- Sem outra fonte que descreva ou meça a raiz da espécie, o valor é `sem_dados`.
+- Profundidade ou alcance medidos, sem a fonte dizer que a raiz é superficial, levanta piso ou pede espaço, ficam na nota: não viram `precisa_de_espaco` por interpretação.
+
+## Regras acertadas depois do lote 04
+
+- **Média do inventário:** compare a espécie com a média das outras espécies, sem ela. Quando ela é grande parte das árvores contadas, puxa a média e esconde o próprio dano.
+- Estudo com menos de 30 árvores da espécie que afirma dano dá no máximo `precisa_de_espaco`.
+- **Broto de raiz que se espalha** não é dano a piso: vai para a nota ou a descrição.

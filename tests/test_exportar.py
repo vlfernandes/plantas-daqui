@@ -548,3 +548,8 @@ def test_enderecos_de_ficha_nunca_se_perdem(tmp_path):
     assert registrar_enderecos(tmp_path, {"ipe": "handroanthus-albus", "caju": "anacardium-occidentale"}) == 1
     assert json.loads((tmp_path / "enderecos-fichas.json").read_text(encoding="utf-8")) == {
         "caju": "anacardium-occidentale", "ipe": "handroanthus-albus", "xique-xique": "xiquexique-gounellei"}
+
+
+def test_rega_quando_e_opcional_e_nao_conta_como_lacuna():
+    from nativas.ficha import Ficha
+    assert Ficha.model_fields["rega_quando"].default.confianca == "sem_dados"

@@ -143,6 +143,7 @@ class Ficha(BaseModel):
     fotos: list[Foto]
     luz: Campo[list[Luz]]
     rega: Campo[Literal["pouca", "media", "muita"]]
+    rega_quando: Campo[str] = Campo(confianca="sem_dados")  # sinal ou frequência que a fonte dá, em uma frase
     porte_m: Campo[Porte]
     suporte: Campo[bool] = Campo(confianca="sem_dados")  # trepadeira precisa de apoio (cerca, pérgola)
     crescimento: Campo[Literal["lento", "medio", "rapido"]]
@@ -196,7 +197,7 @@ class Ficha(BaseModel):
     def contar_sem_dados(self) -> int:
         """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
         return sum(not c.tem_valor for n, c in self.campos().items()
-                   if not (n == "suporte" and self.tipo != "trepadeira") and n != "sob_fiacao")
+                   if not (n == "suporte" and self.tipo != "trepadeira") and n not in ("sob_fiacao", "rega_quando"))
 
 
 def carregar_fontes(path: Path) -> dict[str, Fonte]:

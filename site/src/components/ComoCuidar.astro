@@ -4,7 +4,7 @@
 import type { CampoFormatado } from '../lib/ficha';
 import RefNotas from './RefNotas.astro';
 
-export type LinhaCuidado = { simbolo: string; rotulo: string; f: CampoFormatado; detalhe?: string; id?: string };
+export type LinhaCuidado = { simbolo: string; rotulo: string; f: CampoFormatado; detalhe?: string; id?: string; frase?: CampoFormatado };
 
 interface Props {
   linhas: LinhaCuidado[];
@@ -28,6 +28,12 @@ const { linhas } = Astro.props;
             <span class="valor">{l.f.texto}</span>
             {l.detalhe && !l.f.semDados && <span class="detalhe"> · {l.detalhe}</span>}
             <RefNotas refs={l.f} confirmado={l.f.confirmado} />
+            {l.frase && !l.frase.semDados && (
+              <p class="frase">
+                {l.frase.texto}
+                <RefNotas refs={l.frase} confirmado={l.frase.confirmado} />
+              </p>
+            )}
           </dd>
         </div>
       ))
@@ -75,6 +81,9 @@ const { linhas } = Astro.props;
   }
   .valor::first-letter {
     text-transform: uppercase;
+  }
+  .frase {
+    margin: var(--e-1) 0 0;
   }
   .detalhe {
     color: var(--tinta-suave);

@@ -103,7 +103,7 @@ const regraCalcada = textoRegraCalcada();
 /* ----- como cuidar ----- */
 const linhasCuidado: LinhaCuidado[] = [
   { simbolo: 'ficha-luz', rotulo: 'Luz', f: f('luz') },
-  { simbolo: 'ficha-rega', rotulo: 'Rega', f: f('rega') },
+  { simbolo: 'ficha-rega', rotulo: 'Rega', f: f('rega'), frase: campo('rega_quando').valor === null ? undefined : f('rega_quando') },
   { simbolo: 'ficha-porte', rotulo: 'Porte', f: f('porte_m'), detalhe: tipo },
   { simbolo: 'ficha-crescimento', rotulo: 'Crescimento', f: f('crescimento'), id: 'dado-crescimento' },
 ];

@@ -214,11 +214,15 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
       6,
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -236,6 +240,10 @@
       {
         "fonte_id": "embrapa-arboreas-v5",
         "local": "p. 398, Floração: julho a setembro em SP; outubro no RJ"
+      },
+      {
+        "fonte_id": "maraba-especies-arborizacao-2025",
+        "local": "p. 1, item 12: setembro a fevereiro"
       }
     ],
     "confianca": "confirmado"
@@ -245,7 +253,12 @@
       1,
       2,
       3,
-      4
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -259,9 +272,17 @@
       {
         "fonte_id": "cemig-arborizacao-2011",
         "local": "p. 95 impressa (PDF p. 96): verão"
+      },
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "p. 1164 impressa (PDF p. 1165): setembro a fevereiro"
+      },
+      {
+        "fonte_id": "maraba-especies-arborizacao-2025",
+        "local": "p. 1, item 12: janeiro a maio"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
