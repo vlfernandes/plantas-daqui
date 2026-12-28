@@ -49,9 +49,12 @@
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
+  1,
   8,
   9,
-  10
+  10,
+  11,
+  12
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
@@ -90,11 +93,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Aspectos ecológicos: pioneira, heliófita ou de meia sombra (cita Lorenzi 2009); Anexo, p. 78 (PDF p. 79), Tolerância à luz: heliófita ou luz difusa"
     },
     {
-     "fonte": 809,
+     "fonte": 829,
      "local": "Tabela de aplicação, PDF p. 9, linha Cocão: pioneira, heliófila (sustenta só sol_pleno)"
     }
    ]
@@ -104,16 +107,21 @@
    "confianca": "sem_dados",
    "citacoes": []
   },
+  "rega_quando": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
   "porte_m": {
    "valor": 8.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Anexo I, Porte Pequeno, Potenciais, p. 70 impressa (PDF p. 68): Erythroxylum deciduum, 4-8 m"
     },
     {
-     "fonte": 574,
+     "fonte": 585,
      "local": "p. 55 impressa (PDF p. 56), Hábito e altura da planta adulta: árvore de 4 a 8 m"
     }
    ]
@@ -128,11 +136,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Restrições: crescimento lento; Anexo, p. 78 (PDF p. 79), Crescimento: lento"
     },
     {
-     "fonte": 574,
+     "fonte": 585,
      "local": "p. 55 impressa (PDF p. 56): velocidade de crescimento em viveiro lenta"
     }
    ]
@@ -142,7 +150,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 215,
+     "fonte": 223,
      "local": "PDF p. 88: Anexo II, lista de espécies: aplicação em passeio público (PP)"
     }
    ]
@@ -152,17 +160,27 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 286,
+     "fonte": 295,
      "local": "PDF p. 2: coluna de fiação nas calçadas: com"
     }
    ]
+  },
+  "raiz": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "raiz_texto": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Anexo I, p. 70 impressa (PDF p. 68): listada para arborização de calçada"
     }
    ]
@@ -174,11 +192,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Aspectos ecológicos: seletiva higrófita; ocorre principalmente em solo úmido"
     },
     {
-     "fonte": 809,
+     "fonte": 829,
      "local": "Tabela de aplicação, PDF p. 9, linha Cocão: seletiva higrófita"
     }
    ]
@@ -195,34 +213,41 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Produção de mudas: por sementes, sem tratamento prévio; emergência em 4 a 6 semanas"
     },
     {
-     "fonte": 574,
+     "fonte": 585,
      "local": "p. 55 impressa (PDF p. 56): semente recalcitrante, sem dormência; semeadura em sementeira ou recipiente"
     }
    ]
   },
   "floracao_meses": {
    "valor": [
+    1,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Fenologia: agosto a outubro"
     },
     {
-     "fonte": 2203,
+     "fonte": 2318,
      "local": "ficha técnica Cocão, Floração: agosto/outubro (São Paulo)"
     },
     {
-     "fonte": 809,
+     "fonte": 829,
      "local": "Tabela de aplicação, PDF p. 9, linha Cocão: ago-out (RS)"
+    },
+    {
+     "fonte": 304,
+     "local": "Introdução: floresce de agosto a janeiro (citando Lorenzi, 2002)"
     }
    ]
   },
@@ -236,15 +261,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Fenologia: outubro a janeiro"
     },
     {
-     "fonte": 2203,
+     "fonte": 2318,
      "local": "ficha técnica Cocão, Frutos: outubro/janeiro (São Paulo)"
     },
     {
-     "fonte": 809,
+     "fonte": 829,
      "local": "Tabela de aplicação, PDF p. 9, linha Cocão: out-jan (RS)"
     }
    ]
@@ -266,7 +291,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 535,
+     "fonte": 546,
      "local": "p. 34 impressa (PDF p. 35), Aspectos ecológicos: flores melíferas"
     }
    ]
@@ -311,7 +336,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 88,
+     "fonte": 91,
      "local": "ATLANTIC-Frugivory.csv, registros com Plant_Species = Erythroxylum deciduum (IDs 521-556, 1946-1970 e 6919-6955); só as aves identificadas até espécie; nomes populares acrescentados"
     }
    ]
@@ -332,15 +357,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 294,
+    "fonte": 304,
     "local": "p. 165-168: surto em Lagoa Vermelha (RS), jan-mar 2004; frutos reproduziram a doença e mataram 3 de 5 ovinos"
    },
    {
-    "fonte": 159,
+    "fonte": 166,
     "local": "Resumo (PDF p. 7) e Conclusão (PDF p. 35): surtos em SC; brotos de tronco, folhas jovens e frutos letais para ovinos"
    },
    {
-    "fonte": 535,
+    "fonte": 546,
     "local": "p. 34 impressa (PDF p. 35), Restrições: frutos tóxicos para ovinos (cita Colodel et al. 2004)"
    }
   ]

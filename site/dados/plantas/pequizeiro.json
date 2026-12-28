@@ -51,7 +51,7 @@
   10
  ],
  "calcada_fio_ok": false,
- "calcada_largura_min": 5.0,
+ "calcada_largura_min": null,
  "fauna": 6,
  "ameacada": null,
  "endemica": false,
@@ -146,15 +146,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 5, Características Silviculturais (espécie heliófila)"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 191, Habitat (regiões de boa luminosidade)"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 156, ficha Caryocar brasiliense (Tolerância à sombra: Não)"
     }
    ]
@@ -164,12 +164,17 @@
    "confianca": "sem_dados",
    "citacoes": []
   },
+  "rega_quando": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
   "porte_m": {
    "valor": 12.0,
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 18–19 (pdf p. 10) e p. 80–81 (pdf p. 41), Ficha técnica (7 a 12 m)"
     }
    ]
@@ -184,40 +189,64 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 156, ficha Caryocar brasiliense (Velocidade relativa de crescimento: Lento)"
     },
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 34–35 (pdf p. 18), o crescimento das plantas pequenas é demorado"
     }
    ]
   },
   "calcada": {
-   "valor": "apta",
-   "confianca": "uma_fonte",
-   "citacoes": [
-    {
-     "fonte": 1116,
-     "local": "p. 13 (pdf p. 13), tabela 'Árvores de calçadas com fiação': Caryocar brasiliense, pequi, pequeno (6–10 m)"
-    }
-   ]
-  },
-  "sob_fiacao": {
    "valor": null,
    "confianca": "sem_dados",
    "citacoes": []
+  },
+  "sob_fiacao": {
+   "valor": false,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 225,
+     "local": "p. 27, Tabela 2 (praças e parques): 'Caryocar brasiliense, Pequi', porte Médio; p. 20 e 21 (Figura 10): sob rede de energia nua, só pequeno porte (4 a 6 m)"
+    },
+    {
+     "fonte": 1705,
+     "local": "p. 43, Quadro 2 (parques, praças e jardins): 'Caryocar brasiliense, Pequi', porte Médio; p. 61: sob rede elétrica convencional, só espécies de pequeno porte"
+    }
+   ]
+  },
+  "raiz": {
+   "valor": "precisa_de_espaco",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 726,
+     "local": "PDF p. 76: raiz pivotante extensa e profunda, até o lençol freático; raízes superficiais também presentes"
+    }
+   ]
+  },
+  "raiz_texto": {
+   "valor": "A raiz principal é profunda, mas há também raízes superficiais.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 726,
+     "local": "PDF p. 76: raiz pivotante extensa e profunda, até o lençol freático; raízes superficiais também presentes"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 56–59, plantio direto, mudas em quintais e pomares 10 x 10 m"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 197, espaçamento de pelo menos 8 m"
     }
    ]
@@ -232,19 +261,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 56–57, Plantio direto (bem drenado; evitar solos rasos, salinos e encharcados)"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 191, Habitat (solo profundo, bem drenado, menor fertilidade) e p. 197"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 4, Solos (fertilidade química baixa, pH 4,5 a 5)"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 156, ficha Caryocar brasiliense (Solo: bem-drenado pouco fértil)"
     }
    ]
@@ -254,7 +283,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 5, Hábito (podas de condução e de galhos)"
     }
    ]
@@ -268,19 +297,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 961,
+     "fonte": 1000,
      "local": "p. 47 (pdf p. 25), ficha Caryocar brasiliense (germinação de sementes)"
     },
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 52–57, Germinação e produção de mudas"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 196–197, Propagação (por sementes; enxertia fora da lista de valores)"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 5, Propagação vegetativa (estacas enraizadas, alporquia e mergulhia) e p. 4, Produção de mudas (semeadura)"
     }
    ]
@@ -296,15 +325,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 20–21, Floração e frutificação (Cerrado em geral)"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 2, Floração (Distrito Federal)"
     },
     {
-     "fonte": 647,
+     "fonte": 658,
      "local": "p. 2 (julho a outubro, Brasil central)"
     }
    ]
@@ -320,15 +349,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 20–21, Floração e frutificação (frutos maduros de outubro a fevereiro)"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 2, Frutificação (DF: out–jan; MS: out–fev)"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 194, maturação de meados de novembro a início de fevereiro (DF)"
     }
    ]
@@ -338,15 +367,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 32–33, Utilidades do pequi"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 191, Uso econômico"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 5, Aproveitamento alimentar"
     }
    ]
@@ -369,11 +398,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 647,
+     "fonte": 658,
      "local": "p. 5, Tabela 1 (visitantes florais, Embrapa Cerrados, DF)"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 2, Vetor de polinização (muito visitada por abelhas do gênero Trigona — confirma só o gênero, não as espécies listadas) e p. 5, Apícola (melífera, pólen e néctar)"
     }
    ]
@@ -388,15 +417,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 613,
+     "fonte": 624,
      "local": "p. 28–29 (emas, seriemas, gralhas comem os frutos)"
     },
     {
-     "fonte": 1730,
+     "fonte": 1816,
      "local": "p. 195 (ema, gralha e arara-canindé)"
     },
     {
-     "fonte": 484,
+     "fonte": 495,
      "local": "p. 2, Dispersão (gralha-do-cerrado)"
     }
    ]
@@ -408,7 +437,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 647,
+     "fonte": 658,
      "local": "p. 5, Tabela 1 (Lepidoptera, Pieridae, coletada nas flores)"
     }
    ]
@@ -440,27 +469,27 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 613,
+    "fonte": 624,
     "local": "p. 24–25 (pdf p. 13), espinhos finos e duros sob a polpa; p. 34–35 (pdf p. 18), corte proibido pelo Ibama e por leis de MG, MT e DF"
    },
    {
-    "fonte": 617,
+    "fonte": 628,
     "local": "pdf p. 74, Caryocar brasiliense (cru, cuidado com os espinhos)"
    },
    {
-    "fonte": 484,
+    "fonte": 495,
     "local": "p. 5, Alimentação animal (espinhos do endocarpo podem causar acidentes em bovinos); Conservação (listas vermelhas do Paraná, vulnerável, e de Mato Grosso); Características silviculturais (não tolera geada)"
    },
    {
-    "fonte": 1730,
+    "fonte": 1816,
     "local": "p. 198, Situação da conservação (corte proibido, Portaria IBDF nº 54/1987)"
    },
    {
-    "fonte": 1221,
+    "fonte": 1298,
     "local": "Anexo, nº 1132: Caryocar brasiliense subsp. intermedium, EN (a espécie sem subespécie não consta)"
    },
    {
-    "fonte": 1116,
+    "fonte": 1181,
     "local": "p. 13 (pequi na lista de árvores de calçada, porte de 6 a 10 m) e PDF p. 7 (Espaço Árvore: calçadas maiores que 2 m)"
    }
   ]
@@ -471,11 +500,11 @@
    "nota": "Caroço sem espinhos, planta de porte médio e polpa amarela fina, de sabor suave.",
    "citacoes": [
     {
-     "fonte": 540,
+     "fonte": 551,
      "local": "p. 11"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 50368"
     }
    ]
@@ -485,11 +514,11 @@
    "nota": "Caroço sem espinhos, planta alta e polpa amarela fina, de sabor suave; deu em média 50 kg de frutos por planta ao ano.",
    "citacoes": [
     {
-     "fonte": 540,
+     "fonte": 551,
      "local": "p. 12"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 50414"
     }
    ]
@@ -499,11 +528,11 @@
    "nota": "Caroço sem espinhos, planta alta e polpa amarelo-alaranjada, mais grossa que a das outras duas sem espinhos.",
    "citacoes": [
     {
-     "fonte": 540,
+     "fonte": 551,
      "local": "p. 13"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 50415"
     }
    ]
@@ -513,11 +542,11 @@
    "nota": "Caroço com espinhos, planta muito alta e polpa laranja-avermelhada; foi a mais produtiva, com média de 85 kg por planta ao ano.",
    "citacoes": [
     {
-     "fonte": 540,
+     "fonte": 551,
      "local": "p. 14"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 50416"
     }
    ]
@@ -527,11 +556,11 @@
    "nota": "Caroço com espinhos, planta de porte médio e copa compacta, com polpa alaranjada.",
    "citacoes": [
     {
-     "fonte": 540,
+     "fonte": 551,
      "local": "p. 15"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 50417"
     }
    ]
@@ -541,11 +570,11 @@
    "nota": "Caroço com espinhos e polpa alaranjada; amadurece mais tarde, principalmente em janeiro e fevereiro.",
    "citacoes": [
     {
-     "fonte": 540,
+     "fonte": 551,
      "local": "p. 16"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 50437"
     }
    ]
@@ -556,15 +585,15 @@
    "nome": "piqui",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     },
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     },
     {
-     "fonte": 617,
+     "fonte": 628,
      "local": "p. 74"
     }
    ]
@@ -573,7 +602,7 @@
    "nome": "piquizeiro",
    "citacoes": [
     {
-     "fonte": 431,
+     "fonte": 442,
      "local": "p. 162"
     }
    ]
@@ -582,15 +611,15 @@
    "nome": "pequiá",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     },
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 156"
     }
    ]
@@ -599,11 +628,11 @@
    "nome": "pitiá",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 156"
     }
    ]
@@ -612,11 +641,11 @@
    "nome": "saco-de-bode",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 156"
     }
    ]
@@ -625,7 +654,7 @@
    "nome": "pequi-do-cerrado",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     }
    ]
@@ -634,7 +663,7 @@
    "nome": "pequiá-verdadeiro",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     }
    ]
@@ -643,7 +672,7 @@
    "nome": "pequiá-vermelho",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 431"
     }
    ]
@@ -652,7 +681,7 @@
    "nome": "amêndoa-de-espinho",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]
@@ -661,7 +690,7 @@
    "nome": "grão-de-cavalo",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]
@@ -670,7 +699,7 @@
    "nome": "pequiá-pedra",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]
@@ -679,7 +708,7 @@
    "nome": "pequerim",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]
@@ -688,7 +717,7 @@
    "nome": "piquiá",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]
@@ -697,7 +726,7 @@
    "nome": "piquiá-bravo",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]
@@ -706,7 +735,7 @@
    "nome": "suari",
    "citacoes": [
     {
-     "fonte": 1669,
+     "fonte": 1754,
      "local": "p. 191"
     }
    ]

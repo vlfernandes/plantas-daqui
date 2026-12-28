@@ -31,7 +31,7 @@ const { linhas } = Astro.props;
             {l.frase && !l.frase.semDados && (
               <p class="frase">
                 {l.frase.texto}
-                <RefNotas refs={l.frase} confirmado={l.frase.confirmado} />
+                {l.frase.notas.join() !== l.f.notas.join() && <RefNotas refs={l.frase} confirmado={l.frase.confirmado} />}
               </p>
             )}
           </dd>

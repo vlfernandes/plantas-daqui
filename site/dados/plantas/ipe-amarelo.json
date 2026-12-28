@@ -151,15 +151,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 426,
+     "fonte": 437,
      "local": "p. 289, Características Silviculturais (espécie heliófila)"
     },
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "seção Produção de mudas, Exigência em luminosidade (exigente em luz)"
     },
     {
-     "fonte": 1673,
+     "fonte": 1758,
      "local": "p. 768, Habitat (planta heliófita)"
     }
    ]
@@ -169,28 +169,33 @@
    "confianca": "sem_dados",
    "citacoes": []
   },
+  "rega_quando": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
   "porte_m": {
    "valor": 10.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "p. 66 (impressa 68), Anexo I — lista para calçada, consagradas de porte médio: 4–10 m; Anexo II, p. 80 (impressa 82) indica 4–9 m"
     },
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "texto de abertura (4 a 10 m de altura)"
     },
     {
-     "fonte": 1673,
+     "fonte": 1758,
      "local": "p. 768, Características botânicas (árvore de pequeno porte, 3 a 10 m)"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488, Plantio (altura quando adulta: 4 a 10 m)"
     },
     {
-     "fonte": 338,
+     "fonte": 349,
      "local": "p. 143 (impressa 141), Quadro 6 — porte pequeno (até 8 m, critério na p. 141, impressa 139)"
     }
    ]
@@ -205,11 +210,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 426,
+     "fonte": 437,
      "local": "p. 289, Crescimento e Produção"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488, Velocidade relativa de crescimento (lento); tabela de atributos p. 812"
     }
    ]
@@ -219,23 +224,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Tabela 05, p. 30 (impressa 32), consagradas de médio porte, colunas M1 e M3; Anexo I (espécies indicadas para arborização de calçada), p. 66 (impressa 68), consagradas de porte médio"
     },
     {
-     "fonte": 338,
+     "fonte": 349,
      "local": "p. 143 (impressa 141), Quadro 6 — lista de espécies indicadas para plantio viário (ipê-amarelo miúdo, porte pequeno)"
     },
     {
-     "fonte": 337,
+     "fonte": 348,
      "local": "p. 6, Anexo 4 — espécies indicadas para arborização pública viária, pequeno porte (até 8 m)"
     },
     {
-     "fonte": 384,
+     "fonte": 395,
      "local": "p. 87, Relação nº 1 — espécies recomendadas para áreas verdes e calçadas com restrições de espaço (Tabebuia chrysotricha)"
     },
     {
-     "fonte": 1880,
+     "fonte": 1989,
      "local": "Anexo II, Tabela 2 (médio porte), PDF p. 47: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
     }
    ]
@@ -245,20 +250,64 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "PDF p. 30 — Tabela 05 consagrada"
     },
     {
-     "fonte": 1880,
+     "fonte": 1989,
      "local": "Anexo II, Tabela 2 (médio porte), PDF p. 47: indicada para calçada de 2,0 a 2,5 m, só sem fiação"
     },
     {
-     "fonte": 1622,
+     "fonte": 1705,
      "local": "p. 65: Quadro 9 (médio porte): calçada a partir de 2,4 m; só com rede compacta ou sem fiação"
     },
     {
-     "fonte": 2232,
+     "fonte": 2348,
      "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
+    }
+   ]
+  },
+  "raiz": {
+   "valor": "comportada",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 300,
+     "local": "PDF p. 22: H. chrysotrichus, 53 árvores, sem levantar nem rachar calçadas"
+    },
+    {
+     "fonte": 349,
+     "local": "PDF p. 116-117 (impressas 114-115), Tabelas 27 e 28: ipê-amarelo miúdo (H. chrysotrichus), 50 de 1.355 árvores (3,69%) com raiz danificando o calçamento"
+    },
+    {
+     "fonte": 2425,
+     "local": "p. 2, Uses: canteiro gramado de 0,9 a 1,2 m (tree lawn 3–4 feet wide); p. 3, Roots: 'not a problem'"
+    },
+    {
+     "fonte": 884,
+     "local": "p. 95, Tabela 15: Handroanthus chrysotricha, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)"
+    }
+   ]
+  },
+  "raiz_texto": {
+   "valor": "A raiz costuma dar pouco problema: em Curitiba, 50 de 1.355 árvores de rua (3,7%) tinham raízes danificando a calçada.",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 300,
+     "local": "PDF p. 22: H. chrysotrichus, 53 árvores, sem levantar nem rachar calçadas"
+    },
+    {
+     "fonte": 349,
+     "local": "PDF p. 116-117 (impressas 114-115), Tabelas 27 e 28: ipê-amarelo miúdo (H. chrysotrichus), 50 de 1.355 árvores (3,69%) com raiz danificando o calçamento"
+    },
+    {
+     "fonte": 2425,
+     "local": "p. 2, Uses: canteiro gramado de 0,9 a 1,2 m (tree lawn 3–4 feet wide); p. 3, Roots: 'not a problem'"
+    },
+    {
+     "fonte": 884,
+     "local": "p. 95, Tabela 15: Handroanthus chrysotricha, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)"
     }
    ]
   },
@@ -274,19 +323,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Anexo II, p. 81 (impressa 83), condição de umidade do solo (solos bem drenados)"
     },
     {
-     "fonte": 426,
+     "fonte": 437,
      "local": "p. 288–289, Solos (em plantios, melhor em solos bem drenados, argilosos e férteis)"
     },
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "seção Cuidados, Drenagem do terreno (áreas bem drenadas)"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488, Solo ou substrato (bem-drenado fértil)"
     }
    ]
@@ -303,15 +352,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 426,
+     "fonte": 437,
      "local": "p. 289, Sementes e Produção de Mudas"
     },
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "seção Produção de mudas (obtenção de sementes, germinação)"
     },
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1132 (impressa 1131), Propagação (por sementes; a forma mais fácil)"
     }
    ]
@@ -330,15 +379,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Anexo II, p. 81 (impressa 83), época de floração (ago–set; São Paulo, SP)"
     },
     {
-     "fonte": 426,
-     "local": "p. 286, Floração (ago–set no Estado de São Paulo; varia por região: jul–out PR, set–nov RS/SC)"
+     "fonte": 437,
+     "local": "p. 286, Floração (abr–nov no RJ; jul–out no PR; ago–set em SP; ago–nov em MG e PE; set–nov no RS e em SC)"
     },
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "seção Ecologia & reprodução, Período de floração (agosto a setembro)"
     }
    ]
@@ -351,15 +400,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "seção Ecologia & reprodução, Período de frutificação (setembro a outubro; sem região indicada)"
     },
     {
-     "fonte": 1673,
+     "fonte": 1758,
      "local": "p. 769, Aspectos ecológicos (frutos amadurecem do fim de setembro a meados de outubro; Região Sul)"
     },
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1131 (impressa 1130), Aspectos ecológicos (frutificação entre setembro e outubro, com pequena variação regional)"
     }
    ]
@@ -384,15 +433,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 426,
+     "fonte": 437,
      "local": "p. 286, Vetor de polinização (T. spinipes, A. mellifera); p. 290, Apícola (flores melíferas)"
     },
     {
-     "fonte": 1025,
+     "fonte": 1079,
      "local": "seção Ecologia & reprodução, Polinizadores (Trigona spinipes)"
     },
     {
-     "fonte": 87,
+     "fonte": 90,
      "local": "registros de Handroanthus chrysotrichus: Centris analis (Ribeirão Preto, SP; Salvador, BA) e Centris terminata (Salvador, BA)"
     }
    ]
@@ -404,11 +453,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 426,
+     "fonte": 437,
      "local": "p. 286, Vetor de polinização (beija-flores visitando as flores em Irati, PR)"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488, Identificação (polinização: abelhas, beija-flores)"
     }
    ]
@@ -433,15 +482,15 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 171,
+    "fonte": 178,
     "local": "ficha da espécie (exótica; potencial invasor sério no norte de NSW por sementes dispersas pelo vento; erva daninha prioritária para a NRCMA; sem declaração legal)"
    },
    {
-    "fonte": 1694,
+    "fonte": 1779,
     "local": "High risk traits (naturalizada em Queensland, Austrália; sem registro no Havaí)"
    },
    {
-    "fonte": 149,
+    "fonte": 155,
     "local": "verbete Handroanthus chrysotrichus (sin. Tecoma chrysotricha): dermatite em marceneiros (Freise 1932, espécie atribuída por Hausen 1981); lapachol e desoxilapachol no grupo"
    }
   ]
@@ -451,15 +500,15 @@
    "nome": "ipê-amarelo-cascudo",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488"
     },
     {
-     "fonte": 1673,
+     "fonte": 1758,
      "local": "p. 768"
     }
    ]
@@ -468,15 +517,15 @@
    "nome": "pau-d'arco-amarelo",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     },
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488"
     },
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1130"
     }
    ]
@@ -485,11 +534,11 @@
    "nome": "ipê-dourado",
    "citacoes": [
     {
-     "fonte": 624,
+     "fonte": 635,
      "local": "p. 488"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 23305"
     }
    ]
@@ -498,11 +547,11 @@
    "nome": "ipê-amarelo-miúdo",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     },
     {
-     "fonte": 338,
+     "fonte": 349,
      "local": "p. 297"
     }
    ]
@@ -511,7 +560,7 @@
    "nome": "ipê-miúdo",
    "citacoes": [
     {
-     "fonte": 255,
+     "fonte": 263,
      "local": "p. 125"
     }
    ]
@@ -520,7 +569,7 @@
    "nome": "ipê-felpudo",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -529,7 +578,7 @@
    "nome": "ipê-mulato",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -538,7 +587,7 @@
    "nome": "ipê-peludo",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -547,7 +596,7 @@
    "nome": "ipê-pardo",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -556,7 +605,7 @@
    "nome": "ipê-amarelo-anão",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -565,7 +614,7 @@
    "nome": "piúva",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -574,7 +623,7 @@
    "nome": "piúva-amarela",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -583,7 +632,7 @@
    "nome": "piúna",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -592,7 +641,7 @@
    "nome": "pau-d'arco",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]
@@ -601,7 +650,7 @@
    "nome": "caraíba",
    "citacoes": [
     {
-     "fonte": 425,
+     "fonte": 436,
      "local": "p. 285"
     }
    ]

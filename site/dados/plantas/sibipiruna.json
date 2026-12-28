@@ -145,7 +145,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 482, Características Silviculturais (espécie heliófila) e Métodos de regeneração (plantio misto a pleno sol)"
     }
    ]
@@ -155,16 +155,21 @@
    "confianca": "sem_dados",
    "citacoes": []
   },
+  "rega_quando": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
   "porte_m": {
    "valor": 15.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Anexo II, p. 110 (impressa 112), Grande Porte: Poincianella pluviosa var. peltophoroides, sibipiruna, altura 10-18 m"
     },
     {
-     "fonte": 318,
+     "fonte": 329,
      "local": "p. 24 (impressa 30), espécies indicadas para praças e parques: sibipiruna (Caesalpinia pluviosa), altura média de 15 m"
     }
    ]
@@ -184,23 +189,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "Anexo I (lista de árvores indicadas para arborização de calçada), p. 66 (impressa 68), consagradas, porte grande: Caesalpinia peltophoroides (colunas de nome popular e altura desalinhadas no PDF); também na lista de espécies de grande porte da Chave Arborizar (colunas G), p. 32 (impressa 34): Poincianella pluviosa var. peltophoroides"
     },
     {
-     "fonte": 338,
+     "fonte": 349,
      "local": "p. 143-144 (impressas 141-142), Quadro 6 — espécies indicadas para plantio viário, item 32, sibipiruna, nativa, porte médio (8-12 m)"
     },
     {
-     "fonte": 337,
+     "fonte": 348,
      "local": "p. 6, Anexo 4 — espécies indicadas para arborização pública viária, médio porte (de 8 a 12 m): sibipiruna"
     },
     {
-     "fonte": 2038,
+     "fonte": 2147,
      "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas de logradouros públicos), PDF p. 11, porte grande (acima de 10 m): Cenostigma pluviosum, sibipiruna; página só em imagem, conferida por OCR"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 25 (impressa 24), ficha da sibipiruna: usada na arborização de ruas e estacionamentos"
     }
    ]
@@ -210,20 +215,72 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1880,
+     "fonte": 1989,
      "local": "Anexo II, Tabela 3 (grande porte), PDF p. 53: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
     },
     {
-     "fonte": 1622,
+     "fonte": 1705,
      "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
     },
     {
-     "fonte": 338,
+     "fonte": 349,
      "local": "PDF p. 144: Quadro 6 e Tabela 31, porte da espécie e fiação: não indicada sob a rede"
     },
     {
-     "fonte": 1051,
+     "fonte": 1114,
      "local": "Anexo I (PDF p. 2), item 44: indicada só na coluna sem rede elétrica aérea"
+    }
+   ]
+  },
+  "raiz": {
+   "valor": "agressiva",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 300,
+     "local": "PDF p. 21: sistema radicular extenso, que pode ser superficial; inviabiliza o uso em calçada estreita; 57,1% das sibipirunas (56 de 98) danificavam a calçada"
+    },
+    {
+     "fonte": 315,
+     "local": "PDF p. 6-7, Tabela 1: 90 de 221 árvores (40,7%) com dano à calçada; as outras espécies somam 21 de 237 (8,9%)"
+    },
+    {
+     "fonte": 106,
+     "local": "p. 61 (PDF p. 62): cerca de um terço das sibipirunas com raízes superficiais que comprometiam as calçadas, contra 12% no total; p. 35 (PDF p. 36): 155 árvores"
+    },
+    {
+     "fonte": 1192,
+     "local": "PDF p. 20 (impressa 122): entre as espécies com maior frequência de danos ao calçamento"
+    },
+    {
+     "fonte": 807,
+     "local": "p. 10: entre as principais espécies cuja raiz afeta a pavimentação da praça"
+    }
+   ]
+  },
+  "raiz_texto": {
+   "valor": "A raiz pode ficar na superfície e quebrar a calçada: em Corumbataí do Sul (PR), isso aconteceu com 90 de 221 árvores.",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 300,
+     "local": "PDF p. 21: sistema radicular extenso, que pode ser superficial; inviabiliza o uso em calçada estreita; 57,1% das sibipirunas (56 de 98) danificavam a calçada"
+    },
+    {
+     "fonte": 315,
+     "local": "PDF p. 6-7, Tabela 1: 90 de 221 árvores (40,7%) com dano à calçada; as outras espécies somam 21 de 237 (8,9%)"
+    },
+    {
+     "fonte": 106,
+     "local": "p. 61 (PDF p. 62): cerca de um terço das sibipirunas com raízes superficiais que comprometiam as calçadas, contra 12% no total; p. 35 (PDF p. 36): 155 árvores"
+    },
+    {
+     "fonte": 1192,
+     "local": "PDF p. 20 (impressa 122): entre as espécies com maior frequência de danos ao calçamento"
+    },
+    {
+     "fonte": 807,
+     "local": "p. 10: entre as principais espécies cuja raiz afeta a pavimentação da praça"
     }
    ]
   },
@@ -232,11 +289,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 483, Produtos e Utilizações — Paisagístico (muito usada na arborização de parques, ruas e estradas)"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 25 (impressa 24), Uso na arborização (ruas, estacionamentos, parques e grandes jardins)"
     }
    ]
@@ -249,7 +306,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 482, Solos (desenvolve-se bem em solos de fertilidade química média, desde que o lençol freático não esteja muito próximo à superfície)"
     }
    ]
@@ -259,7 +316,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 25 (impressa 24), ficha da sibipiruna: galhos de maior diâmetro pouco tolerantes à poda"
     }
    ]
@@ -271,11 +328,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 482, Produção de Mudas (semeadura em sementeira e repicagem; germinação em 6 a 12 dias)"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 25 (impressa 24), Propagação: por sementes"
     }
    ]
@@ -292,7 +349,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 480, Floração: de agosto a janeiro no Estado de São Paulo (ago-set DF; ago-nov MG; set-nov PR; set-dez RJ; dez-jan PE)"
     }
    ]
@@ -311,8 +368,8 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 428,
-     "local": "p. 480, Frutificação: frutos amadurecem de abril a agosto no Estado de São Paulo (abr-out RJ; jun-out MG; abr-jul PE)"
+     "fonte": 439,
+     "local": "p. 480, Frutificação: frutos amadurecem de abril a julho em PE; abril a agosto em SP; abril a outubro no RJ; junho a outubro em MG; julho no DF; outubro a novembro no RS"
     }
    ]
   },
@@ -355,33 +412,61 @@
    {
     "tipo": "outro",
     "texto": "Cidades discordam sobre plantá-la na rua. Goiânia não a recomenda, porque os cupins a atacam muito; Curitiba a aceita em calçada de 3 m ou mais, sem fiação. A altura média dela é de 15 m."
+   },
+   {
+    "tipo": "raiz_agressiva",
+    "texto": "As raízes podem quebrar a calçada. Só plante em passeio largo, com um bom espaço de terra em volta do tronco."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 593,
+    "fonte": 604,
     "local": "p. 6, pergunta 130 (plantas tóxicas para abelhas): sibipiruna (Caesalpinia peltophoroides) com efeitos tóxicos a abelhas dos gêneros Centris, Bombus e Xylocopa, entre outras"
    },
    {
-    "fonte": 345,
+    "fonte": 356,
     "local": "Resumo e Resultados: 273 abelhas de 20 espécies mortas ao visitar flores de sibipiruna (São Carlos e Rifaina, SP; inclui Bombus, Epicharis e Xylocopa); recomendam evitar a espécie no paisagismo até o efeito ser esclarecido"
    },
    {
-    "fonte": 338,
+    "fonte": 349,
     "local": "p. 33 (impressa 31), histórico: neve de 1975 matou cerca de 40 mil árvores, principalmente sibipirunas e quaresmeiras"
    },
    {
-    "fonte": 338,
+    "fonte": 349,
     "local": "PDF p. 154, item 6.2.2 e Tabela 31: calçada de no mínimo 3 m para espécies de médio porte (8 a 12 m), sem fiação; a sibipiruna é de médio porte no Quadro 6, item 32"
    },
    {
-    "fonte": 318,
+    "fonte": 329,
     "local": "p. 24 (impressa 30): altura média de 15 m"
    },
    {
-    "fonte": 854,
+    "fonte": 886,
     "local": "Anexo I, p. 20: não recomendada para logradouros públicos, grande suscetibilidade ao ataque de cupins"
+   },
+   {
+    "fonte": 884,
+    "local": "p. 86, Tabela 15: Poincianella pluviosa, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)"
+   },
+   {
+    "fonte": 300,
+    "local": "PDF p. 21: sistema radicular extenso, que pode ser superficial; inviabiliza o uso em calçada estreita; 57,1% das sibipirunas (56 de 98) danificavam a calçada"
+   },
+   {
+    "fonte": 315,
+    "local": "PDF p. 6-7, Tabela 1: 90 de 221 árvores (40,7%) com dano à calçada; as outras espécies somam 21 de 237 (8,9%)"
+   },
+   {
+    "fonte": 106,
+    "local": "p. 61 (PDF p. 62): cerca de um terço das sibipirunas com raízes superficiais que comprometiam as calçadas, contra 12% no total; p. 35 (PDF p. 36): 155 árvores"
+   },
+   {
+    "fonte": 1192,
+    "local": "PDF p. 20 (impressa 122): entre as espécies com maior frequência de danos ao calçamento"
+   },
+   {
+    "fonte": 807,
+    "local": "p. 10: entre as principais espécies cuja raiz afeta a pavimentação da praça"
    }
   ]
  },
@@ -390,7 +475,7 @@
    "nome": "falso-pau-brasil",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 479"
     }
    ]
@@ -399,7 +484,7 @@
    "nome": "maria-preta",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 479"
     }
    ]
@@ -408,7 +493,7 @@
    "nome": "pau-brasil-do-amarelo",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 479"
     }
    ]
@@ -417,7 +502,7 @@
    "nome": "mucitaiba-verdadeira",
    "citacoes": [
     {
-     "fonte": 428,
+     "fonte": 439,
      "local": "p. 479"
     }
    ]
@@ -426,7 +511,7 @@
    "nome": "sepipiruna",
    "citacoes": [
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 25"
     }
    ]
@@ -435,11 +520,11 @@
    "nome": "sebipira",
    "citacoes": [
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 25"
     },
     {
-     "fonte": 1154,
+     "fonte": 1221,
      "local": "registro nº 45476"
     }
    ]

@@ -37,11 +37,15 @@
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
+  1,
+  2,
   6,
   7,
   8,
   9,
-  10
+  10,
+  11,
+  12
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
@@ -119,11 +123,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 400, Características Silviculturais: espécie heliófila"
     },
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1163 impressa (PDF p. 1164): heliófila"
     }
    ]
@@ -133,25 +137,30 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1163 impressa (PDF p. 1164): não precisa de grande quantidade de água, por isso é boa opção para a cidade"
     }
    ]
+  },
+  "rega_quando": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
   },
   "porte_m": {
    "valor": 20.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 95 impressa (PDF p. 96): altura de até 20 m"
     },
     {
-     "fonte": 1155,
+     "fonte": 1222,
      "local": "PDF p. 1, item 12: 10 a 20 m"
     },
     {
-     "fonte": 1135,
+     "fonte": 1202,
      "local": "PDF p. 6: 15 a 20 m"
     }
    ]
@@ -166,7 +175,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 400, Crescimento: lento; 7,6 m aos 12 anos em Pernambuco"
     }
    ]
@@ -176,23 +185,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2038,
+     "fonte": 2147,
      "local": "Anexo VII, Tabela 1, espécies para plantio em calçadas (PDF p. 11): porte grande"
     },
     {
-     "fonte": 1051,
+     "fonte": 1114,
      "local": "Anexo I (PDF p. 2), item 43: calçada com mais de 3 m de largura e sem rede elétrica aérea"
     },
     {
-     "fonte": 1059,
+     "fonte": 1122,
      "local": "p. 23 e 57, Anexo 01, espécies adequadas para calçadas: porte grande, permitida: sim"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 95 impressa (PDF p. 96): praças, parques e mesmo passeios"
     },
     {
-     "fonte": 2064,
+     "fonte": 2175,
      "local": "PDF p. 120: ficha da espécie, indicada para ruas largas"
     }
    ]
@@ -202,20 +211,56 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1051,
+     "fonte": 1114,
      "local": "Anexo I (PDF p. 2), item 43: indicada só na coluna sem rede elétrica aérea"
     },
     {
-     "fonte": 2190,
+     "fonte": 2305,
      "local": "p. 32 impressa (PDF p. 30), Tabela 05: médio porte; p. 27 impressa (PDF p. 25), Tabela 02: médio porte só onde não há rede ou ela é isolada"
     },
     {
-     "fonte": 1622,
+     "fonte": 1705,
      "local": "p. 66: Quadro 10 (grande porte): calçada a partir de 3 m; só com rede compacta ou sem fiação"
     },
     {
-     "fonte": 332,
+     "fonte": 343,
      "local": "p. 3: art. 2º, IV, b: espécies para o lado sem redes, em calçada larga"
+    }
+   ]
+  },
+  "raiz": {
+   "valor": "agressiva",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 441,
+     "local": "PDF p. 401, Paisagístico: em Brasília, sérios problemas em calçadas; as raízes laterais quebram o calçamento e paredes próximas"
+    },
+    {
+     "fonte": 1216,
+     "local": "PDF p. 6, art. 66: proíbe em passeio e canteiro com menos de 3 m, porque a raiz superficial causa danos"
+    },
+    {
+     "fonte": 300,
+     "local": "PDF p. 22: 24 árvores, com raízes levantando as calçadas"
+    }
+   ]
+  },
+  "raiz_texto": {
+   "valor": "Em Brasília, as raízes laterais quebraram calçadas e paredes próximas.",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 441,
+     "local": "PDF p. 401, Paisagístico: em Brasília, sérios problemas em calçadas; as raízes laterais quebram o calçamento e paredes próximas"
+    },
+    {
+     "fonte": 1216,
+     "local": "PDF p. 6, art. 66: proíbe em passeio e canteiro com menos de 3 m, porque a raiz superficial causa danos"
+    },
+    {
+     "fonte": 300,
+     "local": "PDF p. 22: 24 árvores, com raízes levantando as calçadas"
     }
    ]
   },
@@ -224,11 +269,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1161 impressa (PDF p. 1162): ruas, jardins e praças"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 95 impressa (PDF p. 96): estacionamentos, praças e parques"
     }
    ]
@@ -240,7 +285,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 400, Solos: ocorre em vários tipos de solo, em especial os arenosos"
     }
    ]
@@ -257,44 +302,52 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 400, Produção de Mudas: semeadura em saco ou tubete"
     },
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1165 impressa (PDF p. 1166), Propagação: mais fácil por sementes"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 95 impressa (PDF p. 96): por sementes"
     }
    ]
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
     6,
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1164 impressa (PDF p. 1165): junho a agosto"
     },
     {
-     "fonte": 1051,
+     "fonte": 1114,
      "local": "Anexo II (PDF p. 5), item 44: junho a agosto"
     },
     {
-     "fonte": 2038,
+     "fonte": 2147,
      "local": "Anexo VII, Tabela 1 (PDF p. 11): julho e agosto"
     },
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 398, Floração: julho a setembro em SP; outubro no RJ"
+    },
+    {
+     "fonte": 1222,
+     "local": "p. 1, item 12: setembro a fevereiro"
     }
    ]
   },
@@ -303,21 +356,34 @@
     1,
     2,
     3,
-    4
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 398, Frutificação: janeiro a março em SP; fevereiro a março no RJ; fevereiro a abril em MG"
     },
     {
-     "fonte": 1051,
+     "fonte": 1114,
      "local": "Anexo II (PDF p. 5), item 44: janeiro a março"
     },
     {
-     "fonte": 254,
+     "fonte": 262,
      "local": "p. 95 impressa (PDF p. 96): verão"
+    },
+    {
+     "fonte": 1755,
+     "local": "p. 1164 impressa (PDF p. 1165): setembro a fevereiro"
+    },
+    {
+     "fonte": 1222,
+     "local": "p. 1, item 12: janeiro a maio"
     }
    ]
   },
@@ -326,11 +392,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1161 impressa (PDF p. 1162): fruto consumido ao natural ou em doces, sucos e sorvetes"
     },
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 401, Aproveitamento alimentar: frutos comestíveis ao natural"
     }
    ]
@@ -340,11 +406,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 76,
+     "fonte": 79,
      "local": "listas completas para cães e para gatos, consultadas em 23/12/2026: oiti, Licania e Moquilea ausentes"
     },
     {
-     "fonte": 1285,
+     "fonte": 1363,
      "local": "tabela de plantas domésticas e ornamentais tóxicas, consultada em 23/12/2026: oiti, Licania e Moquilea ausentes"
     }
    ]
@@ -375,11 +441,11 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1149,
+    "fonte": 1216,
     "local": "art. 66 (PDF p. 6): proíbe o oiti em passeios e canteiros com menos de 3 m, pelas raízes superficiais"
    },
    {
-    "fonte": 430,
+    "fonte": 441,
     "local": "p. 401, Paisagístico: sérios problemas em calçadas de Brasília, por causa das raízes laterais"
    }
   ]
@@ -389,7 +455,7 @@
    "nome": "goiti",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 397, Nomes vulgares"
     }
    ]
@@ -398,7 +464,7 @@
    "nome": "oiti-trumbá",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 397, Nomes vulgares"
     }
    ]
@@ -407,7 +473,7 @@
    "nome": "morcegueira",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 397, Nomes vulgares"
     }
    ]
@@ -416,11 +482,11 @@
    "nome": "guaiti",
    "citacoes": [
     {
-     "fonte": 430,
+     "fonte": 441,
      "local": "p. 397, Nomes vulgares"
     },
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1159 impressa (PDF p. 1160), Nomes populares"
     }
    ]
@@ -429,7 +495,7 @@
    "nome": "cambará",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1159 impressa (PDF p. 1160), Nomes populares de L. tomentosa"
     }
    ]
@@ -438,7 +504,7 @@
    "nome": "caraipé",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1159 impressa (PDF p. 1160), Nomes populares de L. tomentosa"
     }
    ]
@@ -447,7 +513,7 @@
    "nome": "milho-cozido-de-folha-larga",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1159 impressa (PDF p. 1160), Nomes populares de L. tomentosa"
     }
    ]
@@ -456,7 +522,7 @@
    "nome": "mucuco",
    "citacoes": [
     {
-     "fonte": 1670,
+     "fonte": 1755,
      "local": "p. 1159 impressa (PDF p. 1160), Nomes populares de L. tomentosa"
     }
    ]
