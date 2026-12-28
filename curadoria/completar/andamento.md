@@ -15,3 +15,4 @@ Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lot
 - Reabrir na Embrapa: CT178 (lagartas em butiás; Opsiphanes invirae na carnaúba), docs 1138178 e 1138180 (lagartas de palmeiras, jerivá), 1144463 (polinização do maracujá-azedo), 500 Perguntas Abacaxi, 1171684 (sete-cascas), Doc. 243 (arborização no semiárido, imburana-de-cambão).
 - Banco HOSTS (data.nhm.ac.uk) recusa robôs: 17 fichas perderam as borboletas que vinham só de lá. Para voltar, é preciso alguém baixar a planilha pelo navegador, no site do museu.
 - Lagarta Lonomia: vive em muitas árvores, nativas e de fora; sem alerta só na corticeira-do-banhado. Dois artigos ligam as duas (nota em publicadas-07).
+- 28/12/2026, 13h40: os 48 lotes aplicados. 701 dados novos e 198 corrigidos em 458 fichas; 592 fichas completas. Site exportado, montado e testado, à espera da liberação para publicar. Falta só repetir o que depende da Embrapa.
