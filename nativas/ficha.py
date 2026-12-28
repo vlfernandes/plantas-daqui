@@ -13,7 +13,7 @@ from nativas.catalogo import normalizar
 T = TypeVar("T")
 
 Confianca = Literal["confirmado", "uma_fonte", "sem_dados"]
-Filtro = Literal["seguro_pets", "frutifera", "abelhas", "aves", "vaso"]
+Filtro = Literal["pets_sem_relatos", "frutifera", "abelhas", "aves", "vaso"]
 Tipo = Literal["arvore", "arbusto", "palmeira", "trepadeira", "cacto_suculenta", "erva"]
 
 # Calçada (decisão de 20/12/2026, faixas confirmadas em curadoria/pesquisa/calcada.md):
@@ -149,7 +149,7 @@ class Ficha(BaseModel):
     crescimento: Campo[Literal["lento", "medio", "rapido"]]
     calcada: Campo[Literal["apta", "nao_recomendada"]]
     sob_fiacao: Campo[bool] = Campo(confianca="sem_dados")  # fonte diz se pode ficar sob rede elétrica
-    # raiz perto de calçada, muro e cano (regras em curadoria/prompts/raizes.md); raiz_texto: o que a fonte descreve
+    # raiz perto de calçada, muro e cano (regras em REGRAS.md, 5); raiz_texto: o que a fonte descreve
     raiz: Campo[Literal["agressiva", "precisa_de_espaco", "comportada"]] = Campo(confianca="sem_dados")
     raiz_texto: Campo[str] = Campo(confianca="sem_dados")
     vaso_ou_chao: Campo[Literal["vaso", "chao", "ambos"]]
@@ -259,7 +259,7 @@ def e_curada(ficha: Ficha) -> bool:
 
 def passa_filtro(ficha: Ficha, filtro: Filtro) -> bool:
     regras = {
-        "seguro_pets": (ficha.pets, lambda v: v in ("sem_relatos", "nao_toxica")),
+        "pets_sem_relatos": (ficha.pets, lambda v: v in ("sem_relatos", "nao_toxica")),
         "frutifera": (ficha.frutifera, lambda v: v is True),
         "abelhas": (ficha.abelhas, lambda v: len(v) > 0),
         "aves": (ficha.aves, lambda v: len(v) > 0),

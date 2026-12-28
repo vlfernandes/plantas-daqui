@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Astro, gerado como site estático e publicado no GitHub Pages (decidido pelo idealizador em 21/12/2026); migrar para o Cloudflare quando entrarem afiliados ou funções no servidor. Dados vêm do pipeline Python do repositório (catálogo SQLite + fichas JSON), exportados no build. Funções no servidor só quando uma feature exigir (ex.: envio de fotos pela comunidade).
+Astro, gerado como site estático e publicado no GitHub Pages (decidido pelo idealizador em 21/12/2026); Dados vêm do pipeline Python do repositório (catálogo SQLite + fichas JSON), exportados no build. Funções no servidor só quando uma feature exigir (ex.: envio de fotos pela comunidade).
 
 ## Users
 
@@ -28,13 +28,12 @@ Celular na mão, muitas vezes no quintal ou na rua olhando o espaço; a pessoa c
 
 ## Capabilities and Constraints
 
-- Telas da v1: Início (CEP/cidade/GPS), Resultados com filtros (porte, luz, vaso/chão, frutífera, abelhas, aves, seguro p/ pets, calçada com fio/largura), Ficha, Explorar (feed que prioriza o não visto), Favoritos, Busca (todas as ~35 mil espécies).
-- 172 espécies curadas hoje (191 fichas); espécies não curadas têm página simples a partir do catálogo.
-- "Seguro para pets" significa "sem relatos de toxicidade nas fontes" e o texto deixa isso claro; calçada segue manuais municipais (fiação e largura).
-- Fotos só CC0/CC-BY/CC-BY-SA (iNaturalist), sempre com crédito visível.
+- Telas da v1: Início (CEP/cidade/GPS), Resultados com filtros (porte, luz, vaso/chão, frutífera, abelhas, aves, sem relatos de toxicidade para pets, calçada com fio/largura), Ficha, Explorar (feed que prioriza o não visto), Favoritos, Busca (todas as ~35 mil espécies).
+- Só espécies com ficha completa aparecem nas recomendações; as outras têm página simples a partir do catálogo.
+- O site nunca diz que uma planta é segura para bichos. As regras de pets, calçada, fontes e fotos estão em `REGRAS.md`.
 - Nada de texto ou foto protegida (Lorenzi, WikiAves etc.).
 - Rápido em 4G fraco; bom para buscadores (uma página por espécie).
-- "Onde conseguir" (lojas/afiliados) fica para depois (etapa 2b); sem anúncios.
+- "Onde conseguir mudas" lista programas públicos; lojas ficam para depois. Sem anúncios.
 
 ## Brand Commitments
 
@@ -42,10 +41,10 @@ Nome: **Plantas Daqui** (decidido em 21/12/2026). O idealizador quer um site bon
 
 ## Evidence on Hand
 
-- `curadoria/fichas/*.json`: 191 fichas com citações; `curadoria/fontes.yaml`: 627 fontes.
+- `curadoria/fichas/*.json`: fichas com citações; `curadoria/fontes.yaml` e `curadoria/fontes.d/`: fontes. O site mostra as contagens.
 - Fotos licenciadas do iNaturalist referenciadas nas fichas (URL, autor, licença).
 - Catálogo SQLite gerado por `scripts/construir_catalogo.py` (Flora e Funga do Brasil, CC-BY 4.0; municípios × biomas do IBGE).
-- Não existem depoimentos, números de uso, parceiros ou imprensa — não inventar.
+- Há pessoas usando o site desde dezembro de 2026, mas não há números de uso, depoimentos, parceiros nem imprensa registrados: não inventar.
 
 ## Product Principles
 

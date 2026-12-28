@@ -80,10 +80,10 @@ def test_suporte_padrao_sem_dados():
 
 def test_sem_dados_nunca_passa_filtro():
     f = _ficha("boa.json")
-    assert passa_filtro(f, "seguro_pets") and passa_calcada(f, tem_fio=False, largura_m=6.0)
+    assert passa_filtro(f, "pets_sem_relatos") and passa_calcada(f, tem_fio=False, largura_m=6.0)
     f.pets = Campo(valor=None, confianca="sem_dados")
     f.calcada = Campo(valor=None, confianca="sem_dados")
-    assert not passa_filtro(f, "seguro_pets")
+    assert not passa_filtro(f, "pets_sem_relatos")
     assert not passa_calcada(f, tem_fio=False, largura_m=6.0)
 
 
@@ -91,7 +91,7 @@ def test_filtros_por_valor():
     f = _ficha("boa.json")
     assert passa_filtro(f, "frutifera") and passa_filtro(f, "abelhas") and passa_filtro(f, "aves") and passa_filtro(f, "vaso")
     f.pets = Campo(valor="toxica", citacoes=[{"fonte_id": "t1", "local": "p. 2"}], confianca="uma_fonte")
-    assert not passa_filtro(f, "seguro_pets")
+    assert not passa_filtro(f, "pets_sem_relatos")
 
 
 def test_sem_dados_com_valor_e_invalido():
