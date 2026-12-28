@@ -202,6 +202,9 @@ Cantos retos (0) em campos, botões, quadros, selos e chips. O único redondo é
 
 ## Components
 
+### Símbolo
+Uma folha dividida pelas nervuras em seis partes, uma por bioma, com as cores vivas de sempre: não muda quando a página é tingida. Desenho único em `site/src/lib/marca.mjs`, usado no cabeçalho, nos ícones (`scripts/gerar_icones.mjs`) e na prévia de link. O alfinete continua sendo só o lugar da pessoa no mapa, nunca a marca.
+
 ### Campo de CEP
 Quadro de fio grosso em papel claro, 3.5rem de altura, número grande (1.5rem, tabular, +0.04em) e botão colado à direita. Foco: anel de 3 px em `--bioma-forte` com 3 px de folga, desenhado no quadro inteiro. Erro: fundo rosado e mensagem por escrito, nunca só cor.
 

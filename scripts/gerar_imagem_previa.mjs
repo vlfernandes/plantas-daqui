@@ -8,6 +8,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gerarCurvas } from '../site/src/lib/curvas.ts';
+import { svgMarca } from '../site/src/lib/marca.mjs';
 
 const site = join(dirname(fileURLToPath(import.meta.url)), '..', 'site');
 const chrome = process.env.CHROME ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -33,7 +34,7 @@ body { width: 1200px; height: 630px; overflow: hidden; position: relative; backg
 .mapa { position: absolute; right: 44px; top: 50px; width: 548px; height: 548px; }
 .texto { position: absolute; left: 64px; top: 78px; bottom: 60px; width: 570px; display: flex; flex-direction: column; }
 .marca { display: flex; align-items: center; gap: 14px; font: 820 46px/1 T; text-transform: uppercase; letter-spacing: .01em; }
-.marca svg { height: 50px; }
+.marca svg { height: 58px; }
 h1 { margin-top: auto; white-space: nowrap; font: 820 104px/.92 T; text-transform: uppercase; letter-spacing: -.012em; }
 p { margin-top: 30px; font: 400 31px/1.35 C; }
 </style>
@@ -43,7 +44,7 @@ p { margin-top: 30px; font: 400 31px/1.35 C; }
   .map(([b, c]) => `<path d="${mapa.biomas[b]}" fill="${c}" stroke="#f1f5f7" stroke-width="1.5"/>`)
   .join('')}<path d="${mapa.contorno}" fill="none" stroke="#14191f" stroke-width="2.5"/></svg>
 <div class="texto">
-<div class="marca"><svg viewBox="0 0 24 32"><path fill="#24384a" d="M12 1.5C6.2 1.5 1.5 6.1 1.5 11.9c0 7.6 8.6 16.3 9.8 18.3.3.5 1.1.5 1.4 0 1.2-2 9.8-10.7 9.8-18.3C22.5 6.1 17.8 1.5 12 1.5Z"/><circle cx="12" cy="11.6" r="3.6" fill="#f1f5f7"/></svg>Plantas Daqui</div>
+<div class="marca">${svgMarca()}Plantas Daqui</div>
 <h1>Plante o que<br>é daqui.</h1>
 <p>Plantas nativas do Brasil, pelo bioma de onde você mora.</p>
 </div>`;
