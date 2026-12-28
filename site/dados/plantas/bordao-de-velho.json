@@ -35,8 +35,23 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -255,7 +270,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As vagens são citadas como comestíveis para pessoas, mas ratos que as comeram na ração ficaram menos férteis. Os autores do estudo não recomendam o consumo prolongado, nem como alimento nem como remédio."
+    "texto": "As vagens são citadas como comestíveis para pessoas, mas ratos que as comeram na ração ficaram menos férteis. Os autores do estudo não recomendam o consumo prolongado, nem como alimento nem como remédio.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

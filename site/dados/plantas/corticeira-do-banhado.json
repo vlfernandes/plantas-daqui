@@ -36,8 +36,19 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -355,7 +366,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Folhas e casca têm substâncias que podem fazer mal se forem ingeridas."
+    "texto": "Folhas e casca têm substâncias que podem fazer mal se forem ingeridas.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

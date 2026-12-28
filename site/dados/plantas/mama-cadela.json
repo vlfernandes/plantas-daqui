@@ -48,8 +48,23 @@
  "frutifera": true,
  "abelhas": false,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -306,12 +321,14 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
     6,
     7,
     8,
     9,
     10,
-    11
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -415,11 +432,17 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "A casca da raiz tem substâncias que deixam a pele sensível ao sol e podem causar manchas e queimaduras. Não use como remédio por conta própria."
+    "texto": "A casca da raiz tem substâncias que deixam a pele sensível ao sol e podem causar manchas e queimaduras. Não use como remédio por conta própria.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Os frutos, que se comem, também têm bergapteno, uma dessas substâncias que reagem com o sol."
+    "texto": "Os frutos, que se comem, também têm bergapteno, uma dessas substâncias que reagem com o sol.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

@@ -45,8 +45,24 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -295,11 +311,17 @@
   },
   "floracao_meses": {
    "valor": [
-    12,
     1,
-    2
+    2,
+    3,
+    4,
+    6,
+    7,
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 423,
@@ -313,6 +335,7 @@
   },
   "frutificacao_meses": {
    "valor": [
+    5,
     6,
     7,
     8,
@@ -413,7 +436,10 @@
    },
    {
     "tipo": "alergia",
-    "texto": "O óleo tirado do tronco pode causar reação na pele de algumas pessoas."
+    "texto": "O óleo tirado do tronco pode causar reação na pele de algumas pessoas.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

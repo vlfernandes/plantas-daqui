@@ -51,8 +51,20 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -430,11 +442,17 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "A casca da castanha crua tem um óleo cáustico que faz bolhas na pele. Use luvas para separar a castanha do caju e não tente abrir castanha crua em casa."
+    "texto": "A casca da castanha crua tem um óleo cáustico que faz bolhas na pele. Use luvas para separar a castanha do caju e não tente abrir castanha crua em casa.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "A seiva do tronco, das folhas e das flores pode irritar a pele de pessoas sensíveis. Não queime galhos nem folhas: a fumaça é tóxica."
+    "texto": "A seiva do tronco, das folhas e das flores pode irritar a pele de pessoas sensíveis. Não queime galhos nem folhas: a fumaça é tóxica.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

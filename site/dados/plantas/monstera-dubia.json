@@ -28,8 +28,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -221,11 +228,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Tóxica se mastigada: as plantas do gênero Monstera têm cristais de oxalato de cálcio, que queimam e irritam a boca de pessoas, cães e gatos."
+    "texto": "Tóxica se mastigada: as plantas do gênero Monstera têm cristais de oxalato de cálcio, que queimam e irritam a boca de pessoas, cães e gatos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Pode irritar a pele e os olhos; use luvas ao mexer na planta."
+    "texto": "Pode irritar a pele e os olhos; use luvas ao mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

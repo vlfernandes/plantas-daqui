@@ -24,8 +24,23 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -299,12 +314,16 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
+    7,
+    8,
     9,
     10,
     11,
     12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 423,
@@ -322,6 +341,9 @@
   },
   "frutificacao_meses": {
    "valor": [
+    3,
+    4,
+    5,
     6,
     7,
     8,
@@ -398,7 +420,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As sementes têm bufotenina, uma substância alucinógena: não devem ser consumidas."
+    "texto": "As sementes têm bufotenina, uma substância alucinógena: não devem ser consumidas.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "espinhos",

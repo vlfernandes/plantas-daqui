@@ -52,8 +52,19 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -451,7 +462,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As folhas, usadas como remédio por muito tempo, podem prejudicar o coração."
+    "texto": "As folhas, usadas como remédio por muito tempo, podem prejudicar o coração.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "confirmado",

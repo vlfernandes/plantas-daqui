@@ -47,8 +47,24 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -353,7 +369,10 @@
   "valor": [
    {
     "tipo": "alergia",
-    "texto": "Os frutos têm pelos que irritam a pele e podem dar alergia. Use luvas para colher."
+    "texto": "Os frutos têm pelos que irritam a pele e podem dar alergia. Use luvas para colher.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

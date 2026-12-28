@@ -4,6 +4,10 @@ import type { Foto } from './tipos';
 const LUZ: Record<string, string> = { sol_pleno: 'sol pleno', meia_sombra: 'meia-sombra', sombra: 'sombra' };
 const LICENCA: Record<Foto['licenca'], string> = { cc0: 'CC0', 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA' };
 
+const TIPO: Record<string, string> = { cacto_suculenta: 'cacto ou suculenta', arvore: 'árvore' };
+/** arvore → "árvore"; cacto_suculenta → "cacto ou suculenta". */
+export const textoTipo = (tipo: string): string => TIPO[tipo] ?? tipo.replace(/_/g, ' ');
+
 export function textoPorte(m: number | null): string {
   if (m === null) return 'porte: sem dados';
   return `até ${m.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} m`;

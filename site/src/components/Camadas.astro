@@ -1,12 +1,24 @@
 ---
-// Camadas do mapa: os filtros como uma legenda ligável. Cada opção mostra quantas plantas
+// Os filtros da lista, como uma legenda ligável (no código, "camadas"). Cada opção mostra quantas plantas
 // ficariam com ela ligada (scripts/onde.ts preenche os contadores e guarda o estado em ?f=).
 // "Sem dados" nunca passa em camada nenhuma (regra em lib/filtros.ts).
 import { LARGURA_MEDIO_M, LARGURA_MIN_CALCADA_M, PORTE_PEQUENO_M, metros, opcoesLargura } from '../lib/calcada';
+import { MESES, maiuscula } from '../lib/ficha';
+import { TIPOS } from '../lib/filtros';
 import { url } from '../lib/rotas';
+import { textoTipo } from '../lib/rotulos';
 
-type Opcao = { valor: string; texto: string };
+type Opcao = { valor: string; texto: string; ajuda?: string };
 const grupos: { nome: string; titulo: string; opcoes: Opcao[] }[] = [
+  { nome: 'tipo', titulo: 'Tipo de planta', opcoes: TIPOS.map((t) => ({ valor: t, texto: maiuscula(textoTipo(t)) })) },
+  {
+    nome: 'vaso',
+    titulo: 'Vaso ou chão',
+    opcoes: [
+      { valor: 'vaso', texto: 'Em vaso' },
+      { valor: 'chao', texto: 'No chão' },
+    ],
+  },
   {
     nome: 'porte',
     titulo: 'Porte',
@@ -21,23 +33,16 @@ const grupos: { nome: string; titulo: string; opcoes: Opcao[] }[] = [
     titulo: 'Luz',
     opcoes: [
       { valor: 'sol_pleno', texto: 'Sol pleno' },
-      { valor: 'meia_sombra', texto: 'Meia-sombra' },
+      { valor: 'meia_sombra', texto: 'Meia-sombra', ajuda: 'sol só em parte do dia' },
       { valor: 'sombra', texto: 'Sombra' },
-    ],
-  },
-  {
-    nome: 'vaso',
-    titulo: 'Vaso ou chão',
-    opcoes: [
-      { valor: 'vaso', texto: 'Em vaso' },
-      { valor: 'chao', texto: 'No chão' },
     ],
   },
 ];
 const bichos = [
   { nome: 'frutifera', selo: 'fruta', texto: 'Frutífera' },
   { nome: 'abelhas', selo: 'abelhas', texto: 'Atrai abelhas' },
-  { nome: 'aves', selo: 'aves', texto: 'Atrai aves' },
+  { nome: 'beija_flor', selo: 'aves', texto: 'Atrai beija-flores' },
+  { nome: 'outras_aves', selo: 'aves', texto: 'Atrai outras aves' },
   { nome: 'pets', selo: 'pets', texto: 'Sem relatos de toxicidade para pets', ajuda: 'nas fontes consultadas' },
 ];
 const jeito = [
@@ -54,14 +59,39 @@ const larguras = opcoesLargura();
 
 <details class="camadas" data-camadas>
   <summary>
-    <span class="titulo-quadro">Camadas</span>
+    <span class="titulo-quadro">Filtros</span>
     <span class="ligadas" data-c-ligadas></span>
     <svg class="seta" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m5 8 5 5 5-5"></path></svg>
   </summary>
 
   <form class="corpo" data-form-camadas>
     {
-      ligaveis.map((g) => (
+      grupos.slice(0, 2).map((g) => (
+        <fieldset class="grupo">
+          <legend>{g.titulo}</legend>
+          <label class="opcao">
+            <input type="radio" name={g.nome} value="" checked />
+            <span class="marca redonda" aria-hidden="true" />
+            <span class="texto">Qualquer</span>
+            <span class="n" data-n={`${g.nome}=`} />
+          </label>
+          {g.opcoes.map((o) => (
+            <label class="opcao">
+              <input type="radio" name={g.nome} value={o.valor} />
+              <span class="marca redonda" aria-hidden="true" />
+              <span class="texto">
+                {o.texto}
+                {o.ajuda && <span class="ajuda">{o.ajuda}</span>}
+              </span>
+              <span class="n" data-n={`${g.nome}=${o.valor}`} />
+            </label>
+          ))}
+        </fieldset>
+      ))
+    }
+
+    {
+      ligaveis.slice(0, 1).map((g) => (
         <fieldset class="grupo">
           <legend>{g.titulo}</legend>
           {g.opcoes.map((l) => (
@@ -83,7 +113,7 @@ const larguras = opcoesLargura();
     }
 
     {
-      grupos.map((g) => (
+      grupos.slice(2).map((g) => (
         <fieldset class="grupo">
           <legend>{g.titulo}</legend>
           <label class="opcao">
@@ -96,13 +126,46 @@ const larguras = opcoesLargura();
             <label class="opcao">
               <input type="radio" name={g.nome} value={o.valor} />
               <span class="marca redonda" aria-hidden="true" />
-              <span class="texto">{o.texto}</span>
+              <span class="texto">
+                {o.texto}
+                {o.ajuda && <span class="ajuda">{o.ajuda}</span>}
+              </span>
               <span class="n" data-n={`${g.nome}=${o.valor}`} />
             </label>
           ))}
         </fieldset>
       ))
     }
+
+    {
+      ligaveis.slice(1).map((g) => (
+        <fieldset class="grupo">
+          <legend>{g.titulo}</legend>
+          {g.opcoes.map((l) => (
+            <label class="opcao">
+              <input type="checkbox" name={l.nome} value="1" />
+              <span class="marca" aria-hidden="true" />
+              <svg class="selo-icone" aria-hidden="true" focusable="false">
+                <use href={`#selo-${l.selo}`} />
+              </svg>
+              <span class="texto">
+                {l.texto}
+                {l.ajuda && <span class="ajuda">{l.ajuda}</span>}
+              </span>
+              <span class="n" data-n={`${l.nome}`} />
+            </label>
+          ))}
+        </fieldset>
+      ))
+    }
+
+    <div class="grupo">
+      <label class="mes-rotulo" for="c-flor">Mês em que floresce</label>
+      <select id="c-flor" name="flor">
+        <option value="">Qualquer</option>
+        {MESES.map((m, i) => <option value={i + 1}>{maiuscula(m)}</option>)}
+      </select>
+    </div>
 
     <fieldset class="grupo calcada" aria-describedby="calcada-regra">
       <legend>
@@ -140,12 +203,13 @@ const larguras = opcoesLargura();
           ))
         }
       </fieldset>
-      <p class="resultado-calcada" data-c-calcada>Responda as duas para ligar a camada.</p>
+      <p class="resultado-calcada" data-c-calcada>Responda as duas para filtrar.</p>
       <button type="button" class="link" data-c-desligar-calcada hidden>Desligar a calçada</button>
     </fieldset>
 
     <div class="pe">
-      <button type="button" class="limpar" data-c-limpar>Limpar camadas</button>
+      <button type="button" class="limpar" data-c-limpar>Limpar filtros</button>
+      <button type="button" class="ver-lista" data-c-ver>Ver as plantas</button>
     </div>
   </form>
 </details>
@@ -388,7 +452,46 @@ const larguras = opcoesLargura();
     padding: var(--e-3) var(--e-4);
     border-top: var(--fio);
   }
-  .limpar {
+  .mes-rotulo {
+    display: block;
+    margin-bottom: var(--e-2);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-rotulo);
+    font-size: var(--t-rotulo);
+    letter-spacing: var(--espaco-rotulo);
+    text-transform: uppercase;
+    line-height: 1.2;
+    color: var(--bioma-forte);
+  }
+  select {
+    width: 100%;
+    min-height: var(--alvo);
+    padding: 0 var(--e-3);
+    border: var(--fio-grosso);
+    border-radius: 0;
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font: inherit;
+  }
+  /* No celular a lista fica abaixo dos filtros: o pé acompanha a tela e diz quantas ficaram */
+  @media (max-width: 59.99rem) {
+    .pe {
+      position: sticky;
+      bottom: var(--barra);
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: var(--e-3);
+      background: var(--papel-claro);
+    }
+  }
+  @media (min-width: 60rem) {
+    .ver-lista {
+      display: none;
+    }
+  }
+  .limpar,
+  .ver-lista {
     width: 100%;
     min-height: var(--alvo);
     border: var(--fio-grosso);
@@ -403,6 +506,11 @@ const larguras = opcoesLargura();
     transition:
       background-color var(--dur-curta) var(--ease-saida),
       color var(--dur-curta) var(--ease-saida);
+  }
+  .ver-lista {
+    background: var(--bioma-forte);
+    border-color: var(--tinta);
+    color: #fff;
   }
   .limpar:hover:not([aria-disabled='true']) {
     background: var(--tinta);

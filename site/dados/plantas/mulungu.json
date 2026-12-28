@@ -33,8 +33,24 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -334,7 +350,11 @@
    },
    {
     "tipo": "outro",
-    "texto": "As sementes vermelhas são venenosas se engolidas: não deixe crianças nem animais comerem. A casca também tem um alcaloide forte, que age nos nervos."
+    "texto": "As sementes vermelhas são venenosas se engolidas: não deixe crianças nem animais comerem. A casca também tem um alcaloide forte, que age nos nervos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

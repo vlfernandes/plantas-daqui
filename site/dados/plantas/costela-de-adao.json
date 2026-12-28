@@ -45,8 +45,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -293,7 +300,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Folhas, caule e seiva têm oxalato de cálcio: se mastigada irrita a boca e faz mal a pessoas, cães e gatos; a seiva pode irritar a pele."
+    "texto": "Folhas, caule e seiva têm oxalato de cálcio: se mastigada irrita a boca e faz mal a pessoas, cães e gatos; a seiva pode irritar a pele.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "outro",

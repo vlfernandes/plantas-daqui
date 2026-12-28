@@ -306,11 +306,18 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Toda a planta é venenosa se comida, para pessoas e para animais como cães, gatos, cavalos e gado."
+        "texto": "Toda a planta é venenosa se comida, para pessoas e para animais como cães, gatos, cavalos e gado.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       },
       {
         "tipo": "alergia",
-        "texto": "O leite (látex) que sai ao quebrar a planta irrita a pele e os olhos."
+        "texto": "O leite (látex) que sai ao quebrar a planta irrita a pele e os olhos.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "invasora_fora_da_area",

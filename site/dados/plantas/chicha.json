@@ -40,8 +40,20 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  12,
+  1,
+  2,
+  3,
+  4
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 4,
@@ -370,7 +382,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "As sementes são comidas em algumas regiões, mas há dúvida sobre a segurança. Pesquisadores não recomendam comer, por causa de ácidos graxos do óleo que podem fazer mal. Outra fonte aceita só as torradas, nunca cruas."
+    "texto": "As sementes são comidas em algumas regiões, mas há dúvida sobre a segurança. Pesquisadores não recomendam comer, por causa de ácidos graxos do óleo que podem fazer mal. Outra fonte aceita só as torradas, nunca cruas.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

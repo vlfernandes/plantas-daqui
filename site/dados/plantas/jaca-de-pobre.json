@@ -52,8 +52,14 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -301,7 +307,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não coma as sementes: as plantas deste gênero têm substâncias tóxicas (acetogeninas), e o extrato das sementes de um araticum parente fez mal ao fígado de camundongos."
+    "texto": "Não coma as sementes: as plantas deste gênero têm substâncias tóxicas (acetogeninas), e o extrato das sementes de um araticum parente fez mal ao fígado de camundongos.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

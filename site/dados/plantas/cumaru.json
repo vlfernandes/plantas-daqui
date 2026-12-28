@@ -40,8 +40,19 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  9
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 4,
@@ -288,12 +299,14 @@
   },
   "floracao_meses": {
    "valor": [
+    3,
     4,
     5,
     6,
-    7
+    7,
+    9
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 1670,
@@ -311,11 +324,14 @@
   },
   "frutificacao_meses": {
    "valor": [
+    7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 1670,
@@ -392,7 +408,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não consuma a casca mofada: o mofo pode formar uma substância que causa hemorragia grave."
+    "texto": "Não consuma a casca mofada: o mofo pode formar uma substância que causa hemorragia grave.",
+    "para": [
+     "remedio"
+    ]
    },
    {
     "tipo": "outro",

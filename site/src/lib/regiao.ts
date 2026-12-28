@@ -84,4 +84,4 @@ export function contagensPorRegiao<T extends Pick<PlantaResumo, 'estados' | 'bio
 }
 
 /** Título honesto do segundo grupo da lista. */
-export const TEXTO_OUTRAS = 'Também ocorrem no seu estado e neste bioma, mas a Flora não diz se no mesmo lugar';
+export const TEXTO_OUTRAS = 'Também são nativas do seu estado e deste bioma, mas falta confirmar se nascem na sua região';

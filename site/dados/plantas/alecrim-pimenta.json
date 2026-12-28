@@ -49,8 +49,16 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  2,
+  3,
+  4
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -309,7 +317,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O uso medicinal tradicional é por fora (bochecho, gargarejo, na pele). Tomar o chá com frequência não é recomendado: o óleo é forte e pode irritar o estômago e fazer mal ao fígado."
+    "texto": "O uso medicinal tradicional é por fora (bochecho, gargarejo, na pele). Tomar o chá com frequência não é recomendado: o óleo é forte e pode irritar o estômago e fazer mal ao fígado.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

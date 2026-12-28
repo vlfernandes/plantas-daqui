@@ -47,8 +47,27 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -299,7 +318,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não há estudo de toxicidade desta espécie, mas outra lantana, a Lantana camara, intoxica bois e ovelhas e consta como tóxica para cães e gatos."
+    "texto": "Não há estudo de toxicidade desta espécie, mas outra lantana, a Lantana camara, intoxica bois e ovelhas e consta como tóxica para cães e gatos.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

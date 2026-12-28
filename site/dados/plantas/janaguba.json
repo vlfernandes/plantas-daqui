@@ -38,8 +38,22 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 1,
@@ -256,7 +270,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O látex é usado como remédio caseiro, mas é tóxico se ingerido em grande quantidade."
+    "texto": "O látex é usado como remédio caseiro, mas é tóxico se ingerido em grande quantidade.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

@@ -342,6 +342,7 @@ function iniciar() {
     rTambem.hidden = outros.length === 0;
     rTambem.textContent = outros.length ? `Também: ${outros.join(', ')}` : '';
     rVer.href = url(`onde/?m=${m.g}&b=${slug}`);
+    q<HTMLAnchorElement>(cartao, '[data-r-mudas]').hash = m.uf.toLowerCase();
     rVerTexto.textContent = textoVerPlantas(total);
   }
 

@@ -185,7 +185,7 @@
     "confianca": "sem_dados"
   },
   "pets": {
-    "valor": "sem_relatos",
+    "valor": "nao_toxica",
     "citacoes": [
       {
         "fonte_id": "aspca-plantas",
@@ -196,7 +196,7 @@
         "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Aphelandra ausente"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "abelhas": {
     "valor": null,
@@ -217,7 +217,10 @@
     "valor": [
       {
         "tipo": "alergia",
-        "texto": "A seiva é irritante. Evite contato com ela ao podar."
+        "texto": "A seiva é irritante. Evite contato com ela ao podar.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

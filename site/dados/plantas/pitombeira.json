@@ -41,8 +41,18 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pets"
+ ],
+ "flor": [
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 5,
@@ -347,7 +357,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Os caroços e as folhas são venenosos para animais: há casos em cães, bois e ovelhas. A parte que se come é só a polpa."
+    "texto": "Os caroços e as folhas são venenosos para animais: há casos em cães, bois e ovelhas. A parte que se come é só a polpa.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

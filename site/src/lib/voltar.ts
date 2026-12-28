@@ -15,6 +15,15 @@ export type Marca = {
   indice?: number;
 };
 
+/** O endereço sem a âncora: a lista reescreve o endereço ao abrir e a âncora se perde. */
+const semAncora = (u: string) => u.split('#')[0];
+
+/** Quantas entradas do histórico separam a ficha da lista (negativo), ou null se não dá para saber. */
+export function passosAteALista(marca: Partial<Marca>, indice: number | undefined): number | null {
+  if (marca.indice === undefined || indice === undefined || indice <= marca.indice) return null;
+  return marca.indice - indice;
+}
+
 export function alturaDaVolta(texto: string | null, aqui: string, indice: number | undefined): Pick<Marca, 'para' | 'topo'> | null {
   let m: Partial<Marca> | null;
   try {
@@ -22,12 +31,12 @@ export function alturaDaVolta(texto: string | null, aqui: string, indice: number
   } catch {
     return null;
   }
-  if (!m || indice === undefined || m.indice !== indice || m.de !== aqui) return null;
+  if (!m || indice === undefined || m.indice !== indice || semAncora(m.de ?? '') !== semAncora(aqui)) return null;
   if (typeof m.para !== 'string' || typeof m.topo !== 'number') return null;
   return { para: m.para, topo: m.topo };
 }
 
-const indiceAtual = (): number | undefined => (history.state as { index?: number } | null)?.index;
+export const indiceAtual = (): number | undefined => (history.state as { index?: number } | null)?.index;
 
 /** Chamar no clique da linha. */
 export function marcarSaida(a: HTMLAnchorElement): void {
@@ -40,7 +49,7 @@ export function marcarSaida(a: HTMLAnchorElement): void {
 }
 
 /** Chamar uma vez, depois de a lista desenhar: se a pessoa voltou da ficha, a planta fica onde estava. */
-export function reporPosicao(lista: HTMLElement): void {
+export function reporPosicao(lista: HTMLElement, links = '[data-l-link]'): void {
   let texto: string | null = null;
   try {
     texto = sessionStorage.getItem(CHAVE_VOLTAR);
@@ -49,6 +58,8 @@ export function reporPosicao(lista: HTMLElement): void {
   }
   const v = alturaDaVolta(texto, location.href, indiceAtual());
   if (!v) return;
-  const a = [...lista.querySelectorAll<HTMLAnchorElement>('[data-l-link]')].find((x) => x.pathname === v.para);
-  if (a) scrollBy({ top: a.getBoundingClientRect().top - v.topo, behavior: 'instant' });
+  const a = [...lista.querySelectorAll<HTMLAnchorElement>(links)].find((x) => x.pathname === v.para);
+  if (!a) return;
+  a.focus({ preventScroll: true }); // quem usa teclado continua da planta que abriu
+  scrollBy({ top: a.getBoundingClientRect().top - v.topo, behavior: 'instant' });
 }

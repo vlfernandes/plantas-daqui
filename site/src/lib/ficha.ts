@@ -68,8 +68,8 @@ export type CampoFormatado = Referencias & {
 
 const TEXTOS: Record<string, Record<string, string>> = {
   rega: {
-    pouca: 'pouca, depois de estabelecida',
-    media: 'média, depois de estabelecida',
+    pouca: 'pouca, depois que a planta pega',
+    media: 'média, depois que a planta pega',
     muita: 'muita, sempre',
   },
   crescimento: { lento: 'lento', medio: 'médio', rapido: 'rápido' },
@@ -77,7 +77,8 @@ const TEXTOS: Record<string, Record<string, string>> = {
   poda: { leve: 'só poda leve', drastica: 'tolera poda drástica', evitar: 'evitar podar' },
   pets: {
     toxica: 'tóxica para pets',
-    sem_relatos: 'sem relatos de toxicidade para pets nas fontes consultadas',
+    sem_relatos: 'não aparece nas listas de plantas tóxicas consultadas',
+    nao_toxica: 'listada como não tóxica para pets',
   },
   suporte: { true: 'precisa de suporte para subir', false: 'não precisa de suporte' },
   sob_fiacao: { true: 'pode ficar sob a rede elétrica', false: 'não plantar sob a rede elétrica' },
@@ -123,7 +124,8 @@ export function formatarCampo(nome: string, campo: Campo<unknown>, notas: Notas 
   return {
     texto: texto(nome, v),
     semDados: false,
-    confirmado: campo.confianca === 'confirmado',
+    // não estar nas listas não é confirmação de nada
+    confirmado: campo.confianca === 'confirmado' && v !== 'sem_relatos',
     ...(Array.isArray(v) ? { itens: v.map(String) } : {}),
     ...notas.citar(campo.citacoes),
   };

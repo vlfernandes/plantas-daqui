@@ -48,8 +48,25 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -329,7 +346,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Tem oxalato: comer muito cru pode favorecer pedra nos rins. Prefira cozido (o cozimento reduz o oxalato) e não dê a bebês."
+    "texto": "Tem oxalato: comer muito cru pode favorecer pedra nos rins. Prefira cozido (o cozimento reduz o oxalato) e não dê a bebês.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

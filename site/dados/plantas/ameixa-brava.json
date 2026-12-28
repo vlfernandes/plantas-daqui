@@ -49,8 +49,21 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -284,7 +297,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não recomendamos comer o fruto. O caroço tem ácido cianídrico, que é venenoso, e uma fonte diz que a polpa também tem. Há quem coma a polpa, mas as fontes não concordam que seja seguro."
+    "texto": "Não recomendamos comer o fruto. O caroço tem ácido cianídrico, que é venenoso, e uma fonte diz que a polpa também tem. Há quem coma a polpa, mas as fontes não concordam que seja seguro.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

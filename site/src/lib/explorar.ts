@@ -4,7 +4,7 @@
 import { BIOMAS } from './biomas';
 import { compactarFoto, type FotoVista } from './galeria';
 import { textoLuz, textoPorte } from './rotulos';
-import { SELO_BRASIL, SELO_ESPINHOS, SELO_RAPIDO, seloAmeacada, type SeloTexto } from './selos';
+import { SELO_BRASIL, SELO_ESPINHOS, SELO_RAPIDO, seloAmeacada, seloCuidado, type SeloTexto } from './selos';
 import type { Foto, PlantaResumo } from './tipos';
 
 /** Gerador pseudoaleatório pequeno e determinístico (mulberry32). */
@@ -84,6 +84,7 @@ const letraLuz = (luz: string) => Object.keys(LUZ).find((k) => LUZ[k] === luz) ?
  */
 export function selosExplorar(p: PlantaResumo): string {
   const s = [
+    p.cuidado.length > 0 && `c${p.cuidado.map((x) => (x === 'pessoas' ? 'g' : 't')).join('')}`,
     p.espinhos && 'e',
     p.endemica && 'b',
     p.cresce_rapido && 'r',
@@ -99,6 +100,7 @@ export function selosExplorar(p: PlantaResumo): string {
 }
 
 function abrirSelo(codigo: string): SeloTexto {
+  if (codigo[0] === 'c') return seloCuidado([...codigo.slice(1)].map((k) => (k === 'g' ? 'pessoas' : 'pets')))!;
   if (codigo[0] === 'p') {
     const curto = textoPorte(Number(codigo.slice(1)));
     return { simbolo: 'ficha-porte', curto, completo: `Porte: ${curto}` };

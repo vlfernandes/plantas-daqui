@@ -14,7 +14,7 @@ import { url } from '../lib/rotas';
   <div class="favoritos" data-favoritos>
     <header class="topo">
       <h1 tabindex="-1" data-f-titulo>Favoritos</h1>
-      <p class="explica">Ficam só neste aparelho.</p>
+      <p class="explica" data-f-explica>Ficam só neste aparelho.</p>
     </header>
 
     <noscript>
@@ -44,6 +44,7 @@ import { url } from '../lib/rotas';
     <section class="quadro lista-quadro" data-f-e="lista" aria-labelledby="f-contagem" hidden>
       <p class="contagem rotulo" id="f-contagem" data-f-contagem></p>
       <ol class="lista" data-f-lista></ol>
+      <div class="pe"><button type="button" class="acao" data-f-acao>Mandar esta lista</button></div>
     </section>
 
     <p class="aviso" role="status" aria-live="polite" data-f-aviso>
@@ -125,6 +126,11 @@ import { url } from '../lib/rotas';
     outline: 3px solid var(--tinta);
     outline-offset: -6px;
     box-shadow: inset 0 0 0 6px #fff;
+  }
+
+  .pe {
+    padding: var(--e-4);
+    border-top: var(--fio);
   }
 
   .contagem {

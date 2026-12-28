@@ -26,8 +26,18 @@
  "frutifera": true,
  "abelhas": false,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -268,10 +278,12 @@
   },
   "frutificacao_meses": {
    "valor": [
-    12,
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -343,7 +355,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O fruto cru irrita a boca: só se come depois de cozido em água e sal."
+    "texto": "O fruto cru irrita a boca: só se come depois de cozido em água e sal.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

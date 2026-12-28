@@ -47,8 +47,19 @@
  "frutifera": true,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  5,
+  6,
+  7,
+  8
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -321,7 +332,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O que se come é a polpa do fruto. As folhas podem fazer mal: em testes, as de um maracujá de espécie não identificada intoxicaram cabras, e o extrato das folhas desta planta causou dano ao DNA de camundongos."
+    "texto": "O que se come é a polpa do fruto. As folhas podem fazer mal: em testes, as de um maracujá de espécie não identificada intoxicaram cabras, e o extrato das folhas desta planta causou dano ao DNA de camundongos.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

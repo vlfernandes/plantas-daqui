@@ -35,8 +35,21 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  6,
+  7,
+  8,
+  9,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -274,7 +287,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Tem uso medicinal popular, mas o extrato foi tóxico e causou malformações em embriões de peixe em laboratório. Os autores pedem que grávidas evitem o extrato das folhas."
+    "texto": "Tem uso medicinal popular, mas o extrato foi tóxico e causou malformações em embriões de peixe em laboratório. Os autores pedem que grávidas evitem o extrato das folhas.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

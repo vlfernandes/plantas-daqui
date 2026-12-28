@@ -28,8 +28,16 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -235,7 +243,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "É usada como remédio, mas tem riscos: pode causar enjoo e diarreia, e mexe com o efeito de remédios como anticoagulantes e os do HIV. Há um caso relatado de falência dos rins."
+    "texto": "É usada como remédio, mas tem riscos: pode causar enjoo e diarreia, e mexe com o efeito de remédios como anticoagulantes e os do HIV. Há um caso relatado de falência dos rins.",
+    "para": [
+     "remedio"
+    ]
    },
    {
     "tipo": "outro",

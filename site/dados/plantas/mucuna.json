@@ -32,8 +32,14 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -251,7 +257,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As sementes cruas são tóxicas: não coma."
+    "texto": "As sementes cruas são tóxicas: não coma.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

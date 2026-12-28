@@ -58,3 +58,16 @@ export function porEstado(programas: ProgramaMudas[]): { estados: EstadoMudas[];
 
 /** "2026-12-23" → "23/12/2026" */
 export const dataCurta = (iso: string) => iso.split('-').reverse().join('/');
+
+/** A cidade da pessoa tem programa? `porUf`: os municípios com programa em cada estado (null = vale no estado todo). */
+export function respostaDaCidade(
+  cidade: { n: string; uf: string },
+  porUf: Record<string, (string | null)[]>,
+): { texto: string; link: string | null } {
+  const daqui = porUf[cidade.uf] ?? [];
+  const estado = NOME_UF[cidade.uf] ?? cidade.uf;
+  if (daqui.includes(cidade.n)) return { texto: `Achamos muda em ${cidade.n}.`, link: `Ver ${estado}` };
+  if (daqui.length === 0) return { texto: `Ainda não achamos programa de mudas em ${cidade.n} nem em outra cidade do estado (${estado}).`, link: null };
+  const n = daqui.length === 1 ? '1 programa' : `${daqui.length} programas`;
+  return { texto: `Ainda não achamos programa em ${cidade.n}. No estado há ${n}.`, link: `Ver ${estado}` };
+}

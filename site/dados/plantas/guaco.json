@@ -34,8 +34,19 @@
  "frutifera": false,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -190,6 +201,7 @@
   },
   "floracao_meses": {
    "valor": [
+    7,
     8,
     9,
     10,
@@ -279,7 +291,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "É planta medicinal, mas não é para qualquer um: grávidas, mulheres amamentando, bebês e quem tem problema de coagulação ou de fígado não devem usar sem orientação de profissional de saúde."
+    "texto": "É planta medicinal, mas não é para qualquer um: grávidas, mulheres amamentando, bebês e quem tem problema de coagulação ou de fígado não devem usar sem orientação de profissional de saúde.",
+    "para": [
+     "remedio"
+    ]
    },
    {
     "tipo": "outro",
@@ -287,7 +302,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Em dose alta ou por muito tempo, pode causar vômito, diarreia, coração acelerado e sangramento."
+    "texto": "Em dose alta ou por muito tempo, pode causar vômito, diarreia, coração acelerado e sangramento.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "confirmado",

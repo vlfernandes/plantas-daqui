@@ -24,8 +24,22 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  4,
+  9,
+  10,
+  11,
+  12,
+  1
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -269,11 +283,17 @@
    },
    {
     "tipo": "outro",
-    "texto": "Tóxica para cães e gatos, principalmente as raízes: pode causar vômito e salivação."
+    "texto": "Tóxica para cães e gatos, principalmente as raízes: pode causar vômito e salivação.",
+    "para": [
+     "pets"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "A seiva das begônias deste tipo pode irritar a pele. Use luva ao podar."
+    "texto": "A seiva das begônias deste tipo pode irritar a pele. Use luva ao podar.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

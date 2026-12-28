@@ -26,8 +26,14 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -294,7 +300,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não coma sementes nem folhas cruas: elas têm alcaloides, saponinas e lectinas, que diminuem com o calor. Coma as sementes só torradas."
+    "texto": "Não coma sementes nem folhas cruas: elas têm alcaloides, saponinas e lectinas, que diminuem com o calor. Coma as sementes só torradas.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

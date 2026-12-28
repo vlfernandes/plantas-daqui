@@ -46,8 +46,23 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  10,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -318,7 +333,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Há registro de uso tradicional na Amazônia como contraceptivo e abortivo."
+    "texto": "Há registro de uso tradicional na Amazônia como contraceptivo e abortivo.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

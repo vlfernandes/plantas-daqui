@@ -224,11 +224,18 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não coma: todas as partes da planta são levemente tóxicas. Plantas deste grupo têm licorina, que pode causar vômito, diarreia e convulsões em pessoas e animais. Deixe longe de crianças e bichos."
+        "texto": "Não coma: todas as partes da planta são levemente tóxicas. Plantas deste grupo têm licorina, que pode causar vômito, diarreia e convulsões em pessoas e animais. Deixe longe de crianças e bichos.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       },
       {
         "tipo": "alergia",
-        "texto": "A seiva pode irritar a pele; use luvas ao mexer na planta."
+        "texto": "A seiva pode irritar a pele; use luvas ao mexer na planta.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

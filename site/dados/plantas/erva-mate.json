@@ -36,8 +36,19 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pets"
+ ],
+ "flor": [
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 4,
@@ -286,7 +297,9 @@
    "valor": [
     1,
     2,
-    3
+    3,
+    4,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -386,7 +399,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As folhas têm cafeína (até 2,2%), substância que intoxica cães e outros animais."
+    "texto": "As folhas têm cafeína (até 2,2%), substância que intoxica cães e outros animais.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

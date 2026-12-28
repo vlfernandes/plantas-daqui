@@ -230,6 +230,12 @@
   },
   "floracao_meses": {
     "valor": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
       8,
       9,
       10,
@@ -254,7 +260,7 @@
         "local": "p. 10, Anexo VII, Tabela 1, coluna 'Flora' (Ago/Nov, Rio de Janeiro)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
@@ -391,7 +397,11 @@
       },
       {
         "tipo": "outro",
-        "texto": "Come-se só a polpa: as sementes têm muita resina e não devem ser comidas. Cães que comeram frutos inteiros tiveram diarreia."
+        "texto": "Come-se só a polpa: as sementes têm muita resina e não devem ser comidas. Cães que comeram frutos inteiros tiveram diarreia.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       },
       {
         "tipo": "alergia",

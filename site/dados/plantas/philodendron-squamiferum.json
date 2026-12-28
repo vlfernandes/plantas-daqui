@@ -25,8 +25,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -231,11 +238,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Tóxica se mastigada: os filodendros têm cristais de oxalato de cálcio, que causam dor e inchaço na boca de pessoas, cães e gatos."
+    "texto": "Tóxica se mastigada: os filodendros têm cristais de oxalato de cálcio, que causam dor e inchaço na boca de pessoas, cães e gatos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "Pode irritar a pele e os olhos ou causar alergia; use luvas ao mexer na planta."
+    "texto": "Pode irritar a pele e os olhos ou causar alergia; use luvas ao mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

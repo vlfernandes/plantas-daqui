@@ -216,11 +216,18 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Toda a planta é venenosa para pessoas e animais. Comer folhas ou frutos é perigoso, principalmente para crianças e bichos: pode causar vômito, diarreia, fraqueza e confusão."
+        "texto": "Toda a planta é venenosa para pessoas e animais. Comer folhas ou frutos é perigoso, principalmente para crianças e bichos: pode causar vômito, diarreia, fraqueza e confusão.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       },
       {
         "tipo": "alergia",
-        "texto": "Pode irritar a pele de quem mexe nela."
+        "texto": "Pode irritar a pele de quem mexe nela.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

@@ -205,8 +205,11 @@
   },
   "floracao_meses": {
     "valor": [
+      8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -218,13 +221,16 @@
         "local": "Anexo 1 (espécies melíferas da Região Sul), p. 857: floração set.–out. (SC e RS)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
-      12,
       1,
-      2
+      2,
+      3,
+      4,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -280,11 +286,17 @@
     "valor": [
       {
         "tipo": "alergia",
-        "texto": "Pode causar alergia na pele de algumas pessoas. Por isso não é recomendada para vias públicas."
+        "texto": "Pode causar alergia na pele de algumas pessoas. Por isso não é recomendada para vias públicas.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "outro",
-        "texto": "Os frutos têm cheiro de pimenta e em alguns países são usados como tempero, mas podem baixar a pressão de quem come. Use com cuidado."
+        "texto": "Os frutos têm cheiro de pimenta e em alguns países são usados como tempero, mas podem baixar a pressão de quem come. Use com cuidado.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "invasora_fora_da_area",

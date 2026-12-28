@@ -44,8 +44,12 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -230,7 +234,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O bulbo tem uso popular como remédio, mas o extrato causou lesão no fígado de camundongos que o tomaram por 30 dias."
+    "texto": "O bulbo tem uso popular como remédio, mas o extrato causou lesão no fígado de camundongos que o tomaram por 30 dias.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

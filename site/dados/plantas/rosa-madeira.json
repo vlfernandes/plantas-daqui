@@ -33,8 +33,24 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -312,7 +328,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Coma as folhas e os frutos só depois de cozidos ou refogados: a folha crua amarra a boca e arranha a garganta."
+    "texto": "Coma as folhas e os frutos só depois de cozidos ou refogados: a folha crua amarra a boca e arranha a garganta.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

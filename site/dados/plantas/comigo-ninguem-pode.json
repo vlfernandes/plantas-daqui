@@ -35,8 +35,28 @@
  "frutifera": false,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -377,11 +397,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Muito tóxica: mastigar qualquer parte causa dor forte e inchaço na boca e na garganta, e pode dificultar a respiração. Deixe longe de crianças e animais e, em caso de acidente, procure atendimento médico na hora."
+    "texto": "Muito tóxica: mastigar qualquer parte causa dor forte e inchaço na boca e na garganta, e pode dificultar a respiração. Deixe longe de crianças e animais e, em caso de acidente, procure atendimento médico na hora.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "A seiva irrita a pele e pode machucar os olhos. Use luvas para podar ou mudar de vaso e lave as mãos depois."
+    "texto": "A seiva irrita a pele e pode machucar os olhos. Use luvas para podar ou mudar de vaso e lave as mãos depois.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "invasora_no_brasil",

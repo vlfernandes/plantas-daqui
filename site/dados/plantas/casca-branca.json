@@ -36,8 +36,20 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  1,
+  2
+ ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 0,
@@ -269,7 +281,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não há prova de que o chá das folhas, de uso popular, seja seguro: ratos que o beberam por 40 dias juntaram gordura no fígado, e faltam estudos em pessoas."
+    "texto": "Não há prova de que o chá das folhas, de uso popular, seja seguro: ratos que o beberam por 40 dias juntaram gordura no fígado, e faltam estudos em pessoas.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

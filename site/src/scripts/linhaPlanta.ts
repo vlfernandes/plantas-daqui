@@ -2,8 +2,9 @@
 // planta: foto e crédito, nomes, selos que valem para ela (calçada sempre com a condição), porte e luz.
 import { textoSeloCalcada, type Calcada } from '../lib/calcada';
 import { usarFotoNossa } from '../lib/fotoNossa';
-import { creditoFoto, fotoPequena, soCientifico, textoLuz, textoPorte } from '../lib/rotulos';
-import { seloAmeacada } from '../lib/selos';
+import { textoMeses } from '../lib/ficha';
+import { creditoFoto, fotoPequena, soCientifico, textoLuz, textoPorte, textoTipo } from '../lib/rotulos';
+import { seloAmeacada, seloCuidado } from '../lib/selos';
 import type { PlantaResumo } from '../lib/tipos';
 import { q } from './lugar';
 
@@ -13,6 +14,10 @@ export type OpcoesLinha = {
   calcada?: Calcada;
   /** Mostra o rótulo "Já vista". */
   vista?: boolean;
+  /** Está nos favoritos: mostra "Guardada" no lugar de "Já vista". */
+  guardada?: boolean;
+  /** Mostra os meses de flor. */
+  flor?: boolean;
 };
 
 export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: OpcoesLinha): HTMLLIElement {
@@ -30,7 +35,9 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
   q<HTMLElement>(li, '[data-l-popular]').textContent = p.popular;
   q<HTMLElement>(li, '[data-l-cientifico]').textContent = soCientifico(p.popular, p.cientifico) ? '' : p.cientifico;
 
+  const cuidado = seloCuidado(p.cuidado);
   const vale: Record<string, boolean> = {
+    cuidado: cuidado !== null,
     abelhas: p.abelhas,
     aves: p.aves,
     fruta: p.frutifera === true,
@@ -46,6 +53,15 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
       selo.remove();
       continue;
     }
+    if (id === 'cuidado' && cuidado) {
+      selo.title = cuidado.completo;
+      q<HTMLElement>(selo, '[data-selo-texto]').textContent = cuidado.completo;
+      q<HTMLElement>(selo, '[data-selo-rotulo]').textContent = cuidado.curto;
+    }
+    if (id === 'aves') {
+      selo.title = p.outras_aves ? 'Atrai aves' : 'Atrai beija-flores';
+      q<HTMLElement>(selo, '[data-selo-texto]').textContent = selo.title;
+    }
     if (id === 'ameacada' && p.ameacada) {
       selo.title = seloAmeacada(p.ameacada).completo;
       q<HTMLElement>(selo, '[data-selo-texto]').textContent = selo.title;
@@ -56,9 +72,21 @@ export function preencherLinha(modelo: HTMLLIElement, p: PlantaResumo, opcoes: O
       q<HTMLElement>(selo, '[data-selo-rotulo]').textContent = seloCalcada.curto;
     }
   }
+  q<HTMLElement>(li, '[data-l-tipo]').textContent = textoTipo(p.tipo);
   q<HTMLElement>(li, '[data-l-porte]').textContent = textoPorte(p.porte_m);
   q<HTMLElement>(li, '[data-l-luz]').textContent = textoLuz(p.luz);
-  if (opcoes.vista) {
+  if (opcoes.flor) {
+    const flor = q<HTMLElement>(li, '[data-l-flor]');
+    flor.textContent = `flor: ${textoMeses(p.flor ?? [])}`;
+    flor.hidden = false;
+  }
+  if (opcoes.guardada) {
+    const v = q<HTMLElement>(li, '[data-l-vista]');
+    v.hidden = false;
+    v.dataset.guardada = '';
+    v.querySelector('svg')?.remove();
+    q<HTMLElement>(li, '[data-l-vista-texto]').textContent = 'Guardada';
+  } else if (opcoes.vista) {
     li.dataset.vista = '';
     q<HTMLElement>(li, '[data-l-vista]').hidden = false;
   }

@@ -274,11 +274,18 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Folhas e frutos, principalmente os verdes, são venenosos para pessoas e animais. Plante longe de crianças, animais de estimação e gado."
+        "texto": "Folhas e frutos, principalmente os verdes, são venenosos para pessoas e animais. Plante longe de crianças, animais de estimação e gado.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       },
       {
         "tipo": "alergia",
-        "texto": "As folhas podem irritar a pele. Use luvas ao mexer na planta."
+        "texto": "As folhas podem irritar a pele. Use luvas ao mexer na planta.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "invasora_fora_da_area",

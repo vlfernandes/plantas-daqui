@@ -56,8 +56,22 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -367,7 +381,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "As sementes são tóxicas se comidas, para pessoas e animais: causam vômito e, em grande quantidade, alucinações. Não deixe crianças e bichos comerem."
+    "texto": "As sementes são tóxicas se comidas, para pessoas e animais: causam vômito e, em grande quantidade, alucinações. Não deixe crianças e bichos comerem.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "invasora_fora_da_area",

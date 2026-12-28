@@ -67,6 +67,10 @@ const TIPOS: Record<string, string> = {
 };
 const tipo = TIPOS[p.tipo] ?? p.tipo.replace(/_/g, ' ');
 
+const alertas = p.alertas.valor ?? [];
+const cuidadoPessoas = alertas.some((a) => a.para?.includes('pessoas') || a.para?.includes('remedio'));
+const petsNoAlerta = alertas.some((a) => a.para?.includes('pets'));
+
 /* ----- selos do topo: cada um leva ao dado na página, e de lá à fonte. Ameaçada e só no Brasil não têm
    dado próprio na ficha: levam direto à nota. ----- */
 const notaDe = (id: string, local: string) => {
@@ -77,21 +81,22 @@ const notaDe = (id: string, local: string) => {
 };
 const PORTARIA = 'mma-portaria-1783-2026';
 const DESTINOS = {
+  cuidado: () => ({ href: p.cuidado.includes('pessoas') || petsNoAlerta ? '#titulo-atencao' : '#titulo-pets', id: undefined }),
   // o alerta da ficha, quando há, já diz o lugar no anexo
   ameacada: () => notaDe(PORTARIA, p.alertas.citacoes.some((c) => fontes[c.fonte]?.id === PORTARIA) ? '' : `Anexo: ${p.cientifico}, ${p.ameacada}`),
   espinhos: () => ({ href: '#alerta-espinhos', id: undefined }),
   brasil: () => notaDe('flora-brasil', `${p.cientifico}: endêmica do Brasil`),
   rapido: () => ({ href: '#dado-crescimento', id: undefined }),
 };
-const destaques = selosDestaque(p).map((s) => ({ ...s, ...DESTINOS[s.id](), forte: s.id === 'ameacada' }));
+const destaques = selosDestaque(p).map((s) => ({ ...s, ...DESTINOS[s.id](), forte: s.id === 'ameacada' || s.id === 'cuidado' }));
 
 /* ----- antes de plantar (ordem da página) ----- */
-const alertas = p.alertas.valor ?? [];
 const alertaEspinhos = alertas.findIndex((a) => a.tipo === 'espinhos');
 const alertasSemDados = alertas.length === 0;
 const refAlertas = alertasSemDados ? { notas: [], primeiras: [] } : notas.citar(p.alertas.citacoes);
 const pets = f('pets');
 const toxica = campo('pets').valor === 'toxica';
+const naoToxica = campo('pets').valor === 'nao_toxica';
 const calcada = explicarCalcada(p, notas);
 const regraCalcada = textoRegraCalcada();
 
@@ -143,13 +148,19 @@ const seloCalcada = textoSeloCalcada(p);
 const selos = [
   ...destaques,
   p.abelhas && { simbolo: 'selo-abelhas', href: '#titulo-alimenta', curto: 'abelhas', completo: 'Atrai abelhas' },
-  p.aves && { simbolo: 'selo-aves', href: '#titulo-alimenta', curto: 'aves', completo: 'Atrai aves' },
+  p.aves && {
+    simbolo: 'selo-aves',
+    href: '#titulo-alimenta',
+    curto: p.outras_aves ? 'aves' : 'beija-flores',
+    completo: p.outras_aves ? 'Atrai aves' : 'Atrai beija-flores',
+  },
   p.frutifera === true && { simbolo: 'selo-fruta', href: '#titulo-alimenta', curto: 'fruta comestível', completo: 'Fruta comestível' },
   p.pets_sem_relatos && {
     simbolo: 'selo-pets',
     href: '#titulo-pets',
-    curto: 'pets: sem relatos de toxicidade',
-    completo: 'Sem relatos de toxicidade para pets nas fontes consultadas',
+    ...(naoToxica
+      ? { curto: 'pets: listada como não tóxica', completo: 'Listada como não tóxica para pets' }
+      : { curto: 'pets: sem relatos de toxicidade', completo: 'Sem relatos de toxicidade para pets nas fontes consultadas' }),
   },
   seloCalcada && { simbolo: 'selo-calcada', href: '#titulo-calcada', ...seloCalcada },
 ].filter((s): s is SeloFicha => Boolean(s));
@@ -298,7 +309,7 @@ const dados = pagina
               <ul class="alertas">
                 {alertas.map((a, i) => (
                   <li id={i === alertaEspinhos ? 'alerta-espinhos' : undefined}>
-                    <p class="rotulo">{rotuloAlerta(a.tipo)}</p>
+                    {rotuloAlerta(a.tipo) !== 'Atenção' && <p class="rotulo">{rotuloAlerta(a.tipo)}</p>}
                     <p>{a.texto}</p>
                   </li>
                 ))}
@@ -311,17 +322,28 @@ const dados = pagina
           )
         }
 
+        {
+          !cuidadoPessoas && (
+            <section class="quadro-legenda" aria-labelledby="titulo-pessoas">
+              <h3 id="titulo-pessoas" class="titulo-quadro">Pessoas</h3>
+              <p class="miolo sem-dados">Sem dados sobre partes tóxicas para pessoas</p>
+              <p class="miolo nota-regra">Não coma nem use em chá o que a ficha não diz que é comestível.</p>
+            </section>
+          )
+        }
+
         <section class:list={['quadro-legenda', 'pets', { toxica }]} aria-labelledby="titulo-pets">
           <h3 id="titulo-pets" class="titulo-quadro">
             <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-pets"></use></svg>
             Pets
           </h3>
-          <p class:list={['miolo', { 'sem-dados': pets.semDados }]}>
-            <span class="valor">{pets.texto}</span>
+          <p class:list={['miolo', { 'sem-dados': pets.semDados && !petsNoAlerta }]}>
+            <span class="valor">{pets.semDados && petsNoAlerta ? 'Há motivo para cuidado: veja Atenção' : pets.texto}</span>
             <RefNotas refs={pets} confirmado={pets.confirmado} />
           </p>
           <p class="miolo nota-regra">
             {pets.semDados && 'Ainda não há fontes suficientes para dizer se ela é tóxica para pets. '}
+            {campo('pets').valor === 'sem_relatos' && 'Isso não prova que ela não faz mal. '}
             <a href={url('/sobre/#pets')}>Como decidimos</a>
           </p>
         </section>
@@ -399,17 +421,17 @@ const dados = pagina
 
 <script>
   import { url } from '../../lib/rotas';
-  import { CHAVE_VOLTAR } from '../../lib/voltar';
+  import { CHAVE_VOLTAR, indiceAtual, passosAteALista } from '../../lib/voltar';
 
   // "Voltar à lista": se a pessoa veio de uma lista (LISTAS), volta pelo histórico — a lista
   // reabre com o mesmo lugar e as mesmas camadas. A marca é gravada no clique (lib/voltar.ts).
-  const LISTAS = ['onde/', 'arvore-na-calcada/', 'troque-por-nativa/'];
+  const LISTAS = ['onde/', 'arvore-na-calcada/', 'troque-por-nativa/', 'busca/', 'favoritos/'];
 
   function iniciar() {
     const link = document.querySelector<HTMLAnchorElement>('[data-voltar]');
     if (!link || link.dataset.pronto) return;
     link.dataset.pronto = '1';
-    let marca: { de?: string; para?: string } = {};
+    let marca: { de?: string; para?: string; indice?: number } = {};
     try {
       marca = JSON.parse(sessionStorage.getItem(CHAVE_VOLTAR) ?? '{}');
     } catch {
@@ -419,7 +441,7 @@ const dados = pagina
       if (!u) return false;
       try {
         const x = new URL(u, location.href);
-        return x.origin === location.origin && LISTAS.some((l) => x.pathname === new URL(url(l), location.href).pathname);
+        return x.origin === location.origin && (LISTAS.some((l) => x.pathname === new URL(url(l), location.href).pathname) || x.pathname.startsWith(new URL(url('nome/'), location.href).pathname));
       } catch {
         return false;
       }
@@ -431,9 +453,11 @@ const dados = pagina
     link.hidden = false;
     link.addEventListener('click', (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-      if (history.length > 1) {
+      // tocar num número de fonte cria outra entrada nesta página: volta todas de uma vez
+      const passos = veioPorMarca ? passosAteALista(marca, indiceAtual()) : null;
+      if (passos !== null) {
         e.preventDefault();
-        history.back();
+        history.go(passos);
       }
     });
   }

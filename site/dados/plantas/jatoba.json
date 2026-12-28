@@ -53,8 +53,21 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -318,6 +331,8 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
     9,
     10,
     11,
@@ -341,12 +356,20 @@
   },
   "frutificacao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 624,
@@ -447,7 +470,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Do fruto, come-se só a polpa farinhenta em volta das sementes. Trabalhadores da floresta contam que a vagem causa diarreia forte e que engolir a resina causa embriaguez."
+    "texto": "Do fruto, come-se só a polpa farinhenta em volta das sementes. Trabalhadores da floresta contam que a vagem causa diarreia forte e que engolir a resina causa embriaguez.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

@@ -31,8 +31,21 @@
  "frutifera": false,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -320,7 +333,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "As sementes são muito tóxicas para pessoas e animais, sobretudo pombos e galinhas, e podem matar. Folhas e flores também fazem mal."
+    "texto": "As sementes são muito tóxicas para pessoas e animais, sobretudo pombos e galinhas, e podem matar. Folhas e flores também fazem mal.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "invasora_fora_da_area",

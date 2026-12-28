@@ -2,15 +2,16 @@
 // Linha de legenda de uma planta: foto, nome popular, científico, selos, porte e luz.
 // É um <template>: scripts/onde.ts clona e preenche uma linha por planta (os selos que não
 // valem para a planta são removidos). Sem foto: quadro de mapa vazio, nunca imagem quebrada.
-// Dos selos de lib/selos.ts, a linha mostra só ameaçada e espinhos, por escrito: os outros dois estão nas
+// Dos selos de lib/selos.ts, a linha mostra só cuidado, ameaçada e espinhos, por escrito: os outros dois estão nas
 // camadas e na ficha.
 import { SELO_ESPINHOS } from '../lib/selos';
 
 const selos = [
+  { id: 'cuidado', texto: '', rotulo: '' }, // a quem a planta faz mal: lib/selos.ts seloCuidado
   { id: 'ameacada', texto: '', rotulo: 'Ameaçada' }, // texto com a categoria: lib/selos.ts seloAmeacada
   { id: 'espinhos', texto: SELO_ESPINHOS.completo, rotulo: SELO_ESPINHOS.curto },
   { id: 'abelhas', texto: 'Atrai abelhas' },
-  { id: 'aves', texto: 'Atrai aves' },
+  { id: 'aves', texto: '' }, // beija-flores ou outras aves: scripts/linhaPlanta.ts
   { id: 'fruta', texto: 'Frutífera' },
   { id: 'pets', texto: 'Sem relatos de toxicidade para pets nas fontes consultadas' },
   { id: 'calcada', texto: '', rotulo: '' }, // texto com a condição: lib/calcada.ts textoSeloCalcada
@@ -44,14 +45,17 @@ const selos = [
           }
         </span>
         <span class="medidas">
+          <span data-l-tipo></span>
+          <span class="ponto" aria-hidden="true">·</span>
           <span data-l-porte></span>
           <span class="ponto" aria-hidden="true">·</span>
           <span data-l-luz></span>
+          <span class="flor" data-l-flor hidden></span>
         </span>
       </span>
       <span class="vista" data-l-vista hidden>
         <svg class="selo-icone" aria-hidden="true" focusable="false"><use href="#selo-vista"></use></svg>
-        Já vista
+        <span data-l-vista-texto>Já vista</span>
       </span>
       <span class="credito" data-l-credito></span>
     </a>
@@ -170,6 +174,13 @@ const selos = [
     font-variant-numeric: tabular-nums;
     line-height: 1.2;
   }
+  .flor {
+    display: block;
+    margin-top: var(--e-1);
+  }
+  .flor[hidden] {
+    display: none;
+  }
   .ponto {
     margin-inline: 0.3em;
   }
@@ -205,6 +216,11 @@ const selos = [
   }
   .credito:empty {
     display: none;
+  }
+
+  /* Guardada não se apaga: é a que a pessoa escolheu */
+  .vista[data-guardada] {
+    background: var(--bioma-claro);
   }
 
   /* Já vista: a segunda cor da legenda — papel mais escuro, nome em tinta suave e o rótulo */

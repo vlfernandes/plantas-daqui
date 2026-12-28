@@ -213,10 +213,12 @@
   },
   "floracao_meses": {
     "valor": [
+      3,
       4,
       5,
       6,
-      7
+      7,
+      9
     ],
     "citacoes": [
       {
@@ -232,13 +234,16 @@
         "local": "ficha técnica 'Amburana': abril a junho (São Paulo)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
+      7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -258,7 +263,7 @@
         "local": "listas de setembro e outubro (PDF p. 21 e 23): frutos e sementes maduros no Pantanal"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -316,7 +321,10 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não consuma a casca mofada: o mofo pode formar uma substância que causa hemorragia grave."
+        "texto": "Não consuma a casca mofada: o mofo pode formar uma substância que causa hemorragia grave.",
+        "para": [
+          "remedio"
+        ]
       },
       {
         "tipo": "outro",

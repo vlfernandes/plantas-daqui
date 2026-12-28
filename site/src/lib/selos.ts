@@ -33,11 +33,20 @@ export const SELO_ESPINHOS: SeloTexto = { simbolo: 'selo-espinhos', curto: 'espi
 export const SELO_BRASIL: SeloTexto = { simbolo: 'selo-brasil', curto: 'só existe no Brasil', completo: 'Só existe no Brasil' };
 export const SELO_RAPIDO: SeloTexto = { simbolo: 'selo-rapido', curto: 'cresce rápido', completo: 'Cresce rápido' };
 
-export type SeloDestaque = SeloTexto & { id: 'ameacada' | 'espinhos' | 'brasil' | 'rapido' };
+/** Só com alerta citado; a falta do selo não quer dizer que a planta não faz mal. */
+export function seloCuidado(cuidado: PlantaResumo['cuidado']): SeloTexto | null {
+  if (cuidado.length === 0) return null;
+  const quem = cuidado.length === 2 ? 'pessoas e pets' : cuidado[0];
+  return { simbolo: 'selo-cuidado', curto: `cuidado: ${quem}`, completo: `Pode fazer mal a ${quem}: a ficha diz como` };
+}
+
+export type SeloDestaque = SeloTexto & { id: 'cuidado' | 'ameacada' | 'espinhos' | 'brasil' | 'rapido' };
 
 /** Os que valem para a planta, em ordem de importância. */
-export function selosDestaque(p: Pick<PlantaResumo, 'ameacada' | 'endemica' | 'espinhos' | 'cresce_rapido'>): SeloDestaque[] {
+export function selosDestaque(p: Pick<PlantaResumo, 'cuidado' | 'ameacada' | 'endemica' | 'espinhos' | 'cresce_rapido'>): SeloDestaque[] {
+  const cuidado = seloCuidado(p.cuidado);
   const s: (SeloDestaque | false)[] = [
+    cuidado !== null && { id: 'cuidado', ...cuidado },
     p.ameacada !== null && { id: 'ameacada', ...seloAmeacada(p.ameacada) },
     p.espinhos && { id: 'espinhos', ...SELO_ESPINHOS },
     p.endemica && { id: 'brasil', ...SELO_BRASIL },

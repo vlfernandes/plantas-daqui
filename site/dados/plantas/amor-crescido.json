@@ -37,8 +37,25 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -322,7 +339,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não achamos fonte sobre cães e gatos para esta espécie, mas a beldroega comum (Portulaca oleracea), do mesmo gênero, consta como tóxica para eles."
+    "texto": "Não achamos fonte sobre cães e gatos para esta espécie, mas a beldroega comum (Portulaca oleracea), do mesmo gênero, consta como tóxica para eles.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "uma_fonte",

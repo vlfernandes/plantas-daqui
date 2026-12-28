@@ -30,8 +30,23 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  2,
+  4,
+  5,
+  6,
+  7,
+  8,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -257,7 +272,11 @@
    },
    {
     "tipo": "outro",
-    "texto": "Tóxica se mastigada: os lírios-da-paz têm cristais de oxalato de cálcio, que irritam e incham a boca de pessoas, cães e gatos."
+    "texto": "Tóxica se mastigada: os lírios-da-paz têm cristais de oxalato de cálcio, que irritam e incham a boca de pessoas, cães e gatos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "outro",

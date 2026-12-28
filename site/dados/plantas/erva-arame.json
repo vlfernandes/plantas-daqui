@@ -33,8 +33,14 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -305,7 +311,10 @@
    },
    {
     "tipo": "alergia",
-    "texto": "Há registro antigo de irritação na pele causada por esta planta."
+    "texto": "Há registro antigo de irritação na pele causada por esta planta.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

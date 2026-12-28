@@ -30,8 +30,27 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -220,12 +239,17 @@
     1,
     2,
     3,
+    4,
+    5,
+    6,
+    7,
     8,
     9,
     10,
+    11,
     12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 1672,
@@ -247,9 +271,16 @@
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 2109,
@@ -326,7 +357,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Não tome o óleo por conta própria: num teste com ratos não houve intoxicação, mas apareceu inflamação no fígado, sinal de possível risco."
+    "texto": "Não tome o óleo por conta própria: num teste com ratos não houve intoxicação, mas apareceu inflamação no fígado, sinal de possível risco.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

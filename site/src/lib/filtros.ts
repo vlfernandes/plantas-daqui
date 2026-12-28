@@ -9,13 +9,19 @@ export { LARGURA_MIN_CALCADA_M, LARGURAS, passaCalcada, type Calcada } from './c
 export type Porte = 'pequeno' | 'medio' | 'grande';
 
 export type Camadas = {
+  /** arvore, arbusto, palmeira, trepadeira, erva ou cacto_suculenta. */
+  tipo?: string;
   porte?: Porte;
   luz?: string;
   /** true = vai em vaso (vaso ou ambos); false = vai no chão (chão ou ambos). */
   vaso?: boolean;
   frutifera?: boolean;
   abelhas?: boolean;
-  aves?: boolean;
+  /** Beija-flor visita a flor; as outras aves vêm pela flor, pela fruta ou pela semente. */
+  beija_flor?: boolean;
+  outras_aves?: boolean;
+  /** Mês (1–12) em que há flor. */
+  flor?: number;
   /** Sem relatos de toxicidade para pets nas fontes consultadas. */
   pets?: boolean;
   rapido?: boolean;
@@ -27,6 +33,7 @@ export type Camadas = {
 
 /** Limites do porte (PORTE_PEQUENO_M, PORTE_MEDIO_M) vêm de calcada.ts, conferidos contra ficha.py. */
 
+export const TIPOS: readonly string[] = ['arvore', 'arbusto', 'palmeira', 'trepadeira', 'erva', 'cacto_suculenta'];
 export const PORTES: readonly Porte[] = ['pequeno', 'medio', 'grande'];
 export const LUZES: readonly string[] = ['sol_pleno', 'meia_sombra', 'sombra'];
 
@@ -38,6 +45,8 @@ function passaPorte(porte: number | null, faixa: Porte): boolean {
 }
 
 function passa(p: PlantaResumo, c: Camadas): boolean {
+  if (c.tipo && p.tipo !== c.tipo) return false;
+  if (c.flor && !(p.flor?.includes(c.flor) ?? false)) return false;
   if (c.porte && !passaPorte(p.porte_m, c.porte)) return false;
   if (c.luz && !(p.luz?.includes(c.luz) ?? false)) return false;
   if (c.vaso !== undefined) {
@@ -46,7 +55,8 @@ function passa(p: PlantaResumo, c: Camadas): boolean {
   }
   if (c.frutifera && p.frutifera !== true) return false;
   if (c.abelhas && !p.abelhas) return false;
-  if (c.aves && !p.aves) return false;
+  if (c.beija_flor && !p.beija_flor) return false;
+  if (c.outras_aves && !p.outras_aves) return false;
   if (c.pets && !p.pets_sem_relatos) return false;
   if (c.rapido && !p.cresce_rapido) return false;
   if (c.endemica && !p.endemica) return false;
@@ -71,12 +81,15 @@ export function contar(plantas: readonly PlantaResumo[], camadas: Camadas, mais:
 /** Quantas camadas filtram de fato (booleanas false não contam; vaso false conta: é "no chão"). */
 export function camadasLigadas(c: Camadas): number {
   return [
+    c.tipo,
+    c.flor,
     c.porte,
     c.luz,
     c.vaso !== undefined ? true : undefined,
     c.frutifera || undefined,
     c.abelhas || undefined,
-    c.aves || undefined,
+    c.beija_flor || undefined,
+    c.outras_aves || undefined,
     c.pets || undefined,
     c.rapido || undefined,
     c.endemica || undefined,
@@ -90,13 +103,15 @@ export function camadasLigadas(c: Camadas): number {
 /** Camadas + as respostas da calçada, que podem estar pela metade (aí não filtram). */
 export type EstadoFiltro = { camadas: Camadas; fio?: boolean; largura?: number };
 
-export const BOOLEANAS = ['frutifera', 'abelhas', 'aves', 'pets', 'rapido', 'endemica', 'ameacada'] as const;
+export const BOOLEANAS = ['frutifera', 'abelhas', 'beija_flor', 'outras_aves', 'pets', 'rapido', 'endemica', 'ameacada'] as const;
 
 export function escreverFiltro(e: EstadoFiltro): string {
   const c = e.camadas;
   const fio = c.calcada?.temFio ?? e.fio;
   const largura = c.calcada?.largura ?? e.largura;
   const t: string[] = [];
+  if (c.tipo) t.push(`tipo-${c.tipo}`);
+  if (c.flor) t.push(`flor-${c.flor}`);
   if (c.porte) t.push(`porte-${c.porte}`);
   if (c.luz) t.push(`luz-${c.luz}`);
   if (c.vaso !== undefined) t.push(c.vaso ? 'vaso' : 'chao');
@@ -111,7 +126,13 @@ export function lerFiltro(f: string | null | undefined): Required<Pick<EstadoFil
   let fio: boolean | undefined;
   let largura: number | undefined;
   for (const t of (f ?? '').split(',')) {
-    if (t.startsWith('porte-')) {
+    if (t.startsWith('tipo-')) {
+      const v = t.slice(5);
+      if (TIPOS.includes(v)) camadas.tipo = v;
+    } else if (t.startsWith('flor-')) {
+      const v = Number(t.slice(5));
+      if (Number.isInteger(v) && v >= 1 && v <= 12) camadas.flor = v;
+    } else if (t.startsWith('porte-')) {
       const v = t.slice(6) as Porte;
       if (PORTES.includes(v)) camadas.porte = v;
     } else if (t.startsWith('luz-')) {

@@ -51,8 +51,19 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -353,7 +364,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não coma as castanhas cruas: em um teste, a maioria dos ratos alimentados com elas morreu em poucos dias. Há quem as coma torradas, mas as fontes não concordam sobre a segurança."
+    "texto": "Não coma as castanhas cruas: em um teste, a maioria dos ratos alimentados com elas morreu em poucos dias. Há quem as coma torradas, mas as fontes não concordam sobre a segurança.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

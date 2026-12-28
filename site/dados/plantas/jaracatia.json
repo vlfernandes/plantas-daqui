@@ -47,8 +47,22 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 6,
@@ -364,11 +378,17 @@
    },
    {
     "tipo": "outro",
-    "texto": "Coma o fruto só bem maduro ou assado: o leite do fruto cru é cáustico e irrita os lábios."
+    "texto": "Coma o fruto só bem maduro ou assado: o leite do fruto cru é cáustico e irrita os lábios.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Não exagere no fruto: o extrato dado a camundongos por 28 dias deixou sinais de dano ao fígado, e os autores avisam que comer muito, ou por muito tempo, pode fazer mal."
+    "texto": "Não exagere no fruto: o extrato dado a camundongos por 28 dias deixou sinais de dano ao fígado, e os autores avisam que comer muito, ou por muito tempo, pode fazer mal.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

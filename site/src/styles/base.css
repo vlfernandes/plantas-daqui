@@ -156,7 +156,7 @@ svg {
   position: absolute;
   left: var(--e-3);
   top: var(--e-3);
-  z-index: 10;
+  z-index: 30; /* acima do cabeçalho e da barra (20) */
   display: inline-flex;
   align-items: center;
   min-height: var(--alvo);

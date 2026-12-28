@@ -30,8 +30,21 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -191,10 +204,13 @@
   },
   "floracao_meses": {
    "valor": [
+    7,
     8,
-    9
+    9,
+    10,
+    11
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 2109,
@@ -249,7 +265,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "As sementes cruas liberam uma substância venenosa (cianeto) e não devem ser comidas por pessoas nem por animais."
+    "texto": "As sementes cruas liberam uma substância venenosa (cianeto) e não devem ser comidas por pessoas nem por animais.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "outro",
@@ -257,7 +277,10 @@
    },
    {
     "tipo": "alergia",
-    "texto": "O látex, o leite branco da planta, pode causar alergia."
+    "texto": "O látex, o leite branco da planta, pode causar alergia.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

@@ -32,8 +32,21 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -236,6 +249,8 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    8,
     9,
     10,
     11,
@@ -328,7 +343,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Tem partes tóxicas (seiva, raízes, folhas, sementes e frutos verdes) e não é para comer. Os frutos também podem fazer mal ao gado."
+    "texto": "Tem partes tóxicas (seiva, raízes, folhas, sementes e frutos verdes) e não é para comer. Os frutos também podem fazer mal ao gado.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

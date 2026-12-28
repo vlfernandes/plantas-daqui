@@ -30,8 +30,28 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -263,11 +283,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não coma: todas as partes da planta são levemente tóxicas. Plantas deste grupo têm licorina, que pode causar vômito, diarreia e convulsões em pessoas e animais. Deixe longe de crianças e bichos."
+    "texto": "Não coma: todas as partes da planta são levemente tóxicas. Plantas deste grupo têm licorina, que pode causar vômito, diarreia e convulsões em pessoas e animais. Deixe longe de crianças e bichos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "A seiva pode irritar a pele; use luvas ao mexer na planta."
+    "texto": "A seiva pode irritar a pele; use luvas ao mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

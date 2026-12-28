@@ -32,8 +32,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -299,7 +306,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Todas as partes são tóxicas: engolir qualquer uma pode causar falência dos rins sem volta. Não use em chá nem como remédio caseiro."
+    "texto": "Todas as partes são tóxicas: engolir qualquer uma pode causar falência dos rins sem volta. Não use em chá nem como remédio caseiro.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

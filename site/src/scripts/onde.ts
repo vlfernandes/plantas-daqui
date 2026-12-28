@@ -1,6 +1,6 @@
 // /onde/: município (?m=) + bioma (?b=) → curadas do estado + bioma, com camadas (?f=).
 // Também aceita ?cep= (formulário do início sem JS): resolve aqui e troca a URL por ?m=&b=.
-import { lembrarBioma, vistos } from '../lib/aparelho';
+import { favoritos, lembrarBioma, vistos } from '../lib/aparelho';
 import { slugBioma } from '../lib/biomas';
 import { FAIXAS_LARGURA, LARGURA_MIN_CALCADA_M, metros } from '../lib/calcada';
 import { carregarJson } from '../lib/dados';
@@ -60,7 +60,7 @@ function iniciar() {
   const vazioCamadasTexto = q<HTMLElement>(raiz, '[data-r-vazio-camadas-texto]');
   const limparVazio = q<HTMLButtonElement>(raiz, '[data-r-limpar]');
   const catalogo = q<HTMLAnchorElement>(raiz, '[data-r-catalogo]');
-  const mudas = q<HTMLAnchorElement>(raiz, '[data-r-mudas]');
+  const mudas = [...raiz.querySelectorAll<HTMLAnchorElement>('[data-r-mudas], [data-r-mudas-topo]')];
   const catalogo2 = q<HTMLAnchorElement>(raiz, '[data-r-catalogo-2]');
 
   const detalhes = q<HTMLDetailsElement>(raiz, '[data-camadas]');
@@ -69,6 +69,7 @@ function iniciar() {
   const calcadaTexto = q<HTMLElement>(raiz, '[data-c-calcada]');
   const desligarCalcada = q<HTMLButtonElement>(raiz, '[data-c-desligar-calcada]');
   const limpar = q<HTMLButtonElement>(raiz, '[data-c-limpar]');
+  const verLista = q<HTMLButtonElement>(raiz, '[data-c-ver]');
   const contadores = [...formCamadas.querySelectorAll<HTMLElement>('[data-n]')];
 
   const tpl = document.querySelector<HTMLTemplateElement>('template[data-tpl-linha]');
@@ -263,6 +264,10 @@ function iniciar() {
   function lerFormCamadas(): EstadoFiltro {
     const fd = new FormData(formCamadas);
     const c: Camadas = {};
+    const tipo = fd.get('tipo');
+    if (tipo) c.tipo = String(tipo);
+    const flor = Number(fd.get('flor'));
+    if (flor) c.flor = flor;
     const porte = fd.get('porte');
     if (porte) c.porte = porte as Porte;
     const luz = fd.get('luz');
@@ -280,7 +285,9 @@ function iniciar() {
 
   function escreverFormCamadas() {
     const c = filtro.camadas;
+    formCamadas.querySelector<HTMLSelectElement>('select[name="flor"]')!.value = c.flor ? String(c.flor) : '';
     const valores: Record<string, string> = {
+      tipo: c.tipo ?? '',
       porte: c.porte ?? '',
       luz: c.luz ?? '',
       vaso: c.vaso === undefined ? '' : c.vaso ? 'vaso' : 'chao',
@@ -297,6 +304,13 @@ function iniciar() {
     filtro = lerFormCamadas();
     desenhar();
     escreverUrl();
+  });
+
+  // No celular a lista está abaixo dos filtros: fecha o painel e mostra o que ficou.
+  verLista.addEventListener('click', () => {
+    detalhes.open = false;
+    contagem.focus({ preventScroll: true });
+    detalhes.scrollIntoView({ block: 'start', behavior: 'instant' });
   });
 
   function limparCamadas(focoEm?: HTMLElement) {
@@ -332,7 +346,8 @@ function iniciar() {
 
   function desenharCamadas(visiveis: number) {
     const n = camadasLigadas(filtro.camadas);
-    ligadasEl.textContent = n === 0 ? '' : n === 1 ? '1 ligada' : `${n} ligadas`;
+    ligadasEl.textContent = n === 0 ? '' : n === 1 ? '1 ligado' : `${n} ligados`;
+    verLista.textContent = visiveis === 0 ? 'Nenhuma planta' : visiveis === 1 ? 'Ver a planta' : `Ver as ${visiveis} plantas`;
     limpar.setAttribute('aria-disabled', String(n === 0 && filtro.fio === undefined && filtro.largura === undefined));
 
     for (const el of contadores) {
@@ -350,24 +365,26 @@ function iniciar() {
     desligarCalcada.hidden = !metade;
     calcadaTexto.toggleAttribute('data-ligada', Boolean(calcada));
     if (!calcada) {
-      calcadaTexto.textContent = 'Responda as duas para ligar a camada.';
+      calcadaTexto.textContent = 'Responda as duas para filtrar.';
     } else if (calcada.largura < LARGURA_MIN_CALCADA_M) {
       calcadaTexto.textContent = `Com menos de ${metros(LARGURA_MIN_CALCADA_M)} m, nenhuma árvore: a calçada precisa ficar livre para quem anda.`;
     } else {
       const faixa = FAIXAS_LARGURA[calcada.largura] ?? `${metros(calcada.largura)} m`;
-      calcadaTexto.textContent = `${calcada.temFio ? 'Com fio' : 'Sem fio'}, calçada de ${faixa}: ${plantas(visiveis)} com as camadas ligadas.`;
+      calcadaTexto.textContent = `${calcada.temFio ? 'Com fio' : 'Sem fio'}, calçada de ${faixa}: ${plantas(visiveis)} com os filtros ligados.`;
     }
   }
 
   /* ---------- lista ---------- */
 
-  function linha(p: PlantaResumo, jaVistas: Set<string>): HTMLLIElement {
+  function linha(p: PlantaResumo, jaVistas: Set<string>, guardadas: Set<string>): HTMLLIElement {
     // ?b=: a ficha se tinge do bioma da região de onde a pessoa veio
     return preencherLinha(modelo, p, {
       href: `${url(`planta/${p.slug}/`)}?b=${slugBioma(bioma!)}`,
       // Calçada: com a camada ligada, só quem cabe na calçada da pessoa.
       calcada: filtro.camadas.calcada,
       vista: jaVistas.has(p.slug),
+      guardada: guardadas.has(p.slug),
+      flor: filtro.camadas.flor !== undefined,
     });
   }
 
@@ -406,21 +423,22 @@ function iniciar() {
     rTotal.textContent = plantas(total);
     const busca = url(`busca/?b=${slug}`);
     catalogo.href = busca;
-    mudas.hash = m.uf.toLowerCase();
+    for (const a of mudas) a.hash = m.uf.toLowerCase();
     catalogo2.href = busca;
 
     const visiveis = filtrar(regiao, filtro.camadas);
     const ligadas = camadasLigadas(filtro.camadas);
     const jaVistas = new Set(vistos());
+    const guardadas = new Set(favoritos());
     const visConfirmadas = visiveis.filter((p) => confirmadas.has(p.slug));
     const visOutras = visiveis.filter((p) => !confirmadas.has(p.slug));
-    lista.replaceChildren(...visConfirmadas.map((p) => linha(p, jaVistas)));
-    listaOutras.replaceChildren(...visOutras.map((p) => linha(p, jaVistas)));
+    lista.replaceChildren(...visConfirmadas.map((p) => linha(p, jaVistas, guardadas)));
+    listaOutras.replaceChildren(...visOutras.map((p) => linha(p, jaVistas, guardadas)));
     divisor.hidden = visOutras.length === 0;
 
     lateral.hidden = total === 0;
     contagem.textContent =
-      total === 0 ? '' : ligadas === 0 ? `Todas as ${plantas(total)}` : `${visiveis.length} de ${plantas(total)} com as camadas ligadas`;
+      total === 0 ? '' : ligadas === 0 ? `Todas as ${plantas(total)}` : `${visiveis.length} de ${plantas(total)} com os filtros ligados`;
 
     // Região vazia: o que existe no catálogo e os outros biomas do município.
     vazioRegiao.hidden = total > 0;
@@ -452,7 +470,7 @@ function iniciar() {
 
     // Nada passa nas camadas: diferente de região vazia.
     vazioCamadas.hidden = !(total > 0 && visiveis.length === 0);
-    vazioCamadasTexto.textContent = `${total === 1 ? 'A planta desta região não passa' : `Nenhuma das ${total} plantas desta região passa`} ${ligadas === 1 ? 'na camada ligada' : `nas ${ligadas} camadas ligadas`}. Planta sem dado num campo não passa na camada dele. Desligue alguma camada ou limpe todas.`;
+    vazioCamadasTexto.textContent = `${total === 1 ? 'A planta desta região não passa' : `Nenhuma das ${total} plantas desta região passa`} ${ligadas === 1 ? 'no filtro ligado' : `nos ${ligadas} filtros ligados`}. Planta sem dado num campo não passa no filtro dele. Desligue algum ou limpe todos.`;
 
     catalogo.hidden = total === 0;
     desenharCamadas(visiveis.length);

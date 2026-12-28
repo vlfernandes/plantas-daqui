@@ -50,8 +50,21 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  1
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -334,7 +347,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O que se come é o fruto, ao natural ou em suco. O látex da casca quebra os dentes e mancha carros."
+    "texto": "O que se come é o fruto, ao natural ou em suco. O látex da casca quebra os dentes e mancha carros.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

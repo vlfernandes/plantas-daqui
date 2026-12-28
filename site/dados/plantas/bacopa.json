@@ -34,8 +34,25 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -280,7 +297,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "É vendida como suplemento, mas o Manual MSD não recomenda o uso: pode causar enjoo, diarreia e dor de estômago e atrapalhar outros remédios. Grávidas devem evitar."
+    "texto": "É vendida como suplemento, mas o Manual MSD não recomenda o uso: pode causar enjoo, diarreia e dor de estômago e atrapalhar outros remédios. Grávidas devem evitar.",
+    "para": [
+     "remedio"
+    ]
    },
    {
     "tipo": "invasora_fora_da_area",

@@ -39,8 +39,24 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -308,7 +324,11 @@
    },
    {
     "tipo": "outro",
-    "texto": "A semente é venenosa, segundo um livro da Embrapa e uma base de dados da FAO, que fala em mamíferos. Outras fontes dizem que a planta não é tóxica."
+    "texto": "A semente é venenosa, segundo um livro da Embrapa e uma base de dados da FAO, que fala em mamíferos. Outras fontes dizem que a planta não é tóxica.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

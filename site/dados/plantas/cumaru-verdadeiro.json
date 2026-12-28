@@ -31,8 +31,19 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -300,7 +311,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Não coma as sementes por conta própria: elas têm muita cumarina, substância que pode fazer mal à saúde."
+    "texto": "Não coma as sementes por conta própria: elas têm muita cumarina, substância que pode fazer mal à saúde.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

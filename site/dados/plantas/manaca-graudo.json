@@ -29,8 +29,20 @@
  "frutifera": false,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -338,11 +350,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Toda a planta é tóxica para pessoas e animais, principalmente os frutos. Se um cão ou gato comer, pode ter tremores e convulsões. Mantenha longe de crianças e bichos."
+    "texto": "Toda a planta é tóxica para pessoas e animais, principalmente os frutos. Se um cão ou gato comer, pode ter tremores e convulsões. Mantenha longe de crianças e bichos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "Pode irritar a pele. Use luvas ao podar ou mexer na planta."
+    "texto": "Pode irritar a pele. Use luvas ao podar ou mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

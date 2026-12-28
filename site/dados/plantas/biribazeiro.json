@@ -43,8 +43,27 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -278,11 +297,18 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
     6,
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ],
    "confianca": "uma_fonte",
    "citacoes": [
@@ -299,7 +325,13 @@
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
    "confianca": "uma_fonte",
    "citacoes": [
@@ -364,7 +396,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Não coma as sementes: as plantas deste gênero têm substâncias tóxicas (acetogeninas), e o extrato das sementes de um araticum parente fez mal ao fígado de camundongos."
+    "texto": "Não coma as sementes: as plantas deste gênero têm substâncias tóxicas (acetogeninas), e o extrato das sementes de um araticum parente fez mal ao fígado de camundongos.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

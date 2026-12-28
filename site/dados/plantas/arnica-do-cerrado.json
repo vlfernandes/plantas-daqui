@@ -29,8 +29,22 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -207,9 +221,14 @@
     1,
     2,
     3,
-    10
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 1669,
@@ -305,7 +324,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Em teste com camundongos, o extrato das folhas causou alterações no fígado, nos rins e em outros órgãos. Os autores pedem cautela ao tomar a planta como remédio."
+    "texto": "Em teste com camundongos, o extrato das folhas causou alterações no fígado, nos rins e em outros órgãos. Os autores pedem cautela ao tomar a planta como remédio.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

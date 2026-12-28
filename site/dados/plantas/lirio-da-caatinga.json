@@ -36,8 +36,23 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -245,6 +260,8 @@
    "valor": [
     1,
     2,
+    3,
+    9,
     10,
     11,
     12
@@ -326,7 +343,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não coma: os lírios-da-chuva, grupo desta planta, têm substância venenosa nos bulbos e em outras partes. Deixe longe de crianças e animais."
+    "texto": "Não coma: os lírios-da-chuva, grupo desta planta, têm substância venenosa nos bulbos e em outras partes. Deixe longe de crianças e animais.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    }
   ],
   "confianca": "uma_fonte",

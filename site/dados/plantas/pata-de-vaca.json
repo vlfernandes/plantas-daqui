@@ -33,8 +33,22 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 0,
@@ -246,10 +260,13 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    9,
     10,
     11,
-    12,
-    1
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -269,11 +286,15 @@
   },
   "frutificacao_meses": {
    "valor": [
+    4,
     5,
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -329,11 +350,17 @@
    },
    {
     "tipo": "outro",
-    "texto": "A raiz é venenosa."
+    "texto": "A raiz é venenosa.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "O chá das folhas é de uso popular contra diabetes, mas não substitui o remédio do tratamento. Há registro de reação alérgica grave e de produtos vendidos misturados com outras plantas."
+    "texto": "O chá das folhas é de uso popular contra diabetes, mas não substitui o remédio do tratamento. Há registro de reação alérgica grave e de produtos vendidos misturados com outras plantas.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

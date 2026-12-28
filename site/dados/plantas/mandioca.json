@@ -40,8 +40,15 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -294,19 +301,31 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Nunca coma mandioca crua, nem a casca. Isso vale para a mansa e para a brava: ela solta ácido cianídrico, um veneno que pode matar. As folhas da maioria das variedades, mansas ou bravas, também têm muito veneno."
+    "texto": "Nunca coma mandioca crua, nem a casca. Isso vale para a mansa e para a brava: ela solta ácido cianídrico, um veneno que pode matar. As folhas da maioria das variedades, mansas ou bravas, também têm muito veneno.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Não dá para separar a mansa da brava pela aparência. O gosto e o nome popular também não garantem: plantas chamadas de mansas já deram resultado de brava em laboratório. Só a análise em laboratório dá certeza. Plante apenas ramas de variedade de mesa, de origem conhecida, e na dúvida não coma."
+    "texto": "Não dá para separar a mansa da brava pela aparência. O gosto e o nome popular também não garantem: plantas chamadas de mansas já deram resultado de brava em laboratório. Só a análise em laboratório dá certeza. Plante apenas ramas de variedade de mesa, de origem conhecida, e na dúvida não coma.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Mesmo a mansa só se come sem a casca e a entrecasca e bem cozida. Cozinhar em casa não torna a brava segura: ela só é usada depois de processada, como na farinha."
+    "texto": "Mesmo a mansa só se come sem a casca e a entrecasca e bem cozida. Cozinhar em casa não torna a brava segura: ela só é usada depois de processada, como na farinha.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Não dê raiz fresca de mandioca brava nem folhas frescas de nenhuma mandioca aos animais: pode intoxicar."
+    "texto": "Não dê raiz fresca de mandioca brava nem folhas frescas de nenhuma mandioca aos animais: pode intoxicar.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

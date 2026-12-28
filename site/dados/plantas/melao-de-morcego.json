@@ -55,8 +55,27 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -305,7 +324,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não coma o fruto maduro, que fica preto: ele é um laxante forte e pode dar diarreia. As fontes não concordam sobre o fruto verde, por isso o site não o indica para comer."
+    "texto": "Não coma o fruto maduro, que fica preto: ele é um laxante forte e pode dar diarreia. As fontes não concordam sobre o fruto verde, por isso o site não o indica para comer.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

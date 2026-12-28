@@ -212,6 +212,8 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
       9,
       10,
       11,
@@ -235,10 +237,18 @@
   },
   "frutificacao_meses": {
     "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -258,7 +268,7 @@
         "local": "p. 1059 (PDF p. 1060): colheita de maio a setembro no Acre e de agosto a novembro no Pará"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -340,7 +350,10 @@
       },
       {
         "tipo": "outro",
-        "texto": "Do fruto, come-se só a polpa farinhenta em volta das sementes. Trabalhadores da floresta contam que a vagem causa diarreia forte e que engolir a resina causa embriaguez."
+        "texto": "Do fruto, come-se só a polpa farinhenta em volta das sementes. Trabalhadores da floresta contam que a vagem causa diarreia forte e que engolir a resina causa embriaguez.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "outro",

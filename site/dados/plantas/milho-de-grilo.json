@@ -42,8 +42,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -283,11 +290,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Todas as partes, inclusive os frutos, são tóxicas para pessoas e animais se ingeridas."
+    "texto": "Todas as partes, inclusive os frutos, são tóxicas para pessoas e animais se ingeridas.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "A seiva pode irritar a pele. A fonte recomenda luvas e roupa que proteja ao mexer na planta."
+    "texto": "A seiva pode irritar a pele. A fonte recomenda luvas e roupa que proteja ao mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

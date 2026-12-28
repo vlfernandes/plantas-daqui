@@ -64,17 +64,21 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
           Plantas com ficha que a Flora e Funga do Brasil registra no seu estado e no seu bioma.{' '}
           <a href={url('/')}>Trocar o lugar</a>
         </p>
+        <p class="explica">
+          <a href={url('mudas/')} data-r-mudas-topo>Onde conseguir mudas</a>
+        </p>
       </header>
 
       <div class="abas" role="tablist" aria-label="Biomas do município" data-r-abas hidden></div>
 
       <div class="painel" id="painel-bioma" data-r-painel>
         <aside class="lateral">
+          <a class="pular-filtros" href="#lista">Pular os filtros</a>
           <Camadas />
         </aside>
 
         <div class="lista-quadro">
-          <p class="contagem rotulo" role="status" aria-live="polite" data-r-contagem></p>
+          <p class="contagem rotulo" id="lista" tabindex="-1" role="status" aria-live="polite" data-r-contagem></p>
           <ol class="lista" data-r-lista></ol>
           <h2 class="divisor rotulo" data-r-divisor hidden>{TEXTO_OUTRAS}</h2>
           <ol class="lista" data-r-lista-outras></ol>
@@ -86,10 +90,10 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
           </div>
 
           <div class="vazio" data-r-vazio-camadas hidden>
-            <h2>Nenhuma planta passa em todas as camadas</h2>
+            <h2>Nenhuma planta passa em todos os filtros</h2>
             <p data-r-vazio-camadas-texto></p>
             <ul class="saidas">
-              <li><button type="button" class="acao" data-r-limpar>Limpar camadas</button></li>
+              <li><button type="button" class="acao" data-r-limpar>Limpar filtros</button></li>
               <li><a data-r-catalogo-2 href={url('busca/')}>Ver as nativas do bioma no catálogo</a></li>
             </ul>
           </div>
@@ -273,7 +277,25 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
     background: var(--papel-claro);
     min-width: 0;
   }
+  .pular-filtros {
+    display: flex;
+    align-items: center;
+    min-height: var(--alvo);
+    padding-inline: var(--e-4);
+    background: var(--bioma-forte);
+    color: #fff;
+    font-weight: 700;
+  }
+  .pular-filtros:not(:focus-visible) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
   .contagem {
+    scroll-margin-top: calc(var(--topo-livre) + var(--e-4));
     max-width: none;
     padding: var(--e-2) var(--e-4);
     border-bottom: var(--fio);

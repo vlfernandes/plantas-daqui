@@ -26,8 +26,18 @@
  "frutifera": true,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -317,7 +327,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Os pelinhos da casca do fruto podem coçar e irritar a pele: lave bem os frutos em água corrente."
+    "texto": "Os pelinhos da casca do fruto podem coçar e irritar a pele: lave bem os frutos em água corrente.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

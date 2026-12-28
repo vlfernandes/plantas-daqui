@@ -48,8 +48,28 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 6,
@@ -363,11 +383,17 @@
    },
    {
     "tipo": "outro",
-    "texto": "Contém substâncias tóxicas. Nunca coma os frutos crus: as fontes só registram o consumo em conserva ou cozidos, e frutos verdes de plantas deste gênero podem fazer mal. Não use por muito tempo seguido, nem em chá, porque pode intoxicar. O uso não é considerado seguro para crianças e é desaconselhado para gestantes."
+    "texto": "Contém substâncias tóxicas. Nunca coma os frutos crus: as fontes só registram o consumo em conserva ou cozidos, e frutos verdes de plantas deste gênero podem fazer mal. Não use por muito tempo seguido, nem em chá, porque pode intoxicar. O uso não é considerado seguro para crianças e é desaconselhado para gestantes.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Mantenha longe de cães e gatos: a ASPCA, entidade americana de proteção animal, lista as plantas deste gênero (Solanum) como tóxicas para eles. O gado também já se intoxicou com a jurubeba, com danos no sistema nervoso."
+    "texto": "Mantenha longe de cães e gatos: a ASPCA, entidade americana de proteção animal, lista as plantas deste gênero (Solanum) como tóxicas para eles. O gado também já se intoxicou com a jurubeba, com danos no sistema nervoso.",
+    "para": [
+     "pets"
+    ]
    },
    {
     "tipo": "outro",

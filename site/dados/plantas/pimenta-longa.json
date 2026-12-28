@@ -54,8 +54,12 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -295,7 +299,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Tem uso popular como remédio, mas há registro de que as raízes são tóxicas."
+    "texto": "Tem uso popular como remédio, mas há registro de que as raízes são tóxicas.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

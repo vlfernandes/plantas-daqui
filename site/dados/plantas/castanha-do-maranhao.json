@@ -38,8 +38,18 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 1,
@@ -303,7 +313,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Coma as castanhas torradas, não cruas: em um teste, ratos alimentados com sementes de uma parente próxima, a munguba (Pachira aquatica), morreram."
+    "texto": "Coma as castanhas torradas, não cruas: em um teste, ratos alimentados com sementes de uma parente próxima, a munguba (Pachira aquatica), morreram.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

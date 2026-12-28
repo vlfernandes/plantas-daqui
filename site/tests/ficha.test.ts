@@ -44,13 +44,16 @@ describe('formatarCampo', () => {
     expect(t.texto).toBe('tóxica para pets');
     expect(t.notas).toEqual([1]);
     const s = formatarCampo('pets', campo('sem_relatos', [3, 4], 'confirmado'));
-    expect(s.texto).toBe('sem relatos de toxicidade para pets nas fontes consultadas');
+    expect(s.texto).toBe('não aparece nas listas de plantas tóxicas consultadas');
+    expect(s.confirmado).toBe(false); // estar fora das listas não é confirmação
+    const n = formatarCampo('pets', campo('nao_toxica', [3, 4], 'confirmado'));
+    expect([n.texto, n.confirmado]).toEqual(['listada como não tóxica para pets', true]);
     expect(s.texto).not.toMatch(/segur/i);
     expect(s.notas).toEqual([1, 2]);
   });
 
   it('textos dos demais campos', () => {
-    expect(formatarCampo('rega', campo('media')).texto).toBe('média, depois de estabelecida');
+    expect(formatarCampo('rega', campo('media')).texto).toBe('média, depois que a planta pega');
     // Planta aquática ou de brejo: água sempre, não só até pegar.
     expect(formatarCampo('rega', campo('muita')).texto).toBe('muita, sempre');
     expect(formatarCampo('porte_m', campo(12)).texto).toBe('até 12 m');
@@ -150,6 +153,10 @@ const base: PlantaCompleta = {
   frutifera: null,
   abelhas: false,
   aves: false,
+  beija_flor: false,
+  outras_aves: false,
+  cuidado: [],
+  flor: null,
   borboletas: false,
   pets_sem_relatos: false,
   calcada_fio_ok: false,

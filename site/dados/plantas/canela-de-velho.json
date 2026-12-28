@@ -51,8 +51,19 @@
  "frutifera": null,
  "abelhas": false,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 2,
@@ -350,7 +361,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Os frutos e as folhas acumulam muito alumínio: não é recomendado comer os frutos, e a segurança do chá das folhas ainda não foi comprovada."
+    "texto": "Os frutos e as folhas acumulam muito alumínio: não é recomendado comer os frutos, e a segurança do chá das folhas ainda não foi comprovada.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

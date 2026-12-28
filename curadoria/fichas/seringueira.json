@@ -149,8 +149,11 @@
   },
   "floracao_meses": {
     "valor": [
+      7,
       8,
-      9
+      9,
+      10,
+      11
     ],
     "citacoes": [
       {
@@ -162,7 +165,7 @@
         "local": "p. 2, Período de floração: agosto a novembro"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
@@ -206,7 +209,11 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "As sementes cruas liberam uma substância venenosa (cianeto) e não devem ser comidas por pessoas nem por animais."
+        "texto": "As sementes cruas liberam uma substância venenosa (cianeto) e não devem ser comidas por pessoas nem por animais.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       },
       {
         "tipo": "outro",
@@ -214,7 +221,10 @@
       },
       {
         "tipo": "alergia",
-        "texto": "O látex, o leite branco da planta, pode causar alergia."
+        "texto": "O látex, o leite branco da planta, pode causar alergia.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

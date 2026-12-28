@@ -27,8 +27,21 @@
  "frutifera": true,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -263,10 +276,13 @@
   },
   "floracao_meses": {
    "valor": [
+    8,
     9,
-    10
+    10,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 423,
@@ -280,9 +296,12 @@
   },
   "frutificacao_meses": {
    "valor": [
-    12,
     1,
-    2
+    2,
+    3,
+    4,
+    11,
+    12
    ],
    "confianca": "uma_fonte",
    "citacoes": [
@@ -339,11 +358,17 @@
   "valor": [
    {
     "tipo": "alergia",
-    "texto": "Pode causar alergia na pele de algumas pessoas. Por isso não é recomendada para vias públicas."
+    "texto": "Pode causar alergia na pele de algumas pessoas. Por isso não é recomendada para vias públicas.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",
-    "texto": "Os frutos têm cheiro de pimenta e em alguns países são usados como tempero, mas podem baixar a pressão de quem come. Use com cuidado."
+    "texto": "Os frutos têm cheiro de pimenta e em alguns países são usados como tempero, mas podem baixar a pressão de quem come. Use com cuidado.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "invasora_fora_da_area",

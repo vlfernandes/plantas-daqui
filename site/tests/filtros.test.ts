@@ -26,6 +26,10 @@ const base: PlantaResumo = {
   frutifera: true,
   abelhas: true,
   aves: true,
+  beija_flor: true,
+  outras_aves: true,
+  cuidado: [],
+  flor: [9, 10],
   borboletas: true,
   pets_sem_relatos: true,
   calcada_fio_ok: true,
@@ -47,7 +51,10 @@ const TODAS: Camadas[] = [
   { vaso: false },
   { frutifera: true },
   { abelhas: true },
-  { aves: true },
+  { beija_flor: true },
+  { outras_aves: true },
+  { tipo: 'arvore' },
+  { flor: 9 },
   { pets: true },
   { rapido: true },
   { endemica: true },
@@ -86,7 +93,7 @@ describe('filtrar', () => {
 
   it('abelhas, aves e pets só passam com true', () => {
     expect(filtrar([p('x', { abelhas: false })], { abelhas: true })).toEqual([]);
-    expect(filtrar([p('x', { aves: false })], { aves: true })).toEqual([]);
+    expect(filtrar([p('x', { outras_aves: false })], { outras_aves: true })).toEqual([]);
     expect(filtrar([p('x', { pets_sem_relatos: false })], { pets: true })).toEqual([]);
     expect(filtrar([p('x', { frutifera: false })], { frutifera: true })).toEqual([]);
   });
@@ -132,7 +139,7 @@ describe('filtrar', () => {
 
   it('camada booleana false é o mesmo que desligada (exceto vaso, que escolhe o chão)', () => {
     const l = [p('a', { abelhas: false, aves: false, pets_sem_relatos: false, frutifera: null })];
-    expect(filtrar(l, { abelhas: false, aves: false, pets: false, frutifera: false })).toHaveLength(1);
+    expect(filtrar(l, { abelhas: false, outras_aves: false, pets: false, frutifera: false })).toHaveLength(1);
   });
 });
 
@@ -186,10 +193,10 @@ describe('calçada (só calcada_fio_ok e calcada_largura_min, fórmula do Task 1
 
 describe('contar', () => {
   it('conta quantas passariam com uma camada a mais, mantendo as outras', () => {
-    const l = [p('a'), p('b', { abelhas: false }), p('c', { aves: false })];
-    expect(contar(l, { abelhas: true }, { aves: true })).toBe(1);
+    const l = [p('a'), p('b', { abelhas: false }), p('c', { outras_aves: false })];
+    expect(contar(l, { abelhas: true }, { outras_aves: true })).toBe(1);
     expect(contar(l, {}, { abelhas: true })).toBe(2);
-    expect(contar(l, { aves: true }, { abelhas: false })).toBe(2);
+    expect(contar(l, { outras_aves: true }, { abelhas: false })).toBe(2);
   });
 });
 
@@ -197,7 +204,7 @@ describe('filtro na URL (f=)', () => {
   it('ida e volta', () => {
     const estados = [
       { camadas: {} },
-      { camadas: { porte: 'medio', luz: 'meia_sombra', vaso: false, frutifera: true, abelhas: true, aves: true, pets: true } },
+      { camadas: { porte: 'medio', luz: 'meia_sombra', vaso: false, frutifera: true, abelhas: true, outras_aves: true, pets: true } },
       { camadas: { vaso: true, calcada: { temFio: false, largura: 3 } } },
       { camadas: { calcada: { temFio: true, largura: 1.5 } } },
     ] as const;
@@ -233,6 +240,22 @@ describe('filtro na URL (f=)', () => {
 
   it('camadasLigadas conta as camadas que filtram de fato', () => {
     expect(camadasLigadas({})).toBe(0);
-    expect(camadasLigadas({ abelhas: true, aves: false, vaso: false, calcada: { temFio: true, largura: 3 } })).toBe(3);
+    expect(camadasLigadas({ abelhas: true, outras_aves: false, vaso: false, calcada: { temFio: true, largura: 3 } })).toBe(3);
+  });
+});
+
+describe('tipo, mês de flor e aves', () => {
+  it('beija-flor não responde por quem come a fruta', () => {
+    const so = p('so-beija-flor', { outras_aves: false });
+    expect(filtrar([so], { frutifera: true, outras_aves: true })).toEqual([]);
+    expect(filtrar([so], { beija_flor: true })).toHaveLength(1);
+  });
+  it('mês sem flor e planta sem dado de flor não passam', () => {
+    expect(filtrar([base], { flor: 1 })).toEqual([]);
+    expect(filtrar([p('x', { flor: null })], { flor: 9 })).toEqual([]);
+  });
+  it('vão e voltam pelo endereço; valor inválido é ignorado', () => {
+    expect(lerFiltro(escreverFiltro({ camadas: { tipo: 'trepadeira', flor: 12 } })).camadas).toEqual({ tipo: 'trepadeira', flor: 12 });
+    expect(lerFiltro('tipo-dragao,flor-13,flor-0,aves').camadas).toEqual({});
   });
 });

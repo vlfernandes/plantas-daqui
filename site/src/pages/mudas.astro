@@ -6,13 +6,14 @@ import { dataCurta, linhasPrograma, porEstado, rotuloAcao, type ProgramaMudas } 
 
 const programas = mudasJson as ProgramaMudas[];
 const { estados, sem } = porEstado(programas);
+const cidades = Object.fromEntries(estados.map((e) => [e.uf, e.programas.map((p) => p.municipio)]));
 ---
 
 <Base
   titulo="Onde conseguir mudas de plantas nativas"
   descricao="Viveiros públicos e prefeituras que doam ou vendem mudas e sementes, por estado: quem pode pedir, quantas e como."
 >
-  <div class="mudas">
+  <div class="mudas" data-mudas data-cidades={JSON.stringify(cidades)}>
     <header class="topo">
       <h1>Onde conseguir mudas</h1>
       <p class="explica">
@@ -20,11 +21,13 @@ const { estados, sem } = porEstado(programas);
         parte deles.
       </p>
       <p class="antes">Confirme com o viveiro antes de ir e peça plantas nativas: muitos também têm plantas de fora.</p>
+      <p class="sua-cidade" data-m-cidade hidden><span data-m-texto></span> <a data-m-link></a></p>
       <nav class="indice" aria-label="Estados">
         <ul>
           {estados.map((e) => <li><a href={`#${e.ancora}`}>{e.nome}</a></li>)}
         </ul>
       </nav>
+      {sem.length > 0 && <p>Ainda não achamos programa em: {sem.join(', ')}.</p>}
     </header>
 
     {
@@ -52,7 +55,7 @@ const { estados, sem } = porEstado(programas);
                       ))}
                     </dl>
                     <p class="fonte">
-                      <a href={p.url} rel="noopener">Página oficial</a>
+                      <a href={p.url} target="_blank" rel="noopener">Página oficial<span class="visualmente-oculto"> (abre em outra aba)</span></a>
                       <span>
                         {p.orgao}. Conferido em <time datetime={p.conferido_em}>{dataCurta(p.conferido_em)}</time>
                       </span>
@@ -70,7 +73,6 @@ const { estados, sem } = porEstado(programas);
       <h2 id="t-outros">Não achou sua cidade?</h2>
       <p>
         Pergunte na secretaria de meio ambiente da prefeitura.
-        {sem.length > 0 && ` Ainda não achamos programa em: ${sem.join(', ')}.`}
       </p>
       <p>
         <a href="https://oqueplantar.org.br/" rel="noopener">O Que Plantar</a> tem um mapa de viveiros de plantas
@@ -79,6 +81,10 @@ const { estados, sem } = porEstado(programas);
     </section>
   </div>
 </Base>
+
+<script>
+  import '../scripts/mudas';
+</script>
 
 <style>
   .mudas {
@@ -93,6 +99,17 @@ const { estados, sem } = porEstado(programas);
   }
   .topo h1 {
     font-size: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  }
+  .sua-cidade {
+    padding: var(--e-3) var(--e-4);
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+  }
+  .sua-cidade a {
+    font-weight: 700;
+  }
+  [hidden] {
+    display: none !important;
   }
   .explica {
     font-size: var(--t-lead);

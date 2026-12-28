@@ -194,10 +194,13 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
+      3,
+      9,
       10,
       11,
-      12,
-      1
+      12
     ],
     "citacoes": [
       {
@@ -217,11 +220,15 @@
   },
   "frutificacao_meses": {
     "valor": [
+      4,
       5,
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -276,11 +283,17 @@
       },
       {
         "tipo": "outro",
-        "texto": "A raiz é venenosa."
+        "texto": "A raiz é venenosa.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "outro",
-        "texto": "O chá das folhas é de uso popular contra diabetes, mas não substitui o remédio do tratamento. Há registro de reação alérgica grave e de produtos vendidos misturados com outras plantas."
+        "texto": "O chá das folhas é de uso popular contra diabetes, mas não substitui o remédio do tratamento. Há registro de reação alérgica grave e de produtos vendidos misturados com outras plantas.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

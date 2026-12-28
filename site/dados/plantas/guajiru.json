@@ -38,8 +38,25 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -262,16 +279,18 @@
   },
   "floracao_meses": {
    "valor": [
-    8,
-    9,
-    10,
-    11,
-    12,
     1,
     2,
     3,
     4,
-    6
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -287,14 +306,18 @@
   },
   "frutificacao_meses": {
    "valor": [
-    10,
-    11,
-    12,
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -371,7 +394,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Evite tomar o chá das folhas por muito tempo: em um teste com camundongos, o extrato das folhas alterou o fígado."
+    "texto": "Evite tomar o chá das folhas por muito tempo: em um teste com camundongos, o extrato das folhas alterou o fígado.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

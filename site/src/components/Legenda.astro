@@ -2,6 +2,7 @@
 // Os dois quadros que pousam no pé do mapa, um de cada vez. Sem cidade: a legenda com as seis cores. Com a
 // cidade escolhida: o cartão dela, com o bioma, o X que a tira e o botão das plantas (scripts/inicio.ts).
 import { BIOMAS } from '../lib/biomas';
+import { url } from '../lib/rotas';
 ---
 
 <section class="quadro" aria-label="Legenda do mapa" data-legenda>
@@ -35,6 +36,10 @@ import { BIOMAS } from '../lib/biomas';
       <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5"></path>
     </svg>
   </a>
+  <p class="tambem-aqui">
+    <a href={url('arvore-na-calcada/')}>Árvore para a calçada</a>
+    <a href={url('mudas/')} data-r-mudas>Onde conseguir mudas</a>
+  </p>
 </section>
 
 <style>
@@ -51,6 +56,23 @@ import { BIOMAS } from '../lib/biomas';
     font-size: var(--t-rotulo);
     letter-spacing: var(--espaco-rotulo);
     line-height: 1.2;
+  }
+
+  .tambem-aqui {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 var(--e-4);
+    max-width: none;
+    padding-inline: var(--e-4);
+    border-top: var(--fio);
+  }
+  .tambem-aqui a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--alvo);
+    font-size: var(--t-pequeno);
+    font-weight: 700;
   }
 
   .biomas {

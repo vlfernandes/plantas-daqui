@@ -37,8 +37,22 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -279,6 +293,7 @@
   },
   "floracao_meses": {
    "valor": [
+    5,
     6,
     7,
     8,
@@ -396,7 +411,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "A casca contém um alcaloide do grupo do curare. As sementes de outros mulungus, do mesmo gênero, são venenosas. Não coma nenhuma parte da planta."
+    "texto": "A casca contém um alcaloide do grupo do curare. As sementes de outros mulungus, do mesmo gênero, são venenosas. Não coma nenhuma parte da planta.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

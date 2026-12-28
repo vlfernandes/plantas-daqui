@@ -44,8 +44,20 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -374,7 +386,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Há relato, no Paraguai, de folhas tóxicas, que às vezes contêm ácido cianídrico."
+    "texto": "Há relato, no Paraguai, de folhas tóxicas, que às vezes contêm ácido cianídrico.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "alergia",

@@ -235,6 +235,10 @@
   },
   "frutificacao_meses": {
     "valor": [
+      1,
+      2,
+      7,
+      8,
       9,
       10,
       11,
@@ -254,7 +258,7 @@
         "local": "listas de frutos e sementes maduros de novembro (PDF p. 25), dezembro (PDF p. 27), janeiro (PDF p. 5) e fevereiro (PDF p. 7), Pantanal; quadro-resumo PDF p. 38"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": false,
@@ -308,7 +312,10 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Frutos e sementes são tóxicos se ingeridos (têm saponina); não são comestíveis."
+        "texto": "Frutos e sementes são tóxicos se ingeridos (têm saponina); não são comestíveis.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

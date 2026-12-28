@@ -46,8 +46,17 @@
  "frutifera": true,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 3,
@@ -324,9 +333,12 @@
   },
   "frutificacao_meses": {
    "valor": [
-    12,
     1,
-    2
+    2,
+    3,
+    10,
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -411,7 +423,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "A casca, usada na medicina popular, pode ser tóxica se ingerida em grande quantidade."
+    "texto": "A casca, usada na medicina popular, pode ser tóxica se ingerida em grande quantidade.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

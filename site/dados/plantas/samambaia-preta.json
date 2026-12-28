@@ -38,8 +38,14 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -269,7 +275,10 @@
    },
    {
     "tipo": "alergia",
-    "texto": "O contato frequente com as folhas pode causar alergia na pele das mãos: há o caso de uma florista."
+    "texto": "O contato frequente com as folhas pode causar alergia na pele das mãos: há o caso de uma florista.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

@@ -20,9 +20,16 @@ export type PlantaResumo = {
   frutifera: boolean | null;
   abelhas: boolean;
   aves: boolean;
+  /** Beija-flores (visitam a flor) separados das outras aves. */
+  beija_flor: boolean;
+  outras_aves: boolean;
   borboletas: boolean;
-  /** true só com valor 'sem_relatos' nas fontes. */
+  /** true com 'sem_relatos' (ausente das listas) ou 'nao_toxica' (listada assim) nas fontes. */
   pets_sem_relatos: boolean;
+  /** A quem a planta faz mal, por alerta citado. Vazio é "não sabemos", nunca "não faz mal". */
+  cuidado: ('pessoas' | 'pets')[];
+  /** Meses de flor (1–12); null = sem dados. */
+  flor: number[] | null;
   /** passa_calcada(tem_fio=True, largura=1.90). */
   calcada_fio_ok: boolean;
   /** Menor largura sem fio que passa (1.90, 3.0, 5.0) ou null. */
@@ -47,7 +54,7 @@ export type Confianca = 'confirmado' | 'uma_fonte' | 'sem_dados';
 
 export type Campo<T> = { valor: T | null; confianca: Confianca; citacoes: Citacao[] };
 
-export type Alerta = { tipo: string; texto: string };
+export type Alerta = { tipo: string; texto: string; para?: ('pessoas' | 'pets' | 'remedio')[] };
 
 /** Variedade ou cultivar conhecida (só existe na planta quando a ficha tem). */
 export type Variedade = { nome: string; nota: string | null; citacoes: Citacao[] };

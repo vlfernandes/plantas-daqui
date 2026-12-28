@@ -38,8 +38,22 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -335,7 +349,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Come-se a polpa e a parte branca e grossa da casca do fruto maduro. A raiz é venenosa."
+    "texto": "Come-se a polpa e a parte branca e grossa da casca do fruto maduro. A raiz é venenosa.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

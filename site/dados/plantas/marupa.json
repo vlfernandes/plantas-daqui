@@ -49,8 +49,19 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 4,
@@ -280,7 +291,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "A casca é purgativa e provoca vômito, e o chá dela é descrito como perigoso."
+    "texto": "A casca é purgativa e provoca vômito, e o chá dela é descrito como perigoso.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "confirmado",

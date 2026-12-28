@@ -46,8 +46,25 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  9,
+  10,
+  11,
+  12,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 4,
@@ -376,7 +393,10 @@
   "valor": [
    {
     "tipo": "alergia",
-    "texto": "O látex do tronco é irritante e deixa manchas escuras na pele."
+    "texto": "O látex do tronco é irritante e deixa manchas escuras na pele.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

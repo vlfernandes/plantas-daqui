@@ -31,8 +31,22 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
  "fauna": 5,
@@ -295,7 +309,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "A casca e a raiz podem provocar vômito."
+    "texto": "A casca e a raiz podem provocar vômito.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

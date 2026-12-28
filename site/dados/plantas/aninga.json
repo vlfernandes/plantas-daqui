@@ -30,8 +30,24 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  1,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -216,7 +232,10 @@
   "valor": [
    {
     "tipo": "alergia",
-    "texto": "A seiva irrita: quem corta a planta pode ficar com manchas vermelhas na pele. Moradores de ilhas do Pará contam que ela também faz mal aos olhos e a quem come a folha ou o fruto. A seiva de uma parente, também chamada de aninga (Montrichardia linifera), queima a pele e pode cegar."
+    "texto": "A seiva irrita: quem corta a planta pode ficar com manchas vermelhas na pele. Moradores de ilhas do Pará contam que ela também faz mal aos olhos e a quem come a folha ou o fruto. A seiva de uma parente, também chamada de aninga (Montrichardia linifera), queima a pele e pode cegar.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "espinhos",

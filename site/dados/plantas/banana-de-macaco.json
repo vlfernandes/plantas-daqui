@@ -39,8 +39,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -323,7 +330,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Toda a planta tem cristais de oxalato de cálcio: mastigada, irrita e incha a boca e a garganta. Mantenha longe de crianças, cães e gatos; a seiva pode irritar a pele. O fruto tem os mesmos cristais: há quem coma o maduro, mas ele deixa a boca áspera e também aparece em lista de partes tóxicas."
+    "texto": "Toda a planta tem cristais de oxalato de cálcio: mastigada, irrita e incha a boca e a garganta. Mantenha longe de crianças, cães e gatos; a seiva pode irritar a pele. O fruto tem os mesmos cristais: há quem coma o maduro, mas ele deixa a boca áspera e também aparece em lista de partes tóxicas.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "outro",

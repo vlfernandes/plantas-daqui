@@ -34,8 +34,16 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 4,
@@ -292,11 +300,13 @@
   },
   "frutificacao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    9,
     10,
     11,
-    12,
-    1,
-    2
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -369,7 +379,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Não use o chá na gravidez nem na amamentação: ele pode provocar contrações no útero e diminuir o leite."
+    "texto": "Não use o chá na gravidez nem na amamentação: ele pode provocar contrações no útero e diminuir o leite.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

@@ -49,8 +49,28 @@
  "frutifera": true,
  "abelhas": true,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -348,12 +368,20 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
-    12,
-    1
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 424,
@@ -370,9 +398,15 @@
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 424,
@@ -472,7 +506,10 @@
    },
    {
     "tipo": "alergia",
-    "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Isso limita o plantio em lugares públicos. Use os frutos como tempero com cautela."
+    "texto": "Folhas, seiva e frutos podem causar alergia e irritação na pele de pessoas sensíveis, às vezes só de ficar perto. Isso limita o plantio em lugares públicos. Use os frutos como tempero com cautela.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

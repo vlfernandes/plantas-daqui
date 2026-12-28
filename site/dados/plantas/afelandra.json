@@ -27,8 +27,14 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": true,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -224,8 +230,8 @@
    "citacoes": []
   },
   "pets": {
-   "valor": "sem_relatos",
-   "confianca": "confirmado",
+   "valor": "nao_toxica",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 76,
@@ -257,7 +263,10 @@
   "valor": [
    {
     "tipo": "alergia",
-    "texto": "A seiva é irritante. Evite contato com ela ao podar."
+    "texto": "A seiva é irritante. Evite contato com ela ao podar.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

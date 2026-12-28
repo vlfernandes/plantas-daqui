@@ -31,8 +31,19 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  2,
+  5,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 4,
@@ -322,7 +333,10 @@
   "valor": [
    {
     "tipo": "alergia",
-    "texto": "Pode causar alergia na pele; use luvas ao mexer na planta."
+    "texto": "Pode causar alergia na pele; use luvas ao mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "invasora_fora_da_area",

@@ -1,5 +1,7 @@
 // /busca/: a cada letra, as plantas com ficha na hora (já estão no aparelho); depois de 120 ms sem digitar,
 // o resto do catálogo, em blocos. ?q= preenche e é atualizado (link compartilhável); ?b=<bioma> filtra.
+import { atalhoDaBusca } from '../lib/atalhosBusca';
+import { cidadeLembrada } from '../lib/lugarLembrado';
 import { BIOMAS, biomaPorSlug, doBioma, noBioma } from '../lib/biomas';
 import {
   criarBusca, MIN_TERMO, preparar, rotaResultado, rotuloTambem, trechos,
@@ -9,6 +11,7 @@ import { carregarJson } from '../lib/dados';
 import { nomeDigitado, type IndiceNomes } from '../lib/nomeBusca';
 import { url } from '../lib/rotas';
 import { soCientifico } from '../lib/rotulos';
+import { marcarSaida, reporPosicao } from '../lib/voltar';
 import { q } from './lugar';
 
 const ESPERA_MS = 120;
@@ -42,6 +45,9 @@ function iniciar() {
 
   const form = q<HTMLFormElement>(raiz, '[data-b-form]');
   const mesmoNome = q<HTMLElement>(raiz, '[data-b-nome]');
+  const atalho = q<HTMLElement>(raiz, '[data-b-atalho]');
+  const linkAtalho = q<HTMLAnchorElement>(raiz, '[data-b-atalho-link]');
+  const cidade = cidadeLembrada();
   const linkNome = q<HTMLAnchorElement>(raiz, '[data-b-nome-link]');
   const termo = q<HTMLInputElement>(raiz, '[data-b-termo]');
   const campoBioma = q<HTMLInputElement>(raiz, '[data-b-campo-bioma]');
@@ -132,6 +138,15 @@ function iniciar() {
     if (bioma) p.set('b', bioma.slug);
     const busca = p.toString();
     history.replaceState(history.state, '', `${location.pathname}${busca ? `?${busca}` : ''}`);
+  }
+
+  /** Pediu algo que não é nome de planta ("mudas", "trepadeira"): o caminho para a página que responde. */
+  function mostrarAtalho(texto: string) {
+    const a = atalhoDaBusca(texto, cidade);
+    atalho.hidden = !a;
+    if (!a) return;
+    linkAtalho.href = url(a.caminho);
+    linkAtalho.textContent = a.texto;
   }
 
   /** O nome inteiro que várias plantas dividem tem página própria, com todas lado a lado. */
@@ -279,6 +294,7 @@ function iniciar() {
   }
 
   termo.addEventListener('input', () => {
+    mostrarAtalho(termo.value);
     clearTimeout(espera);
     pedido++; // o que ainda estiver a caminho é de um termo antigo
     adiantar(termo.value.trim());
@@ -322,16 +338,21 @@ function iniciar() {
   });
 
   // Ao abrir um resultado, a entrada do histórico guarda onde a lista estava; ao voltar, ela volta igual.
-  lista.addEventListener('click', () => {
+  lista.addEventListener('click', (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('[data-r-link]');
+    if (a) marcarSaida(a);
     history.replaceState({ ...history.state, busca: { quantas: atual?.quantas ?? POR_VEZ, y: scrollY } }, '');
   });
 
   termo.value = params.get('q') ?? '';
+  mostrarAtalho(termo.value);
   void abrirMotor().catch(() => {}); // já baixa as curadas enquanto a pessoa pensa no nome
   if (termo.value.trim()) {
     const volta = history.state?.busca as { quantas: number; y: number } | undefined;
     void executar(volta?.quantas).then(() => {
-      if (volta) scrollTo({ top: volta.y, behavior: 'instant' });
+      if (!volta) return;
+      scrollTo({ top: volta.y, behavior: 'instant' });
+      reporPosicao(lista, '[data-r-link]');
     });
   } else estadoInicial();
 }

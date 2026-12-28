@@ -46,6 +46,25 @@ def tem_espinhos(ficha: Ficha) -> bool:
     return ficha.alertas.tem_valor and any(a.tipo == "espinhos" for a in ficha.alertas.valor)
 
 
+def cuidado(ficha: Ficha) -> list[str]:
+    """A quem a planta faz mal, pelos alertas citados e pelo campo de pets. Vazio é "não sabemos"."""
+    para = {x for a in (ficha.alertas.valor or []) for x in a.para}
+    if ficha.pets.tem_valor and ficha.pets.valor == "toxica":
+        para.add("pets")
+    return [x for x in ("pessoas", "pets") if x in para]
+
+
+# Gêneros da família dos beija-flores (Trochilidae) citados nas fichas
+BEIJA_FLORES = frozenset("""
+    Amazilia Anthracothorax Chlorostilbon Chionomesa Chrysolampis Clytolaema Colibri Eupetomena Florisuga Glaucis
+    Heliomaster Hylocharis Leucochloris Melanotrochilus Phaethornis Ramphodon Stephanoxis Thalurania Topaza Trochilidae
+""".split())
+
+
+def e_beija_flor(ave: str) -> bool:
+    return ave.split()[0] in BEIJA_FLORES or ave.lower().startswith("beija-flor")
+
+
 def indice_fontes(fontes: dict[str, Fonte]) -> tuple[list[dict], dict[str, int]]:
     """Lista de fontes (ordenada por id) e o índice de cada id nela."""
     ordenadas = [fontes[i] for i in sorted(fontes)]
@@ -60,6 +79,7 @@ def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
     categoria = (ameacadas or {}).get(ficha.nome)
     fio_ok, largura_min = calcada_exportada(ficha)
     fotos = [f.model_dump() for f in ficha.fotos]
+    beija_flor = [e_beija_flor(a) for a in ficha.aves.valor or []]
     return {
         "id": ficha.especie_id, "slug": slug, "popular": ficha.nome_popular_principal,
         "cientifico": ficha.nome, "tipo": ficha.tipo, "foto": fotos[0] if fotos else None,
@@ -69,8 +89,11 @@ def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
         "vaso_ou_chao": ficha.vaso_ou_chao.valor if ficha.vaso_ou_chao.tem_valor else None,
         "frutifera": ficha.frutifera.valor if ficha.frutifera.tem_valor else None,
         "abelhas": passa_filtro(ficha, "abelhas"), "aves": passa_filtro(ficha, "aves"),
+        "beija_flor": any(beija_flor), "outras_aves": not all(beija_flor),
         "borboletas": bool(ficha.borboletas.tem_valor and len(ficha.borboletas.valor) > 0),
         "pets_sem_relatos": passa_filtro(ficha, "seguro_pets"),
+        "cuidado": cuidado(ficha),
+        "flor": list(ficha.floracao_meses.valor) if ficha.floracao_meses.tem_valor else None,
         "calcada_fio_ok": fio_ok, "calcada_largura_min": largura_min,
         "fauna": valor_fauna(ficha),
         "ameacada": categoria if categoria in CATEGORIAS_AMEACADA else None,
@@ -96,6 +119,10 @@ def _campo(campo, fontes_idx: dict[str, int], slug: str) -> dict:
 def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
                     ameacadas: dict[str, str] | None = None) -> dict:
     campos = {n: _campo(c, fontes_idx, slug) for n, c in ficha.campos().items() if n != "alertas"}
+    alertas = _campo(ficha.alertas, fontes_idx, slug)
+    for a in alertas["valor"] or []:  # `para` só aparece quando diz a quem a planta faz mal
+        if not a["para"]:
+            del a["para"]
     extras = {}
     if ficha.variedades:  # só existe na planta quando a ficha tem variedades
         extras["variedades"] = [{"nome": v.nome, "nota": v.nota, "citacoes": _citacoes(v.citacoes, fontes_idx, slug)}
@@ -108,7 +135,7 @@ def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]
         **resumo_planta(ficha, especie, slug, fontes_idx, ameacadas),
         "nomes": [*especie.nomes_populares, *(n.nome for n in outros)], "resumo": ficha.resumo,
         "fotos": [f.model_dump() for f in ficha.fotos],
-        "campos": campos, "alertas": _campo(ficha.alertas, fontes_idx, slug), **extras,
+        "campos": campos, "alertas": alertas, **extras,
     }
 
 

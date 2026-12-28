@@ -34,8 +34,14 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -287,7 +293,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "As sementes do cacau (base do chocolate) e as cascas delas têm substâncias tóxicas para cães e gatos; não deixe o animal comer sementes nem cobertura de casca de cacau."
+    "texto": "As sementes do cacau (base do chocolate) e as cascas delas têm substâncias tóxicas para cães e gatos; não deixe o animal comer sementes nem cobertura de casca de cacau.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

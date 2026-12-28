@@ -48,8 +48,14 @@
  "frutifera": true,
  "abelhas": false,
  "aves": true,
+ "beija_flor": false,
+ "outras_aves": true,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 3,
@@ -294,7 +300,10 @@
    },
    {
     "tipo": "alergia",
-    "texto": "Algumas pessoas têm alergia a pimenta, com irritação na pele, tosse ou coriza."
+    "texto": "Algumas pessoas têm alergia a pimenta, com irritação na pele, tosse ou coriza.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "uma_fonte",

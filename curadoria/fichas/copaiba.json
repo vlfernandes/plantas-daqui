@@ -200,9 +200,15 @@
   },
   "floracao_meses": {
     "valor": [
-      12,
       1,
-      2
+      2,
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -214,10 +220,11 @@
         "local": "p. 738 impressa (PDF p. 739), fenologia (Pedroni et al., 2002): floração em meados da estação chuvosa, dezembro a fevereiro"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
+      5,
       6,
       7,
       8,
@@ -317,7 +324,10 @@
       },
       {
         "tipo": "alergia",
-        "texto": "O óleo tirado do tronco pode causar reação na pele de algumas pessoas."
+        "texto": "O óleo tirado do tronco pode causar reação na pele de algumas pessoas.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [

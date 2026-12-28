@@ -47,8 +47,21 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  11,
+  12,
+  1,
+  2,
+  3,
+  4
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
  "fauna": 2,
@@ -354,7 +367,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As folhas têm efeito laxante e purgante em pessoas."
+    "texto": "As folhas têm efeito laxante e purgante em pessoas.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

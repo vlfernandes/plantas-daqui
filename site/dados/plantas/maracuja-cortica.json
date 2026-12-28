@@ -47,8 +47,28 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -346,7 +366,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Só o fruto maduro é comestível. Folhas e fruto verde são tóxicos: podem causar vômito e diarreia em pessoas."
+    "texto": "Só o fruto maduro é comestível. Folhas e fruto verde são tóxicos: podem causar vômito e diarreia em pessoas.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

@@ -126,6 +126,8 @@ class Alerta(BaseModel):
 
     tipo: Literal["invasora_fora_da_area", "invasora_no_brasil", "ameacada", "alergia", "espinhos", "frutos_sujam", "raiz_agressiva", "outro"]
     texto: str
+    # a quem o alerta diz que a planta faz mal; remedio: só a quem a toma como remédio (fica na ficha, sem selo na lista)
+    para: list[Literal["pessoas", "pets", "remedio"]] = []
 
 Propagacao = Literal["semente", "estaquia", "alporquia", "divisao", "rebrota"]
 
@@ -153,7 +155,7 @@ class Ficha(BaseModel):
     floracao_meses: Campo[list[Mes]]
     frutificacao_meses: Campo[list[Mes]]
     frutifera: Campo[bool]
-    pets: Campo[Literal["toxica", "sem_relatos"]]
+    pets: Campo[Literal["toxica", "sem_relatos", "nao_toxica"]]  # nao_toxica: uma fonte lista a espécie assim
     abelhas: Campo[list[str]]
     aves: Campo[list[str]]
     borboletas: Campo[list[str]]
@@ -253,7 +255,7 @@ def e_curada(ficha: Ficha) -> bool:
 
 def passa_filtro(ficha: Ficha, filtro: Filtro) -> bool:
     regras = {
-        "seguro_pets": (ficha.pets, lambda v: v == "sem_relatos"),
+        "seguro_pets": (ficha.pets, lambda v: v in ("sem_relatos", "nao_toxica")),
         "frutifera": (ficha.frutifera, lambda v: v is True),
         "abelhas": (ficha.abelhas, lambda v: len(v) > 0),
         "aves": (ficha.aves, lambda v: len(v) > 0),

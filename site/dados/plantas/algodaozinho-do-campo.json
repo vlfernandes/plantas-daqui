@@ -47,8 +47,18 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -342,7 +352,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Não use a raiz como remédio na gravidez: em um teste com ratas prenhes, o extrato diminuiu o número de filhotes vivos."
+    "texto": "Não use a raiz como remédio na gravidez: em um teste com ratas prenhes, o extrato diminuiu o número de filhotes vivos.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

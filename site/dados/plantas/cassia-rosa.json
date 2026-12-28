@@ -49,8 +49,21 @@
  "frutifera": false,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -282,10 +295,12 @@
   },
   "floracao_meses": {
    "valor": [
+    7,
     8,
     9,
     10,
-    11
+    11,
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -371,7 +386,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "A polpa da vagem é laxativa e purgativa; não é para comer."
+    "texto": "A polpa da vagem é laxativa e purgativa; não é para comer.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

@@ -28,8 +28,18 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pets"
+ ],
+ "flor": [
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -306,7 +316,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "As folhas e flores têm teobromina, a substância do chocolate que intoxica cães e outros animais."
+    "texto": "As folhas e flores têm teobromina, a substância do chocolate que intoxica cães e outros animais.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

@@ -55,8 +55,18 @@
  "frutifera": false,
  "abelhas": false,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  7,
+  8,
+  12
+ ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 2,
@@ -394,7 +404,10 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "O chá da casca, usado na medicina popular, tem fama de abortivo."
+    "texto": "O chá da casca, usado na medicina popular, tem fama de abortivo.",
+    "para": [
+     "remedio"
+    ]
    }
   ],
   "confianca": "uma_fonte",

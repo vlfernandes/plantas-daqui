@@ -36,8 +36,22 @@
  "frutifera": true,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  9,
+  10,
+  11,
+  12,
+  1,
+  2,
+  3
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -286,7 +300,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "No Pantanal, o povo considera as folhas venenosas; não são usadas como pasto."
+    "texto": "No Pantanal, o povo considera as folhas venenosas; não são usadas como pasto.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

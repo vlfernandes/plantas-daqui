@@ -50,8 +50,22 @@
  "frutifera": null,
  "abelhas": true,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": true,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 5,
@@ -248,11 +262,15 @@
   },
   "floracao_meses": {
    "valor": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
     10,
     11,
-    12,
-    1,
-    2
+    12
    ],
    "confianca": "confirmado",
    "citacoes": [
@@ -268,10 +286,13 @@
   },
   "frutificacao_meses": {
    "valor": [
+    1,
+    2,
     3,
-    4
+    4,
+    5
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
      "fonte": 1670,

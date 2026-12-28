@@ -51,8 +51,26 @@
  "frutifera": null,
  "abelhas": false,
  "aves": true,
+ "beija_flor": true,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 2,
@@ -279,7 +297,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Plantas deste gênero (Ipomoea) constam como tóxicas para cães, gatos e cavalos. Causam vômito, e muitas sementes podem causar alucinações."
+    "texto": "Plantas deste gênero (Ipomoea) constam como tóxicas para cães, gatos e cavalos. Causam vômito, e muitas sementes podem causar alucinações.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "outro",

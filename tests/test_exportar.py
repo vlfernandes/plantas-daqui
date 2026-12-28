@@ -113,6 +113,45 @@ def test_cresce_rapido_so_com_valor_rapido():
     assert [rapido(c) for c in (_uma("medio"), _uma("lento"), SEM)] == [False, False, False]
 
 
+def test_cuidado_junta_os_alertas_e_a_toxicidade_para_pets():
+    def cuidado(pets=SEM, *para):
+        alertas = _uma([Alerta(tipo="outro", texto="x", para=list(p)) for p in para]) if para else SEM
+        return resumo_planta(_com(pets=pets, alertas=alertas), ESPECIE, "x", {})["cuidado"]
+    assert cuidado() == []
+    assert cuidado(SEM, ("pessoas",)) == ["pessoas"]
+    assert cuidado(SEM, ("remedio",)) == []
+    assert cuidado(SEM, ("pets",), ("pessoas",)) == ["pessoas", "pets"]
+    assert cuidado(_uma("toxica")) == ["pets"]
+    assert cuidado(_uma("sem_relatos"), ()) == []
+
+
+def test_alerta_so_leva_para_quando_tem():
+    f = _com(alertas=_uma([Alerta(tipo="outro", texto="a", para=["pets"]), Alerta(tipo="espinhos", texto="b")]))
+    fontes = {c.fonte_id: i for i, c in enumerate(f.citacoes())}
+    assert planta_completa(f, ESPECIE, "x", fontes)["alertas"]["valor"] == [
+        {"tipo": "outro", "texto": "a", "para": ["pets"]}, {"tipo": "espinhos", "texto": "b"}]
+
+
+def test_beija_flor_separado_das_outras_aves():
+    def aves(*v):
+        r = resumo_planta(_com(aves=_uma(list(v)) if v else SEM), ESPECIE, "x", {})
+        return r["aves"], r["beija_flor"], r["outras_aves"]
+    assert aves() == (False, False, False)
+    assert aves("Thalurania furcata", "Trochilidae (beija-flores)", "beija-flores") == (True, True, False)
+    assert aves("Turdus rufiventris (sabiá-laranjeira)") == (True, False, True)
+    assert aves("Cyanerpes cyaneus (saíra-beija-flor)") == (True, False, True)
+    assert aves("sabiá", "Phaethornis pretrei") == (True, True, True)
+
+
+def test_flor_leva_os_meses():
+    assert resumo_planta(_com(floracao_meses=_uma([8, 9])), ESPECIE, "x", {})["flor"] == [8, 9]
+    assert resumo_planta(_com(floracao_meses=SEM), ESPECIE, "x", {})["flor"] is None
+
+
+def test_pets_listada_como_nao_toxica_passa_no_filtro():
+    assert resumo_planta(_com(pets=_uma("nao_toxica")), ESPECIE, "x", {})["pets_sem_relatos"] is True
+
+
 def test_endemica_do_catalogo():
     assert resumo_planta(_boa(), ESPECIE, "x", {})["endemica"] is False
     assert resumo_planta(_boa(), replace(ESPECIE, endemica=True), "x", {})["endemica"] is True

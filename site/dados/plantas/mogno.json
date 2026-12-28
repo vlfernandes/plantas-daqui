@@ -34,8 +34,19 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  8,
+  9,
+  10,
+  11
+ ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -285,7 +296,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "Não coma as sementes: há casos de lesão no fígado em pessoas que as consumiram."
+    "texto": "Não coma as sementes: há casos de lesão no fígado em pessoas que as consumiram.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "outro",

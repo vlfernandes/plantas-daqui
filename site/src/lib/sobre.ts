@@ -30,7 +30,7 @@ export const MINIMOS_POR_TIPO: readonly { tipo: string; minimo: string }[] = [
 export const REGRA_PETS: Frase[] = [
   {
     texto:
-      'A ficha só diz “sem relatos de toxicidade nas fontes consultadas” quando nem a espécie nem o gênero dela aparecem como tóxicos em nenhuma das duas listas completas, a da ASPCA e a do Manual Veterinário MSD. Toda ficha consulta e cita as duas.',
+      'A ficha só diz “não aparece nas listas de plantas tóxicas consultadas” quando nem a espécie nem o gênero dela aparecem como tóxicos em nenhuma das duas listas completas, a da ASPCA e a do Manual Veterinário MSD. Quando uma lista traz a planta entre as não tóxicas, a ficha diz isso, com a fonte.',
     citacoes: [
       { id: 'aspca-plantas', local: 'lista completa de plantas tóxicas e não tóxicas para cães, gatos e cavalos' },
       { id: 'msd-vet-plantas', local: 'lista de plantas domésticas e ornamentais tóxicas para animais' },

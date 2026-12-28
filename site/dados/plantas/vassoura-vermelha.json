@@ -43,8 +43,23 @@
  "frutifera": null,
  "abelhas": true,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas"
+ ],
+ "flor": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
  "calcada_fio_ok": true,
  "calcada_largura_min": 1.9,
  "fauna": 2,
@@ -368,7 +383,10 @@
    },
    {
     "tipo": "outro",
-    "texto": "O fruto é venenoso, porque tem saponina."
+    "texto": "O fruto é venenoso, porque tem saponina.",
+    "para": [
+     "pessoas"
+    ]
    }
   ],
   "confianca": "confirmado",

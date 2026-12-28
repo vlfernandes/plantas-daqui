@@ -27,8 +27,15 @@
  "frutifera": null,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 0,
@@ -281,7 +288,11 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "A planta tem cristais de oxalato de cálcio: se mastigada, irrita e incha a boca. A seiva pode irritar pele e olhos; use luvas e mantenha longe de crianças, cães e gatos."
+    "texto": "A planta tem cristais de oxalato de cálcio: se mastigada, irrita e incha a boca. A seiva pode irritar pele e olhos; use luvas e mantenha longe de crianças, cães e gatos.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",

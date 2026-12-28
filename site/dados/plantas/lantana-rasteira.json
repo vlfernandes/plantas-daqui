@@ -28,8 +28,15 @@
  "frutifera": false,
  "abelhas": false,
  "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
+ "cuidado": [
+  "pessoas",
+  "pets"
+ ],
+ "flor": null,
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
  "fauna": 1,
@@ -316,11 +323,18 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Folhas e frutos, principalmente os verdes, são venenosos para pessoas e animais. Plante longe de crianças, animais de estimação e gado."
+    "texto": "Folhas e frutos, principalmente os verdes, são venenosos para pessoas e animais. Plante longe de crianças, animais de estimação e gado.",
+    "para": [
+     "pessoas",
+     "pets"
+    ]
    },
    {
     "tipo": "alergia",
-    "texto": "As folhas podem irritar a pele. Use luvas ao mexer na planta."
+    "texto": "As folhas podem irritar a pele. Use luvas ao mexer na planta.",
+    "para": [
+     "pessoas"
+    ]
    },
    {
     "tipo": "invasora_fora_da_area",
