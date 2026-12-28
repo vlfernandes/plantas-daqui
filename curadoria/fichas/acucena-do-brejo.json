@@ -163,9 +163,18 @@
     "confianca": "sem_dados"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-crinum-americanum",
+        "local": "Poison Part: inclui sementes, flores, folhas, raízes, seiva e hastes"
+      },
+      {
+        "fonte_id": "ufifas-fps154-crinum-americanum",
+        "local": "p. 3, Use and Management: a planta é venenosa e não deve ser comida"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "pets": {
     "valor": "toxica",
@@ -178,19 +187,40 @@
     "confianca": "uma_fonte"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-crinum-americanum",
+        "local": "Description e Wildlife Value: as flores atraem abelhas (Estados Unidos)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Trochilidae (beija-flores)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-crinum-americanum",
+        "local": "Description e Wildlife Value: beija-flores visitam as flores (Estados Unidos)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "borboletas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-crinum-americanum",
+        "local": "Description e Wildlife Value: as flores atraem borboletas (Estados Unidos)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -239,6 +269,16 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Conferidos nas fontes todos os campos. MUDOU: o alerta de veneno agora diz que vale para a planta toda e para crianças, como na NC State (gravidade baixa; alcaloides); saiu a foto 445325935, só com folhas, sem flor que confirme a espécie. As outras três, do Brasil, mostram a planta. rega: \"containers kept moist to wet\" (vaso mantido de úmido a encharcado) é orientação de rega. Luz, rega e toxicidade vêm só da NC State, que descreve a planta dos EUA; a Flora inclui em C. americanum o Crinum erubescens, nome usado no RNC (registro 34599). DIVERGENTE: floracao_meses — NC State diz junho a setembro nos EUA; ficou o dado do Pampa. Crinum ausente da ASPCA e do MSD. abelhas, aves e borboletas: a NC State só fala em grupos, sem nomes. Não consta em ameacadas.csv."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Conferidos nas fontes todos os campos. MUDOU: o alerta de veneno agora diz que vale para a planta toda e para crianças, como na NC State (gravidade baixa; alcaloides); saiu a foto 445325935, só com folhas, sem flor que confirme a espécie. As outras três, do Brasil, mostram a planta. rega: \"containers kept moist to wet\" (vaso mantido de úmido a encharcado) é orientação de rega. Luz, rega e toxicidade vêm só da NC State, que descreve a planta dos EUA; a Flora inclui em C. americanum o Crinum erubescens, nome usado no RNC (registro 34599). DIVERGENTE: floracao_meses — NC State diz junho a setembro nos EUA; ficou o dado do Pampa. Crinum ausente da ASPCA e do MSD. abelhas, aves e borboletas: a NC State só fala em grupos, sem nomes. Não consta em ameacadas.csv. | Completar (28/12/2026): rega_quando, frutifera, abelhas, borboletas, aves.",
+  "rega_quando": {
+    "valor": "Em vaso, mantenha a terra sempre de úmida a encharcada.",
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-crinum-americanum",
+        "local": "Description: em vaso, manter de úmido a encharcado"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

@@ -1,0 +1,596 @@
+{
+  "propostas": [
+    {
+      "slug": "junta-de-cobra-vermelha",
+      "campo": "abelhas",
+      "valor": [
+        "Trigona sp.",
+        "Xylocopa sp. (mamangava)",
+        "Augochloropsis sp.",
+        "Halictidae (espécie não identificada)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "chaves-2018-dicliptera-squarrosa",
+          "local": "p. 2, item 3.1: visitantes das flores em Capão do Leão (RS)"
+        },
+        {
+          "fonte_id": "matias-2019-dicliptera-squarrosa",
+          "local": "Tabela 3, PDF p. 7: Augochloropsis sp. colhe pólen das flores (uma visita; Catalão, GO)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Trigona sp. e uma abelha Halictidae, polinizadoras ocasionais; Xylocopa, pilhadora",
+      "nota": "A mamangava visita a flor, mas tira o néctar sem polinizar.",
+      "revisao": "corrigida",
+      "motivo": "Faltava Augochloropsis sp., na Tabela 3 de Matias 2019, fonte que a ficha já cita."
+    },
+    {
+      "slug": "junta-de-cobra-vermelha",
+      "campo": "borboletas",
+      "valor": [
+        "Agraulis vanillae",
+        "Dryas iulia",
+        "Heraclides thoas",
+        "Heraclides astyalus"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "chaves-2018-dicliptera-squarrosa",
+          "local": "p. 2, item 3.1: quatro espécies de borboleta nas flores, em Capão do Leão (RS)"
+        },
+        {
+          "fonte_id": "ncsu-toolbox-dicliptera-squarrosa",
+          "local": "Wildlife Value e Attracts: atrai borboletas, sem dizer as espécies"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "quatro espécies de borboletas: Agraulis vanillae, Dryas iulia, Heraclides thoas e Heraclides astyalus",
+      "nota": "As espécies só estão no trabalho da UFPel; a NC State apoia o grupo.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "junta-de-cobra-vermelha",
+      "campo": "poda",
+      "valor": "drastica",
+      "citacoes": [
+        {
+          "fonte_id": "desertmuseum-dicliptera-suberecta",
+          "local": "Pruning: pode ser cortada a 15 cm (6 polegadas) em qualquer época (Arizona, como Dicliptera suberecta)"
+        },
+        {
+          "fonte_id": "asu-dicliptera-squarrosa",
+          "local": "Pruning: encurtar os ramos no fim do inverno, para rebrotar com força (Arizona)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Can be sheared back to 6 inches any time of the year",
+      "nota": "O tamanho do corte só está no Desert Museum, que usa o nome D. suberecta. A NC State e o GBIF o tratam como sinônimo de D. squarrosa, mas ele não está entre os sinônimos da Flora listados no dossiê.",
+      "revisao": "recusada",
+      "motivo": "O corte a 15 cm só está no Desert Museum, para Dicliptera suberecta, nome que não consta na Flora do Brasil, nem como sinônimo. A ASU só manda encurtar os ramos, sem dizer quanto; já tinha sido descartada por isso."
+    },
+    {
+      "slug": "chamba",
+      "campo": "rega_quando",
+      "valor": "Regue de modo que a terra fique sempre úmida.",
+      "citacoes": [
+        {
+          "fonte_id": "ifbaiano-justicia-pectoralis",
+          "local": "p. 2, Como plantar?: água em quantidade suficiente para manter o solo úmido"
+        },
+        {
+          "fonte_id": "unb-2011-chamba-crescimento",
+          "local": "PDF p. 10: solo mantido sempre úmido, citando Lorenzi e Souza"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "água em quantidade suficiente para manter o solo úmido",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "beldroega-da-praia",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies do Brasil não identificadas; registros da Austrália e da Flórida)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "primack-1981-sesuvium-portulacastrum",
+          "local": "seção Sesuvium portulacastrum: abelhas pequenas colhem o pólen das flores (Queensland, Austrália)"
+        },
+        {
+          "fonte_id": "fnps-sesuvium-portulacastrum",
+          "local": "Ecology, Wildlife: atrai abelhas nativas (Flórida)"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "rapidly removed by small, pollen-collecting bees (Trigona hockingsi Cockerell)",
+      "nota": "Dados de fora do Brasil; não achei estudo brasileiro que nomeie as abelhas.",
+      "revisao": "corrigida",
+      "motivo": "A Trigona hockingsi é da Austrália e não ocorre no Brasil: sai o nome. As duas fontes sustentam só que abelhas visitam a flor."
+    },
+    {
+      "slug": "beldroega-da-praia",
+      "campo": "borboletas",
+      "valor": [
+        "Cyclargus thomasi bethunebakeri (borboleta da Flórida)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "fnps-sesuvium-portulacastrum",
+          "local": "Ecology, Wildlife: planta de néctar desta borboleta, citando o Federal Register de 10/08/2011 (Flórida)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Nectar plant for Miami blue (Cyclargus thomasi bethunebakeri) butterflies",
+      "nota": "Subespécie da Flórida, que não vive no Brasil; o revisor decide se vale mostrar.",
+      "revisao": "recusada",
+      "motivo": "A única borboleta citada é uma subespécie da Flórida, que não vive no Brasil."
+    },
+    {
+      "slug": "lagartixa",
+      "campo": "borboletas",
+      "valor": [
+        "Urbanus sp."
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "carvalho-2012-protodiscelis-aquaticas",
+          "local": "PDF p. 84 (impressa 81), item 3.1: uma borboleta Urbanus visitando as flores em Jaboatão dos Guararapes (PE)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Um indivíduo de borboleta do gênero Urbanus foi avistado visitando flores",
+      "nota": "Um só indivíduo observado.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sagitaria",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies não identificadas nas fontes)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-sul",
+          "local": "p. 857, cap. 5, Anexo 1: espadana, entre as espécies melíferas da Região Sul (PR, SC, RS)"
+        },
+        {
+          "fonte_id": "miguez-2019-sagittaria-montevidensis",
+          "local": "Resumo: flores polinizadas por quatro espécies de abelhas de porte médio, de duas famílias (rio da Prata, Argentina)"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "pollinated by four species of medium-sized bees from two families",
+      "nota": "Só o resumo é aberto; os nomes das abelhas estão no artigo, de acesso restrito (401). As notas da ficha dizem que Pott & Pott e a ESALQ também a dão como planta de abelhas.",
+      "revisao": "corrigida",
+      "motivo": "Entrou a fonte brasileira que já está na biblioteca (lista de melíferas do Sul); com ela são duas fontes independentes."
+    },
+    {
+      "slug": "sagitaria",
+      "campo": "frutificacao_meses",
+      "valor": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "miguez-2019-sagittaria-montevidensis",
+          "local": "Resumo: flores e frutos o ano todo, janeiro a dezembro (duas populações do rio da Prata, Argentina)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Blooming and fruiting occurred throughout the year",
+      "nota": "Dado da Argentina; não achei fonte brasileira com meses de fruto.",
+      "revisao": "recusada",
+      "motivo": "Dado só da Argentina (rio da Prata); o campo pede fonte brasileira. No Sul do Brasil, a fonte da ficha dá flor só de agosto a março, o que não combina com fruto o ano todo."
+    },
+    {
+      "slug": "acucena-do-brejo",
+      "campo": "rega_quando",
+      "valor": "Em vaso, mantenha a terra sempre de úmida a encharcada.",
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-crinum-americanum",
+          "local": "Description: em vaso, manter de úmido a encharcado"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "in containers kept moist to wet",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acucena-do-brejo",
+      "campo": "frutifera",
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-crinum-americanum",
+          "local": "Poison Part: inclui sementes, flores, folhas, raízes, seiva e hastes"
+        },
+        {
+          "fonte_id": "ufifas-fps154-crinum-americanum",
+          "local": "p. 3, Use and Management: a planta é venenosa e não deve ser comida"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "The plant is poisonous and should not be eaten",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acucena-do-brejo",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-crinum-americanum",
+          "local": "Description e Wildlife Value: as flores atraem abelhas (Estados Unidos)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "The blooms attract hummingbirds, bees, butterflies, and moths",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acucena-do-brejo",
+      "campo": "borboletas",
+      "valor": [
+        "borboletas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-crinum-americanum",
+          "local": "Description e Wildlife Value: as flores atraem borboletas (Estados Unidos)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "The blooms attract hummingbirds, bees, butterflies, and moths",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acucena-do-brejo",
+      "campo": "aves",
+      "valor": [
+        "Trochilidae (beija-flores)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-crinum-americanum",
+          "local": "Description e Wildlife Value: beija-flores visitam as flores (Estados Unidos)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "The blooms attract hummingbirds, bees, butterflies, and moths",
+      "nota": "Só a família, como na ficha lirio-dos-incas. \"Songbirds\", na mesma página, ficou de fora.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "lirio-do-vento-branco",
+      "campo": "poda",
+      "valor": "leve",
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-zephyranthes-candida",
+          "local": "Description: cortar as flores na base depois que murcham, para a planta não se semear"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "To prevent reseeding, cut the flowers back at the base after they have bloomed and faded",
+      "nota": "A RHS diz que não precisa de poda.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "lirio-do-vento",
+      "campo": "frutifera",
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "rhs-habranthus-robustus",
+          "local": "Potentially harmful: todas as partes são levemente tóxicas se ingeridas"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "All parts of the plant are mildly toxic if ingested",
+      "nota": "A fonte não fala do fruto em separado; \"todas as partes\" o inclui.",
+      "revisao": "aprovada"
+    }
+  ],
+  "nao_achado": [
+    {
+      "slug": "junta-de-cobra-vermelha",
+      "campos": [
+        "rega_quando",
+        "frutificacao_meses",
+        "frutifera"
+      ],
+      "onde": "NC State, ASU, Desert Museum; no RS (Marchioretto 2015) só uma coleta com fruto"
+    },
+    {
+      "slug": "fitonia",
+      "campos": [
+        "floracao_meses",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "NC State, NParks, busca de flora e monografia; pets segue vazio pelo relato dos Achuar já anotado"
+    },
+    {
+      "slug": "chamba",
+      "campos": [
+        "crescimento",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "UnB, IF Baiano, NYBG, RHS e buscas de fenologia e visitantes; só manejo de colheita"
+    },
+    {
+      "slug": "beldroega-da-praia",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "NParks, FNPS, RHS (diz só que não precisa de poda), buscas de toxicidade; nada novo sobre oxalato na espécie"
+    },
+    {
+      "slug": "chapeu-de-couro",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "vaso_ou_chao",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Flora de SP, tese UFPB 2012, buscas de cultivo e dieta de aves"
+    },
+    {
+      "slug": "erva-do-pantano",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "vaso_ou_chao",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "NParks (poda só antes do plantio), Flora de SP; o resto era loja de aquário"
+    },
+    {
+      "slug": "lagartixa",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "aves"
+      ],
+      "onde": "NC State, NParks, Flora de SP, tese UFPB 2012; poda só em página comercial"
+    },
+    {
+      "slug": "murere",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "aves"
+      ],
+      "onde": "NParks, Flora de SP, tese UFPB 2012; USFWS recusou o acesso"
+    },
+    {
+      "slug": "murere",
+      "campos": [
+        "borboletas"
+      ],
+      "onde": "embrapa fora do ar: Plantas Aquáticas do Pantanal (Pott & Pott 2000), p. 191-192, que cita flor visitada por borboleta sem dar a espécie"
+    },
+    {
+      "slug": "sagitaria",
+      "campos": [
+        "rega_quando",
+        "vaso_ou_chao",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "resumo de Miguez 2019, Flora de SP, NYBG; cultivo em vaso só em lojas"
+    },
+    {
+      "slug": "lirio-dos-incas",
+      "campos": [
+        "rega_quando",
+        "frutifera",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "NC State, RHS (polinizadores em geral), busca de biologia floral"
+    },
+    {
+      "slug": "penicilina",
+      "campos": [
+        "rega_quando",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "Port St. Lucie (aves sem espécie), Flora de SP, buscas de fenologia e de aves"
+    },
+    {
+      "slug": "acucena-do-brejo",
+      "campos": [
+        "poda",
+        "frutificacao_meses"
+      ],
+      "onde": "NC State e UF/IFAS; o TCC de Becker (UFRGS, 2017), sobre a reprodução em Tramandaí, está no CORE, que recusou o acesso"
+    },
+    {
+      "slug": "lirio-do-vento-branco",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "floracao_meses",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "NC State, NParks, RHS, Missouri, UF/IFAS; crescimento segue divergente; UNC (Argentina) recusou o acesso"
+    },
+    {
+      "slug": "lirio-do-vento",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "poda",
+        "frutificacao_meses",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "RHS (diz só que não precisa de poda), UF/IFAS, busca de polinização: só outras espécies de Habranthus"
+    },
+    {
+      "slug": "lirio-da-caatinga",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "duas buscas na web, Alves-Araújo (UFPE) e Amaral (UnB 2011): só meses de flor"
+    }
+  ],
+  "erros_vistos": [
+    {
+      "slug": "junta-de-cobra-vermelha",
+      "campo": "aves",
+      "problema": "Lista incompleta: falta o beija-flor Hylocharis chrysura, polinizador efetivo no Rio Grande do Sul.",
+      "fonte": "chaves-2018-dicliptera-squarrosa",
+      "valor": [
+        "Thalurania furcata (beija-flor)",
+        "Phaethornis pretrei (beija-flor)",
+        "Hylocharis chrysura (beija-flor)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "matias-2019-dicliptera-squarrosa",
+          "local": "Tabela 3, PDF p. 7: visitantes e polinizadores (Catalão, GO)"
+        },
+        {
+          "fonte_id": "chaves-2018-dicliptera-squarrosa",
+          "local": "p. 2, item 3.1: único polinizador efetivo em Capão do Leão (RS)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    },
+    {
+      "slug": "lagartixa",
+      "campo": "abelhas",
+      "problema": "A ficha diz \"espécies não identificadas\"; a tese as nomeia. Os nomes têm uma só fonte, por isso uma_fonte. Na Tabela 5, a coluna Augochlora sp2 traz um \"E\" fora da legenda, em Cruz do Espírito Santo; o gênero já entra por Augochlora sp1. Revisão: faltava Pseudaugochlora graminea, comum em Cruz do Espírito Santo (Tabela 5, olhada na página); incluída.",
+      "fonte": "carvalho-2012-protodiscelis-aquaticas",
+      "valor": [
+        "Apis mellifera (abelha-europeia)",
+        "Bombus brevivillus (mamangava)",
+        "Trigona spinipes (irapuá)",
+        "Plebeia cf. flavocincta",
+        "Scaptotrigona sp.",
+        "Augochlora sp.",
+        "Dialictus sp.",
+        "Pereirapis sp.",
+        "Pseudaugochlora graminea",
+        "Protodiscelis palpalis"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+          "local": "p. 189, verbete Hydrocleys nymphoides 'lagartixa', Utilização: muito apícola"
+        },
+        {
+          "fonte_id": "ncsu-toolbox-hydrocleys-nymphoides",
+          "local": "Wildlife Value: 'Many species of bees frequent this plant'; Attracts: Bees"
+        },
+        {
+          "fonte_id": "embrapa-bp91-apicolas-pantanal",
+          "local": "p. 32, Tabela 1: listada entre as espécies apícolas do Pantanal"
+        },
+        {
+          "fonte_id": "carvalho-2012-protodiscelis-aquaticas",
+          "local": "PDF p. 84 (impressa 81), item 3.1, e PDF p. 100 (impressa 97), Tabela 5: abelhas nas flores em PE e PB"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    },
+    {
+      "slug": "murere",
+      "campo": "abelhas",
+      "problema": "A ficha diz \"espécies não identificadas\"; a tese as nomeia. Só Protodiscelis palpalis entra na câmara de pólen; a irapuá corta partes da flor. Os nomes têm uma só fonte, por isso uma_fonte.",
+      "fonte": "carvalho-2012-protodiscelis-aquaticas",
+      "valor": [
+        "Protodiscelis palpalis",
+        "Trigona spinipes (irapuá)",
+        "Plebeia cf. flavocincta",
+        "Dialictus sp.",
+        "Pereirapis sp."
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-norte",
+          "local": "p. 342 impressa (PDF p. 343), capítulo Limnocharis flava 'Mureré': as flores são melíferas"
+        },
+        {
+          "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+          "local": "p. 191, verbete Limnocharis flava, Utilização: apícola"
+        },
+        {
+          "fonte_id": "embrapa-bp91-apicolas-pantanal",
+          "local": "p. 32, Tabela 1: Limnocharis flava 'camalote' listada entre as espécies apícolas do Pantanal"
+        },
+        {
+          "fonte_id": "carvalho-2012-protodiscelis-aquaticas",
+          "local": "PDF p. 86 (impressa 83), item 3.2, e PDF p. 100 (impressa 97), Tabela 5: abelhas nas flores em PE e PB"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    }
+  ]
+}
