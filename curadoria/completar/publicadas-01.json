@@ -1,0 +1,694 @@
+{
+ "propostas": [
+  {
+   "slug": "aroeira-salsa",
+   "campo": "rega",
+   "valor": "pouca",
+   "citacoes": [
+    {
+     "fonte_id": "aroeira-salsa-uc-ipm",
+     "local": "Optimum conditions for growth: precisa de pouca água depois de estabelecida"
+    },
+    {
+     "fonte_id": "aroeira-salsa-sactree",
+     "local": "Water Needs: Very Low (gasta muito pouca água)"
+    },
+    {
+     "fonte_id": "aroeira-salsa-csbe",
+     "local": "Water usage: não precisa de rega depois de estabelecida"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "árvore estabelecida precisa de pouca água; consumo de água muito baixo",
+   "nota": "DIVERGENTE: a Universidade Estadual do Arizona (schinusmolle.html) diz rega regular. Fontes de cultivo na Califórnia e na Jordânia.",
+   "revisao": "aprovada",
+   "motivo": "As três páginas foram abertas e dizem a classe com palavras próprias (pouca água, muito baixa, sem rega depois de estabelecida); nada foi deduzido do clima. A divergência da Universidade do Arizona fica na nota."
+  },
+  {
+   "slug": "aroeira-salsa",
+   "campo": "rega_quando",
+   "valor": "Regue nos primeiros anos. Do 3º em diante, em geral não precisa; água demais amarela as folhas.",
+   "citacoes": [
+    {
+     "fonte_id": "aroeira-salsa-csbe",
+     "local": "Water usage: do 3º ano em diante, árvores como a aroeira-salsa não pedem rega suplementar; excesso de água amarela as folhas e deixa os galhos quebradiços"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "a partir do terceiro ano não requer rega suplementar; rega em excesso causa clorose",
+   "nota": "Orientação para a Jordânia, clima seco. A mesma página diz que água demais amarela as folhas e enfraquece os galhos.",
+   "revisao": "corrigida",
+   "motivo": "As vezes por semana são ditas para árvores em geral (\"a tree needs\") e para o clima seco da Jordânia; ficou só o que a página diz da aroeira-salsa."
+  },
+  {
+   "slug": "taperebazeiro",
+   "campo": "rega",
+   "valor": "pouca",
+   "citacoes": [
+    {
+     "fonte_id": "spondias-uf-ifas-crane-wasielewski",
+     "local": "p. 4, Irrigation (Watering): árvore adulta precisa de pouca ou nenhuma rega"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "árvores adultas precisam de pouca ou nenhuma rega",
+   "nota": "A página trata juntas S. mombin, S. purpurea e S. dulcis; com flor ou fruto, regar na seca longa ajuda. Flórida.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "taperebazeiro",
+   "campo": "rega_quando",
+   "valor": "Muda nova: 1 a 2 vezes por semana. Até 3 anos: uma vez por semana na seca. Depois, quase não precisa.",
+   "citacoes": [
+    {
+     "fonte_id": "spondias-uf-ifas-crane-wasielewski",
+     "local": "p. 4, Irrigation (Watering): 1 a 2 vezes por semana nos primeiros meses; até 3 anos, uma vez por semana com 5 ou mais dias sem chuva"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "1 a 2 vezes por semana nos primeiros meses; até 3 anos, semanal em períodos secos",
+   "nota": "Nos primeiros dias a fonte manda regar dia sim, dia não. Trata o grupo Spondias, nomeando S. mombin.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "taperebazeiro",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "icraf-spondias-mombin",
+     "local": "p. 4, Tree management: até 7 m em menos de 5 anos em solo fértil"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 131, Crescimento e Produção: crescimento moderado"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "crescimento moderado; até 7 m em menos de 5 anos em solo fértil",
+   "nota": "DIVERGENTE: embrapa-recomposicao-cerrado-2023, p. 440, diz lento.",
+   "revisao": "recusada",
+   "motivo": "Embrapa v. 2 (moderado) já tinha sido pesada e deixada de fora porque o guia do Cerrado diz lento; o motivo continua. O ICRAF só dá altura (até 7 m em menos de 5 anos), sem a palavra, e isso não aponta para médio."
+  },
+  {
+   "slug": "taperebazeiro",
+   "campo": "aves",
+   "valor": [
+    "Ara macao (arara-canga), come o fruto ou a semente (visto na Costa Rica)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "arara-canga-vaughan-dieta-costa-rica",
+     "local": "Tabela 1, p. 921 (PDF p. 4): Spondias mombin, fruto ou semente nov–dez, folha fev–mar (Costa Rica)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Spondias mombin: fruto/semente em nov–dez",
+   "nota": "Observação na Costa Rica; a arara também vive na Amazônia brasileira.",
+   "revisao": "corrigida",
+   "motivo": "A tabela confere, mas junta fruto e semente numa categoria só, e a observação é da Costa Rica: o valor passa a dizer as duas coisas."
+  },
+  {
+   "slug": "araticum-do-brejo",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida: ela não aguenta seca longa.",
+   "citacoes": [
+    {
+     "fonte_id": "irc-nfyn-annona-glabra",
+     "local": "Drought Tolerance: baixa; precisa de solo úmido a molhado e não aguenta seca longa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "precisa de solo úmido a molhado e não tolera longos períodos de seca",
+   "revisao": "corrigida",
+   "motivo": "A fonte pede solo úmido a molhado, sem dizer \"sempre\"."
+  },
+  {
+   "slug": "araticum-do-brejo",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "irc-nfyn-annona-glabra",
+     "local": "Description: tronco curto e muitas vezes com raízes tabulares (buttressed)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "troncos curtos, muitas vezes com sapopemas",
+   "nota": "A fonte não fala de calçada, muro ou cano; o valor vem só da base alargada.",
+   "revisao": "aprovada",
+   "motivo": "raizes.md aceita sapopema descrita na espécie como precisa_de_espaco, com nota de que a fonte não fala de calçada."
+  },
+  {
+   "slug": "goncalo-alves",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 234, Descrição — Tronco: às vezes com sapopemas na base"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "tronco reto, às vezes com sapopemas na base",
+   "nota": "A fonte não fala de calçada, muro ou cano, e a sapopema só aparece às vezes.",
+   "revisao": "aprovada",
+   "motivo": "raizes.md aceita sapopema descrita na espécie como precisa_de_espaco, com nota de que a fonte não fala de calçada."
+  },
+  {
+   "slug": "aroeira-do-sertao",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "alergia",
+    "texto": "Remédio caseiro da planta passado na pele pode causar alergia em algumas pessoas.",
+    "para": [
+     "pessoas",
+     "remedio"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "aroeira-dermatite-vilar-2004",
+     "local": "resumo: 3 de 137 pacientes (2%) reagiram ao teste com extrato da planta; em dois deles, a pele melhorou ao parar de usar o preparado"
+    },
+    {
+     "fonte_id": "angico-aroeira-brasilia-2009",
+     "local": "PDF p. 8: princípios alérgicos como ponto negativo na arborização, em geral, sem falar de remédio (cita Lorenzi 2002)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "dermatite de contato em pessoas que usavam a planta na pele",
+   "nota": "Só o resumo do artigo de 2004 foi lido.",
+   "revisao": "corrigida",
+   "motivo": "Espécie conferida (Astronium urundeuva = Myracrodruon urundeuva, o nome da ficha). Só o estudo do Ceará trata do remédio na pele; a REVSBAU repete Lorenzi e fala de alergia em geral: uma_fonte."
+  },
+  {
+   "slug": "barauna",
+   "campo": "aves",
+   "valor": [
+    "Anodorhynchus leari (arara-azul-de-lear), usa a planta como alimento alternativo"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "arara-azul-de-lear-icmbio-ficha",
+     "local": "PDF p. 3: baraúna (Schinopsis brasiliensis) entre as fontes de alimentação alternativa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "fontes de alimentação alternativa: baraúna (Schinopsis brasiliensis)",
+   "nota": "A fonte não diz que parte a arara come.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "aroeira-pimenteira",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas visitam as flores (famílias Nymphalidae, Hesperiidae, Pieridae e Lycaenidae; espécies não identificadas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "aroeira-pimenteira-somavilla-insetos-flor",
+     "local": "tabela das p. 960-961: nas flores, Nymphalidae 8, Hesperiidae 3, Pieridae 3 e Lycaenidae 2 indivíduos (Santa Cruz do Sul-RS)"
+    },
+    {
+     "fonte_id": "aroeira-pimenteira-utfpr-visitantes",
+     "local": "PDF p. 5: uma única borboleta contada, polinizando (Campo Mourão-PR)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lepidoptera nas flores: Nymphalidae, Hesperiidae, Pieridae e Lycaenidae",
+   "nota": "O trabalho do Paraná só dá a ordem, sem família; por isso uma_fonte. No do RS, os insetos foram apanhados com rede nas flores de uma árvore; o \"N\" da tabela quer dizer sem pólen no corpo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "aroeira-pimenteira",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "aroeira-pimenteira-asu",
+     "local": "Watering: regular, mas espaçada"
+    },
+    {
+     "fonte_id": "aroeira-pimenteira-la-gomera",
+     "local": "Riego: 3–4 vezes por semana no verão e 1–2 no resto do ano"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "rega regular espaçada; nas Canárias, 1–2 vezes por semana fora do verão",
+   "nota": "DÚVIDA: as duas fontes são de clima seco e uma pede bem mais água que a outra; valor intermediário. Conferir antes de aplicar.",
+   "revisao": "recusada",
+   "motivo": "As duas fontes são de clima seco e se contradizem: rega espaçada no Arizona, 3 a 4 vezes por semana no verão nas Canárias. \"Média\" é o meio-termo de quem propôs; nenhuma diz isso."
+  },
+  {
+   "slug": "sabugueiro-do-brasil",
+   "campo": "frutificacao_meses",
+   "valor": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-sambucus-australis",
+     "local": "etiquetas com fruto — set: Fr. Daniel, 1954, RS (UNESP-RC 46371), Souza 118, 1983, SC (UFSC 7727), Nascimento, 2004, PR (IF 45693); out: Kinupp 3198, 2006, RS (ICN 28871), Freitas 1066, 2016, RS (FUVATES 1948), Grings 1907, 2017, RS (UCS 46886); nov: Bueno 4026, 1984, RS (MCN 19977), Abruzzi 2077, 1990, RS (MCN 29248); dez: Miotto 262, 1976, RS (ICN 28833), Silveira 11095, 1991, RS (MCN 32467), Poli 2, 2001, SC (UFSC 36642)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "frutos verdes a pretos em etiquetas de setembro a dezembro",
+   "nota": "DIVERGENTE: plantas-futuro-sul, p. 684, diz que frutifica no outono, citando autor da Argentina. A nota da ficha registra que a Embrapa (Doc. 428) diz primavera, o que combina com as etiquetas; reabrir quando o site voltar. Há uma etiqueta isolada em junho (Risso 13, PR, 2017), fora da conta. As etiquetas juntam fruto verde e maduro.",
+   "revisao": "corrigida",
+   "motivo": "Etiquetas reabertas no GBIF: 3, 3, 2 e 3 coletores diferentes de set a dez, no Sul. A Embrapa (primavera) não abriu, está fora do ar, e saiu da citação: uma_fonte."
+  },
+  {
+   "slug": "jaca-de-pobre",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-annona-montana",
+     "local": "etiquetas com flor — jan: Lima 62, SE (UFS 30446), Souza 597, PE (UFPE 60754); fev: Melo 12488, SE (UEFS 206732), Muniz 211, MA (UNICAMP 68299); mar: Queiroz 5175, BA (UFBA 99157), Araújo 1400, CE (UNIVASF 7995); abr: Guedes 31479, BA (UFBA 134502), Pott 11160, MS (UFMS 49095); mai: Gadelha Neto, PB (UFPB 64720), Almeida 464, PE (IPA 84798); jun: Mota 11673, AL (IMA 62266), Chaves 114, PA (IFAM 11039); jul: Gonçalves 70, AM (IFAM 11490), Caxambú 1587, MS (UTFPR-CP 5615); ago: Queiroz 3057, BA (UFBA 90155), Black 3015, PA (IAN 036917); set: Silva 127, PE (UFRPE 12219), Mesquita 341, PA (IAN 173315); out: Garcia 5, SP (UNESP-FCAV 1425), Souza 270, PE (IMA 37533); nov: Borges 1006, MS (RB 00605680), Grijó 16, AM (IFAM 18106); dez: Bazante 260, PE (UFPE 89131), Chagas-Mota 1592, AL (IMA 35172)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "flores anotadas em etiquetas de todos os meses, por coletores diferentes",
+   "nota": "Soma do país inteiro: numa cidade a florada pode ser mais curta. Há mais etiquetas de outubro a maio e poucas de junho a agosto.",
+   "revisao": "aprovada",
+   "motivo": "As 24 etiquetas foram conferidas uma a uma no GBIF: flor anotada e dois coletores diferentes em cada mês."
+  },
+  {
+   "slug": "araticum-liso",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 66 e 809: coleta de sementes, com fruto maduro, em nov–dez (Cerrado)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-annona-coriacea",
+     "local": "etiquetas com fruto — jan: Matos 40, 2001, PI, maduro (EAC 30707), Souza-Silva 315, 2008, BA (UEFS 132528), Cavalcanti 991, 2006, CE (EAC 38606); fev: Martinelli 20126, 2018, MG, maduro (MBM 436385), Queiroz 6099, 2000, BA (UEFS 43850), Souza, 2016, PE (HCDAL 12447)"
+    },
+    {
+     "fonte_id": "vieira-2019-sementes-araticunzeiro",
+     "local": "p. 238: fruto amadurece de março a maio (cita Lorenzi 2015)"
+    },
+    {
+     "fonte_id": "soares-2013-fenologia-annona-coriacea",
+     "local": "p. 110: frutos verdes e maduros em jul–ago (Rio Verde-GO)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "nov–dez, nov–fev, mar–mai e jul–ago, conforme a região",
+   "nota": "DIVERGENTE: cada fonte dá uma época; o valor é a união delas. A ficha estava sem_dados por essa divergência. Numa mesma cidade a época é mais curta. Há etiquetas com fruto também em junho, quase todas com fruto verde, fora da conta.",
+   "revisao": "corrigida",
+   "motivo": "A regra manda unir os meses das fontes brasileiras, e a divergência fica na nota. Bianco e Pitelli (nov–fev) não abriu, Embrapa fora do ar: jan e fev passam a vir de etiquetas conferidas. Cada época tem uma fonte só: uma_fonte."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "sabugueiro-do-brasil",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves"
+   ],
+   "onde": "Embrapa Doc. 428, Plantas para o Futuro Sul, ATLANTIC-Frugivory e busca na web: nada para a espécie; aves só sem nome"
+  },
+  {
+   "slug": "cajueiro",
+   "campos": [
+    "raiz",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "ICRAF e UF/IFAS descrevem raiz extensa, sem dano; borboletas só como praga"
+  },
+  {
+   "slug": "cajueiro",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "embrapa fora do ar: TCC alice 1168119"
+  },
+  {
+   "slug": "goncalo-alves",
+   "campos": [
+    "rega",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Embrapa Arbóreas v. 4, Plantas do Pantanal e busca na web"
+  },
+  {
+   "slug": "aroeira-do-sertao",
+   "campos": [
+    "rega",
+    "calcada",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Embrapa Arbóreas v. 1, REVSBAU e busca na web"
+  },
+  {
+   "slug": "aroeira-do-sertao",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "embrapa fora do ar: Kiill, visitantes florais, alice 865240"
+  },
+  {
+   "slug": "barauna",
+   "campos": [
+    "rega",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Embrapa Arbóreas v. 3, Plantas para o Futuro Nordeste e busca na web"
+  },
+  {
+   "slug": "aroeira-salsa",
+   "campos": [
+    "vaso_ou_chao",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "CSBE diz que o fruto atrai aves, sem nomear; no México só ave que não vive no Brasil; página de toxicidade de Queensland recusou acesso"
+  },
+  {
+   "slug": "aroeira-pimenteira",
+   "campos": [
+    "rega_quando",
+    "vaso_ou_chao"
+   ],
+   "onde": "La Gomera e ASU: só frequência por estação de lá; NParks recusou acesso"
+  },
+  {
+   "slug": "taperebazeiro",
+   "campos": [
+    "sob_fiacao",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS, ICRAF, Embrapa v. 2; dissertação da UFPA sobre polinização não abriu"
+  },
+  {
+   "slug": "umbuzeiro",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Embrapa Arbóreas v. 3 e busca na web"
+  },
+  {
+   "slug": "umbuzeiro",
+   "campos": [
+    "rega"
+   ],
+   "onde": "embrapa fora do ar: Instruções Técnicas 24 (doc 133956) e cartilha 1010258"
+  },
+  {
+   "slug": "pau-pombo",
+   "campos": [
+    "rega",
+    "raiz",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "estudo de polinização da UnB não cita borboletas; TCC da UFPE só diz raiz profunda"
+  },
+  {
+   "slug": "pau-pombo",
+   "campos": [
+    "frutifera"
+   ],
+   "onde": "três etiquetas dizem fruto comestível, sem outra fonte; não proposto porque a planta tem alerta de veneno"
+  },
+  {
+   "slug": "araticum-liso",
+   "campos": [
+    "rega",
+    "poda",
+    "raiz",
+    "pets",
+    "aves",
+    "borboletas",
+    "abelhas"
+   ],
+   "onde": "flor de besouros; etiquetas só citam arapuá roendo botões"
+  },
+  {
+   "slug": "araticum",
+   "campos": [
+    "rega",
+    "poda",
+    "raiz",
+    "pets",
+    "aves",
+    "borboletas",
+    "abelhas"
+   ],
+   "onde": "flor de besouros; ATLANTIC só traz anta"
+  },
+  {
+   "slug": "araticum-do-brejo",
+   "campos": [
+    "poda",
+    "pets",
+    "aves",
+    "borboletas",
+    "abelhas"
+   ],
+   "onde": "IRC, FNPS e NParks: aves sem nome da espécie; só uma mariposa"
+  },
+  {
+   "slug": "jaca-de-pobre",
+   "campos": [
+    "rega",
+    "poda",
+    "raiz",
+    "pets",
+    "aves",
+    "borboletas",
+    "abelhas",
+    "sob_fiacao",
+    "vaso_ou_chao"
+   ],
+   "onde": "UF/IFAS, Growables e ATLANTIC (só morcegos); aves na Flórida sem nome da espécie"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "goncalo-alves",
+   "campo": "aves",
+   "problema": "Falta uma ave identificada.",
+   "fonte": "arara-caninde-manzatti-tres-lagoas",
+   "valor": [
+    "papagaios e periquitos, comem o fruto verde (espécies não identificadas na fonte)",
+    "Ara ararauna (arara-canindé), se alimenta na árvore"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "PDF p. 28: papagaios e periquitos comem o fruto verde"
+    },
+    {
+     "fonte_id": "arara-caninde-manzatti-tres-lagoas",
+     "local": "PDF p. 3: gonçaleiro (Astronium fraxinifolium) entre as plantas preferidas da arara-canindé na alimentação (Três Lagoas-MS)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota": "Revisão: registro feito com a ave comendo na planta; a fonte não diz que parte do gonçaleiro."
+  },
+  {
+   "slug": "pau-pombo",
+   "campo": "aves",
+   "problema": "Falta a arara-vermelha.",
+   "fonte": "arara-vermelha-ragusa-netto-dieta-cerrado",
+   "valor": [
+    "Thraupis palmarum (sanhaço-do-coqueiro)",
+    "Ramphastos dicolorus (tucano-de-bico-verde)",
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Tangara cayana (saíra-amarela)",
+    "Dacnis cayana (saí-azul)",
+    "Coereba flaveola (cambacica)",
+    "Euphonia violacea (gaturamo-verdadeiro)",
+    "Euphonia chlorotica (fim-fim)",
+    "Turdus amaurochalinus (sabiá-poca)",
+    "Pitangus sulphuratus (bem-te-vi)",
+    "Megarynchus pitangua (neinei)",
+    "Tyrannus melancholicus (suiriri)",
+    "Elaenia flavogaster (guaracava-de-barriga-amarela)",
+    "Setophaga pitiayumi (mariquita)",
+    "Conirostrum speciosum (figuinha-de-rabo-castanho)",
+    "Aburria jacutinga (jacutinga)",
+    "Pyroderus scutatus (pavó)",
+    "Lipaugus lanioides (tropeiro-da-serra)",
+    "Ara chloropterus (arara-vermelha), come polpa e semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "objeto atlantic_frugivory do pacote atlanticr (data/atlantic_frugivory.rda), plant_species = Tapirira guianensis: 41 registros, 21 de aves (18 espécies + 1 só em gênero, Leptotila, omitido), de Andrade et al. 2014, Galetti et al. 1997 e 2000, Guimarães 2003, Pizo et al. 2002 e Wesley et al. 2002; conferido em 21/12/2026"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 444, Identificação — Dispersão: Aves, morcegos"
+    },
+    {
+     "fonte_id": "arara-vermelha-ragusa-netto-dieta-cerrado",
+     "local": "Tabela 1: Tapirira guianensis, polpa e semente, 2 indivíduos, janeiro (Rochedo-MS)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "cajueiro",
+   "campo": "aves",
+   "problema": "Falta a arara-canga.",
+   "fonte": "arara-canga-vaughan-dieta-costa-rica",
+   "valor": [
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Ara macao (arara-canga), come o fruto ou a semente (visto na Costa Rica)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "ATLANTIC-Frugivory.csv (Bello et al. 2017), Plant_Species = Anacardium occidentale: 1 registro (ID 4086, Reserva Foz dos Comboios-ES; Oliveira 1999)"
+    },
+    {
+     "fonte_id": "arara-canga-vaughan-dieta-costa-rica",
+     "local": "Tabela 1, p. 921 (PDF p. 4): Anacardium occidentale (grafado \"occidentalis\"), fruto ou semente mar–abr (Costa Rica)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "umbuzeiro",
+   "campo": "aves",
+   "problema": "Falta a arara-azul-de-lear.",
+   "fonte": "arara-azul-de-lear-icmbio-ficha",
+   "valor": [
+    "Cyanocorax cyanopogon (cancão)",
+    "Anodorhynchus leari (arara-azul-de-lear), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cavalcanti-resende-cancao-umbuzeiro",
+     "local": "resumo (Petrolina-PE): o cancão é o pássaro mais frequente no umbuzeiro, comendo frutos verdes e o embrião das sementes — atua como predador, não dispersor"
+    },
+    {
+     "fonte_id": "arara-azul-de-lear-icmbio-ficha",
+     "local": "PDF p. 3: umbu (Spondias tuberosa) entre as fontes de alimentação alternativa"
+    },
+    {
+     "fonte_id": "arara-azul-de-lear-world-parrot-trust",
+     "local": "Wild Diet: frutos de Spondias tuberosa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota": "Revisão: cada ave vem de uma fonte; a página do World Parrot Trust é compilação dos mesmos estudos citados pelo ICMBio, por isso uma_fonte."
+  },
+  {
+   "slug": "aroeira-do-sertao",
+   "campo": "aves",
+   "problema": "Falta uma ave identificada.",
+   "fonte": "periquito-rei-curatella-rbb-2012",
+   "valor": [
+    "periquitos e papagaios (espécies não identificadas na fonte)",
+    "Eupsittula aurea (periquito-rei), come os frutos com a semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 31 (PDF p. 29) — fruto comido por periquitos e papagaios"
+    },
+    {
+     "fonte_id": "periquito-rei-curatella-rbb-2012",
+     "local": "p. 527 (PDF p. 2), como Aratinga aurea: come com avidez os diásporos de Myracrodruon urundeuva (cita Silva 2007)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "aroeira-salsa",
+   "campo": "raiz",
+   "problema": "Uma fonte da espécie liga a raiz a dano em piso.",
+   "valor": "agressiva",
+   "citacoes": [
+    {
+     "fonte_id": "aroeira-salsa-csbe",
+     "local": "Comments: raízes agressivas podem quebrar o piso (guia de jardins da Jordânia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "aroeira-salsa",
+   "campo": "raiz_texto",
+   "problema": "Falta dizer que pode quebrar o piso.",
+   "valor": "A raiz principal é funda, mas em solo raso as raízes podem ficar na superfície. Um guia de jardins diz que elas podem quebrar o piso.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 177: sistema radicial pivotante, que pode ser superficial em solo raso, com raízes secundárias bem desenvolvidas"
+    },
+    {
+     "fonte_id": "aroeira-salsa-csbe",
+     "local": "Comments: raízes agressivas podem quebrar o piso (guia de jardins da Jordânia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}
