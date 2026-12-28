@@ -156,14 +156,44 @@
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-brasiliopuntia-brasiliensis",
+        "local": "etiquetas com flor, por equipe de coleta: setembro 4 (C. A. Santos 74, Caxambú 9007, Magnago 1458, Sucre 3676), outubro e novembro cerca de 30 em cada mês, dezembro 5 (Pedrosa 3812, Valadares 3537, A. S. Souza 73, Matos 911, Pereira 4257), janeiro 9, fevereiro 5 (Forzza 7787, Prata 2930, Donato 35, R. Pereira 2529, Viana 1679)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-brasiliopuntia-brasiliensis",
+        "local": "etiquetas com fruto de janeiro a dezembro, 5 coletas ou mais em cada mês; o menor é junho (Fontana 12484, Vasconcelos 44, Melo 1374, Braga 4130, H. C. Lima 4718); frutos maduros citados em janeiro, fevereiro, março, abril, julho, agosto, setembro, outubro e novembro"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -236,6 +266,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão 22/12/2026. CONFIRMADO: luz, solo, propagação e frutífera conferidos no PDF do HPWRA (páginas e questões citadas batem; p. 18 resume: jovens toleram sombra, adultas a pleno sol; muitos tipos de solo; sementes e raquetes caídas; fruto comestível). calcada nao_recomendada conferida no PMAU de Curitiba (PDF p. 111-112: palmatória na Tabela 24 de espécies com espinhos; material para desestimular o plantio). Invasora fora da área conferida no HPWRA (Flórida, Porto Rico, Havaí; ARC-PHP 2019: invasora emergente em KwaZulu-Natal) e no Veld & Flora (lista de observação do SANBI; KZN e Limpopo). pets: abri as listas da ASPCA de cães e de gatos (985 e 983 entradas) — Brasiliopuntia ausente, 'Tree Cactus (Opuntia species)' só entre as não tóxicas — e a tabela do MSD (sem Cactaceae, Opuntia ou Brasiliopuntia); o HPWRA (questão 405, p. 8) também não acha toxicidade (Wagstaff 2008, Quattrocchi 2012). Fotos: as 5 mostram a planta (tronco espinhento, árvores adultas e jovens no sub-bosque). MUDANÇA: alerta de espinhos dizia 'até cerca de 4 cm' (Curitiba: até 40 mm), mas Taylor 2000 (via HPWRA p. 7) dá espinhos do tronco até 9 cm — texto corrigido e citação ajustada. NOME: 'urumbeba' é o primeiro nome popular da Flora e Funga do Brasil para esta espécie (vernacularname, Nordeste) e não é o principal de outra ficha; atenção: o mesmo nome também é dado a Cereus jamacaru (ficha mandacaru), Opuntia monacantha e, no Pantanal, a Cereus peruvianus (Embrapa Plantas do Pantanal p. 68); o PMAU de Curitiba usa 'palmatória'. rega sem_dados: só sites de cultivo amadores (LLIFLE, World of Succulents, consultaplantas) falam de rega; nada institucional achado na revisão — por isso a ficha NÃO fica curada (cacto exige luz + rega). solo vem do habitat natural (substratos arenosos profundos, litófita), não de cultivo. DIVERGENTE: porte_m — Veld & Flora: até 20 m, geralmente menos de 9 m; Taylor 2000 (via HPWRA p. 7): árvore até 10(-20) m; Britton & Rose 1919 (via HPWRA): até 4 m; nenhuma fonte de cultivo dá altura (Curitiba só diz porte arbóreo); mantido 9 m. aves e abelhas sem_dados (ATLANTIC-FRUGIVORY sem a espécie; Gorelick 2009 via HPWRA p. 14 só diz polinização por abelhas, sem nomear espécies). Não ameaçada: ausente em ameacadas.csv; IUCN 2017: LC (via HPWRA p. 12). Nenhuma fonte nova adicionada."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 22/12/2026. CONFIRMADO: luz, solo, propagação e frutífera conferidos no PDF do HPWRA (páginas e questões citadas batem; p. 18 resume: jovens toleram sombra, adultas a pleno sol; muitos tipos de solo; sementes e raquetes caídas; fruto comestível). calcada nao_recomendada conferida no PMAU de Curitiba (PDF p. 111-112: palmatória na Tabela 24 de espécies com espinhos; material para desestimular o plantio). Invasora fora da área conferida no HPWRA (Flórida, Porto Rico, Havaí; ARC-PHP 2019: invasora emergente em KwaZulu-Natal) e no Veld & Flora (lista de observação do SANBI; KZN e Limpopo). pets: abri as listas da ASPCA de cães e de gatos (985 e 983 entradas) — Brasiliopuntia ausente, 'Tree Cactus (Opuntia species)' só entre as não tóxicas — e a tabela do MSD (sem Cactaceae, Opuntia ou Brasiliopuntia); o HPWRA (questão 405, p. 8) também não acha toxicidade (Wagstaff 2008, Quattrocchi 2012). Fotos: as 5 mostram a planta (tronco espinhento, árvores adultas e jovens no sub-bosque). MUDANÇA: alerta de espinhos dizia 'até cerca de 4 cm' (Curitiba: até 40 mm), mas Taylor 2000 (via HPWRA p. 7) dá espinhos do tronco até 9 cm — texto corrigido e citação ajustada. NOME: 'urumbeba' é o primeiro nome popular da Flora e Funga do Brasil para esta espécie (vernacularname, Nordeste) e não é o principal de outra ficha; atenção: o mesmo nome também é dado a Cereus jamacaru (ficha mandacaru), Opuntia monacantha e, no Pantanal, a Cereus peruvianus (Embrapa Plantas do Pantanal p. 68); o PMAU de Curitiba usa 'palmatória'. rega sem_dados: só sites de cultivo amadores (LLIFLE, World of Succulents, consultaplantas) falam de rega; nada institucional achado na revisão — por isso a ficha NÃO fica curada (cacto exige luz + rega). solo vem do habitat natural (substratos arenosos profundos, litófita), não de cultivo. DIVERGENTE: porte_m — Veld & Flora: até 20 m, geralmente menos de 9 m; Taylor 2000 (via HPWRA p. 7): árvore até 10(-20) m; Britton & Rose 1919 (via HPWRA): até 4 m; nenhuma fonte de cultivo dá altura (Curitiba só diz porte arbóreo); mantido 9 m. aves e abelhas sem_dados (ATLANTIC-FRUGIVORY sem a espécie; Gorelick 2009 via HPWRA p. 14 só diz polinização por abelhas, sem nomear espécies). Não ameaçada: ausente em ameacadas.csv; IUCN 2017: LC (via HPWRA p. 12). Nenhuma fonte nova adicionada. | Completar (28/12/2026): floracao_meses, frutificacao_meses."
 }
