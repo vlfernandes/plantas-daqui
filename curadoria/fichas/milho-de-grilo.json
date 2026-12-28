@@ -166,14 +166,52 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-lantana-trifolia",
+        "local": "etiquetas do Brasil que citam flor, sem contar campo em branco, planta cultivada nem coleta repetida (coletores por mês): entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 29, fev 28, mar 28, abr 23, mai 13, jun 10, jul 4, ago 9, set 12, out 16, nov 42, dez 44)"
+      },
+      {
+        "fonte_id": "verbenaceae-espirito-santo-cardoso-2020",
+        "local": "PDF p. 64: coletada com flores e frutos em janeiro e dezembro (Espírito Santo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-lantana-trifolia",
+        "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco, planta cultivada nem coleta repetida (coletores por mês): entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 23, fev 25, mar 22, abr 24, mai 11, jun 11, jul 5, ago 5, set 7, out 6, nov 18, dez 18)"
+      },
+      {
+        "fonte_id": "verbenaceae-espirito-santo-cardoso-2020",
+        "local": "PDF p. 64: coletada com flores e frutos em janeiro e dezembro (Espírito Santo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -191,25 +229,38 @@
     "confianca": "uma_fonte"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (visitam a flor; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-lantana-trifolia",
+        "local": "Wildlife Value: atrai borboletas, abelhas e beija-flores (EUA)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
-      "aves (espécies não identificadas na fonte)"
+      "aves (espécies não identificadas na fonte)",
+      "Trochilidae (beija-flores, visitam a flor; espécies não identificadas na fonte)"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 287 impressa (marcador de página 285 do texto): fruto comido por aves, que espalham as sementes"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-lantana-trifolia",
+        "local": "Wildlife Value: atrai beija-flores (EUA)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": [
-      "borboletas (espécies não identificadas nas fontes)"
+      "borboletas (espécies não identificadas nas fontes)",
+      "Anartia amathea"
     ],
     "citacoes": [
       {
@@ -219,6 +270,10 @@
       {
         "fonte_id": "nparks-lantana-trifolia",
         "local": "Fauna: Butterfly-Attracting Plant (néctar; Singapura)"
+      },
+      {
+        "fonte_id": "atlantic-flower-invertebrate",
+        "local": "planilha, linha de Lantana trifolia: Anartia amathea, São Paulo, SP, 2016"
       }
     ],
     "confianca": "confirmado"
@@ -291,6 +346,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente (24/12/2026): fontes abertas e fotos olhadas. MUDOU: novo alerta de confusão com a cidreira-do-campo (Pott e Pott 1994), que tem uso caseiro; a Flora até chama esta planta de falsa-cidreira. Pets: mantida toxica por uma fonte. O nome milho-de-grilo é da Flora. Pets: a NC State fala desta espécie e de cães, gatos e cavalos; mesmo critério de lantana-rasteira. ASPCA (24/12/2026) lista só Lantana camara como tóxica; a tabela de ornamentais do MSD não traz o gênero, e a de plantas de pasto traz 'Lantana spp'. DIVERGENTE: alertas — Pott e Pott 1994 (Pantanal) dizem que crianças comem o fruto e que a tóxica do gênero é a L. camara; a NC State põe o fruto entre as partes tóxicas. Ficou o mais cauteloso, e frutifera em sem_dados. Não achei estudo de toxicidade feito com a própria espécie. DIVERGENTE: porte_m — NC State 0,6 a 1,5 m (usado); NParks 0,6 a 1 m; Pantanal, na natureza, 0,5 a 2,5 m. Tipo: a Flora diz subarbusto; Pott e Pott, arbusto; mesmo tratamento de lantana-rasteira. Meses: Pott e Pott só dizem flor e fruto em grande parte do ano; a NC State dá verão a outono no hemisfério norte: sem_dados. Pott e Pott a citam como invasora de pastagem na Amazônia, que é área nativa; não achei fonte de invasora em outro lugar. Não consta em ameacadas.csv nem no RNC."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (24/12/2026): fontes abertas e fotos olhadas. MUDOU: novo alerta de confusão com a cidreira-do-campo (Pott e Pott 1994), que tem uso caseiro; a Flora até chama esta planta de falsa-cidreira. Pets: mantida toxica por uma fonte. O nome milho-de-grilo é da Flora. Pets: a NC State fala desta espécie e de cães, gatos e cavalos; mesmo critério de lantana-rasteira. ASPCA (24/12/2026) lista só Lantana camara como tóxica; a tabela de ornamentais do MSD não traz o gênero, e a de plantas de pasto traz 'Lantana spp'. DIVERGENTE: alertas — Pott e Pott 1994 (Pantanal) dizem que crianças comem o fruto e que a tóxica do gênero é a L. camara; a NC State põe o fruto entre as partes tóxicas. Ficou o mais cauteloso, e frutifera em sem_dados. Não achei estudo de toxicidade feito com a própria espécie. DIVERGENTE: porte_m — NC State 0,6 a 1,5 m (usado); NParks 0,6 a 1 m; Pantanal, na natureza, 0,5 a 2,5 m. Tipo: a Flora diz subarbusto; Pott e Pott, arbusto; mesmo tratamento de lantana-rasteira. Meses: Pott e Pott só dizem flor e fruto em grande parte do ano; a NC State dá verão a outono no hemisfério norte: sem_dados. Pott e Pott a citam como invasora de pastagem na Amazônia, que é área nativa; não achei fonte de invasora em outro lugar. Não consta em ameacadas.csv nem no RNC. | Completar (28/12/2026): floracao_meses, frutificacao_meses, abelhas, borboletas (corrigido), aves (corrigido)."
 }

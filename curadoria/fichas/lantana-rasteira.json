@@ -211,9 +211,22 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      3,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-lantana-montevidensis",
+        "local": "etiquetas do Brasil que citam flor, sem contar campo em branco, planta cultivada nem coleta repetida (coletores por mês): entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 5, fev 3, mar 6, abr 2, mai 4, jun 3, jul 2, ago 5, set 8, out 17, nov 8, dez 7)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": null,
@@ -249,9 +262,16 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (visitam a flor; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-lantana-montevidensis",
+        "local": "Wildlife Value: atrai borboletas e abelhas (EUA)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
@@ -385,8 +405,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Abertas e lidas as 9 fontes da ficha; todos os valores conferem e nenhum mudou. pets: mantida 'toxica' por NC State (cães, gatos e cavalos) e RHS (cães, coelhos e roedores), que falam desta espécie; retirada a citação da ASPCA, que lista só Lantana camara, não esta espécie. No Manual MSD, a página de plantas domésticas e ornamentais não traz Lantana, mas a de plantas de pastagem (em inglês) traz 'Lantana spp' como tóxica para animais de pasto. alertas: citação da NSW completada (também diz que o contato irrita pele e olhos). Invasora na Austrália (NSW e Brisbane); a NC State também a dá como naturalizada na Nova Zelândia, no Havaí, na Nova Caledônia e no sul dos EUA. Não consta em ameacadas.csv. nome_popular_principal: mantido 'chumbinho', usado só para esta espécie em Sousa et al. 2011 (PMC3081458) e Oliveira et al. 2019 (PMC6572660); Barreto et al. 2010 (PMC3035883) dá 'camará', 'cambará' e 'chumbinho' para ela e para L. camara. 'Chumbinho' também é nome de um raticida clandestino. 'Lantana-rasteira' (slug) não foi achado em fonte confiável. Fotos: conferidos na API licença e grau de pesquisa; retirados o GIF de cerca de 10 MB que era a principal, a montagem da mesma observação (196693284) e uma das duas fotos da observação 39033254; entraram fotos de Porto Alegre (obs. 243618233, planta rasteira inteira, agora a principal), Viamão (392218402) e Corrientes, Argentina (132995380). A última mostra a forma de flor branca (348229618). DIVERGENTE: porte_m — NParks até 0,5 m e NC State 0,3 a 0,46 m; NSW menos de 0,3 m; UNF cerca de 0,6 m; TTU 0,3 a 0,6 m; RHS 0,5 a 1 m. DIVERGENTE: rega — TTU diz baixa necessidade, UNF e NC State dizem tolerante à seca depois de estabelecida; NParks, AMWUA e Desert Museum dizem 'moderada'; em vaso a NParks pede rega regular. DIVERGENTE: luz — RHS, TTU e AMWUA só citam sol pleno. DIVERGENTE: poda — o Desert Museum manda limitar a poda (tira os botões de flor); a TTU manda cortar bastante depois da geada. Seguem sem_dados: floracao_meses (só há dados de fora do Brasil), frutificacao_meses, abelhas e aves (a NC State só diz que atrai, sem espécies), calcada e sob_fiacao. borboletas: só o grupo, observado no Arizona. Quase todas as fontes de cultivo são de fora do Brasil; busca extra na web não achou fonte brasileira de cultivo.\nFechamento da rodada 3 (23/12/2026): nome_popular_principal 'chumbinho' → 'camará' (nome de Barreto et al. 2010; \"chumbinho\" também é o nome de um raticida clandestino).",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Abertas e lidas as 9 fontes da ficha; todos os valores conferem e nenhum mudou. pets: mantida 'toxica' por NC State (cães, gatos e cavalos) e RHS (cães, coelhos e roedores), que falam desta espécie; retirada a citação da ASPCA, que lista só Lantana camara, não esta espécie. No Manual MSD, a página de plantas domésticas e ornamentais não traz Lantana, mas a de plantas de pastagem (em inglês) traz 'Lantana spp' como tóxica para animais de pasto. alertas: citação da NSW completada (também diz que o contato irrita pele e olhos). Invasora na Austrália (NSW e Brisbane); a NC State também a dá como naturalizada na Nova Zelândia, no Havaí, na Nova Caledônia e no sul dos EUA. Não consta em ameacadas.csv. nome_popular_principal: mantido 'chumbinho', usado só para esta espécie em Sousa et al. 2011 (PMC3081458) e Oliveira et al. 2019 (PMC6572660); Barreto et al. 2010 (PMC3035883) dá 'camará', 'cambará' e 'chumbinho' para ela e para L. camara. 'Chumbinho' também é nome de um raticida clandestino. 'Lantana-rasteira' (slug) não foi achado em fonte confiável. Fotos: conferidos na API licença e grau de pesquisa; retirados o GIF de cerca de 10 MB que era a principal, a montagem da mesma observação (196693284) e uma das duas fotos da observação 39033254; entraram fotos de Porto Alegre (obs. 243618233, planta rasteira inteira, agora a principal), Viamão (392218402) e Corrientes, Argentina (132995380). A última mostra a forma de flor branca (348229618). DIVERGENTE: porte_m — NParks até 0,5 m e NC State 0,3 a 0,46 m; NSW menos de 0,3 m; UNF cerca de 0,6 m; TTU 0,3 a 0,6 m; RHS 0,5 a 1 m. DIVERGENTE: rega — TTU diz baixa necessidade, UNF e NC State dizem tolerante à seca depois de estabelecida; NParks, AMWUA e Desert Museum dizem 'moderada'; em vaso a NParks pede rega regular. DIVERGENTE: luz — RHS, TTU e AMWUA só citam sol pleno. DIVERGENTE: poda — o Desert Museum manda limitar a poda (tira os botões de flor); a TTU manda cortar bastante depois da geada. Seguem sem_dados: floracao_meses (só há dados de fora do Brasil), frutificacao_meses, abelhas e aves (a NC State só diz que atrai, sem espécies), calcada e sob_fiacao. borboletas: só o grupo, observado no Arizona. Quase todas as fontes de cultivo são de fora do Brasil; busca extra na web não achou fonte brasileira de cultivo.\nFechamento da rodada 3 (23/12/2026): nome_popular_principal 'chumbinho' → 'camará' (nome de Barreto et al. 2010; \"chumbinho\" também é o nome de um raticida clandestino). | Completar (28/12/2026): rega_quando, floracao_meses, abelhas.",
   "nomes_populares": [
     {
       "nome": "mini-lantana",
@@ -424,5 +444,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Em vaso, regue com regularidade: ali a planta aguenta menos a terra seca.",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-lantana-montevidensis",
+        "local": "Cultivation: em recipiente tolera menos o solo seco e deve ser regada com regularidade"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

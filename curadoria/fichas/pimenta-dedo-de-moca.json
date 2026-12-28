@@ -112,19 +112,41 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "vaso",
+    "citacoes": [
+      {
+        "fonte_id": "rhs-capsicum-baccatum-aji-delight",
+        "local": "Suggested planting locations: plantas de pátio e vaso, jardim de inverno e estufa; página do cultivar 'Aji Delight' (C. baccatum sem ardor, anual, 0,5 a 1 m); a do cultivar 'Spangles', da mesma espécie, diz o mesmo"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "bem drenado",
+      "fértil"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rhs-capsicum-baccatum-aji-delight",
+        "local": "Growing Conditions, Moisture: úmido, mas bem drenado; página do cultivar 'Aji Delight' (C. baccatum sem ardor, anual, 0,5 a 1 m); a do cultivar 'Spangles', da mesma espécie, diz o mesmo"
+      },
+      {
+        "fonte_id": "temperate-plants-capsicum-baccatum",
+        "local": "Cultivation details: solo fértil e bem drenado"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "rhs-capsicum-baccatum-aji-delight",
+        "local": "Pruning: beliscar as pontas para a planta ramificar; página do cultivar 'Aji Delight' (C. baccatum sem ardor, anual, 0,5 a 1 m); a do cultivar 'Spangles', da mesma espécie, diz o mesmo"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -143,14 +165,45 @@
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-capsicum-baccatum",
+        "local": "etiquetas do Brasil que citam flor, sem contar campo em branco, planta cultivada nem coleta repetida (coletores por mês): entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 13, fev 14, mar 9, abr 9, mai 5, jun 7, jul 3, ago 5, set 6, out 9, nov 11, dez 5); inclui a forma silvestre da espécie"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      11
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-capsicum-baccatum",
+        "local": "etiquetas do Brasil que citam fruto, sem contar fruto ausente, planta cultivada nem coleta repetida (coletores por mês): entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 14, fev 17, mar 21, abr 19, mai 8, jun 13, jul 8, ago 4, set 3, out 4, nov 8, dez 4); inclui a forma silvestre da espécie"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -211,6 +264,14 @@
         "para": [
           "pessoas"
         ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "Pode irritar pessoas e animais de estimação que a comem, e também a pele e os olhos. Use luvas ao mexer.",
+        "para": [
+          "pessoas",
+          "pets"
+        ]
       }
     ],
     "citacoes": [
@@ -225,13 +286,17 @@
       {
         "fonte_id": "ufrrj-cartilha-pimentas-capsicum",
         "local": "p. 6: algumas pessoas podem ser alérgicas às pimentas Capsicum, sobretudo às mais picantes (formigamento na língua, irritação na pele, tosse, coriza); a dedo-de-moça aparece na mesma página, na escala de Scoville"
+      },
+      {
+        "fonte_id": "rhs-capsicum-baccatum-aji-delight",
+        "local": "Potentially harmful, Humans/Pets: irritante se comida; irrita pele e olhos; usar luvas; página do cultivar 'Aji Delight' (C. baccatum sem ardor, anual, 0,5 a 1 m); a do cultivar 'Spangles', da mesma espécie, diz o mesmo"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão independente (20/12/2026). As 4 fontes foram baixadas e conferidas no texto (EPAMIG IA 235, Embrapa CT 172, ficha UFV, cartilha UFRRJ). Confirmados: porte_m 1 m (EPAMIG p. 8 'cerca de 1 m'; UFV 0,5–1,2 m; BRS Mari 90 cm), tipo arbusto (Flora: Arbusto), frutífera, aves (EPAMIG p. 9, cumari = C. baccatum var. baccatum/praetermissum, mesma espécie; a dedo-de-moça, var. pendulum, não é citada para aves) e as 5 fotos (flores, frutos e planta compatíveis com C. baccatum; CC0/CC BY/CC BY-SA, iNaturalist). Mudanças: (1) a cartilha UFRRJ dá recomendações de cultivo para pimentas Capsicum em geral (gênero com espécies de 1 a 4 m e exigências diferentes), não para C. baccatum; por isso saiu de luz (fica só UFV, uma_fonte) e rega, vaso_ou_chao e solo, que dependiam só dela, foram para sem_dados. Foi mantida apenas no alerta de alergia, por ser um aviso de cautela e a cartilha incluir explicitamente a dedo-de-moça na mesma página. (2) propagacao: saiu a UFRRJ; ficam EPAMIG e Embrapa CT 172, que têm autora em comum (C. S. da C. Ribeiro, programa Capsicum da Embrapa Hortaliças) e contam como um grupo → uma_fonte. Pelo mesmo motivo, frutífera ganhou a ficha UFV (p. 13) como fonte independente. (3) alertas: texto do alerta de ardor ajustado ao que as fontes dizem da espécie (dedo-de-moça moderada, cumari alta); a parte 'ardor na pele' vinha da definição genérica de pimenta. (4) resumo reescrito: tirado 'cabe em vaso' (sem fonte para a espécie) e 'frutos picantes' generalizado (a cambuci tem frutos doces ou pouco picantes, EPAMIG p. 9). (5) locais da UFV corrigidos para p. 12–13. pets segue sem_dados: nenhuma fonte trata da espécie; o gênero inclui pimentas ornamentais (C. annuum) e não se aceita sem_relatos por ausência. Não é ameaçada (só C. friburgense consta em ameacadas.csv, EN) e não foi achada fonte que a aponte como invasora. Nenhuma fonte nova foi usada. Nota: fontes de cultivo específicas para C. baccatum (rega, solo, vaso) não foram encontradas na biblioteca nem em busca rápida; os guias da Embrapa também tratam Capsicum em geral.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (20/12/2026). As 4 fontes foram baixadas e conferidas no texto (EPAMIG IA 235, Embrapa CT 172, ficha UFV, cartilha UFRRJ). Confirmados: porte_m 1 m (EPAMIG p. 8 'cerca de 1 m'; UFV 0,5–1,2 m; BRS Mari 90 cm), tipo arbusto (Flora: Arbusto), frutífera, aves (EPAMIG p. 9, cumari = C. baccatum var. baccatum/praetermissum, mesma espécie; a dedo-de-moça, var. pendulum, não é citada para aves) e as 5 fotos (flores, frutos e planta compatíveis com C. baccatum; CC0/CC BY/CC BY-SA, iNaturalist). Mudanças: (1) a cartilha UFRRJ dá recomendações de cultivo para pimentas Capsicum em geral (gênero com espécies de 1 a 4 m e exigências diferentes), não para C. baccatum; por isso saiu de luz (fica só UFV, uma_fonte) e rega, vaso_ou_chao e solo, que dependiam só dela, foram para sem_dados. Foi mantida apenas no alerta de alergia, por ser um aviso de cautela e a cartilha incluir explicitamente a dedo-de-moça na mesma página. (2) propagacao: saiu a UFRRJ; ficam EPAMIG e Embrapa CT 172, que têm autora em comum (C. S. da C. Ribeiro, programa Capsicum da Embrapa Hortaliças) e contam como um grupo → uma_fonte. Pelo mesmo motivo, frutífera ganhou a ficha UFV (p. 13) como fonte independente. (3) alertas: texto do alerta de ardor ajustado ao que as fontes dizem da espécie (dedo-de-moça moderada, cumari alta); a parte 'ardor na pele' vinha da definição genérica de pimenta. (4) resumo reescrito: tirado 'cabe em vaso' (sem fonte para a espécie) e 'frutos picantes' generalizado (a cambuci tem frutos doces ou pouco picantes, EPAMIG p. 9). (5) locais da UFV corrigidos para p. 12–13. pets segue sem_dados: nenhuma fonte trata da espécie; o gênero inclui pimentas ornamentais (C. annuum) e não se aceita sem_relatos por ausência. Não é ameaçada (só C. friburgense consta em ameacadas.csv, EN) e não foi achada fonte que a aponte como invasora. Nenhuma fonte nova foi usada. Nota: fontes de cultivo específicas para C. baccatum (rega, solo, vaso) não foram encontradas na biblioteca nem em busca rápida; os guias da Embrapa também tratam Capsicum em geral. | Completar (28/12/2026): rega_quando, vaso_ou_chao, solo, poda, floracao_meses, frutificacao_meses, alerta_novo.",
   "nomes_populares": [
     {
       "nome": "chifre-de-veado",
@@ -492,5 +557,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Em vaso, regue com fartura enquanto a planta cresce, em terra que escoe bem.",
+    "citacoes": [
+      {
+        "fonte_id": "rhs-capsicum-baccatum-aji-delight",
+        "local": "How to Grow, Cultivation: em substrato, regar à vontade durante o crescimento; Moisture: úmido, mas bem drenado; página do cultivar 'Aji Delight' (C. baccatum sem ardor, anual, 0,5 a 1 m); a do cultivar 'Spangles', da mesma espécie, diz o mesmo"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }
