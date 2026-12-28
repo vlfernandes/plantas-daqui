@@ -130,9 +130,18 @@
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "campo-grande-manual-arborizacao-2025",
+        "local": "p. 22, Tabela 1: plantio em calçada"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "PDF p. 198 (201 impressa): plantio em ruas estreitas"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": null,
@@ -145,9 +154,16 @@
     "confianca": "sem_dados"
   },
   "propagacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "useful-tropical-plants-rudgea-viburnoides",
+        "local": "Propagation: semente, semeada logo que madura"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "floracao_meses": {
     "valor": [
@@ -208,9 +224,18 @@
     "confianca": "sem_dados"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Turdus leucomelas (sabiá-barranco), come o fruto",
+      "Turdus amaurochalinus (sabiá-poca), come o fruto",
+      "Elaenia flavogaster (guaracava-de-barriga-amarela), come o fruto"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ramire-2023-aves-rudgea-viburnoides",
+        "local": "Resumo: seis aves exploraram os frutos no Cerrado paulista; estas três são as possíveis dispersoras"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -247,6 +272,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisada em 24/12/2026: listas de calçada, etiquetas de luz (quatro equipes de coleta), alerta e fotos conferidos nas fontes. Mudou: porte_m de 6 para 5 m, porque o guia do Museu Goeldi dá a altura da própria espécie (p. 198) e não só a classe; floração e frutificação agora são a união das fontes brasileiras; o alerta diz o risco com mais clareza e não ensina uso. Nome principal: casca-branca está na Flora, em Campo Grande, Goeldi, IFS e no RNC (registro 25421). O nome congonha-de-bugre é muito usado nas fontes, mas ficou de fora por conter termo ofensivo a povos indígenas. DIVERGENTE: porte_m — Goeldi 4–5 m para a espécie (Pucci et al. 2007, citando Lorenzi e Matos, dá o mesmo); Campo Grande (4–6 m) e IFS (3–6 m) dão só a faixa da classe. DIVERGENTE: floracao_meses — Pucci ago–set; Flora de São Paulo ago–fev, ocasionalmente maio. DIVERGENTE: frutificacao_meses — Pucci jun–jul; Flora de São Paulo quase o ano todo, mais de março a agosto. alertas: os autores do estudo em ratos dizem que a gordura não chegou a caracterizar esteatose e que as enzimas do fígado não mudaram. DIVERGENTE: luz — a maioria das etiquetas diz sol (também IBGE 44566, VIC 25684 e SPFR 13953); IBGE 62040 diz ciófila, IBGE 59540 semi-ciófita e RB 01415963 semi-heliófila, as duas primeiras em cerradão. pets: listas ASPCA (cães e gatos) e tabela do Manual MSD Veterinário conferidas em 24/12/2026: gênero ausente. sem_dados: Monteiro et al. 2009 acharam gordura no fígado de ratos que beberam a infusão das folhas, e a Useful Tropical Plants (tropical.theferns.info, citando Pio Corrêa 1926) diz que em dose alta causa cólica violenta e vômito; a planta tem saponinas (CEPLAMT/UFMG; doi 10.1021/np9704617). Em sentido contrário, dose única de extrato das folhas não matou nem adoeceu ratos (Pucci et al. 2007, só 3 animais; Paulin et al. 2021, doi 10.3390/pharmaceutics13101579) e não houve alteração nos testículos (doi 10.1590/s1516-89132012000100013). Flores: Goeldi p. 69 (floração vistosa) e p. 122 (muito perfumadas). Fotos: 7 de 10 olhadas; saíram repetidas."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisada em 24/12/2026: listas de calçada, etiquetas de luz (quatro equipes de coleta), alerta e fotos conferidos nas fontes. Mudou: porte_m de 6 para 5 m, porque o guia do Museu Goeldi dá a altura da própria espécie (p. 198) e não só a classe; floração e frutificação agora são a união das fontes brasileiras; o alerta diz o risco com mais clareza e não ensina uso. Nome principal: casca-branca está na Flora, em Campo Grande, Goeldi, IFS e no RNC (registro 25421). O nome congonha-de-bugre é muito usado nas fontes, mas ficou de fora por conter termo ofensivo a povos indígenas. DIVERGENTE: porte_m — Goeldi 4–5 m para a espécie (Pucci et al. 2007, citando Lorenzi e Matos, dá o mesmo); Campo Grande (4–6 m) e IFS (3–6 m) dão só a faixa da classe. DIVERGENTE: floracao_meses — Pucci ago–set; Flora de São Paulo ago–fev, ocasionalmente maio. DIVERGENTE: frutificacao_meses — Pucci jun–jul; Flora de São Paulo quase o ano todo, mais de março a agosto. alertas: os autores do estudo em ratos dizem que a gordura não chegou a caracterizar esteatose e que as enzimas do fígado não mudaram. DIVERGENTE: luz — a maioria das etiquetas diz sol (também IBGE 44566, VIC 25684 e SPFR 13953); IBGE 62040 diz ciófila, IBGE 59540 semi-ciófita e RB 01415963 semi-heliófila, as duas primeiras em cerradão. pets: listas ASPCA (cães e gatos) e tabela do Manual MSD Veterinário conferidas em 24/12/2026: gênero ausente. sem_dados: Monteiro et al. 2009 acharam gordura no fígado de ratos que beberam a infusão das folhas, e a Useful Tropical Plants (tropical.theferns.info, citando Pio Corrêa 1926) diz que em dose alta causa cólica violenta e vômito; a planta tem saponinas (CEPLAMT/UFMG; doi 10.1021/np9704617). Em sentido contrário, dose única de extrato das folhas não matou nem adoeceu ratos (Pucci et al. 2007, só 3 animais; Paulin et al. 2021, doi 10.3390/pharmaceutics13101579) e não houve alteração nos testículos (doi 10.1590/s1516-89132012000100013). Flores: Goeldi p. 69 (floração vistosa) e p. 122 (muito perfumadas). Fotos: 7 de 10 olhadas; saíram repetidas. | Completar (28/12/2026): vaso_ou_chao, propagacao, aves."
 }

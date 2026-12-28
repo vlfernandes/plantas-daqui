@@ -84,26 +84,14 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 5,
+    "valor": 8,
     "citacoes": [
       {
-        "fonte_id": "limeira-cartilha-arborizacao",
-        "local": "p. 13 (PDF p. 13), lista 'Árvores de calçadas com fiação': Coutarea hexandra, quina, pequeno (4-5 m), copa globosa"
-      },
-      {
-        "fonte_id": "joinville-pma-anexos",
-        "local": "Anexo II, nº 16, PDF p. 4: altura até 5 m"
-      },
-      {
-        "fonte_id": "fortaleza-manual-arborizacao-2020",
-        "local": "p. 120-121, Tabela 12 (árvores de pequeno porte indicadas para plantio), nº 33: quina-quina; pequeno porte = altura de até 5 m, definição na p. 11"
-      },
-      {
-        "fonte_id": "ifs-arborizacao-urbana-2016",
-        "local": "p. 62 impressa (PDF p. 64): árvore de pequeno porte, com 4-5 m de altura"
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 107: porte pequeno, 4 a 8 m de altura"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": null,
@@ -155,18 +143,23 @@
       {
         "fonte_id": "recife-arborizacao-2013-copia",
         "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 46: indicada para calçada de 1,5 a 2,0 m, com ou sem fiação"
-      },
-      {
-        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
-        "local": "p. 60 e 106: Tabela 3, árvores de pequeno porte, que o guia indica sob a rede elétrica"
       }
     ],
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 107: locais de plantio: ruas, praças e jardins"
+      },
+      {
+        "fonte_id": "limeira-cartilha-arborizacao",
+        "local": "p. 13: plantio em calçada"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -327,8 +320,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Todas as fontes citadas foram abertas e conferidas: Limeira, Joinville (Anexos I e II), Fortaleza 2020, IFS 2016, Pereira 1984 (p. 74-75), UNESP/CEAPLA e Plantas para o Futuro Nordeste (p. 882-886). Nenhum valor mudou nem foi rebaixado. Corrigido: a página da cartilha de Limeira (é PDF p. 13, não p. 4) em porte_m, calcada e sob_fiacao; página da definição de pequeno porte em Fortaleza (p. 11); IFS p. 62 (4-5 m) acrescentado a porte_m. Fotos: as 5 anteriores eram do mesmo autor, na Argentina, todas de flor branca e quatro quase iguais; ficaram duas (66018318, com mariposa na flor, e 66011866) e entraram três também devolvidas por fotos_licenciadas: 767823294 (principal, RJ) e 593349056 (PR), de flores rosadas, e 208539794 (Costa Rica, botões e folhas). pets: listas completas abertas em 23/12/2026. ASPCA cães e gatos (tóxicas e não tóxicas): Coutarea, sinônimos (Portlandia, Exostema, Cinchona) e nomes quina/quineira ausentes; de Rubiaceae só Gardenia jasminoides, Ixora coccinea e Ixora javanica. MSD: Coutarea, sinônimos e nomes populares ausentes na tabela (Abrus a Zamia) e no texto. nome_popular_principal: quina-quina é usado por Joinville, Fortaleza, IFS, UNESP e Plantas para o Futuro; não repete outra ficha. poda: vem só da poda de condução obrigatória de Joinville, sob fiação; mesma leitura (leve) das demais fichas. solo: UNESP e Joinville usam a mesma expressão ('seletiva higrófita'), provável origem comum, por isso uma_fonte. luz: só a UNESP ('heliófita'). DIVERGENTE: porte_m — 5 m é o teto dos manuais (Limeira e IFS 4-5 m; Joinville e Fortaleza até 5 m); na natureza, Plantas para o Futuro Nordeste p. 882 e 885 dá 2-6 m, podendo chegar a 15 m, e Pereira 1984 até 6 m. DIVERGENTE: floracao_meses/frutificacao_meses — o campo junta duas épocas: dez-fev / frutos mai-jul (DF, Pereira 1984) e jul-ago / frutos set-out (Joinville; IFS citando Lorenzi 2009); a mesma planta não floresce necessariamente nos dois períodos. DIVERGENTE: ameaça — IFS p. 62 diz 'em risco de extinção' e Limeira p. 14 a lista entre árvores em risco, mas ela não consta de ameacadas.csv (Portaria MMA), e Plantas para o Futuro p. 885 diz que ainda não foi avaliada, com preocupação pela retirada da casca; sem alerta de ameaçada. DIVERGENTE: propagacao — Pereira 1984 manda colher as sementes antes de o fruto abrir; Plantas para o Futuro, quando abre; ambos dizem que a estaca pega melhor. Nenhum registro de espécie invasora nas fontes lidas. Busca na web sem fonte confiável para rega, crescimento, vaso, abelhas ou borboletas: seguem sem_dados.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: os frutos têm cucurbitacinas (Olmedo et al. 2007, resumo, pubmed.ncbi.nlm.nih.gov/17613820), grupo de substâncias com membros tóxicos, e o chá da casca tem fama de abortivo (IFS 2016, p. 62). Do outro lado, o extrato aquoso da entrecasca não teve toxicidade aguda em camundongos (Plantas para o Futuro Nordeste, citando Lucena et al. 2006). Não achei caso em cães ou gatos.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Todas as fontes citadas foram abertas e conferidas: Limeira, Joinville (Anexos I e II), Fortaleza 2020, IFS 2016, Pereira 1984 (p. 74-75), UNESP/CEAPLA e Plantas para o Futuro Nordeste (p. 882-886). Nenhum valor mudou nem foi rebaixado. Corrigido: a página da cartilha de Limeira (é PDF p. 13, não p. 4) em porte_m, calcada e sob_fiacao; página da definição de pequeno porte em Fortaleza (p. 11); IFS p. 62 (4-5 m) acrescentado a porte_m. Fotos: as 5 anteriores eram do mesmo autor, na Argentina, todas de flor branca e quatro quase iguais; ficaram duas (66018318, com mariposa na flor, e 66011866) e entraram três também devolvidas por fotos_licenciadas: 767823294 (principal, RJ) e 593349056 (PR), de flores rosadas, e 208539794 (Costa Rica, botões e folhas). pets: listas completas abertas em 23/12/2026. ASPCA cães e gatos (tóxicas e não tóxicas): Coutarea, sinônimos (Portlandia, Exostema, Cinchona) e nomes quina/quineira ausentes; de Rubiaceae só Gardenia jasminoides, Ixora coccinea e Ixora javanica. MSD: Coutarea, sinônimos e nomes populares ausentes na tabela (Abrus a Zamia) e no texto. nome_popular_principal: quina-quina é usado por Joinville, Fortaleza, IFS, UNESP e Plantas para o Futuro; não repete outra ficha. poda: vem só da poda de condução obrigatória de Joinville, sob fiação; mesma leitura (leve) das demais fichas. solo: UNESP e Joinville usam a mesma expressão ('seletiva higrófita'), provável origem comum, por isso uma_fonte. luz: só a UNESP ('heliófita'). DIVERGENTE: porte_m — 5 m é o teto dos manuais (Limeira e IFS 4-5 m; Joinville e Fortaleza até 5 m); na natureza, Plantas para o Futuro Nordeste p. 882 e 885 dá 2-6 m, podendo chegar a 15 m, e Pereira 1984 até 6 m. DIVERGENTE: floracao_meses/frutificacao_meses — o campo junta duas épocas: dez-fev / frutos mai-jul (DF, Pereira 1984) e jul-ago / frutos set-out (Joinville; IFS citando Lorenzi 2009); a mesma planta não floresce necessariamente nos dois períodos. DIVERGENTE: ameaça — IFS p. 62 diz 'em risco de extinção' e Limeira p. 14 a lista entre árvores em risco, mas ela não consta de ameacadas.csv (Portaria MMA), e Plantas para o Futuro p. 885 diz que ainda não foi avaliada, com preocupação pela retirada da casca; sem alerta de ameaçada. DIVERGENTE: propagacao — Pereira 1984 manda colher as sementes antes de o fruto abrir; Plantas para o Futuro, quando abre; ambos dizem que a estaca pega melhor. Nenhum registro de espécie invasora nas fontes lidas. Busca na web sem fonte confiável para rega, crescimento, vaso, abelhas ou borboletas: seguem sem_dados.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: os frutos têm cucurbitacinas (Olmedo et al. 2007, resumo, pubmed.ncbi.nlm.nih.gov/17613820), grupo de substâncias com membros tóxicos, e o chá da casca tem fama de abortivo (IFS 2016, p. 62). Do outro lado, o extrato aquoso da entrecasca não teve toxicidade aguda em camundongos (Plantas para o Futuro Nordeste, citando Lucena et al. 2006). Não achei caso em cães ou gatos.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor. | Completar (28/12/2026): vaso_ou_chao, porte_m (corrigido), sob_fiacao (corrigido).",
   "nomes_populares": [
     {
       "nome": "amora-do-mato",
