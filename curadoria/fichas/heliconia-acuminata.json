@@ -170,9 +170,18 @@
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      2,
+      3,
+      4
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "uriarte-2011-heliconia-acuminata-aves",
+        "local": "p. 926, Focal species: a floração começa no fim de janeiro e a produção de frutos segue até abril, perto de Manaus (fevereiro, março e abril)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -200,8 +209,14 @@
   },
   "aves": {
     "valor": [
-      "Phaethornis superciliosus (rabo-branco)",
-      "Phaethornis bourcieri (rabo-branco de bico reto)"
+      "Phaethornis superciliosus (rabo-branco; visita a flor)",
+      "Phaethornis bourcieri (rabo-branco de bico reto; visita a flor)",
+      "Turdus albicollis (sabiá; come o fruto)",
+      "Schiffornis turdinus (come o fruto)",
+      "Pipra erythrocephala (come o fruto)",
+      "Pipra pipra (come o fruto)",
+      "Lepidothrix serena (come o fruto)",
+      "Corapipo gutturalis (come o fruto)"
     ],
     "citacoes": [
       {
@@ -211,6 +226,10 @@
       {
         "fonte_id": "inpa-2011-guia-zingiberales-ppbio",
         "local": "p. 100 (PDF p. 104): polinizada por beija-flores"
+      },
+      {
+        "fonte_id": "uriarte-2011-heliconia-acuminata-aves",
+        "local": "p. 926, Focal species: principais aves que espalham as sementes perto de Manaus (sustenta as que comem o fruto)"
       }
     ],
     "confianca": "uma_fonte"
@@ -244,8 +263,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente (23/12/2026). COMPLETA: a Monaco Nature Encyclopedia, em página da própria espécie, dá luz e rega. REGRA DO CAPÍTULO (Plantas para o Futuro Norte cobre H. acuminata, H. rostrata e H. spathocircinata): só vale frase que se refere a essas espécies. Saíram: rega (a frase da p. 1351 fala do solo e está na parte de propagação das helicônias em geral), propagacao ('a maioria das espécies de Heliconia') e a parte do frio ('as helicônias'). Luz a pleno sol ou meia-sombra (p. 1350) também é sobre 'as helicônias' e não foi usada. Ficaram solo, touceiras, uso no jardim e clima quente, ditos sobre 'as espécies' ou 'dessas espécies'. NOME (24/12/2026): 'helicônia-caetê' → nome científico; ficha e fontes renomeadas. 'Helicônia-caetê' era junção de dois nomes e não está em nenhuma fonte. A Flora do Brasil não dá nome popular a esta espécie. 'Helicônia' e 'caetê' (RNC nº 34624) valem para o gênero todo, e 'caeté' já é a ficha de Thalia geniculata; 'bico-de-tucano' é, na Flora, o nome de H. juruana; 'bananinha' e 'banana-brava' têm uma só etiqueta cada. Ficam como outros nomes. DIVERGENTE: floracao_meses — cada fonte dá um período (ver citações); ficou a união, e o INPA diz duas vezes por ano. DIVERGENTE: porte_m — Castro 0,5 a 2 m; INPA até 1,5 m. DIVERGENTE: luz — Castro (p. 13) só descreve o ambiente: florestas fechadas e também clareiras; etiqueta RB00733112 diz semi-ciófila, de acordo com a meia-sombra. Conferidos: porte, aves (Bruna et al. p. 468), cultivares, pets (listas da ASPCA e tabela do MSD sem Heliconia; busca sem fonte séria de toxicidade). Não consta em ameacadas.csv. As 4 fotos mostram a planta e têm grau de pesquisa.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). COMPLETA: a Monaco Nature Encyclopedia, em página da própria espécie, dá luz e rega. REGRA DO CAPÍTULO (Plantas para o Futuro Norte cobre H. acuminata, H. rostrata e H. spathocircinata): só vale frase que se refere a essas espécies. Saíram: rega (a frase da p. 1351 fala do solo e está na parte de propagação das helicônias em geral), propagacao ('a maioria das espécies de Heliconia') e a parte do frio ('as helicônias'). Luz a pleno sol ou meia-sombra (p. 1350) também é sobre 'as helicônias' e não foi usada. Ficaram solo, touceiras, uso no jardim e clima quente, ditos sobre 'as espécies' ou 'dessas espécies'. NOME (24/12/2026): 'helicônia-caetê' → nome científico; ficha e fontes renomeadas. 'Helicônia-caetê' era junção de dois nomes e não está em nenhuma fonte. A Flora do Brasil não dá nome popular a esta espécie. 'Helicônia' e 'caetê' (RNC nº 34624) valem para o gênero todo, e 'caeté' já é a ficha de Thalia geniculata; 'bico-de-tucano' é, na Flora, o nome de H. juruana; 'bananinha' e 'banana-brava' têm uma só etiqueta cada. Ficam como outros nomes. DIVERGENTE: floracao_meses — cada fonte dá um período (ver citações); ficou a união, e o INPA diz duas vezes por ano. DIVERGENTE: porte_m — Castro 0,5 a 2 m; INPA até 1,5 m. DIVERGENTE: luz — Castro (p. 13) só descreve o ambiente: florestas fechadas e também clareiras; etiqueta RB00733112 diz semi-ciófila, de acordo com a meia-sombra. Conferidos: porte, aves (Bruna et al. p. 468), cultivares, pets (listas da ASPCA e tabela do MSD sem Heliconia; busca sem fonte séria de toxicidade). Não consta em ameacadas.csv. As 4 fotos mostram a planta e têm grau de pesquisa. | Completar (28/12/2026): rega_quando, frutificacao_meses, aves (corrigido).",
   "nomes_populares": [
     {
       "nome": "helicônia",
@@ -342,5 +361,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Mantenha a terra quase sempre úmida, mas sem água parada, que apodrece a planta.",
+    "citacoes": [
+      {
+        "fonte_id": "monaco-nature-heliconia-acuminata",
+        "local": "texto de cultivo: solo mantido quase sempre úmido, sem água parada; o excesso causa podridão"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

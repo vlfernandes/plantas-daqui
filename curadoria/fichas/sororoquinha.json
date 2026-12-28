@@ -38,20 +38,17 @@
   ],
   "luz": {
     "valor": [
-      "meia_sombra"
+      "meia_sombra",
+      "sol_pleno"
     ],
     "citacoes": [
       {
+        "fonte_id": "nparks-heliconia-metallica",
+        "local": "Light Preference: Full Sun, Semi-Shade (página da espécie, Singapura)"
+      },
+      {
         "fonte_id": "monaco-nature-heliconia-metallica",
         "local": "texto de cultivo: de preferência à meia-sombra, embora aguente sol pleno"
-      },
-      {
-        "fonte_id": "nparks-heliconia-metallica-green-form",
-        "local": "forma de folha verde, Light Preference: Semi-Shade (Singapura)"
-      },
-      {
-        "fonte_id": "nparks-heliconia-metallica-dwarf-purple",
-        "local": "cultivar 'Dwarf Purple', Light Preference: Semi-Shade, Full Shade (Singapura)"
       }
     ],
     "confianca": "confirmado"
@@ -71,18 +68,18 @@
     "confianca": "uma_fonte"
   },
   "porte_m": {
-    "valor": 1.5,
+    "valor": 3.0,
     "citacoes": [
       {
-        "fonte_id": "nparks-heliconia-metallica-green-form",
-        "local": "forma de folha verde, Growth Form: até 1,5 m (Singapura)"
+        "fonte_id": "nparks-heliconia-metallica",
+        "local": "Growth Form: até 3 m (página da espécie num guia de plantas para parques e jardins, Singapura)"
       },
       {
         "fonte_id": "monaco-nature-heliconia-metallica",
         "local": "descrição da espécie: touceiras de 1 a 3 m"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "suporte": {
     "valor": null,
@@ -90,9 +87,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-heliconia-metallica",
+        "local": "Plant Care and Propagation, Plant Growth Rate: Fast (página da espécie, Singapura)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -249,6 +251,16 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente em 24/12/2026: fontes relidas nas cópias salvas em 24/12/2026; nenhum valor mudou. Em porte_m entrou a citação da Monaco, porque o 1,5 m do NParks é só da forma verde. NOME: 'sororoquinha' vem da Flora do Brasil para esta espécie. ORIGEM: a Flora e Castro et al. dão a espécie como nativa só do AC e do AM; a Monaco lista mais estados do Norte. LUZ e REGA: a base é a página da espécie na Monaco Nature Encyclopedia; as do NParks são da forma verde e de uma cultivar, e estão marcadas. DIVERGENTE: luz — a Monaco diz que aguenta sol pleno e o NParks aceita sombra total na cultivar; ficou meia-sombra, o que todas aceitam. Etiquetas de plantas cultivadas no Rio dizem semiciófila (RB00488514) e heliófila (RB00488520). DIVERGENTE: rega — a Monaco, única página da espécie, pede rega abundante no verão; o NParks dá 'Moderate Water' para a forma verde e aceita as duas na 'Dwarf Purple'. Ficou 'muita', como nas outras helicônias que usam a Monaco, e uma_fonte. DIVERGENTE: porte_m — Monaco 1 a 3 m, Castro 0,5 a 3 m (natureza) e 'Dwarf Purple' 1,2 m. Castro diz não conhecer cultivo comercial no Brasil. PETS: busca sem fonte séria de toxicidade. INVASORA: não há página da espécie no Plant Pono (Havaí). Não consta em ameacadas.csv nem no RNC. FOTOS: as cinco abertas uma a uma em tamanho médio (a 114537265 também em tamanho grande) e comparadas com Castro e a Monaco (cacho em pé, brácteas esverdeadas, flor vermelha ou rosada, verso roxo em parte das plantas); grau de pesquisa e licença conferidos no GBIF. Panamá e Havaí; nenhuma do Brasil. A principal mostra o verso roxo da folha, sem flor."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 24/12/2026: fontes relidas nas cópias salvas em 24/12/2026; nenhum valor mudou. Em porte_m entrou a citação da Monaco, porque o 1,5 m do NParks é só da forma verde. NOME: 'sororoquinha' vem da Flora do Brasil para esta espécie. ORIGEM: a Flora e Castro et al. dão a espécie como nativa só do AC e do AM; a Monaco lista mais estados do Norte. LUZ e REGA: a base é a página da espécie na Monaco Nature Encyclopedia; as do NParks são da forma verde e de uma cultivar, e estão marcadas. DIVERGENTE: luz — a Monaco diz que aguenta sol pleno e o NParks aceita sombra total na cultivar; ficou meia-sombra, o que todas aceitam. Etiquetas de plantas cultivadas no Rio dizem semiciófila (RB00488514) e heliófila (RB00488520). DIVERGENTE: rega — a Monaco, única página da espécie, pede rega abundante no verão; o NParks dá 'Moderate Water' para a forma verde e aceita as duas na 'Dwarf Purple'. Ficou 'muita', como nas outras helicônias que usam a Monaco, e uma_fonte. DIVERGENTE: porte_m — Monaco 1 a 3 m, Castro 0,5 a 3 m (natureza) e 'Dwarf Purple' 1,2 m. Castro diz não conhecer cultivo comercial no Brasil. PETS: busca sem fonte séria de toxicidade. INVASORA: não há página da espécie no Plant Pono (Havaí). Não consta em ameacadas.csv nem no RNC. FOTOS: as cinco abertas uma a uma em tamanho médio (a 114537265 também em tamanho grande) e comparadas com Castro e a Monaco (cacho em pé, brácteas esverdeadas, flor vermelha ou rosada, verso roxo em parte das plantas); grau de pesquisa e licença conferidos no GBIF. Panamá e Havaí; nenhuma do Brasil. A principal mostra o verso roxo da folha, sem flor. | Completar (28/12/2026): rega_quando, crescimento, porte_m (corrigido), luz (corrigido).",
+  "rega_quando": {
+    "valor": "Regue com bastante água e só regue de novo quando a terra secar em parte, sem deixar água parada.",
+    "citacoes": [
+      {
+        "fonte_id": "monaco-nature-heliconia-metallica",
+        "local": "texto de cultivo: rega regular e abundante, deixando o substrato secar em parte antes de regar de novo, sem água parada"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

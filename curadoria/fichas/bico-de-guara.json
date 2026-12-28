@@ -191,28 +191,47 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Trigona sp. (abelha sem ferrão; colhe pólen)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "stein-2011-heliconia-angusta-visitantes",
+        "local": "p. 41-42 e Tabela 1: 81 visitas, só para colher pólen, na Mata Atlântica"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
-      "Phaethornis ruber (besourinho-da-mata)",
-      "Phaethornis squalidus (rabo-branco-miúdo)",
-      "Thalurania glaucopis (tesoura-de-fronte-violeta)"
+      "Phaethornis ruber (besourinho-da-mata; visita a flor)",
+      "Phaethornis squalidus (rabo-branco-miúdo; visita a flor)",
+      "Thalurania glaucopis (tesoura-de-fronte-violeta; visita a flor)",
+      "Aphantochroa cirrochloris (beija-flor; visita a flor)"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-doc272-heliconia-angusta",
         "local": "p. 14 impressa (PDF p. 12): visitantes das flores em Viçosa, MG (planta citada como H. cf. simulans)"
+      },
+      {
+        "fonte_id": "stein-2011-heliconia-angusta-visitantes",
+        "local": "p. 41, Tabela 1: as quatro espécies de beija-flor (A. cirrochloris só nesta fonte)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "borboletas (duas espécies, não identificadas na fonte; visitam a flor)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "stein-2011-heliconia-angusta-visitantes",
+        "local": "p. 42 e Tabela 1: duas espécies não identificadas, 10 visitas às flores, com pólen preso ao corpo"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": null,
@@ -220,8 +239,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). COMPLETA: a Monaco Nature Encyclopedia, em página da própria espécie, dá a rega; também preenche vaso, solo e propagação, que estavam sem dados. DIVERGENTE: luz — Castro et al. (p. 14) dizem locais levemente sombreados; a Monaco pede sol pleno, mas diz que cresce e floresce bem em sombra parcial; na Embrapa só 'Yellow Christmas' chega ao pleno sol. Ficou meia-sombra, o que todas aceitam, e muitas etiquetas de herbário dizem ciófila (de sombra). DIVERGENTE: floracao_meses — os períodos mudam com a região; ficou a união. DIVERGENTE: porte_m — Castro 1 a 3 m; Monaco 0,6 a 2 m; cultivares 0,6 a 3,3 m. SITUAÇÃO NA NATUREZA: a Embrapa lembra a lista do Ibama de 1992 e a do Espírito Santo; a lista nacional de 2026 não a inclui, por isso não há alerta. AVES: a planta foi citada como H. cf. simulans, sinônimo de H. angusta em Castro e na Embrapa. Conferidos: endêmica do Brasil (Flora), frutificação, cultivares, nomes ('bananeira-da-mata' em várias etiquetas da Reserva Natural Vale), pets (listas da ASPCA e tabela do MSD sem Heliconia; busca sem fonte séria de toxicidade). As 4 fotos mostram a planta e têm grau de pesquisa.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). COMPLETA: a Monaco Nature Encyclopedia, em página da própria espécie, dá a rega; também preenche vaso, solo e propagação, que estavam sem dados. DIVERGENTE: luz — Castro et al. (p. 14) dizem locais levemente sombreados; a Monaco pede sol pleno, mas diz que cresce e floresce bem em sombra parcial; na Embrapa só 'Yellow Christmas' chega ao pleno sol. Ficou meia-sombra, o que todas aceitam, e muitas etiquetas de herbário dizem ciófila (de sombra). DIVERGENTE: floracao_meses — os períodos mudam com a região; ficou a união. DIVERGENTE: porte_m — Castro 1 a 3 m; Monaco 0,6 a 2 m; cultivares 0,6 a 3,3 m. SITUAÇÃO NA NATUREZA: a Embrapa lembra a lista do Ibama de 1992 e a do Espírito Santo; a lista nacional de 2026 não a inclui, por isso não há alerta. AVES: a planta foi citada como H. cf. simulans, sinônimo de H. angusta em Castro e na Embrapa. Conferidos: endêmica do Brasil (Flora), frutificação, cultivares, nomes ('bananeira-da-mata' em várias etiquetas da Reserva Natural Vale), pets (listas da ASPCA e tabela do MSD sem Heliconia; busca sem fonte séria de toxicidade). As 4 fotos mostram a planta e têm grau de pesquisa. | Completar (28/12/2026): rega_quando, abelhas, borboletas, aves (corrigido).",
   "nomes_populares": [
     {
       "nome": "bananeira-da-mata",
@@ -341,5 +360,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Regue com bastante água e só regue de novo quando a terra secar em parte, sem deixar água parada.",
+    "citacoes": [
+      {
+        "fonte_id": "monaco-nature-heliconia-angusta",
+        "local": "texto de cultivo: rega regular e abundante, deixando o substrato secar em parte antes de regar de novo, sem água parada"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

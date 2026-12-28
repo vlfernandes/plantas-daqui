@@ -132,9 +132,22 @@
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "flora-sp-iridaceae",
+        "local": "p. 132 (PDF p. 6), Eleutherine bulbosa: coletada com flores de agosto a fevereiro (São Paulo)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": null,
@@ -178,6 +191,11 @@
         "para": [
           "remedio"
         ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "Em alguns lugares ela se espalha como mato e é difícil de tirar.",
+        "para": []
       }
     ],
     "citacoes": [
@@ -188,11 +206,15 @@
       {
         "fonte_id": "sastyarina-2013-eleutherine",
         "local": "resumo: fibrose e necrose no fígado no teste de 30 dias"
+      },
+      {
+        "fonte_id": "flora-sp-iridaceae",
+        "local": "p. 132 (PDF p. 6), Eleutherine bulbosa: em algumas áreas vira planta infestante de difícil erradicação"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes e fotos conferidas; nenhum valor mudou. As flores abrindo às 17 h e fechando às 20 h são observação do NParks em Singapura. pets: sem_dados. Camundongos que receberam extrato do bulbo por 30 dias tiveram fibrose e necrose no fígado (doi 10.25026/jtpc.v2i2.57, visto só o resumo; a planta aparece como E. americana, sinônimo na Flora); outros estudos em ratos e camundongos não acharam dano. Listas ASPCA (cães e gatos) e MSD consultadas em 23/12/2026: gênero ausente nas duas. Fotos: só há estas quatro livres, de Cuba, Argentina e Guiana, todas com grau de pesquisa. Luz, rega e porte vêm só do NParks. Num estudo na Indonésia (SciELO, Ornamental Horticulture 27(2), 2021) os vasos eram regados a cada dois dias (regime de experimento, não usado). O NParks diz que a planta cultivada quase não dá fruto. Variedades: nada no RNC (só a espécie, nº 29214)."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes e fotos conferidas; nenhum valor mudou. As flores abrindo às 17 h e fechando às 20 h são observação do NParks em Singapura. pets: sem_dados. Camundongos que receberam extrato do bulbo por 30 dias tiveram fibrose e necrose no fígado (doi 10.25026/jtpc.v2i2.57, visto só o resumo; a planta aparece como E. americana, sinônimo na Flora); outros estudos em ratos e camundongos não acharam dano. Listas ASPCA (cães e gatos) e MSD consultadas em 23/12/2026: gênero ausente nas duas. Fotos: só há estas quatro livres, de Cuba, Argentina e Guiana, todas com grau de pesquisa. Luz, rega e porte vêm só do NParks. Num estudo na Indonésia (SciELO, Ornamental Horticulture 27(2), 2021) os vasos eram regados a cada dois dias (regime de experimento, não usado). O NParks diz que a planta cultivada quase não dá fruto. Variedades: nada no RNC (só a espécie, nº 29214). | Completar (28/12/2026): floracao_meses, alerta_novo."
 }
