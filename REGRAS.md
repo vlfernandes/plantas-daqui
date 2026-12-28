@@ -140,10 +140,32 @@ Ninguém aprova o próprio trabalho: quem pesquisa não revisa.
 
 ## 12. Texto
 
-- Português simples, frase curta, termo técnico explicado. O nome popular vem na frente.
-- O resumo tem de uma a três frases e não repete os campos.
-- Sem exagero, sem propaganda e sem explicar o próprio site.
+Padrão tirado de versões que o dono escolheu às cegas, em textos reais do site. Os exemplos são as versões escolhidas.
+
+**Em todo texto**
+- Português simples, ordem direta. O nome popular vem na frente. Termo técnico ganha explicação de dicionário, curta e entre parênteses: "brácteas (folhas coloridas que parecem pétalas)".
+- **Texto que já está bom fica como está.** Só mude o que tem defeito; trocar palavra por palavra parecida não melhora nada.
+- Nenhum fato muda: nome, número, lugar, condição, quem disse e o grau de certeza.
+- Um assunto por frase. Frase que emenda "que… que…" ou ponto e vírgula vira duas. Lista de qualidades da mesma coisa pode ficar junta: "Cresce rápido, aguenta seca e solo pobre".
+- Não encurte até perder informação. Não escreva como conversa: sem gíria, piada, pergunta para o leitor ou "a gente".
+- Sem exagero, propaganda ou frase bonita no fim ("uma ótima escolha para…"). Dizer que fica bonita em vaso ou jardim pode.
+- O site não se elogia nem se explica fora de Como funciona. Fonte só é citada no texto quando muda a decisão de quem lê, como em pets.
 - Números de fichas e fontes não se escrevem à mão em documento: envelhecem. O site calcula.
+
+**Resumo da planta:** de duas a cinco frases, completo e descritivo. Diz o que é e de onde é, como ela é, a flor e o fruto, os bichos e onde vai bem, conforme houver.
+> Árvore pequena da Caatinga, com espinhos, casca escura e copa aberta. Na florada, fica cheia de espigas de flores brancas e perfumadas, que dão pólen e néctar a muitas abelhas, como a jandaíra. Cresce rápido, aguenta seca e solo pobre e ajuda a recuperar terrenos degradados.
+
+**Aviso:** curto. Se há algo a fazer ou evitar, isso vem primeiro e o motivo depois. Se é só informação, começa pelo risco.
+> Coma só a polpa. A semente tem muita resina e não deve ser comida. Cães que comeram a fruta inteira tiveram diarreia.
+
+> Depende da cidade: Limeira e Jundiaí aceitam esta árvore na calçada. Linhares não aceita, por causa do tamanho dela.
+
+**Texto de página:** diz o que a pessoa faz ou encontra ali, e para.
+> Digite seu CEP e veja que plantas são nativas da sua região, como cuidar delas e que bichos elas alimentam.
+
+> Viveiros públicos e prefeituras que doam ou vendem mudas e sementes. Não temos ligação com nenhum deles.
+
+**Sobre a IA:** as fichas são feitas com IA e não são validadas por um botânico; a fonte fica ao lado de cada dado, para conferência. Sem contar o processo todo.
 
 ## 13. Limites da pesquisa
 
