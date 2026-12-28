@@ -57,3 +57,5 @@ Sem git, sem outros agentes, sem baixar programas, sem captcha, login ou recusa 
 Resposta final em até 8 linhas: quantas propostas por campo, quais fichas incompletas ficariam completas, dúvidas sérias.
 
 Site que pede login, captcha ou recusa acesso: pare ali. Não tente outro endereço, espelho ou ferramenta para o mesmo conteúdo; anote em `nao_achado` e siga.
+
+Nos scripts, não se apresente como navegador: use o cliente padrão. Se o site só responde fingindo ser navegador, conta como recusa.
