@@ -88,6 +88,34 @@
     ],
     "confianca": "confirmado"
   },
+  "raiz": {
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "PDF p. 255: ornamental, mas as raízes entopem drenos"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 829 (impressa 827), Paisagístico: as raízes entopem drenos"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "raiz_texto": {
+    "valor": "As raízes podem entupir drenos.",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "PDF p. 255: ornamental, mas as raízes entopem drenos"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 829 (impressa 827), Paisagístico: as raízes entopem drenos"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "calcada": {
     "valor": null,
     "citacoes": [],
@@ -217,7 +245,7 @@
   "alertas": {
     "valor": [
       {
-        "tipo": "raiz_agressiva",
+        "tipo": "outro",
         "texto": "As raízes entopem drenos."
       },
       {

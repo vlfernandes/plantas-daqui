@@ -72,6 +72,11 @@ const TEXTOS: Record<string, Record<string, string>> = {
     media: 'média, depois que a planta pega',
     muita: 'muita, sempre',
   },
+  raiz: {
+    agressiva: 'pode quebrar calçada, muro ou cano',
+    precisa_de_espaco: 'precisa de espaço',
+    comportada: 'costuma dar pouco problema',
+  },
   crescimento: { lento: 'lento', medio: 'médio', rapido: 'rápido' },
   vaso_ou_chao: { vaso: 'vaso', chao: 'chão', ambos: 'vaso ou chão' },
   poda: { leve: 'só poda leve', drastica: 'tolera poda drástica', evitar: 'evitar podar' },

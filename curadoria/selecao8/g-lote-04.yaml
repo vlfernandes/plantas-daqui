@@ -1,0 +1,89 @@
+# Rodada 8, seleção G (o que as pessoas procuram no Google e ainda não tem ficha), lote 04.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# buscas = o que se digitou no Google e quantas vezes o site apareceu. estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie.
+bioma: tema
+candidatas:
+  - id: 28161
+    nome: Pterogyne nitens
+    nome_popular: "madeira-nova"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [calcada, ornamental, abelhas]
+    buscas: {"madeira nova planta": 1}
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 60
+    fotos_livres_brasil: 7
+    porque: "Árvore de 10 a 15 m que a Embrapa recomenda para ruas."
+    alerta: "Amendoim-bravo é o nome mais comum nos livros. Pode chegar a 35 m na mata."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 83 do PDF: 'espécie heliófila'; p. 80: '6 a 15 m de altura' no Nordeste; p. 85: 'recomendada para vias urbanas'", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 644 do PDF: 'Tolerância à sombra: Sim'; 'Altura quando adulta: 10 m a 15 m'", sustenta: [luz, porte]}
+  - id: 1162
+    nome: Zanthoxylum rhoifolium
+    nome_popular: "mamica-de-porca"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [aves, abelhas, sombra]
+    buscas: {"laranjeira brava": 1}
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 241
+    fotos_livres_brasil: 48
+    porque: "Árvore de 6 a 12 m, de boa sombra e fruto que os pássaros comem, presente em quase todo o país."
+    alerta: "Tronco com espinhos grandes. Buscada como laranjeira-brava; escolhida entre as sete porque é a que tem mais fonte e mais fotos."
+    fontes:
+      - {fonte_id: sp-arborizacao, local: "p. 92 do PDF: Mamica de cadela, 6-12 m, flores melíferas", sustenta: [porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 770 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 3 m a 15 m'", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-arboreas-v2, local: "p. 341 do PDF: 'boa sombra' e uso em 'arborização urbana'; p. 336: acúleos grandes no tronco", sustenta: []}
+  - id: 8377
+    nome: Vitex megapotamica
+    # Trocado na revisão de 28/12/2026: a Flora dá azeitona-brava a outras plantas; tarumã-preto vem de duas publicações da Embrapa.
+    nome_popular: "tarumã-preto"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [frutifera, aves, abelhas, ornamental]
+    buscas: {"azeitona brava": 1}
+    estados_fracos: [PI, PB]
+    fotos_livres: 157
+    fotos_livres_brasil: 100
+    porque: "Tarumã do Sul e do Sudeste, de fruto doce que se come e atrai aves, que a Embrapa recomenda para jardim e cidade."
+    alerta: "Tarumã já é o principal de outra ficha: usar tarumã-preto; azeitona-brava, o nome buscado, fica nos outros nomes. Curitiba a indica para canteiro central (p. 150), o que não basta para calçada."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v2, local: "p. 531 do PDF: 'esciófila a heliófila, que tolera sombreamento de baixa intensidade'; p. 528: 'próximas de 25 m de altura' (as maiores); p. 532: 'recomendada em paisagismo e em arborização urbana'", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 159 do PDF: 'aproximadamente 15 m de altura'; 'Pode ser utilizada na arborização de ruas'", sustenta: [porte]}
+  - id: 8476
+    nome: Ocotea odorifera
+    nome_popular: "canela-sassafrás"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: grande
+    motivos: [ornamental, aves]
+    buscas: {"canela sassafrás": 1}
+    estados_fracos: []
+    fotos_livres: 22
+    fotos_livres_brasil: 22
+    porque: "Canela de folha sempre verde e madeira cheirosa, para terreno com sombra leve."
+    alerta: "Precisa de sombra quando nova e cresce devagar. O óleo tem safrol: não sugerir chá nem tempero. Conferir a situação de ameaça na lista oficial."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 322 do PDF: 'espécie esciófila, que exige sombreamento de baixa a média intensidade'; p. 319: '5 a 15 m de altura'; p. 325: recomendada para praças e parques", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 666 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 8 m a 25 m'", sustenta: [luz, porte]}
+      - {fonte_id: sp-arborizacao, local: "p. 72 do PDF: Canela-sassafrás, 15-25 m", sustenta: [porte]}
+  - id: 4384
+    nome: Astronium fraxinifolium
+    nome_popular: "gonçalo-alves"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [calcada, sombra, ornamental, abelhas]
+    buscas: {"aroeira do campo": 1}
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 20
+    fotos_livres_brasil: 20
+    porque: "Árvore de 8 a 12 m, de boa sombra, que a Embrapa indica para ruas e praças."
+    alerta: "Buscada como aroeira-do-campo. Perde as folhas numa parte do ano. É parente das aroeiras: pesquisar alergia de pele."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "p. 238 do PDF: 'espécie heliófila'; p. 239: 'excelente para arborização de ruas e praças'; p. 234: 'próximas a 25 m de altura' (as maiores)", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 432 do PDF: 'Tolerância à sombra: Sim'; 'Altura quando adulta: 8 m a 12 m'", sustenta: [luz, porte]}
+      - {fonte_id: sp-arborizacao, local: "p. 92 do PDF: Aroeira-vermelha, 8-12 m", sustenta: [porte]}

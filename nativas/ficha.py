@@ -149,6 +149,9 @@ class Ficha(BaseModel):
     crescimento: Campo[Literal["lento", "medio", "rapido"]]
     calcada: Campo[Literal["apta", "nao_recomendada"]]
     sob_fiacao: Campo[bool] = Campo(confianca="sem_dados")  # fonte diz se pode ficar sob rede elétrica
+    # raiz perto de calçada, muro e cano (regras em curadoria/prompts/raizes.md); raiz_texto: o que a fonte descreve
+    raiz: Campo[Literal["agressiva", "precisa_de_espaco", "comportada"]] = Campo(confianca="sem_dados")
+    raiz_texto: Campo[str] = Campo(confianca="sem_dados")
     vaso_ou_chao: Campo[Literal["vaso", "chao", "ambos"]]
     solo: Campo[list[str]]
     poda: Campo[Literal["drastica", "leve", "evitar"]]
@@ -197,7 +200,7 @@ class Ficha(BaseModel):
     def contar_sem_dados(self) -> int:
         """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
         return sum(not c.tem_valor for n, c in self.campos().items()
-                   if not (n == "suporte" and self.tipo != "trepadeira") and n not in ("sob_fiacao", "rega_quando"))
+                   if not (n == "suporte" and self.tipo != "trepadeira") and n not in ("sob_fiacao", "rega_quando", "raiz", "raiz_texto"))
 
 
 def carregar_fontes(path: Path) -> dict[str, Fonte]:

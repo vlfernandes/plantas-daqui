@@ -1,0 +1,80 @@
+# Rodada 8, seleção G (o que as pessoas procuram no Google e ainda não tem ficha), lote 03.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# buscas = o que se digitou no Google e quantas vezes o site apareceu. estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie.
+bioma: tema
+candidatas:
+  - id: 83156
+    nome: Enterolobium gummiferum
+    nome_popular: "tamboril-do-cerrado"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [ornamental, abelhas]
+    buscas: {"planta orelha de onca": 2}
+    estados_fracos: [PI]
+    fotos_livres: 21
+    fotos_livres_brasil: 21
+    porque: "Árvore torta de 4 a 6 m, para sol pleno."
+    alerta: "A Embrapa marca 'tóxico para animais' (p. 212). Orelha-de-onça, o nome buscado, já é o principal de outra ficha: usar tamboril-do-cerrado, nome da Flora. Foi a mais bem apoiada em fonte entre as 14 orelhas-de-onça."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 212 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 4 m a 6 m'", sustenta: [luz, porte]}
+  - id: 21888
+    nome: Aspidosperma macrocarpon
+    nome_popular: "peroba-do-cerrado"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [ornamental, abelhas]
+    buscas: {"pereira planta": 2}
+    estados_fracos: [PI]
+    fotos_livres: 160
+    fotos_livres_brasil: 154
+    porque: "Árvore de 3 a 8 m, para sol pleno, com muitas fotos livres."
+    alerta: "Buscada como pereira, nome que a Flora dá a ela; a Embrapa escreve pereiro, que já é o principal de outra ficha."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 76 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 3 m a 8 m'", sustenta: [luz, porte]}
+  - id: 6824
+    nome: Clethra scabra
+    nome_popular: "carne-de-vaca"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [ornamental]
+    buscas: {"clethra scabra": 2}
+    estados_fracos: [SE]
+    fotos_livres: 30
+    fotos_livres_brasil: 30
+    porque: "Árvore de sol que aguenta frio, para o Sul e o Sudeste."
+    alerta: "Buscada pelo nome científico. A Embrapa dá só o tamanho das maiores (30 m); falta a altura comum em cultivo."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v2, local: "p. 171 do PDF: 'espécie heliófila, que tolera baixas temperaturas'; p. 167: 'próximas de 30 m de altura' (as maiores) e nomes por estado", sustenta: [luz, porte]}
+  - id: 5158
+    nome: Baccharis articulata
+    nome_popular: "carqueja-branca"
+    tipo: arbusto
+    bioma: Pampa
+    motivos: [ornamental]
+    buscas: {"carqueja branca": 1}
+    estados_fracos: []
+    fotos_livres: 301
+    fotos_livres_brasil: 21
+    porque: "Arbusto de 1,5 m, de ramos cinza-esverdeados sem folhas, para sol pleno."
+    alerta: "Carqueja já é o principal de outra ficha (Baccharis trimera). Tem uso medicinal: o site não ensina dose."
+    fontes:
+      - {fonte_id: plantas-futuro-sul, local: "p. 545 do PDF: 'arbusto de até 1,5m de altura'; p. 546: 'se desenvolve melhor em pleno sol'", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-pampa-ornamentais, local: "p. 83 do PDF: 'altura média de 1,5 m'", sustenta: [porte]}
+  - id: 31005
+    nome: Holocalyx balansae
+    nome_popular: "alecrim-de-campinas"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [calcada, sombra, ornamental]
+    buscas: {"holocalyx balansae": 1}
+    estados_fracos: []
+    fotos_livres: 36
+    fotos_livres_brasil: 3
+    porque: "Árvore sempre verde, de copa fechada e 5 a 10 m, que cresce na sombra e já foi muito usada em rua e praça."
+    alerta: "Folha e semente são tóxicas; a Embrapa cita gado (p. 74 e 75). Precisa de sombra quando nova. Poucas fotos livres do Brasil. Buscada pelo nome científico."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 74 do PDF: 'espécie esciófila'; p. 71: '5 a 10 m de altura', até 25 m; p. 75: 'largamente utilizada na arborização de parques, praças e ruas'", sustenta: [luz, porte]}

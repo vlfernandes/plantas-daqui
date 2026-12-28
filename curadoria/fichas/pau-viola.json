@@ -111,6 +111,34 @@
     ],
     "confianca": "uma_fonte"
   },
+  "raiz": {
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 875 (impressa 873), Paisagístico: raízes afloram com facilidade e o sistema radicial é extenso; indicada para praças, parques e jardins"
+      },
+      {
+        "fonte_id": "biondi-leal-2009-ruas-curitiba",
+        "local": "PDF p. 16 (impressa 94), Tabela 2: raiz exposta no canteiro e na calçada em 58% das árvores; PDF p. 17 (impressa 95): raiz superficial, gera danos às calçadas"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "raiz_texto": {
+    "valor": "As raízes são extensas e aparecem com facilidade na superfície.",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 875 (impressa 873), Paisagístico: raízes afloram com facilidade e o sistema radicial é extenso; indicada para praças, parques e jardins"
+      },
+      {
+        "fonte_id": "biondi-leal-2009-ruas-curitiba",
+        "local": "PDF p. 16 (impressa 94), Tabela 2: raiz exposta no canteiro e na calçada em 58% das árvores; PDF p. 17 (impressa 95): raiz superficial, gera danos às calçadas"
+      }
+    ],
+    "confianca": "confirmado"
+  },
   "calcada": {
     "valor": null,
     "citacoes": [],
@@ -319,7 +347,7 @@
   "alertas": {
     "valor": [
       {
-        "tipo": "raiz_agressiva",
+        "tipo": "outro",
         "texto": "As raízes costumam aflorar na superfície do solo, e se espalham bastante."
       }
     ],

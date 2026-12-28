@@ -1,0 +1,91 @@
+# Rodada 8, seleção F (árvores pequenas sob a rede elétrica), lote 01. Espécies que um manual de arborização indica para calçada com fio.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF.
+# estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie. Luz por etiqueta de herbário é habitat e está avisada no alerta.
+bioma: tema
+candidatas:
+  - id: 29954
+    nome: Casearia rupestris
+    nome_popular: "guaçatunga-grande"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [calcada, ornamental, aves]
+    estados_fracos: []
+    fotos_livres: 4
+    fotos_livres_brasil: 4
+    porque: "Arvoreta de 4 a 7 m de copa em pirâmide; dois manuais a indicam para rua com fio."
+    alerta: "Só 4 fotos livres. O guia do Goeldi a dá para a Amazônia, mas o catálogo só marca Cerrado."
+    fontes:
+      - {fonte_id: limeira-cartilha-arborizacao, local: "p. 13 impressa (PDF p. 13), lista 'Árvores de calçadas com fiação': 'Casearia rupestris, Guaçatunga-grande, Pequeno (4-7m)'", sustenta: [porte]}
+      - {fonte_id: goeldi-guia-arvores-ornamentais-2024, local: "p. 209: 'arborização de ruas estreitas e sob redes elétricas'; 4 a 7 m", sustenta: [porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-norte.pdf", titulo: "Coletânea brasileira de arborização urbana, norte (Ministério do Meio Ambiente, 2026)", local: "p. 393 do PDF, tabela do Pará: 4-7 m, 'ruas estreitas e sob redes elétricas'", sustenta: [porte]}
+      - {fonte_id: ifs-arborizacao-urbana-2016, local: "p. 60: 4 a 7 m, calçadas estreitas; frutos comidos por aves", sustenta: [porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 774 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 2 m a 8 m'", sustenta: [luz, porte]}
+  - id: 101103
+    nome: Leptolobium dasycarpum
+    nome_popular: "chapadinha (amargosinha, em Palmas)"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: []
+    fotos_livres: 9
+    fotos_livres_brasil: 9
+    porque: "Árvore de 3 a 5 m, de sol, que o plano de Palmas põe na calçada com qualquer tipo de rede."
+    alerta: "O plano de Palmas usa o nome antigo, Acosmium dasycarpum. O catálogo não traz estados. As alturas divergem: 5 m no Ceará e 8 m em Mato Grosso, na coletânea do MMA."
+    fontes:
+      - {fonte_id: palmas-plano-arborizacao, local: "p. 64, Quadro 8, espécies de pequeno porte para as ruas: 'Acosmium dasycarpum, Amargosinha', marcada para rede compacta, convencional e sem fiação", sustenta: [porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 216 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 3 m a 5 m'", sustenta: [luz, porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-nordeste.pdf", titulo: "Coletânea brasileira de arborização urbana, nordeste (Ministério do Meio Ambiente, 2026)", local: "p. 329 do PDF, tabela do Ceará: 'milhomens', 5 m, C (calçada)", sustenta: [porte]}
+  - id: 15293
+    nome: Qualea multiflora
+    nome_popular: "pau-terra-liso"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: []
+    fotos_livres: 127
+    fotos_livres_brasil: 127
+    porque: "Pau-terra pequeno, de flor amarelada e casca clara, para sol e solo pobre; tem muitas fotos livres."
+    alerta: "A coletânea do MMA dá 8 m em Mato Grosso. Campo Grande trata o parente Qualea parviflora como médio. Nome parecido com o de outros pau-terras."
+    fontes:
+      - {fonte_id: goeldi-guia-arvores-ornamentais-2024, local: "p. 60 e 61, Tabela 3: 'Qualea multiflora, cinzeiro do cerrado', pequena; p. 106: as 73 de pequeno porte são as indicadas para rua estreita sob rede elétrica, com calçada de 1,9 m ou mais", sustenta: [porte]}
+      - {fonte_id: goeldi-guia-arvores-ornamentais-2024, local: "p. 197: 'Altura de 4-6 m'; 'pequeno porte e qualidades ornamentais'", sustenta: [porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 414 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 3 m a 7 m'", sustenta: [luz, porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-centro-oeste.pdf", titulo: "Coletânea brasileira de arborização urbana, centro-oeste (Ministério do Meio Ambiente, 2026)", local: "p. 436 do PDF, tabela de Mato Grosso do Sul: 4-6 m, C (calçada), raiz AP (apropriada)", sustenta: [porte]}
+  - id: 82636
+    nome: Andira cujabensis
+    nome_popular: "morcegueira (angelim-do-cerrado)"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [calcada, sombra]
+    estados_fracos: []
+    fotos_livres: 10
+    fotos_livres_brasil: 10
+    porque: "Angelim do Cerrado que Campo Grande já planta e indica para calçada como árvore pequena."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. Passa dos 6 m do manual: etiquetas de Goiás medem 7, 8 e 10 m, então conferir o porte antes de afirmar que cabe sob o fio. Fruto grande. Sucupira e angelim são nomes de outras plantas."
+    fontes:
+      - {fonte_id: campo-grande-manual-arborizacao-2025, local: "p. 22, Tabela 1, espécies de pequeno porte para calçada: 'Morcegueira (Andira cujabensis)'; p. 20: pequeno porte = 4 a 6 m; p. 21, Figura 10: sob a rede comum, só pequeno porte", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/6453458319", titulo: "Etiqueta de coleta RB01612327", local: "G. Martinelli 23662 (MS, 2025): arvoreta de 4 m, heliófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/4999667621", titulo: "Etiqueta de coleta IBGE00085253", local: "L. L. Bergamini 438 (GO, 2023): árvore de 7 m, heliófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/4455774601", titulo: "Etiqueta de coleta IBGE00084518", local: "B. T. P. M. Góes 673 (GO, 2022): árvore heliófila de 10 m (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+  - id: 16765
+    nome: Couepia grandiflora
+    nome_popular: "fruta-de-ema (oiti-do-sertão)"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [calcada, aves]
+    estados_fracos: [PI]
+    fotos_livres: 15
+    fotos_livres_brasil: 15
+    porque: "Oiti pequeno do Cerrado, de 4 a 6 m, em duas cartilhas de cidade."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. A coletânea do MMA dá a raiz como não indicada para calçada em Mato Grosso. Conferir se o fruto se come. Oiti já é nome de outra árvore."
+    fontes:
+      - {fonte_id: campo-grande-manual-arborizacao-2025, local: "p. 22, Tabela 1, espécies de pequeno porte para calçada: 'Fruta de Ema (Couepia grandiflora)'; p. 20: pequeno porte = 4 a 6 m; p. 21, Figura 10: sob a rede comum, só pequeno porte", sustenta: [porte]}
+      - {fonte_id: suzano-cartilha-arborizacao-2019, local: "p. 9, árvores de pequeno porte: 'Oiti-do-sertão, Couepia grandiflora, Nativa, 4-6, Atrai avifauna'; p. 6: pequeno porte 'até mesmo sob fiação elétrica'", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/4999667785", titulo: "Etiqueta de coleta IBGE00085665", local: "L. L. Bergamini 505 (GO, 2023): árvore heliófila de 5 m (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/3460351307", titulo: "Etiqueta de coleta RB01450652", local: "G. Martinelli 21853 (MT, 2021): arbusto de 3,2 m, heliófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/1087721009", titulo: "Etiqueta de coleta SORO 3469", local: "C. M. Leme (SP): 5 m, pleno sol (habitat; não é recomendação de cultivo)", sustenta: [luz]}

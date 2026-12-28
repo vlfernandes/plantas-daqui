@@ -1,0 +1,90 @@
+# Rodada 8, seleção F (árvores pequenas sob a rede elétrica), lote 03. Espécies que um manual de arborização indica para calçada com fio.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF.
+# estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie. Luz por etiqueta de herbário é habitat e está avisada no alerta.
+bioma: tema
+candidatas:
+  - id: 4861
+    nome: Tabernaemontana catharinensis
+    nome_popular: "cobrina (jasmim-cata-vento)"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [calcada, ornamental]
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 420
+    fotos_livres_brasil: 222
+    porque: "Árvore pequena de flor branca em cata-vento; três cidades a põem na calçada com fio."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. Joinville dá 6 a 10 m e pede poda de condução. O látex e o gênero pedem conferência de toxicidade antes da ficha."
+    fontes:
+      - {fonte_id: limeira-cartilha-arborizacao, local: "p. 14 impressa (PDF p. 14), continuação da lista 'Árvores de calçadas com fiação', que começa na p. 13: 'Tabernaemontana catharinensis, Jasmim, Pequeno (3-8m)'", sustenta: [porte]}
+      - {fonte_id: campo-bom-plano-arborizacao, local: "p. 88: 'Cobrina, Tabernaemontana catharinensis', 6 m, porte P, PP (passeio público); p. 26: sob redes não compactas e não isoladas, porte pequeno", sustenta: [porte]}
+      - {fonte_id: joinville-pma-anexos, local: "p. 2, Anexo I: 'Leiteiro', calçada com rede elétrica aérea, com asterisco de poda; p. 4: 6-10 m", sustenta: [porte]}
+      - {fonte_id: embrapa-guia-mudas, local: "p. 28: 'altura de 3 m a 8 m'", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/6160797340", titulo: "Etiqueta de coleta HCF 44762", local: "M. G. Caxambú 13107 (PR, 2026): árvore de 3 m, heliófita (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/6160578705", titulo: "Etiqueta de coleta CESJ 85594", local: "P. C. O. Cunha (PR, 2025): arvoreta heliófita de 4 m (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/4999763814", titulo: "Etiqueta de coleta PMSP00001618", local: "C. A. Silva Filho 61 (SP, 1993): 4 m, em pleno sol (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+  - id: 17671
+    nome: Sebastiania brasiliensis
+    nome_popular: "branquinho (leiteira)"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [calcada]
+    estados_fracos: []
+    fotos_livres: 5
+    fotos_livres_brasil: 5
+    porque: "Arvoreta de 4 a 5 m e copa rala, que tolera sombra."
+    alerta: "Só 5 fotos livres. Tem látex: conferir toxicidade. Branquinho também é nome de Gymnanthes klotzschiana. O catálogo só marca ES e MG. A coletânea do MMA dá 8 m no Sudeste."
+    fontes:
+      - {fonte_id: goeldi-guia-arvores-ornamentais-2024, local: "p. 198: 'Altura de 4-5 m'; 'arborização de ruas estreitas e sob rede elétrica'; p. 61, Tabela 3: pequena", sustenta: [porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 570 do PDF: 'Tolerância à sombra: Sim'; 'Altura quando adulta: Até 5 m'", sustenta: [luz, porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-sudeste.pdf", titulo: "Coletânea brasileira de arborização urbana, sudeste (Ministério do Meio Ambiente, 2026)", local: "p. 416 do PDF: 'branquinho', 8 m, C (calçada), raiz AP (apropriada)", sustenta: [porte]}
+  - id: 31716
+    nome: Ouratea parviflora
+    nome_popular: "canela-de-veado"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: [PI, CE]
+    fotos_livres: 23
+    fotos_livres_brasil: 23
+    porque: "Arbusto ou arvoreta de restinga, até 5 m, de flor amarela e fruto preto, para sol e areia."
+    alerta: "Joinville pede poda de condução. Canela-de-veado é nome de outras plantas; Joinville a chama de batiputá."
+    fontes:
+      - {fonte_id: joinville-pma-anexos, local: "p. 1, Anexo I: 'Ouratea parviflora, Batiputá', calçada de até 2 m com rede elétrica aérea, com asterisco de poda; p. 4: 'Até 5' m", sustenta: [porte]}
+      - {fonte_id: ufsc-restinga-ornamentais, local: "PDF p. 19: 'Plantar as sementes em áreas ensolaradas com solos arenosos'", sustenta: [luz]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-sul.pdf", titulo: "Coletânea brasileira de arborização urbana, sul (Ministério do Meio Ambiente, 2026)", local: "p. 362 do PDF: 'canela-de-veado', 4 m, C (calçada), raiz AP (apropriada)", sustenta: [porte]}
+  - id: 14201
+    nome: Psychotria nuda
+    nome_popular: "grandiúva-d'anta"
+    tipo: arbusto
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: []
+    fotos_livres: 212
+    fotos_livres_brasil: 212
+    porque: "Arbusto de até 4 m para sombra, de flor amarela com cálice avermelhado, na lista de Joinville para calçada estreita com fio."
+    alerta: "É planta de sombra: na rua, só onde há sombra. Joinville pede poda de condução. Não aguenta geada e cresce devagar."
+    fontes:
+      - {fonte_id: joinville-pma-anexos, local: "p. 1, Anexo I: 'Psycotria nuda, Grandiúva-d’anta', calçada de até 2 m com rede elétrica aérea, com asterisco de poda", sustenta: [porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-sul.pdf", titulo: "Coletânea brasileira de arborização urbana, sul (Ministério do Meio Ambiente, 2026)", local: "p. 195 do PDF: 'até 4 m de altura'; 'ocorre no interior da floresta em áreas sombreadas'; 'Aceita podas'", sustenta: [luz, porte]}
+  - id: 30945
+    nome: Calliandra foliolosa
+    nome_popular: "caliandra-cabelo-de-anjo"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: []
+    fotos_livres: 39
+    fotos_livres_brasil: 27
+    porque: "Caliandra de 3 a 5 m, de pompom rosa e branco, que cresce rápido e aceita poda."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. Ramifica baixo: na calçada precisa de poda de formação. Já há outras caliandras no site; topete-de-cardeal, que a coletânea usa para ela, é o principal de outra ficha."
+    fontes:
+      - {fonte_id: clevelandia-pmau-anexo3, local: "PDF p. 3, Quadro 1: 'Calliandra foliolosa, Caliandra, Com' (coluna de fiação nas calçadas)", sustenta: []}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-sul.pdf", titulo: "Coletânea brasileira de arborização urbana, sul (Ministério do Meio Ambiente, 2026)", local: "p. 194 do PDF: 'de 3 a 5 m de altura'; 'aceita podas'; 'Considerada espécie pioneira'; 'bordas e no interior da floresta'", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/5900264564", titulo: "Etiqueta de coleta HCF 43602", local: "P. C. O. Cunha (PR, 2025): arvoreta de 3 m, heliófita (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/5000779492", titulo: "Etiqueta de coleta MAC 67532", local: "M. G. Caxambú 10186 (PR, 2022): arbusto de 2 m, heliófilo (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/6596518321", titulo: "Etiqueta de coleta HCF 47588", local: "T. M. Ré 148 (PR, 2026): arbusto de 2 m, semiciófilo (habitat; não é recomendação de cultivo)", sustenta: [luz]}

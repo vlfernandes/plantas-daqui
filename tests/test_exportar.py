@@ -553,3 +553,15 @@ def test_enderecos_de_ficha_nunca_se_perdem(tmp_path):
 def test_rega_quando_e_opcional_e_nao_conta_como_lacuna():
     from nativas.ficha import Ficha
     assert Ficha.model_fields["rega_quando"].default.confianca == "sem_dados"
+
+
+def test_raiz_e_opcional_e_so_aceita_os_tres_valores():
+    import pytest
+    from pydantic import ValidationError
+    from nativas.ficha import Campo, Ficha
+    assert Ficha.model_fields["raiz"].default.confianca == "sem_dados"
+    tipo = Ficha.model_fields["raiz"].annotation
+    cit = [{"fonte_id": "t1", "local": "p. 1"}]
+    assert tipo(valor="comportada", citacoes=cit, confianca="uma_fonte").valor == "comportada"
+    with pytest.raises(ValidationError):
+        tipo(valor="boa", citacoes=cit, confianca="uma_fonte")

@@ -107,6 +107,15 @@ const linhasCuidado: LinhaCuidado[] = [
   { simbolo: 'ficha-porte', rotulo: 'Porte', f: f('porte_m'), detalhe: tipo },
   { simbolo: 'ficha-crescimento', rotulo: 'Crescimento', f: f('crescimento'), id: 'dado-crescimento' },
 ];
+// a pesquisa de raiz é de árvores e palmeiras: nas outras, a linha só aparece quando há dado
+if (p.tipo === 'arvore' || p.tipo === 'palmeira' || campo('raiz').valor !== null) {
+  linhasCuidado.push({
+    simbolo: 'ficha-raiz',
+    rotulo: 'Raiz',
+    f: f('raiz'),
+    frase: campo('raiz_texto').valor === null ? undefined : f('raiz_texto'),
+  });
+}
 if (p.tipo === 'trepadeira' || campo('suporte').valor !== null) {
   linhasCuidado.push({ simbolo: 'ficha-suporte', rotulo: 'Suporte', f: f('suporte') });
 }

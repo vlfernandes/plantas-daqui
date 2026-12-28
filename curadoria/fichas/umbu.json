@@ -124,6 +124,34 @@
     ],
     "confianca": "confirmado"
   },
+  "raiz": {
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v3",
+        "local": "PDF p. 185, Paisagístico: raízes vigorosas e com frequência superficiais; não plantar perto de edificações"
+      },
+      {
+        "fonte_id": "icraf-phytolacca-dioica",
+        "local": "p. 2: bastante agressiva em jardins (fairly aggressive), com brotos de raiz logo acima do solo"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_texto": {
+    "valor": "As raízes são vigorosas e superficiais; não deve ficar perto de construções.",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v3",
+        "local": "PDF p. 185, Paisagístico: raízes vigorosas e com frequência superficiais; não plantar perto de edificações"
+      },
+      {
+        "fonte_id": "icraf-phytolacca-dioica",
+        "local": "p. 2: bastante agressiva em jardins (fairly aggressive), com brotos de raiz logo acima do solo"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
   "calcada": {
     "valor": "nao_recomendada",
     "citacoes": [
@@ -272,7 +300,7 @@
   "alertas": {
     "valor": [
       {
-        "tipo": "raiz_agressiva",
+        "tipo": "outro",
         "texto": "As raízes são fortes, grossas e ficam à mostra no chão, e a base do tronco alarga muito: não plante perto de construções."
       },
       {

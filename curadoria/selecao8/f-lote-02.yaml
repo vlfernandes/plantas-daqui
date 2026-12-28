@@ -1,0 +1,95 @@
+# Rodada 8, seleção F (árvores pequenas sob a rede elétrica), lote 02. Espécies que um manual de arborização indica para calçada com fio.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF.
+# estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie. Luz por etiqueta de herbário é habitat e está avisada no alerta.
+bioma: tema
+candidatas:
+  - id: 13902
+    nome: Coussarea hydrangeifolia
+    nome_popular: "falsa-quina"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: [PI, CE]
+    fotos_livres: 33
+    fotos_livres_brasil: 33
+    porque: "Arvoreta de 4 a 5 m e copa redonda, para sol ou meia-sombra, em duas listas de rua com fio."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. As etiquetas se dividem entre sol, meia-sombra e sombra. O nome falsa-quina vem dos dois manuais."
+    fontes:
+      - {fonte_id: limeira-cartilha-arborizacao, local: "p. 13 impressa (PDF p. 13), lista 'Árvores de calçadas com fiação': 'Coussarea hydrangeifolia, Falsa-quina, Pequeno (4-5m)'", sustenta: [porte]}
+      - {fonte_id: campo-grande-manual-arborizacao-2025, local: "p. 22, Tabela 1, espécies de pequeno porte para calçada: 'Falsa-quina (Coussarea hydrangeifolia)'; p. 20: pequeno porte = 4 a 6 m; p. 21, Figura 10: sob a rede comum, só pequeno porte", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/1932873401", titulo: "Etiqueta de coleta UEC 201162", local: "A. Quinet 2227 (MS, 2010): árvore de 4 m, heliófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/4999646585", titulo: "Etiqueta de coleta IBGE00085558", local: "I. O. Moura 581 (GO, 2023): árvore de 4 m, semiciófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/1089190515", titulo: "Etiqueta de coleta JPB 54369", local: "G. E. Valente (MG, 2002): árvore de 3 m, a pleno sol (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+  - id: 6841
+    nome: Clusia nemorosa
+    nome_popular: "orelha-de-burro (camaçari)"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: [SE, AL, CE]
+    fotos_livres: 41
+    fotos_livres_brasil: 16
+    porque: "Clúsia do litoral do Nordeste, de folha grossa e flor vistosa, que aguenta sol e areia."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. Salvador a indica para praça, jardim e orla, não para rua; quem a põe sob o fio é Limeira (SP). Látex amarelado e raízes de escora. Limeira escreve o nome com erro (nemerosa)."
+    fontes:
+      - {fonte_id: limeira-cartilha-arborizacao, local: "p. 13 impressa (PDF p. 13), lista 'Árvores de calçadas com fiação': 'Clusia nemerosa, Camaçari, Pequeno (4-6m)'", sustenta: [porte]}
+      - {fonte_id: salvador-manual-arborizacao-2018, local: "p. 100: 'pequeno a médio (3 a 8 m de altura)'; 'praças, jardins, especialmente orla marítima'", sustenta: [porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-nordeste.pdf", titulo: "Coletânea brasileira de arborização urbana, nordeste (Ministério do Meio Ambiente, 2026)", local: "p. 371 e 460 do PDF, tabelas do Nordeste: 6 m, C (calçada), raiz AP (apropriada)", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/2464817035", titulo: "Etiqueta de coleta ASE 38409", local: "F. O. Silva 19 (SE, 2016): heliófita (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/6340017308", titulo: "Etiqueta de coleta RB01608779", local: "G. Martinelli 24874 (BA, 2025): arbusto de 2 a 3 m, heliófilo (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/1089112450", titulo: "Etiqueta de coleta UEC 177065", local: "C. M. Vieira 662 (BA, 1994): arbusto de 3 m, heliófilo (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+  - id: 78775
+    nome: Senna cana
+    nome_popular: "fedegoso-do-mato"
+    tipo: arbusto
+    bioma: Caatinga
+    porte: pequeno
+    motivos: [calcada, ornamental]
+    estados_fracos: [SE, PI, PB, AL]
+    fotos_livres: 8
+    fotos_livres_brasil: 8
+    porque: "Arbusto ou arvoreta de flor amarela, de 3 a 6 m, da Caatinga e do Cerrado."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. Fedegoso é nome de várias Senna, e o gênero tem espécies tóxicas para animais."
+    fontes:
+      - {fonte_id: limeira-cartilha-arborizacao, local: "p. 13 impressa (PDF p. 13), lista 'Árvores de calçadas com fiação': 'Senna cana, Fedegoso-do-mato, Pequeno (3-6m)'", sustenta: [porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-nordeste.pdf", titulo: "Coletânea brasileira de arborização urbana, nordeste (Ministério do Meio Ambiente, 2026)", local: "p. 411 do PDF, tabela de Pernambuco: 'fedegoso-do-mato', 3 m, C/EA, raiz AP (apropriada)", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/5867700663", titulo: "Etiqueta de coleta RB01585134", local: "G. Martinelli 23462 (GO, 2024): arbusto de 2 m, heliófilo (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/2425451290", titulo: "Etiqueta de coleta RB01420254", local: "C. N. Fraga 3776 (ES, 2019): arbusto em área de pedra, heliófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/2416541524", titulo: "Etiqueta de coleta SAMES01260", local: "H. V. Pinto Junior 177 (ES, 2015): sol pleno (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+  - id: 9750
+    nome: Miconia prasina
+    nome_popular: "brasa-apagada"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [calcada, ornamental]
+    estados_fracos: [SE, PB, AL, CE]
+    fotos_livres: 113
+    fotos_livres_brasil: 35
+    porque: "Pixirica de flor branca, até 8 m, que o Recife indica para calçada estreita com fio."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. As etiquetas se dividem entre sol e sombra. Pode crescer mais na mata. O Recife não a marca para praça."
+    fontes:
+      - {fonte_id: recife-arborizacao-2013-copia, local: "p. 45 do PDF, tabela de pequeno porte: 'Mium / Brasa-apagada (Miconia prasina)', 'altura até 8,0 m'; colunas marcadas: fiação Com e Sem, calçada de 1,5 a 2,0 m", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/6453373302", titulo: "Etiqueta de coleta RB01611207", local: "J. F. A. Baumgratz 1989 (RJ, 2026): arvoreta de 6 m, heliófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/3461511304", titulo: "Etiqueta de coleta ALCB 140316", local: "E. O. de Carvalho 112 (BA, 2017): 4 m, a pleno sol (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/6549864315", titulo: "Etiqueta de coleta RB01613122", local: "J. F. A. Baumgratz 2007 (RJ, 2026): árvore de 5 m, esciófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+  - id: 8097
+    nome: Lacistema hasslerianum
+    nome_popular: "baga-de-jaboti"
+    tipo: arvore
+    bioma: Cerrado
+    porte: pequeno
+    motivos: [calcada]
+    estados_fracos: []
+    fotos_livres: 11
+    fotos_livres_brasil: 8
+    porque: "Arvoreta de 3 a 5 m com frutinho vermelho, para sol ou meia-sombra."
+    alerta: "Luz só por etiqueta de herbário (habitat), sem fonte de cultivo. A coletânea do MMA dá 7 m no Sudeste. O nome vem de Limeira e do MMA."
+    fontes:
+      - {fonte_id: limeira-cartilha-arborizacao, local: "p. 13 impressa (PDF p. 13), lista 'Árvores de calçadas com fiação': 'Lacistema hasslerianum, Baga-de-jaboti, Pequeno (3-5m)'", sustenta: [porte]}
+      - {url: "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-sudeste.pdf", titulo: "Coletânea brasileira de arborização urbana, sudeste (Ministério do Meio Ambiente, 2026)", local: "p. 419 do PDF: 'baga-de-jaboti', 7 m, C (calçada), raiz AP (apropriada)", sustenta: [porte]}
+      - {url: "https://www.gbif.org/occurrence/6913257304", titulo: "Etiqueta de coleta HCF 47866", local: "M. G. Caxambú 13932 (PR, 2026): arvoreta de 3,5 m, heliófita (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/1988309873", titulo: "Etiqueta de coleta UEC 203292", local: "T. P. Pires 156 (SP, 2018): pleno sol (habitat; não é recomendação de cultivo)", sustenta: [luz]}
+      - {url: "https://www.gbif.org/occurrence/5900264390", titulo: "Etiqueta de coleta HCF 43684", local: "P. C. O. Cunha 49 (DF, 2025): arvoreta de 3 m, semiciófila (habitat; não é recomendação de cultivo)", sustenta: [luz]}

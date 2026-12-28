@@ -1,0 +1,82 @@
+# Rodada 8, seleção G (o que as pessoas procuram no Google e ainda não tem ficha), lote 02.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# buscas = o que se digitou no Google e quantas vezes o site apareceu. estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie.
+bioma: tema
+candidatas:
+  - id: 8541
+    nome: Cariniana estrellensis
+    nome_popular: "jequitibá-branco"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: grande
+    motivos: [abelhas, ornamental]
+    buscas: {"currimboque": 2, "cachimbeira": 1}
+    estados_fracos: []
+    fotos_livres: 80
+    fotos_livres_brasil: 74
+    porque: "Uma das maiores árvores da Mata Atlântica, para sítio, praça e terreno grande."
+    alerta: "Buscada como currimboque e cachimbeira. Passa de 25 m: não cabe em quintal comum nem calçada."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v1, local: "p. 627 do PDF: 'espécie heliófila, que tolera sombreamento na fase juvenil'; p. 624: '15 a 35 m de altura'", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 672 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 25 m a 30 m'", sustenta: [luz, porte]}
+      - {fonte_id: sp-arborizacao, local: "p. 72 do PDF: Jequitibá-branco, 35-45 m", sustenta: [porte]}
+  - id: 23059
+    nome: Machaerium hirtum
+    nome_popular: "jacarandá-de-espinho"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [ornamental, abelhas]
+    buscas: {"jacarandá de espinho": 2}
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 124
+    fotos_livres_brasil: 119
+    porque: "Árvore de 6 a 12 m, presente em quase todo o país."
+    alerta: "Tem espinhos, como diz o nome. Escolhida entre os seis jacarandás-de-espinho porque a Embrapa dá esse nome a ela e há muitas fotos do Brasil."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 624 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 6 m a 12 m'", sustenta: [luz, porte]}
+  - id: 18596
+    nome: Geoffroea spinosa
+    nome_popular: "marizeiro"
+    tipo: arvore
+    bioma: Caatinga
+    porte: medio
+    motivos: [frutifera, ornamental]
+    buscas: {"geoffroea spinosa": 1, "marizeiro": 1}
+    estados_fracos: [RN, PB, CE]
+    fotos_livres: 30
+    fotos_livres_brasil: 3
+    porque: "Árvore da beira de rio do Nordeste, que pinga água dos brotos no começo das chuvas; o fruto se come cozido e a semente, assada."
+    alerta: "Ramo novo tem espinhos. Umari já é o principal de outra ficha: usar marizeiro. Poucas fotos do Brasil."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v5, local: "p. 352 do PDF: 'espécie heliófila, que não tolera o frio'; p. 349: 'próximas a 15 m de altura'; p. 353: 'grande apelo paisagístico'", sustenta: [luz, porte]}
+  - id: 6882
+    nome: Symphonia globulifera
+    nome_popular: "anani"
+    tipo: arvore
+    bioma: Amazônia
+    porte: grande
+    motivos: [ornamental]
+    buscas: {"anani": 2}
+    estados_fracos: [SE, PI, PB, AL]
+    fotos_livres: 43
+    fotos_livres_brasil: 1
+    porque: "Árvore de flor vermelha e galhos na horizontal, para terreno úmido e grande."
+    alerta: "Raiz tabular: a Embrapa aponta inconveniente (p. 102). Pode passar de 30 m. Só 1 foto livre do Brasil."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v4, local: "p. 101 do PDF: 'espécie heliófila'; p. 98: 'próximas a 50 m de altura', com 10 m no litoral; p. 102: em plantio de 40 anos em Belém, 15 m a 30 m, e 'muito usada como ornamental'; p. 97: anani no Pará, Amazonas e outros", sustenta: [luz, porte]}
+  - id: 27559
+    nome: Eriotheca pubescens
+    nome_popular: "paineira-do-cerrado"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [ornamental, abelhas, aves]
+    buscas: {"eriotheca pubescens": 2}
+    estados_fracos: []
+    fotos_livres: 106
+    fotos_livres_brasil: 106
+    porque: "Paineira de 6 a 10 m, para sol pleno, que solta paina."
+    alerta: "Buscada pelo nome científico. Cresce devagar."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 274 do PDF: 'Tolerância à sombra: Não'; 'Altura quando adulta: 6 m a 10 m'", sustenta: [luz, porte]}

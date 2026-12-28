@@ -1,0 +1,82 @@
+# Rodada 8, seleção G (o que as pessoas procuram no Google e ainda não tem ficha), lote 01.
+# Conferido em 28/12/2026. fotos_livres = fotos cc0, cc-by ou cc-by-sa com grau de pesquisa do iNaturalist, contadas pelo GBIF nas primeiras 1.500 observações (o total real pode ser maior).
+# buscas = o que se digitou no Google e quantas vezes o site apareceu. estados_fracos = só RN, SE, PI, PB, AL e CE. sustenta = o que cada fonte diz da espécie.
+bioma: tema
+candidatas:
+  - id: 22126
+    nome: Chamaedorea pinnatifrons
+    nome_popular: "pacaia"
+    tipo: palmeira
+    bioma: Amazônia
+    porte: pequeno
+    motivos: [ornamental, vaso]
+    buscas: {"pacaia": 14}
+    estados_fracos: []
+    fotos_livres: 106
+    fotos_livres_brasil: 0
+    porque: "Palmeirinha de um tronco só, de até 3 m, para canto de sombra."
+    alerta: "No Brasil só ocorre no Acre, segundo a Flora. Nenhuma foto livre é do Brasil. A luz vem de um viveiro da Califórnia: o site saiu do ar para nós e o texto foi lido na cópia do Internet Archive. O tamanho vem de estudo na Colômbia, na mata."
+    fontes:
+      - {url: "https://www.scielo.sa.cr/scielo.php?script=sci_arttext&pid=S0034-77442022000100817", titulo: "Revista de Biología Tropical 70(1), estudo de palmeiras de sub-bosque na Colômbia", local: "Especies de estudio: 'tallo solitario ocasionalmente postrado que alcanza 3 m de altura'; 'propias del sotobosque'", sustenta: [porte]}
+      - {url: "https://guide.floragrubb.com/chamaedorea-pinnatifrons", titulo: "Flora Grubb Gardens, guia de plantas (viveiro da Califórnia)", local: "'prefers dappled shade'; exposure: Full Shade; height 10 (pés); tolerates Pots", sustenta: [luz, porte]}
+  - id: 83203
+    nome: Hymenaea martiana
+    nome_popular: "jatobá-da-mata"
+    tipo: arvore
+    bioma: Cerrado
+    porte: grande
+    motivos: [frutifera, ornamental, abelhas]
+    buscas: {"jatoba da mata": 5}
+    estados_fracos: [PI, PB, AL, CE]
+    fotos_livres: 11
+    fotos_livres_brasil: 11
+    porque: "Jatobá de 15 a 20 m, de fruto comestível, para terreno grande."
+    alerta: "Árvore grande e lenta. Jatobá já é o principal de outra ficha (Hymenaea courbaril): usar jatobá-da-mata, nome da Flora."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 606 do PDF: 'Tolerância à sombra: Parcial'; 'Altura quando adulta: 15 m a 20 m'", sustenta: [luz, porte]}
+  - id: 24924
+    nome: Phenakospermum guyannense
+    nome_popular: "sororoca"
+    tipo: erva
+    bioma: Amazônia
+    motivos: [ornamental]
+    buscas: {"sororoca planta": 2, "bananeira brava": 2}
+    estados_fracos: []
+    fotos_livres: 59
+    fotos_livres_brasil: 11
+    porque: "Parece uma bananeira gigante, com as folhas abertas em leque; para jardim grande e úmido."
+    alerta: "Passa de 7 m: não é para vaso nem quintal pequeno. Bananeira-brava é o outro nome buscado. Luz e água vêm de Singapura."
+    fontes:
+      - {url: "https://www.nparks.gov.sg/florafaunaweb/flora/2/3/2329", titulo: "Flora & Fauna Web, NParks (Singapura)", local: "Light Preference: Semi-Shade, Full Sun; Water Preference: Lots of Water, Moderate Water; Growth Form: 7 to 8 m", sustenta: [luz, rega, porte]}
+  - id: 611887
+    nome: Terminalia corrugata
+    nome_popular: "merindiba"
+    tipo: arvore
+    bioma: Cerrado
+    porte: medio
+    motivos: [frutifera, abelhas, ornamental]
+    buscas: {"merindiba": 3, "tanimbuca": 1}
+    estados_fracos: [PI, CE]
+    fotos_livres: 11
+    fotos_livres_brasil: 11
+    porque: "Árvore de 5 a 18 m, de fruto comestível e flor que alimenta abelhas."
+    alerta: "Escolhida entre as cinco merindibas porque a Embrapa a chama de mirindiba e traz luz e altura. Terminalia tetraphylla também é merindiba (Embrapa, vol. 5, p. 81), mas o livro não dá a luz dela e só há 4 fotos livres. A mirindiba de rua do Sudeste é outra planta (Lafoensia)."
+    fontes:
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 544 do PDF: 'Tolerância à sombra: Sim'; 'Altura quando adulta: 5 m a 18 m'", sustenta: [luz, porte]}
+  - id: 29816
+    nome: Platymiscium floribundum
+    nome_popular: "jacarandá-rosa"
+    tipo: arvore
+    bioma: Mata Atlântica
+    porte: medio
+    motivos: [ornamental, abelhas, aves]
+    buscas: {"jacarandá rosa": 2, "jacarandá-rosa": 1}
+    estados_fracos: [RN, SE, PI, PB, AL, CE]
+    fotos_livres: 12
+    fotos_livres_brasil: 12
+    porque: "Árvore de 10 a 20 m que se enche de cachos de flor amarela."
+    alerta: "Escolhida entre os cinco jacarandás-rosa porque a Embrapa registra o nome para ela e é a única com fotos livres. A flor é amarela, apesar do nome. Aceita sombra e não tolera frio."
+    fontes:
+      - {fonte_id: embrapa-arboreas-v5, local: "p. 325 do PDF: 'jacarandá-rosa' entre os nomes por estado; p. 326: 'próximas a 20 m de altura'; p. 329: 'espécie esciófila'; p. 330: 'bastante ornamental'", sustenta: [luz, porte]}
+      - {fonte_id: embrapa-recomposicao-cerrado-2023, local: "p. 640 do PDF: 'Tolerância à sombra: Sim'; 'Altura quando adulta: 10 m a 20 m'", sustenta: [luz, porte]}
+      - {fonte_id: sp-arborizacao, local: "p. 102 do PDF: Sacambu, 11-21 m, cachos amarelo ouro", sustenta: [porte]}
