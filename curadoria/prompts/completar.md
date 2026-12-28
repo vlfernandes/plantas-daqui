@@ -45,6 +45,7 @@ Não edite fichas. Escreva `curadoria/completar/<lote>.json`:
 
 - `campo`: um campo da ficha, com o valor final completo; `alerta_novo`, com `valor` = `{"tipo","texto","para"}`; `foto`, com `valor` = a foto no formato da ficha (só grau de pesquisa e licença cc0, cc-by ou cc-by-sa; olhe a imagem).
 - `erros_vistos`: valor já publicado que a fonte contradiz ou que está incompleto. Escreva também `valor`, `citacoes` (as antigas que continuam valendo mais a nova) e `confianca` como deveriam ficar. Um campo por item.
+- Etiquetas de herbário: uma fonte só por planta, `gbif-etiquetas-<genero-epiteto>`, com a URL da busca no GBIF; os acervos, números, coletores e meses vão no `local`.
 - Fonte nova em `curadoria/completar/<lote>-fontes.yaml`, no formato de `curadoria/fontes.yaml`. Antes, procure a URL (também sem `.html` e sem barra final) em `curadoria/fontes.yaml`, `curadoria/fontes.d/` e reaproveite o id. Id novo começa com o assunto, sem número de lote.
 
 Se um site recusa o acesso, ele fica de fora: não tente por outra ferramenta. Useful Tropical Plants é o último recurso; quando for a única fonte, diga na `nota` o que procurou antes.
