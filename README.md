@@ -28,3 +28,7 @@ npm run dev --prefix site
 ```
 
 Para testar e publicar: [docs/publicar.md](docs/publicar.md). Para mudar algo, com ou sem IA, comece por [AGENTS.md](AGENTS.md).
+
+## Licença
+
+Código sob MIT; fichas e textos sob Creative Commons BY-SA 4.0; cada foto com a licença de quem fotografou. Detalhes em [LICENCA-CONTEUDO.md](LICENCA-CONTEUDO.md).

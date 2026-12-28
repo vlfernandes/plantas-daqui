@@ -30,6 +30,7 @@ export const dadosSite = (inicio: string): JsonLd => ({
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: NOME_SITE,
+  alternateName: ['PlantasDaqui', 'plantasdaqui.com.br'], // se o Google não usar o nome, usa um destes
   url: inicio,
   inLanguage: 'pt-BR',
 });

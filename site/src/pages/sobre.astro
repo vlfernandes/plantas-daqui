@@ -108,6 +108,12 @@ const n = (x: number) => x.toLocaleString('pt-BR');
       </ol>
       <p class="aparelho">
         Favoritos e plantas já vistas ficam só neste aparelho, sem conta. O site não recebe nada disso.
+        {import.meta.env.PUBLIC_CONTADOR && (
+          <>
+            {' '}Contamos quantas vezes cada página é aberta, sem cookie e sem guardar quem abriu, com o{' '}
+            <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>.
+          </>
+        )}
       </p>
     </section>
 

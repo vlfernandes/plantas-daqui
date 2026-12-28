@@ -1,0 +1,23 @@
+---
+// Conta visitas por página. Só entra no site quando a montagem recebe PUBLIC_CONTADOR
+// (https://<conta>.goatcounter.com/count); sem isso, nada é carregado nem enviado.
+const ligado = Boolean(import.meta.env.PUBLIC_CONTADOR);
+---
+
+{
+  ligado && (
+    <script>
+      import { enderecoVisita } from '../lib/visita';
+      let ultima = '';
+      function contar() {
+        if (navigator.webdriver || location.pathname === ultima) return;
+        const u = enderecoVisita(import.meta.env.PUBLIC_CONTADOR, new URL(location.href), ultima ? '' : document.referrer);
+        ultima = location.pathname;
+        if (u) new Image().src = u;
+      }
+      // páginas do catálogo não têm o roteador, então o evento dele não chega: conta já na carga
+      contar();
+      document.addEventListener('astro:page-load', contar);
+    </script>
+  )
+}
