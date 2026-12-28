@@ -89,11 +89,15 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 10,
+    "valor": 20,
     "citacoes": [
       {
-        "fonte_id": "fortaleza-manual-arborizacao-2020",
-        "local": "p. 121, Tabela 13 (Árvores de médio porte), nº 24: Byrsonima sericea, murici; p. 11, Glossário: médio porte = altura entre 5,00 e 10,00 m (usado o limite superior da faixa)"
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 102: porte pequeno a grande, 3 a 20 m"
+      },
+      {
+        "fonte_id": "aracaju-plano-arborizacao-2014",
+        "local": "p. 42: 6 a 16 m"
       }
     ],
     "confianca": "uma_fonte"
@@ -128,9 +132,14 @@
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "linhares-guia-arborizacao-2019",
+        "local": "PDF p. 71: Byrsonima sericea na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -324,19 +333,36 @@
       {
         "tipo": "outro",
         "texto": "Cresce com forma irregular: precisa de poda de condução com frequência."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Nem todos concordam sobre a calçada: Rio de Janeiro e Salvador a indicam para ruas, mas um trabalho da Universidade Federal de Sergipe para Itabaiana (SE) só a indica para praças e canteiros centrais grandes.",
+        "para": []
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v3",
         "local": "p. 399, Características Silviculturais: não tolera baixa temperatura; hábito irregular, necessita de poda de condução e dos galhos periódica e frequente"
+      },
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 102: local de plantio, canteiros centrais grandes e praças"
+      },
+      {
+        "fonte_id": "rio-fpj-norma-plantio-anexos",
+        "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas), PDF p. 10: Byrsonima sericea"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 102: indicada para ruas, avenidas, praças, jardins e orla"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão independente (23/12/2026): todos os valores mantidos; nenhum rebaixado. Conferidos na fonte: Embrapa v. 3 (p. 395-400), Teixeira e Machado 2000, Silva et al. 2010, manual de Fortaleza (p. 11, 114 e 121), Rio (Anexo VII renderizado), ATLANTIC-FRUGIVORY e resumo do TCC da UFPB. Ajustado só o texto de citações (floracao_meses: datas do resumo e dos resultados de Recife; calcada; pets). calcada: o título da tabela do Rio diz calçadas de logradouros públicos e a espécie está nela; só o Rio indica para calçada, Fortaleza (p. 121) apenas a recomenda para plantio na cidade. pets: espécie e gênero ausentes das listas completas da ASPCA (cães e gatos) e do MSD; busca rápida não achou relato de intoxicação. FOTOS: as cinco abertas; todas mostram a planta (flores, botões e folhas), licenças conferidas no iNaturalist. NOME: 'murici-da-praia' é usado para a espécie pela Embrapa (p. 55, 396, 398-399) e pela dissertação da UENF (2020, p. 22 do PDF); o mais comum nas fontes é só 'murici', que já é o da ficha de B. crassifolia. DIVERGENTE: porte_m — Fortaleza classifica como médio (5 a 10 m) e o Rio como pequeno (até 5 m); usado o maior valor (10 m). Na natureza: cerca de 3 m na restinga e até 21,5 m (Embrapa p. 395-396); 3 a 20 m em Recife (Teixeira e Machado 2000). DIVERGENTE: frutificacao_meses — Recife (Teixeira e Machado) dá do fim de dezembro ao fim de abril, contando frutos em desenvolvimento; a Embrapa dá frutos maduros de fevereiro a maio; ficou fevereiro a abril, comum às duas. floracao_meses: março e abril só na Embrapa (BA e PE), fora do valor. luz: a Embrapa diz heliófila a esciófila; mantido sem 'sombra' por ser o mais conservador. sob_fiacao: sem_dados porque os manuais divergem no porte (Fortaleza, p. 114, pede só pequeno porte sob a rede; o Rio não cita fiação). propagacao: a rebrota da touça citada pela Embrapa é regeneração, não método de muda. AMEAÇADA: ausente da lista nacional (ameacadas.csv); a Embrapa (p. 399) cita a lista de São Paulo de 1998 como 'em perigo'; a lista paulista de 2016 (Resolução SMA 57) não pôde ser aberta (erro 403), por isso sem alerta. INVASORA: nenhum relato nas fontes consultadas. aves: nomes científicos como na base (Pipra pipra e P. rubrocapilla têm hoje outros gêneros); nomes populares não vêm das fontes. Do TCC da UFPB só o resumo foi lido. variedades: omitidas (typica e glandulosa, Embrapa p. 400, diferem só por glândulas do cálice).\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: casca de murici tóxica em dose alta (mesmo critério de murici e muricizão). Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada, sem mudar o valor. | Completar (28/12/2026): vaso_ou_chao, borboletas, abelhas (corrigido).",
+  "revisao_notas": "revisão independente (23/12/2026): todos os valores mantidos; nenhum rebaixado. Conferidos na fonte: Embrapa v. 3 (p. 395-400), Teixeira e Machado 2000, Silva et al. 2010, manual de Fortaleza (p. 11, 114 e 121), Rio (Anexo VII renderizado), ATLANTIC-FRUGIVORY e resumo do TCC da UFPB. Ajustado só o texto de citações (floracao_meses: datas do resumo e dos resultados de Recife; calcada; pets). calcada: o título da tabela do Rio diz calçadas de logradouros públicos e a espécie está nela; só o Rio indica para calçada, Fortaleza (p. 121) apenas a recomenda para plantio na cidade. pets: espécie e gênero ausentes das listas completas da ASPCA (cães e gatos) e do MSD; busca rápida não achou relato de intoxicação. FOTOS: as cinco abertas; todas mostram a planta (flores, botões e folhas), licenças conferidas no iNaturalist. NOME: 'murici-da-praia' é usado para a espécie pela Embrapa (p. 55, 396, 398-399) e pela dissertação da UENF (2020, p. 22 do PDF); o mais comum nas fontes é só 'murici', que já é o da ficha de B. crassifolia. DIVERGENTE: porte_m — Fortaleza classifica como médio (5 a 10 m) e o Rio como pequeno (até 5 m); usado o maior valor (10 m). Na natureza: cerca de 3 m na restinga e até 21,5 m (Embrapa p. 395-396); 3 a 20 m em Recife (Teixeira e Machado 2000). DIVERGENTE: frutificacao_meses — Recife (Teixeira e Machado) dá do fim de dezembro ao fim de abril, contando frutos em desenvolvimento; a Embrapa dá frutos maduros de fevereiro a maio; ficou fevereiro a abril, comum às duas. floracao_meses: março e abril só na Embrapa (BA e PE), fora do valor. luz: a Embrapa diz heliófila a esciófila; mantido sem 'sombra' por ser o mais conservador. sob_fiacao: sem_dados porque os manuais divergem no porte (Fortaleza, p. 114, pede só pequeno porte sob a rede; o Rio não cita fiação). propagacao: a rebrota da touça citada pela Embrapa é regeneração, não método de muda. AMEAÇADA: ausente da lista nacional (ameacadas.csv); a Embrapa (p. 399) cita a lista de São Paulo de 1998 como 'em perigo'; a lista paulista de 2016 (Resolução SMA 57) não pôde ser aberta (erro 403), por isso sem alerta. INVASORA: nenhum relato nas fontes consultadas. aves: nomes científicos como na base (Pipra pipra e P. rubrocapilla têm hoje outros gêneros); nomes populares não vêm das fontes. Do TCC da UFPB só o resumo foi lido. variedades: omitidas (typica e glandulosa, Embrapa p. 400, diferem só por glândulas do cálice).\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: casca de murici tóxica em dose alta (mesmo critério de murici e muricizão). Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada, sem mudar o valor. | Completar (28/12/2026): vaso_ou_chao, borboletas, abelhas (corrigido). | Completar (28/12/2026): sob_fiacao. | Completar (28/12/2026): alerta_novo, porte_m (corrigido). Lista mais regra geral do mesmo guia, não frase só sobre a espécie (mesmo critério já usado com João Pessoa). DIVERGENTE no porte: o Rio a trata como pequena (até 5 m), Fortaleza 5 a 10 m, Linhares mais de 8 m. DIVERGENTE: porte_m — Salvador 3 a 20 m; Aracaju e Limeira (PDF p. 10) 6 a 16 m; Fortaleza, classe média (até 10 m); Rio, classe pequena (até 5 m). Entre alturas ditas para a espécie, fica a maior. Com mais de 10 m, a regra do site pede calçada de 5 m.",
   "nomes_populares": [
     {
       "nome": "murici",

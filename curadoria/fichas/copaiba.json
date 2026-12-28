@@ -93,18 +93,18 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 15,
+    "valor": 18,
     "citacoes": [
       {
         "fonte_id": "sp-arborizacao",
-        "local": "Anexo I (espécies para calçada), Porte Grande, p. 72 impressa (PDF p. 70): Óleo de Copaíba 10-15 m; Anexo II (áreas internas), tabela de características, Grande Porte, p. 100 impressa (PDF p. 98): 10-18 m, tronco 50-80 cm, copa globosa"
+        "local": "Anexo II (áreas internas), Grande Porte, p. 100 impressa (PDF p. 98): 10 a 18 m"
       },
       {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "p. 731 impressa (PDF p. 732), Características botânicas: altura entre 10 e 15 m"
+        "fonte_id": "vilhena-guia-arborizacao-2019",
+        "local": "PDF p. 3, grande porte, áreas internas: 10 a 18 m"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "crescimento": {
     "valor": "lento",
@@ -125,9 +125,18 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "limeira-cartilha-arborizacao",
+        "local": "PDF p. 5 (impressa 12), lista 'Árvores de calçadas sem fiação': Copaifera langsdorffii, copaíba, médio porte (10-15 m)"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 54, Anexo 01, espécies adequadas para calçadas: copaíba (escrita 'Copaiba langsdorfii'), porte médio a grande, permitida: sim"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": false,
@@ -135,9 +144,17 @@
       {
         "fonte_id": "suzano-cartilha-arborizacao-2019",
         "local": "p. 12: grande porte, indicado só onde não há fiação elétrica"
+      },
+      {
+        "fonte_id": "linhares-guia-arborizacao-2019",
+        "local": "PDF p. 71: Copaifera langsdorffii na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
+      },
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "PDF p. 18, 19 e 21: Copaifera langsdorffii na lista para locais sem fiação; distância mínima de 10 m dos fios"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -326,7 +343,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Árvore grande: na cidade chega a 10 a 15 m de altura, com copa larga e tronco grosso."
+        "texto": "Árvore grande: na cidade chega a 18 m de altura, com copa larga e tronco grosso."
       },
       {
         "tipo": "alergia",
@@ -334,6 +351,11 @@
         "para": [
           "pessoas"
         ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "As cidades não concordam: Limeira e Jundiaí aceitam esta árvore na calçada, mas Linhares não, por causa do tamanho.",
+        "para": []
       }
     ],
     "citacoes": [
@@ -352,13 +374,29 @@
       {
         "fonte_id": "bodd-leguminosae-copaifera",
         "local": "verbete Copaifera: urticária de contato e testes de pele positivos com bálsamo de copaíba (nível de gênero)"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "Anexo II (áreas internas), Grande Porte, p. 100 impressa (PDF p. 98): 10 a 18 m"
+      },
+      {
+        "fonte_id": "limeira-cartilha-arborizacao",
+        "local": "PDF p. 5 (impressa 12), lista 'Árvores de calçadas sem fiação': Copaifera langsdorffii, copaíba, médio porte (10-15 m)"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 54, Anexo 01, espécies adequadas para calçadas: copaíba (escrita 'Copaiba langsdorfii'), porte médio a grande, permitida: sim"
+      },
+      {
+        "fonte_id": "linhares-guia-arborizacao-2019",
+        "local": "PDF p. 70 e 71: árvores de mais de 8 m não vão em vias e calçadas"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO conferindo as fontes: luz (Carvalho p. 402 impressa: semi-heliófila a heliófila, tolerante ao sombreamento; PPF Centro-Oeste p. 737 impressa: heliófila; Recomposição Cerrado p. 590: tolera sombra); porte_m 15 m e calcada apta (SP Anexo I 'espécies indicadas para arborização de calçada', Potenciais, Porte Grande, p. 72 impressa: 10-15 m; Tabela 06 da Chave Arborizar, p. 36 impressa); crescimento lento; solo; propagação; floração/frutificação; abelhas; aves (refiltrei eu mesmo o ATLANTIC-FRUGIVORY baixado do pacote atlanticr: 40 registros de C. langsdorffii, as 18 aves listadas estão lá; R. dicolorus vem de um registro 'wikiaves'); manual de viveiro Embrapa Cerrados (baixado e lido: p. 59 impressa, frutos de maio a outubro, semeadura direta, germinação 17-40 dias); pets: conferi as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário em 21/12/2026 — Copaifera ausente; gênero sem planta tóxica conhecida. Fotos: as 5 mostram a copaíba (árvore, tronco/copa, frutos com arilo), licenças CC BY/CC BY-SA, nome do catálogo (sem sinônimo). MUDANÇAS: (1) resumo: 'quase todo o Brasil' → 'boa parte do Brasil' (Flora do Brasil: 18 UFs, sem AM/PA/RS/SC). (2) Citações do SP: a tabela 10-18 m da p. 100 impressa é do Anexo II (áreas internas), agora identificada assim; o tronco 50-80 cm também está no Anexo I (p. 73 impressa). (3) crescimento: +citação PPF Centro-Oeste p. 739 impressa. Nenhum campo rebaixado. Observações: poda 'leve' é leitura da 'poda de condução frequente' de Carvalho (contexto silvicultural), uma_fonte. Recomposição Cerrado e manual de viveiro são do mesmo grupo (Embrapa Cerrados); em nenhum campo eles são as duas únicas fontes. DIVERGENTE: porte_m — SP Anexo I 10-15 m (usado 15); SP Anexo II 10-18 m; PPF Centro-Oeste 10-15 m; na natureza 5-15 m até 35 m (Carvalho p. 397 impressa), 3-30 m (Recomposição Cerrado p. 590), <2 m em campo cerrado (PPF p. 737 impressa). Floração varia por região (out-abr SP, nov-mar MG, dez-jan GO/DF, jan-mar PR, mar-abr RJ, jun-jul CE/PE; não anual em SP); usado dez-fev. Ameaçada: não consta em ameacadas.csv/Portaria MMA 1783/2026 (só C. majorina, VU, outra espécie); ICMBio guia de germinação marca 'quase ameaçada' e Carvalho cita lista de SP de 1992 — sem alerta. Invasora: o governo de Queensland (qld-diesel-tree, conferido via resultado de busca; a página bloqueia acesso automatizado) diz que a espécie não se naturalizou lá e não há evidência de que seja invasora, embora aponte risco potencial — sem alerta. Sem dados: rega, sob_fiacao, vaso_ou_chao, frutifera, borboletas. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o bálsamo de copaíba causou dermatite de contato em uma criança (Bellon et al. 2026, PMID 42184962, lido só o registro) e o óleo de outra espécie, C. reticulata, em dose alta foi tóxico para ratas prenhes e seus fetos (Sachetti et al. 2011, PMID 21266184, resumo). calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', a testar em plantios futuros; por isso a largura mínima de 2,40 m saiu do alerta. Alerta novo sobre o óleo na pele.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Suzano. | Completar (28/12/2026): aves (corrigido).",
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO conferindo as fontes: luz (Carvalho p. 402 impressa: semi-heliófila a heliófila, tolerante ao sombreamento; PPF Centro-Oeste p. 737 impressa: heliófila; Recomposição Cerrado p. 590: tolera sombra); porte_m 15 m e calcada apta (SP Anexo I 'espécies indicadas para arborização de calçada', Potenciais, Porte Grande, p. 72 impressa: 10-15 m; Tabela 06 da Chave Arborizar, p. 36 impressa); crescimento lento; solo; propagação; floração/frutificação; abelhas; aves (refiltrei eu mesmo o ATLANTIC-FRUGIVORY baixado do pacote atlanticr: 40 registros de C. langsdorffii, as 18 aves listadas estão lá; R. dicolorus vem de um registro 'wikiaves'); manual de viveiro Embrapa Cerrados (baixado e lido: p. 59 impressa, frutos de maio a outubro, semeadura direta, germinação 17-40 dias); pets: conferi as listas completas da ASPCA (cães e gatos) e do Manual MSD Veterinário em 21/12/2026 — Copaifera ausente; gênero sem planta tóxica conhecida. Fotos: as 5 mostram a copaíba (árvore, tronco/copa, frutos com arilo), licenças CC BY/CC BY-SA, nome do catálogo (sem sinônimo). MUDANÇAS: (1) resumo: 'quase todo o Brasil' → 'boa parte do Brasil' (Flora do Brasil: 18 UFs, sem AM/PA/RS/SC). (2) Citações do SP: a tabela 10-18 m da p. 100 impressa é do Anexo II (áreas internas), agora identificada assim; o tronco 50-80 cm também está no Anexo I (p. 73 impressa). (3) crescimento: +citação PPF Centro-Oeste p. 739 impressa. Nenhum campo rebaixado. Observações: poda 'leve' é leitura da 'poda de condução frequente' de Carvalho (contexto silvicultural), uma_fonte. Recomposição Cerrado e manual de viveiro são do mesmo grupo (Embrapa Cerrados); em nenhum campo eles são as duas únicas fontes. DIVERGENTE: porte_m — SP Anexo I 10-15 m (usado 15); SP Anexo II 10-18 m; PPF Centro-Oeste 10-15 m; na natureza 5-15 m até 35 m (Carvalho p. 397 impressa), 3-30 m (Recomposição Cerrado p. 590), <2 m em campo cerrado (PPF p. 737 impressa). Floração varia por região (out-abr SP, nov-mar MG, dez-jan GO/DF, jan-mar PR, mar-abr RJ, jun-jul CE/PE; não anual em SP); usado dez-fev. Ameaçada: não consta em ameacadas.csv/Portaria MMA 1783/2026 (só C. majorina, VU, outra espécie); ICMBio guia de germinação marca 'quase ameaçada' e Carvalho cita lista de SP de 1992 — sem alerta. Invasora: o governo de Queensland (qld-diesel-tree, conferido via resultado de busca; a página bloqueia acesso automatizado) diz que a espécie não se naturalizou lá e não há evidência de que seja invasora, embora aponte risco potencial — sem alerta. Sem dados: rega, sob_fiacao, vaso_ou_chao, frutifera, borboletas. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o bálsamo de copaíba causou dermatite de contato em uma criança (Bellon et al. 2026, PMID 42184962, lido só o registro) e o óleo de outra espécie, C. reticulata, em dose alta foi tóxico para ratas prenhes e seus fetos (Sachetti et al. 2011, PMID 21266184, resumo). calcada apta → sem_dados: o manual de SP só a lista entre as 'potenciais', a testar em plantios futuros; por isso a largura mínima de 2,40 m saiu do alerta. Alerta novo sobre o óleo na pele.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Suzano. | Completar (28/12/2026): aves (corrigido). | Completar (28/12/2026): porte_m (corrigido). | Completar (28/12/2026): calcada, sob_fiacao (corrigido). | Completar (28/12/2026): porte_m (corrigido). DIVERGENTE: porte_m — o próprio manual traz as duas alturas. Se aceitar, ajustar o alerta que diz \"na cidade chega a 10 a 15 m\". DIVERGENTE: Linhares (PDF p. 70 e 71) deixa fora de vias e calçadas toda árvore de mais de 8 m, esta inclusive; São Paulo a tem entre as potenciais. Embu das Artes (PDF p. 18, 19 e 21) a lista para calçada sem fiação, mas pede 10 m de distância da calçada: contraditória, não usada. Alerta que falta: as cidades não concordam; Limeira e Jundiaí a aceitam na calçada, Linhares não, por causa do tamanho. DIVERGENTE: porte_m — São Paulo dá 10 a 15 m no Anexo I e 10 a 18 m no Anexo II; Vilhena, 10 a 18 m, com faixa igual (contam como uma); Embrapa Recomposição (p. 590), 3 a 30 m, larga demais para altura típica. Mesma faixa de calçada. O alerta que fala em 10 a 15 m precisa acompanhar.",
   "nomes_populares": [
     {
       "nome": "bálsamo",

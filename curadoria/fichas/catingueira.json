@@ -3,7 +3,7 @@
   "nome": "Cenostigma pyramidale",
   "nome_popular_principal": "catingueira",
   "tipo": "arvore",
-  "resumo": "Árvore pequena da Caatinga, de tronco claro e manchado e flores amarelas que aparecem com as chuvas. Aguenta bem a seca, cresce depressa e suas flores alimentam muitas abelhas nativas, que também fazem ninho nos ocos do tronco.",
+  "resumo": "Árvore da Caatinga, de tronco claro e manchado e flores amarelas que aparecem com as chuvas. Aguenta bem a seca, cresce depressa e suas flores alimentam muitas abelhas nativas, que também fazem ninho nos ocos do tronco.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334570746/medium.jpg",
@@ -78,11 +78,11 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 5,
+    "valor": 10,
     "citacoes": [
       {
-        "fonte_id": "edp-guia-arborizacao",
-        "local": "p. 87, Relação nº 1 (espécies para áreas verdes e calçadas com restrições de espaço), parágrafo das espécies nativas de porte baixo: \"Caesalpinia gardneriana, C. pyramidalis – catingueira\"; porte baixo → 5 m pela regra de porte"
+        "fonte_id": "aracaju-plano-arborizacao-2014",
+        "local": "p. 35: porte médio de 4 a 10 m"
       }
     ],
     "confianca": "uma_fonte"
@@ -107,9 +107,14 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 88: indicada para ruas com calçada larga e sem fiação aérea"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -337,8 +342,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz, rega, crescimento, vaso_ou_chao, poda, propagação, floração, frutificação, alerta de odor, tipo (Flora: arbusto/árvore), nome popular, resumo e as 5 fotos (todas mostram a planta, cc-by, iNaturalist). Alterado: (1) porte_m 10 → 5: o Guia EDP de arborização (p. 87, Relação nº 1) lista C. pyramidalis entre as nativas de porte baixo, e a regra dá prioridade ao manual urbano; o 10 m vinha da altura máxima na natureza. (2) As fontes NT06 (ABRATES; Matias, Silva e Dantas, Embrapa Semiárido) e o fôlder Embrapa 2023 (Kiill e Dantas, Embrapa Semiárido) são do mesmo grupo e contam como uma fonte. (3) solo confirmado → uma_fonte: cada item (arenoso / pedregoso / pobre) só tem uma fonte. Espécies Arbóreas v5 fala em fertilidade média; a NT06 diz que tolera até os solos mais pobres. (4) aves e borboletas confirmado → uma_fonte; abelhas: removida Frieseomelitta. Motivo: em Espécies Arbóreas v5 (p. 226) e na NT06 (p. 3), os visitantes florais (borboletas, beija-flores, Trigona/Frieseomelitta/Melipona) e o ninho nos troncos vêm de Maia-Silva et al. 2012 (mma-guia-abelhas-caatinga, p. 23). Mas a ficha \"catingueira\" desse guia é de Poincianella bracteosa, espécie que se confunde com esta (Espécies Arbóreas v5, p. 231). Só o fôlder Embrapa 2023 cita beija-flores e borboletas para C. pyramidale. Trigona e Melipona ficam pelo abrigo nos ocos (NT06, Usos; Plantas para o Futuro NE, Zanella 2003). DIVERGENTE: porte_m — Guia EDP: porte baixo (5 m). Espécies Arbóreas v5 p. 226: até ~12 m na estação chuvosa e menos de 2 m na seca. Plantas para o Futuro NE: 2–4 m na maioria das vezes, até 8 m em áreas úmidas (p. 598) e 4–12 m (p. 810). NT06/fôlder: até 10 m. O trecho do EDP junta C. gardneriana e C. pyramidalis num parágrafo sobre nativas de parques e arboretos, então não serve como indicação para calçada. DIVERGENTE: abelhas/aves/borboletas — o dado sobre visitantes repetido pela Embrapa v5 e pela NT06 vem de uma ficha sobre P. bracteosa (ver acima). calcada continua sem_dados: nenhum manual indica a espécie para calçada; o fôlder 2023 só cita \"arborização urbana e paisagismo\" como potencial. pets continua sem_dados: a espécie era tratada em Caesalpinia, gênero com planta tóxica conhecida (C. gilliesii, ave-do-paraíso, na lista da ASPCA). Não consta em ameacadas.csv, e Plantas para o Futuro NE (p. 603) diz que não está em lista de ameaçadas. Endêmica da Caatinga, sem registro de invasora. Nenhuma fonte nova.\nAuditoria de risco (23/12/2026): alerta novo: as folhas causam aborto e malformações em cabras (Souza et al. 2018, casos espontâneos) e ovelhas (Correia et al. 2017, experimento). pets segue sem_dados, agora também por isso; não virou toxica porque as fontes tratam de cabras, ovelhas e animais de laboratório, não de cães e gatos. rega pouca → sem_dados: as fontes só falam de resistência à seca, não de rega.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes: luz, rega, crescimento, vaso_ou_chao, poda, propagação, floração, frutificação, alerta de odor, tipo (Flora: arbusto/árvore), nome popular, resumo e as 5 fotos (todas mostram a planta, cc-by, iNaturalist). Alterado: (1) porte_m 10 → 5: o Guia EDP de arborização (p. 87, Relação nº 1) lista C. pyramidalis entre as nativas de porte baixo, e a regra dá prioridade ao manual urbano; o 10 m vinha da altura máxima na natureza. (2) As fontes NT06 (ABRATES; Matias, Silva e Dantas, Embrapa Semiárido) e o fôlder Embrapa 2023 (Kiill e Dantas, Embrapa Semiárido) são do mesmo grupo e contam como uma fonte. (3) solo confirmado → uma_fonte: cada item (arenoso / pedregoso / pobre) só tem uma fonte. Espécies Arbóreas v5 fala em fertilidade média; a NT06 diz que tolera até os solos mais pobres. (4) aves e borboletas confirmado → uma_fonte; abelhas: removida Frieseomelitta. Motivo: em Espécies Arbóreas v5 (p. 226) e na NT06 (p. 3), os visitantes florais (borboletas, beija-flores, Trigona/Frieseomelitta/Melipona) e o ninho nos troncos vêm de Maia-Silva et al. 2012 (mma-guia-abelhas-caatinga, p. 23). Mas a ficha \"catingueira\" desse guia é de Poincianella bracteosa, espécie que se confunde com esta (Espécies Arbóreas v5, p. 231). Só o fôlder Embrapa 2023 cita beija-flores e borboletas para C. pyramidale. Trigona e Melipona ficam pelo abrigo nos ocos (NT06, Usos; Plantas para o Futuro NE, Zanella 2003). DIVERGENTE: porte_m — Guia EDP: porte baixo (5 m). Espécies Arbóreas v5 p. 226: até ~12 m na estação chuvosa e menos de 2 m na seca. Plantas para o Futuro NE: 2–4 m na maioria das vezes, até 8 m em áreas úmidas (p. 598) e 4–12 m (p. 810). NT06/fôlder: até 10 m. O trecho do EDP junta C. gardneriana e C. pyramidalis num parágrafo sobre nativas de parques e arboretos, então não serve como indicação para calçada. DIVERGENTE: abelhas/aves/borboletas — o dado sobre visitantes repetido pela Embrapa v5 e pela NT06 vem de uma ficha sobre P. bracteosa (ver acima). calcada continua sem_dados: nenhum manual indica a espécie para calçada; o fôlder 2023 só cita \"arborização urbana e paisagismo\" como potencial. pets continua sem_dados: a espécie era tratada em Caesalpinia, gênero com planta tóxica conhecida (C. gilliesii, ave-do-paraíso, na lista da ASPCA). Não consta em ameacadas.csv, e Plantas para o Futuro NE (p. 603) diz que não está em lista de ameaçadas. Endêmica da Caatinga, sem registro de invasora. Nenhuma fonte nova.\nAuditoria de risco (23/12/2026): alerta novo: as folhas causam aborto e malformações em cabras (Souza et al. 2018, casos espontâneos) e ovelhas (Correia et al. 2017, experimento). pets segue sem_dados, agora também por isso; não virou toxica porque as fontes tratam de cabras, ovelhas e animais de laboratório, não de cães e gatos. rega pouca → sem_dados: as fontes só falam de resistência à seca, não de rega. | Completar (28/12/2026): calcada, sob_fiacao, porte_m (corrigido). DIVERGENTE: porte_m — EDP, porte baixo (5 m), num parágrafo geral; Aracaju, plano de arborização, 4 a 10 m para a espécie. Itabaiana (PDF p. 88) repete a faixa, mas tira as alturas de livros sobre a árvore na natureza: não conta como segunda fonte.",
   "nomes_populares": [
     {
       "nome": "canela-de-velho",
@@ -438,5 +443,15 @@
         }
       ]
     }
-  ]
+  ],
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 88: indicada para ruas com calçada larga e sem fiação aérea"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

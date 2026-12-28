@@ -93,23 +93,32 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "apta",
+    "valor": "nao_recomendada",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "PDF p. 32 (impressa 34), Tabela 06, espécies de grande porte para calçada, grupo das consagradas"
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "PDF p. 20, Anexo I: espécies que não devem ser usadas nas vias públicas; Holocalyx glaziovii, tóxica, planta toda"
       },
       {
-        "fonte_id": "jundiai-manual-arborizacao",
-        "local": "p. 23 e 55, Anexo 01, espécies adequadas para calçadas: porte grande, permitida: sim"
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 67, Quadro 11 (como Holocalyx glaziovii, sinônimo): não indicada em áreas urbanas, por ser tóxica"
+      },
+      {
+        "fonte_id": "ms-roteiro-pmau-2020",
+        "local": "PDF p. 20 e 21, item 18, Quadro 1: não recomendada, por ser tóxica"
       }
     ],
     "confianca": "confirmado"
   },
   "sob_fiacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "PDF p. 18, 19 e 21: Holocalyx balansae na lista para locais sem fiação; distância mínima de 10 m dos fios"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -283,7 +292,7 @@
       },
       {
         "tipo": "outro",
-        "texto": "As cidades não concordam: São Paulo e Jundiaí aceitam esta árvore na calçada, mas Palmas não a indica na cidade, porque é tóxica.",
+        "texto": "As cidades não concordam: São Paulo e Jundiaí aceitam esta árvore na calçada, mas Goiânia, Palmas e Mato Grosso do Sul não, porque é tóxica.",
         "para": []
       },
       {
@@ -312,6 +321,18 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "PDF p. 108 (impressa 110): 15 a 25 m"
+      },
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "PDF p. 20, Anexo I: espécies que não devem ser usadas nas vias públicas; Holocalyx glaziovii, tóxica, planta toda"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "p. 67, Quadro 11 (como Holocalyx glaziovii, sinônimo): não indicada em áreas urbanas, por ser tóxica"
+      },
+      {
+        "fonte_id": "ms-roteiro-pmau-2020",
+        "local": "PDF p. 20 e 21, item 18, Quadro 1: não recomendada, por ser tóxica"
       }
     ],
     "confianca": "confirmado"
@@ -417,5 +438,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 28/12/2026. Conferidos nas fontes: todos os campos com valor, os nomes e as 6 fotos (grau de pesquisa, licença e imagem; 5 da Argentina e 1 do Paraná). Mudou: (1) alertas marcados com 'para' (pessoas, pets, remédio), com aviso novo sobre o chá e a altura comum; (2) abelhas sem espécie; (3) resumo avisa que não é o alecrim da cozinha. DECISÕES: calcada segue apta por São Paulo e Jundiaí, com o risco no alerta. pets segue sem_dados: ausente da ASPCA e do MSD, sem caso em cão ou gato. Palmas (p. 67) a põe entre plantas que fazem mal a pessoas e a animais domésticos em geral, sem citar cães ou gatos. porte_m segue 25 m, do manual de São Paulo, também o valor mais cauteloso para calçada. luz segue meia-sombra: é a orientação de cultivo da Embrapa; Biondi e Leal (p. 11) também a chamam de planta de sombra; uso em rua não prova preferência por sol. TÓXICA PARA QUEM: folhas, talos das folhas e sementes têm glicosídeos que soltam cianeto (Embrapa, PDF p. 75). Vítimas descritas: bois e vacas que comem as folhas (PDF p. 74: 6 g por kg do animal é dose com cianeto letal; Souza et al. 1971 falam de gado em áreas de derrubada). Coelhos morreram em 10 minutos, mas com extrato injetado na veia. A Embrapa diz que as sementes são tidas como tóxicas, sem dizer para quem. PETS: ASPCA (listas de cães e de gatos) e MSD (tabela de domésticas e ornamentais) abertas em 28/12/2026: gênero ausente nas duas. Nada achado sobre cães ou gatos. Só um tipo de criação com caso natural: sem_dados com alerta, pela regra. LUZ: Embrapa a chama de planta de sombra, pede sombra média na fase jovem e desaconselha plantio puro a pleno sol. DIVERGENTE: luz — é usada em rua, e duas etiquetas de coletores diferentes dizem heliófita (GBIF 6541057346, cultivada, e 4037825515); outras dizem ciófita ou semi-ciófila. Ficou meia-sombra. PORTE: DIVERGENTE — manual de São Paulo 15 a 25 m (usado 25); Cemig 10 a 25 m; Embrapa em geral 5 a 10 m, até 25 m; em ruas de Curitiba, podadas, 4,95 a 8,67 m (Biondi e Leal 2009, p. 11). O Anexo I de São Paulo mostra 10-12 m numa tabela com colunas trocadas na conversão: não usado. Cartilhas de Suzano e Vinhedo dizem 15 a 35 m, citando Lorenzi, que em outras fontes aparece com 15 a 25 m. DIVERGENTE: calcada — São Paulo e Jundiaí a aceitam; Palmas (p. 67, Quadro 11, como Holocalyx glaziovii, nome antigo) não a indica em áreas urbanas porque a planta toda é tóxica. A Cemig a indica para estacionamentos, parques e praças. FIAÇÃO: São Paulo aceita árvore grande sob rede com poda de condução; nenhuma fonte veta a espécie: sem_dados. RAIZ: Cemig diz profunda; em Curitiba, 5% com raiz exposta na calçada (p. 16). DIVERGENTE: poda — Embrapa diz que não brota da touça; em Curitiba, 84% tinham brotos no tronco depois de podas. FRUTO: a Embrapa diz que a polpa madura é doce, mas fala de bichos, não de gente. Ameaçada: fora da lista nacional; a Embrapa cita lista antiga do sul de Minas. Meses: união dos estados citados pela Embrapa e das etiquetas; frutos quase o ano todo porque o período muda de um estado para outro. Meses por etiqueta: consulta ao GBIF em 28/12/2026, sem duplicatas do mesmo coletor no mesmo dia; só mês com 2 coletores ou mais e um quarto do mês mais forte. REGA: sem fonte. Fotos quase todas da Argentina, mesma espécie; a última é do Brasil. | Completar (28/12/2026): aves (corrigido)."
+  "revisao_notas": "Revisão independente em 28/12/2026. Conferidos nas fontes: todos os campos com valor, os nomes e as 6 fotos (grau de pesquisa, licença e imagem; 5 da Argentina e 1 do Paraná). Mudou: (1) alertas marcados com 'para' (pessoas, pets, remédio), com aviso novo sobre o chá e a altura comum; (2) abelhas sem espécie; (3) resumo avisa que não é o alecrim da cozinha. DECISÕES: calcada segue apta por São Paulo e Jundiaí, com o risco no alerta. pets segue sem_dados: ausente da ASPCA e do MSD, sem caso em cão ou gato. Palmas (p. 67) a põe entre plantas que fazem mal a pessoas e a animais domésticos em geral, sem citar cães ou gatos. porte_m segue 25 m, do manual de São Paulo, também o valor mais cauteloso para calçada. luz segue meia-sombra: é a orientação de cultivo da Embrapa; Biondi e Leal (p. 11) também a chamam de planta de sombra; uso em rua não prova preferência por sol. TÓXICA PARA QUEM: folhas, talos das folhas e sementes têm glicosídeos que soltam cianeto (Embrapa, PDF p. 75). Vítimas descritas: bois e vacas que comem as folhas (PDF p. 74: 6 g por kg do animal é dose com cianeto letal; Souza et al. 1971 falam de gado em áreas de derrubada). Coelhos morreram em 10 minutos, mas com extrato injetado na veia. A Embrapa diz que as sementes são tidas como tóxicas, sem dizer para quem. PETS: ASPCA (listas de cães e de gatos) e MSD (tabela de domésticas e ornamentais) abertas em 28/12/2026: gênero ausente nas duas. Nada achado sobre cães ou gatos. Só um tipo de criação com caso natural: sem_dados com alerta, pela regra. LUZ: Embrapa a chama de planta de sombra, pede sombra média na fase jovem e desaconselha plantio puro a pleno sol. DIVERGENTE: luz — é usada em rua, e duas etiquetas de coletores diferentes dizem heliófita (GBIF 6541057346, cultivada, e 4037825515); outras dizem ciófita ou semi-ciófila. Ficou meia-sombra. PORTE: DIVERGENTE — manual de São Paulo 15 a 25 m (usado 25); Cemig 10 a 25 m; Embrapa em geral 5 a 10 m, até 25 m; em ruas de Curitiba, podadas, 4,95 a 8,67 m (Biondi e Leal 2009, p. 11). O Anexo I de São Paulo mostra 10-12 m numa tabela com colunas trocadas na conversão: não usado. Cartilhas de Suzano e Vinhedo dizem 15 a 35 m, citando Lorenzi, que em outras fontes aparece com 15 a 25 m. DIVERGENTE: calcada — São Paulo e Jundiaí a aceitam; Palmas (p. 67, Quadro 11, como Holocalyx glaziovii, nome antigo) não a indica em áreas urbanas porque a planta toda é tóxica. A Cemig a indica para estacionamentos, parques e praças. FIAÇÃO: São Paulo aceita árvore grande sob rede com poda de condução; nenhuma fonte veta a espécie: sem_dados. RAIZ: Cemig diz profunda; em Curitiba, 5% com raiz exposta na calçada (p. 16). DIVERGENTE: poda — Embrapa diz que não brota da touça; em Curitiba, 84% tinham brotos no tronco depois de podas. FRUTO: a Embrapa diz que a polpa madura é doce, mas fala de bichos, não de gente. Ameaçada: fora da lista nacional; a Embrapa cita lista antiga do sul de Minas. Meses: união dos estados citados pela Embrapa e das etiquetas; frutos quase o ano todo porque o período muda de um estado para outro. Meses por etiqueta: consulta ao GBIF em 28/12/2026, sem duplicatas do mesmo coletor no mesmo dia; só mês com 2 coletores ou mais e um quarto do mês mais forte. REGA: sem fonte. Fotos quase todas da Argentina, mesma espécie; a última é do Brasil. | Completar (28/12/2026): aves (corrigido). | Completar (28/12/2026): sob_fiacao. | Completar (28/12/2026): calcada (corrigido). DIVERGENTE: São Paulo a tem entre as grandes, porte que aceita sob a rede com poda de condução; fica o mais cauteloso. DIVERGENTE: calcada — Goiânia (lei de 2024), Palmas e o roteiro de Mato Grosso do Sul a vetam por ser tóxica; São Paulo (Tabela 06), Jundiaí (Anexo 01) e Embu das Artes (PDF p. 19) a aceitam na calçada. Holocalyx glaziovii é sinônimo e o gênero tem uma espécie só: todas falam desta planta. São três contra, com motivo escrito que a própria ficha confirma; fica o mais cauteloso. O quadro do MS é apresentado como de exóticas invasoras, embora ela seja nativa: o motivo escrito é só \"tóxica\". O alerta de veneno já existe na ficha; o alerta \"As cidades não concordam\" só cita Palmas e precisa citar também Goiânia e Mato Grosso do Sul."
 }

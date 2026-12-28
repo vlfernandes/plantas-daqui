@@ -118,14 +118,9 @@
     "confianca": "uma_fonte"
   },
   "calcada": {
-    "valor": "nao_recomendada",
-    "citacoes": [
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo II, PDF p. 92: Annona montana na tabela de médio porte para área interna; a abertura do Anexo II (p. 79 impressa, PDF p. 77) diz que essas espécies não estavam na lista indicada para passeio público"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
     "valor": null,
@@ -192,12 +187,18 @@
     "valor": [
       2,
       3,
-      4
+      4,
+      5,
+      6
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 809, Tabela de atributos (coleta de sementes: fevereiro a abril; Cerrado)"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "Anexo II, Médio Porte, PDF p. 92-93 (impressas 94-95): Annona montana, fruto abr-jun"
       }
     ],
     "confianca": "uma_fonte"
@@ -260,7 +261,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (23/12/2026). Conferidas todas as citações: Embrapa Cerrado p. 450 e 809, manual de SP PDF p. 77 e 92, Embrapa Ornamentais da Caatinga PDF p. 25 e HPWRA p. 3 a 7. Nenhum valor mudou. luz: etiquetas do GBIF concordam (heliófila para três grupos de coletores, por exemplo RB00607623, UTFPR-CP 5615 e IBGE00062547; ciófila só na IBGE00048270). Sementes: mantido o alerta no mesmo texto de araticum-do-mato e biribazeiro; o dado de fígado é de Annona coriacea, não desta espécie; o HPWRA (p. 7, citando FAO 1986) diz que as sementes são amargas e se tiram antes de comer. Não é tida como invasora (HPWRA p. 5). Não consta em ameacadas.csv. As 10 fotos foram olhadas: fruto com espinhos curtos, flor ou árvore inteira, todas coerentes. Notas da extração, com o que mudou já corrigido: DIVERGENTE: porte_m — manual de SP 8–14 m (usado 14, regra do manual urbano); Embrapa 6–8 m; Lim 10 m; Smith 18 m. calcada: segue o critério do biribazeiro e do abieiro (só no Anexo II de SP). pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados pelo mesmo critério das outras Annona (acetogeninas; o HPWRA, PDF p. 6, diz não ter achado prova de toxicidade para animais, o que não basta). rega: só há dado de tolerância à seca (Lim 2012, no HPWRA), sem orientação de rega. polinização por besouros e dispersão por mamíferos (Embrapa p. 450); no ATLANTIC-Frugivory só morcegos (IDs 3686–3687), por isso aves sem_dados. frutificacao_meses vem da época de coleta de sementes. Sinônimos na Flora, conferidos na revisão: Annona marcgravii e A. pisonis; dados e fotos de graviola (A. muricata) não foram usados. Fotos: fora as de Corumbá (observação com fruto amarelo e liso), que parecem de outra espécie, e outras duas duvidosas. | Completar (28/12/2026): floracao_meses.",
+  "revisao_notas": "Revisão independente (23/12/2026). Conferidas todas as citações: Embrapa Cerrado p. 450 e 809, manual de SP PDF p. 77 e 92, Embrapa Ornamentais da Caatinga PDF p. 25 e HPWRA p. 3 a 7. Nenhum valor mudou. luz: etiquetas do GBIF concordam (heliófila para três grupos de coletores, por exemplo RB00607623, UTFPR-CP 5615 e IBGE00062547; ciófila só na IBGE00048270). Sementes: mantido o alerta no mesmo texto de araticum-do-mato e biribazeiro; o dado de fígado é de Annona coriacea, não desta espécie; o HPWRA (p. 7, citando FAO 1986) diz que as sementes são amargas e se tiram antes de comer. Não é tida como invasora (HPWRA p. 5). Não consta em ameacadas.csv. As 10 fotos foram olhadas: fruto com espinhos curtos, flor ou árvore inteira, todas coerentes. Notas da extração, com o que mudou já corrigido: DIVERGENTE: porte_m — manual de SP 8–14 m (usado 14, regra do manual urbano); Embrapa 6–8 m; Lim 10 m; Smith 18 m. calcada: segue o critério do biribazeiro e do abieiro (só no Anexo II de SP). pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados pelo mesmo critério das outras Annona (acetogeninas; o HPWRA, PDF p. 6, diz não ter achado prova de toxicidade para animais, o que não basta). rega: só há dado de tolerância à seca (Lim 2012, no HPWRA), sem orientação de rega. polinização por besouros e dispersão por mamíferos (Embrapa p. 450); no ATLANTIC-Frugivory só morcegos (IDs 3686–3687), por isso aves sem_dados. frutificacao_meses vem da época de coleta de sementes. Sinônimos na Flora, conferidos na revisão: Annona marcgravii e A. pisonis; dados e fotos de graviola (A. muricata) não foram usados. Fotos: fora as de Corumbá (observação com fruto amarelo e liso), que parecem de outra espécie, e outras duas duvidosas. | Completar (28/12/2026): floracao_meses. | Completar (28/12/2026): frutificacao_meses (corrigido). DIVERGENTE: frutificacao_meses — Cerrado, coleta de sementes de fevereiro a abril; São Paulo, abril a junho. União. calcada saiu: o Anexo II de São Paulo só lista árvores de área interna, não desaconselha.",
   "nomes_populares": [
     {
       "nome": "pinha",

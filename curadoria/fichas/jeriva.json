@@ -88,30 +88,18 @@
     "confianca": "sem_dados"
   },
   "porte_m": {
-    "valor": 15.0,
+    "valor": 20,
     "citacoes": [
       {
-        "fonte_id": "embrapa-guia-mudas",
-        "local": "p. 37 (PDF p. 38), hábito e altura da planta adulta: palmeira de 7 m a 15 m, atingindo 30 m"
+        "fonte_id": "santos-guia-arborizacao-2021",
+        "local": "PDF p. 33, Tabela 02, espécies recomendadas para o município: jerivá, 10 a 20 m"
       },
       {
-        "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 484, ficha Jerivá, Plantio: altura quando adulta 7 m a 15 m"
-      },
-      {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo II, tabela de palmeiras, p. 116 (PDF p. 114): Syagrus romanzoffiana, jerivá, 8-15 m, diâmetro do caule 35-50 cm"
-      },
-      {
-        "fonte_id": "cpfl-guia-arborizacao",
-        "local": "PDF p. 22, item 25 (espécies indicadas para praças e parques): jerivá, altura média de 15 m"
-      },
-      {
-        "fonte_id": "embrapa-arboreas-v2",
-        "local": "p. 310 (PDF p. 310), Descrição — forma biológica: palmeira de até 30 m de altura na idade adulta"
+        "fonte_id": "joinville-pma-anexos",
+        "local": "PDF p. 6, Anexo III (praças e parques), nº 29: jerivá, 10-20 m"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "crescimento": {
     "valor": "lento",
@@ -187,9 +175,13 @@
       {
         "fonte_id": "campo-grande-guia-arvores-2025",
         "local": "p. 28 do PDF: não plantar em calçada sob rede elétrica aérea"
+      },
+      {
+        "fonte_id": "linhares-guia-arborizacao-2019",
+        "local": "PDF p. 70: Syagrus romanzoffiana na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -480,7 +472,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte: luz, porte_m, crescimento, calcada, vaso_ou_chao, solo, propagacao, floracao, frutificacao, frutifera, abelhas (inclui tabela ATLANTIC flower-invertebrate, 17 registros), aves (ATLANTIC-Frugivory, 7 registros/5 espécies), alertas de invasora (Brisbane: Council Pest Vegetation; UF/IFAS: Caution, 2006–2026). Mudanças: (1) pets sem_relatos → sem_dados: ASPCA (cães e gatos) e MSD conferidas em 20/12/2026 sem Syagrus/Arecaceae tóxicas, mas a Animal Poisons Helpline relata cães com vômito/diarreia e risco de obstrução após comer os frutos caídos; ficou o valor conservador e o risco virou alerta. (2) Removida a citação neoenergia-guia-arborizacao dos alertas (fala de palmeiras em geral, não desta espécie); o alerta de fiação segue sustentado por Espécies Arbóreas v2 (Curitiba). (3) Removida 1 foto (138658571: só um esquilo comendo o fruto, a planta não aparece). (4) Resumo corrigido: as fontes dizem 'palmeira nativa mais cultivada', não 'nativa mais plantada'. (5) Local da citação Curitiba PMAU em calcada esclarecido (indicação só para canteiro central). Observações: porte_m = 15 m pelos manuais urbanos (SP Anexo II de área interna, 8–15 m; CPFL 15 m); na natureza chega a 30 m (Espécies Arbóreas v2, Guia de mudas). Plantas para o Futuro Sul repete muitos dados de Carvalho 2006 (Espécies Arbóreas v2); nos campos afetados há outra fonte independente. Recomposição do Cerrado indica tolerância parcial à sombra (luz mantida só sol_pleno). Não consta como ameaçada (ameacadas.csv). Espécies Arbóreas v2 cita a lagarta Brassolis sp. como praga das folhas (não usada em borboletas). DIVERGENTE: pets — ASPCA e MSD não listam a espécie como tóxica; Animal Poisons Helpline relata problemas gastrointestinais e obstrução em cães que comem os frutos. DIVERGENTE: solo — Espécies Arbóreas v2 e Plantas para o Futuro Sul: solos férteis ou pobres, secos ou temporariamente encharcados; Guia de recomposição do Cerrado (p. 484, 811): solo bem drenado e fértil.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Campo Bom a indica para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Campo Grande. raiz: fontes que dizem o contrário, fora das citações: lima-neto-2010-acessibilidade-curitiba (p. 53, Figura 7: 87,0% dos jerivás de rua do centro de Curitiba com raízes subterrâneas). | Completar (28/12/2026): poda, borboletas.",
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos na fonte: luz, porte_m, crescimento, calcada, vaso_ou_chao, solo, propagacao, floracao, frutificacao, frutifera, abelhas (inclui tabela ATLANTIC flower-invertebrate, 17 registros), aves (ATLANTIC-Frugivory, 7 registros/5 espécies), alertas de invasora (Brisbane: Council Pest Vegetation; UF/IFAS: Caution, 2006–2026). Mudanças: (1) pets sem_relatos → sem_dados: ASPCA (cães e gatos) e MSD conferidas em 20/12/2026 sem Syagrus/Arecaceae tóxicas, mas a Animal Poisons Helpline relata cães com vômito/diarreia e risco de obstrução após comer os frutos caídos; ficou o valor conservador e o risco virou alerta. (2) Removida a citação neoenergia-guia-arborizacao dos alertas (fala de palmeiras em geral, não desta espécie); o alerta de fiação segue sustentado por Espécies Arbóreas v2 (Curitiba). (3) Removida 1 foto (138658571: só um esquilo comendo o fruto, a planta não aparece). (4) Resumo corrigido: as fontes dizem 'palmeira nativa mais cultivada', não 'nativa mais plantada'. (5) Local da citação Curitiba PMAU em calcada esclarecido (indicação só para canteiro central). Observações: porte_m = 15 m pelos manuais urbanos (SP Anexo II de área interna, 8–15 m; CPFL 15 m); na natureza chega a 30 m (Espécies Arbóreas v2, Guia de mudas). Plantas para o Futuro Sul repete muitos dados de Carvalho 2006 (Espécies Arbóreas v2); nos campos afetados há outra fonte independente. Recomposição do Cerrado indica tolerância parcial à sombra (luz mantida só sol_pleno). Não consta como ameaçada (ameacadas.csv). Espécies Arbóreas v2 cita a lagarta Brassolis sp. como praga das folhas (não usada em borboletas). DIVERGENTE: pets — ASPCA e MSD não listam a espécie como tóxica; Animal Poisons Helpline relata problemas gastrointestinais e obstrução em cães que comem os frutos. DIVERGENTE: solo — Espécies Arbóreas v2 e Plantas para o Futuro Sul: solos férteis ou pobres, secos ou temporariamente encharcados; Guia de recomposição do Cerrado (p. 484, 811): solo bem drenado e fértil.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Campo Bom a indica para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Campo Grande. raiz: fontes que dizem o contrário, fora das citações: lima-neto-2010-acessibilidade-curitiba (p. 53, Figura 7: 87,0% dos jerivás de rua do centro de Curitiba com raízes subterrâneas). | Completar (28/12/2026): poda, borboletas. | Completar (28/12/2026): sob_fiacao (corrigido), porte_m (corrigido).",
   "nomes_populares": [
     {
       "nome": "coquinho",

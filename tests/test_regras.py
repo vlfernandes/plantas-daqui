@@ -129,6 +129,9 @@ def _alertas(d):
      and not {"aspca-plantas", "msd-vet-plantas"} <= {c["fonte_id"] for c in d["pets"]["citacoes"]}),
     ("alerta para pets não convive com sem_relatos",
      lambda d: d["pets"]["valor"] == "sem_relatos" and any("pets" in a.get("para", []) for a in _alertas(d))),
+    ("tronco com espinhos nunca é apta",
+     lambda d: d["calcada"]["valor"] == "apta" and any(
+         a["tipo"] == "espinhos" and re.search(r"\btronco", a["texto"], re.I) for a in _alertas(d))),
     ("rega_quando cabe em 110 caracteres", lambda d: len(d.get("rega_quando", {}).get("valor") or "") > 110),
     ("nunca dizer que é segura", lambda d: re.search(
         r"segur[ao]s? (?:para|pra) (?:os |seus? )?(?:pets?|c[ãa]es|cachorros?|gatos?|animais)",

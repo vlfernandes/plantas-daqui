@@ -105,18 +105,14 @@
     "confianca": "uma_fonte"
   },
   "porte_m": {
-    "valor": 16,
+    "valor": 30,
     "citacoes": [
       {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "cap. 5 Ornamentais, Tabebuia aurea, p. 1064 (PDF p. 1065), Características botânicas: árvore de até 16 m"
-      },
-      {
-        "fonte_id": "embrapa-plantas-do-pantanal-1994",
-        "local": "p. 55 impressa (PDF p. 53), Tabebuia aurea 'para tudo': árvore de 5-16 m"
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 51: 12 a 30 m"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "crescimento": {
     "valor": "lento",
@@ -177,14 +173,22 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "nao_recomendada",
+    "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "joao-pessoa-cartilha-arborizacao",
-        "local": "PDF p. 5: craibeira listada como porte grande; árvores de porte grande (acima de 10 m) só em parques, praças, grandes jardins, quintais e canteiros centrais, não em calçadas"
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 51: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 115: indicada para ruas largas, avenidas, praças e jardins"
+      },
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 85: indicada para ruas com calçada larga e sem fiação aérea"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": false,
@@ -192,9 +196,13 @@
       {
         "fonte_id": "recife-arborizacao-2013-copia",
         "local": "Anexo II, Tabela 3 (grande porte), PDF p. 51: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 85: indicada para ruas com calçada larga e sem fiação aérea"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -401,19 +409,36 @@
       {
         "tipo": "ameacada",
         "texto": "Espécie ameaçada de extinção no Brasil (categoria EN, Em Perigo). Compre mudas de viveiro legal: plantar ajuda a conservar."
+      },
+      {
+        "tipo": "outro",
+        "texto": "As cidades não concordam: Recife e Salvador aceitam esta árvore em rua larga, mas João Pessoa só em praças e canteiros, por causa do tamanho.",
+        "para": []
       }
     ],
     "citacoes": [
       {
         "fonte_id": "mma-portaria-1783-2026",
         "local": "Anexo, nº 726: Bignoniaceae, Tabebuia aurea, EN (marcada como inclusão nova)"
+      },
+      {
+        "fonte_id": "recife-arborizacao-2013-copia",
+        "local": "Anexo II, Tabela 3 (grande porte), PDF p. 51: indicada para calçada de 3,0 a 4,0 m, só sem fiação"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 115: indicada para ruas largas, avenidas, praças e jardins"
+      },
+      {
+        "fonte_id": "joao-pessoa-cartilha-arborizacao",
+        "local": "PDF p. 5: porte grande só em parques, praças e canteiros"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferi todas as citações nas fontes: biblioteca (Embrapa Espécies Arbóreas v4 p. 131-138; Plantas para o Futuro CO e NE; UERN p. 49-51; Embrapa recomposição do Cerrado p. 136; Plantas do Pantanal PDF p. 53; Portaria MMA 1.783/2026, nº 726) e web (cartilha de João Pessoa p. 5; Manual de viveiro do Cerrado PDF p. 120; Ragusa-Netto 2005; listas ASPCA para cães e gatos e tabela MSD, sem Tabebuia, Handroanthus nem Bignoniaceae tóxica). Todos os valores se sustentam. Nenhum valor mudou. Só anotei que o trecho de rega do volume Nordeste repete o capítulo do Centro-Oeste; rega segue confirmada por CO + UERN. Ameaçada: EN na Portaria MMA 1.783/2026 (os volumes de Plantas para o Futuro, de 2016 e 2018, dizem que não estava em lista, o que é anterior à portaria). Invasora: não é conhecida como invasora. Está fora de cultivo em áreas perturbadas da Flórida, sem impactos relatados (ufl-ifas-tabebuia-aurea). Pets: as fontes citam lapachol na casca, com efeito abortivo em camundongos (Plantas para o Futuro CO p. 1068). Não é relato de toxicidade para cães ou gatos, por isso mantive sem_relatos. DIVERGENTE: porte_m — o manual urbano (João Pessoa) só dá a faixa 'grande, acima de 10 m', sem número. Usei 16 m (Plantas para o Futuro CO; Plantas do Pantanal 5-16 m). Na natureza, a altura vai de 4-8 m (recomposição do Cerrado) e no máximo 6 m no Cerrado (Embrapa v4) até 20 m (Embrapa v4; NE 5-20 m) e 10-30 m (UERN). DIVERGENTE: crescimento — Embrapa v4, recomposição, CO e NE dizem lento. Mas o NE também diz 'muito rápido em terrenos de aluvião' e o Plantas do Pantanal diz 'rápido crescimento' como pioneira à beira de estrada. Mantive lento. DIVERGENTE: calcada — Embrapa v4 p. 137 diz que é usada na arborização de ruas (Silveira e Kirizawa 1986), e CO/NE e UERN dizem que é usada em arborização urbana. Mas o único manual municipal (João Pessoa) a classifica como porte grande, só para parques, praças, quintais e canteiros centrais. Mantive nao_recomendada. DIVERGENTE: abelhas — o NE p. 783 diz que a polinização é ornitófila. Embrapa v4, CO e a recomposição dizem abelhas (Barros 2001: Centris e Bombus morio). Mantive a lista de abelhas. Obs.: Centris/Bombus vêm do mesmo estudo primário (Barros 2001), compilado por Embrapa v4 e CO. Os nomes das seis aves vêm só de Ragusa-Netto 2005. O Plantas do Pantanal confirma, de forma independente, que papagaios comem a flor. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o Botanical Dermatology Database (BIGNONIACEAE, cópia do Internet Archive) diz que muitas Tabebuia têm lapachol e desoxilapachol, que causam dermatite de contato, e um estudo achou lapachol na casca desta espécie (preprints.org 202001.0249, lido só no trecho mostrado pela busca); nada achado sobre cães e gatos. rega: mesmo valor, confirmado → uma_fonte: saiu a citação da UERN, que deduz a rega do clima e trata de mudas.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Salvador e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife. | Completar (28/12/2026): poda, vaso_ou_chao, abelhas (corrigido).",
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferi todas as citações nas fontes: biblioteca (Embrapa Espécies Arbóreas v4 p. 131-138; Plantas para o Futuro CO e NE; UERN p. 49-51; Embrapa recomposição do Cerrado p. 136; Plantas do Pantanal PDF p. 53; Portaria MMA 1.783/2026, nº 726) e web (cartilha de João Pessoa p. 5; Manual de viveiro do Cerrado PDF p. 120; Ragusa-Netto 2005; listas ASPCA para cães e gatos e tabela MSD, sem Tabebuia, Handroanthus nem Bignoniaceae tóxica). Todos os valores se sustentam. Nenhum valor mudou. Só anotei que o trecho de rega do volume Nordeste repete o capítulo do Centro-Oeste; rega segue confirmada por CO + UERN. Ameaçada: EN na Portaria MMA 1.783/2026 (os volumes de Plantas para o Futuro, de 2016 e 2018, dizem que não estava em lista, o que é anterior à portaria). Invasora: não é conhecida como invasora. Está fora de cultivo em áreas perturbadas da Flórida, sem impactos relatados (ufl-ifas-tabebuia-aurea). Pets: as fontes citam lapachol na casca, com efeito abortivo em camundongos (Plantas para o Futuro CO p. 1068). Não é relato de toxicidade para cães ou gatos, por isso mantive sem_relatos. DIVERGENTE: porte_m — o manual urbano (João Pessoa) só dá a faixa 'grande, acima de 10 m', sem número. Usei 16 m (Plantas para o Futuro CO; Plantas do Pantanal 5-16 m). Na natureza, a altura vai de 4-8 m (recomposição do Cerrado) e no máximo 6 m no Cerrado (Embrapa v4) até 20 m (Embrapa v4; NE 5-20 m) e 10-30 m (UERN). DIVERGENTE: crescimento — Embrapa v4, recomposição, CO e NE dizem lento. Mas o NE também diz 'muito rápido em terrenos de aluvião' e o Plantas do Pantanal diz 'rápido crescimento' como pioneira à beira de estrada. Mantive lento. DIVERGENTE: calcada — Embrapa v4 p. 137 diz que é usada na arborização de ruas (Silveira e Kirizawa 1986), e CO/NE e UERN dizem que é usada em arborização urbana. Mas o único manual municipal (João Pessoa) a classifica como porte grande, só para parques, praças, quintais e canteiros centrais. Mantive nao_recomendada. DIVERGENTE: abelhas — o NE p. 783 diz que a polinização é ornitófila. Embrapa v4, CO e a recomposição dizem abelhas (Barros 2001: Centris e Bombus morio). Mantive a lista de abelhas. Obs.: Centris/Bombus vêm do mesmo estudo primário (Barros 2001), compilado por Embrapa v4 e CO. Os nomes das seis aves vêm só de Ragusa-Netto 2005. O Plantas do Pantanal confirma, de forma independente, que papagaios comem a flor. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: o Botanical Dermatology Database (BIGNONIACEAE, cópia do Internet Archive) diz que muitas Tabebuia têm lapachol e desoxilapachol, que causam dermatite de contato, e um estudo achou lapachol na casca desta espécie (preprints.org 202001.0249, lido só no trecho mostrado pela busca); nada achado sobre cães e gatos. rega: mesmo valor, confirmado → uma_fonte: saiu a citação da UERN, que deduz a rega do clima e trata de mudas.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Salvador e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → false, por Recife. | Completar (28/12/2026): poda, vaso_ou_chao, abelhas (corrigido). | Completar (28/12/2026): porte_m (corrigido), sob_fiacao (corrigido), calcada (corrigido). DIVERGENTE: porte_m — Plantas para o Futuro Centro-Oeste, até 16 m; Goeldi, 12 a 20 m; Salvador (PDF p. 115), 6 a 20 m; Recife, 12 a 30 m. Entre alturas ditas para a espécie, fica a maior. Mesma faixa de calçada. DIVERGENTE: calcada — João Pessoa (PDF p. 5) e o guia do IFS (p. 80 e 81) só querem árvores de mais de 10 m em praças, parques ou canteiros, sem motivo próprio desta espécie; Recife, Salvador, Jundiaí (p. 60) e o trabalho de Itabaiana a indicam para rua ou calçada. A revisão de 23/12 tinha ficado com o mais cauteloso; a parte 4 de REGRAS manda apta com alerta. Só em calçada de 5 m ou mais, sem fio. FALTA o alerta na ficha: João Pessoa só a aceita em praças e canteiros, pelo tamanho.",
   "nomes_populares": [
     {
       "nome": "caraúba",

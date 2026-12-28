@@ -40,7 +40,7 @@
   "sol_pleno",
   "meia_sombra"
  ],
- "porte_m": 15.0,
+ "porte_m": 18.0,
  "vaso_ou_chao": null,
  "frutifera": null,
  "abelhas": true,
@@ -64,7 +64,7 @@
   12
  ],
  "calcada_fio_ok": false,
- "calcada_largura_min": null,
+ "calcada_largura_min": 5.0,
  "fauna": 4,
  "ameacada": null,
  "endemica": false,
@@ -180,15 +180,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 402 impressa (PDF p. 404), Características Silviculturais: caráter semi-heliófilo a heliófilo, tolerante ao sombreamento; Métodos de regeneração: plantio misto a pleno sol"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 737 impressa (PDF p. 738), Aspectos ecológicos, agronômicos e silviculturais: planta heliófila"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 590, Plantio: tolerância à sombra: sim"
     }
    ]
@@ -204,16 +204,16 @@
    "citacoes": []
   },
   "porte_m": {
-   "valor": 15.0,
-   "confianca": "confirmado",
+   "valor": 18.0,
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2658,
-     "local": "Anexo I (espécies para calçada), Porte Grande, p. 72 impressa (PDF p. 70): Óleo de Copaíba 10-15 m; Anexo II (áreas internas), tabela de características, Grande Porte, p. 100 impressa (PDF p. 98): 10-18 m, tronco 50-80 cm, copa globosa"
+     "fonte": 2665,
+     "local": "Anexo II (áreas internas), Grande Porte, p. 100 impressa (PDF p. 98): 10 a 18 m"
     },
     {
-     "fonte": 2057,
-     "local": "p. 731 impressa (PDF p. 732), Características botânicas: altura entre 10 e 15 m"
+     "fonte": 3155,
+     "local": "PDF p. 3, grande porte, áreas internas: 10 a 18 m"
     }
    ]
   },
@@ -227,31 +227,48 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 590, Plantio: velocidade relativa de crescimento: lento"
     },
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 402 impressa (PDF p. 404), Crescimento e Produção: crescimento lento a moderado; p. 404 impressa (PDF p. 406): 'apesar do crescimento lento'"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 739 impressa (PDF p. 740), Propagação: desenvolvimento das mudas e das plantas no campo bastante lento (Lorenzi, 1992)"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "apta",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1404,
+     "local": "PDF p. 5 (impressa 12), lista 'Árvores de calçadas sem fiação': Copaifera langsdorffii, copaíba, médio porte (10-15 m)"
+    },
+    {
+     "fonte": 1337,
+     "local": "p. 23 e 54, Anexo 01, espécies adequadas para calçadas: copaíba (escrita 'Copaiba langsdorfii'), porte médio a grande, permitida: sim"
+    }
+   ]
   },
   "sob_fiacao": {
    "valor": false,
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2708,
+     "fonte": 2715,
      "local": "p. 12: grande porte, indicado só onde não há fiação elétrica"
+    },
+    {
+     "fonte": 1406,
+     "local": "PDF p. 71: Copaifera langsdorffii na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
+    },
+    {
+     "fonte": 760,
+     "local": "PDF p. 18, 19 e 21: Copaifera langsdorffii na lista para locais sem fiação; distância mínima de 10 m dos fios"
     }
    ]
   },
@@ -280,11 +297,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 400 impressa (PDF p. 402), Solos: plástica; ocorre em solo fértil e bem drenado e em solo muito pobre, ácido e álico do Cerrado; também em terrenos úmidos e matas ciliares; em plantios prefere drenagem regular a boa e textura franco-argilosa a argilosa"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 590, Plantio: solo ou substrato bem-drenado fértil"
     }
    ]
@@ -294,7 +311,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 402 impressa (PDF p. 404), Hábito: desrama natural deficiente, necessitando de poda frequente e periódica de condução e dos galhos"
     }
    ]
@@ -307,19 +324,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 401 impressa (PDF p. 403), Produção de Mudas: semeadura em sementeira ou saquinhos; p. 402 impressa (PDF p. 404): brota da touça após corte e de raízes; estacas difíceis de enraizar"
     },
     {
-     "fonte": 758,
+     "fonte": 759,
      "local": "p. 59 impressa (PDF p. 61), ficha 27 Copaíba: semeadura direta em recipientes, germinação em 17-40 dias"
     },
     {
-     "fonte": 1199,
+     "fonte": 1200,
      "local": "PDF p. 29 (ficha Copaifera langsdorffii, p. 55 impressa): propagação por sementes, dormência física, tratamento pré-germinativo"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 739 impressa (PDF p. 740), Propagação: produção de mudas por sementes; propagação vegetativa pouco recomendada"
     }
    ]
@@ -339,11 +356,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 398 impressa (PDF p. 400), Floração: outubro a abril em SP; novembro a março em MG; dezembro a janeiro em GO e DF; janeiro a março no PR; março a abril no RJ; junho a julho no CE e em PE"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 738 impressa (PDF p. 739), fenologia (Pedroni et al., 2002): floração em meados da estação chuvosa, dezembro a fevereiro"
     }
    ]
@@ -360,11 +377,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 398 impressa (PDF p. 400), Frutificação: junho a agosto no DF e ES; julho a setembro em MG e PR; agosto a outubro em SP"
     },
     {
-     "fonte": 758,
+     "fonte": 759,
      "local": "p. 59 impressa (PDF p. 61), Época de obtenção de sementes: frutos coletados de maio a outubro, época de frutificação (Cerrado)"
     }
    ]
@@ -387,15 +404,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 398 impressa (PDF p. 400), Vetor de polinização: melitofilia, Apis mellifera e irapuá (Trigona spinipes); p. 403 impressa (PDF p. 405), Apícola: flores melíferas, com néctar e muito pólen"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 737 impressa (PDF p. 738): principais polinizadores Apis mellifera e Trigona sp. (Freitas & Oliveira, 2002)"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 590, Identificação: polinização por abelhas; uso melífero"
     }
    ]
@@ -430,15 +447,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 125,
+     "fonte": 126,
      "local": "conjunto de dados (8.320 registros) filtrado por Plant_Species = Copaifera langsdorffii: registros de aves que comem o fruto (Lopes 2000; Rabello et al. 2010; Galetti & Pizo 1996; Zaca et al. 2006; outros); listadas as identificadas até espécie"
     },
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 398 impressa (PDF p. 400), Dispersão: zoocórica, aves importantes dispersoras; tucanuçu, gralha-do-campo e sabiá-laranjeira comem o arilo (Motta Junior & Lombardi)"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 590, Identificação: dispersão por aves"
     }
    ]
@@ -453,7 +470,7 @@
   "valor": [
    {
     "tipo": "outro",
-    "texto": "Árvore grande: na cidade chega a 10 a 15 m de altura, com copa larga e tronco grosso."
+    "texto": "Árvore grande: na cidade chega a 18 m de altura, com copa larga e tronco grosso."
    },
    {
     "tipo": "alergia",
@@ -461,25 +478,45 @@
     "para": [
      "pessoas"
     ]
+   },
+   {
+    "tipo": "outro",
+    "texto": "As cidades não concordam: Limeira e Jundiaí aceitam esta árvore na calçada, mas Linhares não, por causa do tamanho."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2658,
+    "fonte": 2665,
     "local": "Anexo I, Potenciais, Porte Grande, p. 72 impressa (PDF p. 70): 10-15 m; p. 73 impressa (PDF p. 71): tronco 50-80 cm, copa globosa; Anexo II (áreas internas), tabela de características, Grande Porte, p. 100 impressa (PDF p. 98): 10-18 m, tronco 50-80 cm, copa globosa; Tabela 01, p. 26 impressa (PDF p. 24): tronco de até 0,90 m de DAP exige passeio de 2,40 m ou mais (o de até 0,70 m, 2,10 m)"
    },
    {
-    "fonte": 531,
+    "fonte": 532,
     "local": "p. 398 impressa (PDF p. 400), Ramificação: copa larga"
    },
    {
-    "fonte": 169,
+    "fonte": 170,
     "local": "título e registro no PubMed: dermatite de contato por bálsamo de copaíba em uma criança (só o registro foi lido; não diz a espécie de Copaifera)"
    },
    {
-    "fonte": 206,
+    "fonte": 207,
     "local": "verbete Copaifera: urticária de contato e testes de pele positivos com bálsamo de copaíba (nível de gênero)"
+   },
+   {
+    "fonte": 2665,
+    "local": "Anexo II (áreas internas), Grande Porte, p. 100 impressa (PDF p. 98): 10 a 18 m"
+   },
+   {
+    "fonte": 1404,
+    "local": "PDF p. 5 (impressa 12), lista 'Árvores de calçadas sem fiação': Copaifera langsdorffii, copaíba, médio porte (10-15 m)"
+   },
+   {
+    "fonte": 1337,
+    "local": "p. 23 e 54, Anexo 01, espécies adequadas para calçadas: copaíba (escrita 'Copaiba langsdorfii'), porte médio a grande, permitida: sim"
+   },
+   {
+    "fonte": 1406,
+    "local": "PDF p. 70 e 71: árvores de mais de 8 m não vão em vias e calçadas"
    }
   ]
  },
@@ -488,11 +525,11 @@
    "nome": "bálsamo",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -501,11 +538,11 @@
    "nome": "caobi",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -514,11 +551,11 @@
    "nome": "capaúba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -527,11 +564,11 @@
    "nome": "coopaíba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -540,11 +577,11 @@
    "nome": "copaíba-preta",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -553,11 +590,11 @@
    "nome": "copaíba-da-várzea",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -566,11 +603,11 @@
    "nome": "copaíba-vermelha",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -579,11 +616,11 @@
    "nome": "copaibeira",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -592,11 +629,11 @@
    "nome": "copaibeira-de-minas",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -605,11 +642,11 @@
    "nome": "cupiúva",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -618,11 +655,11 @@
    "nome": "oleiro",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -631,11 +668,11 @@
    "nome": "óleo-pardo",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -644,11 +681,11 @@
    "nome": "óleo-vermelho",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -657,11 +694,11 @@
    "nome": "óleo-de-copaíba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -670,11 +707,11 @@
    "nome": "podoí",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -683,7 +720,7 @@
    "nome": "capaíba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -692,7 +729,7 @@
    "nome": "copaí",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -701,11 +738,11 @@
    "nome": "copaúba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     },
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -714,7 +751,7 @@
    "nome": "copaúva",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -723,7 +760,7 @@
    "nome": "cupaúva",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -732,7 +769,7 @@
    "nome": "óleo",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -741,7 +778,7 @@
    "nome": "óleo-amarelo",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -750,7 +787,7 @@
    "nome": "óleo-capaíba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -759,7 +796,7 @@
    "nome": "óleo-copaíba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -768,7 +805,7 @@
    "nome": "pau-óleo",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -777,7 +814,7 @@
    "nome": "pau-d'óia",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -786,7 +823,7 @@
    "nome": "pau-óleo-de-copaíba",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -795,7 +832,7 @@
    "nome": "pau-óleo-do-sertão",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "p. 399"
     }
    ]
@@ -804,7 +841,7 @@
    "nome": "copaíva",
    "citacoes": [
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -813,7 +850,7 @@
    "nome": "pau-de-óleo",
    "citacoes": [
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -822,7 +859,7 @@
    "nome": "pau-de-óleo-do-sertão",
    "citacoes": [
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -831,7 +868,7 @@
    "nome": "pau-de-resina",
    "citacoes": [
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -840,7 +877,7 @@
    "nome": "óleo-de-minas-gerais",
    "citacoes": [
     {
-     "fonte": 2057,
+     "fonte": 2061,
      "local": "p. 732"
     }
    ]
@@ -849,7 +886,7 @@
    "nome": "copaíba-do-cerrado",
    "citacoes": [
     {
-     "fonte": 1447,
+     "fonte": 1450,
      "local": "registro nº 23855"
     }
    ]

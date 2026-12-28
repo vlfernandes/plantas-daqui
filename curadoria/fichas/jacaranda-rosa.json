@@ -96,14 +96,18 @@
     "confianca": "confirmado"
   },
   "calcada": {
-    "valor": "nao_recomendada",
+    "valor": "apta",
     "citacoes": [
       {
-        "fonte_id": "sp-arborizacao",
-        "local": "Anexo II, abertura na p. 79 impressa (PDF p. 77): lista para área interna, de espécies que não estavam na lista indicada para passeio público; sacambu na tabela Grande Porte, p. 104 impressa (PDF p. 102); ausente do Anexo I (calçada)"
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "PDF p. 3 e 9, Tabela F.2: calçada do tipo 6"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 357 (GO e DF): espaços preferenciais, ruas, avenidas, praças e parques"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "sob_fiacao": {
     "valor": null,
@@ -161,6 +165,8 @@
   },
   "floracao_meses": {
     "valor": [
+      3,
+      4,
       8,
       9,
       10,
@@ -179,6 +185,10 @@
       {
         "fonte_id": "uefs-238023-platymiscium-floribundum",
         "local": "etiqueta: flores, agosto, Ceará"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "Anexo II, Grande Porte, PDF p. 102-103 (impressas 104-105): Platymiscium floribundum, flor mar-abr"
       }
     ],
     "confianca": "uma_fonte"
@@ -382,5 +392,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (28/12/2026). NOME: 'jacarandá-rosa' é da Flora e da Embrapa (v. 5, p. 325, Paraná e São Paulo). A Embrapa usa 'jacarandá-do-litoral' no título e São Paulo usa 'sacambu'; os dois estão na Flora. Outras espécies também se chamam jacarandá-rosa. LUZ: a Embrapa chama de esciófila, mas aceita plantio a pleno sol; muitas etiquetas dizem heliófila. Não marquei 'sombra', porque nenhuma fonte diz que cresce bem sem sol nenhum. PORTE: São Paulo 11 a 21 m (manual urbano, limite de cima); Embrapa perto de 20 m; Guia do Cerrado 10 a 20 m. CALCADA: nao_recomendada. São Paulo põe a árvore no Anexo II, de área interna, e não na lista de calçada; mesmo critério das outras fichas. O IPÊ (flora.ipe.org.br/sp/100) não respondeu, e não achei cidade que a indique para calçada. DIVERGENTE: frutificacao_meses — São Paulo, agosto a novembro; Cerrado, setembro a janeiro; usei a união. Etiquetas têm fruto seco o ano todo, mas ele fica preso à árvore e não usei. PETS: ausente na ASPCA e no MSD; extrato da madeira não deu sinal de toxicidade em ratos (Freire et al. 2019, PLOS ONE); há efeito em células de laboratório, que não conta. SOLO: na natureza vive em várzeas úmidas (Embrapa, p. 329). FOTOS: todas do Brasil (Ceará e Santa Catarina), conferidas. Não consta em ameacadas.csv."
+  "revisao_notas": "Revisão independente (28/12/2026). NOME: 'jacarandá-rosa' é da Flora e da Embrapa (v. 5, p. 325, Paraná e São Paulo). A Embrapa usa 'jacarandá-do-litoral' no título e São Paulo usa 'sacambu'; os dois estão na Flora. Outras espécies também se chamam jacarandá-rosa. LUZ: a Embrapa chama de esciófila, mas aceita plantio a pleno sol; muitas etiquetas dizem heliófila. Não marquei 'sombra', porque nenhuma fonte diz que cresce bem sem sol nenhum. PORTE: São Paulo 11 a 21 m (manual urbano, limite de cima); Embrapa perto de 20 m; Guia do Cerrado 10 a 20 m. CALCADA: nao_recomendada. São Paulo põe a árvore no Anexo II, de área interna, e não na lista de calçada; mesmo critério das outras fichas. O IPÊ (flora.ipe.org.br/sp/100) não respondeu, e não achei cidade que a indique para calçada. DIVERGENTE: frutificacao_meses — São Paulo, agosto a novembro; Cerrado, setembro a janeiro; usei a união. Etiquetas têm fruto seco o ano todo, mas ele fica preso à árvore e não usei. PETS: ausente na ASPCA e no MSD; extrato da madeira não deu sinal de toxicidade em ratos (Freire et al. 2019, PLOS ONE); há efeito em células de laboratório, que não conta. SOLO: na natureza vive em várzeas úmidas (Embrapa, p. 329). FOTOS: todas do Brasil (Ceará e Santa Catarina), conferidas. Não consta em ameacadas.csv. | Completar (28/12/2026): floracao_meses (corrigido), calcada (corrigido). DIVERGENTE: floracao_meses — para o mesmo estado, a Embrapa (v. 5, p. 326) diz outubro a dezembro e o manual diz março e abril. A regra manda somar, mas pode ser engano do manual; revisor decide."
 }

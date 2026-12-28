@@ -106,11 +106,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 322, Características Silviculturais: exige sombreamento de baixa a média intensidade quando jovem"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 666: tolerância à sombra parcial"
     }
    ]
@@ -130,11 +130,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2658,
+     "fonte": 2665,
      "local": "PDF p. 72 e 102: 15 a 25 m"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 666: 8 a 25 m quando adulta"
     }
    ]
@@ -149,24 +149,34 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 323, Crescimento e Produção: muito lento"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 666: lento"
     }
    ]
   },
   "calcada": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "nao_recomendada",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1406,
+     "local": "PDF p. 71: Ocotea odorifera na lista de grande porte (mais de 8 m); PDF p. 70: esse porte não vai em vias e calçadas"
+    }
+   ]
   },
   "sob_fiacao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": false,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1406,
+     "local": "PDF p. 71: Ocotea odorifera na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
+    }
+   ]
   },
   "raiz": {
    "valor": null,
@@ -183,7 +193,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 325, Paisagístico: recomendada para arborização de praças e parques"
     }
    ]
@@ -196,11 +206,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 322, Solos: férteis, profundos, com boa drenagem e textura argilosa"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 666: bem drenado e fértil"
     }
    ]
@@ -210,7 +220,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 322, Hábito: precisa de desrama artificial, principalmente poda dos galhos"
     }
    ]
@@ -222,11 +232,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 322, Sementes e Produção de Mudas; a estaca nem sempre enraíza"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 666: por mudas; semear em sementeira"
     }
    ]
@@ -246,17 +256,18 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 320, Floração: ago–set em SP; ago–dez em MG; out–dez no RS; dez–fev em SC; dez–abr no PR"
     },
     {
-     "fonte": 284,
+     "fonte": 285,
      "local": "PDF p. 90: outubro a janeiro (RS)"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
+    4,
     5,
     6,
     7,
@@ -269,8 +280,12 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 320, Frutificação: mai–jun em MG; mai–nov em SP; jun–set no PR e em SC; jun–dez no RS"
+    },
+    {
+     "fonte": 2665,
+     "local": "Anexo II, Grande Porte, PDF p. 102-103 (impressas 104-105): Ocotea odorifera, fruto abr-jun"
     }
    ]
   },
@@ -291,11 +306,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 320, Vetor de polinização: principalmente as abelhas"
     },
     {
-     "fonte": 734,
+     "fonte": 735,
      "local": "p. 666: polinização por abelhas"
     }
    ]
@@ -308,11 +323,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 125,
+     "fonte": 126,
      "local": "registros de Ocotea odorifera na base de interações: dois do corocoxó e um do araçari-poca"
     },
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 320: sementes espalhadas principalmente por aves, macacos e roedores"
     }
    ]
@@ -340,19 +355,19 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 2503,
+    "fonte": 2508,
     "local": "PDF p. 16: Lauraceae, Ocotea odorifera, CR"
    },
    {
-    "fonte": 1530,
+    "fonte": 1533,
     "local": "anexo, família Lauraceae: Ocotea odorifera ausente"
    },
    {
-    "fonte": 531,
+    "fonte": 532,
     "local": "PDF p. 324, Constituintes químicos, Óleo essencial e Medicinal: óleo com safrol no Sul e no sul de Minas; em outras regiões, metil-eugenol; uso popular de cascas e flores"
    },
    {
-    "fonte": 1926,
+    "fonte": 1930,
     "local": "p. 1, Carcinogenicity: 'reasonably anticipated to be a human carcinogen'; tumores de fígado em roedores"
    }
   ]
@@ -362,7 +377,7 @@
    "nome": "louro-sassafrás",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
@@ -371,7 +386,7 @@
    "nome": "sassafrás-do-brasil",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
@@ -380,7 +395,7 @@
    "nome": "sassafrás-do-paraná",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
@@ -389,7 +404,7 @@
    "nome": "sassafrás-brasileiro",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
@@ -398,7 +413,7 @@
    "nome": "sassafrás-funcho",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
@@ -407,7 +422,7 @@
    "nome": "casca-preciosa",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319: RJ e SP"
     }
    ]
@@ -416,7 +431,7 @@
    "nome": "pau-funcho",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
@@ -425,7 +440,7 @@
    "nome": "canela-mulungu",
    "citacoes": [
     {
-     "fonte": 531,
+     "fonte": 532,
      "local": "PDF p. 319"
     }
    ]
