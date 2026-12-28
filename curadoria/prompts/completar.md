@@ -15,7 +15,7 @@ Seu lote está em `curadoria/completar/lotes.json`. Para cada planta há um doss
 Prioridade: o que impede a ficha de aparecer (foto, `luz`, `porte_m`, `suporte`, `rega`, conforme o tipo); depois `rega` e `rega_quando`, `pets`, `calcada`, `crescimento`, `vaso_ou_chao`, `poda`, meses de flor e fruto, `solo`, `frutifera`, bichos.
 
 ## Regras que mais derrubam propostas
-- A fonte nomeia a espécie ou um sinônimo que a Flora leva a ela. Gênero, planta parecida e nome popular sozinho não valem.
+- A fonte nomeia a espécie ou um sinônimo que a Flora leva a ela. Gênero, planta parecida e nome popular sozinho não valem. Em página de fora, confira na Flora se o sinônimo que ela usa leva mesmo a esta espécie.
 - `rega`: a fonte fala de regar ou da água que a planta cultivada pede. "Tolera seca", clima, habitat úmido e rega de viveiro não bastam.
 - `crescimento`: a fonte usa a palavra (lento, médio, rápido) ou dá altura por ano. Nada de deduzir de "pioneira".
 - `poda`: a fonte fala de podar esta espécie. "Rebrota" não basta. `leve` aparece no site como "só poda leve"; `drastica` diz que ela aguenta corte forte.
@@ -26,7 +26,7 @@ Prioridade: o que impede a ficha de aparecer (foto, `luz`, `porte_m`, `suporte`,
 - Bichos: a lista completa, com o nome científico, e se a ave come o fruto ou visita a flor. A planta pode estar só na tabela de um artigo: abra a tabela.
 - Bicho sem espécie nem gênero ("songbirds", "insetos") não entra; "borboletas visitam as flores" entra assim, dito que a espécie não foi identificada. Ninho não é alimento. Inseto que só passa voando não conta.
 - Global Biotic Interactions não basta: ela conta como interação os zeros de tabelas de artigos (Fricke e Svenning 2020). Abra a tabela original.
-- Meses por etiqueta de herbário: conte os coletores de cada mês antes de propor (a mesma equipe vale um) e só proponha se formarem uma época; dois meses soltos ficam de fora.
+- Meses por etiqueta de herbário: conte os coletores de cada mês antes de propor (a mesma equipe vale um) e só proponha se formarem uma época; dois meses soltos ficam de fora, e um só plantio não dá a época da espécie.
 - Altura de corte de gramado não é `poda`; altura de flora não é porte em cultivo; página de cultivar não fala pela espécie se a página da espécie diz outra coisa.
 - Resumo de resultado de busca não é fonte: abra a página.
 

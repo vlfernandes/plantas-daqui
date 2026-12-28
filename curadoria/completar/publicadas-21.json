@@ -1,0 +1,491 @@
+{
+ "propostas": [
+  {
+   "slug": "mandioca",
+   "campo": "pets",
+   "valor": "toxica",
+   "citacoes": [
+    {
+     "fonte_id": "msd-vet-cianeto-animais",
+     "local": "tabela \"Cyanogenic Glycoside–Containing Plants of Veterinary Importance\": Manihot esculenta (cassava) entre as plantas que liberam cianeto; o texto trata de cianeto em animais, com ruminantes mais sensíveis e cães também afetados"
+    },
+    {
+     "fonte_id": "camara-2014-cianogenicas-nordeste",
+     "local": "seção Manihot spp (PDF p. 8): animais se intoxicam ao comer as folhas ou as raízes sem o tempo de descanso; M. esculenta é a espécie mais conhecida do grupo"
+    },
+    {
+     "fonte_id": "mandioca-manipueira-ovinos-silva-2017",
+     "local": "Resumo e Introdução: manipueira (líquido da raiz crua prensada) altamente tóxica para ovinos logo depois de feita; citada por 27 de 67 produtores como a maior causa de intoxicação de animais na região, em bovinos, ovinos, jumentos, porcos e galinhas"
+    },
+    {
+     "fonte_id": "mandioca-dieta-caes-kamalu-1991",
+     "local": "p. 365, Resumo: cães alimentados por 14 semanas com dieta à base de farinha de mandioca (gari) tiveram hemorragia, necrose e fibrose no pâncreas; não testa a planta crua"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Manipueira é altamente tóxica para ovinos se ingerida logo após a produção; cães com dieta de gari tiveram hemorragia e necrose no pâncreas.",
+   "nota": "O dano em cães veio de farinha usada como base da comida por 14 semanas, não de mordida na planta. Não foi achado caso de cão ou gato que comeu a planta. A ficha já tem alerta para animais. Ausente das listas da ASPCA e do MSD, segundo a nota da ficha.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido, com base trocada: entra o MSD Veterinário, que lista a espécie entre as plantas com cianeto de importância veterinária. O estudo em cães é de farinha, não da planta crua. Nenhum caso achado em cão ou gato que comeu a planta; NC State só fala de pessoas."
+  },
+  {
+   "slug": "mandioca",
+   "campo": "floracao_meses",
+   "valor": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mandioca-florescimento-souza-ufrb-2018",
+     "local": "p. 89-90 (PDF p. 98-99), Tabela 1: 1.032 variedades em Cruz das Almas, BA; florescimento intenso de agosto a dezembro (8, 9, 10, 11, 12), com pico em novembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Na maior parte dos casos, o florescimento intenso ocorreu entre agosto e dezembro de 2016.",
+   "nota": "Um só plantio (maio de 2016) e um só lugar; mais da metade das variedades quase não floresceu. A ficha deixou o campo vazio porque depende da variedade e do ambiente: o revisor decide se o dado serve ao leigo.",
+   "revisao": "recusada",
+   "motivo": "Um só plantio (maio de 2016) e um só lugar; 555 das 1.032 variedades não deram flor e a época depende da idade da planta. A ficha já deixou o campo vazio porque varia com a variedade e o ambiente, e o motivo continua valendo."
+  },
+  {
+   "slug": "mandioca",
+   "campo": "frutificacao_meses",
+   "valor": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mandioca-florescimento-souza-ufrb-2018",
+     "local": "p. 89-90 (PDF p. 98-99), Tabela 1: variedades com frutos em setembro (130), outubro (173), novembro (510), dezembro (357), janeiro (278) e fevereiro (117), de 1.032"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "O maior número de genótipos com frutos (510) foi observado em novembro de 2016, junto com o pico das flores.",
+   "nota": "Corte nosso: meses com mais de 10% das variedades com fruto; nos outros, 35 ou menos. Mesma ressalva da floração.",
+   "revisao": "recusada",
+   "motivo": "Um só plantio (maio de 2016) e um só lugar; 555 das 1.032 variedades não deram flor e a época depende da idade da planta. A ficha já deixou o campo vazio porque varia com a variedade e o ambiente, e o motivo continua valendo. O corte de 10% também é dedução."
+  },
+  {
+   "slug": "topete-de-cardeal",
+   "campo": "rega_quando",
+   "valor": "Regue fundo e deixe um intervalo entre uma rega e outra.",
+   "citacoes": [
+    {
+     "fonte_id": "fagro-udelar-calliandra-tweediei",
+     "local": "p. 2, Riego y calidad agua: regas profundas e espaçadas, sem deixar a água acumular"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Riegos profundos espaciados, no dejar que se acumule el agua.",
+   "nota": "A linha está no quadro das fases de produção (viveiro), que também trata da condução da planta.",
+   "revisao": "recusada",
+   "motivo": "A linha está na tabela de fases de produção (viveiro), entre crescimento da muda e transporte; rega de viveiro não basta."
+  },
+  {
+   "slug": "topete-de-cardeal",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-calliandra-tweediei",
+     "local": "seção Pruning: grupo de poda 1; poda para conter só se cultivada em estufa"
+    },
+    {
+     "fonte_id": "rhs-grupos-de-poda",
+     "local": "Pruning group 1, Light pruning: pouca poda, só ramos doentes, danificados, cruzados ou mal dirigidos"
+    },
+    {
+     "fonte_id": "fagro-udelar-calliandra-tweediei",
+     "local": "p. 2, Conducción y poda: poda de formação conforme o uso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pruning group 1: light pruning. / Poda de formación según el destino que se le pretenda dar.",
+   "nota": "Só a RHS dá a intensidade. A página da RHS trata C. guildingii como sinônimo, o que pode misturar outra espécie. Plantas para o Futuro Sul, p. 742, diz \"muito adaptado à poda\", sem o tipo.",
+   "revisao": "recusada",
+   "motivo": "A página da RHS mistura espécies: dá C. guildingii como sinônimo, o nome \"Trinidad flame bush\" e 4 a 8 m de altura. A Flora só leva C. tweediei a C. tweedii, e a monografia de Barneby (NYBG) trata C. guildingii como outra espécie. Sem ela, ninguém dá a intensidade, e \"só poda leve\" contraria \"muito adaptado à poda\" (Plantas para o Futuro Sul, p. 742)."
+  },
+  {
+   "slug": "topete-de-cardeal",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "poa-smamus-ornamentais-logradouros-2024",
+     "local": "p. 9, tabela de espaçamento: Calliandra tweedii em cercas-vivas ou sebes, 50 a 60 cm entre mudas"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 742-743: serve bem para cercas-vivas e espaços pequenos; usada como ornamental em várias cidades; arbusto para pequenos e médios espaços"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Cercas-vivas ou sebes, 50 a 60 cm entre mudas em linha. / Patio/Container Plants.",
+   "nota": "Chão tem Porto Alegre e Plantas para o Futuro Sul (p. 742-743); vaso, só a RHS, que trata C. guildingii como sinônimo. Se o revisor não aceitar a RHS, fica \"chao\".",
+   "revisao": "corrigida",
+   "motivo": "A página da RHS mistura espécies: dá C. guildingii como sinônimo, o nome \"Trinidad flame bush\" e 4 a 8 m de altura. A Flora só leva C. tweediei a C. tweedii, e a monografia de Barneby (NYBG) trata C. guildingii como outra espécie. Sem ela não há fonte para vaso; o chão tem duas fontes."
+  },
+  {
+   "slug": "esponjinha",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "poa-smamus-ornamentais-logradouros-2024",
+     "local": "p. 9, tabela de espaçamento: Calliandra brevipes em cercas-vivas ou sebes, 50 a 60 cm entre mudas"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 742: C. selloi (= C. brevipes) serve bem para cercas-vivas e espaços pequenos"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Calliandra tweedii e Calliandra brevipes: cercas-vivas ou sebes, 50 a 60 cm entre mudas em linha.",
+   "nota": "Vaso: nenhuma fonte aceita achada, só loja.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "canudo-de-pito",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-escallonia-bifida",
+     "local": "seção Pruning: grupo de poda 9"
+    },
+    {
+     "fonte_id": "rhs-grupos-de-poda",
+     "local": "Pruning group 9, Late-flowering evergreen shrubs: precisa de pouca poda, leve, só para tirar ramos feios; cita Escallonia"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pruning group 9: they need little pruning. Prune lightly removing unsightly shoots as required.",
+   "nota": "As duas páginas são da RHS: uma fonte só. A época dada (meio ao fim da primavera) é da Inglaterra e não deve ir para o site.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "canudo-de-pito",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-pampa-ornamentais",
+     "local": "p. 140 impressa (PDF p. 141): indicada para uso isolado, em conjuntos ou em cercas vivas"
+    },
+    {
+     "fonte_id": "rhs-escallonia-bifida",
+     "local": "Suggested planting locations and garden types: Flower borders and beds, Wall-side Borders"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "É indicada para uso tanto isoladamente quanto para a formação de conjuntos ou cercas vivas.",
+   "nota": "Uso em jardim; a fonte não escreve \"chão\". Vaso: nada sobre a espécie.",
+   "revisao": "corrigida",
+   "motivo": "A RHS também indica canteiros e bordas para a espécie, sem vaso: são duas fontes."
+  },
+  {
+   "slug": "erva-baleeira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-pampa-ornamentais",
+     "local": "p. 130 impressa (PDF p. 131), Cordia curassavica: pode ser usada em jardins, em agrupamentos e cercas vivas"
+    },
+    {
+     "fonte_id": "nparks-cordia-curassavica",
+     "local": "Landscape Uses: Hedge / Screening, Parks & Gardens, Small Gardens"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Pode ser utilizado em jardins para compor agrupamentos e cercas vivas.",
+   "nota": "A cartilha da Unimontes (2025) parece indicar vaso de 30 cm de fundo, visto só em resultado de busca; o site pede verificação de robô e não foi aberto. Se o dono abrir, pode virar \"ambos\".",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maria-preta",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "p. 38 (PDF): ideal para a construção de jardins com flora melífera"
+    },
+    {
+     "fonte_id": "fnps-varronia-globosa",
+     "local": "Landscaping, Recommended Uses: arbusto de fundo de canteiro (background shrub)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Essa espécie é ideal para a construção de jardins com flora melífera. / Background shrub.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maria-preta",
+   "campo": "borboletas",
+   "valor": [
+    "Siproeta stelenes",
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fnps-varronia-globosa",
+     "local": "Ecology, Wildlife: atrai borboletas, entre elas a \"malachite\" (nome em inglês de Siproeta stelenes); dado da Flórida"
+    },
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "p. 38 (PDF): borboletas visitam as flores, sem dizer a espécie"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Attracts butterflies including malachite, atala, and daggerwinds.",
+   "nota": "Dado da Flórida, com nomes populares em inglês; os científicos são correspondência nossa. A atala (Eumaeus atala) ficou fora por não ser do Brasil. Aqui, Machado 2010 e o guia MMA (p. 38) só dizem que borboletas visitam as flores, sem espécie.",
+   "revisao": "corrigida",
+   "motivo": "\"Malachite\" é Siproeta stelenes (Florida Museum), nome sem ambiguidade. Marpesia sai: a fonte escreve \"daggerwinds\", sem gênero. Entra o guia MMA, que diz que borboletas visitam as flores no Brasil."
+  },
+  {
+   "slug": "moleque-duro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "p. 39 (PDF), Varronia leucocephala: pode ser utilizada em jardins de flora melífera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pode ser utilizada em jardins de flora melífera.",
+   "nota": "A fonte diz jardim, não chão. Vaso: nada achado.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "marmeleiro",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores de vez em quando; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "dutra-2017-visitantes-croton-blanchetianus",
+     "local": "Resumo e Tabela 1, p. 69: duas espécies de Lepidoptera não identificadas nas flores, visitantes ocasionais que tiram néctar (Cuité, PB, mar-abr/2016)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Insetos da ordem Lepidoptera também podem ser considerados visitantes ocasionais e pilhadores de néctar.",
+   "nota": "O resumo da fonte usa a palavra \"borboletas\".",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mofumbo",
+   "campo": "solo",
+   "valor": [
+    "fértil",
+    "arenoso",
+    "argiloso"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 82 (marcador do texto), Ocorrência: solos arenosos férteis e argilosos na morraria calcária"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Freqüente, cerradão, mata semidecídua, solos arenosos férteis, argilosos na morraria calcária.",
+   "nota": "É o solo onde a planta nasce no Pantanal, não recomendação de cultivo; mesmo critério da ficha pombeiro-vermelho.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "pombeiro-vermelho",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Plantas do Pantanal p. 83 e buscas na web: nada de cultivo. Sazima et al. 2001 (28 aves nas flores) segue fechado na Springer"
+  },
+  {
+   "slug": "mofumbo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "Plantas para o Futuro NE, guia MMA, Useful Tropical Plants e buscas; pets fica vazio pelo gênero; estudo em ratas (Afr. J. Biotechnol.) não abriu"
+  },
+  {
+   "slug": "erva-baleeira",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "NParks só diz que pode virar cerca viva; a tese da UNESP 2017 fala de corte de colheita, não de poda; Useful Tropical Plants não tem dado sobre comer o fruto"
+  },
+  {
+   "slug": "erva-baleeira",
+   "campos": [
+    "rega_quando",
+    "poda"
+   ],
+   "onde": "embrapa fora do ar: Embrapa Pantanal, Folder 84 (erva-baleeira)"
+  },
+  {
+   "slug": "maria-preta",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "IRC, FNPS, Useful Tropical Plants e buscas; a FNPS diz que aves comem o fruto, sem nomear nenhuma"
+  },
+  {
+   "slug": "moleque-duro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "guia MMA, Useful Tropical Plants, Machado 2010 e buscas"
+  },
+  {
+   "slug": "canudo-de-pito",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS, Trees and Shrubs Online, Useful Tropical Plants e buscas; borboletas e beija-flores só em loja"
+  },
+  {
+   "slug": "marmeleiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "buscas; estudo de corte da Embrapa é de Croton sonderianus"
+  },
+  {
+   "slug": "pinhao-bravo",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "buscas; toxicidade achada só em outras Jatropha"
+  },
+  {
+   "slug": "mandioca",
+   "campos": [
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Useful Tropical Plants, tese da UFRB 2018 e buscas; nenhuma diz se o fruto se come"
+  },
+  {
+   "slug": "esponjinha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "cartilha de Porto Alegre, UNIVATES e buscas; cuidados só em loja ou de outras Calliandra"
+  },
+  {
+   "slug": "caliandra-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Guia Embrapa Cerrado p. 198 e buscas; nada sobre a espécie"
+  },
+  {
+   "slug": "balao-chines",
+   "campos": [
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks, RHS e buscas; visitantes só em outras Calliandra"
+  },
+  {
+   "slug": "topete-de-cardeal",
+   "campos": [
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "RHS, Faculdade de Agronomia do Uruguai, Cardoso 2007 (uma só borboleta, não identificada); base HOSTS recusou acesso"
+  },
+  {
+   "slug": "planta-moeda",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Guia Embrapa Cerrado p. 202 e uma busca; o plantio ali é de restauração, não de jardim"
+  },
+  {
+   "slug": "mimosa-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Guia Embrapa Cerrado p. 222 e uma busca"
+  }
+ ],
+ "erros_vistos": []
+}
