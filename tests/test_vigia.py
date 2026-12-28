@@ -263,3 +263,13 @@ def test_cli_links_quebrados_sai_10(tmp_path):
     fj = Path(args[3])
     fj.write_text(json.dumps([{"id": i, "url": "https://" + i} for i in ("aspca-plantas", "sp-arborizacao", "embrapa-x")]))
     assert cli.main(args + ["--links"], get=get) == 10
+
+
+def test_pagina_com_trecho_ignora_menu_e_avisa_se_o_trecho_sumir():
+    url = "https://dou/p"
+    f = FonteVigiada(id="p", url=url, metodo="pagina", desde="resolve:", ate="Este conteúdo não substitui")
+    pagina = "<p>{menu}</p><p>resolve: Art. 1º {corpo}</p><p>Este conteúdo não substitui o certificado</p>"
+    marca = lambda **k: checar(f, lambda u, c=False: Resp(texto=pagina.format(**k)))
+    assert marca(menu="Menu", corpo="Araucaria EN") == marca(menu="Mega-menu", corpo="Araucaria EN")
+    assert marca(menu="Menu", corpo="Araucaria EN") != marca(menu="Menu", corpo="Araucaria CR")
+    assert "trecho" in checar(f, lambda u, c=False: Resp(texto="<p>em manutenção</p>"))["erro"]

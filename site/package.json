@@ -12,9 +12,11 @@
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",
-    "verificar": "node ../scripts/verificar_build.mjs dist"
+    "verificar": "node ../scripts/verificar_build.mjs dist",
+    "uso": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "mapshaper": "^0.8.25",
     "vitest": "^5.1.2"
   },

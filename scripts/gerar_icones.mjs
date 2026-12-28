@@ -1,5 +1,5 @@
-// Gera os ícones do site a partir de site/src/lib/marca.mjs: favicon.svg, favicon.ico (48 px) e
-// apple-touch-icon.png (180 px, fundo de papel). Só precisa rodar se o símbolo mudar.
+// Gera os ícones do site a partir de site/src/lib/marca.mjs: favicon.svg, favicon.ico (48 px),
+// icone-192.png (o Google pede mais de 48 px) e apple-touch-icon.png (180 px, fundo de papel). Só precisa rodar se o símbolo mudar.
 // Uso: node scripts/gerar_icones.mjs
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -38,6 +38,7 @@ try {
   cabeca.writeUInt32LE(p48.length, 14);
   cabeca.writeUInt32LE(22, 18);
   writeFileSync(join(publico, 'favicon.ico'), Buffer.concat([cabeca, p48]));
+  writeFileSync(join(publico, 'icone-192.png'), png(quadrado, 192, '00000000'));
   const papel = '<rect x="-9" y="-9" width="66" height="66" fill="#e2ebf0"/>';
   writeFileSync(join(publico, 'apple-touch-icon.png'), png(svgMarca({ viewBox: '-9 -9 66 66', fundo: papel }), 180, 'e2ebf0ff'));
 } finally {

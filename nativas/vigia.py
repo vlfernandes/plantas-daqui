@@ -28,6 +28,8 @@ class FonteVigiada:
     fonte: str | None = None  # id em fontes.yaml que as fichas citam, se diferente de `id`
     nome: str = ""
     nota: str = ""
+    desde: str | None = None  # `pagina`: só conta o texto entre `desde` e `ate`, para menu novo não virar alarme
+    ate: str | None = None
 
     @property
     def fonte_id(self) -> str:
@@ -131,7 +133,12 @@ def checar(fonte: FonteVigiada, get: Callable) -> Marca:
             achou = re.search(r'packageId="[^"]*/v(\d+(?:\.\d+)*)"', r.text)
             return {"versao": achou.group(1)} if achou else _erro("versão não encontrada no EML")
         if fonte.metodo == "pagina":
-            return {"hash": _sha(normalizar_texto(r.text))}
+            texto = normalizar_texto(r.text)
+            a = texto.find(fonte.desde) if fonte.desde else 0
+            b = texto.find(fonte.ate, a) if fonte.ate and a >= 0 else len(texto)
+            if a < 0 or b < 0:
+                return _erro("o trecho vigiado não está mais na página")
+            return {"hash": _sha(texto[a:b])}
         if fonte.metodo == "json":
             try:
                 return {"hash": _sha(json.dumps(json.loads(r.text), sort_keys=True, ensure_ascii=False))}

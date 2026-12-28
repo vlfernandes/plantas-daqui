@@ -1,42 +1,82 @@
 name: Publicar site
 
+# Em pedido de mudança (PR): roda todas as checagens e não publica.
+# Em main: roda de novo e só publica se tudo passar.
 on:
   push:
+    branches: [main]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: site-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  build:
+  dados:
+    name: Fichas e regras
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e ".[dev]"
+      - run: python scripts/validar_fichas.py
+      - run: python -m pytest -q
+
+  codigo:
+    name: Código do site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+
+  build:
+    name: Montagem e uso no celular
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       # Variáveis do repositório (Settings > Secrets and variables > Actions > Variables)
       SITE_URL: ${{ vars.SITE_URL }}
       BASE_PATH: ${{ vars.BASE_PATH }}
     steps:
       - uses: actions/checkout@v7
-      # A action constrói e envia o artefato numa única etapa; por isso a
-      # verificação de páginas-chave e tamanho (<= 600 MB) roda dentro do
-      # build-cmd, antes do upload. Se falhar, nada é publicado.
+      # A action constrói e envia o artefato numa única etapa; por isso as conferências
+      # (páginas-chave, tamanho e o uso real no Chrome) rodam dentro do build-cmd, antes do envio.
       - uses: withastro/action@v6
         with:
           path: site
           node-version: 24
-          build-cmd: npm run build && npm run verificar
+          build-cmd: npm run build && npm run verificar && npm run uso
 
   deploy:
-    needs: build
+    name: Publicar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [dados, codigo, build]
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

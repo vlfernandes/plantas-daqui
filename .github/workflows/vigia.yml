@@ -1,10 +1,11 @@
 name: Vigia de fontes
 
 # Só olha: roda scripts/vigiar_fontes.py (HTTP puro, sem modelo de linguagem) e, se alguma fonte mudou,
-# abre uma issue com o relatório. Nunca faz commit nem push. Segunda 12:00 UTC = 9h de Brasília.
+# abre uma issue com o relatório. Nunca faz commit nem push. Segunda, 8h37 de Brasília: o GitHub atrasa ou pula
+# tarefas marcadas para a hora cheia, por isso o minuto quebrado.
 on:
   schedule:
-    - cron: "0 12 * * 1"
+    - cron: "37 11 * * 1"
   workflow_dispatch:
     inputs:
       links:

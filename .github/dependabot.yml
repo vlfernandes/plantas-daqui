@@ -1,0 +1,22 @@
+# Uma vez por mês, um pedido só com as atualizações pequenas do site e outro com as das Actions.
+# Versão nova grande (major) não entra sozinha: é decidida à mão.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /site
+    schedule:
+      interval: monthly
+    groups:
+      site:
+        patterns: ["*"]
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
