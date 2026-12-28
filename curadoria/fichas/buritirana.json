@@ -125,9 +125,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "monaco-mauritiella-armata",
+        "local": "texto, cultivo: fast growing"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -259,9 +264,16 @@
     "confianca": "sem_dados"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Guaruba guarouba (ararajuba)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "vilarta-2024-ararajuba-dieta",
+        "local": "Tabela 1 (PDF p. 4): fruto e semente de Mauritiella armata, 8 sessões de alimentação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -300,8 +312,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: abertas todas as fontes citadas (PPF CO, PPF NE, Ávila 2022, Souza 2022, PACSOA, ASPCA, MSD); nenhum valor mudou e nada foi rebaixado. Ajustes: resumo (entrou a altura; saiu 'onde poucas plantas vão bem', sem fonte) e texto das citações de floração e solo. pets: ASPCA (cães e gatos) e MSD sem a espécie, o gênero, os sinônimos ou os nomes populares; na ASPCA as palmeiras verdadeiras (Arecaceae/Palmae) só aparecem como não tóxicas; no MSD as 'palmeiras' tóxicas são cicadáceas. luz: sol_pleno tem três fontes; meia_sombra só o PPF CO (citando Motta 2013), por isso uma_fonte. DIVERGENTE: porte_m — nenhum manual de arborização urbana traz a espécie; 20 m é altura na natureza (PPF CO: cerca de 20 m; Ávila 2022: até 20 m); PPF NE dá 2–10 m como usual e 20 m como exceção; PACSOA, troncos de cerca de 15 m. Mantido o maior, por cautela. DIVERGENTE: floracao_meses — Ávila 2022 (MG): abr–out em 2016, contínua em 2016/17, pico em out/2018; PPF NE: fev–ago (Drude 1881). DIVERGENTE: frutificacao_meses — PPF NE: ago–dez (Drude 1881); PPF CO: fim do inverno (Lorenzi 2010); Ávila 2022 (MG): irregular, com concentração em dez–jan; Souza 2022 colheu frutos em novembro no TO. DIVERGENTE: solo — PPF CO diz que tolera inundação por longos períodos; PPF NE, por curtos períodos; as duas pedem solo sempre úmido. crescimento sem_dados: PPF CO e PACSOA dizem 'vigoroso' depois de estabelecida, sem classificar a velocidade. propagacao: PPF CO (citando FAO 1986) cita também 'pequenos brotos', sem dizer o método; não entrou como divisao. vaso_ou_chao: vaso só para planta jovem. aves sem_dados: PPF CO cita só peixes grandes, anta e queixada. abelhas sem_dados: Paz et al. 2021 (PMC8042744) dá polinização por besouros; a polinização por abelhas citada em Ávila 2022 é de M. aculeata, outra espécie. Não consta em ameacadas.csv; PPF NE (p. 1172) a dá como pouco preocupante. Nenhuma das fontes consultadas a cita como invasora. Fotos: as cinco abertas; mostram a planta, são CC BY e vêm de observações com o nome aceito (grau pesquisa) no iNaturalist. | Auditoria de risco (23/12/2026): alertas e resumo: saiu o conselho de plantar longe de passagens e crianças e de usar luvas, que as fontes não dão (o PPF CO só pede cautela no manuseio). pets mantido: busca sem indício de toxicidade na espécie ou no gênero.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: abertas todas as fontes citadas (PPF CO, PPF NE, Ávila 2022, Souza 2022, PACSOA, ASPCA, MSD); nenhum valor mudou e nada foi rebaixado. Ajustes: resumo (entrou a altura; saiu 'onde poucas plantas vão bem', sem fonte) e texto das citações de floração e solo. pets: ASPCA (cães e gatos) e MSD sem a espécie, o gênero, os sinônimos ou os nomes populares; na ASPCA as palmeiras verdadeiras (Arecaceae/Palmae) só aparecem como não tóxicas; no MSD as 'palmeiras' tóxicas são cicadáceas. luz: sol_pleno tem três fontes; meia_sombra só o PPF CO (citando Motta 2013), por isso uma_fonte. DIVERGENTE: porte_m — nenhum manual de arborização urbana traz a espécie; 20 m é altura na natureza (PPF CO: cerca de 20 m; Ávila 2022: até 20 m); PPF NE dá 2–10 m como usual e 20 m como exceção; PACSOA, troncos de cerca de 15 m. Mantido o maior, por cautela. DIVERGENTE: floracao_meses — Ávila 2022 (MG): abr–out em 2016, contínua em 2016/17, pico em out/2018; PPF NE: fev–ago (Drude 1881). DIVERGENTE: frutificacao_meses — PPF NE: ago–dez (Drude 1881); PPF CO: fim do inverno (Lorenzi 2010); Ávila 2022 (MG): irregular, com concentração em dez–jan; Souza 2022 colheu frutos em novembro no TO. DIVERGENTE: solo — PPF CO diz que tolera inundação por longos períodos; PPF NE, por curtos períodos; as duas pedem solo sempre úmido. crescimento sem_dados: PPF CO e PACSOA dizem 'vigoroso' depois de estabelecida, sem classificar a velocidade. propagacao: PPF CO (citando FAO 1986) cita também 'pequenos brotos', sem dizer o método; não entrou como divisao. vaso_ou_chao: vaso só para planta jovem. aves sem_dados: PPF CO cita só peixes grandes, anta e queixada. abelhas sem_dados: Paz et al. 2021 (PMC8042744) dá polinização por besouros; a polinização por abelhas citada em Ávila 2022 é de M. aculeata, outra espécie. Não consta em ameacadas.csv; PPF NE (p. 1172) a dá como pouco preocupante. Nenhuma das fontes consultadas a cita como invasora. Fotos: as cinco abertas; mostram a planta, são CC BY e vêm de observações com o nome aceito (grau pesquisa) no iNaturalist. | Auditoria de risco (23/12/2026): alertas e resumo: saiu o conselho de plantar longe de passagens e crianças e de usar luvas, que as fontes não dão (o PPF CO só pede cautela no manuseio). pets mantido: busca sem indício de toxicidade na espécie ou no gênero. | Completar (28/12/2026): rega_quando, crescimento, aves.",
   "nomes_populares": [
     {
       "nome": "buriti",
@@ -401,5 +413,19 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Mantenha a terra em volta das raízes sempre úmida: ela não tolera seca.",
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "PDF p. 1174: não tolera seca; o solo em torno das raízes deve ser mantido sempre úmido"
+      },
+      {
+        "fonte_id": "monaco-mauritiella-armata",
+        "local": "texto, cultivo: solo mantido sempre úmido"
+      }
+    ],
+    "confianca": "confirmado"
+  }
 }

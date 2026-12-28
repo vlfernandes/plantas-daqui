@@ -1,0 +1,803 @@
+{
+ "propostas": [
+  {
+   "slug": "butia-jatai",
+   "campo": "rega_quando",
+   "valor": "Bem enraizado, aguenta seca, mas cresce mais rápido com rega de tempos em tempos no calor seco.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-butia-yatay",
+     "local": "texto, cultivo: bem enraizada resiste a períodos secos, mas cresce mais rápido com rega periódica onde o verão é longo, quente e seco"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Well rooted it resists to dry periods, but grows faster if periodically irrigated",
+   "nota": "Fonte de fora do Brasil; não citei estação do ano.",
+   "revisao": "corrigida",
+   "motivo": "A fonte não manda regar: diz que aguenta seca e cresce mais rápido com rega periódica. Texto ajustado a isso."
+  },
+  {
+   "slug": "jucara",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-euterpe-edulis",
+     "local": "Plant Care: Water Preference, Moderate Water; Cultivation: gosta de solo úmido e bem drenado"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Moderate Water",
+   "nota": "A Monaco Nature Encyclopedia pede solo sempre úmido, o que poderia ser lido como muita água; fiquei com a classe dita pela NParks e pus a terra úmida em rega_quando.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jucara",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida, mas bem drenada.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-euterpe-edulis",
+     "local": "texto, cultivo: solos drenados, ricos em matéria orgânica, ácidos, mantidos sempre úmidos"
+    },
+    {
+     "fonte_id": "nparks-euterpe-edulis",
+     "local": "Cultivation: gosta de água; solo úmido, mas bem drenado"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "draining soils rich of organic substance, acidic, kept constantly humid",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "acaizeiro",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida: o açaizeiro não aguenta períodos de seca.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-euterpe-oleracea",
+     "local": "texto, cultivo: solo sempre úmido, pois não suporta períodos secos"
+    },
+    {
+     "fonte_id": "nparks-euterpe-oleracea",
+     "local": "Cultivation: precisa de água constante, em solo úmido e bem drenado"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "constantly humid, as it does not bear periods of dryness",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "acaizeiro",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-euterpe-oleracea",
+     "local": "Plant Growth Rate: Moderate; Growth Form: moderately fast-growing"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant Growth Rate: Moderate",
+   "nota": "Cultivo em Singapura. Plantas para o Futuro Norte (p. 310) diz crescimento inicial lento, e Shanley (p. 169) traz 5 metros por ano; a classe média fica entre os dois.",
+   "revisao": "recusada",
+   "motivo": "O campo ficou vazio porque as fontes não se conciliam (PPF Norte: inicial lento; Shanley: 5 m por ano). A classe de Singapura não resolve o conflito."
+  },
+  {
+   "slug": "buritirana",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra em volta das raízes sempre úmida: ela não tolera seca.",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 1174: não tolera seca; o solo em torno das raízes deve ser mantido sempre úmido"
+    },
+    {
+     "fonte_id": "monaco-mauritiella-armata",
+     "local": "texto, cultivo: solo mantido sempre úmido"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Não é tolerante à seca e o solo em torno de suas raízes deve ser mantido sempre úmido",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "buritirana",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-mauritiella-armata",
+     "local": "texto, cultivo: fast growing"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Fast growing, requires full sun or at the most, slight shade",
+   "nota": "Plantas para o Futuro Centro-Oeste e PACSOA dizem só vigorosa depois de estabelecida, o que combina.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bacabinha",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-oenocarpus-mapora",
+     "local": "texto, cultivo: adulta suporta períodos secos, embora goste de solo sempre úmido e drenado"
+    },
+    {
+     "fonte_id": "pacsoa-oenocarpus-mapora",
+     "local": "seção Culture: lugar úmido e bem drenado; parece razoavelmente tolerante à seca"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "it bears the full sun as well as dry periods, even if it loves constantly humid soils",
+   "nota": "As fontes não usam as palavras pouca, média ou muita: a classe vem de gostar de terra úmida e suportar seca.",
+   "revisao": "recusada",
+   "motivo": "Classe deduzida: as duas fontes falam de terra úmida e de aguentar seca, nenhuma de quanto regar. O que dizem fica em rega_quando."
+  },
+  {
+   "slug": "bacabinha",
+   "campo": "rega_quando",
+   "valor": "Prefere terra sempre úmida e bem drenada; adulta, aguenta períodos secos.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-oenocarpus-mapora",
+     "local": "texto, cultivo: gosta de solo sempre úmido, desde que drenado; adulta suporta períodos secos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "loves constantly humid soils, provided they are draining",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "licuri",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-syagrus-coronata",
+     "local": "texto, cultivo: resiste a longos períodos de seca, mas cresce mais rápido com rega regular em clima de estação seca longa e quente"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "resists long periods of drought, but grows faster if regularly watered",
+   "nota": "Sobrevive com pouca água; a classe média é a da planta bem cuidada, como já se fez na ficha do acumã com frase igual da mesma enciclopédia.",
+   "revisao": "corrigida",
+   "motivo": "A Mônaco fala de rega regular em cultivo e sustenta média. O PPF Nordeste só fala de seca e umidade do solo, base já recusada na auditoria: saiu, e a confiança caiu."
+  },
+  {
+   "slug": "licuri",
+   "campo": "rega_quando",
+   "valor": "Aguenta seca longa, mas cresce mais rápido com rega regular no tempo quente e seco.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-syagrus-coronata",
+     "local": "texto, cultivo: resiste à seca longa; cresce mais rápido com rega regular; não suporta água parada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "grows faster if regularly watered",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "acuma",
+   "campo": "rega_quando",
+   "valor": "Aguenta seca curta, mas cresce mais rápido com rega regular quando faz muito calor.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-syagrus-flexuosa",
+     "local": "texto, cultivo: suporta seca curta; cresce mais rápido com irrigação regular sob temperatura alta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "bears short drought periods, but grows faster if regularly irrigated",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "carnauba",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 433: usada no paisagismo de cidades nordestinas, em praças, jardins e arborização urbana"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "amplamente utilizada no paisagismo de muitas cidades nordestinas, em praças, jardins",
+   "nota": "Nenhuma fonte fala em vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "buriti",
+   "campo": "rega",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "pacsoa-mauritia-flexuosa",
+     "local": "seção Culture: sol pleno e muita água (DIVERGENTE: a NParks, de Singapura, classifica como água moderada)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Full sun, and lots of water",
+   "nota": "DIVERGENTE: a NParks (Singapura) classifica como Moderate Water. Fiquei com muita porque a fonte fala do cultivo e a planta é de brejo.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: a PACSOA fala de cultivo, não de hábitat. A divergência com a NParks passou para a citação."
+  },
+  {
+   "slug": "buriti",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "PDF p. 263 (p. 262 impressa): bastante ornamental, pode ser cultivado no paisagismo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "bastante ornamental, podendo ser cultivado no paisagismo",
+   "nota": "A frase é de paisagismo, não de jardim de casa. Nenhuma fonte fala em vaso.",
+   "revisao": "recusada",
+   "motivo": "A frase só diz que pode ser usado no paisagismo; não fala de jardim, canteiro, quintal nem pomar. Nos outros capítulos sobre o buriti também não achei."
+  },
+  {
+   "slug": "bacabeira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 402 (p. 401 impressa), Partes usadas: a planta inteira é usada no paisagismo, em praças, jardins, ruas e avenidas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A planta inteira tem uso no paisagismo e, especialmente na arborização de praças, jardins, ruas e avenidas",
+   "nota": "A frase vale para as bacabas do capítulo em conjunto. Não a usei para calçada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bacabinha",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 402 (p. 401 impressa), Partes usadas: a planta inteira é usada no paisagismo, em praças, jardins, ruas e avenidas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A planta inteira tem uso no paisagismo e, especialmente na arborização de praças, jardins, ruas e avenidas",
+   "nota": "A frase vale para as bacabas do capítulo em conjunto. Não a usei para calçada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pataua",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 387 (p. 386 impressa), Partes usadas: usada no paisagismo, arborizando casas, ruas e praças"
+    },
+    {
+     "fonte_id": "shanley-frutiferas-amazonia",
+     "local": "cap. Patauá, PDF p. 204: agricultores têm essas palmeiras plantadas a pleno sol nos quintais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "pode ser usada no paisagismo arborizando casas, ruas e praças",
+   "nota": "Não a usei para calçada: descreve uso, não recomenda para passeio.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; acrescentada prova direta de plantio em quintal. Uma fonte só, porque o PPF Norte cita a mesma autora."
+  },
+  {
+   "slug": "buritirana",
+   "campo": "aves",
+   "valor": [
+    "Guaruba guarouba (ararajuba)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "vilarta-2024-ararajuba-dieta",
+     "local": "Tabela 1 (PDF p. 4): fruto e semente de Mauritiella armata, 8 sessões de alimentação"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "* Mauritiella armata Fr, sd 8 145 1.8",
+   "nota": "Aves reintroduzidas e soltas no Parque do Utinga, em Belém.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "butia-jatai",
+   "campos": [
+    "suporte",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada para a espécie"
+  },
+  {
+   "slug": "caranda",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada direto; a cartilha de Limeira a lista entre palmeiras, não para calçada"
+  },
+  {
+   "slug": "carnauba",
+   "campos": [
+    "rega",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "pets"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: NParks diz água moderada, já recusada antes; corte de folha é extrativismo, não poda"
+  },
+  {
+   "slug": "carnauba",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "embrapa fora do ar: Comunicado Técnico 178 (Opsiphanes invirae)"
+  },
+  {
+   "slug": "jacitara",
+   "campos": [
+    "rega",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada para a espécie; capítulo da Springer não abriu"
+  },
+  {
+   "slug": "jacitara",
+   "campos": [
+    "frutifera"
+   ],
+   "onde": "Sturtevant 1919 diz que o fruto é comestível, mas a Useful Tropical Plants diz não conhecer uso; não preenchi"
+  },
+  {
+   "slug": "jucara",
+   "campos": [
+    "calcada",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: Limeira e Santa Maria listam entre palmeiras, não para calçada"
+  },
+  {
+   "slug": "acaizeiro",
+   "campos": [
+    "suporte",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: só poda de touceira em açaizal, que é manejo de lavoura"
+  },
+  {
+   "slug": "acai-solteiro",
+   "campos": [
+    "rega",
+    "suporte",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: só lugar úmido; fontes de crescimento divergem"
+  },
+  {
+   "slug": "acai-solteiro",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "Rocha 2025 (Plants 14: 2439) só dá famílias, principalmente Halictidae; o artigo original de 1997 não abriu"
+  },
+  {
+   "slug": "buriti",
+   "campos": [
+    "calcada",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada para a espécie"
+  },
+  {
+   "slug": "buritirana",
+   "campos": [
+    "suporte",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada para a espécie"
+  },
+  {
+   "slug": "bacabeira",
+   "campos": [
+    "rega",
+    "calcada",
+    "poda",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: PACSOA só fala em lugar úmido e drenado"
+  },
+  {
+   "slug": "pataua",
+   "campos": [
+    "suporte",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada direto; uso em ruas descrito, sem falar de calçada"
+  },
+  {
+   "slug": "bacabinha",
+   "campos": [
+    "calcada",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada direto; uso em ruas descrito, sem falar de calçada"
+  },
+  {
+   "slug": "coco-catole",
+   "campos": [
+    "suporte",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada para a espécie"
+  },
+  {
+   "slug": "licuri",
+   "campos": [
+    "calcada",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: uso em ruas descrito no Plantas para o Futuro Nordeste (PDF p. 1208), sem falar de calçada"
+  },
+  {
+   "slug": "acuma",
+   "campos": [
+    "suporte",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, NParks, Monaco, PACSOA, OpenAlex e web: nada para a espécie; só aves em geral"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "jucara",
+   "campo": "vaso_ou_chao",
+   "problema": "A ficha diz só chão; a enciclopédia de Mônaco diz que também vai em vaso, em área aberta e interior claro.",
+   "fonte": "monaco-euterpe-edulis",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 179 (Aspectos ecológicos, agronômicos e silviculturais: cultivada a céu aberto em fundo de quintal, jardins e bordas de mata)"
+    },
+    {
+     "fonte_id": "monaco-euterpe-edulis",
+     "local": "texto, cultivo: exemplar isolado ou grupos em parques e jardins; também em vaso, em espaços abertos e interiores claros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "acaizeiro",
+   "campo": "aves",
+   "problema": "Incompleto: falta a ararajuba, ave da região de origem da planta.",
+   "fonte": "vilarta-2024-ararajuba-dieta",
+   "valor": [
+    "Turdus rufiventris (sabiá-laranjeira)",
+    "Turdus amaurochalinus (sabiá-poca)",
+    "Turdus flavipes (sabiá-una)",
+    "Turdus albicollis (sabiá-coleira)",
+    "Penelope obscura (jacuaçu)",
+    "Ramphastos dicolorus (tucano-de-bico-verde)",
+    "Ramphastos vitellinus (tucano-de-bico-preto)",
+    "Pyrrhura frontalis (tiriba-de-testa-vermelha)",
+    "Brotogeris tirica (periquito-rico)",
+    "Trogon viridis (surucuá-de-barriga-amarela)",
+    "Myiozetetes similis (bentevizinho-de-penacho-vermelho)",
+    "Tangara seledon (saíra-sete-cores)",
+    "Pitangus sulphuratus (bem-te-vi)",
+    "Megarynchus pitangua (neinei)",
+    "Elaenia flavogaster (guaracava-de-barriga-amarela)",
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Guaruba guarouba (ararajuba)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "tiberio-2016-acai-mata-atlantica",
+     "local": "Results, Table 1: 12 espécies de aves comendo frutos de E. oleracea plantada no PE Carlos Botelho, SP (Penelope obscura, Pyrrhura frontalis, Brotogeris tirica, Trogon viridis, Ramphastos vitellinus, R. dicolorus, Myiozetetes similis, Turdus flavipes, T. rufiventris, T. amaurochalinus, T. albicollis, Tangara seledon)"
+    },
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "objeto atlantic_frugivory do pacote atlanticr (data/atlantic_frugivory.rda), plant_species = Euterpe oleracea: 7 registros (IDs 6447–6453), todos de Alves 2008, litoral de SP, planta marcada como exótica — Turdus amaurochalinus, T. flavipes, T. rufiventris, Elaenia flavogaster, Megarynchus pitangua, Thraupis sayaca, Pitangus sulphuratus; conferido em 20/12/2026"
+    },
+    {
+     "fonte_id": "vilarta-2024-ararajuba-dieta",
+     "local": "Tabela 1 (PDF p. 4): fruto e semente de Euterpe oleracea, 79 sessões de alimentação"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "bacabeira",
+   "campo": "aves",
+   "problema": "Incompleto: só há nomes populares; o artigo traz a ararajuba comendo flor e fruto.",
+   "fonte": "vilarta-2024-ararajuba-dieta",
+   "valor": [
+    "tucano",
+    "papagaio",
+    "jacu",
+    "Guaruba guarouba (ararajuba)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "shanley-frutiferas-amazonia",
+     "local": "Bacaba (Cymerys), p. 180 (PDF p. 182), Caça: tucano, papagaio e jacu também gostam de bacaba"
+    },
+    {
+     "fonte_id": "ppf-norte-bacaba",
+     "local": "p. 402 impressa (p. 9 do PDF): aves como tucanos, papagaios e jacus consomem os frutos (cita Cymerys, 2005)"
+    },
+    {
+     "fonte_id": "vilarta-2024-ararajuba-dieta",
+     "local": "Tabela 1 (PDF p. 4): flor e fruto de Oenocarpus bacaba, 5 sessões de alimentação"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota": "uma_fonte: PPF Norte repete Cymerys (Shanley), e a ararajuba só está em Vilarta."
+  },
+  {
+   "slug": "buriti",
+   "campo": "aves",
+   "problema": "Incompleto: falta a ararajuba.",
+   "fonte": "vilarta-2024-ararajuba-dieta",
+   "valor": [
+    "Orthopsittaca manilata (maracanã-do-buriti)",
+    "Ara ararauna (arara-canindé)",
+    "Anodorhynchus hyacinthinus (arara-azul)",
+    "Amazona aestiva (papagaio)",
+    "Thraupis palmarum (sanhaço-do-coqueiro)",
+    "Schistochlamys melanopis (sanhaço-de-coleira)",
+    "Cyanocorax cristatellus (gralha-do-campo)",
+    "Gnorimopsar chopi (graúna)",
+    "Caracara plancus (carcará)",
+    "Porzana albicollis (sanã-carijó)",
+    "jacu (espécie não identificada)",
+    "aracuã (espécie não identificada)",
+    "Guaruba guarouba (ararajuba)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "cap. 5 Ornamentais, Mauritia flexuosa (Pimenta et al.), p. 1023 impressa (PDF p. 1024): aves que comem os frutos (lista com Ara manilata = Orthopsittaca manilata, arara-canindé, arara-azul, papagaio, sanhaços, gralha-do-campo, graúna, carcará, sanã-carijó); p. 1024: O. manilata é especialista em frutos maduros de buriti"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 92, ficha Mauritia flexuosa: dispersão por mamíferos e araras"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 229 do PDF, verbete Mauritia vinifera (sinônimo), 'buriti': fruto é alimento de araras e roedores, que o disseminam"
+    },
+    {
+     "fonte_id": "shanley-frutiferas-amazonia",
+     "local": "cap. Buriti, p. 186 impressa (PDF p. 188), Caça: o jacu e o aracuã comem as flores do buritizeiro"
+    },
+    {
+     "fonte_id": "ppf-norte-buriti",
+     "local": "p. 1219–1220 impressas: pássaros frugívoros dispersam as sementes; maracanã-do-buriti associada aos buritizais"
+    },
+    {
+     "fonte_id": "vilarta-2024-ararajuba-dieta",
+     "local": "Tabela 1 (PDF p. 4): Mauritia flexuosa, 7 sessões de alimentação; come a flor e descasca o fruto oleoso"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "buriti",
+   "campo": "abelhas",
+   "problema": "Incompleto: a ficha só traz o gênero Trigona; a tese identifica cinco abelhas que coletam pólen.",
+   "fonte": "mendes-2013-polinizacao-buriti",
+   "valor": [
+    "Trigona spp. (abelhas sem ferrão)",
+    "Trigona fulviventris",
+    "Melipona flavolineata",
+    "Partamona cf. cupira",
+    "Plebeia minima",
+    "Apis mellifera (abelha-europeia, africanizada)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "cap. 5 Ornamentais, Mauritia flexuosa (Pimenta et al.), p. 1022 impressa (PDF p. 1023): abelhas do gênero Trigona são as principais visitantes das flores femininas e masculinas no Brasil Central"
+    },
+    {
+     "fonte_id": "mendes-2013-polinizacao-buriti",
+     "local": "Anexo 1, família Apidae, p. 88 impressa (PDF p. 89): as cinco coletam pólen nas flores (Barreirinhas, MA)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "caranda",
+   "campo": "aves",
+   "problema": "Incompleto: falta o aracuã-do-pantanal, que come o fruto.",
+   "fonte": "ragusa-netto-2015-aracua",
+   "valor": [
+    "Brotogeris chiriri (periquito-de-encontro-amarelo)",
+    "Nandayus nenday (= Aratinga nenday; periquito-de-cabeça-preta)",
+    "araras (espécies não identificadas)",
+    "Ortalis canicollis (aracuã-do-pantanal)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ragusa-netto-fecchio-2006-psitacideos",
+     "local": "Results, Parrot food resource use (e Tabela 2): frutos de C. alba foram alimento importante de Brotogeris chiriri e Nandayus nenday durante a cheia (mata ciliar do rio Miranda, MS)"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 228 do PDF (p. 230 impressa), verbete Copernicia alba (=C. australis), 'carandá', 'carandeiro', Utilização: fruto é alimento de periquitos e araras, dispersores (só nomes populares)"
+    },
+    {
+     "fonte_id": "ragusa-netto-2015-aracua",
+     "local": "Tabela 1: come a polpa do fruto de Copernicia alba em maio (10 aves, 1% dos registros); texto: na passagem da cheia para a seca"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "caranda",
+   "campo": "abelhas",
+   "problema": "A ficha não nomeia a abelha; o artigo identifica pólen da planta em cargas e mel de Apis mellifera.",
+   "fonte": "larroquette-2025-melitofilas-chaco",
+   "valor": [
+    "Apis mellifera (abelha-europeia, africanizada)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 228 do PDF (p. 230 impressa), verbete Copernicia alba (=C. australis), 'carandá', 'carandeiro', Utilização: apícola (pólen)"
+    },
+    {
+     "fonte_id": "embrapa-bp91-apicolas-pantanal",
+     "local": "p. 18, Tabela 1: carandá na lista de espécies apícolas do Pantanal (compilação que usa Pott & Pott 1994; conta como a mesma fonte)"
+    },
+    {
+     "fonte_id": "larroquette-2025-melitofilas-chaco",
+     "local": "Tabela 1 (PDF p. 5): Copernicia alba nas cargas de pólen da primavera e no mel"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "carnauba",
+   "campo": "abelhas",
+   "problema": "Incompleto: falta a Apis mellifera, que coleta o pólen.",
+   "fonte": "reis-2009-flora-apis-paramoti",
+   "valor": [
+    "abelhas nativas (espécies não identificadas)",
+    "Apis mellifera (abelha-europeia, africanizada)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "PDF p. 11 (págs. impressas 20–21), Carnaubeira: flores oferecem néctar e pólen e atraem principalmente abelhas nativas; floração na estação seca"
+    },
+    {
+     "fonte_id": "reis-2009-flora-apis-paramoti",
+     "local": "PDF p. 61–62 (Tabela 2) e p. 67 (Tabela 5): pólen de Copernicia prunifera na dieta de Apis mellifera, de setembro a novembro (Paramoti, CE)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota": "uma_fonte: cada fonte sustenta um item diferente da lista."
+  },
+  {
+   "slug": "jucara",
+   "campo": "luz",
+   "problema": "A ficha diz só meia-sombra; três fontes de cultivo dizem que adulta também vai a sol pleno. A muda continua precisando de sombra.",
+   "fonte": "nparks-euterpe-edulis",
+   "valor": [
+    "meia_sombra",
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 706 (PDF p. 708), Características silviculturais: espécie esciófila, não tolera sol direto quando jovem, precisa de sombreamento temporário de intensidade média; plantio a pleno sol não é viável; mudas de até 3 anos não suportam sombra excessiva nem sol direto"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 480, ficha Euterpe edulis — Plantio: tolerância à sombra: sim"
+    },
+    {
+     "fonte_id": "dorneles-2013-euterpe-abelhas",
+     "local": "p. 48 (PDF p. 2), Introdução: ocupa o estrato médio da floresta e é tolerante à sombra"
+    },
+    {
+     "fonte_id": "nparks-euterpe-edulis",
+     "local": "Light Preference: Semi-Shade, Full Sun; Cultivation: nova, prefere sombra parcial; aguenta sol pleno à medida que amadurece"
+    },
+    {
+     "fonte_id": "monaco-euterpe-edulis",
+     "local": "texto, cultivo: sol pleno ou sombra leve, esta sobretudo quando nova"
+    },
+    {
+     "fonte_id": "pacsoa-euterpe-edulis",
+     "local": "seção Culture: sol filtrado quando nova; aguenta sol pleno ao amadurecer (frase quase igual à da NParks; não conta em separado)"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 179: palmeiras a céu aberto em quintais e jardins dão mais cachos; no dossel, recebem muita luz do sol"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  }
+ ]
+}

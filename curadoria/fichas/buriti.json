@@ -83,9 +83,14 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "muita",
+    "citacoes": [
+      {
+        "fonte_id": "pacsoa-mauritia-flexuosa",
+        "local": "seção Culture: sol pleno e muita água (DIVERGENTE: a NParks, de Singapura, classifica como água moderada)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 20.0,
@@ -239,15 +244,24 @@
   },
   "abelhas": {
     "valor": [
-      "Trigona spp. (abelhas sem ferrão)"
+      "Trigona spp. (abelhas sem ferrão)",
+      "Trigona fulviventris",
+      "Melipona flavolineata",
+      "Partamona cf. cupira",
+      "Plebeia minima",
+      "Apis mellifera (abelha-europeia, africanizada)"
     ],
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "cap. 5 Ornamentais, Mauritia flexuosa (Pimenta et al.), p. 1022 impressa (PDF p. 1023): abelhas do gênero Trigona são as principais visitantes das flores femininas e masculinas no Brasil Central"
+      },
+      {
+        "fonte_id": "mendes-2013-polinizacao-buriti",
+        "local": "Anexo 1, família Apidae, p. 88 impressa (PDF p. 89): as cinco coletam pólen nas flores (Barreirinhas, MA)"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "aves": {
     "valor": [
@@ -262,7 +276,8 @@
       "Caracara plancus (carcará)",
       "Porzana albicollis (sanã-carijó)",
       "jacu (espécie não identificada)",
-      "aracuã (espécie não identificada)"
+      "aracuã (espécie não identificada)",
+      "Guaruba guarouba (ararajuba)"
     ],
     "citacoes": [
       {
@@ -284,6 +299,10 @@
       {
         "fonte_id": "ppf-norte-buriti",
         "local": "p. 1219–1220 impressas: pássaros frugívoros dispersam as sementes; maracanã-do-buriti associada aos buritizais"
+      },
+      {
+        "fonte_id": "vilarta-2024-ararajuba-dieta",
+        "local": "Tabela 1 (PDF p. 4): Mauritia flexuosa, 7 sessões de alimentação; come a flor e descasca o fruto oleoso"
       }
     ],
     "confianca": "confirmado"
@@ -325,8 +344,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte, sem mudança de valor: porte_m, crescimento, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, abelhas, aves, alertas, resumo, tipo e nome. ppf-norte-buriti conferido no texto do mesmo livro na biblioteca (plantas-futuro-norte.txt, p. 1215–1221 impressas); embrapa-viveiro-cerrado-2016 (p. 92 impressa) e ppf-centro-oeste-alimenticias (p. 115 e 117) conferidos baixando os PDFs das URLs registradas. pets: listas ASPCA (cães e gatos) e página do Manual MSD Vet baixadas de novo em 21/12/2026 — Mauritia/buriti ausentes; nenhuma Palmae/Arecaceae na parte de tóxicas (as 'palms' tóxicas são cicadáceas, Dracaena e Schefflera); gênero sem parente tóxico conhecido; sem_relatos mantido. MUDOU luz: uma_fonte → confirmado, com Pott & Pott 1994 (p. 229 do PDF: 'não se propaga na sombra'), que concorda com Shanley (adulto precisa de sol). MUDOU rega: uma_fonte → confirmado, com Shanley (prefere áreas alagadas; muda tolera solo alagado), fonte distinta de PPF Norte/Nordeste (mesmo grupo, Ferreira et al., contados como uma). Pott & Pott tratam M. vinifera como espécie separada ('a da Amazônia é M. flexuosa'); os PPF Norte, Nordeste e Centro-Oeste dão M. vinifera como sinônimo, então o verbete foi aceito para esta espécie. DIVERGENTE: luz — Guia de Recomposição do Cerrado (p. 92) marca 'tolerância à sombra: sim'; Shanley explica que só a muda aguenta sombra, por isso meia_sombra não entrou. DIVERGENTE: porte_m — nenhum manual de arborização urbana cobre a espécie (calcada-especies.csv sem buriti; plano de arborização de Palmas e de Goiânia indisponíveis nas URLs encontradas), então vale a altura na natureza: 20 m (PPF C-O Alimentícias p. 257; PPF Nordeste p. 193 repete Martins 2012); outras fontes: 20–25 m (PPF Norte p. 1215), cerca de 25 m (PPF C-O Ornamentais p. 1020), até 30 m (Recomposição Cerrado p. 92), 20–35 m (Shanley p. 181), 5–15 m (Pott & Pott, Pantanal). DIVERGENTE: floracao_meses — nov–abr no Brasil Central (PPF C-O Ornamentais p. 1022, usado); mar–mai no Cerrado (PPF C-O Alimentícias p. 262); set–dez em Belém e abr–out no Acre (Shanley p. 182); jul–set no Pantanal (Pott & Pott). DIVERGENTE: frutificacao_meses — fev–jun no Cerrado (manual de viveiro Embrapa, usado); coleta de sementes jul–fev (Recomposição Cerrado p. 92 e tabela de atributos); dispersão out–jul no Brasil Central (PPF C-O p. 1022); jan–jul em Belém e frutos maduros mar–out no Acre (Shanley p. 182); ago–jan no Pantanal (Pott & Pott); 'quase o ano todo' no Cerrado (PPF C-O p. 262). abelhas: PPF Norte (p. 1219) diz que as flores dão pólen e não néctar e que besouros são os principais polinizadores; Recomposição (p. 92) diz 'abelhas, besouros'. aves: jacu e aracuã (Shanley) comem flores, não frutos; nomes sem espécie na fonte. Ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026. Invasora: nenhum relato encontrado em busca web (apenas cultivada como exótica em Singapura, sem relato de invasão). Fotos: as 5 do iNaturalist (cc-by) conferidas, todas mostram a palmeira; vieram com o nome aceito (sem sinônimo). Nenhuma fonte nova registrada.\nAuditoria de risco (23/12/2026): rega muita → sem_dados: as fontes descrevem o hábitat (brejos, água o ano todo), não a rega; a necessidade de solo úmido segue nos alertas e no solo. alertas: saiu 'não cabe em quintal pequeno', que a fonte não diz. pets mantido: busca não achou toxicidade na espécie nem no gênero; extratos do fruto dados a camundongos por 28 dias não foram tóxicos (resumo de congresso, lido no trecho da busca).",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte, sem mudança de valor: porte_m, crescimento, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, abelhas, aves, alertas, resumo, tipo e nome. ppf-norte-buriti conferido no texto do mesmo livro na biblioteca (plantas-futuro-norte.txt, p. 1215–1221 impressas); embrapa-viveiro-cerrado-2016 (p. 92 impressa) e ppf-centro-oeste-alimenticias (p. 115 e 117) conferidos baixando os PDFs das URLs registradas. pets: listas ASPCA (cães e gatos) e página do Manual MSD Vet baixadas de novo em 21/12/2026 — Mauritia/buriti ausentes; nenhuma Palmae/Arecaceae na parte de tóxicas (as 'palms' tóxicas são cicadáceas, Dracaena e Schefflera); gênero sem parente tóxico conhecido; sem_relatos mantido. MUDOU luz: uma_fonte → confirmado, com Pott & Pott 1994 (p. 229 do PDF: 'não se propaga na sombra'), que concorda com Shanley (adulto precisa de sol). MUDOU rega: uma_fonte → confirmado, com Shanley (prefere áreas alagadas; muda tolera solo alagado), fonte distinta de PPF Norte/Nordeste (mesmo grupo, Ferreira et al., contados como uma). Pott & Pott tratam M. vinifera como espécie separada ('a da Amazônia é M. flexuosa'); os PPF Norte, Nordeste e Centro-Oeste dão M. vinifera como sinônimo, então o verbete foi aceito para esta espécie. DIVERGENTE: luz — Guia de Recomposição do Cerrado (p. 92) marca 'tolerância à sombra: sim'; Shanley explica que só a muda aguenta sombra, por isso meia_sombra não entrou. DIVERGENTE: porte_m — nenhum manual de arborização urbana cobre a espécie (calcada-especies.csv sem buriti; plano de arborização de Palmas e de Goiânia indisponíveis nas URLs encontradas), então vale a altura na natureza: 20 m (PPF C-O Alimentícias p. 257; PPF Nordeste p. 193 repete Martins 2012); outras fontes: 20–25 m (PPF Norte p. 1215), cerca de 25 m (PPF C-O Ornamentais p. 1020), até 30 m (Recomposição Cerrado p. 92), 20–35 m (Shanley p. 181), 5–15 m (Pott & Pott, Pantanal). DIVERGENTE: floracao_meses — nov–abr no Brasil Central (PPF C-O Ornamentais p. 1022, usado); mar–mai no Cerrado (PPF C-O Alimentícias p. 262); set–dez em Belém e abr–out no Acre (Shanley p. 182); jul–set no Pantanal (Pott & Pott). DIVERGENTE: frutificacao_meses — fev–jun no Cerrado (manual de viveiro Embrapa, usado); coleta de sementes jul–fev (Recomposição Cerrado p. 92 e tabela de atributos); dispersão out–jul no Brasil Central (PPF C-O p. 1022); jan–jul em Belém e frutos maduros mar–out no Acre (Shanley p. 182); ago–jan no Pantanal (Pott & Pott); 'quase o ano todo' no Cerrado (PPF C-O p. 262). abelhas: PPF Norte (p. 1219) diz que as flores dão pólen e não néctar e que besouros são os principais polinizadores; Recomposição (p. 92) diz 'abelhas, besouros'. aves: jacu e aracuã (Shanley) comem flores, não frutos; nomes sem espécie na fonte. Ameaçada: ausente de ameacadas.csv e da Portaria MMA 1.783/2026. Invasora: nenhum relato encontrado em busca web (apenas cultivada como exótica em Singapura, sem relato de invasão). Fotos: as 5 do iNaturalist (cc-by) conferidas, todas mostram a palmeira; vieram com o nome aceito (sem sinônimo). Nenhuma fonte nova registrada.\nAuditoria de risco (23/12/2026): rega muita → sem_dados: as fontes descrevem o hábitat (brejos, água o ano todo), não a rega; a necessidade de solo úmido segue nos alertas e no solo. alertas: saiu 'não cabe em quintal pequeno', que a fonte não diz. pets mantido: busca não achou toxicidade na espécie nem no gênero; extratos do fruto dados a camundongos por 28 dias não foram tóxicos (resumo de congresso, lido no trecho da busca). | Completar (28/12/2026): rega, aves (corrigido), abelhas (corrigido).",
   "nomes_populares": [
     {
       "nome": "buri",
