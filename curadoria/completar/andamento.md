@@ -2,7 +2,7 @@
 
 Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lote>` → testes → commit.
 
-- Aplicados: publicadas-35, 05 e 20; incompletas-01; publicadas-21; incompletas-04; incompletas-05; publicadas-36; incompletas-03; publicadas-37; incompletas-07; incompletas-06; publicadas-22; incompletas-02
+- Aplicados: publicadas-35, 05 e 20; incompletas-01; publicadas-21; incompletas-04; incompletas-05; publicadas-36; incompletas-03; publicadas-37; incompletas-07; incompletas-06; publicadas-22; incompletas-02; publicadas-23
 - Em revisão: incompletas-08; publicadas-23, 25, 26 e 38
 - Em pesquisa: incompletas-09; publicadas-01, 16 a 19, 24, 27 a 34 e 39
 - A começar: publicadas-02 a 04 e 06 a 15 (árvores e palmeiras)

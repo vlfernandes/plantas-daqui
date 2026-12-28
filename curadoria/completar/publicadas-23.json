@@ -1,0 +1,645 @@
+{
+ "propostas": [
+  {
+   "slug": "malva-vermelha",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "irc-melochia-tomentosa",
+     "local": "Growth Rate: Fast"
+    },
+    {
+     "fonte_id": "fwf-melochia-tomentosa",
+     "local": "texto: planta de crescimento rápido"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Growth Rate: Fast; fast-growing plant",
+   "nota": "Cultivo na Flórida. A SCCF diz \"moderately quick growing\" depois de estabelecida.",
+   "revisao": "corrigida",
+   "motivo": "valor certo; a página da FWF e a do IRC repetem frases e se citam, então contam como uma fonte"
+  },
+  {
+   "slug": "malva-vermelha",
+   "campo": "solo",
+   "valor": [
+    "bem drenado",
+    "arenoso",
+    "calcário"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "irc-melochia-tomentosa",
+     "local": "Soils: solos arenosos ou calcários, úmidos e bem drenados"
+    },
+    {
+     "fonte_id": "fwf-melochia-tomentosa",
+     "local": "texto: solos arenosos ou calcários bem drenados"
+    },
+    {
+     "fonte_id": "sccf-melochia-tomentosa-2026",
+     "local": "texto: solos bem drenados"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Moist well-drained sandy or limestone soils",
+   "nota": "Fontes da Flórida; nada sobre o solo no Brasil.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "malva-vermelha",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "irc-melochia-tomentosa",
+     "local": "Landscape uses: planta de destaque ou exemplar isolado no jardim"
+    },
+    {
+     "fonte_id": "fwf-melochia-tomentosa",
+     "local": "texto: exemplar ou destaque no paisagismo"
+    },
+    {
+     "fonte_id": "sccf-melochia-tomentosa-2026",
+     "local": "texto: melhor em jardins mais afastados do mar"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "accent or specimen shrub",
+   "nota": "Nenhuma fonte fala em vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "malva-vermelha",
+   "campo": "rega",
+   "valor": "pouca",
+   "citacoes": [
+    {
+     "fonte_id": "irc-melochia-tomentosa",
+     "local": "Drought Tolerance: alta; dispensa rega depois de estabelecida"
+    },
+    {
+     "fonte_id": "fox-2022-melochia-tomentosa",
+     "local": "texto: evitar rega demais; plantar junto das espécies de pouca irrigação"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "does not require any supplemental water once established",
+   "nota": "Cultivo na Flórida, onde o verão é chuvoso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "malva-vermelha",
+   "campo": "rega_quando",
+   "valor": "Regue até a planta pegar; depois ela dispensa rega, e água demais apodrece a raiz.",
+   "citacoes": [
+    {
+     "fonte_id": "irc-melochia-tomentosa",
+     "local": "Drought Tolerance: dispensa rega depois de estabelecida"
+    },
+    {
+     "fonte_id": "fox-2022-melochia-tomentosa",
+     "local": "texto: cuidar da rega enquanto as raízes se firmam; excesso causa podridão"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "does not require any supplemental water once established",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "quaresmeira",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade, sem deixar a terra encharcada.",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-fps581",
+     "local": "p. 3, Use and Management: vai bem em solo drenado com rega regular; Pests and Diseases: raiz apodrece em solo molhado demais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "thrive on any well-drained soil when regularly watered",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "quaresmeira",
+   "campo": "frutificacao_meses",
+   "valor": [
+    4,
+    5
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 825, Tabela de atributos: coleta de sementes de abril a maio"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abr.-Maio",
+   "nota": "É o período de coleta de sementes. DIVERGENTE: a CEMIG (2011, p. 107) fala em inverno e verão.",
+   "revisao": "recusada",
+   "motivo": "a fonte dá a época de coletar sementes, e a CEMIG (2011, p. 107) dá fruto no inverno e no verão, não em abril e maio"
+  },
+  {
+   "slug": "quaresma",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade, sem encharcar: água demais apodrece a raiz.",
+   "citacoes": [
+    {
+     "fonte_id": "ifas-tibouchina-urvilleana",
+     "local": "p. 3, Use and Management: rega regular; Pests and Diseases: raiz apodrece em solo molhado demais"
+    },
+    {
+     "fonte_id": "nparks-tibouchina-urvilleana",
+     "local": "Cultivation: evitar excesso de rega, que apodrece a raiz"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Avoid overwatering to prevent root rot",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "gabirobeira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "carnevali-2010-guavira-espacamentos",
+     "local": "PDF p. 19 (impressa 10): mudas transplantadas para canteiros no campo, em Dourados, MS"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "foram transplantadas ao local definitivo, em novembro de 2007",
+   "nota": "Nenhuma fonte fala em vaso para planta adulta.",
+   "revisao": "recusada",
+   "motivo": "canteiro de experimento agrícola não é conselho de plantio"
+  },
+  {
+   "slug": "gabirobeira",
+   "campo": "rega_quando",
+   "valor": "Num plantio de pesquisa em Dourados (MS), a rega era feita uma vez por semana.",
+   "citacoes": [
+    {
+     "fonte_id": "carnevali-2010-guavira-espacamentos",
+     "local": "PDF p. 19 (impressa 10): irrigações semanais por aspersão na fase de campo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "irrigações semanais, utilizando o sistema de aspersão",
+   "nota": "DÚVIDA: é a rotina do experimento, com plantas novas, não um teste de quanta água a planta pede.",
+   "revisao": "recusada",
+   "motivo": "rotina de um experimento com plantas novas, não conselho de rega"
+  },
+  {
+   "slug": "pera-do-cerrado",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 225 impressa (PDF p. 226): plantas em quintais e jardins, como ornamentais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Algumas plantas podem ser encontradas em quintais ou em jardins como plantas ornamentais",
+   "nota": "Nenhuma fonte fala em vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "araca-boi",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "icraf-eugenia-stipitata",
+     "local": "PDF p. 3: crescimento relativamente lento"
+    },
+    {
+     "fonte_id": "quevedo-1995-araza",
+     "local": "PDF p. 25 (impressa 51): crescimento lento, citando Clement 1985"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "relatively slow grower",
+   "nota": "Plantas para o Futuro — Norte (PDF p. 288): começo lento a pleno sol, depois acelera bastante.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "araca-boi",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 290-292: espaçamentos de plantio e manejo do pomar"
+    },
+    {
+     "fonte_id": "quevedo-1995-araza",
+     "local": "PDF p. 22 (impressa 48): cultivado em pomares familiares"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "dentro de los huertos familiares",
+   "nota": "Nenhuma fonte fala em vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "araca-boi",
+   "campo": "rega_quando",
+   "valor": "Se podar na época seca, regue a planta.",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 290 impressa (PDF p. 291): poda na época chuvosa; se feita na seca, irrigar"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "quando efetuada no período seco, as plantas deverão ser irrigadas",
+   "nota": "Só trata da rega depois da poda.",
+   "revisao": "recusada",
+   "motivo": "manejo de pomar, que só trata da rega depois da poda; não diz quando regar a planta"
+  },
+  {
+   "slug": "pitangueira",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-fps202-eugenia-uniflora",
+     "local": "Description — Growth rate: moderate"
+    },
+    {
+     "fonte_id": "nparks-eugenia-uniflora",
+     "local": "Plant Care and Propagation — Plant Growth Rate: Moderate"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Growth rate: moderate",
+   "nota": "DIVERGENTE: Plantas para o Futuro — Nordeste (PDF p. 158) diz crescimento lento; o ICRAF diz que as mudas crescem devagar.",
+   "revisao": "recusada",
+   "motivo": "fontes boas divergem: UF/IFAS e NParks dizem moderado, Plantas para o Futuro Nordeste (p. 157 impressa) diz lento; a revisão anterior já tinha deixado sem dados por isso"
+  },
+  {
+   "slug": "pitangueira",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade, sem encharcar.",
+   "citacoes": [
+    {
+     "fonte_id": "icraf-eugenia-uniflora",
+     "local": "PDF p. 4, Tree management: rega regular, sem excesso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regular watering is necessary, taking care not to overwater",
+   "nota": "Só o ICRAF fala de rega regular.",
+   "revisao": "corrigida",
+   "motivo": "saiu o intervalo de dois a três dias, que vem de experimento de produção de frutos"
+  },
+  {
+   "slug": "pitangueira",
+   "campo": "borboletas",
+   "valor": [
+    "Phocides palemon (a lagarta come as folhas)",
+    "Pseudolycaena marsyas (a lagarta come a planta)",
+    "Euselasia apisaon (a lagarta come a planta)",
+    "Euselasia euboea (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Eugenia uniflora, Brasil: registros 32042, 32032 e 32046 (Phocides palemon), 43199 (Pseudolycaena marsyas), 40454 e 40459 (Euselasia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Phocides palemon — Damage: on leaves — Location: Brazil",
+   "nota": "São lagartas, não visitantes de flor.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "lanterninha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutificacao_meses",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "RHS, Gardeners World, NC State, ASPCA e web: rega só em lojas; a ASPCA não lista a planta; toxicidade só em site comercial e para o gênero"
+  },
+  {
+   "slug": "saca-rolhas",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas"
+   ],
+   "onde": "web e resumos de Silva 2013 (Campinas) e Franceschinelli: só beija-flores e borboletas nas flores; artigo de 2005 no Zenodo recusou acesso"
+  },
+  {
+   "slug": "malva-vermelha",
+   "campos": [
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "IRC, FWF, SCCF, FNPS e web: a SCCF só diz que é fácil podar para reduzir o tamanho, sem dizer a intensidade; NPSOT e wildflower.org recusaram acesso"
+  },
+  {
+   "slug": "vassourinha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web, HOSTS e Xavier 2024 (UFMG): nada da espécie nesses campos"
+  },
+  {
+   "slug": "canela-de-velho",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "web, HOSTS (nenhum registro), Xavier 2024 e teses de jardins de Cerrado: nada de cultivo; abelhas sem espécie"
+  },
+  {
+   "slug": "quaresmeira",
+   "campos": [
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS FPS-581 diz \"can be trimmed to any size\" e pede poda regular, sem dizer se aguenta corte drástico; NParks, HOSTS e web sem bichos da espécie"
+  },
+  {
+   "slug": "orelha-de-onca",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks (só água moderada), Xavier 2024, jardim de Cerrado do IFB e web: nada da espécie nesses campos"
+  },
+  {
+   "slug": "quaresma",
+   "campos": [
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS ST633 (o fruto não atrai animais), NParks, HOSTS e web: nenhuma espécie"
+  },
+  {
+   "slug": "quaresmeira-branca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web e HOSTS (nenhum registro)"
+  },
+  {
+   "slug": "gabirobeira",
+   "campos": [
+    "rega",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Carnevali 2010 (só rotina de rega), Plantas para o Futuro, HOSTS e web; site do IPÊ fora do ar"
+  },
+  {
+   "slug": "gabiroba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web e HOSTS; documento da UEMS sobre maracanã-nobre em pomares de gabiroba não abriu; UNESP 2024 (anexo 3) lista aves e plantas sem ligar uma à outra"
+  },
+  {
+   "slug": "pera-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro, HOSTS e web"
+  },
+  {
+   "slug": "murta-vermelha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "web e HOSTS (nenhum registro): nada de cultivo"
+  },
+  {
+   "slug": "araca-boi",
+   "campos": [
+    "rega",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro, ICRAF, Quevedo 1995, HOSTS e web; a avaliação de risco do Havaí marca \"não tóxica a animais\", mas sem evidência"
+  },
+  {
+   "slug": "pitangueira",
+   "campos": [
+    "pets"
+   ],
+   "onde": "ASPCA e web: só a diarreia em cães (Morton), que já está nos alertas"
+  },
+  {
+   "slug": "pitangueira",
+   "campos": [
+    "rega_quando",
+    "crescimento"
+   ],
+   "onde": "embrapa fora do ar: Pitanga (Franzon 2013), doc/976014"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "lanterninha",
+   "campo": "borboletas",
+   "problema": "A ficha diz que as espécies não são identificadas; há registro de lagarta de Antigonus liborius nesta planta, no Brasil.",
+   "fonte": "hosts-nhm-plantas-de-lagartas",
+   "valor": [
+    "borboletas (espécies não identificadas nas fontes)",
+    "Antigonus liborius (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "spvs-chaua-2017-ornamentais-araucaria",
+     "local": "PDF p. 5, ficha Lanterninha, Interações com a fauna: flores atraem borboletas"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-callianthe-megapotamica",
+     "local": "Wildlife Value: Attracts butterflies"
+    },
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Abutilon megapotamicum (sinônimo): registro 30066, Antigonus liborius areta, Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "malva-vermelha",
+   "campo": "porte_m",
+   "problema": "Em jardim chega a 2,4–3 m segundo três entidades da Flórida; 1,5 m vem de etiquetas de plantas na natureza. DÚVIDA: quem revisou antes escolheu 1,5 de propósito.",
+   "fonte": "fwf-melochia-tomentosa",
+   "valor": 3,
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-melochia-tomentosa",
+     "local": "altura anotada em cerca de 500 etiquetas: metade até 1 m e três quartos até 1,5 m; é planta na natureza, não em cultivo"
+    },
+    {
+     "fonte_id": "fnps-melochia-tomentosa",
+     "local": "altura: 8–10 pés"
+    },
+    {
+     "fonte_id": "fwf-melochia-tomentosa",
+     "local": "texto: 8–10 pés de altura e largura"
+    },
+    {
+     "fonte_id": "sccf-melochia-tomentosa-2026",
+     "local": "texto: 8–10 pés; fácil de podar para ficar menor"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": false,
+   "motivo": "As fontes da Flórida dizem mesmo 2,4 a 3 m, mas a revisão anterior já conhecia esse dado (FNPS) e ficou em 1,5 m pelas etiquetas do Brasil. As novas só o repetem, e a FWF diz que as plantas de lá vieram de Porto Rico e do Texas."
+  },
+  {
+   "slug": "vassourinha",
+   "campo": "vaso_ou_chao",
+   "problema": "A ficha diz só chão; um artigo da UFMG recomenda também vasos e jardineiras. DÚVIDA: é indicação de potencial, com plantas coletadas na natureza, sem teste em vaso.",
+   "fonte": "xavier-2024-campo-rupestre-jardins",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 278, Plantio: por mudas, em recomposição da vegetação"
+    },
+    {
+     "fonte_id": "xavier-2024-campo-rupestre-jardins",
+     "local": "PDF p. 15-16, Figura 7: indicada para vasos, jardineiras e bordaduras a pleno sol"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "quaresmeira",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: em Dourados (MS), as abelhas coletadas nas flores foram de três outras espécies.",
+   "fonte": "brizola-bonacina-2012-abelhas-quaresmeira",
+   "valor": [
+    "Bombus morio (mamangava)",
+    "Apis mellifera (abelha-africanizada)",
+    "Trigona spinipes (irapuá)",
+    "Tetragonisca angustula (jataí)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "unicamp-pibic-tibouchina-2013",
+     "local": "resumo B0472 (restinga de Ubatuba, SP)"
+    },
+    {
+     "fonte_id": "brizola-bonacina-2012-abelhas-quaresmeira",
+     "local": "resumo: quase 300 abelhas coletadas nas flores em Dourados, MS"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "murta-vermelha",
+   "campo": "aves",
+   "problema": "A ficha diz que as espécies não são identificadas; em Uberlândia (MG), oito aves foram vistas comendo os frutos.",
+   "fonte": "silva-aves-frugivoras-cerrado-ufu",
+   "valor": [
+    "Diopsittaca nobilis (maracanã-pequena), come o fruto",
+    "Elaenia cristata (guaracava-de-topete-uniforme), come o fruto",
+    "Tyrannus melancholicus (suiriri), come o fruto",
+    "Turdus leucomelas (sabiá-barranco), come o fruto",
+    "Saltator maximus (tempera-viola), come o fruto",
+    "Saltator similis (trinca-ferro), come o fruto",
+    "Thraupis sayaca (sanhaço-cinzento), come o fruto",
+    "Thraupis palmarum (sanhaço-do-coqueiro), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "oliveira-if-eugenia-punicifolia-germinacao",
+     "local": "resumo (p. única): pode ser usada como fonte de alimento para abelhas e aves"
+    },
+    {
+     "fonte_id": "silva-aves-frugivoras-cerrado-ufu",
+     "local": "PDF p. 24-25, Tabela 2, coluna E (Eugenia punicifolia): aves que comeram os frutos, Uberlândia, MG; a Tabela 3 confirma 8 espécies"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "araca-boi",
+   "campo": "poda",
+   "problema": "A ficha diz leve, mas uma revisão colombiana diz que aceita qualquer poda, até rente ao chão, e rebrota muito rápido.",
+   "fonte": "quevedo-1995-araza",
+   "valor": "drastica",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "cap. 5 Alimentícias, Eugenia stipitata (Ferreira e Gentil), p. 289-290 (PDF p. 290-291): tolera bem podas; recomenda poda de formação (ramos inferiores; redução de porte após 3 m) e poda de limpeza a cada 6-12 meses"
+    },
+    {
+     "fonte_id": "quevedo-1995-araza",
+     "local": "PDF p. 30 (impressa 56): aceita todo tipo de poda, até rente ao solo, citando Galvis e López 1992"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}
