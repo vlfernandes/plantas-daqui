@@ -257,9 +257,18 @@
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      8,
+      9,
+      10
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-maxillaria-picta",
+        "local": "fruto em etiquetas de coletores diferentes: agosto (4), setembro (3) e outubro (4); ES, MG e SC"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -308,6 +317,6 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente (24/12/2026). RHS, NParks, NC State, Monaco, SciELO, ASPCA e MSD reabertos; licença e grau de pesquisa das fotos conferidos no GBIF e fotos olhadas. MUDOU: nome e arquivo, floracao_meses (era sem_dados) e resumo. NOME: \"pintora-brasileira\" não é da Flora: só existe no iNaturalist (táxon 883948), onde qualquer usuário põe nomes; o catálogo o copiou de lá (curadoria/nomes-coletados.json) e o GBIF repete. Nem os dados da Flora, nem as etiquetas brasileiras, nem a busca na web o trazem. Ficou o científico; o nome continua valendo na busca do site. NOME CIENTÍFICO: a Flora do Brasil aceita Maxillaria picta e trata Brasiliorchis picta como sinônimo; a RHS também. FLORAÇÃO: etiquetas de herbário brasileiras com flor, pelo menos dois coletores por mês; são datas de coleta, não estudo de época. Março ficou de fora: só um coletor seguro. O pico é de junho a setembro; nos outros meses são poucas etiquetas, de lugares diferentes. FOTOS: a 301214340 não está no GBIF; licença (CC BY-SA) e grau de pesquisa conferidos na API do iNaturalist. ABELHAS: do artigo só o resumo, que nomeia as abelhas Meliponini como polinizadoras. ALERTAS: nenhuma fonte dá aviso; fora da lista de ameaçadas. PETS: orquídeas só entre as não tóxicas da ASPCA; busca sem caso de intoxicação."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (24/12/2026). RHS, NParks, NC State, Monaco, SciELO, ASPCA e MSD reabertos; licença e grau de pesquisa das fotos conferidos no GBIF e fotos olhadas. MUDOU: nome e arquivo, floracao_meses (era sem_dados) e resumo. NOME: \"pintora-brasileira\" não é da Flora: só existe no iNaturalist (táxon 883948), onde qualquer usuário põe nomes; o catálogo o copiou de lá (curadoria/nomes-coletados.json) e o GBIF repete. Nem os dados da Flora, nem as etiquetas brasileiras, nem a busca na web o trazem. Ficou o científico; o nome continua valendo na busca do site. NOME CIENTÍFICO: a Flora do Brasil aceita Maxillaria picta e trata Brasiliorchis picta como sinônimo; a RHS também. FLORAÇÃO: etiquetas de herbário brasileiras com flor, pelo menos dois coletores por mês; são datas de coleta, não estudo de época. Março ficou de fora: só um coletor seguro. O pico é de junho a setembro; nos outros meses são poucas etiquetas, de lugares diferentes. FOTOS: a 301214340 não está no GBIF; licença (CC BY-SA) e grau de pesquisa conferidos na API do iNaturalist. ABELHAS: do artigo só o resumo, que nomeia as abelhas Meliponini como polinizadoras. ALERTAS: nenhuma fonte dá aviso; fora da lista de ameaçadas. PETS: orquídeas só entre as não tóxicas da ASPCA; busca sem caso de intoxicação. | Completar (28/12/2026): frutificacao_meses."
 }

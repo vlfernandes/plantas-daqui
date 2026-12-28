@@ -1,0 +1,511 @@
+{
+  "propostas": [
+    {
+      "slug": "catleia-intermedia",
+      "campo": "rega_quando",
+      "valor": "Não deixe a planta seca por muito tempo.",
+      "citacoes": [
+        {
+          "fonte_id": "aos-cattleya-intermedia",
+          "local": "texto de cultivo: em estufa, não deixar as plantas secas por muito tempo; presa a tronco ou placa, precisa de rega frequente"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "not letting the plants stay dry for too long",
+      "nota": "É conselho para cultivo em estufa; no canteiro coberto só com tela, a fonte conta com a chuva.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "laelia-purpurata",
+      "campo": "rega_quando",
+      "valor": "Não deixe a planta seca por muito tempo em nenhuma época do ano.",
+      "citacoes": [
+        {
+          "fonte_id": "scos-2020-cattleya-purpurata",
+          "local": "notas da palestra: rega farta no verão, menos no inverno, e nunca seca por muito tempo em qualquer época"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "They should not be dry for very long at any time of the year",
+      "nota": "A fonte (Califórnia) pede menos água no inverno; ficou fora da frase por ser estação de fora do Brasil.",
+      "revisao": "corrigida",
+      "motivo": "A fonte só pede rega farta no verão e menos água no inverno; \"com fartura\" sem estação dizia mais que ela. Ficou só o que vale o ano todo."
+    },
+    {
+      "slug": "rainha-do-cerrado",
+      "campo": "rega_quando",
+      "valor": "Regue no fim do dia, quando a planta absorve melhor a água.",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 960 (PDF p. 961): as regas devem ocorrer sempre no final do dia, com os estômatos abertos"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "as regas devem sempre ocorrer no final do dia",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "chuva-de-ouro",
+      "campo": "rega_quando",
+      "valor": "Deixe passar um tempo seco entre as regas: é melhor que manter sempre molhada.",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-sul",
+          "local": "p. 745-746: melhor dar períodos secos do que irrigar sempre, o que mata as raízes por asfixia"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "É preferível submeter a planta a períodos secos, do que mantê-la constantemente irrigada",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "chuva-de-ouro",
+      "campo": "crescimento",
+      "valor": "medio",
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-gomesa-flexuosa",
+          "local": "Whole Plant Traits, Growth Rate: Medium"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Growth Rate: Medium",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "epidendro",
+      "campo": "rega_quando",
+      "valor": "Regue uma vez por semana no calor e menos quando esfriar, sem deixar secar por completo.",
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-epidendrum-ibaguense",
+          "local": "Description: rega semanal nos meses quentes e menor nos meses frios; não deixar secar por completo"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "weekly watering during the warmer months and reduced watering in the cooler months",
+      "nota": "Fala de calor e frio, não de estação do calendário.",
+      "revisao": "corrigida",
+      "motivo": "Água parada não entra em rega_quando (já é alerta da ficha); faltava dizer que ela não deve secar por completo, que está na mesma frase da fonte."
+    },
+    {
+      "slug": "epidendro",
+      "campo": "borboletas",
+      "valor": [
+        "borboletas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-epidendrum-ibaguense",
+          "local": "Wildlife Value: borboletas são atraídas pelas flores"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Butterflies are attracted to the flowers",
+      "nota": "Visita à flor. A espécie de borboleta não é dita.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "orquidea-da-praia",
+      "campo": "frutificacao_meses",
+      "valor": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-epidendrum-fulgens",
+          "local": "fruto em etiquetas de coletores diferentes: dezembro (3), janeiro (5), fevereiro (4) e março (4); RS, SC, PR, SP e RJ"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "frutos imaturos verdes; Fruiting (etiquetas de coletores diferentes)",
+      "nota": "Contagem de 28/12/2026. Muitos frutos ainda verdes. Julho tem 3 coletores, novembro 2, maio e agosto 1: ficaram de fora.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "maxillaria-picta",
+      "campo": "frutificacao_meses",
+      "valor": [
+        8,
+        9,
+        10
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-maxillaria-picta",
+          "local": "fruto em etiquetas de coletores diferentes: agosto (4), setembro (3) e outubro (4); ES, MG e SC"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "frutos verdes; cápsulas verdes (etiquetas de coletores diferentes)",
+      "nota": "Contagem de 28/12/2026. Quase sempre fruto ainda verde. Maio, junho e julho têm 2 coletores cada; novembro, janeiro e fevereiro, 1. As coletas da UFJF em setembro e outubro são de pessoas, anos e lugares diferentes: não são a mesma equipe.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "trevo-roxo",
+      "campo": "rega_quando",
+      "valor": "Em vaso, espere a superfície da terra secar antes de regar de novo.",
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-oxalis-triangularis",
+          "local": "Description: em vaso, deixar a superfície secar entre as regas"
+        },
+        {
+          "fonte_id": "nybg-oxalis-triangularis",
+          "local": "Water and Humidity: regar bem, sem água no prato, e deixar o solo secar entre as regas"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "allow the surface to dry between waterings",
+      "nota": "As duas fontes mandam diminuir a água se a planta perder as folhas e entrar em repouso.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "trevo-roxo",
+      "campo": "crescimento",
+      "valor": "medio",
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-oxalis-triangularis",
+          "local": "Whole Plant Traits, Growth Rate: Medium"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Growth Rate: Medium",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "trevo-roxo",
+      "campo": "borboletas",
+      "valor": [
+        "borboletas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-oxalis-triangularis",
+          "local": "Description e Wildlife Value: as flores atraem borboletas"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "its flowers attract butterflies",
+      "nota": "Visita à flor. A página também traz a etiqueta \"crystal skipper butterfly\", sem dizer a relação; não usada.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "peperomia",
+      "campo": "rega_quando",
+      "valor": "Regue bem e deixe a terra secar antes de regar de novo.",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-peperomia-obtusifolia",
+          "local": "Cultivation: regar a fundo e deixar o solo secar antes da próxima rega"
+        },
+        {
+          "fonte_id": "nparks-peperomia-obtusifolia-variegata",
+          "local": "Cultivation: deixar o solo secar antes de regar de novo, contra a podridão da raiz (página da 'Variegata')"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Water the soil thoroughly, but allow the soil to dry before re-watering",
+      "nota": "As duas páginas são do mesmo órgão: uma fonte.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "erva-de-jabuti",
+      "campo": "floracao_meses",
+      "valor": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-peperomia-pellucida",
+          "local": "etiquetas que falam em flor, por coletores diferentes: março (5), abril (5), maio (5), junho (4), julho (6) e agosto (6); do Norte ao Sul"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "flores esverdeadas; em plena floração (etiquetas de coletores diferentes)",
+      "nota": "Contagem de 28/12/2026, lidas as etiquetas inteiras. Fora: janeiro com 3 coletores (um em área plantada); fevereiro, setembro, outubro, novembro e dezembro com 1 ou 2. Há espigas o ano todo, sem dizer se em flor ou em fruto.",
+      "revisao": "corrigida",
+      "motivo": "Contadas só as etiquetas que falam em flor (espiga ou inflorescência sem mais nada pode já estar em fruto): época firme de março a agosto; os outros meses têm no máximo 3 coletores."
+    },
+    {
+      "slug": "erva-de-jabuti",
+      "campo": "frutificacao_meses",
+      "valor": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-peperomia-pellucida",
+          "local": "fruto em etiquetas de coletores diferentes: fevereiro (3), março (7), abril (3), maio (9), junho (4), julho (5) e agosto (6); do Norte ao Sul"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "frutos imaturos verdes e maduros marrons (etiquetas de coletores diferentes)",
+      "nota": "Contagem de 28/12/2026. Novembro tem 3 coletores e ficou de fora, separado da época.",
+      "revisao": "corrigida",
+      "motivo": "Os meses se mantêm; a contagem estava alta, com a mesma equipe contada duas vezes."
+    },
+    {
+      "slug": "bacopa",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "nparks-bacopa-monnieri",
+          "local": "Associated Fauna: Bee-Attracting Plant; polinização por animais"
+        },
+        {
+          "fonte_id": "sccf-bacopa-monnieri",
+          "local": "abelhas nativas (da Flórida) e borboletas visitam as flores, ricas em néctar"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "native bees and butterflies frequent its nectar rich flowers",
+      "nota": "A fonte não diz a espécie. Uma etiqueta da Bahia (HUEFS 126163) fala em \"muita Apis\" na área alagada, sem dizer que visitava a flor.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "trevo-roxo",
+      "campo": "poda",
+      "valor": "leve",
+      "citacoes": [
+        {
+          "fonte_id": "mobot-oxalis-triangularis",
+          "local": "Problems: podar e retirar as folhas doentes"
+        },
+        {
+          "fonte_id": "nybg-oxalis-triangularis",
+          "local": "Dormancy care: tirar as folhas mortas quando estiverem bem secas"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Prune and remove diseased foliage",
+      "nota": "Só limpeza de folhas doentes ou mortas; a RHS diz que não precisa de poda. O NYBG não usa a palavra poda: por isso uma_fonte.",
+      "revisao": "recusada",
+      "motivo": "As fontes só falam em tirar folhas doentes ou mortas, o que é limpeza; a RHS diz que não precisa de poda."
+    }
+  ],
+  "nao_achado": [
+    {
+      "slug": "catleia-intermedia",
+      "campos": [
+        "crescimento",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "AOS, RHS (diz que não precisa de poda), SciELO 2018 (reintrodução), Buzatto 2010; etiquetas do GBIF: no máximo 2 coletores com fruto por mês"
+    },
+    {
+      "slug": "catleia-intermedia",
+      "campos": [
+        "abelhas"
+      ],
+      "onde": "Caballero-Villalobos et al. 2017 (doi 10.1016/j.flora.2017.07.014) estudou os polinizadores desta espécie e de C. purpurata; o repositório da UFRGS não abriu. Vale reabrir: a lista de hoje pode estar incompleta"
+    },
+    {
+      "slug": "orquidea-roxa",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "RHS, NC State, Plantas para o Futuro Nordeste, artigos no OpenAlex; etiquetas do GBIF com poucos frutos. A RHS só dá rega por estação do Reino Unido e diz que não precisa de poda"
+    },
+    {
+      "slug": "orquidea-roxa",
+      "campos": [
+        "rega_quando",
+        "abelhas",
+        "frutificacao_meses"
+      ],
+      "onde": "embrapa fora do ar: dissertação de Rodrigues 2014 (UFC), DissertacaoAntonio.pdf"
+    },
+    {
+      "slug": "laelia-purpurata",
+      "campos": [
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Smithsonian, South Coast Orchid Society, Buzatto 2010, OpenAlex; só 1 coletor com fruto no GBIF"
+    },
+    {
+      "slug": "rainha-do-cerrado",
+      "campos": [
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Plantas para o Futuro (só \"insetos e aves\"), Frontiers 2020 (polinizador desconhecido), RHS; GBIF com 1 coletor por mês"
+    },
+    {
+      "slug": "orquidea-da-praia",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "poda",
+        "frutifera",
+        "abelhas",
+        "aves"
+      ],
+      "onde": "Plantas para o Futuro Sul, Fuhro et al. 2010 (só borboletas), revisão dos campos do Sul 2021; a dissertação de Fuhro 2006 (lume UFRGS) não abriu"
+    },
+    {
+      "slug": "epidendro",
+      "campos": [
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "abelhas",
+        "aves"
+      ],
+      "onde": "NC State, OpenAlex; 2 coletores com fruto no GBIF. Beija-flor só apareceu em resumo de busca, sem espécie de ave"
+    },
+    {
+      "slug": "chuva-de-ouro",
+      "campos": [
+        "porte_m",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Plantas para o Futuro Sul, NC State e Smithsonian só dão o tamanho do bulbo e da haste floral; GBIF com até 2 coletores com fruto por mês"
+    },
+    {
+      "slug": "bailarina",
+      "campos": [
+        "porte_m",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Plantas para o Futuro Centro-Oeste e busca na web; GBIF com até 2 coletores com fruto por mês"
+    },
+    {
+      "slug": "maxillaria-picta",
+      "campos": [
+        "crescimento",
+        "poda",
+        "frutifera",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "resumo de Pansarin 2022, etiquetas do GBIF, OpenAlex"
+    },
+    {
+      "slug": "trevo-roxo",
+      "campos": [
+        "frutificacao_meses",
+        "frutifera",
+        "abelhas",
+        "aves"
+      ],
+      "onde": "NC State (folhas e flores comestíveis com moderação, nada sobre o fruto), NYBG, Missouri, OpenAlex; quase nenhum fruto no GBIF"
+    },
+    {
+      "slug": "quebra-pedra",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "poda",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "TCC da UFC, busca de flora apícola e de toxicidade; ensaio em ovelhas (2026) não achou dano com o extrato, mas é preprint e não fala de cão e gato"
+    },
+    {
+      "slug": "quebra-pedra",
+      "campos": [
+        "rega_quando"
+      ],
+      "onde": "embrapa fora do ar: BP197, BPD18010 e BDP-387"
+    },
+    {
+      "slug": "peperomia",
+      "campos": [
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "RHS diz que não precisa de poda; Clemson fala de poda só para o gênero; fruto no GBIF espalhado pelo ano, sem época; abelhas em uma etiqueta só (GUA 48875)"
+    },
+    {
+      "slug": "erva-de-jabuti",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "NParks, Plantas para o Futuro Norte (comem-se folhas, ramos e espigas; nada sobre o fruto isolado), OpenAlex"
+    },
+    {
+      "slug": "erva-de-vidro",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutifera",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "NC State, RHS (rega por estação do Reino Unido; não precisa de poda), Clemson, OpenAlex"
+    },
+    {
+      "slug": "bacopa",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "NC State (\"Songbirds\" e fruto de junho a novembro nos EUA), UFRGS (\"aves aquáticas\", sem espécie), FNPS, SCCF; GBIF com até 2 coletores com fruto por mês"
+    }
+  ],
+  "erros_vistos": []
+}

@@ -99,9 +99,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "medio",
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-gomesa-flexuosa",
+        "local": "Whole Plant Traits, Growth Rate: Medium"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -240,8 +245,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão independente (22/12/2026). Conferidos na fonte: luz, rega, vaso_ou_chao, solo, propagacao, floracao_meses e alertas em Plantas para o Futuro Sul pp. 744–746 (como Coppensia flexuosa, sinônimo); NCSU Toolbox (container/houseplant; orchid mix que drena livremente); abelhas no resumo de Castro et al. 2021 (Plant Species Biology 37:132–147, conferido via Crossref/OpenAlex: todas as quatro Gomesa, incl. G. flexuosa, secretam óleo floral e são polinizadas só por abelhas nativas coletoras de óleo Centridini/Tapinotaspidini) e no Manual Cidade Amiga da Fauna p. 96 (só diz 'abelhas e outros insetos'; o detalhe 'coletoras de óleo' vem de uma fonte). pets: ASPCA (página 'Dancing Doll Orchid', Oncidium flexuosum = sinônimo: não tóxica para cães, gatos e cavalos) e tabela completa do MSD Vet (sem Gomesa/Oncidium/Orchidaceae) conferidas em 22/12/2026; nenhum parente tóxico conhecido no gênero. Mudado: resumo (tirado 'fácil de cultivar', que nenhuma fonte diz para esta espécie); texto do alerta levemente ajustado. Não consta em ameacadas.csv (só outras Gomesa) nem há registro de invasora. Fotos conferidas (todas mostram a planta, CC BY, iNaturalist). NCSU diz 'luz clara mas indireta' no texto e 'deep shade' no perfil (contraditório; não usado em luz). NCSU dá floração 'fall through winter' (hemisfério norte), não usada. DIVERGENTE: rega — NCSU manda manter o substrato úmido (moist), mas também alerta para podridão de raiz com excesso de umidade; Plantas para o Futuro prefere períodos secos a rega constante; ficou 'pouca' (mais conservador). Nome 'chuva-de-ouro' também é usado para outras plantas (ex.: Cassia fistula); a Flora do Brasil lista ainda bailarina e chuveiro-de-ouro.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (22/12/2026). Conferidos na fonte: luz, rega, vaso_ou_chao, solo, propagacao, floracao_meses e alertas em Plantas para o Futuro Sul pp. 744–746 (como Coppensia flexuosa, sinônimo); NCSU Toolbox (container/houseplant; orchid mix que drena livremente); abelhas no resumo de Castro et al. 2021 (Plant Species Biology 37:132–147, conferido via Crossref/OpenAlex: todas as quatro Gomesa, incl. G. flexuosa, secretam óleo floral e são polinizadas só por abelhas nativas coletoras de óleo Centridini/Tapinotaspidini) e no Manual Cidade Amiga da Fauna p. 96 (só diz 'abelhas e outros insetos'; o detalhe 'coletoras de óleo' vem de uma fonte). pets: ASPCA (página 'Dancing Doll Orchid', Oncidium flexuosum = sinônimo: não tóxica para cães, gatos e cavalos) e tabela completa do MSD Vet (sem Gomesa/Oncidium/Orchidaceae) conferidas em 22/12/2026; nenhum parente tóxico conhecido no gênero. Mudado: resumo (tirado 'fácil de cultivar', que nenhuma fonte diz para esta espécie); texto do alerta levemente ajustado. Não consta em ameacadas.csv (só outras Gomesa) nem há registro de invasora. Fotos conferidas (todas mostram a planta, CC BY, iNaturalist). NCSU diz 'luz clara mas indireta' no texto e 'deep shade' no perfil (contraditório; não usado em luz). NCSU dá floração 'fall through winter' (hemisfério norte), não usada. DIVERGENTE: rega — NCSU manda manter o substrato úmido (moist), mas também alerta para podridão de raiz com excesso de umidade; Plantas para o Futuro prefere períodos secos a rega constante; ficou 'pouca' (mais conservador). Nome 'chuva-de-ouro' também é usado para outras plantas (ex.: Cassia fistula); a Flora do Brasil lista ainda bailarina e chuveiro-de-ouro. | Completar (28/12/2026): rega_quando, crescimento.",
   "nomes_populares": [
     {
       "nome": "orquídea-dançarina",
@@ -252,5 +257,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Deixe passar um tempo seco entre as regas: é melhor que manter sempre molhada.",
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 745-746: melhor dar períodos secos do que irrigar sempre, o que mata as raízes por asfixia"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }
