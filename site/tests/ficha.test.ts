@@ -256,9 +256,9 @@ describe('rótulos', () => {
 describe('textoSemFonte', () => {
   it('junta as seções vazias numa frase só', () => {
     expect(textoSemFonte(['alertas', 'calçada', 'quem ela alimenta'])).toBe(
-      'Ainda sem dados com fonte para: alertas, calçada e quem ela alimenta.',
+      'Ainda sem dados sobre alertas, calçada e quem ela alimenta.',
     );
-    expect(textoSemFonte(['calçada'])).toBe('Ainda sem dados com fonte para: calçada.');
+    expect(textoSemFonte(['calçada'])).toBe('Ainda sem dados sobre calçada.');
   });
   it('sem seção vazia: null', () => {
     expect(textoSemFonte([])).toBeNull();

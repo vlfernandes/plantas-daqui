@@ -21,7 +21,7 @@ const inicio = absoluta('');
 
 <Base
   titulo="Plantas Daqui: nativas do Brasil para o seu quintal"
-  descricao="Plantas nativas do Brasil para o quintal, a varanda e a calçada, pelo bioma de onde você mora. Cada dado com a fonte."
+  descricao="Plantas nativas do Brasil para o quintal, a varanda e a calçada, pelo bioma de onde você mora."
   dados={inicio ? dadosSite(inicio) : undefined}
 >
   <div class="inicio" data-inicio data-projecao={JSON.stringify(projecao)} data-contagens={JSON.stringify(contagens)}>
@@ -31,8 +31,8 @@ const inicio = absoluta('');
         <FormLugar />
       </div>
       <p class="lead">
-        Coloque seu CEP e veja as plantas nativas da sua região, como cuidar delas e que bichos elas
-        alimentam. Tudo com fonte.
+        Digite seu CEP e veja que plantas são nativas da sua região, como cuidar delas e que bichos elas
+        alimentam.
       </p>
       <p class="atalho"><a href={url('arvore-na-calcada/')}>Árvore para a minha calçada</a><a href={url('troque-por-nativa/')}>Troque esta por uma nativa</a></p>
     </div>

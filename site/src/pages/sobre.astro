@@ -85,8 +85,8 @@ const n = (x: number) => x.toLocaleString('pt-BR');
           <span class="marco" aria-hidden="true"></span>
           <h3>O bioma</h3>
           <p>
-            Pela malha de biomas do IBGE (1:250.000), cada município fica em um ou mais dos seis biomas.
-            Se são vários, o predominante vem primeiro, e você pode trocar.
+            O IBGE divide o Brasil em seis biomas (mapa na escala 1:250.000), e cada município fica em um ou mais
+            deles. Se são vários, o que ocupa a maior parte vem primeiro, e você pode trocar.
           </p>
         </li>
         <li>
@@ -164,18 +164,16 @@ const n = (x: number) => x.toLocaleString('pt-BR');
               }
             </dl>
             <p>
-              Os outros campos podem ficar sem fonte, e aí a ficha diz “sem dados”. Sem foto com licença
+              Quando não achamos fonte para um dado, a ficha diz “sem dados”. Sem foto com licença
               aberta, a espécie fica só no catálogo até aparecer uma.
             </p>
             <p>
-              Uma planta só passa numa camada da lista (pets, calçada, abelhas…) se o campo tiver valor com
-              fonte. “Sem dados” nunca passa.
+              Os filtros (pets, calçada, abelhas…) só mostram planta que tem esse dado na ficha. Planta “sem dados”
+              não aparece.
             </p>
             <p class="nota-regra">
-              Um agente de IA lê as fontes e monta cada ficha, anotando a fonte e a página de cada dado. Outro
-              agente, que não viu essa leitura, confere cada dado com o trecho citado e corrige ou troca por
-              “sem dados”. Pets e calçada só ganham valor quando a fonte diz isso com todas as letras. Agente
-              não é botânico, então cada dado mostra a fonte, para você conferir.
+              As fichas são feitas com IA e não são validadas por um botânico. A fonte fica ao lado de cada dado, para
+              conferência. Sobre pets e calçada, só entra o que a fonte diz com todas as letras.
             </p>
           </div>
         </section>
