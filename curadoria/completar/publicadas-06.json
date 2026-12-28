@@ -1,0 +1,506 @@
+{
+  "propostas": [
+    {
+      "slug": "pata-de-vaca",
+      "campo": "poda",
+      "valor": "leve",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 716 (impressa 714), Hábito: não perde os galhos sozinha; precisa de poda de condução e dos galhos"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Não apresenta desrama natural, necessitando de poda de condução e dos galhos",
+      "nota": "Mesma leitura já aceita em mororó e sucupira-preta.",
+      "revisao": "corrigida",
+      "motivo": "Fica só a Embrapa; a ficha da Flórida (ST089) diz \"sem espinhos\" e desenha flor de pétalas largas e poucos estames, ao contrário de B. forficata: parece misturar outra Bauhinia"
+    },
+    {
+      "slug": "pata-de-vaca",
+      "campo": "rega_quando",
+      "valor": "Regue no calor seco, para as flores não murcharem.",
+      "citacoes": [
+        {
+          "fonte_id": "pata-de-vaca-ufifas-st089",
+          "local": "Culture: tolera alguma seca, mas no tempo quente e seco pede sombra à tarde ou rega, para as flores não murcharem"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "some afternoon shade, or irrigation, in hot, dry weather to prevent the blooms from shriveling up",
+      "nota": "Sem estação do ano, porque a fonte é da Flórida. O campo rega ficou vazio: a página só fala em tolerância à seca (alta), não em quanto regar.",
+      "revisao": "recusada",
+      "motivo": "Única fonte; a ficha da Flórida (ST089) diz \"sem espinhos\" e desenha flor de pétalas largas e poucos estames, ao contrário de B. forficata: parece misturar outra Bauhinia"
+    },
+    {
+      "slug": "pata-de-vaca",
+      "campo": "raiz",
+      "valor": "comportada",
+      "citacoes": [
+        {
+          "fonte_id": "pata-de-vaca-ufifas-st089",
+          "local": "Other: raízes não são problema (Roots: not a problem); Uses: pátio e canteiro central de avenida"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Roots: not a problem",
+      "nota": "Vale pela regra da ficha da Flórida com uso em canteiro estreito. A mesma página acha a árvore suja demais para rua residencial, por causa das folhas e vagens. A Embrapa registra brotos que saem da raiz, o que não é dano ao piso.",
+      "revisao": "recusada",
+      "motivo": "Única fonte; a ficha da Flórida (ST089) diz \"sem espinhos\" e desenha flor de pétalas largas e poucos estames, ao contrário de B. forficata: parece misturar outra Bauhinia. \"Roots: not a problem\" é frase padrão, e a página não a quer em rua residencial. Nenhum manual brasileiro aberto descreve a raiz da espécie diante de calçada; o Goeldi (raízes profundas) só serve de apoio"
+    },
+    {
+      "slug": "pata-de-vaca",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies não identificadas nas fontes)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "figueiredo-2024-arborizacao-fauna-sp",
+          "local": "Anexo 1, Grupo 2: Bauhinia forficata Link (AB, MA); AB = abelhas"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 717: flores melíferas, que fornecem pólen"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Bauhinia forficata Link (AB, MA)",
+      "nota": "Nenhuma das duas dá espécie.",
+      "revisao": "corrigida",
+      "motivo": "confirmado → uma_fonte: Figueiredo 2024 tirou a polinização da literatura, citando a própria Embrapa (Carvalho)"
+    },
+    {
+      "slug": "pata-de-vaca",
+      "campo": "borboletas",
+      "valor": [
+        "mariposas (polinizam as flores; espécies não identificadas nas fontes)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "figueiredo-2024-arborizacao-fauna-sp",
+          "local": "Anexo 1, Grupo 2: Bauhinia forficata Link (AB, MA); MA = mariposas"
+        },
+        {
+          "fonte_id": "pata-de-vaca-neto-2013-mariposas",
+          "local": "registro bibliográfico (título e palavras-chave): árvore polinizada por mariposas no Sudeste do Brasil; o artigo inteiro não foi lido"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Bauhinia forficata Link (AB, MA)",
+      "nota": "Artigo inteiro não aberto (editora fora do ar). Fica uma_fonte porque Figueiredo 2024 é compilação e pode repetir Neto.",
+      "revisao": "corrigida",
+      "motivo": "Dito o que fazem na flor; somado o registro do artigo de Neto 2013, cujo título chama a espécie de árvore polinizada por mariposas"
+    },
+    {
+      "slug": "pata-de-vaca",
+      "campo": "aves",
+      "valor": [
+        "Brotogeris chiriri (periquito; a fonte não diz que parte da planta come)",
+        "Psittacara leucophthalmus (periquitão; a fonte não diz que parte da planta come)",
+        "Forpus xanthopterygius (tuim; a fonte não diz que parte da planta come)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "psitacideos-sao-carlos-leoni-2023",
+          "local": "Tabela 1 (São Carlos, SP): 17, 15 e 18 registros de alimentação em Bauhinia forficata"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Five plant species were visited by three psittacines, Bauhinia forficata, Caesalpinia pluviosa",
+      "nota": "São registros de alimentação; não dá para dizer se comem flor ou semente. Os nomes populares das aves não estão na fonte. A ficha da Flórida diz que o fruto não atrai animais.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sibipiruna",
+      "campo": "aves",
+      "valor": [
+        "Brotogeris chiriri (periquito; come as flores)",
+        "Psittacara leucophthalmus (periquitão; a fonte não diz que parte da planta come)",
+        "Forpus xanthopterygius (tuim; a fonte não diz que parte da planta come)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "psitacideos-sao-carlos-leoni-2023",
+          "local": "Tabela 1 (São Carlos, SP): 116, 35 e 4 registros de alimentação em Caesalpinia pluviosa"
+        },
+        {
+          "fonte_id": "psitacideos-uberlandia-marques-2012",
+          "local": "PDF p. 30, Tabela 1: B. chiriri come flores de Caesalpinia pluviosa var. peltophoroides em outubro"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Caesalpinia pluviosa var. peltophoroides (…) sibipiruna (…) Flo",
+      "nota": "Só o periquito B. chiriri aparece nas duas fontes. Os nomes populares das aves não estão nas tabelas.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sibipiruna",
+      "campo": "frutifera",
+      "valor": false,
+      "citacoes": [
+        {
+          "fonte_id": "sibipiruna-porto-alegre-arvore-do-mes",
+          "local": "texto da notícia de 09/10/2021: vagens achatadas e pretas, não comestíveis"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "A frutificação dá origem a vagens achatadas e pretas não comestíveis",
+      "nota": "Página de prefeitura sobre a própria espécie.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "mororo",
+      "campo": "borboletas",
+      "valor": [
+        "Erinnyis ello (mariposa-esfinge)",
+        "outras mariposas-esfinge (família Sphingidae; espécies não identificadas com certeza na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "mororo-queiroz-2020-morcegos-esfingideos",
+          "local": "PDF p. 5 e p. 7, Figura 2 (Caatinga da Paraíba): flores de Bauhinia cheilantha (21) visitadas em proporção parecida por morcegos e mariposas-esfinge, com ligação forte a Erinnyis ello (2); visitas reconhecidas pelo pólen no corpo"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "visited to a similar extent by both bats and hawkmoths",
+      "nota": "Eumorpha vitis, Manduca rustica, Isognathus allamandae e Agrius cingulata parecem ligadas, mas as linhas se sobrepõem.",
+      "revisao": "corrigida",
+      "motivo": "Li a figura 2 da rede: a ligação grossa com Erinnyis ello é clara; as outras se cruzam e não dão certeza"
+    },
+    {
+      "slug": "cassia-rosa",
+      "campo": "rega",
+      "valor": "media",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-cassia-grandis",
+          "local": "seção Plant Care and Propagation, Water Preference: Moderate Water"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Water Preference: Moderate Water",
+      "nota": "Mesma fonte e mesma leitura já aceitas em rosa-da-mata e sombreiro.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sombreiro",
+      "campo": "poda",
+      "valor": "leve",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-clitoria-fairchildiana",
+          "local": "descrição e uso no paisagismo: em ruas e estacionamentos, pode ser preciso podar os galhos baixos para dar passagem"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "If used along streets and in carparks, lower branches may need to be pruned",
+      "nota": "A fonte fala só dos galhos baixos.",
+      "revisao": "recusada",
+      "motivo": "não abriu: a página do NParks recusou o acesso (403)"
+    },
+    {
+      "slug": "sombreiro",
+      "campo": "rega_quando",
+      "valor": "Mantenha a terra úmida, mas bem drenada.",
+      "citacoes": [
+        {
+          "fonte_id": "monaco-nature-clitoria-fairchildiana",
+          "local": "parágrafo de cultivo: solo drenante e fértil, mantido úmido"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "draining, fertile, acidic or neutral soils, maintained humid",
+      "nota": "Combina com a rega média da ficha.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "rosa-da-mata",
+      "campo": "borboletas",
+      "valor": [
+        "borboletas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "nparks-brownea-grandiceps",
+          "local": "campo de atração de fauna: Butterfly-Attracting Plant, Bird-Attracting Plant"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Butterfly-Attracting Plant, Bird-Attracting Plant",
+      "nota": "Observação de Singapura, fora da área nativa.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "falso-barbatimao",
+      "campo": "vaso_ou_chao",
+      "valor": "chao",
+      "citacoes": [
+        {
+          "fonte_id": "falso-barbatimao-ufifas-fr363",
+          "local": "Applications, Horticultural: árvore de sombra ou de destaque para quintal ou rua"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "planted primarily as a shade tree or as a decorative specimen for the yard or street",
+      "nota": "A mesma página fala em crescimento rápido; a ficha tem lento, pela Embrapa, com medição no Brasil. Não proponho mudar.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "falso-barbatimao",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies não identificadas nas fontes)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "PDF p. 256, Vetor de polinização: essencialmente abelhas de diversas espécies"
+        },
+        {
+          "fonte_id": "figueiredo-2024-arborizacao-fauna-sp",
+          "local": "Anexo 1, Grupo 1: Cassia leptophylla Vogel (AB); AB = abelhas"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "essencialmente abelhas de diversas espécies",
+      "nota": "Nenhuma das duas dá espécie.",
+      "revisao": "corrigida",
+      "motivo": "confirmado → uma_fonte: Figueiredo 2024 tirou a polinização da literatura, citando a própria Embrapa (Carvalho)"
+    },
+    {
+      "slug": "sucupira-preta",
+      "campo": "vaso_ou_chao",
+      "valor": "chao",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-nordeste",
+          "local": "PDF p. 1091: arborização de praças, parques e jardins com áreas amplas"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "apropriada para a arborização urbana em praças, parques e jardins com áreas amplas",
+      "nota": "A fonte pede espaço amplo; não serve para jardim pequeno.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sombreiro",
+      "campo": "aves",
+      "valor": [
+        "Brotogeris chiriri (periquito; arranca a flor para tomar o néctar)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "psitacideos-uberlandia-marques-2012",
+          "local": "PDF p. 26 (texto) e p. 30, Tabela 1 (praças de Uberlândia, MG): consumo de néctar de Clitoria fairchildiana em dezembro"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "B. chiriri consumiu (…) Inga edulis, Delonix regia e Clitoria fairchildiana",
+      "nota": "Um único registro de alimentação.",
+      "revisao": "aprovada"
+    }
+  ],
+  "nao_achado": [
+    {
+      "slug": "angico",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "Embrapa v1, Plantas para o Futuro, Hoehnea 2024, ficha de viveiro de Buenos Aires (sem rega de jardim)"
+    },
+    {
+      "slug": "angelim-doce",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "Embrapa, Plantas para o Futuro, Hoehnea 2024; frutos procurados só por morcegos"
+    },
+    {
+      "slug": "mororo",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "Embrapa v4, tese e artigo de Queiroz (Caatinga da Paraíba)"
+    },
+    {
+      "slug": "pata-de-vaca",
+      "campos": [
+        "rega",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "Embrapa v1, Plantas para o Futuro Sul, ficha da Flórida (só tolerância à seca), ficha da Universidad de la República, Uruguai"
+    },
+    {
+      "slug": "mororo-vermelho",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "frutifera",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "Embrapa, Hokche e Ramírez 1990 (só morcegos); tese da UNAM sobre visitantes de Bauhinia ungulata baixada, mas o PDF não abriu"
+    },
+    {
+      "slug": "sucupira-preta",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "Embrapa v2, Plantas para o Futuro Nordeste, buscas de rega e cultivo"
+    },
+    {
+      "slug": "rosa-da-mata",
+      "campos": [
+        "rega_quando",
+        "raiz",
+        "poda",
+        "frutificacao_meses",
+        "abelhas"
+      ],
+      "onde": "NParks, Monaco Nature (rega por estação, em estufa: não serve), buscas de abelhas e frutos"
+    },
+    {
+      "slug": "caliandra-cabelo-de-anjo",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "sob_fiacao",
+        "raiz",
+        "vaso_ou_chao",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Plantas para o Futuro, coletânea do MMA (aceita poda, sem dizer qual)"
+    },
+    {
+      "slug": "cassia-rosa",
+      "campos": [
+        "rega_quando",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Embrapa v1, ICRAF, NParks, buscas de visitantes"
+    },
+    {
+      "slug": "mari-mari",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "calcada",
+        "raiz",
+        "poda",
+        "pets",
+        "abelhas",
+        "borboletas"
+      ],
+      "onde": "Embrapa, Hoehnea 2024, buscas de cultivo e bichos"
+    },
+    {
+      "slug": "falso-barbatimao",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "calcada",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Embrapa v2, ficha da Flórida, artigo da RBN sobre insetos das sementes; calcada já era vazio de propósito"
+    },
+    {
+      "slug": "sibipiruna",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "crescimento",
+        "pets",
+        "abelhas",
+        "borboletas"
+      ],
+      "onde": "Embrapa v3 (se contradiz no crescimento), ESALQ, Porto Alegre; ficha da prefeitura de Assunção não abriu (crescimento); abelhas já era vazio de propósito (néctar tóxico)"
+    },
+    {
+      "slug": "catingueira",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "calcada",
+        "sob_fiacao",
+        "raiz",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "Embrapa, Plantas para o Futuro Nordeste, resumo de Recife 2023 (só frutos e sementes); calcada já era vazio de propósito"
+    },
+    {
+      "slug": "pau-pretinho",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "vaso_ou_chao",
+        "frutificacao_meses",
+        "pets"
+      ],
+      "onde": "Plantas para o Futuro Norte, PDF p. 1317-1318: sementes na estação seca, sem meses"
+    },
+    {
+      "slug": "sombreiro",
+      "campos": [
+        "frutifera",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "NParks (flor comestível; nada do fruto), Monaco Nature, dissertação de Uberlândia"
+    },
+    {
+      "slug": "pau-pretinho",
+      "campos": [
+        "aves",
+        "borboletas"
+      ],
+      "onde": "embrapa fora do ar: resumo de Santos e colaboradores 2013 (doc/982254, fonte santos-2013-biologia-floral-pau-pretinho); a nota da revisão diz que cita beija-flores, mariposas e borboletas sem espécies"
+    },
+    {
+      "slug": "angico",
+      "campos": [
+        "borboletas"
+      ],
+      "onde": "embrapa fora do ar: Boletim de Pesquisa 128 (doc/1051364, fonte kiill-silva-2016-angico-fenologia); a nota da revisão diz que cita borboletas sem espécies"
+    }
+  ],
+  "erros_vistos": [
+    {
+      "slug": "falso-barbatimao",
+      "campo": "crescimento",
+      "problema": "A Flórida (FR363, Applications) fala em crescimento rápido; a ficha tem lento, pela Embrapa v. 2, PDF p. 258, que mediu plantio aos 8 anos. Divergência a anotar, sem trocar o valor.",
+      "fonte": "falso-barbatimao-ufifas-fr363",
+      "confere": false
+    }
+  ]
+}
