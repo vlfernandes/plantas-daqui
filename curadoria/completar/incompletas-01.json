@@ -1,0 +1,712 @@
+{
+ "propostas": [
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ipe-amarelo-do-brejo-martins-pinto-2014",
+     "local": "p. 534, Introdução: espécie decídua, heliófita e higrófita"
+    },
+    {
+     "fonte_id": "ipe-amarelo-do-brejo-useful-tropical-plants",
+     "local": "seção Cultivation Details: prefere posição ensolarada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Espécie arbórea nativa do Brasil, decídua, heliófita, higrófita. / Prefers a sunny position.",
+   "nota": "As duas fontes citam Lorenzi; por isso uma_fonte. Não é a página da Flórida retirada antes.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campo": "rega",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "ipe-amarelo-do-brejo-useful-tropical-plants",
+     "local": "seção Cultivation Details: exige solo úmido a encharcado"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Requires a moist to wet soil.",
+   "nota": "Fala da água que a planta pede no cultivo, não da frequência de rega. Martins e Pinto 2014 (p. 534) a chamam de higrófita.",
+   "revisao": "aprovada",
+   "motivo": "A fonte diz que a planta exige (requires) solo de úmido a encharcado, na seção de cultivo: é a água que ela pede. Solo úmido também em São Paulo e Joinville."
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "ipe-amarelo-do-brejo-useful-tropical-plants",
+     "local": "seção Cultivation Details: crescimento moderado, cerca de 2,5 m em 2 anos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Young plants have a moderate rate of growth, reaching around 2.5 metres after 2 years.",
+   "nota": "DIVERGENTE dentro da página: em Agroforestry Uses diz \"somewhat slow growing\".",
+   "revisao": "aprovada",
+   "motivo": "Conferido: taxa média nas Properties e em Cultivation Details; \"somewhat slow\" aparece só em Agroforestry."
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ipe-amarelo-do-brejo-martins-pinto-2014",
+     "local": "p. 535-538: sementes colhidas de 11 árvores, germinação inicial de 87 a 92%"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Germinação inicial das sementes entre 87 e 92%; viáveis no ambiente por menos de 5 meses.",
+   "nota": "Semear logo: a semente dura pouco fora de câmara fria.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "barriguda",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "barriguda-useful-tropical-plants",
+     "local": "seção Cultivation Details: prefere posição ensolarada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefers a sunny position.",
+   "nota": "Useful Tropical Plants é compilação; esta ficha se apoia em Lorenzi. Fala da planta em cultivo; a semeadura é em meia-sombra. Estudos de muda divergem.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "barriguda",
+   "campo": "abelhas",
+   "valor": [
+    "Apis mellifera (abelha-africanizada)",
+    "Trigona spinipes (irapuá)",
+    "Melipona sp. (abelha sem ferrão)",
+    "Xylocopa grisescens (mamangava)",
+    "Bombus sp. (mamangava)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "barriguda-ipa-83723",
+     "local": "etiqueta de 10/10/2008, Pernambuco: abelhas Trigona spinipes e Apis mellifera na árvore em plena flor"
+    },
+    {
+     "fonte_id": "barriguda-hvasf-25502",
+     "local": "etiqueta de 30/9/2024, Juazeiro-BA: flores visitadas por Apis mellifera e Trigona spinipes"
+    },
+    {
+     "fonte_id": "barriguda-hurb-11848",
+     "local": "etiqueta de 1/10/2016, Conceição do Coité-BA: flores visitadas por Melipona (espécie não identificada)"
+    },
+    {
+     "fonte_id": "barriguda-cesj-42382",
+     "local": "etiqueta de 18/6/1994, Irecê-BA: flores visitadas por Xylocopa grisescens"
+    },
+    {
+     "fonte_id": "barriguda-upcb-45336",
+     "local": "etiqueta de 5/4/2001, árvore cultivada em Curitiba-PR: polinizador \"Bombox sp. (mamangavas)\", grafia lida como Bombus"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flores visitadas por Apis mellifera e Trigona spinipes; por Melipona; por Xylocopa grisescens; polinizador Bombox sp. (mamangavas).",
+   "nota": "Só etiquetas de herbário, por isso uma_fonte. A flor abre à noite e é de morcego (UFP 21996); as abelhas vêm de dia.",
+   "revisao": "corrigida",
+   "motivo": "A lista estava incompleta: outras etiquetas da espécie, de coletores diferentes, nomeiam mais abelhas vistas nas flores."
+  },
+  {
+   "slug": "cupui",
+   "campo": "luz",
+   "valor": [
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cupui-useful-tropical-plants",
+     "local": "seção Cultivation Details: cresce melhor na sombra filtrada de outras árvores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Grows best in the dappled shade of other trees.",
+   "nota": "Fonte de cultivo, diferente da ecologia de floresta (Lopez-Costa 2020) retirada antes.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cupui",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "cupui-useful-tropical-plants",
+     "local": "Properties: Growth Rate Slow; seção Cultivation Details: mudas plantadas crescem devagar"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Newly planted young trees grow away slowly.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cupui",
+   "campo": "solo",
+   "valor": [
+    "fértil",
+    "pH perto do neutro"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cupui-useful-tropical-plants",
+     "local": "seção Cultivation Details: prefere solo relativamente rico e de pH próximo do neutro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefers a relatively rich, circumneutral soil.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "paratudo-branco",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "paratudo-branco-useful-tropical-plants",
+     "local": "Properties: Growth Rate Fast; seção Cultivation Details: 2,5 m em até 2 anos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Newly planted young trees can reach a height of 2.5 metres within 2 years.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "paratudo-branco",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "paratudo-branco-useful-tropical-plants",
+     "local": "seção Propagation: semear madura, em meia-sombra; brota em 6 a 12 dias"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seed - best sown as soon as it is ripe... sprouting within 6 - 12 days.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "paratudo-branco",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 58 (PDF p. 56), Tabebuia insignis, Utilização: ornamental, para solos encharcados e jardins aquáticos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Ornamental, serviria para solos encharcados e jardins aquáticos.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "estifia-branca",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "estifia-branca-useful-tropical-plants",
+     "local": "seção Cultivation Details: planta de crescimento rápido"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A fast-growing plant.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "estifia-branca",
+   "campo": "solo",
+   "valor": [
+    "úmido",
+    "fértil",
+    "argiloso"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "estifia-branca-useful-tropical-plants",
+     "local": "seção Cultivation Details: prefere solo úmido, fértil e argiloso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefers a moist, fertile, clayey soil.",
+   "nota": "Etiquetas de herbário também a mostram em morro seco e restinga; aqui é a preferência em cultivo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "estifia-branca",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "estifia-branca-useful-tropical-plants",
+     "local": "seção Propagation: semear madura, em meia-sombra; germina menos de 50%, em 14 a 28 dias"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seed - best sown as soon as it is ripe... germination rate of less than 50%.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campo": "solo",
+   "valor": [
+    "aceita de seco a úmido"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embira-de-sapo-useful-tropical-plants",
+     "local": "(página sob o sinônimo Lonchocarpus subglaucescens) seção Cultivation Details: tolera solo de seco a razoavelmente úmido"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tolerant of dry to fairly wet soils.",
+   "nota": "Sinônimo da Flora do Brasil.",
+   "revisao": "corrigida",
+   "motivo": "\"Fairly wet\" é menos que \"bem úmido\", e a mesma página põe a árvore fora de áreas que alagam."
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embira-de-sapo-useful-tropical-plants",
+     "local": "(página sob o sinônimo Lonchocarpus subglaucescens) seção Propagation: semear madura, ao sol; brota em 7 a 14 dias"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seed - best sown as soon as it is ripe in a sunny position in a nursery seedbed.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guabiroba-branca",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "guabiroba-branca-useful-tropical-plants",
+     "local": "seção Cultivation Details: vai bem de sol pleno a sombra moderada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Succeeds in full sun to moderate shade.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guabiroba-branca",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "guabiroba-branca-useful-tropical-plants",
+     "local": "seção General Information: cultivada às vezes como ornamental em jardins"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The plant is sometimes grown as an ornamental in gardens.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cacau-jacare",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 335-336 impressas (PDF p. 336-337), Herrania mariae: cultivada em jardins à beira de muros e em pequenos quintais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Sendo cultivada na região Amazônica em jardins à beira de muros.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "umari",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 453 impressa (PDF p. 454), Experiências relevantes: raízes superficiais; manter as folhas caídas sobre elas contra o ressecamento"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Poraqueiba sericea apresenta raízes superficiais, por isto recomenda-se manter a serapilheira sobre as raízes.",
+   "nota": "A fonte não fala de calçada nem de dano; valor pela regra de raízes.md (raiz superficial descrita na espécie).",
+   "revisao": "aprovada",
+   "motivo": "A fonte descreve a raiz da espécie como superficial; pela regra de raizes.md isso basta. Ela não fala de dano a piso."
+  },
+  {
+   "slug": "umari",
+   "campo": "raiz_texto",
+   "valor": "Raízes superficiais: mantenha as folhas secas sobre elas, para não ressecarem.",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 453 impressa (PDF p. 454), Experiências relevantes: raízes superficiais; manter as folhas caídas sobre elas contra o ressecamento"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Recomenda-se manter a serapilheira sobre as raízes, para proteger da dessecação.",
+   "nota": "",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "umbu-caja",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist, 28/12/2026: nenhuma foto de licença livre com grau de pesquisa, nem por sinônimo"
+  },
+  {
+   "slug": "umbu-caja",
+   "campos": [
+    "luz",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; site da Embrapa fora do ar hoje, folhetos não reabertos"
+  },
+  {
+   "slug": "estifia-branca",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist, 28/12/2026: nenhuma foto de licença livre com grau de pesquisa, nem por sinônimo"
+  },
+  {
+   "slug": "estifia-branca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web"
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web"
+  },
+  {
+   "slug": "paratudo-branco",
+   "campos": [
+    "luz",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; luz: só uma etiqueta com heliófilo (RB00059069)"
+  },
+  {
+   "slug": "unha-de-vaca",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist, 28/12/2026: nenhuma foto de licença livre com grau de pesquisa, nem por sinônimo"
+  },
+  {
+   "slug": "unha-de-vaca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web"
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist, 28/12/2026: nenhuma foto de licença livre com grau de pesquisa, nem por sinônimo"
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web"
+  },
+  {
+   "slug": "aldrago",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "solo",
+    "poda",
+    "propagacao",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; luz: sol só em etiquetas de 2 coletores (RB01461843 e MBML 12490) e a regra pede 3; fontes de cultivo tratam como P. rohrii"
+  },
+  {
+   "slug": "barriguda",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; rega: só \"tolera seca\""
+  },
+  {
+   "slug": "cacau-jacare",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; luz: só uma etiqueta (RB00858118, semi-heliófila)"
+  },
+  {
+   "slug": "cupui",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; rega: a fonte só diz que não tolera seca; floração: só coleta de flores em setembro/2014 em Alta Floresta-MT, sem calendário"
+  },
+  {
+   "slug": "umari",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist, 28/12/2026: nenhuma foto de licença livre com grau de pesquisa, nem por sinônimo"
+  },
+  {
+   "slug": "umari",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web; aves: IIAP 2007, Tabela 3 (p. 20), não marca nenhuma ave"
+  },
+  {
+   "slug": "guabiroba-branca",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist, 28/12/2026: nenhuma foto de licença livre com grau de pesquisa, nem por sinônimo"
+  },
+  {
+   "slug": "guabiroba-branca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "solo",
+    "poda",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Useful Tropical Plants e buscas na web"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "unha-de-vaca",
+   "campo": "luz",
+   "problema": "Ficha diz só meia_sombra (vem de \"tolera sombra\"); a fonte diz que cresce melhor ao sol. Avaliar incluir sol_pleno.",
+   "fonte": "https://tropical.theferns.info/viewtropical.php?id=Bauhinia+longifolia",
+   "confere": true,
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 584, ficha Bauhinia longifolia, Plantio: 'Tolerância à sombra: Sim' (legenda p. 834: Sim = tolerante em todo o ciclo de vida); também na tabela de atributos, p. 817 (sombra: Sim)"
+    },
+    {
+     "fonte_id": "unha-de-vaca-useful-tropical-plants",
+     "local": "seção Cultivation Details: cresce melhor em posição ensolarada"
+    }
+   ],
+   "motivo": "Tolerar sombra (Embrapa) não dispensa sol; a outra fonte diz que cresce melhor ao sol. Cada valor tem uma fonte."
+  },
+  {
+   "slug": "unha-de-vaca",
+   "campo": "crescimento",
+   "problema": "Ficha diz medio (Embrapa); a fonte diz rápido.",
+   "fonte": "https://tropical.theferns.info/viewtropical.php?id=Bauhinia+longifolia",
+   "confere": false,
+   "valor": "medio",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 584, ficha Bauhinia longifolia, Plantio: velocidade relativa de crescimento moderado; tabela de atributos p. 817: Moderado"
+    }
+   ],
+   "motivo": "DIVERGENTE: Useful Tropical Plants (compilação) diz rápido; o guia da Embrapa, fonte primária, diz moderado na ficha da espécie e na tabela. Fica médio."
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campo": "luz",
+   "problema": "Ficha diz só sol_pleno; a fonte diz de sol a sombra moderada.",
+   "fonte": "https://tropical.theferns.info/viewtropical.php?id=Lonchocarpus+subglaucescens",
+   "confere": true,
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte_id": "hcf-15971-dahlstedtia-floribunda",
+     "local": "HCF 15971, etiqueta de coleta (observações): arvoreta de cerca de 5 m, heliófita (planta de sol) (habitat; não é recomendação de cultivo)"
+    },
+    {
+     "fonte_id": "ufmt-38496-lonchocarpus-subglaucescens",
+     "local": "UFMT 38496, etiqueta de coleta (observações): árvore heliófita (planta de sol), sob o sinônimo Lonchocarpus subglaucescens (habitat; não é recomendação de cultivo)"
+    },
+    {
+     "fonte_id": "embira-de-sapo-useful-tropical-plants",
+     "local": "(página sob o sinônimo Lonchocarpus subglaucescens) seção Cultivation Details: vai bem de sol a sombra moderada"
+    }
+   ],
+   "motivo": "A fonte de cultivo aceita sol e sombra moderada; as duas etiquetas só provam o sol."
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campo": "porte_m",
+   "problema": "Ficha diz 8 m (classe de Curitiba); a fonte dá 10 a 20 m para a espécie. Pesa em calcada e sob_fiacao.",
+   "fonte": "https://tropical.theferns.info/viewtropical.php?id=Lonchocarpus+subglaucescens",
+   "confere": true,
+   "valor": 20,
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte_id": "embira-de-sapo-useful-tropical-plants",
+     "local": "(página sob o sinônimo Lonchocarpus subglaucescens) seção General Information: 10 a 20 m de altura (usado o limite superior)"
+    }
+   ],
+   "motivo": "8 m era só o teto da classe \"porte pequeno\" de Curitiba; altura dita para a espécie vale mais. Etiquetas trazem de 5 a 20 m, muitas com 10 m ou mais; as duas plantas cultivadas tinham 5 e 7 m. sob_fiacao true precisa ser revisto."
+  }
+ ]
+}

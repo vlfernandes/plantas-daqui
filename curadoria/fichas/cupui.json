@@ -3,7 +3,7 @@
   "nome": "Theobroma subincanum",
   "nome_popular_principal": "cupuí",
   "tipo": "arvore",
-  "resumo": "Parente pequeno do cupuaçu, das matas da Amazônia. A polpa em volta das sementes é levemente doce e se come fresca ou em refresco. Na mata, cresce debaixo de outras árvores.",
+  "resumo": "Parente do cupuaçu, das matas da Amazônia. A polpa em volta das sementes é levemente doce e se come fresca ou em refresco. Na mata, cresce debaixo de outras árvores.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182664202/medium.jpg",
@@ -37,9 +37,16 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cupui-useful-tropical-plants",
+        "local": "seção Cultivation Details: cresce melhor na sombra filtrada de outras árvores"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -66,9 +73,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "lento",
+    "citacoes": [
+      {
+        "fonte_id": "cupui-useful-tropical-plants",
+        "local": "Properties: Growth Rate Slow; seção Cultivation Details: mudas plantadas crescem devagar"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -81,9 +93,17 @@
     "confianca": "sem_dados"
   },
   "solo": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "fértil",
+      "pH perto do neutro"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cupui-useful-tropical-plants",
+        "local": "seção Cultivation Details: prefere solo relativamente rico e de pH próximo do neutro"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "poda": {
     "valor": null,
@@ -177,8 +197,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). luz: meia_sombra → sem_dados; a única fonte (Lopez-Costa 2020) é ecologia de floresta manejada, não cultivo. Busca nova sem resultado: livro do cupuaçuzeiro da Embrapa (só híbridos e parentesco), Shanley (não detalha o cupuí), GBIF (uma etiqueta peruana, \"bosque alto, con mucha sombra\", descreve o lugar). Com isso a ficha fica incompleta. Conferidos: NYBG (6–12 m, até 20 m; polpa pouco doce; nomes), Nascimento 2012, Braga 2024 e Lopez-Costa (aves e mamíferos). porte_m vem da natureza: não há fonte de cultivo. Fotos: a da folha com inseto foi trocada por outra da mesma observação (163998858), que mostra a muda inteira; na mesma observação as mudas nascem de um fruto da espécie, o que apoia a identificação. Notas da extração, com o que mudou já corrigido: luz: nenhuma etiqueta de herbário com palavra de luz no GBIF (817 registros). DIVERGENTE: porte_m — comum 6–12 m (usado 12), máximo de 20 m na mata. pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados pelo critério do cacauí e do cupuaçuzeiro (gênero do cacau, com teobromina e cafeína). Sem fonte para rega, solo, crescimento, poda, floração e frutificação. Fotos: nenhuma é do Brasil. Não achado: guia de cultivo em pomar.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). luz: meia_sombra → sem_dados; a única fonte (Lopez-Costa 2020) é ecologia de floresta manejada, não cultivo. Busca nova sem resultado: livro do cupuaçuzeiro da Embrapa (só híbridos e parentesco), Shanley (não detalha o cupuí), GBIF (uma etiqueta peruana, \"bosque alto, con mucha sombra\", descreve o lugar). Com isso a ficha fica incompleta. Conferidos: NYBG (6–12 m, até 20 m; polpa pouco doce; nomes), Nascimento 2012, Braga 2024 e Lopez-Costa (aves e mamíferos). porte_m vem da natureza: não há fonte de cultivo. Fotos: a da folha com inseto foi trocada por outra da mesma observação (163998858), que mostra a muda inteira; na mesma observação as mudas nascem de um fruto da espécie, o que apoia a identificação. Notas da extração, com o que mudou já corrigido: luz: nenhuma etiqueta de herbário com palavra de luz no GBIF (817 registros). DIVERGENTE: porte_m — comum 6–12 m (usado 12), máximo de 20 m na mata. pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados pelo critério do cacauí e do cupuaçuzeiro (gênero do cacau, com teobromina e cafeína). Sem fonte para rega, solo, crescimento, poda, floração e frutificação. Fotos: nenhuma é do Brasil. Não achado: guia de cultivo em pomar. | Completar (28/12/2026): luz, crescimento, solo.",
   "nomes_populares": [
     {
       "nome": "copuí",
