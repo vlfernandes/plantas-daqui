@@ -8,7 +8,7 @@ Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lot
 - A começar: publicadas-07 a 15 (árvores e palmeiras)
 - A fazer depois dos lotes: repetir o que dependia da Embrapa (domínio fora do ar em 28/12/2026): Pott & Pott para os aguapés; Documentos 177 (rega da espinheira-santa); incompletas-01 e publicadas-05, 20 e 35 inteiros.
 - No fim: exportar o site, medir fotos das fichas novas, testes completos.
-- Conferir: cipo-cruz, altura no Waterwise (15 a 25 pés) contra 3,7 m na ficha.
+- Conferido: cipo-cruz passa a 7,6 m (Waterwise, maior altura em cultivo). Facheiro: busca refeita em 28/12, sem relato de toxicidade do fruto desta espécie; segue frutífera.
 - Antes de publicar ficha que estava fora do site: preencher `para` nos alertas de toxicidade (lista em c05f3f4 em diante).
 - Lemos et al. 2007 (Embrapa): Thracides phidon em helicônias (pendente, papagaio, bananeira-do-mato).
 - `para`: conferido nas 15 fichas novas desta rodada. Nas que já estavam no ar, a falta de `para` foi decisão da publicação delas (aviso só de gado, de madeira serrada etc.). Preencher quando ficarem completas: amarilis, anturio-gracile, anturio-selvagem, batata-de-teiu, begonia-azedinha, camapu, caju-rasteiro, carqueja, dipladenia, gravateiro, imbe-veruga, jalapa-do-campo, maranta-cinza, pacova, philodendron-brandtianum, philodendron-mayoi, salva-do-marajo, taioba, banana-do-mato, cacau-jacare.
