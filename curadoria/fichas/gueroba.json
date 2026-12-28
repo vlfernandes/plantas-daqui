@@ -111,9 +111,18 @@
     "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "PDF p. 338: uso no paisagismo de parques, avenidas e jardins"
+      },
+      {
+        "fonte_id": "dias-2012-gueroba-buriti-goias",
+        "local": "PDF p. 73–74: plantada nos quintais, em volta da casa, para fazer sombra"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -221,26 +230,52 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Scaptotrigona sp. (mandaguari e bijuí)",
+      "Tetragona sp. (borá)",
+      "Tetragonisca angustula (jataí)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "dias-2012-gueroba-buriti-goias",
+        "local": "PDF p. 50: flores muito visitadas por mandaguari e bijuí (Scaptotrigona sp.), borá (Tetragona sp.) e jataí (Tetragonisca angustula), em Buriti de Goiás"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
-      "araras"
+      "Ara ararauna (arara-canindé; come os cocos e as flores)",
+      "Ara sp. (arara-vermelha; come os cocos e as flores)",
+      "Pionus sp. (maitacas; comem os cocos e as flores)",
+      "Amazona sp. (papagaios; comem os cocos)",
+      "periquitos (comem os cocos e as flores)",
+      "Cariama cristata (seriema; come os cocos caídos)",
+      "Rhynchotus sp. (perdiz; come os cocos caídos)"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 482, ficha Syagrus oleracea, Identificação: dispersão por mamíferos e araras"
+      },
+      {
+        "fonte_id": "dias-2012-gueroba-buriti-goias",
+        "local": "PDF p. 50: periquitos, araras (Ara sp.) e maritacas (Pionus sp.) comem as flores; p. 58–59: araras, maritacas, papagaios (Amazona sp.) e periquitos comem os cocos; seriema (Cariama cristata) e perdiz (Rhynchotus sp.) comem os caídos. Relatos de agricultores de Buriti de Goiás. A arara vermelha está como Ara macao, só pela cor, e ficou como Ara sp."
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "borboletas": {
+    "valor": [
+      "Brassolis sophorae (a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "dias-2012-gueroba-buriti-goias",
+        "local": "PDF p. 66: lagarta que come as folhas da gueroba, identificada como Brassolis sophorae (citando Nogueira et al., 2005)"
       }
     ],
     "confianca": "uma_fonte"
-  },
-  "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
   },
   "alertas": {
     "valor": null,
@@ -248,8 +283,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 21/12/2026: todos os campos com valor conferidos na fonte citada; nenhum valor alterado. Confirmados: luz (Modolo et al. 2018, Introdução: 'acclimated to high sun radiation' → sol_pleno; Guia de recomposição p. 482: tolerância à sombra parcial → meia_sombra; cada valor com uma fonte, uma_fonte mantido); porte_m 16 (SP Anexo II, palmeiras, p. 118 impressa: 8-16 m; mesma convenção de limite superior das outras fichas); crescimento lento e solo bem drenado/fértil (Guia p. 482 e tabela p. 811); calcada nao_recomendada (SP Anexo II é explicitamente a lista de espécies que não estavam indicadas para passeio público; espécie ausente do Anexo I); propagação (PPF p. 339; Manual de viveiro p. 116 conferido no PDF baixado; Guia p. 482 — Embrapa Cerrados conta como uma fonte, PPF como outra → confirmado; ICMBio germinação 100 p. 59 também dá germinação de 15% por semente); floração ano todo (PPF p. 338); frutificação nov-fev (viveiro p. 116 nov-fev; SP p. 119 out-fev — alinhamento da linha conferido pelas coordenadas no PDF); frutífera (PPF p. 335; SP p. 119 'alimentação humana'); aves 'araras' (Guia p. 482: dispersão por mamíferos e araras). pets sem_relatos: refiz a conferência em 21/12/2026 nas listas ASPCA de cães e gatos (Arecaceae/Palmae só na seção não tóxica; tóxicas só Cycas/Zamia, que são cicadáceas) e no MSD (só Cycas/Zamia); Syagrus não é gênero com planta tóxica conhecida. Fotos: as 5 conferidas na API do iNaturalist (cc-by, Syagrus oleracea, grau pesquisa) e visualmente (2 de planta jovem/adulta, 2 superexpostas mas mostram a palmeira, 2 de fruto). Não ameaçada (ausente da Portaria MMA 1.783/2026 e de ameacadas.csv; S. picrophylla VU é outra espécie na Flora do Brasil). Busca rápida na web não achou registro de invasão fora da área natural; alertas fica sem_dados. Notas da extração mantidas: DIVERGENTE: porte_m — manual de arborização de SP: 8-16 m (usado, regra de cultivo urbano); Guia de recomposição do Cerrado (p. 482): 5-11 m quando adulta; Plantas para o Futuro Centro-Oeste (p. 332): estipe de 5 a 20 m. DIVERGENTE: frutificacao_meses — Manual de viveiro: nov-fev (DF); SP: out-fev; Guia de recomposição (tabela p. 811): coleta de sementes set-nov; Plantas para o Futuro (p. 338): frutos maduros desuniformes ao longo do ano, mais no início da seca, e set-out os de melhor viabilidade (Bovi e Bortoletto, 1998); mantido o trecho comum a viveiro e SP. Outras notas: ppf-centro-oeste-alimenticias é capítulo do mesmo livro de plantas-futuro-centro-oeste (citado só pelo id do livro, contando como uma fonte); Manual de viveiro e Guia de recomposição são do mesmo grupo (Embrapa Cerrados/J. F. Ribeiro). rega ficou sem_dados: Modolo et al. 2018 dizem que a espécie suporta déficit hídrico no inverno e o manual de SP a classifica como 'seletiva xerófita' (umidade do solo), mas nenhuma fonte dá a rega de cultivo. aves: ATLANTIC-FRUGIVORY tem 6 registros de S. oleracea, todos mamíferos (anta, cateto, queixada); nenhuma ave nomeada achada. abelhas: o Guia de recomposição diz polinização por abelhas e besouros, sem espécies; sem_dados. alertas: não está na Portaria MMA 1.783/2026 (atenção: S. picrophylla, VU, aparece como sinônimo de S. oleracea em Plantas para o Futuro, p. 332, mas a Flora do Brasil a trata como espécie aceita distinta); Plantas para o Futuro (p. 341) alerta para redução das populações naturais pela extração de palmito, sem categoria oficial. Paisagismo: Plantas para o Futuro (p. 337 impressa, PDF p. 338) diz que é muito usada em parques, avenidas e jardins; EDP (Relação nº 2, p. 89) a recomenda para áreas verdes, não para calçada. | Fechamento (21/12/2026): pets rebaixado para sem_dados pela regra de gênero (gênero Syagrus: coquinhos do jerivá relatados como nocivos a cães).\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Campo Grande.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 21/12/2026: todos os campos com valor conferidos na fonte citada; nenhum valor alterado. Confirmados: luz (Modolo et al. 2018, Introdução: 'acclimated to high sun radiation' → sol_pleno; Guia de recomposição p. 482: tolerância à sombra parcial → meia_sombra; cada valor com uma fonte, uma_fonte mantido); porte_m 16 (SP Anexo II, palmeiras, p. 118 impressa: 8-16 m; mesma convenção de limite superior das outras fichas); crescimento lento e solo bem drenado/fértil (Guia p. 482 e tabela p. 811); calcada nao_recomendada (SP Anexo II é explicitamente a lista de espécies que não estavam indicadas para passeio público; espécie ausente do Anexo I); propagação (PPF p. 339; Manual de viveiro p. 116 conferido no PDF baixado; Guia p. 482 — Embrapa Cerrados conta como uma fonte, PPF como outra → confirmado; ICMBio germinação 100 p. 59 também dá germinação de 15% por semente); floração ano todo (PPF p. 338); frutificação nov-fev (viveiro p. 116 nov-fev; SP p. 119 out-fev — alinhamento da linha conferido pelas coordenadas no PDF); frutífera (PPF p. 335; SP p. 119 'alimentação humana'); aves 'araras' (Guia p. 482: dispersão por mamíferos e araras). pets sem_relatos: refiz a conferência em 21/12/2026 nas listas ASPCA de cães e gatos (Arecaceae/Palmae só na seção não tóxica; tóxicas só Cycas/Zamia, que são cicadáceas) e no MSD (só Cycas/Zamia); Syagrus não é gênero com planta tóxica conhecida. Fotos: as 5 conferidas na API do iNaturalist (cc-by, Syagrus oleracea, grau pesquisa) e visualmente (2 de planta jovem/adulta, 2 superexpostas mas mostram a palmeira, 2 de fruto). Não ameaçada (ausente da Portaria MMA 1.783/2026 e de ameacadas.csv; S. picrophylla VU é outra espécie na Flora do Brasil). Busca rápida na web não achou registro de invasão fora da área natural; alertas fica sem_dados. Notas da extração mantidas: DIVERGENTE: porte_m — manual de arborização de SP: 8-16 m (usado, regra de cultivo urbano); Guia de recomposição do Cerrado (p. 482): 5-11 m quando adulta; Plantas para o Futuro Centro-Oeste (p. 332): estipe de 5 a 20 m. DIVERGENTE: frutificacao_meses — Manual de viveiro: nov-fev (DF); SP: out-fev; Guia de recomposição (tabela p. 811): coleta de sementes set-nov; Plantas para o Futuro (p. 338): frutos maduros desuniformes ao longo do ano, mais no início da seca, e set-out os de melhor viabilidade (Bovi e Bortoletto, 1998); mantido o trecho comum a viveiro e SP. Outras notas: ppf-centro-oeste-alimenticias é capítulo do mesmo livro de plantas-futuro-centro-oeste (citado só pelo id do livro, contando como uma fonte); Manual de viveiro e Guia de recomposição são do mesmo grupo (Embrapa Cerrados/J. F. Ribeiro). rega ficou sem_dados: Modolo et al. 2018 dizem que a espécie suporta déficit hídrico no inverno e o manual de SP a classifica como 'seletiva xerófita' (umidade do solo), mas nenhuma fonte dá a rega de cultivo. aves: ATLANTIC-FRUGIVORY tem 6 registros de S. oleracea, todos mamíferos (anta, cateto, queixada); nenhuma ave nomeada achada. abelhas: o Guia de recomposição diz polinização por abelhas e besouros, sem espécies; sem_dados. alertas: não está na Portaria MMA 1.783/2026 (atenção: S. picrophylla, VU, aparece como sinônimo de S. oleracea em Plantas para o Futuro, p. 332, mas a Flora do Brasil a trata como espécie aceita distinta); Plantas para o Futuro (p. 341) alerta para redução das populações naturais pela extração de palmito, sem categoria oficial. Paisagismo: Plantas para o Futuro (p. 337 impressa, PDF p. 338) diz que é muito usada em parques, avenidas e jardins; EDP (Relação nº 2, p. 89) a recomenda para áreas verdes, não para calçada. | Fechamento (21/12/2026): pets rebaixado para sem_dados pela regra de gênero (gênero Syagrus: coquinhos do jerivá relatados como nocivos a cães).\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Campo Grande. | Completar (28/12/2026): abelhas, vaso_ou_chao, borboletas, aves (corrigido).",
   "nomes_populares": [
     {
       "nome": "palmito-amargoso",

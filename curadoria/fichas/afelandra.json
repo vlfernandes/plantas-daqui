@@ -180,9 +180,20 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-aphelandra-squarrosa",
+        "local": "equipes com flor (sem contar as que só citam brácteas) por mês: jan 7, fev 7, mar 6, abr 9, mai 3 (quase todas do RJ e de MG). Ex.: jan: UFPR 67200 (Caddah, 2010); fev: JBRJ RB01429363 (C. Baez, 2020); mar: JBRJ RB01225629 (C.E. de Britto Pereira, 1995); abr: UERJ HRJ00015159 (R. Castro, 2026); mai: UFBA 132153 (Pereira, F, 2016)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": null,
@@ -311,6 +322,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026): todas as fontes abertas e todos os campos conferidos. Mudou: o alerta da seiva agora diz só o que a NParks diz (irritante); luvas e lavar as mãos não estavam na fonte. DIVERGENTE: porte_m — em vaso, Monaco Nature dá até cerca de 0,5 m e a Kwantlen Polytechnic University (Canadá) 0,4–0,7 m; a NParks, que inclui jardim, 0,5–0,9 m; a RHS, 1–1,5 m (ficha da espécie e 'Louisae'); a NC State dá 1,2–1,8 m, que o texto dela liga ao habitat natural. Mantido 0,9 m, o limite da NParks, com uma fonte. DIVERGENTE: crescimento — NC State lento, NParks moderado: sem_dados. DIVERGENTE: luz — a ficha da RHS para a espécie marca também sol pleno, mas o cultivo dela pede luz indireta; as outras dizem que o sol queima: ficou meia-sombra. Pets: a ASPCA lista a própria espécie como não tóxica; a seiva irritante da NParks não fala em animais. Nome principal mantido: consta na Flora e no RNC. 'planta-zebra', 'afelandra-zebra' e 'espiga-dourada' só têm a Monaco Nature, que os dá para o Brasil. Fotos: quatro vistas e conferidas no iNaturalist, todas de grau de pesquisa. Não consta em ameacadas.csv."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026): todas as fontes abertas e todos os campos conferidos. Mudou: o alerta da seiva agora diz só o que a NParks diz (irritante); luvas e lavar as mãos não estavam na fonte. DIVERGENTE: porte_m — em vaso, Monaco Nature dá até cerca de 0,5 m e a Kwantlen Polytechnic University (Canadá) 0,4–0,7 m; a NParks, que inclui jardim, 0,5–0,9 m; a RHS, 1–1,5 m (ficha da espécie e 'Louisae'); a NC State dá 1,2–1,8 m, que o texto dela liga ao habitat natural. Mantido 0,9 m, o limite da NParks, com uma fonte. DIVERGENTE: crescimento — NC State lento, NParks moderado: sem_dados. DIVERGENTE: luz — a ficha da RHS para a espécie marca também sol pleno, mas o cultivo dela pede luz indireta; as outras dizem que o sol queima: ficou meia-sombra. Pets: a ASPCA lista a própria espécie como não tóxica; a seiva irritante da NParks não fala em animais. Nome principal mantido: consta na Flora e no RNC. 'planta-zebra', 'afelandra-zebra' e 'espiga-dourada' só têm a Monaco Nature, que os dá para o Brasil. Fotos: quatro vistas e conferidas no iNaturalist, todas de grau de pesquisa. Não consta em ameacadas.csv. | Completar (28/12/2026): floracao_meses."
 }

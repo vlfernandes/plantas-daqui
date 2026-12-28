@@ -143,6 +143,9 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
+      3,
       7,
       8,
       9,
@@ -157,7 +160,11 @@
       },
       {
         "fonte_id": "gbif-etiquetas-baccharis-articulata",
-        "local": "etiquetas com flor: agosto a dezembro (ex.: GBIF 4439758342, 5900297544, 5830176438, 3069215480)"
+        "local": "etiquetas com flor: agosto a dezembro (ex.: GBIF 4439758342, 5900297544, 5830176438, 3069215480); janeiro, 3 equipes (ex.: MBM 410599); fevereiro, 6 (ex.: MBM 448470)"
+      },
+      {
+        "fonte_id": "cure-hakim-laroca-2010-abelhas-parque-cidade",
+        "local": "PDF p. 25 e 47: floração maciça em fevereiro; p. 48: entre as plantas mais visitadas por abelhas em março (Curitiba)"
       }
     ],
     "confianca": "confirmado"
@@ -178,9 +185,30 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Apis mellifera (abelha-europeia)",
+      "Plebeia emerina (mirim)",
+      "Trigona spinipes (irapuá)",
+      "Hylaeus rivalis",
+      "Hylaeus sp.",
+      "Neocorynura aenigma",
+      "Xylocopa bambusae (mamangava)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "pinheiro-2008-abelhas-itapua",
+        "local": "Tabela 1, PDF p. 6, com os códigos da Tabela 2, p. 15–16: 79, 91, 93, 104, 106 e 133 (Parque Estadual de Itapuã, RS)"
+      },
+      {
+        "fonte_id": "schlindwein-2003-xylocopa-rs",
+        "local": "PDF p. 8, espécie 19, Xylocopa bambusae: visita Baccharis articulata"
+      },
+      {
+        "fonte_id": "cure-hakim-laroca-2010-abelhas-parque-cidade",
+        "local": "PDF p. 25: muito visitada por abelhas na floração (Curitiba)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "aves": {
     "valor": null,
@@ -188,9 +216,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "borboletas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "lemes-2008-borboletas-jardim-botanico-ufsm",
+        "local": "Tabela 2, PDF p. 6: 2 visitas de borboletas a Baccharis articulata (Santa Maria, RS)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -263,5 +298,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 28/12/2026. Tem os mínimos de arbusto (foto, luz e porte). Conferidos nas fontes: todos os campos com valor, os nomes e as 5 fotos (grau de pesquisa, licença e imagem). Mudou: (1) alerta novo, para quem usa como chá; (2) vaso_ou_chao: chão; (3) alerta do nome ajustado ao que a fonte diz. NOMES: carqueja-branca, carqueja-doce e carquejinha são da Flora do Brasil. Carqueja é o principal da Baccharis trimera. PETS: ASPCA (listas de cães e de gatos) e MSD (tabela de domésticas e ornamentais) abertas em 28/12/2026: gênero ausente nas duas. Nada achado sobre esta espécie em animais de casa ou de criação, mas o gênero tem planta que mata gado e ovelhas (mio-mio, B. coridifolia); sem_dados, como nas outras Baccharis do site. USO MEDICINAL: Plantas para o Futuro (p. 545 e 546) registra uso popular; o site não ensina uso nem dose. Não achei aviso de gravidez próprio da B. articulata; o alerta usa o da Anvisa para a B. trimera e diz que é de outra espécie, porque as carquejas se misturam na colheita. DIVERGENTE: floracao_meses — Embrapa (Pampa) julho a outubro; etiquetas agosto a dezembro; união. Meses por etiqueta: consulta ao GBIF em 28/12/2026, sem duplicatas do mesmo coletor no mesmo dia; só mês com 2 coletores ou mais e um quarto do mês mais forte. PODA: vem da colheita, não de poda ornamental. REGA: a fonte só pede água por perto para irrigar o cultivo, sem dizer quando. Fotos do Brasil."
+  "revisao_notas": "Revisão independente em 28/12/2026. Tem os mínimos de arbusto (foto, luz e porte). Conferidos nas fontes: todos os campos com valor, os nomes e as 5 fotos (grau de pesquisa, licença e imagem). Mudou: (1) alerta novo, para quem usa como chá; (2) vaso_ou_chao: chão; (3) alerta do nome ajustado ao que a fonte diz. NOMES: carqueja-branca, carqueja-doce e carquejinha são da Flora do Brasil. Carqueja é o principal da Baccharis trimera. PETS: ASPCA (listas de cães e de gatos) e MSD (tabela de domésticas e ornamentais) abertas em 28/12/2026: gênero ausente nas duas. Nada achado sobre esta espécie em animais de casa ou de criação, mas o gênero tem planta que mata gado e ovelhas (mio-mio, B. coridifolia); sem_dados, como nas outras Baccharis do site. USO MEDICINAL: Plantas para o Futuro (p. 545 e 546) registra uso popular; o site não ensina uso nem dose. Não achei aviso de gravidez próprio da B. articulata; o alerta usa o da Anvisa para a B. trimera e diz que é de outra espécie, porque as carquejas se misturam na colheita. DIVERGENTE: floracao_meses — Embrapa (Pampa) julho a outubro; etiquetas agosto a dezembro; união. Meses por etiqueta: consulta ao GBIF em 28/12/2026, sem duplicatas do mesmo coletor no mesmo dia; só mês com 2 coletores ou mais e um quarto do mês mais forte. PODA: vem da colheita, não de poda ornamental. REGA: a fonte só pede água por perto para irrigar o cultivo, sem dizer quando. Fotos do Brasil. | Completar (28/12/2026): abelhas, borboletas, floracao_meses (corrigido)."
 }
