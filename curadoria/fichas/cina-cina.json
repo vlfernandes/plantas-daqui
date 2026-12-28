@@ -91,9 +91,18 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "pouca",
+    "citacoes": [
+      {
+        "fonte_id": "asu-parkinsonia-aculeata",
+        "local": "Watering: nenhuma depois de estabelecida"
+      },
+      {
+        "fonte_id": "bewaterwise-parkinsonia-aculeata",
+        "local": "p. 2, Water: Very Low"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "porte_m": {
     "valor": 8,
@@ -193,9 +202,18 @@
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "ufl-ifas-parkinsonia-aculeata",
+        "local": "p. 1 e 3: árvore pequena de jardim; o gramado cresce bem embaixo dela"
+      },
+      {
+        "fonte_id": "bewaterwise-parkinsonia-aculeata",
+        "local": "p. 2, Location uses: fundo de canteiro, gramado, destaque"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -385,6 +403,16 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes reabertas e conferidas: Embrapa Doc. 463, Guia de mudas da Embrapa, Plantas para o Futuro Sul, Udelar, UF/IFAS, ICRAF, Fabricante e Feitosa 2010, Agra 2015, NSW WeedWise e Moura 2003 (Tabela 8 vista na imagem da página). Mantidos: luz, rega, porte_m, crescimento, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, abelhas. Mudanças: (1) frutifera rebaixada de true para sem_dados: só o ICRAF (p. 3) diz que a polpa é comestível, e a mesma página relata folhas com ácido cianídrico e uso de decocções de folha, fruto e caule como abortivo; nenhuma fonte brasileira consultada trata o fruto como alimento. Não achei relato de intoxicação pelo fruto. (2) alertas: incluída a avaliação da UF/IFAS (p. 1: invasora e não recomendada em toda a Flórida), que faltava; texto do Nordeste agora diz que pesquisadores a tratam como invasora, com fonte nova (Fabricante et al. 2009). (3) fotos: nova primeira foto, com a árvore inteira florida (observação 205796186, Texas); as outras quatro vistas e mantidas (observações 75075067 e 172140467); todas com grau de pesquisa e licença conferidos na API do iNaturalist. nome_popular_principal: 'cina-cina' é usado para a espécie na Embrapa (Guia de mudas e Doc. 463), em Plantas para o Futuro Sul e na Flora do Brasil (Sul); no Nordeste o nome é 'turco'. pets: listas da ASPCA (cães e gatos) e tabela do MSD refeitas em 23/12/2026: Parkinsonia ausente; sem_dados pelo relato de folhas tóxicas (ICRAF, p. 3). DIVERGENTE: invasão no Brasil — a Flora do Brasil dá a espécie como nativa também no Nordeste, e Fabricante e Feitosa (2010, p. 6 e 8) dizem que ela ocorre ali naturalmente e que falta prova de que seja bioinvasão; Fabricante et al. (2009) e Agra et al. (2015) a chamam de invasora. Por isso o alerta é 'outro', e não 'invasora_no_brasil'. No Sul não há relato de invasão (2010, p. 8). DIVERGENTE: calcada — a apostila de arborização da Embrapa Semiárido (Drumond, 2005, p. 7-8) lista o turco para ruas estreitas, mas na p. 7 desaconselha espécies com espinhos em áreas urbanas; a UF/IFAS indica só rua sem calçada, com recuo do passeio. Ficou o mais cauteloso. DIVERGENTE: porte_m — 8 m (Embrapa Doc. 463 e Udelar); 4,5-6 m na UF/IFAS (p. 2) e 5-12 m no Guia de mudas da Embrapa. DIVERGENTE: crescimento — Doc. 463 diz moderado (p. 42); três fontes dizem rápido. DIVERGENTE: poda — a UF/IFAS pede poda para formar a copa e o ICRAF diz que rebrota bem até de poda drástica. DIVERGENTE: solo — a UF/IFAS diz que não tolera solo encharcado; fontes brasileiras e a NSW relatam que aguenta alagamento por parte do ano. frutificacao_meses: Fabricante e Feitosa dão os mesmos meses citando Lorenzi, provável origem também do Doc. 463; contou como uma fonte. alertas: 'confirmado' vale para espinhos e invasão; folhas tóxicas (ICRAF) e alergia (NSW) têm uma fonte cada. Não consta em ameacadas.csv. | Auditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca; a única orientação de rega (Udelar, p. 2) é de mudas em viveiro. alertas e resumo: saíram conselhos que as fontes não dão (não plantar perto de rios e açudes, longe de onde crianças brincam, não deixar comer as folhas); os fatos ficaram.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Museu Goeldi, IFS (Sergipe), Jundiaí e Embu das Artes a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → true, por Recife, Museu Goeldi, Jundiaí e Embu das Artes."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes reabertas e conferidas: Embrapa Doc. 463, Guia de mudas da Embrapa, Plantas para o Futuro Sul, Udelar, UF/IFAS, ICRAF, Fabricante e Feitosa 2010, Agra 2015, NSW WeedWise e Moura 2003 (Tabela 8 vista na imagem da página). Mantidos: luz, rega, porte_m, crescimento, calcada, solo, poda, propagacao, floracao_meses, frutificacao_meses, abelhas. Mudanças: (1) frutifera rebaixada de true para sem_dados: só o ICRAF (p. 3) diz que a polpa é comestível, e a mesma página relata folhas com ácido cianídrico e uso de decocções de folha, fruto e caule como abortivo; nenhuma fonte brasileira consultada trata o fruto como alimento. Não achei relato de intoxicação pelo fruto. (2) alertas: incluída a avaliação da UF/IFAS (p. 1: invasora e não recomendada em toda a Flórida), que faltava; texto do Nordeste agora diz que pesquisadores a tratam como invasora, com fonte nova (Fabricante et al. 2009). (3) fotos: nova primeira foto, com a árvore inteira florida (observação 205796186, Texas); as outras quatro vistas e mantidas (observações 75075067 e 172140467); todas com grau de pesquisa e licença conferidos na API do iNaturalist. nome_popular_principal: 'cina-cina' é usado para a espécie na Embrapa (Guia de mudas e Doc. 463), em Plantas para o Futuro Sul e na Flora do Brasil (Sul); no Nordeste o nome é 'turco'. pets: listas da ASPCA (cães e gatos) e tabela do MSD refeitas em 23/12/2026: Parkinsonia ausente; sem_dados pelo relato de folhas tóxicas (ICRAF, p. 3). DIVERGENTE: invasão no Brasil — a Flora do Brasil dá a espécie como nativa também no Nordeste, e Fabricante e Feitosa (2010, p. 6 e 8) dizem que ela ocorre ali naturalmente e que falta prova de que seja bioinvasão; Fabricante et al. (2009) e Agra et al. (2015) a chamam de invasora. Por isso o alerta é 'outro', e não 'invasora_no_brasil'. No Sul não há relato de invasão (2010, p. 8). DIVERGENTE: calcada — a apostila de arborização da Embrapa Semiárido (Drumond, 2005, p. 7-8) lista o turco para ruas estreitas, mas na p. 7 desaconselha espécies com espinhos em áreas urbanas; a UF/IFAS indica só rua sem calçada, com recuo do passeio. Ficou o mais cauteloso. DIVERGENTE: porte_m — 8 m (Embrapa Doc. 463 e Udelar); 4,5-6 m na UF/IFAS (p. 2) e 5-12 m no Guia de mudas da Embrapa. DIVERGENTE: crescimento — Doc. 463 diz moderado (p. 42); três fontes dizem rápido. DIVERGENTE: poda — a UF/IFAS pede poda para formar a copa e o ICRAF diz que rebrota bem até de poda drástica. DIVERGENTE: solo — a UF/IFAS diz que não tolera solo encharcado; fontes brasileiras e a NSW relatam que aguenta alagamento por parte do ano. frutificacao_meses: Fabricante e Feitosa dão os mesmos meses citando Lorenzi, provável origem também do Doc. 463; contou como uma fonte. alertas: 'confirmado' vale para espinhos e invasão; folhas tóxicas (ICRAF) e alergia (NSW) têm uma fonte cada. Não consta em ameacadas.csv. | Auditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca; a única orientação de rega (Udelar, p. 2) é de mudas em viveiro. alertas e resumo: saíram conselhos que as fontes não dão (não plantar perto de rios e açudes, longe de onde crianças brincam, não deixar comer as folhas); os fatos ficaram.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Recife, Museu Goeldi, IFS (Sergipe), Jundiaí e Embu das Artes a indicam para calçada; ficou o valor mais cauteloso. sob_fiacao: sem_dados → true, por Recife, Museu Goeldi, Jundiaí e Embu das Artes. | Completar (28/12/2026): rega, rega_quando, vaso_ou_chao.",
+  "rega_quando": {
+    "valor": "Depois de bem enraizada, ela dispensa regas.",
+    "citacoes": [
+      {
+        "fonte_id": "asu-parkinsonia-aculeata",
+        "local": "Watering: nenhuma depois de estabelecida; regar faz brotar ramos ladrões"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

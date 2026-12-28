@@ -171,14 +171,36 @@
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-leptolobium-elegans",
+        "local": "com flor: outubro UFU 82669 e 82177 (MG), UNICAMP 214766 (SP), UFMT 14206 (MT); novembro MBM 430508 (Brotto, PR), UFSCar 9359 (Köhler, SP); dezembro UNESP-RC 76480 (Santos, SP) e 77087 (Moraes, SP). Equipes com flor aberta, por mês: set 8, out 54, nov 104, dez 31; nos outros meses, até 9"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      3,
+      4,
+      5
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 819, tabela de atributos: coleta de sementes de janeiro a maio"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-leptolobium-elegans",
+        "local": "fruto maduro: março 3 equipes (UCS 40312, Ribas, PR; UFMT 40823, Duarte, GO; UFU 9721, Guilherme, MG), abril 6 (entre elas UNICAMP 119466, Schütz Rodrigues, MS; UFMS 19062, Sartori, MS; UFPR 4388, Roderjan, PR), maio 4 (UTFPR-SL 930, Biral, SP; UFMS 36854, Fava, SP; UFU 9031, Guilherme, MG; UNESP-IS 2610, Caliente, MS)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "frutifera": {
     "valor": null,
@@ -239,6 +261,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisada em 24/12/2026: listas de calçada, luz, altura, solo, nome e fotos conferidos nas fontes; nenhum valor mudou. Entraram duas etiquetas de coletores diferentes em luz e o guia do Museu Goeldi em porte_m. Nas listas aparece como Acosmium subelegans, sinônimo. DIVERGENTE: sob_fiacao — Suzano (médio) só sem fiação; Embu p. 17, Jundiaí p. 51 e Goeldi p. 60/106 admitem sob fiação; pela regra, false. DIVERGENTE: porte_m — Suzano, Embrapa Cerrados e Goeldi 4–7 m; Embu e Jundiaí até 5 m. DIVERGENTE: crescimento — Goeldi p. 72 (Tabela 7) a lista entre as de crescimento rápido; Embrapa Cerrados e EDP dizem lento. IFS (PDF p. 65) a põe entre as médias só para praças e parques, sem falar contra a calçada. luz: a etiqueta UEC 197340 também diz pleno sol; nenhuma diz sombra. pets: listas ASPCA (cães e gatos) e tabela do Manual MSD Veterinário conferidas em 24/12/2026: gênero ausente. sem_dados porque as folhas das cinco espécies de Leptolobium examinadas tinham alcaloides quinolizidínicos (Kite et al. 2013, doi 10.1016/j.sajb.2013.05.009), grupo com casos conhecidos de toxicidade, e nesta espécie a casca e a raiz também têm alcaloides, com a sweetinina como principal (Oliveira, Saito e Furukawa 1994, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/12421/1/1994AP006SaitoCaracterizacao3042.pdf); não achei caso de intoxicação. floracao_meses e frutificacao_meses: a Embrapa Cerrados p. 819 só dá a coleta de sementes (jan–mai); sem_dados. Fotos: as de índice 175450970, 170043763, 170043810 e 175450969 ficaram fora por não terem grau de pesquisa no iNaturalist; 350338351 ficou fora por mostrar mal a planta."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisada em 24/12/2026: listas de calçada, luz, altura, solo, nome e fotos conferidos nas fontes; nenhum valor mudou. Entraram duas etiquetas de coletores diferentes em luz e o guia do Museu Goeldi em porte_m. Nas listas aparece como Acosmium subelegans, sinônimo. DIVERGENTE: sob_fiacao — Suzano (médio) só sem fiação; Embu p. 17, Jundiaí p. 51 e Goeldi p. 60/106 admitem sob fiação; pela regra, false. DIVERGENTE: porte_m — Suzano, Embrapa Cerrados e Goeldi 4–7 m; Embu e Jundiaí até 5 m. DIVERGENTE: crescimento — Goeldi p. 72 (Tabela 7) a lista entre as de crescimento rápido; Embrapa Cerrados e EDP dizem lento. IFS (PDF p. 65) a põe entre as médias só para praças e parques, sem falar contra a calçada. luz: a etiqueta UEC 197340 também diz pleno sol; nenhuma diz sombra. pets: listas ASPCA (cães e gatos) e tabela do Manual MSD Veterinário conferidas em 24/12/2026: gênero ausente. sem_dados porque as folhas das cinco espécies de Leptolobium examinadas tinham alcaloides quinolizidínicos (Kite et al. 2013, doi 10.1016/j.sajb.2013.05.009), grupo com casos conhecidos de toxicidade, e nesta espécie a casca e a raiz também têm alcaloides, com a sweetinina como principal (Oliveira, Saito e Furukawa 1994, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/12421/1/1994AP006SaitoCaracterizacao3042.pdf); não achei caso de intoxicação. floracao_meses e frutificacao_meses: a Embrapa Cerrados p. 819 só dá a coleta de sementes (jan–mai); sem_dados. Fotos: as de índice 175450970, 170043763, 170043810 e 175450969 ficaram fora por não terem grau de pesquisa no iNaturalist; 350338351 ficou fora por mostrar mal a planta. | Completar (28/12/2026): floracao_meses, frutificacao_meses."
 }
