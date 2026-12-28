@@ -1,0 +1,751 @@
+{
+ "propostas": [
+  {
+   "slug": "ipe-amarelo",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-handroanthus-chrysotrichus",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Preferência de água: moderada",
+   "nota": "A UF/IFAS (Gardening Solutions) diz que tolera seca, mas pede água regular nas primeiras semanas; não contradiz.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade nas primeiras semanas depois do plantio. Depois de pegar, aguenta seca.",
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-gardening-solutions-golden-trumpet",
+     "local": "Planting and Care: tolera seca, mas precisa de água regular nas primeiras semanas depois do plantio"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tolera seca, embora precise de água regular nas primeiras semanas depois do plantio",
+   "nota": "A fonte é da Flórida e não cita estação do ano.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2-ipe-amarelo-miudo",
+     "local": "p. 289, Características Silviculturais, Hábito: sem desrama natural; precisa de poda frequente de condução e dos galhos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Não apresenta desrama natural, necessitando de poda frequente, de condução e dos galhos",
+   "nota": "A nota antiga dizia que poda de condução não cabia nos valores; muitas fichas já usam \"leve\" para a mesma frase da Embrapa.",
+   "revisao": "recusada",
+   "motivo": "A ficha já tinha recusado esta mesma frase da Embrapa, que fala de silvicultura e pede poda frequente; \"só poda leve\" não é o que ela diz. Não há fonte nova de jardim ou rua."
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2-ipe-amarelo-miudo",
+     "local": "p. 290, Paisagístico: pode ser aproveitado em qualquer jardim"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Muito usado em ruas; pode ser aproveitado em qualquer jardim",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas da família Nymphalidae (visitam a flor de vez em quando; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "acra-2012-handroanthus-chrysotrichus",
+     "local": "p. 3 do PDF, Resultados: insetos coletados nas visitas às flores em Curitiba; Nymphalidae (grafada \"Nynphalidae\") entre as famílias de baixa frequência"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Outras famílias de insetos coletadas em baixa frequência, entre elas Nymphalidae: visitantes eventuais",
+   "nota": "Visita rara, segundo os autores.",
+   "revisao": "recusada",
+   "motivo": "Os autores contam Nymphalidae entre os visitantes eventuais, em baixa frequência, sem gênero nem espécie, e não dizem que é borboleta atraída pela flor. Fraco demais para a ficha."
+  },
+  {
+   "slug": "ipe-roxo",
+   "campo": "rega",
+   "valor": "pouca",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-handroanthus-heptaphyllus",
+     "local": "Plant Care and Propagation, Water Preference: Little Water (alta tolerância à seca)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pouca água; a planta tem alta tolerância à seca",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Saiu o San Diego Zoo: a página junta duas espécies, e para uma delas (piúva) duas fontes pedem água média. Fica só o NParks, que fala desta espécie."
+  },
+  {
+   "slug": "ipe-roxo",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 572 (impressa 570), Hábito: desrama natural deficiente; precisa de podas frequentes de condução e dos galhos"
+    },
+    {
+     "fonte_id": "san-diego-zoo-handroanthus",
+     "local": "seção Growth: poda estrutural quando a árvore é jovem, encurtando galhos baixos e caídos (H. heptaphyllus e H. impetiginosus)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Desrama natural deficiente, necessitando de podas frequentes de condução e dos galhos",
+   "nota": "",
+   "revisao": "recusada",
+   "motivo": "A Embrapa pede a poda \"para aumentar sua altura comercial\", que é manejo para madeira; o San Diego Zoo trata duas espécies juntas e não serve sozinho."
+  },
+  {
+   "slug": "ipe-roxo",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 573 (impressa 571), Paisagístico: praças, jardins públicos, ruas e pequenos jardins residenciais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Muito usada em praças, jardins públicos, ruas e em pequenos jardins residenciais",
+   "nota": "A cultivar \"Sorpresa Rosa INTA\" foi feita para vaso (INTA, RIA 43(3), 2017), mas não fala pela espécie.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "piuva",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "ctahr-l53-handroanthus-impetiginosus",
+     "local": "p. 1, Cultural Requirements: irrigação média; tolera seca depois de estabelecida"
+    },
+    {
+     "fonte_id": "nparks-handroanthus-impetiginosus",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Adubação e irrigação médias; tolera seca depois de estabelecida",
+   "nota": "DIVERGENTE: o San Diego Zoo, numa página que junta esta espécie e H. heptaphyllus, diz água mínima; a Arizona State University diz que no deserto ela pede rega regular.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "piuva",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "ctahr-l53-handroanthus-impetiginosus",
+     "local": "p. 1, Cultural Requirements: evitar poda severa, a não ser para dar forma; p. 2: pode pedir poda de formação cedo, para um tronco central forte, sobretudo na rua"
+    },
+    {
+     "fonte_id": "asu-handroanthus-impetiginosus",
+     "local": "Pruning: evitar levantar demais a copa quando nova e não ralear a copa com frequência; quanto menos poda, melhor (Phoenix, EUA)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Evitar poda severa, exceto para dar forma",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Saiu a Embrapa, que fala de espaçamento de plantio. CTAHR e Arizona State falam da espécie em jardim e rua e bastam."
+  },
+  {
+   "slug": "piuva",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 986 (impressa 985), Uso econômico: parques e canteiros centrais de avenidas"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 566 (impressa 564), Paisagístico: vias públicas, parques, praças e jardins"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "No paisagismo urbano, indicada para parques e canteiros centrais de avenidas",
+   "nota": "O livro do Centro-Oeste desaconselha jardim com piscina, por causa das folhas que caem.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "piuva",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "p. 12 do PDF, pau-d'arco-roxo: o néctar atrai mariposas, morcegos, beija-flores e abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Néctar em grande quantidade atrai mariposas, morcegos, beija-flores e principalmente abelhas",
+   "nota": "São mariposas, não borboletas; outras fichas já registram mariposas neste campo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo-serratifolius",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "p. 427, Hábito: sem derrama natural; precisa de poda frequente de condução e dos galhos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Não apresenta derrama natural, necessitando de poda frequente (de condução e dos galhos)",
+   "nota": "",
+   "revisao": "recusada",
+   "motivo": "A revisão de 21/12 já tinha deixado sem dados por esta mesma frase, por ser de silvicultura; o motivo continua valendo e não há fonte nova."
+  },
+  {
+   "slug": "ipe-amarelo-serratifolius",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "cemig-arborizacao-2011",
+     "local": "p. 11 (impressa 10), Uso na arborização: praças, parques, passeios largos e canteiros separadores de pistas"
+    },
+    {
+     "fonte_id": "maraba-especies-arborizacao-2025",
+     "local": "PDF p. 1: 15 a 30 m, indicada para rotatória, canteiro e calçada (1, 2, 3)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Principalmente praças e parques; também passeios largos e canteiros separadores de pistas",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "para-para",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "maraba-especies-arborizacao-2025",
+     "local": "PDF p. 1: 15 a 25 m, indicada para canteiro e calçada (2, 3)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Indicada para canteiro e calçada",
+   "nota": "Tabela conferida: códigos 2 (canteiro) e 3 (calçadas).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "craibeira",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 136, Características Silviculturais, Hábito: forma irregular, sem derrama natural; precisa de poda frequente de condução e dos galhos (orientação de silvicultura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Não apresenta derrama natural, necessitando de poda frequente (de condução e dos galhos)",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: é poda para formar a árvore, sem falar de madeira, lida como leve em dezenas de fichas, e esta nunca a recusou. A citação passou a dizer que é orientação de silvicultura."
+  },
+  {
+   "slug": "craibeira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "cap. 5 Madeireiras, Tabebuia aurea, p. 781 (PDF p. 782): usada na arborização urbana e nos jardins das residências"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Muito usado como ornamental na arborização urbana e nos jardins das residências",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-branco",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "brun-2021-ipe-branco-arborizacao",
+     "local": "Resumo (p. 1), Métodos (p. 3) e Conclusão (p. 5): dois ciclos de poda leve para levantar a copa; baixa necessidade de poda"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Dois ciclos de poda de levantamento de copa em intensidade leve; baixa necessidade de podas",
+   "nota": "13 árvores num campus em Dois Vizinhos (PR).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-branco",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "cemig-arborizacao-2011",
+     "local": "p. 57 (impressa 56), Uso na arborização: passeios, canteiros separadores de pistas, praças e parques"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pode ser plantada em passeios, canteiros separadores de pistas, praças e parques",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pacote",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "p. 13 do PDF, pacoté: ornamental, indicada para jardins com flora melífera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Espécie ornamental, indicada para a construção de jardins com flora melífera",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pacote",
+   "campo": "frutificacao_meses",
+   "valor": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-cochlospermum-vitifolium",
+     "local": "etiquetas com fruto, por coletor: jul. 8 (Pezzini 265, HUEFS; Roque 299, UFRN; Correia 25, UEFS), ago. mais de 20 (Alencar 1884, UNIVASF; Sampaio 663, UFC), set. mais de 15 (Souza 6024, UEFS; Rabelo 14, UFC), out. 13 (Pinheiro 2069, UFPE; Rodal 68, UNICAMP), nov. 7 (Lyra-Lemos 5118, IMA; Mariz 594, UFPE), dez. 9 (Almeida 398 e Maciel 595, UNIVASF)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas de julho a dezembro com frutos verdes, maduros ou abertos com paina",
+   "nota": "Quase todas do Nordeste. Pico de agosto a outubro. Em junho há poucas, com fruto verde ou maduro; em janeiro e fevereiro, cerca de 5 coletores por mês, em geral com frutos velhos: ficaram de fora.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "imburana-de-cambao",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v3",
+     "local": "p. 294, Características Silviculturais, Hábito: tronco que tomba e ramificação pesada; precisa de poda de condução e dos galhos, frequente e periódica (orientação de silvicultura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Derrama natural insatisfatória, necessitando de desrama ou poda de condução e dos galhos",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: é poda para formar a árvore, sem falar de madeira, lida como leve em dezenas de fichas, e esta nunca a recusou. A citação passou a dizer que é orientação de silvicultura."
+  },
+  {
+   "slug": "imburana-de-cambao",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (buscam alimento na planta; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "cap. Madeireiras, Commiphora leptophloeos, p. 748 (PDF p. 749): recurso alimentar para abelhas, mariposas e outros insetos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Recurso para alimentação de saguins, abelhas, mariposas e outros insetos",
+   "nota": "São mariposas, não borboletas; a fonte não diz se comem néctar ou folha.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "ipe-amarelo",
+   "campos": [
+    "frutifera",
+    "pets"
+   ],
+   "onde": "biblioteca e web; só a flor é dita comestível; pets vazio de propósito"
+  },
+  {
+   "slug": "ipe-roxo",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, UF/IFAS, INTA, viveiro nacional do Uruguai; San Diego Zoo diz que a raiz não é invasora, mas em Curitiba e em outro estudo há dano ou raiz à mostra"
+  },
+  {
+   "slug": "piuva",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "CTAHR, NParks, ASU, Universidad de la República (guia de viveiro); só a flor é dita comestível"
+  },
+  {
+   "slug": "ipe-amarelo-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, buscas em português e inglês, Barros 2001 (só abelhas)"
+  },
+  {
+   "slug": "ipe-amarelo-serratifolius",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca e web; o que há sobre rega é de outros ipês"
+  },
+  {
+   "slug": "sete-cascas",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca e uma busca de polinização; nada da espécie"
+  },
+  {
+   "slug": "sete-cascas",
+   "campos": [
+    "abelhas",
+    "crescimento"
+   ],
+   "onde": "embrapa fora do ar: Fenologia, qualidade fisiológica e conservação de sementes de Handroanthus spongiosus (alice, doc 1171684)"
+  },
+  {
+   "slug": "boca-de-sapo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca e web; os resultados são de Jacaranda mimosifolia"
+  },
+  {
+   "slug": "para-para",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "biblioteca e web; a Embrapa v3 diz que os galhos caem sozinhos e não fala de poda"
+  },
+  {
+   "slug": "caroba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca e web; os resultados são de Jacaranda mimosifolia"
+  },
+  {
+   "slug": "carobao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca e CONTECC 2024: 0,7 m por ano em 4 árvores, e os autores dizem que falta estudo"
+  },
+  {
+   "slug": "carobinha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, ESALQ D-Plant, viveiros de SP; ficha do IPÊ não abriu"
+  },
+  {
+   "slug": "craibeira",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, Barros 2001; as fichas da UF/IFAS (ST613) e da AUB não abriram"
+  },
+  {
+   "slug": "ipe-branco",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, CONTECC 2021; só uma loja fala de rega e borboletas"
+  },
+  {
+   "slug": "pacote",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "CTAHR (só diz que tolera seca); NParks recusou o acesso"
+  },
+  {
+   "slug": "imburana-de-cambao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "pets"
+   ],
+   "onde": "biblioteca e web; indicada para arborização urbana, sem falar de calçada"
+  },
+  {
+   "slug": "imburana-de-cambao",
+   "campos": [
+    "calcada",
+    "sob_fiacao"
+   ],
+   "onde": "embrapa fora do ar: Arborização urbana no semiárido: espécies potenciais da Caatinga (infoteca, Doc. 243, doc 947072)"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "piuva",
+   "campo": "aves",
+   "problema": "Lista incompleta: dois estudos nomeiam 14 aves nas flores, e a ficha só tem nomes gerais.",
+   "fonte": "jacobi-2021-aves-ipe-rosa; lunardi-2019-aves-handroanthus",
+   "valor": [
+    "aracuãs (comem a flor)",
+    "jacutingas (comem a flor)",
+    "papagaios (comem a flor)",
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; come a flor)",
+    "Eupsittula aurea (periquito-rei; come a flor)",
+    "Diopsittaca nobilis (maracanã-pequena; come a flor)",
+    "Psittacara leucophthalmus (periquitão; come a flor)",
+    "Eupetomena macroura (beija-flor-tesoura; visita a flor)",
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho; visita a flor)",
+    "Heliomaster squamosus (beija-flor; visita a flor)",
+    "Chrysolampis mosquitus (beija-flor; visita a flor)",
+    "Icterus cayanensis (inhapim; tira néctar e come pétalas)",
+    "Icterus pyrrhopterus (encontro; come partes da flor)",
+    "Coereba flaveola (cambacica; tira néctar e come pétalas)",
+    "Thraupis sayaca (sanhaço-cinzento; come partes da flor)",
+    "Pitangus sulphuratus (bem-te-vi; tira néctar e come pétalas)",
+    "Cyclarhis gujanensis (pitiguari; tira néctar e come pétalas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 804 (impressa 803) e p. 987 (impressa 986) (flores servem de alimento a aracuãs, jacutingas e papagaios)"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 55 (impressa 57) (flor é alimento de aves: aracuã, jacutinga)"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 755 (impressa 754), cap. Madeireiras (flores alimentam aracuãs, jacutingas e papagaios)"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 492, Identificação (polinização: abelhas, beija-flores)"
+    },
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "p. 12 do PDF (Árvores, pau-d'arco-roxo: néctar atrai beija-flores, mariposas, morcegos e abelhas)"
+    },
+    {
+     "fonte_id": "jacobi-2021-aves-ipe-rosa",
+     "local": "p. 15 a 18, Tabelas 4 e 5: nove aves nas flores de 12 árvores de Uberlândia (MG); periquitos arrancam a flor, as outras furam a base e comem pétalas"
+    },
+    {
+     "fonte_id": "lunardi-2019-aves-handroanthus",
+     "local": "p. 137 a 139: quatro aves nas flores em Mossoró (RN): E. macroura, C. lucidus, I. pyrrhopterus e Tangara (Thraupis) sayaca; p. 140: H. squamosus e C. mosquitus nas flores na Serra do Pará, PE (cita Las-Casas et al. 2012)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "piuva",
+   "campo": "abelhas",
+   "problema": "Falta Xylocopa frontalis, vista furando a flor em Mossoró (RN).",
+   "fonte": "lunardi-2019-aves-handroanthus",
+   "valor": [
+    "Bombus morio (mamangava)",
+    "Trigona spinipes (irapuá, arapuá)",
+    "Xylocopa frontalis (mamangava-de-toco; tira néctar furando a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 562 (impressa 560), Vetor de polinização (Bombus morio e Trigona spinipes)"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 756 (impressa 755), cap. Madeireiras (polinizada por mamangava e abelhas arapuá)"
+    },
+    {
+     "fonte_id": "lunardi-2019-aves-handroanthus",
+     "local": "p. 139, Figura 1b, e p. 140: Xylocopa frontalis em visita ilegítima, ladra de néctar"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota_revisao": "O livro do Nordeste repete a Embrapa (Carvalho); Xylocopa frontalis só está em Lunardi."
+  },
+  {
+   "slug": "craibeira",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: Barros (2001) estudou esta espécie e nomeia as abelhas; a ficha só traz Centris spp. e Bombus morio.",
+   "fonte": "barros-2001-polinizacao-tabebuia",
+   "valor": [
+    "Centris violacea (abelha-de-óleo)",
+    "Centris albopilosa (abelha-de-óleo)",
+    "Centris discolor (abelha-de-óleo)",
+    "Bombus morio (mamangava)",
+    "Eulaema nigrita",
+    "Epicharis bicolor",
+    "Trigona spinipes (irapuá)",
+    "Ceratina sp.",
+    "Augochloropsis spp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 132, Vetor de polinização: 14 espécies de abelhas visitantes; Centris spp. e Bombus morio como polinizadores potenciais (Barros, 2001); p. 137, Apícola"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "cap. 5 Ornamentais, Tabebuia aurea, p. 1066 (PDF p. 1067): produtora de néctar; polinizadores potenciais dos gêneros Centris e Bombus"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 136, Identificação (polinização: abelhas; uso melífero)"
+    },
+    {
+     "fonte_id": "barros-2001-polinizacao-tabebuia",
+     "local": "Resumo e seção Pollinators: 14 espécies de abelhas, as mesmas em T. aurea e T. ochracea; as nomeadas no texto são estas (Brasília, DF)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota_revisao": "Embrapa v4 e livro do Centro-Oeste citam o próprio Barros (2001); o Guia do Cerrado só diz \"abelhas\"."
+  },
+  {
+   "slug": "ipe-amarelo-do-cerrado",
+   "campo": "abelhas",
+   "problema": "Faltam Ceratina sp. e Augochloropsis spp., nomeadas na mesma fonte já citada.",
+   "fonte": "barros-2001-polinizacao-tabebuia",
+   "valor": [
+    "Centris violacea",
+    "Centris albopilosa",
+    "Centris discolor",
+    "Bombus morio (mamangava)",
+    "Eulaema nigrita",
+    "Epicharis bicolor",
+    "Trigona spinipes (irapuá)",
+    "Ceratina sp.",
+    "Augochloropsis spp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "barros-2001-polinizacao-tabebuia",
+     "local": "Resumo e seção Pollinators: 14 espécies de abelhas, as mesmas em T. aurea e T. ochracea; as nomeadas no texto são estas (Brasília, DF)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}

@@ -95,9 +95,18 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "media",
+    "citacoes": [
+      {
+        "fonte_id": "ctahr-l53-handroanthus-impetiginosus",
+        "local": "p. 1, Cultural Requirements: irrigação média; tolera seca depois de estabelecida"
+      },
+      {
+        "fonte_id": "nparks-handroanthus-impetiginosus",
+        "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "porte_m": {
     "valor": 20,
@@ -228,9 +237,18 @@
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 986 (impressa 985), Uso econômico: parques e canteiros centrais de avenidas"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 566 (impressa 564), Paisagístico: vias públicas, parques, praças e jardins"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -262,9 +280,18 @@
     "confianca": "confirmado"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "ctahr-l53-handroanthus-impetiginosus",
+        "local": "p. 1, Cultural Requirements: evitar poda severa, a não ser para dar forma; p. 2: pode pedir poda de formação cedo, para um tronco central forte, sobretudo na rua"
+      },
+      {
+        "fonte_id": "asu-handroanthus-impetiginosus",
+        "local": "Pruning: evitar levantar demais a copa quando nova e não ralear a copa com frequência; quanto menos poda, melhor (Phoenix, EUA)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "propagacao": {
     "valor": [
@@ -365,7 +392,8 @@
   "abelhas": {
     "valor": [
       "Bombus morio (mamangava)",
-      "Trigona spinipes (irapuá, arapuá)"
+      "Trigona spinipes (irapuá, arapuá)",
+      "Xylocopa frontalis (mamangava-de-toco; tira néctar furando a flor)"
     ],
     "citacoes": [
       {
@@ -375,16 +403,33 @@
       {
         "fonte_id": "plantas-futuro-nordeste",
         "local": "p. 756 (impressa 755), cap. Madeireiras (polinizada por mamangava e abelhas arapuá)"
+      },
+      {
+        "fonte_id": "lunardi-2019-aves-handroanthus",
+        "local": "p. 139, Figura 1b, e p. 140: Xylocopa frontalis em visita ilegítima, ladra de néctar"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
-      "aracuãs",
-      "jacutingas",
-      "papagaios",
-      "Trochilidae (beija-flores)"
+      "aracuãs (comem a flor)",
+      "jacutingas (comem a flor)",
+      "papagaios (comem a flor)",
+      "Brotogeris chiriri (periquito-de-encontro-amarelo; come a flor)",
+      "Eupsittula aurea (periquito-rei; come a flor)",
+      "Diopsittaca nobilis (maracanã-pequena; come a flor)",
+      "Psittacara leucophthalmus (periquitão; come a flor)",
+      "Eupetomena macroura (beija-flor-tesoura; visita a flor)",
+      "Chlorostilbon lucidus (besourinho-de-bico-vermelho; visita a flor)",
+      "Heliomaster squamosus (beija-flor; visita a flor)",
+      "Chrysolampis mosquitus (beija-flor; visita a flor)",
+      "Icterus cayanensis (inhapim; tira néctar e come pétalas)",
+      "Icterus pyrrhopterus (encontro; come partes da flor)",
+      "Coereba flaveola (cambacica; tira néctar e come pétalas)",
+      "Thraupis sayaca (sanhaço-cinzento; come partes da flor)",
+      "Pitangus sulphuratus (bem-te-vi; tira néctar e come pétalas)",
+      "Cyclarhis gujanensis (pitiguari; tira néctar e come pétalas)"
     ],
     "citacoes": [
       {
@@ -406,14 +451,29 @@
       {
         "fonte_id": "mma-guia-abelhas-caatinga",
         "local": "p. 12 do PDF (Árvores, pau-d'arco-roxo: néctar atrai beija-flores, mariposas, morcegos e abelhas)"
+      },
+      {
+        "fonte_id": "jacobi-2021-aves-ipe-rosa",
+        "local": "p. 15 a 18, Tabelas 4 e 5: nove aves nas flores de 12 árvores de Uberlândia (MG); periquitos arrancam a flor, as outras furam a base e comem pétalas"
+      },
+      {
+        "fonte_id": "lunardi-2019-aves-handroanthus",
+        "local": "p. 137 a 139: quatro aves nas flores em Mossoró (RN): E. macroura, C. lucidus, I. pyrrhopterus e Tangara (Thraupis) sayaca; p. 140: H. squamosus e C. mosquitus nas flores na Serra do Pará, PE (cita Las-Casas et al. 2012)"
       }
     ],
     "confianca": "confirmado"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "mariposas (visitam as flores; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "mma-guia-abelhas-caatinga",
+        "local": "p. 12 do PDF, pau-d'arco-roxo: o néctar atrai mariposas, morcegos, beija-flores e abelhas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -439,8 +499,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (20/12/2026). tipo = arvore confere (Guia de recomposição do Cerrado p. 492: forma de vida Árvore). Espécie certa em todas as fontes (Tabebuia impetiginosa e T. avellanedae são sinônimos). Conferidos na fonte e mantidos: luz, crescimento, calçada, solo, propagação, floração, frutificação, pets, abelhas, aves. Pets: refeitas as consultas em 20/12/2026 às listas completas da ASPCA (cães e gatos: Handroanthus/Tabebuia ausentes; as únicas Bignoniaceae, Jacaranda procera e Incarvillea delavayi, estão entre as não tóxicas) e do Manual MSD Veterinário (gênero e família ausentes); nenhum gênero próximo é tóxico conhecido, então sem_relatos fica. Mudanças: (1) porte_m: removida a citação do PMAU Curitiba, que só diz porte grande (acima de 12 m) e não sustenta 20 m; seguem Manual SP Anexo II (8–20 m) e Plantas do Pantanal 1994 (12–20 m), confirmado. (2) resumo: 'quase todo o Brasil' trocado por 'do Norte ao Sudeste', porque a espécie quase não ocorre no Sul (Flora do Brasil via Plantas para o Futuro; Embrapa Arbóreas: limite sul no Paraná). (3) Ajustes de local: Manual SP p. 101 (a tabela sai desalinhada no texto; a linha mai–ago foi conferida pela posição no PDF) e PMAU Curitiba p. 141/143. Observações de independência: o BP 91 da Embrapa Pantanal tira a floração e o solo de Pott & Pott 1994 (nota 'c'), a mesma Plantas do Pantanal já citada, então conta como uma fonte com ela; os campos continuam confirmados por outras fontes. Plantas para o Futuro Nordeste repete dados de Carvalho (Embrapa Arbóreas) para abelhas e crescimento e de Salomão & Camillo (Plantas para o Futuro Centro-Oeste) para aves; como são grupos diferentes, foram mantidas, mas não são dados novos. No Manual SP Anexo I as colunas de nome popular e altura do porte grande saem trocadas; vale só a indicação da espécie para calçada (consagrada, porte grande). Frutificação varia por região: Pantanal jul–set (calendário Embrapa), SP jun–set (Embrapa Arbóreas), Amazônia jul–nov (Shanley), Cerrado set–nov (Manual de viveiro p. 79; Plantas para o Futuro Centro-Oeste: meados de set a out; Guia de recomposição: coleta out–nov). Ficou jul–set. Conservação: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro Nordeste p. 757: ainda não avaliada pelo CNCFlora, com declínio por exploração da madeira; Embrapa Arbóreas p. 565 a cita como em perigo na lista de conservação ex situ do Instituto Florestal de SP, e Plantas para o Futuro Centro-Oeste p. 804 a dá como ameaçada no Pará (listas estaduais, não nacionais). Invasora: não. Plant Pono (HPWRA, 2013) dá risco baixo, com um registro de naturalização em Nova Gales do Sul (Austrália) e nenhum de invasão; GBIF a dá como introduzida em Burkina Faso, RD Congo e Índia, sem invasão. Sem espinhos (Plant Pono). Alertas continua sem_dados. Plantas para o Futuro Centro-Oeste p. 986 recomenda evitar perto de piscinas (queda de folhas); com uma só fonte, não virou alerta. Fotos: as 5 são CC BY do iNaturalist e mostram a espécie (observações com grau de pesquisa), mas 4 delas (obs. 36944139 e 102622370, Mazatlán, México) são da forma de flor branca. Só a de Campo Grande (MS) mostra a flor rosa-arroxeada descrita no resumo. Vale trocar as fotos quando houver opção. DIVERGENTE: luz — Embrapa Arbóreas p. 565 e Plantas para o Futuro CO: heliófila, tolera sombra média só quando jovem; Guia de recomposição do Cerrado p. 492: tolera sombra (em restauração). Ficou só sol_pleno. DIVERGENTE: crescimento — Guia do Cerrado: lento; Embrapa Arbóreas e Plantas para o Futuro NE: lento a moderado; Plantas para o Futuro CO p. 808: lento no campo, mas rápido em solos férteis, úmidos e bem drenados; Plantas do Pantanal 1994: rápido. Ficou lento, o mais conservador para quem planta. DIVERGENTE: porte_m — Manual SP 8–20 m e Pantanal 12–20 m; Plantas para o Futuro NE: 8–12 m; Plantas para o Futuro CO e Guia do Cerrado: 8–30 m; Embrapa Arbóreas: 10–15 m na Caatinga e até 50 m na Amazônia. Ficou 20 m, teto das fontes de cultivo urbano; isso já a enquadra como grande na regra de calçada. Rega, poda, vaso_ou_chao, frutifera e borboletas seguem sem_dados. Flores comestíveis (Plantas do Pantanal; Plantas para o Futuro NE p. 1139) não contam para frutifera. A casca tem lapachol, abortivo (Plantas do Pantanal; Plantas para o Futuro NE p. 1139), mas isso trata de uso medicinal humano e não muda pets. O gênero Handroanthus foi proposto ao Apêndice II da CITES (CoP19, Prop. 44; adoção não conferida). Isso trata do comércio de madeira e não afeta quem planta.\nFechamento (21/12/2026): nome_popular_principal 'ipê-roxo' → 'ipê-roxo-de-bola', porque 'ipê-roxo' fica com Handroanthus heptaphyllus (ipe-roxo.json), nome dado a ele pela maioria dos manuais (SP 'ipê-roxo-7-folhas', Curitiba 'ipê-roxo'), e o site não pode ter dois nomes principais iguais. 'Ipê-roxo-de-bola' é o nome que distingue H. impetiginosus mais usado nas fontes brasileiras: sp-arborizacao pdf p. 32, Tabela 06 ('Handroanthus impetiginosus ipê-roxo-de-bola'); edp-guia-arborizacao p. 41 (Figuras 25-26, 'ipê roxo de bola'); embrapa-arboreas-v1 p. 559 [pdf p. 561] (Nomes vulgares, SP); embrapa-recomposicao-cerrado-2023 p. 812 (tabela, grafado 'ipê-roxo-de-bolo'). 'Piúva' (nome do arquivo) não serve: no embrapa-plantas-do-pantanal-1994 p. 54-55 'piúva' é H. heptaphyllus e esta espécie é 'piúva-da-mata'. 'Ipê-rosa' (Embrapa Arbóreas v1, Curitiba) também foi considerado, mas aparece em menos fontes e é usado para outras espécies.\nFechamento (21/12/2026): fotos refeitas — 4 das 5 antigas mostravam a forma de flor branca do México. Como o iNaturalist junta as populações do México a esta espécie, as candidatas vieram de fotos_licenciadas (maximo=10) e de observações research grade do iNaturalist no Brasil (place_id 6878, mesmas licenças); ficaram 5 fotos de 5 observações brasileiras (GO, MS, SP, MS, CE), conferidas uma a uma: árvores floridas e cachos de flores rosa-arroxeadas. Mantida 1 foto antiga (57596318). | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a madeira tem lapachol e o pó causa dermatite em pessoas (Botanical Dermatology Database, lida na cópia do Internet Archive); extrato das flores desta espécie danificou o DNA do fígado e do sangue de ratos (Lemos et al. 2012, Genet. Mol. Biol. 35(2)); lapachol de outra espécie do grupo causou perda de embriões em ratas (Maganha et al. 2006, Braz. Arch. Biol. Technol. 49(6)). Nada achado sobre cães e gatos. alertas, antes sem_dados: largura da calçada e pó da madeira.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (20/12/2026). tipo = arvore confere (Guia de recomposição do Cerrado p. 492: forma de vida Árvore). Espécie certa em todas as fontes (Tabebuia impetiginosa e T. avellanedae são sinônimos). Conferidos na fonte e mantidos: luz, crescimento, calçada, solo, propagação, floração, frutificação, pets, abelhas, aves. Pets: refeitas as consultas em 20/12/2026 às listas completas da ASPCA (cães e gatos: Handroanthus/Tabebuia ausentes; as únicas Bignoniaceae, Jacaranda procera e Incarvillea delavayi, estão entre as não tóxicas) e do Manual MSD Veterinário (gênero e família ausentes); nenhum gênero próximo é tóxico conhecido, então sem_relatos fica. Mudanças: (1) porte_m: removida a citação do PMAU Curitiba, que só diz porte grande (acima de 12 m) e não sustenta 20 m; seguem Manual SP Anexo II (8–20 m) e Plantas do Pantanal 1994 (12–20 m), confirmado. (2) resumo: 'quase todo o Brasil' trocado por 'do Norte ao Sudeste', porque a espécie quase não ocorre no Sul (Flora do Brasil via Plantas para o Futuro; Embrapa Arbóreas: limite sul no Paraná). (3) Ajustes de local: Manual SP p. 101 (a tabela sai desalinhada no texto; a linha mai–ago foi conferida pela posição no PDF) e PMAU Curitiba p. 141/143. Observações de independência: o BP 91 da Embrapa Pantanal tira a floração e o solo de Pott & Pott 1994 (nota 'c'), a mesma Plantas do Pantanal já citada, então conta como uma fonte com ela; os campos continuam confirmados por outras fontes. Plantas para o Futuro Nordeste repete dados de Carvalho (Embrapa Arbóreas) para abelhas e crescimento e de Salomão & Camillo (Plantas para o Futuro Centro-Oeste) para aves; como são grupos diferentes, foram mantidas, mas não são dados novos. No Manual SP Anexo I as colunas de nome popular e altura do porte grande saem trocadas; vale só a indicação da espécie para calçada (consagrada, porte grande). Frutificação varia por região: Pantanal jul–set (calendário Embrapa), SP jun–set (Embrapa Arbóreas), Amazônia jul–nov (Shanley), Cerrado set–nov (Manual de viveiro p. 79; Plantas para o Futuro Centro-Oeste: meados de set a out; Guia de recomposição: coleta out–nov). Ficou jul–set. Conservação: não consta em ameacadas.csv (Portaria MMA 1.783/2026); Plantas para o Futuro Nordeste p. 757: ainda não avaliada pelo CNCFlora, com declínio por exploração da madeira; Embrapa Arbóreas p. 565 a cita como em perigo na lista de conservação ex situ do Instituto Florestal de SP, e Plantas para o Futuro Centro-Oeste p. 804 a dá como ameaçada no Pará (listas estaduais, não nacionais). Invasora: não. Plant Pono (HPWRA, 2013) dá risco baixo, com um registro de naturalização em Nova Gales do Sul (Austrália) e nenhum de invasão; GBIF a dá como introduzida em Burkina Faso, RD Congo e Índia, sem invasão. Sem espinhos (Plant Pono). Alertas continua sem_dados. Plantas para o Futuro Centro-Oeste p. 986 recomenda evitar perto de piscinas (queda de folhas); com uma só fonte, não virou alerta. Fotos: as 5 são CC BY do iNaturalist e mostram a espécie (observações com grau de pesquisa), mas 4 delas (obs. 36944139 e 102622370, Mazatlán, México) são da forma de flor branca. Só a de Campo Grande (MS) mostra a flor rosa-arroxeada descrita no resumo. Vale trocar as fotos quando houver opção. DIVERGENTE: luz — Embrapa Arbóreas p. 565 e Plantas para o Futuro CO: heliófila, tolera sombra média só quando jovem; Guia de recomposição do Cerrado p. 492: tolera sombra (em restauração). Ficou só sol_pleno. DIVERGENTE: crescimento — Guia do Cerrado: lento; Embrapa Arbóreas e Plantas para o Futuro NE: lento a moderado; Plantas para o Futuro CO p. 808: lento no campo, mas rápido em solos férteis, úmidos e bem drenados; Plantas do Pantanal 1994: rápido. Ficou lento, o mais conservador para quem planta. DIVERGENTE: porte_m — Manual SP 8–20 m e Pantanal 12–20 m; Plantas para o Futuro NE: 8–12 m; Plantas para o Futuro CO e Guia do Cerrado: 8–30 m; Embrapa Arbóreas: 10–15 m na Caatinga e até 50 m na Amazônia. Ficou 20 m, teto das fontes de cultivo urbano; isso já a enquadra como grande na regra de calçada. Rega, poda, vaso_ou_chao, frutifera e borboletas seguem sem_dados. Flores comestíveis (Plantas do Pantanal; Plantas para o Futuro NE p. 1139) não contam para frutifera. A casca tem lapachol, abortivo (Plantas do Pantanal; Plantas para o Futuro NE p. 1139), mas isso trata de uso medicinal humano e não muda pets. O gênero Handroanthus foi proposto ao Apêndice II da CITES (CoP19, Prop. 44; adoção não conferida). Isso trata do comércio de madeira e não afeta quem planta.\nFechamento (21/12/2026): nome_popular_principal 'ipê-roxo' → 'ipê-roxo-de-bola', porque 'ipê-roxo' fica com Handroanthus heptaphyllus (ipe-roxo.json), nome dado a ele pela maioria dos manuais (SP 'ipê-roxo-7-folhas', Curitiba 'ipê-roxo'), e o site não pode ter dois nomes principais iguais. 'Ipê-roxo-de-bola' é o nome que distingue H. impetiginosus mais usado nas fontes brasileiras: sp-arborizacao pdf p. 32, Tabela 06 ('Handroanthus impetiginosus ipê-roxo-de-bola'); edp-guia-arborizacao p. 41 (Figuras 25-26, 'ipê roxo de bola'); embrapa-arboreas-v1 p. 559 [pdf p. 561] (Nomes vulgares, SP); embrapa-recomposicao-cerrado-2023 p. 812 (tabela, grafado 'ipê-roxo-de-bolo'). 'Piúva' (nome do arquivo) não serve: no embrapa-plantas-do-pantanal-1994 p. 54-55 'piúva' é H. heptaphyllus e esta espécie é 'piúva-da-mata'. 'Ipê-rosa' (Embrapa Arbóreas v1, Curitiba) também foi considerado, mas aparece em menos fontes e é usado para outras espécies.\nFechamento (21/12/2026): fotos refeitas — 4 das 5 antigas mostravam a forma de flor branca do México. Como o iNaturalist junta as populações do México a esta espécie, as candidatas vieram de fotos_licenciadas (maximo=10) e de observações research grade do iNaturalist no Brasil (place_id 6878, mesmas licenças); ficaram 5 fotos de 5 observações brasileiras (GO, MS, SP, MS, CE), conferidas uma a uma: árvores floridas e cachos de flores rosa-arroxeadas. Mantida 1 foto antiga (57596318). | Fechamento (21/12/2026): sob_fiacao=false a partir de curadoria/pesquisa/calcada-especies.csv (curitiba-pmau-2026).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a madeira tem lapachol e o pó causa dermatite em pessoas (Botanical Dermatology Database, lida na cópia do Internet Archive); extrato das flores desta espécie danificou o DNA do fígado e do sangue de ratos (Lemos et al. 2012, Genet. Mol. Biol. 35(2)); lapachol de outra espécie do grupo causou perda de embriões em ratas (Maganha et al. 2006, Braz. Arch. Biol. Technol. 49(6)). Nada achado sobre cães e gatos. alertas, antes sem_dados: largura da calçada e pó da madeira.\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor. | Completar (28/12/2026): rega, poda, vaso_ou_chao, borboletas, aves (corrigido), abelhas (corrigido).",
   "nomes_populares": [
     {
       "nome": "ipê",
