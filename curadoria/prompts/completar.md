@@ -28,6 +28,7 @@ Prioridade: o que impede a ficha de aparecer (foto, `luz`, `porte_m`, `suporte`,
 - Bichos: a lista completa, com o nome científico, e se a ave come o fruto ou visita a flor. A planta pode estar só na tabela de um artigo: abra a tabela.
 - Bicho sem espécie nem gênero ("songbirds", "insetos") não entra; "borboletas visitam as flores" entra assim, dito que a espécie não foi identificada. Ninho não é alimento. Inseto que só passa voando não conta.
 - Global Biotic Interactions não basta: ela conta como interação os zeros de tabelas de artigos (Fricke e Svenning 2020). Abra a tabela original.
+- Etiqueta de herbário: `luz` pede 3 coletores que concordem; bicho não entra com uma etiqueta só.
 - Meses por etiqueta de herbário: conte os coletores de cada mês antes de propor (a mesma equipe vale um) e só proponha se formarem uma época; dois meses soltos ficam de fora, e um só plantio não dá a época da espécie.
 - Altura de corte de gramado não é `poda`; altura de flora não é porte em cultivo; página de cultivar não fala pela espécie se a página da espécie diz outra coisa.
 - Resumo de resultado de busca não é fonte: abra a página.
