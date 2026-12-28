@@ -1,0 +1,831 @@
+{
+ "propostas": [
+  {
+   "slug": "maracuja-azedo",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-passiflora-edulis",
+     "local": "Plant Care and Propagation: Plant Growth Rate: Fast"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant Growth Rate: Fast",
+   "nota": "A página trata do maracujá roxo, da mesma espécie.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-azedo",
+   "campo": "porte_m",
+   "valor": 8,
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-edulis",
+     "local": "Size: Max Height 4-8 metres"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Max Height 4-8 metres",
+   "nota": "DIVERGENTE: o texto da mesma página fala em cerca de 5 m; a NParks dá até 15 m (comprimento). Dado de cultivo em estufa no Reino Unido.",
+   "revisao": "recusada",
+   "motivo": "A RHS fala de planta em estufa inglesa e se contradiz (cerca de 5 m no texto, 4-8 m na tabela); os 15 m da NParks são comprimento. No Brasil as fontes dão a altura do arame (cerca de 2 m), não o porte da planta."
+  },
+  {
+   "slug": "maracuja-de-cheiro",
+   "campo": "abelhas",
+   "valor": [
+    "Xylocopa sp. (mamangava)",
+    "Centris sp.",
+    "Trigona sp. (abelha sem ferrão)",
+    "Pseudaugochloropsis sp.",
+    "Apis mellifera (abelha-europeia)",
+    "Peponapis fervens (vista nas flores na Argentina; também ocorre no Brasil)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "passiflora-foetida-amela-garcia-hoc-1998",
+     "local": "p. 199-200: cita Gottsberger et al. 1988, no Brasil: Centris e Xylocopa polinizam; Apis mellifera e Pseudaugochloropsis também visitam. Estudo próprio no Chaco, Argentina: Peponapis fervens tira néctar"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-passiflora-foetida",
+     "local": "etiquetas do Maranhão (Gottsberger, UFPR 39433: Xylocopa e Centris), da Paraíba (UFRN00027282: Trigona spinipes) e da Bahia (UNIVASF 12917: Trigona sp.)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Ptiloglossa tarsata sempre toca anteras e estigmas; no Maranhão, visitada por Xylocopa e Centris",
+   "nota": "Do Brasil só vêm Xylocopa, Centris e Trigona; as outras foram vistas na Argentina.",
+   "revisao": "corrigida",
+   "motivo": "Saíram as abelhas vistas só na Argentina e sem prova de que ocorrem no Brasil (Ptiloglossa tarsata e as que só têm gênero). Trigona fica no gênero: só uma etiqueta dá a espécie."
+  },
+  {
+   "slug": "maracuja-de-cheiro",
+   "campo": "borboletas",
+   "valor": [
+    "Agraulis vanillae (borboleta-do-maracujá; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "passiflora-agraulis-ferreira-2020",
+     "local": "Tabela 2, linhas Passiflora foetida CPAC MJ-28-03 e MJ-28-04: folhas comidas pelas lagartas em infestação natural, Planaltina, DF"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "alta infestação natural das lagartas; P. foetida com 100% da área foliar consumida em um acesso",
+   "revisao": "corrigida",
+   "motivo": "A visita de borboletas às flores vem de uma etiqueta só; fica a lagarta, que tem estudo."
+  },
+  {
+   "slug": "maracuja-suspiro",
+   "campo": "borboletas",
+   "valor": [
+    "Agraulis vanillae (borboleta-do-maracujá; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "passiflora-agraulis-ferreira-2020",
+     "local": "Tabela 2, linhas Passiflora nitida CPAC MJ-01-14, MJ-01-03, MJ-01-10 e MJ-01-21: folhas comidas pelas lagartas em infestação natural, Planaltina, DF"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "área foliar de Passiflora nitida consumida por Agraulis vanillae vanillae, infestação natural",
+   "nota": "Plantas de banco de germoplasma, em vaso sob telado; a infestação foi natural.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-melao",
+   "campo": "borboletas",
+   "valor": [
+    "Agraulis vanillae (borboleta-do-maracujá; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "passiflora-agraulis-ferreira-2020",
+     "local": "Tabela 2, linhas Passiflora quadrangularis CPAC MJ-07-03 e MJ-07-04: folhas comidas pelas lagartas em infestação natural, Planaltina, DF"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "área foliar de Passiflora quadrangularis consumida por Agraulis vanillae vanillae, infestação natural",
+   "nota": "Plantas de banco de germoplasma, em vaso sob telado; a infestação foi natural.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-do-cerrado",
+   "campo": "aves",
+   "valor": [
+    "Eupetomena macroura (beija-flor-tesoura; visita as flores)",
+    "Coereba flaveola (cambacica; visita as flores)",
+    "Icterus jamacaii (corrupião; come as flores)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "passiflora-setacea-teixeira-2017",
+     "local": "p. 51 e Tabela 4, p. 63 (Eupetomena macroura e Coereba flaveola tomam néctar); p. 74-75 (Icterus jamacaii destrói a flor); Aragoiânia, GO"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Eupetomena macroura e Coereba flaveola coletavam néctar, com comportamento de potencial polinizador",
+   "nota": "Estudo com a cultivar BRS Pérola do Cerrado, que é desta espécie. O polinizador principal é o morcego Glossophaga soricina, que não cabe em nenhum campo.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo; páginas acertadas."
+  },
+  {
+   "slug": "maracuja-cortica",
+   "campo": "abelhas",
+   "valor": [
+    "Plebeia sp. (abelha sem ferrão)",
+    "Hypanthidium foveolatum",
+    "Augochloropsis sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "passifloraceae-norte-fluminense-benevides-2006",
+     "local": "p. 30-31 e Tabela 2.3.4, linhas de P. suberosa: três abelhas, com Plebeia em 86% das visitas; São Francisco do Itabapoana, RJ"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "visitantes mais frequentes de Passiflora suberosa foram abelhas de pequeno porte, como Plebeia sp.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "crem",
+   "campo": "frutificacao_meses",
+   "valor": [
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "crem-biometria-frutos-ifrs-2022",
+     "local": "resumo: frutos colhidos de 6 de outubro a 29 de novembro de 2021 (outubro, novembro), plantas em casa de vegetação, Sertão, RS"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 245: frutifica logo após o florescimento, que tem auge em outubro e novembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Os frutos foram coletados entre 06 de outubro e 29 de novembro de 2021",
+   "nota": "Dado do IFRS é de plantas em casa de vegetação; etiqueta UFPR 72064 (Snak, outubro de 2009) descreve fruto azulado quando maduro.",
+   "revisao": "corrigida",
+   "motivo": "As etiquetas de agosto e setembro só trazem fruto verde. O IFRS colheu em outubro e novembro, e uma etiqueta do Paraná descreve o fruto maduro em outubro."
+  },
+  {
+   "slug": "flor-de-sao-miguel",
+   "campo": "floracao_meses",
+   "valor": [
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-petrea-volubilis",
+     "local": "etiquetas do Brasil, por número de coletores no mês; entram os meses com 2 ou mais e pelo menos um quarto do mês mais forte (jan 8, fev 9, mar 7, abr 5, mai 7, jun 8, jul 10, ago 34, set 70, out 49, nov 16, dez 4): agosto, setembro e outubro"
+    },
+    {
+     "fonte_id": "sp-arbustivas",
+     "local": "p. 18: época de florescimento inverno-primavera, sem dar os meses"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "inverno-primavera; 70 coletores com flor em setembro",
+   "nota": "A Prefeitura de São Paulo dá só as estações, que combinam com os meses das etiquetas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "flor-de-sao-miguel",
+   "campo": "abelhas",
+   "valor": [
+    "Apis mellifera (abelha-europeia)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-petrea-volubilis",
+     "local": "etiqueta do Paraná, UTFPR-CP 31931 (Siqueira), rio Corumbataí: flores visitadas por Apis mellifera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Visitada por Apis mellifera (Hymenoptera; Apidae) às 14 h",
+   "nota": "Um só coletor dá a espécie; outra etiqueta do Paraná (UEL 9395) diz só abelhas.",
+   "revisao": "recusada",
+   "motivo": "Uma coleta só (número 3563, em dois herbários) dá a espécie."
+  },
+  {
+   "slug": "flor-de-sao-miguel",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas que visitam as flores (espécie não identificada)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-petrea-volubilis",
+     "local": "descrição e campo Attracts: Butterflies"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Nectar bearing flowers attract butterflies",
+   "nota": "A fonte não dá espécie e é dos Estados Unidos.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "joa-cipo",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-solanum-laxum",
+     "local": "etiquetas do Brasil, equipes com flor por mês: jan 24, fev 12, mar 22, abr 15, mai 15, jun 11, jul 13, ago 18, set 46, out 40, nov 34, dez 21 (de janeiro a dezembro; mais de setembro a novembro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "46 coletores com flor em setembro e 40 em outubro",
+   "nota": "Etiquetas sobretudo do Sul do Brasil.",
+   "revisao": "corrigida",
+   "motivo": "Junho saiu só por um corte de conta: tem 11 equipes com flor, conferidas uma a uma. Há flor em todos os meses."
+  },
+  {
+   "slug": "joa-cipo",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-solanum-laxum",
+     "local": "etiquetas do Brasil, equipes que descrevem fruto maduro ou já azul, roxo ou preto: nov 7, dez 9, jan 7, fev 4, mar 3 (novembro a março)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "15 coletores com fruto em novembro e 14 em dezembro",
+   "nota": "Fora da época: abril 2, maio 2, junho 3, setembro 3 equipes; em outubro só fruto verde.",
+   "revisao": "corrigida",
+   "motivo": "A contagem incluía fruto verde. Contei só fruto maduro ou já colorido; ficou a época contínua de novembro a março."
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-cissus-verticillata",
+     "local": "Water Preference: Moderate Water"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Moderate Water",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-cissus-verticillata",
+     "local": "Landscape Uses: Parks & Gardens, Trellis / Arbour / Pergola"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Landscape Uses: Parks & Gardens, Trellis / Arbour / Pergola",
+   "nota": "A fonte indica para jardim e pérgola; não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-cissus-verticillata",
+     "local": "etiquetas do Brasil, equipes com flor por mês: jan 79, fev 79, mar 95, abr 72, mai 60, jun 50, jul 35, ago 24, set 40, out 49, nov 103, dez 68 (de janeiro a dezembro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "102 coletores com flor em novembro e 93 em março",
+   "nota": "Menos flor de julho a setembro.",
+   "revisao": "corrigida",
+   "motivo": "Agosto saiu só por um corte de conta: tem 24 equipes com flor. Há flor em todos os meses."
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-cissus-verticillata",
+     "local": "etiquetas do Brasil, equipes que descrevem fruto maduro, preto ou roxo: jan 17, fev 21, mar 29, abr 41, mai 32, jun 31, jul 20, ago 15, set 8, out 8, nov 11, dez 13 (de janeiro a dezembro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "73 coletores com fruto em abril",
+   "nota": "Mais de março a junho.",
+   "revisao": "corrigida",
+   "motivo": "A contagem incluía fruto verde. Só com fruto maduro (preto ou roxo) há 8 equipes ou mais em cada mês, setembro também."
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "borboletas",
+   "valor": [
+    "Parides ascanius (visita as flores)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-cissus-verticillata",
+     "local": "etiqueta do Rio de Janeiro, RB00492786, 17/09/2007: flores visitadas por adultos da borboleta Parides ascanius"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "as flores foram visitadas pelos adultos da borboleta Parides ascanius",
+   "nota": "Uma só etiqueta, com data e hora da visita.",
+   "revisao": "recusada",
+   "motivo": "Uma etiqueta só."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "maracuja-do-mato",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "vaso_ou_chao",
+    "pets"
+   ],
+   "onde": "biblioteca (Plantas para o Futuro NE e CO): só gotejamento e vaso de banco de germoplasma; duas buscas na web, em português e inglês, sem fonte de jardim"
+  },
+  {
+   "slug": "maracuja-azedo",
+   "campos": [
+    "aves"
+   ],
+   "onde": "embrapa fora do ar: Passiflora edulis, Polinização 2022 (doc 1144463), que citaria beija-flores nas flores; ATLANTIC-FRUGIVORY só traz mamíferos"
+  },
+  {
+   "slug": "maracuja-azedo",
+   "campos": [
+    "poda",
+    "pets"
+   ],
+   "onde": "RHS (poda se preciso), NParks e UF/IFAS HS1406 (cortar até o ramo principal, em pomar) não dizem leve nem drástica; pets: só sites de tutores"
+  },
+  {
+   "slug": "maracuja-de-cheiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves"
+   ],
+   "onde": "NParks (muita água, já dada como divergente), uma busca em inglês sobre cuidados; nada novo"
+  },
+  {
+   "slug": "maracuja-suspiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves"
+   ],
+   "onde": "Plantas para o Futuro Norte p. 414-417, artigo da UEM, ATLANTIC-FRUGIVORY"
+  },
+  {
+   "slug": "maracuja-melao",
+   "campos": [
+    "rega_quando",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "RHS só dá rega por estação, em estufa inglesa; duas buscas de visitantes sem estudo da espécie"
+  },
+  {
+   "slug": "maracuja-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "vaso_ou_chao",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro CO, dissertação da UFG; no artigo da Agrotrópica não achei linha da espécie pura, só híbridos"
+  },
+  {
+   "slug": "maracuja-cortica",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "aves"
+   ],
+   "onde": "Florida Museum diz só que pode precisar de poda em lugar pequeno; ave citada só em Galápagos"
+  },
+  {
+   "slug": "unha-de-gato-rasteira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Quevedo 1995 (rega só de viveiro), Plantas para o Futuro Norte, etiquetas; busca de polinizadores sem estudo"
+  },
+  {
+   "slug": "unha-de-gato-trepadeira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Quevedo 1995 (rega só de viveiro), Plantas para o Futuro Norte, só 68 etiquetas; busca de polinizadores sem estudo"
+  },
+  {
+   "slug": "balaozinho",
+   "campos": [
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "etiquetas do Brasil e uma busca de visitantes; nada sobre estes campos"
+  },
+  {
+   "slug": "cina",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "abelhas: só um estudo da Índia (JBNHS 1997), com Apis cerana, Apis florea, Trigona e Ceratina de lá; uma etiqueta do Brasil diz só insetos"
+  },
+  {
+   "slug": "joa-cipo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS (poda após a flor, sem dizer quanto), NC State (beija-flores e aves sem nome de espécie), buscas de polinizador e de frugivoria"
+  },
+  {
+   "slug": "crem",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro Sul (ciclo rápido, que não é crescimento; fruto verde só em conserva), resumos do IFRS, Binda 2013"
+  },
+  {
+   "slug": "flor-de-sao-miguel",
+   "campos": [
+    "frutificacao_meses",
+    "frutifera",
+    "aves"
+   ],
+   "onde": "etiquetas: só 2 e 3 coletores com fruto, em agosto e setembro"
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Plantas para o Futuro Norte pede podas sem dizer como; uma etiqueta (Kinupp, UFRGS 131360) diz fruto comestível, mas com oxalato de cálcio"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "maracuja-do-cerrado",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: faltam mamangava, irapuá e abelha-europeia, vistas nas flores em Goiás.",
+   "fonte": "passiflora-setacea-teixeira-2017",
+   "valor": [
+    "Trigona sp. (abelha sem ferrão)",
+    "Trigona spinipes (irapuá)",
+    "Tetragona sp. (abelha sem ferrão)",
+    "Paratrigona sp. (abelha sem ferrão)",
+    "Augochloropsis sp.",
+    "Xylocopa grisescens (mamangava)",
+    "Apis mellifera (abelha-europeia)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-bpd348-abelhas-maracujas-silvestres",
+     "local": "p. 15 (6 espécies de abelhas pequenas na BRS Pérola do Cerrado, Trigona e Tetragona as mais frequentes; coletam néctar e pólen, mas o polinizador principal é o morcego) e p. 20 (Augochloropsis e Paratrigona na Embrapa Cerrados, DF)"
+    },
+    {
+     "fonte_id": "passiflora-setacea-teixeira-2017",
+     "local": "p. 49-51 e Tabela 4, p. 63: Apis mellifera e Trigona spinipes (tiram pólen e néctar) e Xylocopa grisescens (possível polinizadora); Aragoiânia, GO"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Lista confere; cada fonte viu abelhas diferentes, por isso uma_fonte."
+  },
+  {
+   "slug": "maracuja-do-cerrado",
+   "campo": "floracao_meses",
+   "problema": "Só traz as plantas silvestres do DF (junho a agosto). Em cultivo em Goiás a espécie tem flor o ano todo, mais de agosto a janeiro; as notas da ficha citam o mesmo no Rio de Janeiro.",
+   "fonte": "passiflora-setacea-teixeira-2017",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 276 (p. 277 do PDF; Distrito Federal, plantas silvestres: floresce intensamente de junho a agosto)"
+    },
+    {
+     "fonte_id": "passiflora-setacea-teixeira-2017",
+     "local": "p. 43: botões e flores o ano todo (janeiro a dezembro), mais de agosto a janeiro; Aragoiânia, GO, plantas cultivadas"
+    },
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 152 (p. 156 do PDF): floresce e frutifica durante o ano inteiro (janeiro a dezembro)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Segunda fonte achada: tese da UNESP."
+  },
+  {
+   "slug": "maracuja-do-cerrado",
+   "campo": "frutificacao_meses",
+   "problema": "Só traz setembro e outubro. Em cultivo em Goiás há fruto a partir de julho, mais de agosto a dezembro.",
+   "fonte": "passiflora-setacea-teixeira-2017",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 275-276 (p. 276-277 do PDF; Distrito Federal: colheita de frutos de setembro a outubro)"
+    },
+    {
+     "fonte_id": "passiflora-setacea-teixeira-2017",
+     "local": "p. 43: frutos a partir de julho, mais de agosto a dezembro; Aragoiânia, GO, plantas cultivadas"
+    },
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 152 (p. 156 do PDF): floresce e frutifica durante o ano inteiro (janeiro a dezembro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "A tese da UNESP diz que frutifica o ano inteiro; janeiro a junho só vêm dela."
+  },
+  {
+   "slug": "maracuja-suspiro",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: a figura do mesmo artigo traz outras abelhas nesta espécie.",
+   "fonte": "malerbo-souza-2002-insetos-passiflora",
+   "valor": [
+    "Xylocopa grisescens (mamangava)",
+    "Xylocopa frontalis (mamangava)",
+    "Apis mellifera (abelha-africanizada)",
+    "Melipona quinquefasciata",
+    "Oxaea flavescens",
+    "Augochloropsis sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "malerbo-souza-2002-insetos-passiflora",
+     "local": "Resumo (principal visitante do maracujá-suspiro, P. nitida, foi X. grisescens — grafada 'griscenses'; mamangavas preferiram as flores maiores)"
+    },
+    {
+     "fonte_id": "malerbo-souza-2002-insetos-passiflora",
+     "local": "Tabela 1 e Figura 3, visitas às flores de P. nitida, Jaboticabal, SP: X. grisescens (72,4%), X. frontalis, Apis mellifera, Melipona quinquefasciata, Oxaea flavescens e Augochloropsis sp."
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "maracuja-cortica",
+   "campo": "borboletas",
+   "problema": "Lista incompleta: as lagartas de Agraulis vanillae e Dryas iulia também comem esta espécie.",
+   "fonte": "passiflora-agraulis-ferreira-2020",
+   "valor": [
+    "Heliconius erato phyllis (castanha-vermelha)",
+    "Agraulis vanillae (borboleta-do-maracujá; a lagarta come as folhas)",
+    "Dryas iulia (a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "rodrigues-moreira-1999-heliconius",
+     "local": "p. 108: P. suberosa é hospedeira principal das lagartas no Sul do Brasil"
+    },
+    {
+     "fonte_id": "passiflora-agraulis-ferreira-2020",
+     "local": "Tabela 2, linhas Passiflora suberosa: folhas comidas em infestação natural, Planaltina, DF"
+    },
+    {
+     "fonte_id": "passiflora-dryas-iulia-arantes-garcia-2021",
+     "local": "métodos e resultados: lagartas de Dryas iulia comeram folhas de P. suberosa e foram criadas nela, em laboratório, Belo Horizonte, MG"
+    },
+    {
+     "fonte_id": "passiflora-suberosa-florida-museum",
+     "local": "Host plant for: Gulf Fritillary (Agraulis vanillae) e Julia (Dryas iulia)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "abelhas",
+   "problema": "Diz que a espécie não foi identificada, mas há etiquetas que dão o gênero.",
+   "fonte": "gbif-etiquetas-cissus-verticillata",
+   "valor": [
+    "Apis mellifera (abelha-europeia)",
+    "outras abelhas (espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sp-cidade-amiga-fauna",
+     "local": "apêndice 'Lista das espécies vegetais atrativas à fauna', Trepadeiras, PDF p. 97: Cissus verticillata (insulina-vegetal, uvinha-do-mato) — abelhas e aves"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 293 impressa (PDF p. 291), Cissus sicyoides L. (sinônimo), 'Utilização': apícola"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-cissus-verticillata",
+     "local": "etiquetas do Paraná (S. M. Silva, UNICAMP 068910, março de 1986, e UFPR 19779, abril de 1986): flores visitadas por Apis, que no Brasil é Apis mellifera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Trigona sp. saiu: é uma coleta só (Lombardi 1436), repetida em três herbários. Apis tem duas coletas, em ilhas diferentes, do mesmo coletor."
+  },
+  {
+   "slug": "insulina-vegetal",
+   "campo": "luz",
+   "problema": "Incompleta: a NParks aceita também meia-sombra.",
+   "fonte": "nparks-cissus-verticillata",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 293 impressa (PDF p. 291), Cissus sicyoides L. (sinônimo), 'Cultivo': cresce melhor a pleno sol, em terreno alagadiço ou seco"
+    },
+    {
+     "fonte_id": "nparks-cissus-verticillata",
+     "local": "Light Preference: Full Sun, Semi-Shade"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "unha-de-gato-rasteira",
+   "campo": "floracao_meses",
+   "problema": "Só traz o Acre. No resto do Brasil há flor desde março.",
+   "fonte": "gbif-etiquetas-uncaria-guianensis",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "raposo-2010-unha-de-gato-acre",
+     "local": "p. 70, texto e Tabela 2: no Acre, floresce de maio a julho"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-uncaria-guianensis",
+     "local": "etiquetas do Brasil, equipes com flor por mês: mar 15, abr 14, mai 25, jun 5, jul 10 (março a julho); nos outros meses, 4 ou menos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Meses conferidos; março e abril só vêm das etiquetas."
+  },
+  {
+   "slug": "unha-de-gato-rasteira",
+   "campo": "frutificacao_meses",
+   "problema": "Só traz julho e agosto; a própria fonte do Acre dá sementes até outubro, e as etiquetas têm fruto maduro até outubro.",
+   "fonte": "gbif-etiquetas-uncaria-guianensis",
+   "valor": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "raposo-2010-unha-de-gato-acre",
+     "local": "p. 70, texto e Tabela 2: no Acre, frutifica em julho e agosto; sementes de agosto a outubro"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-uncaria-guianensis",
+     "local": "etiquetas do Brasil com fruto dito maduro, aberto ou soltando semente: julho (Bronholi, Nave), setembro (Marimon) e outubro (Oliveira e Zanin, Passarelli), em Mato Grosso"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Em maio e junho quase todo fruto descrito é verde ou só \"marrom\", cor que o fruto verde também tem. Ficam os meses com fruto maduro nas etiquetas ou sementes no Acre."
+  }
+ ]
+}

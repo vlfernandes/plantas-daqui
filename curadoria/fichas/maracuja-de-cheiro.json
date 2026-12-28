@@ -216,9 +216,25 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Xylocopa sp. (mamangava)",
+      "Centris sp.",
+      "Trigona sp. (abelha sem ferrão)",
+      "Pseudaugochloropsis sp.",
+      "Apis mellifera (abelha-europeia)",
+      "Peponapis fervens (vista nas flores na Argentina; também ocorre no Brasil)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "passiflora-foetida-amela-garcia-hoc-1998",
+        "local": "p. 199-200: cita Gottsberger et al. 1988, no Brasil: Centris e Xylocopa polinizam; Apis mellifera e Pseudaugochloropsis também visitam. Estudo próprio no Chaco, Argentina: Peponapis fervens tira néctar"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-passiflora-foetida",
+        "local": "etiquetas do Maranhão (Gottsberger, UFPR 39433: Xylocopa e Centris), da Paraíba (UFRN00027282: Trigona spinipes) e da Bahia (UNIVASF 12917: Trigona sp.)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
@@ -226,9 +242,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Agraulis vanillae (borboleta-do-maracujá; a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "passiflora-agraulis-ferreira-2020",
+        "local": "Tabela 2, linhas Passiflora foetida CPAC MJ-28-03 e MJ-28-04: folhas comidas pelas lagartas em infestação natural, Planaltina, DF"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -362,6 +385,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes abertas e fotos olhadas. pets: toxica → sem_dados, pelo critério comum: os casos comprovados são só em caprinos (Carvalho et al. 2011); o artigo cita relatos de produtores sobre aborto em bovinos, caprinos e ovinos, mas cabras prenhes que receberam a planta pariram normalmente, e Queensland fala só em suspeita para gado. Nada sobre cão ou gato. O alerta das folhas e do fruto verde ficou. DIVERGENTE: rega — NParks (Singapura) diz muita água; Carvalho et al. 2011 (Introdução, citando Kissmann e Groth) dizem pouca exigência de água → sem_dados. Alerta novo: flores autoincompatíveis (Embrapa). | Notas da extração ainda válidas: abelhas e borboletas sem fonte com nome de espécie no Brasil. Fotos: deixada de fora a 60638686 do iNaturalist (folhas lisas e brácteas sem renda, identidade duvidosa)."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes abertas e fotos olhadas. pets: toxica → sem_dados, pelo critério comum: os casos comprovados são só em caprinos (Carvalho et al. 2011); o artigo cita relatos de produtores sobre aborto em bovinos, caprinos e ovinos, mas cabras prenhes que receberam a planta pariram normalmente, e Queensland fala só em suspeita para gado. Nada sobre cão ou gato. O alerta das folhas e do fruto verde ficou. DIVERGENTE: rega — NParks (Singapura) diz muita água; Carvalho et al. 2011 (Introdução, citando Kissmann e Groth) dizem pouca exigência de água → sem_dados. Alerta novo: flores autoincompatíveis (Embrapa). | Notas da extração ainda válidas: abelhas e borboletas sem fonte com nome de espécie no Brasil. Fotos: deixada de fora a 60638686 do iNaturalist (folhas lisas e brácteas sem renda, identidade duvidosa). | Completar (28/12/2026): abelhas, borboletas."
 }

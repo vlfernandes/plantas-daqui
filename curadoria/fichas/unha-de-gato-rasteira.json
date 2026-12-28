@@ -131,6 +131,8 @@
   },
   "floracao_meses": {
     "valor": [
+      3,
+      4,
       5,
       6,
       7
@@ -139,6 +141,10 @@
       {
         "fonte_id": "raposo-2010-unha-de-gato-acre",
         "local": "p. 70, texto e Tabela 2: no Acre, floresce de maio a julho"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-uncaria-guianensis",
+        "local": "etiquetas do Brasil, equipes com flor por mês: mar 15, abr 14, mai 25, jun 5, jul 10 (março a julho); nos outros meses, 4 ou menos"
       }
     ],
     "confianca": "uma_fonte"
@@ -146,15 +152,21 @@
   "frutificacao_meses": {
     "valor": [
       7,
-      8
+      8,
+      9,
+      10
     ],
     "citacoes": [
       {
         "fonte_id": "raposo-2010-unha-de-gato-acre",
         "local": "p. 70, texto e Tabela 2: no Acre, frutifica em julho e agosto; sementes de agosto a outubro"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-uncaria-guianensis",
+        "local": "etiquetas do Brasil com fruto dito maduro, aberto ou soltando semente: julho (Bronholi, Nave), setembro (Marimon) e outubro (Oliveira e Zanin, Passarelli), em Mato Grosso"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "frutifera": {
     "valor": null,
@@ -234,6 +246,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes abertas e fotos olhadas. Floração fev-jun → mai-jul e frutificação abr-ago → jul-ago: agora com dado do Acre (Raposo et al. 2010). DIVERGENTE: meses — Shanley (p. 144 do PDF) dá fev-jun e abr-ago, mas cita Alexiades 2002, e Raposo et al. atribuem fevereiro a maio à selva peruana; Quevedo, em Ucayali (Peru), dá maio-junho. luz mantida: a citação de Quevedo agora aponta a recomendação de plantio a campo aberto, não o ensaio. Foto 543895637 retirada: não mostra os ganchos e a identidade não dá para confirmar. Resumo: diz que não é a Dolichandra unguis-cati (ficha unha-de-gato). Nome: Shanley (p. 143-144 do PDF) usa rasteira e trepadeira para separar as duas Uncaria. pets sem_dados: tem alcaloides ativos; a toxicidade dos tetracíclicos citada em Plantas para o Futuro (p. 1097 do PDF) trata de U. tomentosa; sem caso em animais. Nenhum texto ensina uso ou dose. | Notas da extração ainda válidas: DIVERGENTE: solo — Quevedo diz úmido e até mal drenado; Honório et al. 2016 (em Plantas para o Futuro, p. 1102 do PDF) dizem solos mais drenados e menos férteis. DIVERGENTE: comprimento do cipó — 5 a 10 m (Shanley; Quevedo) ou até 30 m (Plantas para o Futuro); é comprimento na natureza, por isso porte_m sem_dados. rega sem_dados: Rengifo só diz que não tolera seca longa."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes abertas e fotos olhadas. Floração fev-jun → mai-jul e frutificação abr-ago → jul-ago: agora com dado do Acre (Raposo et al. 2010). DIVERGENTE: meses — Shanley (p. 144 do PDF) dá fev-jun e abr-ago, mas cita Alexiades 2002, e Raposo et al. atribuem fevereiro a maio à selva peruana; Quevedo, em Ucayali (Peru), dá maio-junho. luz mantida: a citação de Quevedo agora aponta a recomendação de plantio a campo aberto, não o ensaio. Foto 543895637 retirada: não mostra os ganchos e a identidade não dá para confirmar. Resumo: diz que não é a Dolichandra unguis-cati (ficha unha-de-gato). Nome: Shanley (p. 143-144 do PDF) usa rasteira e trepadeira para separar as duas Uncaria. pets sem_dados: tem alcaloides ativos; a toxicidade dos tetracíclicos citada em Plantas para o Futuro (p. 1097 do PDF) trata de U. tomentosa; sem caso em animais. Nenhum texto ensina uso ou dose. | Notas da extração ainda válidas: DIVERGENTE: solo — Quevedo diz úmido e até mal drenado; Honório et al. 2016 (em Plantas para o Futuro, p. 1102 do PDF) dizem solos mais drenados e menos férteis. DIVERGENTE: comprimento do cipó — 5 a 10 m (Shanley; Quevedo) ou até 30 m (Plantas para o Futuro); é comprimento na natureza, por isso porte_m sem_dados. rega sem_dados: Rengifo só diz que não tolera seca longa. | Completar (28/12/2026): floracao_meses (corrigido), frutificacao_meses (corrigido)."
 }

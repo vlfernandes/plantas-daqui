@@ -225,12 +225,21 @@
   },
   "abelhas": {
     "valor": [
-      "Xylocopa grisescens (mamangava)"
+      "Xylocopa grisescens (mamangava)",
+      "Xylocopa frontalis (mamangava)",
+      "Apis mellifera (abelha-africanizada)",
+      "Melipona quinquefasciata",
+      "Oxaea flavescens",
+      "Augochloropsis sp."
     ],
     "citacoes": [
       {
         "fonte_id": "malerbo-souza-2002-insetos-passiflora",
         "local": "Resumo (principal visitante do maracujá-suspiro, P. nitida, foi X. grisescens — grafada 'griscenses'; mamangavas preferiram as flores maiores)"
+      },
+      {
+        "fonte_id": "malerbo-souza-2002-insetos-passiflora",
+        "local": "Tabela 1 e Figura 3, visitas às flores de P. nitida, Jaboticabal, SP: X. grisescens (72,4%), X. frontalis, Apis mellifera, Melipona quinquefasciata, Oxaea flavescens e Augochloropsis sp."
       }
     ],
     "confianca": "uma_fonte"
@@ -241,9 +250,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Agraulis vanillae (borboleta-do-maracujá; a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "passiflora-agraulis-ferreira-2020",
+        "local": "Tabela 2, linhas Passiflora nitida CPAC MJ-01-14, MJ-01-03, MJ-01-10 e MJ-01-21: folhas comidas pelas lagartas em infestação natural, Planaltina, DF"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": null,
@@ -263,6 +279,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "revisão 22/12/2026: conferidos todos os campos com valor, nenhum alterado. junqueira-2020 (PDF escaneado, conferido por OCR): floração out-abr (p. 190), maturação abr-ago (p. 191), solo ácido (p. 192), estaquia (p. 191), manejo igual ao do maracujá-azedo com condução tutorada e Fig. 7 em espaldeira (p. 195), frutos em feiras/quintais e potencial ornamental (p. 189) — tudo confere. plantas-futuro-norte (pp. 414-417 do PDF): nomes populares, frutos comestíveis, sementes com dormência e estaquia recomendada, uso ornamental, 'não avaliada' quanto a ameaça — confere. junghans-2024 (pp. 213-215): nomes regionais, frutos comestíveis, dormência das sementes — confere. malerbo-souza-2002 (resumo): X. griscenses principal visitante do maracujá-suspiro — confere. Folder BRS Terra Nova: RNC nº 54599 de 03/05/2023, porta-enxerto contra fusariose, ornamental, polpa muito doce — variedade confirmada. Confiança mantida (junqueira e folder = mesmo grupo Embrapa Cerrados). DIVERGENTE: floracao_meses — junqueira-2020 p. 190: out-abr no Brasil; plantas-futuro-norte p. 416 do PDF: dois eventos de floração/enchimento de frutos (mai-jun e set-out) na Embrapa Cerrados; mantido junqueira-2020. Luz segue sem_dados: nenhuma fonte (biblioteca, capítulos Embrapa, busca web) diz a exigência de luz desta espécie; junghans-2024 p. 213 só diz que não se adaptou a telado e foi bem em campo; habitat em capoeiras/beira de estrada (plantas-futuro-norte p. 415 do PDF) não basta. Pets sem_dados mantido (gênero com P. caerulea apontada como tóxica; listas ASPCA/MSD não conferidas). Ameaçada: não consta em ameacadas.csv. Invasora: nenhum registro achado (busca web, GISD lista só outras Passiflora). Fotos: as 5 conferidas a olho (flor, fruto, folhas) — mostram a planta. Ficha não fica curada: falta luz.\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): três etiquetas de herbário, de coletores diferentes, que nomeiam a espécie; combina com Junghans 2024 p. 213 (não se adaptou a telado e foi bem em campo). PETS segue sem_dados: outras Passiflora são cianogênicas (P. foetida, em cabras); nada achado sobre P. nitida. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "revisão 22/12/2026: conferidos todos os campos com valor, nenhum alterado. junqueira-2020 (PDF escaneado, conferido por OCR): floração out-abr (p. 190), maturação abr-ago (p. 191), solo ácido (p. 192), estaquia (p. 191), manejo igual ao do maracujá-azedo com condução tutorada e Fig. 7 em espaldeira (p. 195), frutos em feiras/quintais e potencial ornamental (p. 189) — tudo confere. plantas-futuro-norte (pp. 414-417 do PDF): nomes populares, frutos comestíveis, sementes com dormência e estaquia recomendada, uso ornamental, 'não avaliada' quanto a ameaça — confere. junghans-2024 (pp. 213-215): nomes regionais, frutos comestíveis, dormência das sementes — confere. malerbo-souza-2002 (resumo): X. griscenses principal visitante do maracujá-suspiro — confere. Folder BRS Terra Nova: RNC nº 54599 de 03/05/2023, porta-enxerto contra fusariose, ornamental, polpa muito doce — variedade confirmada. Confiança mantida (junqueira e folder = mesmo grupo Embrapa Cerrados). DIVERGENTE: floracao_meses — junqueira-2020 p. 190: out-abr no Brasil; plantas-futuro-norte p. 416 do PDF: dois eventos de floração/enchimento de frutos (mai-jun e set-out) na Embrapa Cerrados; mantido junqueira-2020. Luz segue sem_dados: nenhuma fonte (biblioteca, capítulos Embrapa, busca web) diz a exigência de luz desta espécie; junghans-2024 p. 213 só diz que não se adaptou a telado e foi bem em campo; habitat em capoeiras/beira de estrada (plantas-futuro-norte p. 415 do PDF) não basta. Pets sem_dados mantido (gênero com P. caerulea apontada como tóxica; listas ASPCA/MSD não conferidas). Ameaçada: não consta em ameacadas.csv. Invasora: nenhum registro achado (busca web, GISD lista só outras Passiflora). Fotos: as 5 conferidas a olho (flor, fruto, folhas) — mostram a planta. Ficha não fica curada: falta luz.\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): três etiquetas de herbário, de coletores diferentes, que nomeiam a espécie; combina com Junghans 2024 p. 213 (não se adaptou a telado e foi bem em campo). PETS segue sem_dados: outras Passiflora são cianogênicas (P. foetida, em cabras); nada achado sobre P. nitida. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo. | Completar (28/12/2026): borboletas, abelhas (corrigido)."
 }
