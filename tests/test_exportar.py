@@ -565,3 +565,15 @@ def test_raiz_e_opcional_e_so_aceita_os_tres_valores():
     assert tipo(valor="comportada", citacoes=cit, confianca="uma_fonte").valor == "comportada"
     with pytest.raises(ValidationError):
         tipo(valor="boa", citacoes=cit, confianca="uma_fonte")
+
+
+def test_raiz_tipo_e_opcional_e_aceita_mais_de_um_tipo():
+    import pytest
+    from pydantic import ValidationError
+    from nativas.ficha import Ficha
+    campo = Ficha.model_fields["raiz_tipo"]
+    assert campo.default.confianca == "sem_dados"
+    cit = [{"fonte_id": "t1", "local": "p. 1"}]
+    assert campo.annotation(valor=["pivotante", "superficial"], citacoes=cit, confianca="uma_fonte").valor == ["pivotante", "superficial"]
+    with pytest.raises(ValidationError):
+        campo.annotation(valor=["boa"], citacoes=cit, confianca="uma_fonte")

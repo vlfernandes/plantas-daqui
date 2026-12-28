@@ -1,0 +1,1635 @@
+{
+ "fichas": [
+  {
+   "slug": "anani",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Embrapa v. 4 (PDF p. 102) compara as raízes tabulares às do figo-benjamim, \"as quais destroem calçadas\". Uma fonte.",
+   "provas_novas": []
+  },
+  {
+   "slug": "angico-vermelho",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Curitiba: 73 de 317 árvores com dano (23,0%) contra cerca de 7,5% das outras, 3 vezes; o PMAU liga o nome a Parapiptadenia rigida (PDF p. 84). Passa na regra do inventário.",
+   "provas_novas": []
+  },
+  {
+   "slug": "aroeira-salsa",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "O guia da Jordânia diz mesmo que a raiz pode quebrar o piso, mas sozinho era pouco. Mais quatro fontes de fora vão na mesma direção (SelecTree, QPRC, Sydney Water e San Juan). IDENTIDADE: a Flora (cópia de 01/12/2026) aceita S. molle como nativa (RS, SC e PR) e S. areira como outra espécie, sem ocorrência no Brasil. San Juan usa o nome S. areira, e a planta da Austrália costuma ser a var. areira; Jordânia e Califórnia não dizem qual é. O único inventário brasileiro aponta o contrário (3,8% de 78 árvores), e a Embrapa diz raiz pivotante, superficial só em solo raso. Fica por cautela, com DIVERGENTE e a nota de identidade; se o revisor não aceitar fonte de S. areira, a prova cai muito. A tese silva-2017-ipes-mulungus-uberlandia, citada em revisao_notas, não está no registro de fontes e não foi aberta.",
+   "provas_novas": [
+    {
+     "slug": "aroeira-salsa",
+     "nome_na_fonte": "Schinus molle",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1322, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: High",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "Califórnia. A pimenteira cultivada fora da América do Sul costuma ser S. molle var. areira (S. areira para a Flora): ver o motivo da ficha."
+    },
+    {
+     "slug": "aroeira-salsa",
+     "nome_na_fonte": "Schinus Molle (Pepper Trees)",
+     "fonte_id": "qprc-raizes-esgoto",
+     "local": "PDF p. 2, tabela Some plants to avoid",
+     "trecho": "Schinus Molle Pepper Trees Very High",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "Austrália. Dano em cano de esgoto, não em piso. Provável S. areira: em Nova Gales do Sul a planta naturalizada é identificada como S. molle var. areira (registro nsw-weedwise-schinus-molle)."
+    },
+    {
+     "slug": "aroeira-salsa",
+     "nome_na_fonte": "Schinus molle (Pepper Tree)",
+     "fonte_id": "sydney-water-entupimentos",
+     "local": "seção Tree roots, tabela Avoid planting these trees",
+     "trecho": "Schinus molle Pepper Tree",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": "6 m de cano de esgoto (vale para toda árvore)",
+     "numeros": null,
+     "medida": null,
+     "nota": "Austrália. A tabela lista árvores com mais chance de dar problema em cano de esgoto. Provável S. areira: em Nova Gales do Sul a planta naturalizada é identificada como S. molle var. areira (registro nsw-weedwise-schinus-molle)."
+    },
+    {
+     "slug": "aroeira-salsa",
+     "nome_na_fonte": "Schinus areira",
+     "fonte_id": "toro-2024-fichas-arboles-san-juan",
+     "local": "PDF p. 32, Observaciones",
+     "trecho": "Sus raíces emergen levantando veredas.",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "OUTRA ESPÉCIE para a Flora (S. areira, aceita à parte e sem ocorrência no Brasil). Pela parte 1, planta parecida só conta contra (risco)."
+    },
+    {
+     "slug": "aroeira-salsa",
+     "nome_na_fonte": "Schinus molle L. (Chorão)",
+     "fonte_id": "corumbatai-do-sul-2015-arborizacao",
+     "local": "p. 41 (PDF p. 6), Tabela 1",
+     "trecho": "Schinus molle L. Chorão 78 17,03 27 34,6 13,7 3 3,8",
+     "tipo": [],
+     "dano": null,
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 78,
+      "com_dano": 3,
+      "media_das_outras": "108 de 380 (28,4%), conta minha"
+     },
+     "medida": null,
+     "nota": "Contra \"agressiva\": bem abaixo das outras. O resumo e a conclusão do mesmo artigo citam S. molle entre as de maior conflito com a calçada: o texto contradiz a tabela."
+    }
+   ]
+  },
+  {
+   "slug": "falso-barbatimao",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Curitiba: 83 de 415 (20,0%) contra cerca de 7,5% das outras, 2,7 vezes; cássia-fastuosa = Cassia leptophylla no PMAU. DIVERGENTE: SelecTree dá grau baixo; base de outra região não derruba o inventário.",
+   "provas_novas": [
+    {
+     "slug": "falso-barbatimao",
+     "nome_na_fonte": "Cassia leptophylla",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/266, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra o valor atual, mas é opinião de base da Califórnia; o inventário de Curitiba (415 árvores) pesa mais."
+    }
+   ]
+  },
+  {
+   "slug": "mangue-de-botao",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "A tabela do Bahrein (PDF p. 3) nomeia C. erectus e fala de canos danificados e pisos rachados, mas é uma linha, sem medida, e no Golfo também se planta C. lancifolius: não achei prova de que trocaram as duas. Contra: Flórida (nativa lá, serve em abertura na calçada, \"Roots: not a problem\") e SelecTree (grau baixo, árvore de rua). Não achei estudo nem dado do Brasil. Fica por cautela, uma_fonte e DIVERGENTE. É o caso mais discutível: pela frase da parte 2 sobre manual de outra região, o revisor pode preferir a Flórida.",
+   "provas_novas": [
+    {
+     "slug": "mangue-de-botao",
+     "nome_na_fonte": "Conocarpus erectus",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/383, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 2 to 4 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra o valor atual. A ficha indica uso como árvore de rua (Street Tree)."
+    },
+    {
+     "slug": "mangue-de-botao",
+     "nome_na_fonte": "Conocarpus lancifolius",
+     "fonte_id": "alissa-2024-conocarpus-kuwait",
+     "local": "resumo (página do IDEAS/RePEc)",
+     "trecho": "the destructive behaviour of its roots to subsurface urban infrastructure",
+     "tipo": [],
+     "dano": null,
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "OUTRA ESPÉCIE do mesmo gênero: só mostra o risco. É a queixa de engenheiros e ecólogos relatada pela autora, não medida. Li só o resumo; o artigo é pago."
+    }
+   ]
+  },
+  {
+   "slug": "mungubeira",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Salvador (PDF p. 139) e Campo Grande (PDF p. 51) nomeiam a espécie e falam de passeio arrebentado e calçada danificada.",
+   "provas_novas": [
+    {
+     "slug": "mungubeira",
+     "nome_na_fonte": "Pachira aquatica",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1676, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    },
+    {
+     "slug": "mungubeira",
+     "nome_na_fonte": "Pachira aquatica",
+     "fonte_id": "revsbau-63579-gurupi-jardim-sevilha-2017",
+     "local": "p. 63 (PDF p. 11)",
+     "trecho": "Ficus benjamina, Pachira aquatica, Terminalia catappa e a maioria dos indivíduos de Licania tomentosa apresentaram problemas nas calçadas",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. Poucas árvores da espécie no bairro."
+    }
+   ]
+  },
+  {
+   "slug": "oiti",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Embrapa v. 5 (PDF p. 401) e Manaus (art. 66) ligam a raiz a dano. Mas nenhum inventário achado chega ao dobro da média: Imperatriz 9,1% de 1.150 e Bonito 6,8% de 589, os dois na média; e três fontes dizem que não danifica. O valor se mantém pelas duas afirmações diretas e por cautela, com DIVERGENTE. Calçada larga (Manaus: 3 m ou mais) não contradiz.",
+   "provas_novas": [
+    {
+     "slug": "oiti",
+     "nome_na_fonte": "Licania tomentosa",
+     "fonte_id": "revsbau-63656-imperatriz-2018",
+     "local": "p. 59 (PDF p. 13)",
+     "trecho": "os exemplares que mais se envolveram em conflitos com o a calçada foram Licania tomentosa Benth. (Fritsch) (105 indivíduos)",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 1150,
+      "com_dano": 105,
+      "media_das_outras": "cerca de 9,1% (conta minha: 7,45% quebram e 1,64% destroem, no total de 2.321 árvores)"
+     },
+     "medida": null,
+     "nota": "105 de 1.150 = 9,1%: na média das outras. É a mais citada porque é metade das árvores."
+    },
+    {
+     "slug": "oiti",
+     "nome_na_fonte": "Licania tomentosa",
+     "fonte_id": "revsbau-63579-gurupi-jardim-sevilha-2017",
+     "local": "p. 63 (PDF p. 11)",
+     "trecho": "a maioria dos indivíduos de Licania tomentosa apresentaram problemas nas calçadas do Jardim Sevilha",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 115,
+      "com_dano": "a maioria (sem número)",
+      "media_das_outras": null
+     },
+     "medida": null,
+     "nota": "A fonte culpa também a área livre pequena nas calçadas."
+    },
+    {
+     "slug": "oiti",
+     "nome_na_fonte": "L. tomentosa",
+     "fonte_id": "ufopa-1640-oiti-santarem-2019",
+     "local": "PDF p. 21",
+     "trecho": "12% dos indivíduos afloramento com 3 prejuízos",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "O \"3\" é número de linha da página. 69% sem afloramento; 5,9% com rachaduras em estruturas próximas. Só estuda oiti, sem comparação com outras espécies."
+    },
+    {
+     "slug": "oiti",
+     "nome_na_fonte": "Licania tomentosa",
+     "fonte_id": "revsbau-63421-oiti-bonito-2016",
+     "local": "p. 55 (PDF p. 11), Tabela 4",
+     "trecho": "Não foram verificados problemas significativos de incompatibilidade da raiz com o calçamento",
+     "tipo": [
+      "profunda"
+     ],
+     "dano": null,
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 569,
+      "com_dano": 40,
+      "media_das_outras": null
+     },
+     "medida": null,
+     "nota": "Contra \"agressiva\". 72,76% profundas, 20,21% pouco superficiais (pequenos danos), 7,03% superficiais com dano à calçada."
+    },
+    {
+     "slug": "oiti",
+     "nome_na_fonte": "L. tomentosa",
+     "fonte_id": "floresta-55531-bonito-2018",
+     "local": "p. 241 (PDF p. 7)",
+     "trecho": "Dentre os indivíduos que apresentaram raiz superficial, 61,54% são da espécie L. tomentosa (oiti)",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 589,
+      "com_dano": "cerca de 40 (conta minha)",
+      "media_das_outras": "cerca de 7,3% (25 de 342), conta minha"
+     },
+     "medida": null,
+     "nota": "Mesmo inventário de Bonito do artigo de 2016: contam como uma fonte. Oiti 6,8%, na média."
+    },
+    {
+     "slug": "oiti",
+     "nome_na_fonte": "Licania tomentosa",
+     "fonte_id": "revsbau-63461-rio-centro-2016",
+     "local": "p. 105 (PDF p. 8)",
+     "trecho": "sistema radicular profundo que não afeta o calçamento",
+     "tipo": [
+      "profunda"
+     ],
+     "dano": "nao",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra \"agressiva\". A frase é de Lorenzi (1992), não medida dos autores; o oiti é a árvore mais comum do Centro do Rio."
+    }
+   ]
+  },
+  {
+   "slug": "paineira",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Goiânia, Campo Grande (ícone conferido na imagem) e Flórida sustentam; Buenos Aires reforça.",
+   "provas_novas": [
+    {
+     "slug": "paineira",
+     "nome_na_fonte": "Ceiba speciosa",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/351, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "O cultivar 'Los Angeles Beautiful' (ficha 352) tem grau High."
+    },
+    {
+     "slug": "paineira",
+     "nome_na_fonte": "Ceiba speciosa (palo borracho)",
+     "fonte_id": "buenos-aires-plan-arbolado-tomo2-2021",
+     "local": "PDF p. 192",
+     "trecho": "serios problemas por el avance de su sistema radicular y los daños consiguientes (...) Ceiba speciosa (palo borracho)",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. A cidade a descarta para calçada por causa da raiz."
+    }
+   ]
+  },
+  {
+   "slug": "sibipiruna",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "O caso mais bem provado: Corumbataí do Sul 90 de 221 (40,7%) contra 8,9% das outras; Uberlândia 57,1% de 98; Viçosa cerca de 1/3 contra 12%. Bonito, Gurupi e Belo Horizonte reforçam. Contra: IFS 2016, Campo Grande (ícone) e Curitiba 2010 (78,6% subterrâneas): DIVERGENTE. Só se sustenta em calçada larga.",
+   "provas_novas": [
+    {
+     "slug": "sibipiruna",
+     "nome_na_fonte": "Caesalpinia pluviosa",
+     "fonte_id": "revsbau-63606-gurupi-centro-2017",
+     "local": "p. 81 (PDF p. 13), Figura 10D",
+     "trecho": "sistema radicular da espécie Caesalpinia pluviosa destruindo a calçada",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. Foto e texto; no total, 32,95% de 370 árvores danificavam a calçada, sem número por espécie."
+    },
+    {
+     "slug": "sibipiruna",
+     "nome_na_fonte": "C. pluviosa",
+     "fonte_id": "floresta-55531-bonito-2018",
+     "local": "p. 241 (PDF p. 7); total na Tabela 1 (PDF p. 3)",
+     "trecho": "12,31% são de C. pluviosa (sibipiruna)",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 38,
+      "com_dano": "cerca de 8 (conta minha)",
+      "media_das_outras": "cerca de 6,4% (57 de 893), conta minha"
+     },
+     "medida": null,
+     "nota": "A favor: cerca de 21%, três vezes as outras. A fonte desaconselha a espécie, mas por causa de cupim."
+    },
+    {
+     "slug": "sibipiruna",
+     "nome_na_fonte": "sibipiruna",
+     "fonte_id": "revsbau-63415-bh-oeste-2016",
+     "local": "p. 34 (PDF p. 8)",
+     "trecho": "A espécie que apresentou maior porcentagem dentro desta situação (4,00%) foi a sibipiruna",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. \"Situação\" = danos das raízes às calçadas. Só árvores em conflito com a rede elétrica, não a rua toda; a base do percentual não está clara no trecho."
+    }
+   ]
+  },
+  {
+   "slug": "sombreiro",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Campo Grande (PDF p. 43) diz que a raiz quebra calçadas com frequência; Goiânia a lista entre as de raiz superficial e agressiva.",
+   "provas_novas": []
+  },
+  {
+   "slug": "sumauma",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Salvador (PDF p. 139) nomeia Ceiba pentandra entre as que arrebentam passeios. As outras três citações só falam de sapopemas e dariam precisa_de_espaco.",
+   "provas_novas": [
+    {
+     "slug": "sumauma",
+     "nome_na_fonte": "Ceiba pentandra",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/2327, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: High",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "Mesma direção do manual de Salvador."
+    }
+   ]
+  },
+  {
+   "slug": "timbauva",
+   "valor_hoje": "agressiva",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Embrapa v. 1, Goiânia e Plantas para o Futuro Sul conferidos; Buenos Aires reforça.",
+   "provas_novas": [
+    {
+     "slug": "timbauva",
+     "nome_na_fonte": "Enterolobium contortisiliquum (Timbo)",
+     "fonte_id": "buenos-aires-plan-arbolado-tomo2-2021",
+     "local": "PDF p. 192",
+     "trecho": "serios problemas por el avance de su sistema radicular y los daños consiguientes (...) Enterolobium contortisiliquum (Timbo)",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. A cidade a descarta para calçada por causa da raiz."
+    }
+   ]
+  },
+  {
+   "slug": "araca",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Prova no limite. A Flórida diz \"Roots: not a problem\" e a aceita em canteiro central, mas a mesma ficha desaconselha rua residencial e calçada, por causa dos frutos. SelecTree dá grau baixo, sem uso em rua. Fica uma_fonte, e a citação deve dizer a ressalva dos frutos.",
+   "provas_novas": [
+    {
+     "slug": "araca",
+     "nome_na_fonte": "Psidium cattleyanum",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1202, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 2 to 4 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor, mas a ficha indica só cerca viva e barreira (Screen Tree), não rua."
+    }
+   ]
+  },
+  {
+   "slug": "capororoca",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Guizzo e Jasper (PDF p. 8): raiz profunda, que não afeta o pavimento, muito recomendada para arborização. Clevelândia repete a Embrapa v. 2: contam como uma.",
+   "provas_novas": []
+  },
+  {
+   "slug": "cina-cina",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Passa pela letra da regra da Flórida, mas o uso lá é \"street without sidewalk\" e canteiro: não prova uso junto de calçada. Fica uma_fonte. A norma da Austrália do Sul pede 3,5 m do esgoto, sem falar em raiz.",
+   "provas_novas": [
+    {
+     "slug": "cina-cina",
+     "nome_na_fonte": "Parkinsonia aculeata",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/986, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 2 to 4 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor, mas a ficha não indica uso em rua."
+    },
+    {
+     "slug": "cina-cina",
+     "nome_na_fonte": "Parkinsonia aculeata (Jerusalem Thorn)",
+     "fonte_id": "sa-water-industry-regulations-2012",
+     "local": "Schedule 3, PDF p. 21; regra na reg. 13(a)(iii), PDF p. 6",
+     "trecho": "Parkinsonia aculeata Jerusalem Thorn",
+     "tipo": [],
+     "dano": null,
+     "distancia": "3,5 m da rede de esgoto",
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra, fraca: a norma pede distância para proteger a rede de esgoto, mas não fala em raiz nem em dano; todas as árvores têm distância mínima."
+    }
+   ]
+  },
+  {
+   "slug": "craibeira",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Moreira 1995 (PDF p. 39 e 41): laterais não afloram e o sistema serve para ruas; Flórida e SelecTree concordam.",
+   "provas_novas": [
+    {
+     "slug": "craibeira",
+     "nome_na_fonte": "Tabebuia aurea",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1371, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. A ficha indica uso como árvore de rua (Street Tree)."
+    }
+   ]
+  },
+  {
+   "slug": "inga-mirim",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Leão 2012 (PDF p. 2): raízes não superficiais, sem danos às calçadas.",
+   "provas_novas": []
+  },
+  {
+   "slug": "ipe-amarelo",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Uberlândia: 53 árvores, sem levantar nem rachar calçada; Curitiba 3,69% de 1.355, abaixo da média (7,79%); Flórida concorda. SelecTree dá grau médio.",
+   "provas_novas": [
+    {
+     "slug": "ipe-amarelo",
+     "nome_na_fonte": "Handroanthus chrysotrichus",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1372, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de 2 to 4 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "Grau do meio: enfraquece o valor atual, sem derrubar as fontes brasileiras."
+    }
+   ]
+  },
+  {
+   "slug": "ipe-branco",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": false,
+   "motivo": "A única fonte (Cemig, PDF p. 57) só diz \"sistema radicular profundo\" e que pode ir em passeio: não fala do efeito da raiz, e a parte 5 não aceita isso. A mesma frase não deu comportada ao Handroanthus serratifolius. Contra: Bonito (cerca de 3 de 19 com raiz superficial danificando) e MMA Nordeste 2026. Sugiro precisa_de_espaco com DIVERGENTE; se o revisor achar 3 árvores pouco, sem_dados.",
+   "provas_novas": [
+    {
+     "slug": "ipe-branco",
+     "nome_na_fonte": "T. roseoalba (ipê-branco)",
+     "fonte_id": "floresta-55531-bonito-2018",
+     "local": "p. 241 (PDF p. 7); total na Tabela 1 (PDF p. 3)",
+     "trecho": "4,62% são Ficus sp (fícus) e T. roseoalba (ipê-branco) respectivamente",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": 19,
+      "com_dano": "cerca de 3 (conta minha)",
+      "media_das_outras": "cerca de 6,8% (62 de 912), conta minha"
+     },
+     "medida": null,
+     "nota": "Contra o valor atual. Menos de 30 árvores: no máximo precisa_de_espaco. O mesmo artigo a indica como promissora para novos plantios (PDF p. 9)."
+    },
+    {
+     "slug": "ipe-branco",
+     "nome_na_fonte": "Tabebuia roseoalba",
+     "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+     "local": "PDF p. 357",
+     "trecho": "O desenvolvimento das raízes, que tendem a emergir à superfície, pode danificar calçadas",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra o valor atual. Pela parte 5, a Coletânea do MMA nunca decide sozinha."
+    }
+   ]
+  },
+  {
+   "slug": "manaca-da-serra",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Clevelândia (PDF p. 3) diz \"raízes pouco agressivas\" em lista de espécies para arborização urbana. Fraca: não fala de calçada. Uma fonte.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pacari",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Clevelândia (PDF p. 3): raízes não agressivas, usada em ruas. Curitiba deu 8,96% de 1.261, pouco acima da média (7,79%), longe do dobro.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pau-ferro",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Moreira 1995 (PDF p. 39 e 41) sustenta para o jucá, e SelecTree dá grau baixo em rua. Contra: Hong Kong marca Aggressive, e guia de outra região não derruba sozinho: DIVERGENTE. ATENÇÃO: a Flora hoje separa L. ferrea (jucá) de L. leiostachya (pau-ferro do Sudeste); Clevelândia, Curitiba e Luiziana tratam da segunda e não servem a favor desta ficha.",
+   "provas_novas": [
+    {
+     "slug": "pau-ferro",
+     "nome_na_fonte": "Libidibia ferrea",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/233, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. A ficha indica uso como árvore de rua (Street Tree)."
+    },
+    {
+     "slug": "pau-ferro",
+     "nome_na_fonte": "Caesalpinia ferrea",
+     "fonte_id": "hk-street-tree-selection-guide",
+     "local": "ficha 8, PDF p. 106 (conferida na imagem); escala na PDF p. 35",
+     "trecho": "Installation of root barriers or guides is recommended",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": "pede barreira de raiz e muito solo",
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra o valor atual. Quadro Root System marcado em Aggressive, que o guia define como raiz que pode levantar o piso. Mesmo assim a recomenda para rua (tipo B1). O nome antigo pode ser de L. leiostachya, que a Flora hoje separa."
+    },
+    {
+     "slug": "pau-ferro",
+     "nome_na_fonte": "Caesalpinia ferrea (var. leiostachya na tabela, PDF p. 8)",
+     "fonte_id": "luiziana-2011-compatibilidade",
+     "local": "PDF p. 20",
+     "trecho": "As espécies que apresentaram maior frequência de danos ao calçamento foram: D. regia, L. lucidum (Figura 8b), C. pluviosa, C. fistula, C. ferrea",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": {
+      "arvores_da_especie": "cerca de 9 (0,58% de 1.540)",
+      "com_dano": null,
+      "media_das_outras": null
+     },
+     "medida": null,
+     "nota": "Contra, mas é a var. leiostachya, hoje L. leiostachya na Flora (outra espécie), e com poucas árvores."
+    }
+   ]
+  },
+  {
+   "slug": "pau-pretinho",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Plantas para o Futuro Norte (PDF p. 1318) diz \"pouco agressivo\". Somar Sousa 2014, que diz que não destroem as calçadas.",
+   "provas_novas": [
+    {
+     "slug": "pau-pretinho",
+     "nome_na_fonte": "Cenostigma tocantinum",
+     "fonte_id": "sousa-2014-pau-pretinho-manaus",
+     "local": "PDF p. 1",
+     "trecho": "raizes pouco agressivas, que não destroem as calçadas",
+     "tipo": [],
+     "dano": "nao",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor, e mais forte que a citação atual: fala de calçada. A fonte já está no registro e é citada em calcada, não em raiz."
+    }
+   ]
+  },
+  {
+   "slug": "piuva",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Plantas para o Futuro Centro-Oeste (PDF p. 986): as raízes não destroem as calçadas; Flórida e Campo Grande concordam.",
+   "provas_novas": []
+  },
+  {
+   "slug": "saboneteira",
+   "valor_hoje": "comportada",
+   "valor_sugerido": "comportada",
+   "sustenta": true,
+   "motivo": "Flórida (faixa de 1,2 a 1,8 m, \"not a problem\") e Campo Grande (ícone conferido na imagem); SelecTree concorda. Contra: Hong Kong marca Aggressive, mas talvez seja outra espécie: DIVERGENTE.",
+   "provas_novas": [
+    {
+     "slug": "saboneteira",
+     "nome_na_fonte": "Sapindus saponaria",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1316, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "A favor. A ficha indica uso como árvore de rua (Street Tree)."
+    },
+    {
+     "slug": "saboneteira",
+     "nome_na_fonte": "Sapindus saponaria",
+     "fonte_id": "hk-street-tree-selection-guide",
+     "local": "ficha 65, PDF p. 163 (conferida na imagem); escala na PDF p. 35",
+     "trecho": "Installation of root barriers or guides is recommended",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": "pede barreira de raiz e muito solo",
+     "numeros": null,
+     "medida": null,
+     "nota": "Contra o valor atual. Quadro Root System marcado em Aggressive. O guia a dá como nativa de Hong Kong, então pode ser a saboneteira asiática (S. mukorossi), não a brasileira."
+    }
+   ]
+  },
+  {
+   "slug": "abieiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "acoita-cavalo",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "andiroba",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "angico",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Curitiba 2010: 93,8% com raiz superficial, em cerca de 16 árvores (menos de 30). A citação da Embrapa v. 1 (PDF p. 125) é de raiz de muda e deve sair.",
+   "provas_novas": []
+  },
+  {
+   "slug": "araticum-do-brejo",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "\"Muitas vezes com raízes tabulares\" basta pela letra. SelecTree dá grau baixo.",
+   "provas_novas": [
+    {
+     "slug": "araticum-do-brejo",
+     "nome_na_fonte": "Annona glabra",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/2315, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    }
+   ]
+  },
+  {
+   "slug": "aroeira-pimenteira",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Salvador (PDF p. 134) só a aceita em grandes espaços porque a raiz é \"perigosa para construções\". Está no limite de agressiva, mas fala de risco, não de dano. SelecTree: grau médio.",
+   "provas_novas": [
+    {
+     "slug": "aroeira-pimenteira",
+     "nome_na_fonte": "Schinus terebinthifolia",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1323, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "A variedade acutifolia (ficha 2433) tem grau High."
+    }
+   ]
+  },
+  {
+   "slug": "assacurana",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "A citação (sapopemas de até 2 m) sustenta precisa_de_espaco. A prova nova da Universidad EIA diz que as raízes afetam construções próximas: pela letra, agressiva, uma_fonte. Só o Goeldi diz o contrário, e ele não decide.",
+   "provas_novas": [
+    {
+     "slug": "assacurana",
+     "nome_na_fonte": "Erythrina fusca",
+     "fonte_id": "eia-flora-valle-aburra",
+     "local": "https://catalogofloravalleaburra.eia.edu.co/species/37, campo Observaciones",
+     "trecho": "Presenta raíces fuertes y extendidas que afectan construcciones cercanas.",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "Colômbia, onde a espécie é nativa. O campo Sistema radicular diz Superficial."
+    }
+   ]
+  },
+  {
+   "slug": "bacurizeiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "biribazeiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Pela letra: raízes laterais superficiais em geral presentes. Prova fraca.",
+   "provas_novas": []
+  },
+  {
+   "slug": "bordao-de-velho",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Embrapa v. 2 (PDF p. 94): \"abundantes raízes superficiais\". A frase fala da espécie, embora esteja no trecho de mudas.",
+   "provas_novas": []
+  },
+  {
+   "slug": "cacau-do-peru",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "cacaueiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "canafistula",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Raízes em geral superficiais. A cautela perto de construções, na fonte, é pelo vento e pela madeira quebradiça, não pela raiz.",
+   "provas_novas": [
+    {
+     "slug": "canafistula",
+     "nome_na_fonte": "Peltophorum dubium",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/2092, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    }
+   ]
+  },
+  {
+   "slug": "cassia-rosa",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Itatiba a lista por \"raízes inadequadas ao plantio em vias públicas\", copiando Goiânia: uma fonte.",
+   "provas_novas": [
+    {
+     "slug": "cassia-rosa",
+     "nome_na_fonte": "Cassia grandis",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/2226, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    }
+   ]
+  },
+  {
+   "slug": "cumaru",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "cumaru-verdadeiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "cutite",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Conferido no original: trocar a citação da HPWRA pela FAO 1986, PDF p. 202.",
+   "provas_novas": [
+    {
+     "slug": "cutite",
+     "nome_na_fonte": "Pouteria macrophylla",
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 202 (impressa 237), Description",
+     "trecho": "mature trees with extensive superficial roots",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": null,
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "É o original que a HPWRA cita: melhor citar direto."
+    }
+   ]
+  },
+  {
+   "slug": "goiabeira-serrana",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Raízes rasas nas duas fontes, em conselho de cultivo. Prova fraca; SelecTree dá grau baixo.",
+   "provas_novas": [
+    {
+     "slug": "goiabeira-serrana",
+     "nome_na_fonte": "Feijoa sellowiana",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/599, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    }
+   ]
+  },
+  {
+   "slug": "goncalo-alves",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Pela letra: \"às vezes com sapopemas na base\". Prova fraca.",
+   "provas_novas": []
+  },
+  {
+   "slug": "grumixama",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "guabirobeira",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "guapuruvu",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Embrapa v. 1 (2 m de muros) e ICRAF (sapopemas) sustentam. DIVERGENTE: a Universidad EIA diz que as raízes podem danificar obras; fonte de outra região não derruba sozinha a Embrapa.",
+   "provas_novas": [
+    {
+     "slug": "guapuruvu",
+     "nome_na_fonte": "Schizolobium parahyba",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1821, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    },
+    {
+     "slug": "guapuruvu",
+     "nome_na_fonte": "Schizolobium parahyba",
+     "fonte_id": "eia-flora-valle-aburra",
+     "local": "https://catalogofloravalleaburra.eia.edu.co/species/44, campo Observaciones",
+     "trecho": "sus raíces superficiales pueden dañar obras civiles",
+     "tipo": [
+      "superficial"
+     ],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "Contradiz a Embrapa v. 1 (raízes profundas, poucos danos a muros e calçamentos)."
+    }
+   ]
+  },
+  {
+   "slug": "ipe-amarelo-serratifolius",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Sapopema baixa em duas fontes; a Cemig diz profunda, sem falar do efeito.",
+   "provas_novas": []
+  },
+  {
+   "slug": "jatoba",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "jequitiba-branco",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "jeriva",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Embrapa v. 2 sustenta (superficial). Contra: Curitiba 2010 (87,0% subterrâneas) e SelecTree (grau baixo).",
+   "provas_novas": [
+    {
+     "slug": "jeriva",
+     "nome_na_fonte": "Syagrus romanzoffiana",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1361, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Low",
+     "tipo": [],
+     "dano": "risco_baixo",
+     "distancia": "faixa de plantio de 4 to 7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    }
+   ]
+  },
+  {
+   "slug": "jurema-preta",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Pela letra: tem raízes superficiais, embora menos que outras da Caatinga. Prova fraca.",
+   "provas_novas": []
+  },
+  {
+   "slug": "louro-freijo",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "mogno",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Raízes tabulares em três fontes conferidas. SelecTree: grau médio.",
+   "provas_novas": [
+    {
+     "slug": "mogno",
+     "nome_na_fonte": "Swietenia macrophylla",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/2276, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: Moderate",
+     "tipo": [],
+     "dano": "risco_medio",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": null
+    }
+   ]
+  },
+  {
+   "slug": "murici",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "para-para",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Paragominas: raiz afeta o piso da praça; 49 árvores, sem taxa por espécie, então não chega a agressiva.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pau-brasil",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pau-de-jangada",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pau-mulato",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Tabela de São Paulo com linhas desalinhadas; a 6ª linha, \"sapobembas\", é mesmo a do pau-mulato.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pau-viola",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Biondi e Leal falam de dano às calçadas, mas com cerca de 12 árvores: pela regra do inventário, não passa de precisa_de_espaco.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pequizeiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Pela letra: raízes superficiais também presentes, além da pivotante profunda. Prova fraca.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pitomba-da-bahia",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "pupunheira",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "quixabeira",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "sabia",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "salseiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "agressiva",
+   "sustenta": false,
+   "motivo": "As duas citações dizem \"as raízes entopem drenos\": é dano em cano, que a parte 5 chama de agressiva; nenhuma pede distância nem descreve raiz superficial. Três listas de fora condenam o gênero Salix pelo mesmo motivo. A frase é igual nos dois livros da Embrapa: talvez conte como uma fonte.",
+   "provas_novas": [
+    {
+     "slug": "salseiro",
+     "nome_na_fonte": "Salix spp. (sauces)",
+     "fonte_id": "buenos-aires-plan-arbolado-tomo2-2021",
+     "local": "PDF p. 192",
+     "trecho": "serios problemas por el avance de su sistema radicular y los daños consiguientes (...) Salix spp. (sauces)",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "SÓ O GÊNERO: conta apenas como risco."
+    },
+    {
+     "slug": "salseiro",
+     "nome_na_fonte": "Salix Species (Willows)",
+     "fonte_id": "qprc-raizes-esgoto",
+     "local": "PDF p. 2, tabela Some plants to avoid",
+     "trecho": "Salix Species Willows Extreme",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": null,
+     "numeros": null,
+     "medida": null,
+     "nota": "SÓ O GÊNERO: conta apenas como risco. Dano em cano de esgoto; grau mais alto da lista."
+    },
+    {
+     "slug": "salseiro",
+     "nome_na_fonte": "Salix sp. (Willows)",
+     "fonte_id": "sydney-water-entupimentos",
+     "local": "seção Tree roots, tabela Avoid planting these trees",
+     "trecho": "Salix sp. Willows",
+     "tipo": [],
+     "dano": "sim",
+     "distancia": "6 m de cano de esgoto (vale para toda árvore)",
+     "numeros": null,
+     "medida": null,
+     "nota": "SÓ O GÊNERO: conta apenas como risco."
+    }
+   ]
+  },
+  {
+   "slug": "sapota-do-solimoes",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "sapucaia",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "sorva",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "taiuva",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "taperebazeiro",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Sistema raso perto da superfície, além da pivotante. O ICRAF repete a FAO: uma fonte. Prova fraca.",
+   "provas_novas": []
+  },
+  {
+   "slug": "umari",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "precisa_de_espaco",
+   "sustenta": true,
+   "motivo": "Citação aberta e conferida: a fonte nomeia a espécie e descreve raiz superficial, tabular ou sapopema, como pede a parte 5.",
+   "provas_novas": []
+  },
+  {
+   "slug": "umbu",
+   "valor_hoje": "precisa_de_espaco",
+   "valor_sugerido": "agressiva",
+   "sustenta": true,
+   "motivo": "Embrapa v. 3 (PDF p. 185) sustenta precisa_de_espaco. SelecTree dá grau alto, definido como dano a piso, construção e rede enterrada: caso-limite para agressiva, com uma base só; o revisor decide se grau de risco basta. A citação do ICRAF (\"fairly aggressive\") fala de brotos e deve sair.",
+   "provas_novas": [
+    {
+     "slug": "umbu",
+     "nome_na_fonte": "Phytolacca dioica",
+     "fonte_id": "selectree-calpoly",
+     "local": "https://selectree.calpoly.edu/tree-detail/1558, campo Root Damage Potential",
+     "trecho": "Root Damage Potential: High",
+     "tipo": [],
+     "dano": "risco_alto",
+     "distancia": "faixa de plantio de >7 pés",
+     "numeros": null,
+     "medida": null,
+     "nota": "Única fonte achada que liga a raiz da espécie a dano a piso e a construção; o grau alto é definido assim no glossário."
+    }
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "selectree-calpoly",
+   "titulo": "SelecTree: A Tree Selection Guide",
+   "autor": "Urban Forest Ecosystems Institute, California Polytechnic State University (Cal Poly)",
+   "ano": null,
+   "url": "https://selectree.calpoly.edu/",
+   "tipo_fonte": "base de fichas de árvores urbanas (universidade)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Root Damage Potential, graus Low / Moderate / High: tendência da raiz a causar dano a piso, construções e redes enterradas; o glossário manda evitar as de grau High perto de estruturas ou em espaço pequeno. Avaliação da base, sem medida. O registro já tem selectree-erythrina-crista-galli (ficha 517).",
+   "robots": "ok"
+  },
+  {
+   "id": "revsbau-63656-imperatriz-2018",
+   "titulo": "Análise dos principais conflitos e espécies inadequadas presentes na arborização viária na região central do município de Imperatriz (MA), REVSBAU 13(2): 47-61",
+   "autor": "R. V. da Silva, D. H. Angelo, A. A. Arruda e W. A. da Silva",
+   "ano": 2018,
+   "url": "https://revistas.ufpr.br/revsbau/article/download/63656/37100",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Raiz: não interfere; superficial sem dano; quebra a calçada; destrói o pavimento.",
+   "robots": "ok"
+  },
+  {
+   "id": "revsbau-63579-gurupi-jardim-sevilha-2017",
+   "titulo": "Estudo quali-quantitativo e percepção ambiental da arborização do setor Jardim Sevilha, Gurupi - TO, REVSBAU 12(4): 53-68",
+   "autor": "R. J. C. Wanderley et al.",
+   "ano": 2017,
+   "url": "https://revistas.ufpr.br/revsbau/article/download/63579/37153",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Interferência da raiz: sem, baixa, média e alta.",
+   "robots": "ok"
+  },
+  {
+   "id": "revsbau-63606-gurupi-centro-2017",
+   "titulo": "Inventário e análise da arborização nas calçadas da região central de Gurupi-TO, REVSBAU 12(4): 69-86",
+   "autor": "D. Rabêlo et al.",
+   "ano": 2017,
+   "url": "https://revistas.ufpr.br/revsbau/article/download/63606/37051",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Raiz invisível, visível, quebrando, destruindo, ou invisível e quebrando a calçada.",
+   "robots": "ok"
+  },
+  {
+   "id": "revsbau-63421-oiti-bonito-2016",
+   "titulo": "Avaliação quali-quantitativa da espécie Licania tomentosa (Benth.) Fritsch. na arborização viária de Bonito-MS, REVSBAU 11(2): 45-58",
+   "autor": "K. Zamproni, D. Biondi e R. Bobrowski",
+   "ano": 2016,
+   "url": "https://revistas.ufpr.br/revsbau/article/download/63421/36997",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Profundo, sem dano à calçada; pouco superficial, com pequenos danos; superficial, com dano à calçada.",
+   "robots": "ok"
+  },
+  {
+   "id": "revsbau-63461-rio-centro-2016",
+   "titulo": "Diagnóstico e uso de geoprocessamento para manejo da arborização urbana do bairro Centro da cidade do Rio de Janeiro - RJ, REVSBAU 11(4): 98-114",
+   "autor": "K. A. R. da Silva, P. S. dos S. Leles, R. G. Giácomo e B. A. F. de Mendonça",
+   "ano": 2016,
+   "url": "https://revistas.ufpr.br/revsbau/article/download/63461/37012",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": null,
+   "robots": "ok"
+  },
+  {
+   "id": "revsbau-63415-bh-oeste-2016",
+   "titulo": "Arborização viária conflituosa com a rede elétrica na região oeste de Belo Horizonte - MG, REVSBAU 11(2): 27-44",
+   "autor": "A. F. de Oliveira et al.",
+   "ano": 2016,
+   "url": "https://revistas.ufpr.br/revsbau/article/download/63415/36993",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Só árvores em conflito com a rede elétrica.",
+   "robots": "ok"
+  },
+  {
+   "id": "floresta-55531-bonito-2018",
+   "titulo": "Diagnóstico quali-quantitativo da arborização viária de Bonito, Mato Grosso do Sul, Floresta 48(2): 235-244",
+   "autor": "K. Zamproni, D. Biondi, T. R. B. de C. Maria e F. A. Louveira",
+   "ano": 2018,
+   "url": "https://revistas.ufpr.br/floresta/article/download/55531/35171/231370",
+   "tipo_fonte": "inventário de rua (artigo)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Raiz profunda, pouco superficial ou superficial (danificando o calçamento).",
+   "robots": "ok"
+  },
+  {
+   "id": "ufopa-1640-oiti-santarem-2019",
+   "titulo": "Diagnóstico do uso de Licania tomentosa (Benth.) Fritsch na arborização urbana no município de Santarém-PA (trabalho de conclusão de curso)",
+   "autor": "A. G. Ficagna / Universidade Federal do Oeste do Pará",
+   "ano": 2019,
+   "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/1640/1/TCC_DiagnosticoDoUsoDeLicania.pdf",
+   "tipo_fonte": "trabalho de conclusão de curso",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": null,
+   "robots": "ok"
+  },
+  {
+   "id": "alissa-2024-conocarpus-kuwait",
+   "titulo": "Beyond polemics: towards an understanding of the narratives around the desired and despised Conocarpus tree in Kuwait for better urban green infrastructure, Landscape Research 49(6): 867-881 (só o resumo)",
+   "autor": "Reem Alissa",
+   "ano": 2024,
+   "url": "https://ideas.repec.org/a/taf/clarxx/v49y2024i6p867-881.html",
+   "tipo_fonte": "resumo de artigo",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Estudo qualitativo de relatos; não mede dano.",
+   "robots": "ok"
+  },
+  {
+   "id": "eia-flora-valle-aburra",
+   "titulo": "Catálogo virtual de flora del Valle de Aburrá, fichas de árvores e arbustos urbanos",
+   "autor": "Universidad EIA, grupo SITE, Colômbia",
+   "ano": 2014,
+   "url": "https://catalogofloravalleaburra.eia.edu.co/species/scientific-name",
+   "tipo_fonte": "base de fichas de arborização urbana (universidade)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Campo \"Sistema radicular: de acuerdo con el tipo de raíces que tenga la especie, éste puede ser superficial, medio o profundo\" (página Ficha técnica). Não mede dano. Muitas fichas dizem \"No determinado\". Dano só aparece no campo Observaciones.",
+   "robots": "ok"
+  },
+  {
+   "id": "buenos-aires-plan-arbolado-tomo2-2021",
+   "titulo": "Plan Maestro para el Arbolado Público Lineal de la Ciudad Autónoma de Buenos Aires, Tomo II",
+   "autor": "Gobierno de la Ciudad Autónoma de Buenos Aires",
+   "ano": 2021,
+   "url": "https://static.buenosaires.gob.ar/sites/default/files/2023-08/Plan%20Maestro%20de%20Arbolado%20Tomo%20II.pdf",
+   "tipo_fonte": "plano municipal de arborização de rua",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "PDF p. 25 traz a escala \"Desarrollo de raíces\" 1, 3 e 5 (1 = dano importante, 5 = nenhum), mas não publica a nota de cada espécie. O ano é o do arquivo (outubro de 2021); a obra não traz data.",
+   "robots": "ok"
+  },
+  {
+   "id": "toro-2024-fichas-arboles-san-juan",
+   "titulo": "Fichas de árboles",
+   "autor": "María Alejandra Toro / Facultad de Arquitectura, Urbanismo y Diseño, Universidad Nacional de San Juan, Argentina",
+   "ano": 2024,
+   "url": "https://faud.unsj.edu.ar/wp-content/uploads/2025/07/FICHAS-DE-ARBOLES-SAN-JUAN-Version-digital.pdf",
+   "tipo_fonte": "livro de fichas de árvores urbanas (universidade)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Sem campo próprio: a raiz aparece em Observaciones.",
+   "robots": "ok"
+  },
+  {
+   "id": "qprc-raizes-esgoto",
+   "titulo": "A Growing Concern: Root of the Problem (tree roots in sewer pipes factsheet)",
+   "autor": "Queanbeyan-Palerang Regional Council, Nova Gales do Sul, Austrália",
+   "ano": null,
+   "url": "https://www.qprc.nsw.gov.au/files/assets/public/services/water-amp-sewer/tree-roots-in-sewer-pipes-factsheet.pdf",
+   "tipo_fonte": "lista oficial (concessionária de água e esgoto municipal)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "\"Some plants to avoid\", com \"Damage Rating\" Extreme / Very High / High para dano e entupimento de cano de esgoto. \"The following is a guide only\". Não mede nada em rua e não fala de piso. Mesma lista de Hawkesbury e Dubbo (que não abriram): conta como uma fonte só.",
+   "robots": "ok"
+  },
+  {
+   "id": "sydney-water-entupimentos",
+   "titulo": "Wastewater blockages — Tree roots: Avoid planting these trees",
+   "autor": "Sydney Water, Austrália",
+   "ano": null,
+   "url": "https://www.sydneywater.com.au/faults-works/wastewater-blockages.html",
+   "tipo_fonte": "lista oficial (companhia de água estadual)",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Tabela \"Avoid planting these trees\" (sem graus); pede não plantar árvore a menos de 6 m de cano de esgoto. Só trata de cano, não de piso.",
+   "robots": "ok"
+  },
+  {
+   "id": "sa-water-industry-regulations-2012",
+   "titulo": "Water Industry Regulations 2012, regulation 13 e Schedules 2 e 3 (versão de 1.1.2013)",
+   "autor": "Governo da Austrália do Sul (cópia no FAOLEX/FAO)",
+   "ano": 2012,
+   "url": "https://faolex.fao.org/docs/pdf/sa154051original.pdf",
+   "tipo_fonte": "norma legal",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Para proteger a rede de esgoto: espécies do Schedule 2 a pelo menos 2 m da rede; do Schedule 3 a pelo menos 3,5 m; as que não estão em nenhuma lista só com autorização por escrito. Todas a 1 m da rede de água. Vale para plantio em via pública.",
+   "robots": "ok"
+  },
+  {
+   "id": "hk-street-tree-selection-guide",
+   "titulo": "Street Tree Selection Guide, versão 1.2 (relatório completo, out. 2025)",
+   "autor": "Greening, Landscape and Tree Management Section, Development Bureau, Governo de Hong Kong",
+   "ano": 2025,
+   "url": "https://www.greening.gov.hk/filemanager/greening/en/content_118/Full_report_1_2_Oct_2025_r1.pdf",
+   "tipo_fonte": "manual oficial de arborização",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Root System (Manageability), PDF p. 35: Aggressive / Moderate / Manageable (L/M/H no Apêndice B). \"Aggressive tree root system can uplift pavement\"; as agressivas só cabem onde há espaço ou volume de solo sem limite.",
+   "robots": "ok"
+  },
+  {
+   "id": "vicflora-schinus-areira",
+   "titulo": "VicFlora: Schinus areira",
+   "autor": "Royal Botanic Gardens Victoria, Austrália",
+   "ano": null,
+   "url": "https://vicflora.rbg.vic.gov.au/flora/taxon/f803cb18-c1a3-4263-8851-2182e927ef51",
+   "tipo_fonte": "flora oficial",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Usada só para a identidade: diz que a planta já foi tratada como S. areira, S. molle var. areira ou parte de S. molle, e que a distinção não é clara.",
+   "robots": "ok"
+  },
+  {
+   "id": "flora-funga-dwca-2026-12-01",
+   "titulo": "Flora e Funga do Brasil, base Darwin Core (cópia local do projeto, data/raw/flora)",
+   "autor": "Jardim Botânico do Rio de Janeiro",
+   "ano": 2026,
+   "url": "https://floradobrasil.jbrj.gov.br",
+   "tipo_fonte": "base taxonômica oficial",
+   "lida_em": "2026-12-28",
+   "como_a_base_define": "Usada só para a identidade de Schinus molle / S. areira e de Libidibia ferrea / L. leiostachya. Lida na cópia local, não no site.",
+   "robots": "não se aplica: o site veda robôs e não foi acessado"
+  }
+ ],
+ "sem_acesso": [
+  {
+   "url": "https://revistas.unc.edu.ar/index.php/BSAB/article/download/21987/21616/63218",
+   "motivo": "robots.txt veda tudo (Disallow: /). Um pedido saiu junto com a leitura do robots; o arquivo foi apagado e não foi usado."
+  },
+  {
+   "url": "https://core.ac.uk/download/328080003.pdf",
+   "motivo": "403; igual em outros quatro documentos do site."
+  },
+  {
+   "url": "https://www.hawkesbury.nsw.gov.au/__data/assets/pdf_file/0019/89200/Keeping-tree-roots-out-of-sewer-pipes-v2.pdf",
+   "motivo": "403 (Cloudflare)."
+  },
+  {
+   "url": "Jepson eFlora (Universidade da Califórnia, Berkeley), Schinus",
+   "motivo": "página de verificação contra robôs."
+  },
+  {
+   "url": "https://bdu.siu.edu.ar/bdu/Record/I10-R325-article-21987/Description",
+   "motivo": "429, excesso de pedidos."
+  },
+  {
+   "url": "https://www.teses.usp.br/teses/disponiveis/11/11136/tde-18052009-145230/pt-br.php",
+   "motivo": "erro 400: tese sobre raiz e calçada em Piracicaba, com sibipiruna; não lida."
+  },
+  {
+   "url": "https://www.dipucadiz.es/export/sites/default/transicion-ecologica-y-desarrollo-urbano-sostenible/.galeria_de_ficheros/Guia_Virtual_de_Especies_Vegetales_Diputacion_Cadiz/31_Schinus-molle-L_Pimentero-falso.pdf",
+   "motivo": "503."
+  },
+  {
+   "url": "https://repositorio.utfpr.edu.br",
+   "motivo": "erro de conexão HTTP/2."
+  },
+  {
+   "url": "https://sustentabilidade.salvador.ba.gov.br",
+   "motivo": "tempo esgotado duas vezes para mim; o manual foi lido na cópia baixada pelo lote calcada."
+  },
+  {
+   "url": "https://powo.science.kew.org/taxon/170599-1",
+   "motivo": "403."
+  },
+  {
+   "url": "https://www.gbif.org/species/5421045",
+   "motivo": "403."
+  },
+  {
+   "url": "https://sweetgum.nybg.org",
+   "motivo": "403."
+  },
+  {
+   "url": "https://civilica.com/doc/1455904",
+   "motivo": "não conectou: artigo sobre Conocarpus erectus em Ahvaz, Irã."
+  },
+  {
+   "url": "https://manuscript.isc.ac/Inventory/10/2710694.htm",
+   "motivo": "o robots.txt responde 403, visto depois de abrir a página; resumo do mesmo artigo de Ahvaz, não usado."
+  },
+  {
+   "url": "https://iasj.rdd.edu.iq",
+   "motivo": "não conectou."
+  },
+  {
+   "url": "https://www.cityofparkland.org/DocumentCenter/View/612",
+   "motivo": "não conectou: lista de árvores com Conocarpus erectus."
+  },
+  {
+   "url": "https://www.globe.gov/documents/10157/e0e0c763-4e3d-4b41-8b1a-f7a3659225ec",
+   "motivo": "resposta vazia (202)."
+  },
+  {
+   "url": "https://landscapeplants.aub.edu.lb",
+   "motivo": "página só carrega com JavaScript; sem texto."
+  },
+  {
+   "url": "https://www.tandfonline.com/doi/full/10.1080/01426397.2024.2358253",
+   "motivo": "artigo pago; li só o resumo no IDEAS."
+  },
+  {
+   "url": "silva-2017-ipes-mulungus-uberlandia",
+   "motivo": "fonte citada em revisao_notas da aroeira-salsa; não está no registro nem no acervo."
+  }
+ ]
+}

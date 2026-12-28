@@ -81,9 +81,20 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 - `precisa_de_espaco`: a fonte pede distância por causa da raiz, ou descreve raiz superficial, tabular ou sapopema na espécie.
 - `agressiva`: a fonte liga a raiz a dano em piso, muro ou cano. "Aggressive" no sentido de se espalhar não conta.
 - Não vale: porte grande, "indicada para calçada" sem falar de raiz, raiz pivotante sozinha, raiz de muda, profundidade medida sem dizer o efeito. Isso pode ir em `raiz_texto`, com citação.
-- **Inventário de rua:** só decide `agressiva` com 30 árvores ou mais da espécie e dano em pelo menos o dobro da média das outras espécies. Com menos árvores, no máximo `precisa_de_espaco`; com uma ou poucas, `sem_dados`. Dano na média não prova `comportada`.
+- **Inventário de rua:** some os inventários que dão, por espécie, as árvores contadas e as com dano, e compare com o dano esperado: árvores da espécie vezes a taxa das outras árvores do mesmo lugar. Cada inventário conta uma vez, com 10 árvores ou mais da espécie.
+  - Dano de pelo menos 2 vezes o esperado, com 30 árvores ou mais: `agressiva`. Com menos árvores, no máximo `precisa_de_espaco`; com uma ou poucas, `sem_dados`.
+  - Dano de até metade do esperado, em 2 cidades ou mais e com 10 ou mais árvores danificadas esperadas: pode decidir `comportada`, se nenhuma fonte ligar a raiz a dano.
+  - Na mesma condição, se houver fonte que liga a raiz a dano, mas sem contar árvores: `precisa_de_espaco`, `DIVERGENTE`, e o `raiz_texto` conta os dois lados.
+  - Dano na média não prova `comportada` nem derruba fonte que viu o dano.
 - Nunca decidem sozinhos: guia do Museu Goeldi ("raiz profunda" em quase todas) e a Coletânea Brasileira de Arborização Urbana, MMA 2026 (só "apropriada" ou não). A lista "Roots: not a problem", da Flórida, só vale com uso em rua na mesma ficha, e fica `uma_fonte`.
 - Broto de raiz não é dano a piso.
+- Grau de risco pronto (baixo, médio, alto) de uma base que não mede árvores não decide sozinho. Lista só do gênero também não.
+- `raiz_tipo` diz a forma da raiz da planta adulta e pode ter mais de um valor. Não diz se ela quebra calçada.
+  - `pivotante`: uma raiz principal que desce. `fasciculada`: muitas raízes finas, sem principal.
+  - `superficial` ou `profunda`: onde fica a maior parte das raízes, nas palavras da fonte. Se as fontes discordam, não ponha nenhuma das duas e conte no `raiz_texto`.
+  - `tabular`: sapopema, em forma de tábua na base do tronco. `aerea`: fora do chão, inclusive raiz-escora e a que gruda em muro ou árvore.
+  - `tuberosa`: engrossada, guarda reserva; o xilopódio entra aqui. `rizoma`: caule que corre por baixo da terra e se espalha.
+  - Raiz de muda, regra só da família ou do gênero e enraizamento de estaca não valem.
 
 ## 6. Cultivo
 
