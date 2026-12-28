@@ -227,9 +227,16 @@
     "confianca": "sem_dados"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Euphonia violacea (gaturamo-verdadeiro), come o fruto"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "atlantic-frugivory",
+        "local": "dados do pacote atlanticr (atlantic_frugivory), id 7950, plant_species = Rhipsalis paradoxa: Wesley et al. 2002, Parque Estadual Intervales, SP"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -256,6 +263,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente (24/12/2026). RHS, NParks, NC State, Monaco, SciELO, ASPCA e MSD reabertos; licença e grau de pesquisa das fotos conferidos no GBIF e fotos olhadas. MUDOU: nome e arquivo, porte_m, floracao_meses, resumo e texto do alerta. NOME: \"cacto-corrente\" não é da Flora: só existe no iNaturalist (táxon 443004), onde qualquer usuário põe nomes; o catálogo o copiou de lá (curadoria/nomes-coletados.json) e o GBIF repete. Nem os dados da Flora, nem as etiquetas brasileiras, nem a busca na web o trazem. Ficou o científico; o nome continua valendo na busca do site. PORTE sem_dados: os 2,5–4 m da RHS (até 5 m com espaço) são o comprimento dos ramos pendentes, não a altura; o comprimento foi para o resumo. DIVERGENTE: floracao_meses — RS de setembro a dezembro (Bauer e Waechter); MG em novembro; etiquetas de ES, RJ, SP e SC com flor em junho, julho e agosto, dois ou mais coletores por mês; ficou a união. DIVERGENTE: frutificacao_meses — RS de outubro a janeiro; MG, fevereiro e março; ficou a união. LUZ: etiquetas se dividem entre heliófila e ciófila; valeu a fonte de cultivo. ALERTA: tipo \"outro\" para não marcar a espécie inteira como ameaçada; algumas etiquetas antigas do RS dizem \"Vulnerável\", mas a lista nacional manda. PETS: busca por toxicidade de Rhipsalis não achou indício."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (24/12/2026). RHS, NParks, NC State, Monaco, SciELO, ASPCA e MSD reabertos; licença e grau de pesquisa das fotos conferidos no GBIF e fotos olhadas. MUDOU: nome e arquivo, porte_m, floracao_meses, resumo e texto do alerta. NOME: \"cacto-corrente\" não é da Flora: só existe no iNaturalist (táxon 443004), onde qualquer usuário põe nomes; o catálogo o copiou de lá (curadoria/nomes-coletados.json) e o GBIF repete. Nem os dados da Flora, nem as etiquetas brasileiras, nem a busca na web o trazem. Ficou o científico; o nome continua valendo na busca do site. PORTE sem_dados: os 2,5–4 m da RHS (até 5 m com espaço) são o comprimento dos ramos pendentes, não a altura; o comprimento foi para o resumo. DIVERGENTE: floracao_meses — RS de setembro a dezembro (Bauer e Waechter); MG em novembro; etiquetas de ES, RJ, SP e SC com flor em junho, julho e agosto, dois ou mais coletores por mês; ficou a união. DIVERGENTE: frutificacao_meses — RS de outubro a janeiro; MG, fevereiro e março; ficou a união. LUZ: etiquetas se dividem entre heliófila e ciófila; valeu a fonte de cultivo. ALERTA: tipo \"outro\" para não marcar a espécie inteira como ameaçada; algumas etiquetas antigas do RS dizem \"Vulnerável\", mas a lista nacional manda. PETS: busca por toxicidade de Rhipsalis não achou indício. | Completar (28/12/2026): aves."
 }

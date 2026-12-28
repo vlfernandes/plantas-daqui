@@ -224,9 +224,22 @@
     "confianca": "sem_dados"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Turdus rufiventris (sabiá-laranjeira), come o fruto",
+      "Euphonia pectoralis (ferro-velho), come o fruto",
+      "Euphonia cyanocephala (gaturamo-rei), come o fruto",
+      "Coereba flaveola (cambacica), come o fruto",
+      "Cyanoloxia brissonii (azulão), come o fruto",
+      "Carpornis cucullata (corocoxó), come o fruto",
+      "Trichothraupis melanops (tiê-de-topete), come o fruto"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "atlantic-frugivory",
+        "local": "dados do pacote atlanticr (atlantic_frugivory), plant_species = Rhipsalis teres: ids 35-39 (registro inédito, Parque Estadual de Itapuã, RS) e 7952-7954 (Wesley et al. 2002, Parque Estadual Intervales, SP); Cyanoloxia brissonii está como Cyanocompsa brissonii"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -259,6 +272,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente (24/12/2026). RHS, NParks, NC State, Monaco, SciELO, ASPCA e MSD reabertos; licença e grau de pesquisa das fotos conferidos no GBIF e fotos olhadas. MUDOU: nome e arquivo, porte_m, floracao_meses, resumo e fotos. NOME: a Flora não dá nome popular a R. teres; a R. baccifera ela dá enxerto, conambaia e tripa-de-galinha. \"Cacto-macarrão\" só existe no iNaturalist (táxon 443011), onde qualquer usuário põe nomes; o catálogo o copiou de lá (curadoria/nomes-coletados.json) e o GBIF repete. Nem os dados da Flora, nem as etiquetas brasileiras, nem a busca na web o trazem. Ficou o científico; o nome continua valendo na busca do site. O mesmo iNaturalist dá esse nome a R. baccifera, cuja ficha já o usa. \"Cactus\" (RNC) é genérico. PORTE sem_dados: os 0,1–0,5 m da RHS são de planta de ramos quase sempre pendentes. FOTOS: saíram 6573642 e 6573663 (observação 5308691): ramos grossos, com pontas novas avermelhadas, que podem ser de outra Rhipsalis. DIVERGENTE: luz — a RHS marca também sol pleno em Position, mas manda cultivar em luz indireta; ficou meia_sombra. DIVERGENTE: floracao_meses — RS de dezembro a julho; MG em fevereiro, maio e outubro; etiquetas de PR, ES, RJ e SP com flor em agosto, setembro e novembro; a união cobre o ano todo, mas em cada lugar a época é mais curta. COMAMBAIA: de uma etiqueta só, de planta sem flor. AVES: o Manual Cidade Amiga da Fauna diz que atrai aves, sem dizer quais. ALERTAS: nenhum achado; fora da lista de ameaçadas. VARIEDADES: o RNC tem um registro (nº 58348) sem nome de cultivar."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (24/12/2026). RHS, NParks, NC State, Monaco, SciELO, ASPCA e MSD reabertos; licença e grau de pesquisa das fotos conferidos no GBIF e fotos olhadas. MUDOU: nome e arquivo, porte_m, floracao_meses, resumo e fotos. NOME: a Flora não dá nome popular a R. teres; a R. baccifera ela dá enxerto, conambaia e tripa-de-galinha. \"Cacto-macarrão\" só existe no iNaturalist (táxon 443011), onde qualquer usuário põe nomes; o catálogo o copiou de lá (curadoria/nomes-coletados.json) e o GBIF repete. Nem os dados da Flora, nem as etiquetas brasileiras, nem a busca na web o trazem. Ficou o científico; o nome continua valendo na busca do site. O mesmo iNaturalist dá esse nome a R. baccifera, cuja ficha já o usa. \"Cactus\" (RNC) é genérico. PORTE sem_dados: os 0,1–0,5 m da RHS são de planta de ramos quase sempre pendentes. FOTOS: saíram 6573642 e 6573663 (observação 5308691): ramos grossos, com pontas novas avermelhadas, que podem ser de outra Rhipsalis. DIVERGENTE: luz — a RHS marca também sol pleno em Position, mas manda cultivar em luz indireta; ficou meia_sombra. DIVERGENTE: floracao_meses — RS de dezembro a julho; MG em fevereiro, maio e outubro; etiquetas de PR, ES, RJ e SP com flor em agosto, setembro e novembro; a união cobre o ano todo, mas em cada lugar a época é mais curta. COMAMBAIA: de uma etiqueta só, de planta sem flor. AVES: o Manual Cidade Amiga da Fauna diz que atrai aves, sem dizer quais. ALERTAS: nenhum achado; fora da lista de ameaçadas. VARIEDADES: o RNC tem um registro (nº 58348) sem nome de cultivar. | Completar (28/12/2026): aves."
 }

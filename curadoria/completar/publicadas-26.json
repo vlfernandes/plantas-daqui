@@ -1,0 +1,476 @@
+{
+ "propostas": [
+  {
+   "slug": "ameixa-brava",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "fnps-ximenia-americana",
+     "local": "Landscaping: Hedge plant, wildlife plant; pode ser conduzida como árvore (Flórida)"
+    },
+    {
+     "fonte_id": "icraf-ximenia-americana",
+     "local": "p. 3, Services: serve para cerca viva; folhagem e flores ornamentais"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Hedge plant, wildlife plant / Suited to cultivation as a hedge plant",
+   "nota": "Nenhuma das duas fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ameixa-brava",
+   "campo": "solo",
+   "valor": [
+    "arenoso",
+    "argiloso",
+    "tolera solo pobre"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "icraf-ximenia-americana",
+     "local": "p. 2, Soil type: solos muitas vezes pobres e secos, de argila a areia"
+    },
+    {
+     "fonte_id": "fnps-ximenia-americana",
+     "local": "Soil or Other Substrate: Sand, Loam, Lime Rock, Organic; pH adaptável (só apoia o arenoso)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Often poor and dry, including clays, clay loam, loamy sands, sandy clay loam and sands",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ameixa-brava",
+   "campo": "poda",
+   "valor": "drastica",
+   "citacoes": [
+    {
+     "fonte_id": "icraf-ximenia-americana",
+     "local": "p. 4, Tree management: em cerca viva a apara é necessária; o corte raso do tronco (coppicing), para rebrotar, também é prática recomendada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "For life fence purposes, trimming is necessary. Coppicing is also a recommended practice.",
+   "nota": "DÚVIDA: o corte raso é prática de sistema agroflorestal. A Universidade de Guam (uog.edu, FS 04-23, 2023, p. 2) repete o ICRAF, mas para o manejo comum pede tirar no máximo um terço da copa por vez, com conselho geral de frutífera.",
+   "revisao": "recusada",
+   "motivo": "O corte raso vem de manejo agroflorestal (ICRAF) e não é conselho para casa. O próprio ICRAF só diz que a cerca viva precisa de apara, sem dizer quanto; Guam pede tirar no máximo um terço da copa. A revisão de 24/12 já tinha deixado sem dados pela mesma fonte."
+  },
+  {
+   "slug": "tuna",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "amwua-cereus-hildmannianus",
+     "local": "Growth Rate: Fast"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Growth Rate: Fast",
+   "nota": "DIVERGENTE: a nota da ficha registra que a Univ. do Arizona também diz rápido (página fora do ar em 28/12/2026) e que a Embrapa CT181 fala em enraizamento lento, no semiárido.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "tuna",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "asu-martin-cereus-hildmannianus",
+     "local": "Pruning: nenhuma, a não ser tirar de vez em quando ramos mal colocados ou cruzados, para conter a largura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "None, except to control width by occasionally thinning out awkward or crossing branches.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "equinopsis",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-echinopsis-oxygona",
+     "local": "Description: as flores atraem mariposas e borboletas (Carolina do Norte, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The flowers attract moths and butterflies.",
+   "nota": "A flor abre ao anoitecer e murcha até o meio do dia seguinte. A página também marca \"bees\", sem espécie nem gênero; não virou proposta.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "facheiro",
+   "campo": "abelhas",
+   "valor": [
+    "Xylocopa grisescens (mamangava)",
+    "Trigona spinipes (arapuá)",
+    "Apis mellifera (abelha-europeia)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 65-66 e 74, Boa Vista-PB (subsp. pernambucoensis): visitam as flores de manhã; só Xylocopa grisescens ajuda a formar frutos; Trigona spinipes fura flores e botões"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "apenas a abelha Xylocopa grisescens pode atuar como eficiente vetor de pólen, ao contrário das pequenas abelhas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "facheiro",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "carvalho-2019-cactaceas-capivara",
+     "local": "p. 6-7: fruto comido ao natural e em geleia e suco; o do facheiro foi o preferido, com 56 citações; Tabela 1: uso alimentar e fruto entre as partes usadas (Solânea-PB)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "jam and juice made from fruit, which is also consumed in natura. About fruit preference […] P. pachycladus […] had 56",
+   "nota": "A frase sobre comer ao natural fala dos cactos da comunidade em conjunto; a preferência pelo fruto é dita desta espécie.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "rhipsalis-paradoxa",
+   "campo": "aves",
+   "valor": [
+    "Euphonia violacea (gaturamo-verdadeiro), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "dados do pacote atlanticr (atlantic_frugivory), id 7950, plant_species = Rhipsalis paradoxa: Wesley et al. 2002, Parque Estadual Intervales, SP"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Euphonia violacea, Rhipsalis paradoxa, Parque Estadual de Intervales",
+   "nota": "Um só registro.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "rhipsalis-teres",
+   "campo": "aves",
+   "valor": [
+    "Turdus rufiventris (sabiá-laranjeira), come o fruto",
+    "Euphonia pectoralis (ferro-velho), come o fruto",
+    "Euphonia cyanocephala (gaturamo-rei), come o fruto",
+    "Coereba flaveola (cambacica), come o fruto",
+    "Cyanoloxia brissonii (azulão), come o fruto",
+    "Carpornis cucullata (corocoxó), come o fruto",
+    "Trichothraupis melanops (tiê-de-topete), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "dados do pacote atlanticr (atlantic_frugivory), plant_species = Rhipsalis teres: ids 35-39 (registro inédito, Parque Estadual de Itapuã, RS) e 7952-7954 (Wesley et al. 2002, Parque Estadual Intervales, SP); Cyanoloxia brissonii está como Cyanocompsa brissonii"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ids 35-39 (Itapuã, RS) e 7952-7954 (Intervales, SP)",
+   "nota": "A base também traz o macaco-prego Sapajus nigritus (id 7951).",
+   "revisao": "corrigida",
+   "motivo": "Aves conferidas na base; só o local mudou: a base escreve \"Boboeni unpublished\", não \"Boeni\"."
+  },
+  {
+   "slug": "flor-de-outubro",
+   "campo": "rega_quando",
+   "valor": "Espere secar só a camada de cima da terra antes de regar de novo.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-nature-hatiora-gaertneri",
+     "local": "texto de cultivo: entre uma rega e outra, deixar secar só as primeiras camadas do substrato"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "allowing only the first layers of the compound to dry up between the irrigations",
+   "nota": "A fonte diz isso para o verão; no inverno pede regas mais espaçadas, com a terra ainda um pouco úmida.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "flor-de-outubro",
+   "campo": "floracao_meses",
+   "valor": [
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-schlumbergera-gaertneri",
+     "local": "etiquetas do Paraná e de Santa Catarina que descrevem flor em planta silvestre: outubro (mais de 10 equipes) e novembro (mais de 10 equipes)"
+    },
+    {
+     "fonte_id": "soller-2014-cactaceae-parana",
+     "local": "S. gaertneri, material selecionado com flor em novembro: Quatro Barras, Tijucas do Sul e São José dos Pinhais, PR (há ainda uma coleta isolada em 1 de setembro, em Morretes, não usada)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "fl.: 7.XI.1992, 6.XI.1998, 1.XI.1977 (PR)",
+   "nota": "Outubro só vem das etiquetas. Meses soltos (maio, julho, setembro e dezembro), plantas cultivadas e a etiqueta do RS ficaram de fora.",
+   "revisao": "corrigida",
+   "motivo": "Saiu setembro: só uma coleta em flor (Völtz 59, 1/9/2009, citada no artigo); a outra etiqueta (Marques 23) descreve botões. Outubro e novembro têm mais de 10 equipes cada um."
+  },
+  {
+   "slug": "onze-horas",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-portulaca-grandiflora",
+     "local": "página da forma de flor dobrada (polypetalous): Plant Growth Rate: Fast; Propagation: cresce rápido e pode florir em menos de 8 semanas a partir da semente"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant Growth Rate: Fast",
+   "nota": "DIVERGENTE: resultados de busca dizem que a ficha antiga da UF/IFAS (porgraa.pdf) dá \"moderate\"; o documento saiu do ar e não foi lido.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; o local agora diz que a página é da forma de flor dobrada e traz a frase que confirma o ritmo. O \"moderate\" da UF/IFAS não pôde ser lido."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "ameixa-brava",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "FNPS, ICRAF, NParks, Univ. de Guam e busca de lagartas: só borboletas da África. Guam também diz que o fruto se come, mas não trata do ácido cianídrico; a divergência da ficha continua"
+  },
+  {
+   "slug": "tuna",
+   "campos": [
+    "rega_quando",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "AMWUA, ASU, NParks: pouca água, sem dizer quando; só mariposas nas flores"
+  },
+  {
+   "slug": "mandacaru",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "3 buscas: rega só de experimento com mudas (Sci. Rep. 2023); Albuquerque-Lima 2023 não cita borboletas"
+  },
+  {
+   "slug": "equinopsis",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "NC State e RHS (diz que não precisa de poda); página da Univ. do Arizona fora do ar (erro 503), reabrir; buscas de polinização só trazem outras Echinopsis"
+  },
+  {
+   "slug": "cacto-de-garrafa",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS, base ATLANTIC e 4 buscas: só lojas e sites de cultivo sem autoria técnica"
+  },
+  {
+   "slug": "palma-laranja",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "abelhas: Schlindwein e Wittmann 1997 (doi 10.1007/BF00989204), sobre Opuntia viridirubra, sinônimo, parece ter a lista; Springer fora do ar (erro 503), reabrir. Univ. do Arizona também fora do ar"
+  },
+  {
+   "slug": "palma-amarela",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "só lojas dizem crescimento rápido; Lenzi e Orth 2011 não acharam borboletas; NSW WeedWise fora do ar"
+  },
+  {
+   "slug": "cacto-bola",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "busca de cultivo só trouxe lojas e fóruns; estudos de polinização no RS são de outras Parodia"
+  },
+  {
+   "slug": "facheiro",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "NParks não traz; a tese da UFPE só viu mariposas, abelhas, beija-flores e morcegos"
+  },
+  {
+   "slug": "ripsalis",
+   "campos": [
+    "porte_m",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "etiquetas do GBIF têm flor e fruto espalhados pelo ano, sem época, e as do Sul podem ser R. teres (Bauer e Waechter 2006); dissertação de Guaraldo (UNESP 2009) só com resumo do gênero"
+  },
+  {
+   "slug": "rhipsalis-paradoxa",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "RHS (diz que não precisa de poda), Rodriguésia 2025, Bauer e Waechter 2006; buscas de polinização só trazem R. neves-armondii"
+  },
+  {
+   "slug": "rhipsalis-teres",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "RHS (diz que não precisa de poda), Rodriguésia 2025, Bauer e Waechter 2006; dissertação da UFRRJ sobre a espécie não abriu (certificado do site)"
+  },
+  {
+   "slug": "flor-de-outubro",
+   "campos": [
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS, NC State (marca como não tóxica; mantido o critério da ficha), Monaco; Soller 2014 não viu fruto; etiquetas sem fruto"
+  },
+  {
+   "slug": "flor-de-maio",
+   "campos": [
+    "crescimento",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State e dissertação da UNESP (2022): beija-flores, sem espécie; Salla 2004 não abriu"
+  },
+  {
+   "slug": "onze-horas",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State (página da espécie não cita borboletas), Wisconsin, RHS, Texas Tech, NParks; ASPCA só trata de P. oleracea"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "facheiro",
+   "campo": "aves",
+   "problema": "Lista incompleta: só traz as aves que comem o fruto; faltam três beija-flores vistos nas flores.",
+   "fonte": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+   "valor": [
+    "Coryphospingus pileatus (tico-tico-rei-cinza), come o fruto",
+    "Tachyphonus rufus (pipira-preta), come o fruto",
+    "Paroaria dominicana (galo-de-campina), come o fruto",
+    "Tangara sayaca (sanhaço-cinzento), come o fruto",
+    "Tangara cayana (saíra-amarela), come o fruto",
+    "Mimus saturninus (sabiá-do-campo), come o fruto",
+    "Veniliornis passerinus (pica-pau-pequeno), come o fruto",
+    "Coereba flaveola (cambacica), come o fruto",
+    "Euphonia chlorotica (fim-fim), come o fruto",
+    "Empidonomus varius (peitica), come o fruto",
+    "Forpus xanthopterygius (tuim), come o fruto",
+    "Columbina picui (rolinha-picuí), come o fruto",
+    "Eupsittula cactorum (periquito-da-caatinga), come o fruto",
+    "Zonotrichia capensis (tico-tico), come o fruto",
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho), visita a flor",
+    "Heliomaster squamosus (bico-reto-de-banda-branca), visita a flor",
+    "Phaethornis gounellei (rabo-branco-de-cauda-larga), visita a flor"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "santos-2019-frugivoria-cactaceae-caatinga",
+     "local": "Resultados (espécies compartilhadas com C. jamacaru e P. gounellei; Empidonomus varius só em P. pachycladus; Forpus xanthopterygius com maior tempo de visita em P. pachycladus), Tab. I (coluna P. pachycladus, 42 visitas de 14 espécies) e Tab. II (frutos consumidos), Parque Nacional do Catimbau-PE, fev.–ago./2017"
+    },
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 67 e 74, Boa Vista-PB: Chlorostilbon aureoventris (nome antigo de C. lucidus), Heliomaster squamosus e Phaethornis gounellei tomam néctar das flores de manhã, sem ajudar a formar frutos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "palma-amarela",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: o artigo do mesmo autor traz outras abelhas nas flores.",
+   "fonte": "lenzi-orth-2011-opuntia-monacantha",
+   "valor": [
+    "Cephalocolletes isabelae (abelha nativa solitária)",
+    "Bombus morio (mamangava)",
+    "Xylocopa brasilianorum (mamangava)",
+    "Trigona spinipes (arapuá)",
+    "Megachile gomphrenoides (abelha-cortadeira)",
+    "Augochloropsis cupreola",
+    "Augochlora spp.",
+    "Dialictus spp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "lenzi-2008-opuntia-monacantha",
+     "local": "resumo da tese: fêmeas desta abelha foram os polinizadores mais abundantes e frequentes (restingas de Florianópolis, SC)"
+    },
+    {
+     "fonte_id": "lenzi-orth-2011-opuntia-monacantha",
+     "local": "p. 23, Tabela 1: abelhas nas flores em restingas de Florianópolis, SC, 2005 e 2006"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}

@@ -226,9 +226,14 @@
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "carvalho-2019-cactaceas-capivara",
+        "local": "p. 6-7: fruto comido ao natural e em geleia e suco; o do facheiro foi o preferido, com 56 citações; Tabela 1: uso alimentar e fruto entre as partes usadas (Solânea-PB)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "pets": {
     "valor": "sem_relatos",
@@ -245,31 +250,47 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Xylocopa grisescens (mamangava)",
+      "Trigona spinipes (arapuá)",
+      "Apis mellifera (abelha-europeia)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+        "local": "PDF p. 65-66 e 74, Boa Vista-PB (subsp. pernambucoensis): visitam as flores de manhã; só Xylocopa grisescens ajuda a formar frutos; Trigona spinipes fura flores e botões"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
-      "Coryphospingus pileatus (tico-tico-rei-cinza)",
-      "Tachyphonus rufus (pipira-preta)",
-      "Paroaria dominicana (galo-de-campina)",
-      "Tangara sayaca (sanhaço-cinzento)",
-      "Tangara cayana (saíra-amarela)",
-      "Mimus saturninus (sabiá-do-campo)",
-      "Veniliornis passerinus (pica-pau-pequeno)",
-      "Coereba flaveola (cambacica)",
-      "Euphonia chlorotica (fim-fim)",
-      "Empidonomus varius (peitica)",
-      "Forpus xanthopterygius (tuim)",
-      "Columbina picui (rolinha-picuí)",
-      "Eupsittula cactorum (periquito-da-caatinga)",
-      "Zonotrichia capensis (tico-tico)"
+      "Coryphospingus pileatus (tico-tico-rei-cinza), come o fruto",
+      "Tachyphonus rufus (pipira-preta), come o fruto",
+      "Paroaria dominicana (galo-de-campina), come o fruto",
+      "Tangara sayaca (sanhaço-cinzento), come o fruto",
+      "Tangara cayana (saíra-amarela), come o fruto",
+      "Mimus saturninus (sabiá-do-campo), come o fruto",
+      "Veniliornis passerinus (pica-pau-pequeno), come o fruto",
+      "Coereba flaveola (cambacica), come o fruto",
+      "Euphonia chlorotica (fim-fim), come o fruto",
+      "Empidonomus varius (peitica), come o fruto",
+      "Forpus xanthopterygius (tuim), come o fruto",
+      "Columbina picui (rolinha-picuí), come o fruto",
+      "Eupsittula cactorum (periquito-da-caatinga), come o fruto",
+      "Zonotrichia capensis (tico-tico), come o fruto",
+      "Chlorostilbon lucidus (besourinho-de-bico-vermelho), visita a flor",
+      "Heliomaster squamosus (bico-reto-de-banda-branca), visita a flor",
+      "Phaethornis gounellei (rabo-branco-de-cauda-larga), visita a flor"
     ],
     "citacoes": [
       {
         "fonte_id": "santos-2019-frugivoria-cactaceae-caatinga",
         "local": "Resultados (espécies compartilhadas com C. jamacaru e P. gounellei; Empidonomus varius só em P. pachycladus; Forpus xanthopterygius com maior tempo de visita em P. pachycladus), Tab. I (coluna P. pachycladus, 42 visitas de 14 espécies) e Tab. II (frutos consumidos), Parque Nacional do Catimbau-PE, fev.–ago./2017"
+      },
+      {
+        "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+        "local": "PDF p. 67 e 74, Boa Vista-PB: Chlorostilbon aureoventris (nome antigo de C. lucidus), Heliomaster squamosus e Phaethornis gounellei tomam néctar das flores de manhã, sem ajudar a formar frutos"
       }
     ],
     "confianca": "uma_fonte"
@@ -309,6 +330,6 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente 21/12/2026. CONFIRMADO: luz (NParks Full Sun; RHS Full sun); rega pouca (NParks Little Water); porte 8 m (Embrapa Ornamentais da Caatinga p. 90 impressa); vaso_ou_chao (NParks, Embrapa p. 91 impressa; RHS Patio/Container acrescentada); solo (NParks, RHS); propagacao semente (Abud 2010, Cavalcanti & Resende 2007 p. 4 do PDF, NParks; RHS acrescentada) e estaquia (Cavalcanti 2004); floração/frutificação contínuas out./2020–mai./2021 (Barros 2022, resumo e p. 22 do PDF; a população estudada é P. pachycladus subsp. pernambucensis); pets sem_relatos (ASPCA listas de cães e gatos baixadas hoje: Pilosocereus ausente, todas as Cactaceae listadas estão na seção não tóxica; MSD: nenhuma Cactaceae na tabela); alerta de espinhos (NParks; Abud); fotos: licenças conferidas e as 5 mostram a planta. ALTERADO: crescimento — Abud 2010 removido (fala só do epicótilo da plântula, não do ritmo de crescimento da planta); valor 'lento' mantido com a RHS ('slow-growing'), uma_fonte. aves — +3 espécies (Columbina picui, Eupsittula cactorum, Zonotrichia capensis): o texto de Santos et al. 2019 diz 11 espécies, mas as Tab. I e II (parseadas do HTML do artigo, colunas nomeadas) atribuem a P. pachycladus 14 espécies que consumiram frutos (42 visitas). DIVERGENTE: crescimento — RHS diz 'slow-growing'; NParks (Singapura) dá Plant Growth Rate 'Fast'; a RHS diz que o gênero é de crescimento rápido; Cavalcanti 2004: estacas de 40 cm chegaram a no máximo ~97 cm em 3 anos. Mantido 'lento' (expectativa mais conservadora). DIVERGENTE: porte_m — nenhum manual de arborização urbana trata a espécie (ausente de calcada-especies.csv); 8 m é altura na natureza (Embrapa); NParks dá máximo de 9 m; RHS dá 0,1–0,5 m em cultivo em vaso/estufa no Reino Unido (até 10 m na área nativa). Outras notas: rega só com NParks (a RHS dá regime de vaso no Reino Unido: regar bem no fim da primavera/verão, apenas úmido no resto, excesso apodrece). poda/abelhas/frutifera/calcada/sob_fiacao continuam sem_dados (RHS só diz 'No pruning required'). Não é ameaçada (ausente de ameacadas.csv; outras Pilosocereus constam, não esta). Invasora: nenhuma fonte a chama de invasora; a WCVP (via GBIF) registra a espécie como introduzida nas Ilhas Canárias (fonte wcvp-gbif-pilosocereus-pachycladus) — sem alerta por falta de fonte que fale em invasão; o artigo original (Verloove et al. 2017, Bradleya 35) não pôde ser lido (bloqueio anti-robô). tipo cacto_suculenta mantido (Flora: arbusto/árvore; é cacto colunar, mesmo critério do mandacaru).\nAuditoria de risco (23/12/2026): alertas: saíram os conselhos de plantar longe de passagens e usar luvas, que as fontes não dão; a NParks só pede cuidado ao manusear."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente 21/12/2026. CONFIRMADO: luz (NParks Full Sun; RHS Full sun); rega pouca (NParks Little Water); porte 8 m (Embrapa Ornamentais da Caatinga p. 90 impressa); vaso_ou_chao (NParks, Embrapa p. 91 impressa; RHS Patio/Container acrescentada); solo (NParks, RHS); propagacao semente (Abud 2010, Cavalcanti & Resende 2007 p. 4 do PDF, NParks; RHS acrescentada) e estaquia (Cavalcanti 2004); floração/frutificação contínuas out./2020–mai./2021 (Barros 2022, resumo e p. 22 do PDF; a população estudada é P. pachycladus subsp. pernambucensis); pets sem_relatos (ASPCA listas de cães e gatos baixadas hoje: Pilosocereus ausente, todas as Cactaceae listadas estão na seção não tóxica; MSD: nenhuma Cactaceae na tabela); alerta de espinhos (NParks; Abud); fotos: licenças conferidas e as 5 mostram a planta. ALTERADO: crescimento — Abud 2010 removido (fala só do epicótilo da plântula, não do ritmo de crescimento da planta); valor 'lento' mantido com a RHS ('slow-growing'), uma_fonte. aves — +3 espécies (Columbina picui, Eupsittula cactorum, Zonotrichia capensis): o texto de Santos et al. 2019 diz 11 espécies, mas as Tab. I e II (parseadas do HTML do artigo, colunas nomeadas) atribuem a P. pachycladus 14 espécies que consumiram frutos (42 visitas). DIVERGENTE: crescimento — RHS diz 'slow-growing'; NParks (Singapura) dá Plant Growth Rate 'Fast'; a RHS diz que o gênero é de crescimento rápido; Cavalcanti 2004: estacas de 40 cm chegaram a no máximo ~97 cm em 3 anos. Mantido 'lento' (expectativa mais conservadora). DIVERGENTE: porte_m — nenhum manual de arborização urbana trata a espécie (ausente de calcada-especies.csv); 8 m é altura na natureza (Embrapa); NParks dá máximo de 9 m; RHS dá 0,1–0,5 m em cultivo em vaso/estufa no Reino Unido (até 10 m na área nativa). Outras notas: rega só com NParks (a RHS dá regime de vaso no Reino Unido: regar bem no fim da primavera/verão, apenas úmido no resto, excesso apodrece). poda/abelhas/frutifera/calcada/sob_fiacao continuam sem_dados (RHS só diz 'No pruning required'). Não é ameaçada (ausente de ameacadas.csv; outras Pilosocereus constam, não esta). Invasora: nenhuma fonte a chama de invasora; a WCVP (via GBIF) registra a espécie como introduzida nas Ilhas Canárias (fonte wcvp-gbif-pilosocereus-pachycladus) — sem alerta por falta de fonte que fale em invasão; o artigo original (Verloove et al. 2017, Bradleya 35) não pôde ser lido (bloqueio anti-robô). tipo cacto_suculenta mantido (Flora: arbusto/árvore; é cacto colunar, mesmo critério do mandacaru).\nAuditoria de risco (23/12/2026): alertas: saíram os conselhos de plantar longe de passagens e usar luvas, que as fontes não dão; a NParks só pede cuidado ao manusear. | Completar (28/12/2026): abelhas, frutifera, aves (corrigido)."
 }
