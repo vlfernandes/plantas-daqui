@@ -2,7 +2,7 @@
 
 Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lote>` → testes → commit.
 
-- Aplicados: publicadas-35, 05 e 20; incompletas-01; publicadas-21; incompletas-04
+- Aplicados: publicadas-35, 05 e 20; incompletas-01; publicadas-21; incompletas-04; incompletas-05
 - Em revisão: nenhum
 - Em pesquisa: incompletas-02, 03, 04 e 05; publicadas-21, 22, 36 e 37
 - A fazer depois dos lotes: repetir o que dependia da Embrapa (domínio fora do ar em 28/12/2026): Pott & Pott para os aguapés; Documentos 177 (rega da espinheira-santa); incompletas-01 e publicadas-05, 20 e 35 inteiros.

@@ -192,12 +192,27 @@
       "Schwarziana quadripunctata (guiruçu)",
       "Geotrigona subterranea",
       "Paratrigona subnuda",
-      "Augochloropsis trinitatis"
+      "Augochloropsis trinitatis",
+      "Ceratina paraguariensis",
+      "Ceratina asunciana",
+      "Augochlora semiramis",
+      "Augochlora sp. (espécie não identificada)",
+      "Anthrenoides sp. (espécie não identificada)",
+      "Ceratalictus sp. (espécie não identificada)",
+      "Dialictus sp. (espécie não identificada)"
     ],
     "citacoes": [
       {
         "fonte_id": "atlantic-flower-invertebrate",
         "local": "registros de Baccharis trimera na base de dados (Mata Atlântica), visitantes marcados como polinizadores efetivos"
+      },
+      {
+        "fonte_id": "flores-insetos-itapua-pinheiro-2008",
+        "local": "Tabela 1, espécie 392: visitantes 79, 85, 86 e 113 (Apis mellifera, Ceratina paraguariensis, Ceratina asunciana e Augochlora semiramis), mais Ceratalictus e Dialictus sem espécie"
+      },
+      {
+        "fonte_id": "abelhas-itacolomi-sabino-2011",
+        "local": "p. 29 (PDF p. 31), Tabela 2: Baccharis trimera visitada pelas espécies 2 (Anthrenoides sp.3), 36 (Augochlora sp.2) e 45 (Dialictus sp.1), entre outras"
       }
     ],
     "confianca": "uma_fonte"
@@ -208,9 +223,18 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Junonia evarete",
+      "Achlyodes mithridates",
+      "Strymon sp. (espécie não identificada)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "flores-insetos-itapua-pinheiro-2008",
+        "local": "Tabela 1, espécie 392 (Baccharis trimera): visitantes 183, 199 e 203, três borboletas, no Parque Estadual de Itapuã (RS)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -252,8 +276,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026. NÃO CURADA: rega segue sem_dados. Procurei fonte de rega que nomeie Baccharis trimera e não há recomendação para planta estabelecida: Nava et al. 2021 (Revista Verde 16(3):229-237) e a UFFS testaram restrição de água por 30 dias em vaso (cerca de 25% a menos aumentou o crescimento; acima de 50% prejudicou as raízes), o que não é orientação de rega; Garcia 2013 irrigou por gotejamento em dias secos, num experimento; o estudo de irrigação da USP é de Baccharis crispa, aceita à parte na Flora do Brasil. Mudou: alerta de gestantes e de remédios refeito pela 3ª edição do Formulário de Fitoterápicos (Anvisa, 2026), que contraindica também o chá, por falta de dados de segurança. Estudo com ratas prenhes (Grance et al. 2008, J. Ethnopharmacology 117:28-33): li só o resumo; 8,4 mg/kg do extrato foi tóxico para rim e fígado das mães, reversível; a dissertação da UFMS sobre o tema não abriu (PDF corrompido). Floração mantida (fevereiro a junho) e agora com duas fontes: o texto de Scheffer-Basso 2008 e os meses dos registros de visitas às flores. Foto principal trocada pela que mostra a planta inteira. DIVERGENTE: floração — Jardim Medicinal da USP São Carlos diz primavera e verão; o próprio resumo de Scheffer-Basso dá fim do florescimento em março na área estudada. DIVERGENTE: luz — De Bona 2003 manda cultivar a pleno sol (a sombra cortou a produção pela metade); São Paulo admite meia-sombra. DIVERGENTE: altura do corte — 10 cm (Embrapa e outros) ou 30 cm (Palácio et al. 2007, citado em Garcia 2013). Poda 'drastica' vem da colheita, não de poda ornamental. Tipo erva: na Flora é subarbusto. Pets: ausente da ASPCA e do MSD, mas o gênero tem espécie tóxica (B. coridifolia), então sem_dados. Ficaram de fora fontes sobre B. crispa e os nomes 'carqueja-doce' e 'vassoura', de outras plantas. O Jardim Medicinal da USP São Carlos indica sombra parcial, outra divergência na luz, e fala em 'alta umidade' sem dizer se é rega. Também ficaram de fora Plantas para o Futuro Sul p. 550-554 e o registro no RNC, que tratam a planta como B. crispa.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026. NÃO CURADA: rega segue sem_dados. Procurei fonte de rega que nomeie Baccharis trimera e não há recomendação para planta estabelecida: Nava et al. 2021 (Revista Verde 16(3):229-237) e a UFFS testaram restrição de água por 30 dias em vaso (cerca de 25% a menos aumentou o crescimento; acima de 50% prejudicou as raízes), o que não é orientação de rega; Garcia 2013 irrigou por gotejamento em dias secos, num experimento; o estudo de irrigação da USP é de Baccharis crispa, aceita à parte na Flora do Brasil. Mudou: alerta de gestantes e de remédios refeito pela 3ª edição do Formulário de Fitoterápicos (Anvisa, 2026), que contraindica também o chá, por falta de dados de segurança. Estudo com ratas prenhes (Grance et al. 2008, J. Ethnopharmacology 117:28-33): li só o resumo; 8,4 mg/kg do extrato foi tóxico para rim e fígado das mães, reversível; a dissertação da UFMS sobre o tema não abriu (PDF corrompido). Floração mantida (fevereiro a junho) e agora com duas fontes: o texto de Scheffer-Basso 2008 e os meses dos registros de visitas às flores. Foto principal trocada pela que mostra a planta inteira. DIVERGENTE: floração — Jardim Medicinal da USP São Carlos diz primavera e verão; o próprio resumo de Scheffer-Basso dá fim do florescimento em março na área estudada. DIVERGENTE: luz — De Bona 2003 manda cultivar a pleno sol (a sombra cortou a produção pela metade); São Paulo admite meia-sombra. DIVERGENTE: altura do corte — 10 cm (Embrapa e outros) ou 30 cm (Palácio et al. 2007, citado em Garcia 2013). Poda 'drastica' vem da colheita, não de poda ornamental. Tipo erva: na Flora é subarbusto. Pets: ausente da ASPCA e do MSD, mas o gênero tem espécie tóxica (B. coridifolia), então sem_dados. Ficaram de fora fontes sobre B. crispa e os nomes 'carqueja-doce' e 'vassoura', de outras plantas. O Jardim Medicinal da USP São Carlos indica sombra parcial, outra divergência na luz, e fala em 'alta umidade' sem dizer se é rega. Também ficaram de fora Plantas para o Futuro Sul p. 550-554 e o registro no RNC, que tratam a planta como B. crispa. | Completar (28/12/2026): borboletas, abelhas (corrigido).",
   "nomes_populares": [
     {
       "nome": "carqueja-amarga",

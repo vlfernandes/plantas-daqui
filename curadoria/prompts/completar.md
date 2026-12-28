@@ -16,6 +16,7 @@ Prioridade: o que impede a ficha de aparecer (foto, `luz`, `porte_m`, `suporte`,
 
 ## Regras que mais derrubam propostas
 - A fonte nomeia a espécie ou um sinônimo que a Flora leva a ela. Gênero, planta parecida e nome popular sozinho não valem. Em página de fora, confira na Flora se o sinônimo que ela usa leva mesmo a esta espécie.
+- Manejo de lavoura, de viveiro ou de experimento não é conselho para casa: não sustenta `rega`, `rega_quando`, `vaso_ou_chao` nem `crescimento`.
 - `rega`: a fonte fala de regar ou da água que a planta cultivada pede. "Tolera seca", clima, habitat úmido e rega de viveiro não bastam.
 - `crescimento`: a fonte usa a palavra (lento, médio, rápido) ou dá altura por ano. Nada de deduzir de "pioneira".
 - `poda`: a fonte fala de podar esta espécie. "Rebrota" não basta. `leve` aparece no site como "só poda leve"; `drastica` diz que ela aguenta corte forte.
