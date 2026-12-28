@@ -1,0 +1,763 @@
+{
+ "propostas": [
+  {
+   "slug": "jatoba",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-hymenaea-courbaril",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Moderate Water",
+   "nota": "Fonte de Singapura, clima quente e úmido.",
+   "revisao": "recusada",
+   "motivo": "Não abriu: o site do NParks recusou o acesso (403), e a biblioteca não tem a página. Era a única fonte."
+  },
+  {
+   "slug": "corticeira-do-banhado",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "mbg-erythrina-crista-galli",
+     "local": "Culture, Water: Medium"
+    },
+    {
+     "fonte_id": "selectree-erythrina-crista-galli",
+     "local": "Site Conditions, Water Use Rating: Medium"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Water: Medium / Water Use Rating: Medium",
+   "nota": "Fontes dos Estados Unidos (Missouri e Califórnia). A planta é de banhado; nenhuma das duas pede solo encharcado.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campo": "rega",
+   "valor": "pouca",
+   "citacoes": [
+    {
+     "fonte_id": "selectree-erythrina-falcata",
+     "local": "Site Conditions, Water Use Rating: Low"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Use Rating: Low",
+   "nota": "Avaliação para a Califórnia. O viveiro San Marcos Growers (Califórnia) pede \"deep watering\", sem dizer a frequência: conferir se \"pouca\" é o melhor valor.",
+   "revisao": "recusada",
+   "motivo": "As fontes se contradizem: a SelecTree dá uso baixo de água, em avaliação para a Califórnia, e o viveiro San Marcos, também de lá, pede \"deep watering\". Não dão uma classe."
+  },
+  {
+   "slug": "jatoba",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "icraf-hymenaea-courbaril",
+     "local": "Services, Ornamental: parques e jardins"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "used to some extent as an ornamental in parks and gardens",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; saiu o NParks, que recusou o acesso (403). Fica só o ICRAF, que fala de parques e jardins."
+  },
+  {
+   "slug": "mulungu-do-litoral",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "vitali-veiga-machado-2000-erythrina-visitantes",
+     "local": "p. 369: muito usada em ruas e em jardins paulistas e cariocas (cita Rizzini, 1977)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "jardins paulistas e cariocas",
+   "nota": "A fonte também fala de uso em ruas; não é argumento para `calcada`.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "baruzeiro",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 202 impressa (PDF p. 204), Características Silviculturais, Hábito: necessita de poda dos galhos para melhorar a forma (contexto de plantio florestal)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Necessita de poda dos galhos para melhorar sua forma",
+   "nota": "O contexto é plantio florestal; o mesmo tipo de frase já foi aceito em outras fichas da Embrapa.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; o local agora diz que o contexto é plantio florestal. Mesmo critério das fichas do jatobá e da copaíba."
+  },
+  {
+   "slug": "jacaranda-da-bahia",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 584 impressa (PDF p. 586), Vetor de polinização: principalmente abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Vetor de polinização: principalmente as abelhas e diversos insetos pequenos",
+   "nota": "A revisão anterior deixou vazio por falta de espécie; a convenção mais nova aceita esta forma.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "baruzeiro",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 209 impressa (PDF p. 210): borboletas entre os visitantes das flores (cita Oliveira e Sigrist, 2008)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sendo constatada presença de vespas, moscas, borboletas e beija-flor (Hylocharis chrysura)",
+   "nota": "97,3% das visitas da manhã foram de abelhas; borboleta é visita rara.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cumaru-verdadeiro",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fapesp-2003-encontros-fugazes",
+     "local": "parágrafo sobre o cumaru (Dipteryx odorata), Floresta Nacional do Tapajós, PA"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pelo menos 25 espécies de mariposas, vespas, besouros, beija-flores e abelhas de várias famílias",
+   "nota": "Reportagem sobre pesquisa da Embrapa Amazônia Oriental. São mariposas, não borboletas. Também cita beija-flores, sem espécie: não virou `aves`.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mulungu-do-litoral",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas das famílias Hesperiidae, Danaidae e Lycaenidae (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "vitali-veiga-machado-2000-erythrina-visitantes",
+     "local": "p. 373, Tabela III"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 500, Vetor de polinização (borboletas); p. 503, Apícola (cita Occhioni, 1974)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "devido ao multicolorido constante das borboletas e dos pássaros",
+   "nota": "O volume 4 da Embrapa cita em parte o mesmo artigo; a segunda fonte independente é Occhioni (1974), citada na p. 503.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; confiança de confirmado para uma_fonte: a segunda fonte (Occhioni, na Embrapa) fala só de borboletas, e as famílias vêm só da Tabela III."
+  },
+  {
+   "slug": "jatoba",
+   "campo": "borboletas",
+   "valor": [
+    "Schausiella arpi (mariposa; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "Hymenaea courbaril: Schausiella arpi (Saturniidae), Brasil, nas folhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Schausiella arpi, Brazil, on leaves",
+   "nota": "Registro de planta hospedeira; a parte comida só está dita quando aparece aqui. Nenhuma borboleta nomeada achada. Outras mariposas do banco nesta planta têm só \"Neotropical\" como lugar e ficaram fora.",
+   "revisao": "recusada",
+   "motivo": "A única fonte é o banco HOSTS, que recusa robôs e por isso não vale como fonte."
+  },
+  {
+   "slug": "copaiba",
+   "campo": "borboletas",
+   "valor": [
+    "Hyperchiria incisa (mariposa; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "Copaifera langsdorfii [grafia do banco]: Hyperchiria incisa (Saturniidae), Brasil, nas folhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Hyperchiria incisa, Brazil, on leaves",
+   "nota": "Registro de planta hospedeira; a parte comida só está dita quando aparece aqui. Nenhuma borboleta nomeada achada.",
+   "revisao": "recusada",
+   "motivo": "A única fonte é o banco HOSTS, que recusa robôs e por isso não vale como fonte."
+  },
+  {
+   "slug": "timbauva",
+   "campo": "borboletas",
+   "valor": [
+    "Dasylophia poecila (mariposa; a lagarta usa a planta como alimento)",
+    "Dasylophia xylinata (mariposa; a lagarta usa a planta como alimento)",
+    "Lophocampa texta (mariposa; a lagarta usa a planta como alimento)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "Enterolobium contortisiliquum: três mariposas, Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Dasylophia poecila; Dasylophia xylinata; Lophocampa texta: Brazil",
+   "nota": "Registro de planta hospedeira; a parte comida só está dita quando aparece aqui. Nenhuma borboleta nomeada achada. Anypsipyla univitella, que ataca as sementes, ficou fora.",
+   "revisao": "recusada",
+   "motivo": "A única fonte é o banco HOSTS, que recusa robôs e por isso não vale como fonte."
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campo": "borboletas",
+   "valor": [
+    "Molippa rivulosa (mariposa; a lagarta usa a planta como alimento)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "Erythrina falcata: Molippa rivulosa (Saturniidae), Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Molippa rivulosa, Brazil",
+   "nota": "Registro de planta hospedeira; a parte comida só está dita quando aparece aqui. Nenhuma borboleta nomeada achada. Timocratica albella, broca do tronco, ficou fora.",
+   "revisao": "recusada",
+   "motivo": "A única fonte é o banco HOSTS, que recusa robôs e por isso não vale como fonte."
+  },
+  {
+   "slug": "corticeira-do-banhado",
+   "campo": "borboletas",
+   "valor": [
+    "Astraptes fulgerator (borboleta; a lagarta usa a planta como alimento)",
+    "Eacles imperialis (mariposa; a lagarta come as folhas)",
+    "Leucanella memusae (mariposa; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "Erythrina crista-galli: registros do Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Astraptes fulgerator, Brazil; Eacles imperialis, Brazil, on leaves",
+   "nota": "Sobre a lagarta venenosa Lonomia, sem alerta: nenhuma fonte de saúde brasileira aberta liga a lagarta a esta árvore. O manual do CIT-RS (no site da Saúde de Goiás), a Secretaria da Saúde do Paraná, a de Curitiba e o guia do Ministério da Saúde não a citam; os sites do Butantan e da Prefeitura de São Paulo recusaram o acesso. Ligam L. obliqua à árvore: Favalesso et al. 2026 (Oecologia Australis 30(2), Tabela 2; também L. achelous) e Specht et al. 2005 (Biociências 13(2), RS), que não são fontes de saúde.",
+   "revisao": "recusada",
+   "motivo": "A única fonte é o banco HOSTS, que recusa robôs e por isso não vale como fonte."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "copaiba",
+   "campos": [
+    "rega",
+    "vaso_ou_chao",
+    "frutifera",
+    "calcada"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks; farinha do arilo no Plantas para o Futuro Centro-Oeste p. 736 é fraca para frutifera; cartilhas de São Paulo só tratam de potencial"
+  },
+  {
+   "slug": "jacaranda-da-bahia",
+   "campos": [
+    "rega",
+    "vaso_ou_chao",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks e HOSTS"
+  },
+  {
+   "slug": "baruzeiro",
+   "campos": [
+    "rega"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks; circulares da Embrapa só tratam de muda e plantio"
+  },
+  {
+   "slug": "cumaru-verdadeiro",
+   "campos": [
+    "rega",
+    "poda",
+    "frutifera",
+    "aves"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks; PROSEA só traz corte de condução em lavoura; sementes têm cumarina e a Embrapa v3 p. 223 as dá como comestíveis: segue vazio; beija-flores sem espécie na Pesquisa Fapesp"
+  },
+  {
+   "slug": "timbauva",
+   "campos": [
+    "rega",
+    "pets"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks; toxicidade só em bovinos, ovinos e cobaias, nada sobre cão e gato"
+  },
+  {
+   "slug": "tamboril-do-cerrado",
+   "campos": [
+    "rega",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks; Recomposição do Cerrado (2023) p. 212 não trata disso"
+  },
+  {
+   "slug": "corticeira-do-banhado",
+   "campos": [
+    "frutifera",
+    "raiz"
+   ],
+   "onde": "SelecTree dá \"Root Damage Potential: Low\" e canteiro de 2 a 4 pés: não fala da raiz com clareza para virar \"comportada\"; Missouri lista como árvore de rua, contra a ficha: ficou o valor cauteloso"
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campos": [
+    "frutifera",
+    "raiz"
+   ],
+   "onde": "Embrapa v1 p. 421 fala só da flor comestível; SelecTree dá \"Root Damage Potential: Low\", sem descrever a raiz"
+  },
+  {
+   "slug": "assacurana",
+   "campos": [
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "buscas web; HOSTS só tem registros de fora do Brasil; NParks fala de folha comestível e semente venenosa"
+  },
+  {
+   "slug": "mulungu-do-litoral",
+   "campos": [
+    "rega",
+    "frutifera"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks"
+  },
+  {
+   "slug": "mulungu",
+   "campos": [
+    "rega",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks e HOSTS; Embrapa v3 p. 391: semente venenosa e flor comestível, nenhuma fala do fruto"
+  },
+  {
+   "slug": "marizeiro",
+   "campos": [
+    "rega",
+    "vaso_ou_chao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks e HOSTS"
+  },
+  {
+   "slug": "alecrim-de-campinas",
+   "campos": [
+    "rega",
+    "borboletas"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks e HOSTS"
+  },
+  {
+   "slug": "jatoba-miudo",
+   "campos": [
+    "rega",
+    "vaso_ou_chao",
+    "poda",
+    "borboletas",
+    "calcada"
+   ],
+   "onde": "buscas web, Embrapa, Plantas para o Futuro, NParks e HOSTS"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "corticeira-do-banhado",
+   "campo": "aves",
+   "problema": "Lista incompleta: o banco ATLANTIC POLLINATION registra mais aves nas flores.",
+   "fonte": "atlantic-pollination",
+   "valor": [
+    "Chlorostilbon aureoventris (besourinho-de-bico-vermelho)",
+    "Amazilia lactea (beija-flor-de-peito-azul; visita a flor)",
+    "Amazilia versicolor (beija-flor-de-banda-branca; visita a flor)",
+    "Anthracothorax nigricollis (beija-flor; visita a flor)",
+    "Melanotrochilus fuscus (beija-flor-preto; visita a flor)",
+    "Hylocharis chrysura (beija-flor-dourado; visita a flor)",
+    "Phaethornis pretrei (rabo-branco-acanelado; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "costa-morais-2008-erythrina-crista-galli",
+     "local": "p. 51 (Resumo) e p. 54, Tabela 2 e texto (Chlorostilbon aureoventris, 0,79% das visitas, Santa Maria-RS)"
+    },
+    {
+     "fonte_id": "atlantic-pollination",
+     "local": "tabela de interações, Erythrina crista-galli: lat. −24,10 e −29,72; Florisuga fusca = Melanotrochilus fuscus"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Só o besourinho-de-bico-vermelho está nas duas fontes; as outras seis aves vêm só do banco."
+  },
+  {
+   "slug": "corticeira-do-banhado",
+   "campo": "vaso_ou_chao",
+   "problema": "A ficha diz só chão; duas fontes de jardim aceitam vaso. São de clima frio, onde a planta fica menor (1,5 a 2,5 m no Reino Unido): o revisor decide se vale para o Brasil.",
+   "fonte": "rhs-erythrina-crista-galli",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 188, Paisagístico (presta-se para parques e jardins)"
+    },
+    {
+     "fonte_id": "rhs-erythrina-crista-galli",
+     "local": "Suggested planting locations: Patio/Container Plants (Reino Unido, clima frio; também cultivo em estufa, em substrato)"
+    },
+    {
+     "fonte_id": "mbg-erythrina-crista-galli",
+     "local": "Uses: em casas e parques onde resiste ao inverno; planta de vaso em estufa onde não resiste (Estados Unidos)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "As duas fontes falam de cultivo em vaso desta espécie; o contexto de clima frio está no local."
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campo": "aves",
+   "problema": "Lista incompleta: o banco ATLANTIC POLLINATION registra mais aves nas flores.",
+   "fonte": "atlantic-pollination",
+   "valor": [
+    "Leucochloris albicollis (beija-flor-de-papo-branco)",
+    "Clytolaema rubricauda (beija-flor-rubi)",
+    "Thalurania glaucopis (beija-flor-de-fronte-violeta)",
+    "Eupetomena macroura (beija-flor-tesoura)",
+    "Melanotrochilus fuscus (beija-flor-preto)",
+    "Amazilia versicolor (beija-flor-de-banda-branca)",
+    "Pyrrhura frontalis (tiriba)",
+    "Brotogeris tirica (periquito-rico)",
+    "Aratinga leucophthalmus (periquitão)",
+    "Pionus maximiliani (maitaca)",
+    "Cacicus haemorrhous (guaxe)",
+    "Dacnis cayana (saí-azul)",
+    "Coereba flaveola (cambacica)",
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Penelope obscura (jacuaçu)",
+    "Anthracothorax nigricollis (beija-flor; visita a flor)",
+    "Aphantochroa cirrochloris (beija-flor; visita a flor)",
+    "Chlorostilbon aureoventris (besourinho-de-bico-vermelho; visita a flor)",
+    "Phaethornis eurynome (rabo-branco-de-garganta-rajada; visita a flor)",
+    "Stephanoxis lalandi (beija-flor-de-topete; visita a flor)",
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; visita a flor)",
+    "Cacicus chrysopterus (tecelão; visita a flor)",
+    "Cissopis leverianus (tietinga; visita a flor)",
+    "Dacnis nigripes (saí-de-pernas-pretas; visita a flor)",
+    "Psarocolius decumanus (japu; visita a flor)",
+    "Tangara cayana (saíra-amarela; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "parrini-raposo-2008-erythrina-aves",
+     "local": "Tabela I, colunas de Erythrina falcata (Serra dos Órgãos e Serra da Mantiqueira, RJ), e Resultados"
+    },
+    {
+     "fonte_id": "atlantic-pollination",
+     "local": "tabela de interações, Erythrina falcata: lat. −20,75 a −29,72; Chlorostilbon lucidus = C. aureoventris"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campo": "abelhas",
+   "problema": "Falta uma abelha solitária registrada como polinizadora efetiva.",
+   "fonte": "atlantic-flower-invertebrate",
+   "valor": [
+    "Trigona spinipes (irapuá)",
+    "Tetragonisca angustula (jataí)",
+    "Apis mellifera (abelha-europeia)",
+    "Centris analis (abelha solitária)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-circtec128-corticeira-da-serra",
+     "local": "p. 4, Frutificação (abelhas que furam o nectário das flores, sem polinizar; cita Morais et al., 2003)"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "Erythrina falcata: Centris analis, marcada como polinizadora efetiva, pelo pólen achado em ninhos, Ribeirão Preto-SP, 1 registro (da Silva et al., 2017)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "assacurana",
+   "campo": "aves",
+   "problema": "Lista incompleta: o banco ATLANTIC POLLINATION registra mais aves nas flores. Se a lista ficar longa demais, os beija-flores bastam.",
+   "fonte": "atlantic-pollination",
+   "valor": [
+    "Brotogeris chiriri (periquito-de-encontro-amarelo)",
+    "Pyrrhura griseipectus (periquito-cara-suja)",
+    "Aratinga weddellii (periquito-de-cabeça-suja)",
+    "Brotogeris cyanoptera (periquito-de-asa-azul)",
+    "Icterus croconotus (joão-pinto)",
+    "Icterus cayanensis (inhapim)",
+    "Cacicus cela (xexéu)",
+    "Psarocolius decumanus (japu)",
+    "Eupetomena macroura (beija-flor-tesoura)",
+    "Hylocharis chrysura (beija-flor-dourado)",
+    "Coereba flaveola (cambacica)",
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Thraupis palmarum (sanhaço-do-coqueiro)",
+    "Ramphastos toco (tucanuçu)",
+    "Amazilia versicolor (beija-flor; visita a flor)",
+    "Anthracothorax nigricollis (beija-flor; visita a flor)",
+    "Aphantochroa cirrochloris (beija-flor; visita a flor)",
+    "Chlorestes notata (beija-flor; visita a flor)",
+    "Melanotrochilus fuscus (beija-flor; visita a flor)",
+    "Glaucis dohrnii (beija-flor; visita a flor)",
+    "Glaucis hirsutus (beija-flor; visita a flor)",
+    "Heliothryx auritus (beija-flor; visita a flor)",
+    "Hylocharis cyanus (beija-flor; visita a flor)",
+    "Hylocharis sapphirina (beija-flor; visita a flor)",
+    "Phaethornis ruber (beija-flor; visita a flor)",
+    "Thalurania glaucopis (beija-flor; visita a flor)",
+    "Brotogeris tirica (periquito-rico; visita a flor)",
+    "Ceratopipra rubrocapilla (cabeça-encarnada; visita a flor)",
+    "Cyanerpes cyaneus (saíra-beija-flor; visita a flor)",
+    "Nemosia pileata (saíra-de-chapéu-preto; visita a flor)",
+    "Piaya cayana (alma-de-gato; visita a flor)",
+    "Tangara velia (saíra-diamante; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "parrini-raposo-2010-erythrina-fusca-aves",
+     "local": "Resultados e Discussão (20 espécies nas flores, Pantanal-MT)"
+    },
+    {
+     "fonte_id": "camelo-2021-erythrina-fusca-baturite",
+     "local": "Resumo, p. 1857 (10 espécies nas flores, Serra de Baturité-CE)"
+    },
+    {
+     "fonte_id": "cotton-2001-erythrina-fusca-aves",
+     "local": "Resumo (22 espécies nas flores, Matamatá, Amazônia colombiana)"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 172 impressa (PDF p. 170), Erythrina fusca, Utilização (flor visitada por beija-flor)"
+    },
+    {
+     "fonte_id": "atlantic-pollination",
+     "local": "tabela de interações, Erythrina fusca: lat. −15,21, sul da Bahia; Florisuga fusca = Melanotrochilus fuscus"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "mulungu-do-litoral",
+   "campo": "aves",
+   "problema": "Lista incompleta: o banco ATLANTIC POLLINATION registra mais aves nas flores. Passer domesticus (pardal, exótico) ficou fora.",
+   "fonte": "atlantic-pollination",
+   "valor": [
+    "Melanotrochilus fuscus (beija-flor-preto)",
+    "Hylocharis chrysura (beija-flor-dourado)",
+    "Amazilia lactea (beija-flor-de-peito-azul)",
+    "Phaethornis pretrei (rabo-branco-acanelado)",
+    "Heliomaster squamosus (bico-reto-de-banda-branca)",
+    "Leucochloris albicollis (beija-flor-de-papo-branco)",
+    "Eupetomena macroura (beija-flor-tesoura)",
+    "Coereba flaveola (cambacica)",
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Amazilia fimbriata (beija-flor; visita a flor)",
+    "Amazilia versicolor (beija-flor; visita a flor)",
+    "Anthracothorax nigricollis (beija-flor; visita a flor)",
+    "Clytolaema rubricauda (beija-flor; visita a flor)",
+    "Glaucis hirsutus (beija-flor; visita a flor)",
+    "Hylocharis cyanus (beija-flor; visita a flor)",
+    "Lophornis chalybeus (beija-flor; visita a flor)",
+    "Phaethornis eurynome (beija-flor; visita a flor)",
+    "Phaethornis ruber (beija-flor; visita a flor)",
+    "Ramphodon naevius (beija-flor; visita a flor)",
+    "Thalurania glaucopis (beija-flor; visita a flor)",
+    "Chlorostilbon aureoventris (besourinho-de-bico-vermelho; visita a flor)",
+    "Ramphocelus bresilius (tiê-sangue; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mendonca-anjos-2006-erythrina-aves",
+     "local": "Resultados, 'Assemblage of bird visitors' e 'Visiting behavior' (9 espécies: 7 beija-flores e 2 passeriformes, Londrina-PR)"
+    },
+    {
+     "fonte_id": "vitali-veiga-machado-2000-erythrina-visitantes",
+     "local": "Resumo (Eupetomena macroura e Coereba flaveola entre os visitantes)"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 500, Vetor de polinização (beija-flores e Coereba flaveola); p. 503, Apícola (saíras, mariquitas e beija-flores)"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 795–796 (impressas 794–795): polinizada principalmente por beija-flores; flores são alimento importante para aves no inverno"
+    },
+    {
+     "fonte_id": "atlantic-pollination",
+     "local": "tabela de interações, Erythrina speciosa: lat. −22,40 a −24,55; Heliodoxa rubricauda = Clytolaema rubricauda; Chlorostilbon lucidus = C. aureoventris"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "mulungu-do-litoral",
+   "campo": "abelhas",
+   "problema": "Faltam duas abelhas solitárias da Tabela III do artigo já citado; só 1 indivíduo de cada.",
+   "fonte": "vitali-veiga-machado-2000-erythrina-visitantes",
+   "valor": [
+    "Apis mellifera (abelha-europeia/africanizada)",
+    "Trigona spinipes (irapuá)",
+    "Trigona hyalinata",
+    "Plebeia droryana (mirim)",
+    "Friesella schrottkyi (mirim-preguiça)",
+    "Nannotrigona testaceicornis (iraí)",
+    "Tetragonisca angustula (jataí)",
+    "Exomalopsis sp.",
+    "Augochloropsis sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "vitali-veiga-machado-2000-erythrina-visitantes",
+     "local": "Resumo (abelhas visitantes; Apis mellifera a mais frequente, seguida das abelhas sem ferrão)"
+    },
+    {
+     "fonte_id": "vitali-veiga-machado-2000-erythrina-visitantes",
+     "local": "p. 373, Tabela III (1 indivíduo de cada)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mulungu",
+   "campo": "aves",
+   "problema": "A ficha só tem aves de Fernando de Noronha; faltam as do continente.",
+   "fonte": "atlantic-pollination",
+   "valor": [
+    "Zenaida auriculata noronha (avoante-de-noronha)",
+    "Elaenia ridleyana (cocoruta)",
+    "Vireo gracilirostris (juruviara-de-noronha)",
+    "Chlorestes notata (beija-flor; visita a flor)",
+    "Chlorostilbon aureoventris (besourinho-de-bico-vermelho; visita a flor)",
+    "Eupetomena macroura (beija-flor-tesoura; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sazima-2009-erythrina-velutina-vertebrados",
+     "local": "resumo (lido via OpenAlex em 21/12/2026): em Fernando de Noronha, a pomba, os dois passarinhos e um lagarto visitam e polinizam as flores com regularidade, buscando néctar"
+    },
+    {
+     "fonte_id": "atlantic-pollination",
+     "local": "tabela de interações, Erythrina velutina: lat. −8,02, Pernambuco; Chlorostilbon lucidus = C. aureoventris"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "alecrim-de-campinas",
+   "campo": "aves",
+   "problema": "Falta uma ave que come o fruto.",
+   "fonte": "atlantic-frugivory",
+   "valor": [
+    "Pionus sp. (periquito-maitaca), come o fruto",
+    "Penelope superciliaris (jacupemba), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 72 e 75 (impressas 70 e 73): o fruto maduro alimenta o periquito-maitaca, que espalha as sementes"
+    },
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "Holocalyx balansae: Penelope superciliaris (Mikich, 2002)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "copaiba",
+   "campo": "aves",
+   "problema": "Seis aves do mesmo banco não estão na lista, que já traz as 18 mais conhecidas. Prioridade baixa. Artigo de Rabello não aberto (link quebrado).",
+   "fonte": "atlantic-frugivory",
+   "valor": [
+    "Ramphastos toco (tucanuçu)",
+    "Ramphastos dicolorus (tucano-de-bico-verde)",
+    "Turdus rufiventris (sabiá-laranjeira)",
+    "Turdus leucomelas (sabiá-barranco)",
+    "Turdus amaurochalinus (sabiá-poca)",
+    "Turdus albicollis (sabiá-coleira)",
+    "Mimus saturninus (sabiá-do-campo)",
+    "Cyanocorax cristatellus (gralha-do-campo)",
+    "Cyanocorax caeruleus (gralha-azul)",
+    "Thraupis sayaca (sanhaço-cinzento)",
+    "Tangara cayana (saíra-amarela)",
+    "Dacnis cayana (saí-azul)",
+    "Saltator similis (trinca-ferro)",
+    "Ramphocelus carbo (pipira-vermelha)",
+    "Tachyphonus coronatus (tiê-preto)",
+    "Chiroxiphia caudata (tangará)",
+    "Penelope superciliaris (jacupemba)",
+    "Patagioenas cayennensis (pomba-galega)",
+    "Conirostrum speciosum (figuinha-de-rabo-castanho)",
+    "Schiffornis virescens (flautim)",
+    "Nemosia pileata (saíra-de-chapéu-preto)",
+    "Schistochlamys ruficapillus (bico-de-veludo)",
+    "Myiozetetes similis (bentevizinho-de-penacho-vermelho)",
+    "Serpophaga subcristata (alegrinho)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "conjunto de dados (8.320 registros) filtrado por Plant_Species = Copaifera langsdorffii: registros de aves que comem o fruto (Lopes 2000; Rabello et al. 2010; Galetti & Pizo 1996; Zaca et al. 2006; outros); listadas as identificadas até espécie"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 398 impressa (PDF p. 400), Dispersão: zoocórica, aves importantes dispersoras; tucanuçu, gralha-do-campo e sabiá-laranjeira comem o arilo (Motta Junior & Lombardi)"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 590, Identificação: dispersão por aves"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  }
+ ]
+}
