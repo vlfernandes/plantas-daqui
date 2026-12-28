@@ -1,0 +1,670 @@
+{
+ "propostas": [
+  {
+   "slug": "guabiju",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ima-sc-guia-frutiferas-nativas-2024",
+     "local": "PDF p. 10, texto do guabiju: comum em quintais do Sul, cultivado a pleno sol ou à meia-sombra"
+    },
+    {
+     "fonte_id": "guabiju-useful-tropical-plants",
+     "local": "seção Cultivation Details: prefere sombra salpicada de sol (cita Lorenzi)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "pode ser cultivada tanto a pleno sol quanto à meia sombra",
+   "nota": "Completa a ficha. As duas fontes concordam só na meia-sombra; o sol pleno é só do IMA, por isso uma_fonte. O link atual do IMA dá 404 e foi lida a cópia arquivada; a página, vista como imagem na revisão, traz o nome Myrcianthes pungens.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guabiju",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "esalq-spr31-mirtaceas",
+     "local": "Guabiju, p. 33 (PDF p. 34), Utilidade: cultivada em pomares domésticos, sobretudo em SC e no RS"
+    },
+    {
+     "fonte_id": "ima-sc-guia-frutiferas-nativas-2024",
+     "local": "PDF p. 10: muito comum em quintais de frutíferas no Sul"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "sendo cultivada em pomares domésticos, principalmente nos estados de Santa Catarina e do Rio Grande do Sul",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cutite-useful-tropical-plants",
+     "local": "seção Cultivation Details: vai bem a pleno sol ou em sombra salpicada de sol (cita Lorenzi)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Succeeds in full sun or dappled shade.",
+   "nota": "Completa a ficha. Useful Tropical Plants é a única fonte de cultivo. Antes: Embrapa CT 289, Cavalcante (Museu Goeldi), HPWRA (repete esta mesma frase) e etiquetas de herbário. Não é o \"tolerante à sombra\" ecológico retirado na revisão.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "cutite-hpwra-2023",
+     "local": "p. 11, questão 607, citando FAO 1986: crescimento lento, começa a dar fruto entre 7 e 10 anos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Although growth is slow the cutite is reputed to start producing in 7 to 10 years.",
+   "nota": "A FAO 1986 (Forestry Paper 44/3) foi lida só na citação do HPWRA.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "cutite-hpwra-2023",
+     "local": "p. 9, questão 411, citando FAO 1986: árvores adultas têm muitas raízes superficiais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "mature trees with extensive superficial roots",
+   "nota": "A fonte não fala de calçada nem de dano; valor pela regra de raizes.md. FAO 1986 lida só na citação do HPWRA.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "cavalcante-frutas-amazonia-2",
+     "local": "p. 58, Pouteria macrophylla: muito cultivada como árvore frutífera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "freqüentemente cultivada como árvore frutífera",
+   "nota": "A fonte não usa a palavra pomar.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "Em ano de muita fruta, alguns galhos podem quebrar com o peso.",
+    "para": []
+   },
+   "citacoes": [
+    {
+     "fonte_id": "cavalcante-frutas-amazonia-2",
+     "local": "p. 58, Pouteria macrophylla: frutificação às vezes tão abundante que certos galhos quebram"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "às vezes tão abundante que certos galhos da árvore quebram, não resistindo o pêso dos frutos",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ruelia-vermelha",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-ruellia-asperula",
+     "local": "etiquetas de coletores diferentes: no sol, Brito (GBIF 2302359216, heliófila), Pontes (1089170206, em pleno sol) e Chamorro (3948537506, área aberta); na sombra, Diniz (5003487867), Passos (1658210707, ciófila), Barreto (1077568418, sombra das árvores) e Grupo Pedra do Cavalo (1077535493); é habitat, não recomendação de cultivo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Três coletores a acharam no sol ou em área aberta, e quatro na sombra.",
+   "nota": "Completa a ficha. As etiquetas de sombra entram só como meia-sombra, porque nenhuma fonte de cultivo diz que ela dispensa o sol. Gadelha Neto (1089177295, área aberta) é da equipe de Pontes e não conta de novo. Ficou de fora Viana (2464819857, sombra de mata), por descrever flor rósea.",
+   "revisao": "corrigida",
+   "motivo": "Meia-sombra sozinha era uma média deduzida de etiquetas opostas; borda da mata não descreve luz; faltava a etiqueta de Pontes, em pleno sol. Três coletores ou mais sustentam cada lado."
+  },
+  {
+   "slug": "ruelia-vermelha",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "beckmann-cavalcante-2017-ornamentais-caatinga",
+     "local": "Tabela 2, p. 49 (PDF p. 7): uso Jardim, isolada e/ou em maciço; p. 53 (PDF p. 11): sugere o cultivo em maciços"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Ruellia asperula: Jardim; Isolada e/ou maciço",
+   "nota": "O artigo separa jardim, vaso e multifuncional; mesmo critério já aceito em quatro-patacas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "quatro-patacas",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-allamanda-puberula",
+     "local": "etiquetas que dizem heliófilo, ao sol ou parte ensolarada, de coletores diferentes: Martinelli (GBIF 6340006310 e 1913592711), Versieux (5236450472), Pirani (1090618354) e Sano (1090616511); é habitat, não recomendação de cultivo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Quatro coletores a descrevem em lugar de sol, no Piauí, na Bahia e em Minas.",
+   "nota": "DIVERGENTE: Carauta (GBIF 1424166014, MG, 1970) a achou na mata, em local sombrio. A ficha continua incompleta: falta porte_m.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "quatro-patacas",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-allamanda-puberula",
+     "local": "etiquetas do Brasil que citam flor, coletores por mês; entram os meses com pelo menos um quarto do mês mais forte: jan 27, fev 28, mar 26, abr 19, out 10, nov 34, dez 23 (fora: mai 7, jun 2, jul 4, ago 4, set 6)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flor em etiquetas de 10 a 34 coletores por mês, de outubro a abril.",
+   "nota": "Contagem automática pelo primeiro coletor de cada etiqueta; mesma regra já usada em outras fichas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "quatro-patacas",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-allamanda-puberula",
+     "local": "etiquetas do Brasil que citam fruto, coletores por mês; entram os meses com pelo menos um quarto do mês mais forte: jan 17, fev 22, mar 19, abr 22, mai 16, jun 8, nov 10, dez 8 (fora: jul 5, ago 5, set 3, out 5)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Fruto em etiquetas de 8 a 22 coletores por mês, de novembro a junho.",
+   "nota": "Inclui frutos verdes e secos; as etiquetas nem sempre separam.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "curitiba-prismatica",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "curitiba-prismatica-useful-tropical-plants",
+     "local": "seção Cultivation Details: cresce melhor em lugar ensolarado (cita Lorenzi)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Grows best in a sunny position.",
+   "nota": "Useful Tropical Plants é a única fonte. Antes: Rego 2011, Silva 2022, PMAU de Curitiba e buscas por viveiro e dissertação. Na natureza também vive no sub-bosque. A ficha continua incompleta: falta foto.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "princesinha-de-copacabana",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "princesinha-de-copacabana-useful-tropical-plants",
+     "local": "seção Cultivation Details: planta de crescimento lento"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A slow-growing plant.",
+   "nota": "Useful Tropical Plants é a única fonte (cita Lorenzi). Antes: busca por artigos, herbários e manuais, sem resultado. A ficha continua incompleta: falta foto.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "princesinha-de-copacabana",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "princesinha-de-copacabana-useful-tropical-plants",
+     "local": "seção Propagation: semente fresca em lugar meio sombreado; nascem cerca de 70%, em mais de 6 meses"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seed - best sown as soon as it is ripe; germination rate of around 70%, taking more than 6 months.",
+   "nota": "Useful Tropical Plants é a única fonte (cita Lorenzi). Antes: busca por artigos, herbários e manuais, sem resultado. A ficha continua incompleta: falta foto.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pitanga-preta",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "pitanga-preta-useful-tropical-plants",
+     "local": "seção Cultivation Details: crescimento lento, mesmo quando nova"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A slow-growing plant, even when young.",
+   "nota": "Useful Tropical Plants é a única fonte (cita Lorenzi). Antes: busca por artigos, herbários e manuais, sem resultado. A ficha continua incompleta: falta foto.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pitanga-preta",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "pitanga-preta-useful-tropical-plants",
+     "local": "seção Edible Uses: fruto comido cru, polpa adocicada e suculenta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Fruit - raw. A sweetish, succulent flesh.",
+   "nota": "Useful Tropical Plants é a única fonte (cita Lorenzi). Antes: busca por artigos, herbários e manuais, sem resultado. A ficha continua incompleta: falta foto. O nome pitanga-preta também é usado para outras espécies.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guamixinga",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "guamixinga-useful-tropical-plants",
+     "local": "seção Propagation: semente fresca em lugar meio sombreado; nasce em 30 a 50 dias, com germinação baixa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seed - best sown as soon as they are ripe; sprouting in 30 - 50 days.",
+   "nota": "Useful Tropical Plants é a única fonte (cita Lorenzi). Antes: busca por artigos, herbários e manuais, sem resultado. A ficha continua incompleta: falta foto. Piedade 1991 estudou a germinação, mas só o resumo é acessível.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "paxiuba-useful-tropical-plants",
+     "local": "seção Cultivation Details: a árvore cresce depressa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The tree grows quickly.",
+   "nota": "Useful Tropical Plants é a única fonte de cultivo. Antes: capítulo do Smithsonian sobre a espécie, Osa Arboretum, RHS e NYBG. A ficha continua incompleta: falta luz.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "guabiju",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "ESALQ SPR31, IMA SC, livro de Salto Grande (Uruguai), Carrere 2009; INIA recusou o acesso e o site da Embrapa não abriu nesta sessão"
+  },
+  {
+   "slug": "cutite",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "HPWRA, Cavalcante II, artigo do Tapajós, UTP; HPWRA só dá polinização por abelhas em geral. O fruto tido como venenoso em Meta, na Colômbia, é o de outra espécie, Pouteria macrocarpa (monografia de Pennington 1990 no site do NYBG); a página de P. macrophylla chama o fruto de comestível"
+  },
+  {
+   "slug": "ruelia-vermelha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "propagacao",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Beckmann-Cavalcante 2017, dissertação da UnB 2012 (não trata da espécie), capítulo da Atena sobre polinização (página fora do ar)"
+  },
+  {
+   "slug": "quatro-patacas",
+   "campos": [
+    "porte_m",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Beckmann-Cavalcante 2017 e Bonfim 2021 não dão altura; etiquetas dão 1,3 a 2 m, altura na natureza, que não vale como porte"
+  },
+  {
+   "slug": "paxiuba",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "só fóruns e lojas falam de sol; o capítulo do Smithsonian descreve tolerância à sombra na mata, não cultivo; poucas etiquetas; o trabalho de fenologia no Acre (XI CEB 2013) está num site com certificado vencido"
+  },
+  {
+   "slug": "pacaia",
+   "campos": [
+    "luz",
+    "porte_m",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "propagacao",
+    "floracao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS não preenche luz nem tamanho; UTP só dá mata sombria e altura na natureza (0,5 a 4,5 m); a única ficha de cultivo é a da loja já recusada"
+  },
+  {
+   "slug": "tucuma",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "UTP pede lugar ensolarado, mas na página de Astrocaryum tucuma, que a Flora não leva a esta ficha; não propus. Ver erros_vistos"
+  },
+  {
+   "slug": "curitiba-prismatica",
+   "campos": [
+    "foto",
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist sem foto de licença livre; UTP, Rego 2011 e busca na web"
+  },
+  {
+   "slug": "princesinha-de-copacabana",
+   "campos": [
+    "foto",
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist sem foto de licença livre; UTP, Plazi e busca na web"
+  },
+  {
+   "slug": "pitanga-preta",
+   "campos": [
+    "foto",
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist: 4 observações com licença livre (307651610, 307651450, 186694175, 138540201), nenhuma de grau de pesquisa"
+  },
+  {
+   "slug": "folha-de-serra",
+   "campos": [
+    "foto",
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "iNaturalist: 9 observações CC BY, todas ainda sem grau de pesquisa; UTP e busca na web"
+  },
+  {
+   "slug": "guamixinga",
+   "campos": [
+    "foto",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "iNaturalist sem foto de licença livre; etiquetas com fruto quase o ano todo, sem época definida; UTP só fala da muda nova"
+  },
+  {
+   "slug": "caju-rasteiro",
+   "campos": [
+    "foto",
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist sem foto de licença livre; UTP não tem a espécie; busca na web só repete ICMBio e Plantas para o Futuro"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "ruelia-vermelha",
+   "campo": "floracao_meses",
+   "problema": "incompleto: a ficha só tem março a maio, setembro e outubro (Xingó), e as etiquetas mostram o mês mais forte em agosto, com muita flor de junho a dezembro",
+   "fonte": "gbif-etiquetas-ruellia-asperula",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "silva-2010-flora-xingo-acanthaceae",
+     "local": "p. 64, comentários sobre R. asperula: floresce de março a maio e de setembro a outubro (região de Xingó, AL/SE)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-ruellia-asperula",
+     "local": "etiquetas do Brasil que citam flor, coletores por mês, recontados na revisão; entram os meses com pelo menos um quarto do mês mais forte: abr 19, mai 23, jun 38, jul 61, ago 72, set 63, out 56, nov 39, dez 23 (fora: jan 16 e fev 11; mar 10 entra por Xingó)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Janeiro saiu: na recontagem fica abaixo de um quarto do mês mais forte."
+  },
+  {
+   "slug": "guamixinga",
+   "campo": "floracao_meses",
+   "problema": "incompleto: falta janeiro, com 16 coletores",
+   "fonte": "gbif-etiquetas-galipea-jasminiflora",
+   "valor": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "piedade-1991-galipea-jasminiflora",
+     "local": "resumo (Campinas, SP, 1989-1990: de meados de fevereiro a abril)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-galipea-jasminiflora",
+     "local": "etiquetas do Brasil que citam flor, coletores por mês; entram os meses com pelo menos um quarto do mês mais forte: jan 16, fev 29, mar 33, abr 14 (fora: mai 7 e os demais, 2 ou 3)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "guamixinga",
+   "campo": "luz",
+   "problema": "incompleto: falta sol pleno, dito em fonte de cultivo; as citações da ficha só falam da mata",
+   "fonte": "guamixinga-useful-tropical-plants, Cultivation Details: \"Succeeds in full sun or partial shade\"",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra",
+    "sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "zanchetta-2011-regeneracao-rio-claro",
+     "local": "p. 180, descrição da espécie (tolerante à sombra; cita Lorenzi 1998)"
+    },
+    {
+     "fonte_id": "guaratini-2008-santa-genebra",
+     "local": "Tabela 2, PDF p. 9 (arvoreta, grupo st/sb = tolerante à sombra de sub-bosque; legenda na própria tabela)"
+    },
+    {
+     "fonte_id": "machado-2010-distribuicao-diametrica-lavras",
+     "local": "resumo, p. 723 (espécie de menor porte e abundante no sub-bosque)"
+    },
+    {
+     "fonte_id": "guamixinga-useful-tropical-plants",
+     "local": "seção Cultivation Details: vai bem a pleno sol ou à meia-sombra (cita Lorenzi)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "cutite",
+   "campo": "porte_m",
+   "problema": "25 m é altura na mata (nenhuma fonte citada fala de cultivo), e a regra pede não usar isso como porte",
+   "fonte": "cavalcante-frutas-amazonia-2, p. 58",
+   "valor": 15,
+   "citacoes": [
+    {
+     "fonte_id": "cavalcante-frutas-amazonia-2",
+     "local": "p. 58, Pouteria macrophylla: 10 a 15 m; árvore da mata e muito cultivada como frutífera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: a fonte não separa a altura da mata e a do cultivo. Se o revisor também recusar, a ficha fica sem porte e segue incompleta. TNC dá 10 a 25 m; Embrapa CT 289, até 35 m.",
+   "confere": false,
+   "motivo": "Cavalcante dá 10 a 15 m para a espécie, espontânea na mata e cultivada, sem dizer que é a altura no cultivo; FAO dá até 20-25 m e Pennington até 30 m. Os 15 m não têm apoio como porte em cultivo, e os 25 m da ficha também são da mata."
+  },
+  {
+   "slug": "tucuma",
+   "campo": "especie_id",
+   "problema": "identidade a decidir: a ficha descreve a palmeira grande de um tronco (tucumã-do-amazonas), que o próprio Shanley chama de Astrocaryum tucuma. A Flora dá a A. aculeatum os nomes populares da palmeira grande, mas também os sinônimos munbaca, gymnopus e dasychaetum, que o UTP põe numa palmeira pequena, de vários troncos; e mantém A. tucuma como outra espécie aceita, sem distribuição",
+   "fonte": "Flora do Brasil (taxon.txt, 22080 e 22081); shanley-frutiferas-amazonia, p. 215; Useful Tropical Plants, Astrocaryum aculeatum e A. tucuma",
+   "valor": null,
+   "citacoes": [],
+   "confianca": "sem_dados",
+   "confere": true,
+   "motivo": "A ficha trata da palmeira grande de um tronco. Pelos sinônimos da Flora ela é A. tucuma (22081); pelos nomes populares e pela distribuição, a Flora a mantém em A. aculeatum (22080). Decisão do dono; valor nulo, nada é aplicado."
+  }
+ ]
+}
