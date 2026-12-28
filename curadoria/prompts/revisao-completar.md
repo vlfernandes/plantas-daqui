@@ -10,7 +10,7 @@ Você confere propostas escritas por outra pessoa. Leia inteiros `curadoria/prom
 5. O que pode fazer mal (`pets`, `alerta_novo`, `frutifera`, `calcada`): procure você mesmo por prova contrária.
 6. Foto: olhe a imagem, confira licença, grau de pesquisa e espécie.
 
-Edite o JSON do lote: em cada proposta ponha `"revisao": "aprovada" | "corrigida" | "recusada"` e `"motivo"` curto (obrigatório nas duas últimas). `corrigida`: acerte `valor`, `citacoes` e `confianca` ali mesmo. Fonte que não abre: `recusada`, com "não abriu", a não ser que a biblioteca tenha a mesma página. Não acrescente propostas; em `erros_vistos`, ponha `"confere": true | false` depois de abrir a fonte. Não edite fichas.
+Edite o JSON do lote: em cada proposta ponha `"revisao": "aprovada" | "corrigida" | "recusada"` e `"motivo"` curto (obrigatório nas duas últimas). `corrigida`: acerte `valor`, `citacoes` e `confianca` ali mesmo. Fonte que não abre: `recusada`, com "não abriu", a não ser que a biblioteca tenha a mesma página. Não acrescente propostas; em `erros_vistos`, ponha `"confere": true | false` depois de abrir a fonte; se `true`, confira ou complete `valor`, `citacoes` e `confianca`, porque isso troca o que está na ficha. Não edite fichas.
 
 As mesmas proibições de `completar.md` valem aqui. No fim, rode `PYTHONPATH=. ../plantas-daqui/.venv/bin/python scripts/aplicar_completar.py --conferir <lote>` e corrija até passar.
 

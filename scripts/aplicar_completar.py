@@ -59,7 +59,10 @@ def main(lotes: list[str], gravar: bool) -> int:
                 erros.append(f"{lote}: a URL de {x['id']} já é a fonte {urls[x['url']]}")
         validas = set(registradas) | {x.get('id') for x in novas}
         por_ficha: dict[str, list[dict]] = {}
-        for p in d['propostas']:
+        # erro em ficha publicada, com a correção escrita e conferida pelo revisor, troca o valor
+        trocas = [{**e, 'revisao': 'corrigida', 'substituir': True} for e in d.get('erros_vistos', [])
+                  if e.get('confere') is True and e.get('valor') is not None]
+        for p in [*d['propostas'], *trocas]:
             onde = f"{lote}: {p['slug']}.{p['campo']}"
             if p.get('revisao') not in (None, 'recusada', *ENTRA):
                 erros.append(f'{onde}: revisao inválida')
@@ -83,7 +86,7 @@ def main(lotes: list[str], gravar: bool) -> int:
                 if motivo := aplicar(f, p, p.get('substituir', False)):
                     erros.append(f"{lote}: {slug}.{p['campo']}: {motivo}")
                     continue
-                mudou.append(p['campo'])
+                mudou.append(p['campo'] + (' (corrigido)' if p.get('substituir') else ''))
                 usadas |= {c['fonte_id'] for c in p.get('citacoes', [])}
             hoje = dt.date.today()
             f['revisado_em'] = hoje.isoformat()

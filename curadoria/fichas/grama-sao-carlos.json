@@ -85,9 +85,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "plantpono-axonopus-compressus",
+        "local": "texto de apresentação: espalha-se rapidamente e forma tapetes densos"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -158,14 +163,34 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      9,
+      1,
+      2,
+      3
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ffesp-poaceae-2001",
+        "local": "PDF p. 161 (p. 135 impressa), 60.11 Axonopus compressus: coletada com flores e frutos em setembro, janeiro, fevereiro e março (SP)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      9,
+      1,
+      2,
+      3
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ffesp-poaceae-2001",
+        "local": "PDF p. 161 (p. 135 impressa), 60.11 Axonopus compressus: coletada com flores e frutos em setembro, janeiro, fevereiro e março (SP)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -197,9 +222,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Hylephila phyleus (a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-in1194-hylephila-phyleus",
+        "local": "p. 3, Host Plants: Axonopus compressus entre as plantas que a lagarta come; p. 1: a borboleta ocorre até a Argentina"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -270,6 +302,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 23/12/2026. Conferidos nas fontes: luz, rega, porte, uso no chão, solo, propagação, pets, alertas e nomes. Mudou: resumo e primeiro alerta explicam em linguagem simples que outras gramas têm o mesmo nome, com A. fissifolius (RNC) além de A. obtusifolius (Embrapa); \"verde-claras\" virou \"verdes\" (Unesp: verde brilhante). Fotos: saiu a 233005771 (só a espiga, sem grau de pesquisa) e a principal agora mostra o gramado. Pets: ausente da ASPCA e do MSD; Tropical Forages, Feedipedia e Plant Pono também não apontam toxicidade. Os dados de mercado de A. obtusifolius não foram usados. DIVERGENTE: solo — Unesp diz que não se adapta a solo mal drenado; Tropical Forages diz que tolera má drenagem, mas não encharcamento prolongado. DIVERGENTE: luz — Tropical Forages diz que é muito tolerante à sombra; NParks indica sol e meia-sombra. Alertas ficam uma_fonte porque nem todo ponto tem duas."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 23/12/2026. Conferidos nas fontes: luz, rega, porte, uso no chão, solo, propagação, pets, alertas e nomes. Mudou: resumo e primeiro alerta explicam em linguagem simples que outras gramas têm o mesmo nome, com A. fissifolius (RNC) além de A. obtusifolius (Embrapa); \"verde-claras\" virou \"verdes\" (Unesp: verde brilhante). Fotos: saiu a 233005771 (só a espiga, sem grau de pesquisa) e a principal agora mostra o gramado. Pets: ausente da ASPCA e do MSD; Tropical Forages, Feedipedia e Plant Pono também não apontam toxicidade. Os dados de mercado de A. obtusifolius não foram usados. DIVERGENTE: solo — Unesp diz que não se adapta a solo mal drenado; Tropical Forages diz que tolera má drenagem, mas não encharcamento prolongado. DIVERGENTE: luz — Tropical Forages diz que é muito tolerante à sombra; NParks indica sol e meia-sombra. Alertas ficam uma_fonte porque nem todo ponto tem duas. | Completar (28/12/2026): floracao_meses, frutificacao_meses, crescimento, borboletas."
 }

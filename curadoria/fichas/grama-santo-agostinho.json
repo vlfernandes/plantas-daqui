@@ -156,25 +156,52 @@
   },
   "floracao_meses": {
     "valor": [
-      10,
-      11,
-      12,
       1,
       2,
-      3
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
         "fonte_id": "ufrgs-floracampestre-stenotaphrum-secundatum",
         "local": "Sobre essa espécie: outubro a março"
+      },
+      {
+        "fonte_id": "ffesp-poaceae-2001",
+        "local": "PDF p. 266: flores de janeiro a novembro (São Paulo)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutificacao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ffesp-poaceae-2001",
+        "local": "PDF p. 266 (p. 240 impressa), 84.1 Stenotaphrum secundatum: coletada com flores e frutos em janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro e novembro (SP)"
       }
     ],
     "confianca": "uma_fonte"
-  },
-  "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
   },
   "frutifera": {
     "valor": null,
@@ -206,9 +233,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Hylephila phyleus (a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-in1194-hylephila-phyleus",
+        "local": "p. 1, Introduction, e p. 3, Host Plants: a lagarta usa muito Stenotaphrum secundatum; a borboleta ocorre até a Argentina"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -370,6 +404,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes abertas e todos os campos conferidos; nenhum valor mudou. DIVERGENTE: origem — Flora do Brasil e UFRGS: nativa do litoral; Embrapa Pecuária Sudeste (doc 971090, PDF p. 2): entre as exóticas; Universidade da Flórida: acredita-se que venha do Golfo do México e do Mediterrâneo. A ficha segue a Flora, e a divergência virou um alerta curto, porque quem procura planta nativa precisa saber. DIVERGENTE: crescimento — a NC State diz lento e a Flórida diz que se estabelece rápido; sem_dados. DIVERGENTE: luz — a NC State diz que tolera até sombra total; a Flórida, que 'Palmetto' não vai bem em sombra intensa e 'Floratam' pede 6 horas de sol; 'sombra' ficou de fora. Só achada a altura de corte do gramado, não a da planta. No RNC, 'DALSA 1618' ficou de fora por ser código, e 'Santo Agostinho' por repetir o nome popular. As fotos mostram a espécie, mas quatro são só de detalhe da espiga; falta uma do gramado."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes abertas e todos os campos conferidos; nenhum valor mudou. DIVERGENTE: origem — Flora do Brasil e UFRGS: nativa do litoral; Embrapa Pecuária Sudeste (doc 971090, PDF p. 2): entre as exóticas; Universidade da Flórida: acredita-se que venha do Golfo do México e do Mediterrâneo. A ficha segue a Flora, e a divergência virou um alerta curto, porque quem procura planta nativa precisa saber. DIVERGENTE: crescimento — a NC State diz lento e a Flórida diz que se estabelece rápido; sem_dados. DIVERGENTE: luz — a NC State diz que tolera até sombra total; a Flórida, que 'Palmetto' não vai bem em sombra intensa e 'Floratam' pede 6 horas de sol; 'sombra' ficou de fora. Só achada a altura de corte do gramado, não a da planta. No RNC, 'DALSA 1618' ficou de fora por ser código, e 'Santo Agostinho' por repetir o nome popular. As fotos mostram a espécie, mas quatro são só de detalhe da espiga; falta uma do gramado. | Completar (28/12/2026): frutificacao_meses, borboletas, floracao_meses (corrigido)."
 }

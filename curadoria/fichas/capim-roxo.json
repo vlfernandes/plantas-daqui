@@ -128,9 +128,18 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "ifb-jardins-cerratenses-2023",
+        "local": "p. 6 (PDF p. 7), Tabela 01: plantada por mudas no solo do jardim do IFB Planaltina"
+      },
+      {
+        "fonte_id": "usp-jardins-de-cerrado-2021",
+        "local": "Tabela 2, p. 17: semeada no Jardim Botânico de Brasília (JBB); mudas e sementes no Jardim Louise Ribeiro (JLR)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -186,6 +195,7 @@
   },
   "floracao_meses": {
     "valor": [
+      3,
       4,
       5,
       6
@@ -202,12 +212,17 @@
       {
         "fonte_id": "granzotto-2018-unb-herbaceas-cerrado",
         "local": "p. 17: fenologia reprodutiva de janeiro a junho (citando Martins, 2006)"
+      },
+      {
+        "fonte_id": "ffesp-poaceae-2001",
+        "local": "PDF p. 138: flores e frutos de março a junho (São Paulo)"
       }
     ],
     "confianca": "confirmado"
   },
   "frutificacao_meses": {
     "valor": [
+      3,
       4,
       5,
       6
@@ -224,6 +239,10 @@
       {
         "fonte_id": "rsc-ervas-arbustos-semeadura-direta-2019",
         "local": "p. 56-57 (p. 29 do PDF): frutificação de abril a junho; coleta de sementes em maio e junho (Cerrado)"
+      },
+      {
+        "fonte_id": "ffesp-poaceae-2001",
+        "local": "PDF p. 138: flores e frutos de março a junho (São Paulo)"
       }
     ],
     "confianca": "confirmado"
@@ -282,8 +301,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram reabertas e conferidas, inclusive as Tabelas 06 e 07 do IFB (imagens). MUDOU: acrescentado o guia da Rede de Sementes do Cerrado 2019 (RSC, p. 56-57) em porte_m, solo, propagacao, floracao_meses e frutificacao_meses; resumo reescrito, sem a afirmação de que é dos capins mais lembrados (não vinha de fonte citada na ficha); alerta de transplante suavizado, porque o teste teve só 4 mudas; citações de pets e poda detalhadas. Nenhum valor de campo mudou. RSC e Embrapa têm origem comum (Webambiente) e contam como uma fonte; os campos 'confirmado' têm outra fonte independente. NOME: capim-roxo é o nome principal na Embrapa, RSC, UnB 2018 e UNESP 2025; 'capim-vermelho' (slug) aparece na Embrapa p. 374 e no IFB 2023. SOLO: Embrapa p. 374 diz 'moderadamente drenado' e a tabela da p. 830 usa MDPF; a RSC diz 'bem a moderadamente drenados' e o IRC 'bem drenado', o que sustenta o valor. DIVERGENTE: solo arenoso — o IRC (Flórida) aceita solo arenoso; UnB 2018 p. 40-41 viu pior crescimento em substrato de areia e a RSC indica solos médios a argilosos; por isso 'arenoso' não entrou. DIVERGENTE: porte_m — Embrapa até 1 m; IRC 0,6-0,9 m; RSC 0,7-1,2 m; UNESP 2025 p. 65 0,4-1,2 m; UnB 2018 p. 17 colmos de 0,6-3,0 m (planta em geral, não cultivo). DIVERGENTE: frutificacao_meses — a RSC começa em abril; IFB e Embrapa, em maio; mantido maio-junho. No IFB os frutos maduros ficam na planta até agosto. DIVERGENTE: transplante — mortes em Bauru, mas mudas usadas com êxito no Jardim Louise Ribeiro (Siqueira et al. 2021, Tabela 2) e plantio por mudas no IFB (p. 7 do PDF). DIVERGENTE: germinação — Embrapa e RSC < 10%; UNESP 1,94%; UnB 2018 cita > 80%. REGA: única fonte específica é o IRC, do sul da Flórida, onde a espécie também é nativa. PODA: resultado do conjunto de gramíneas, não medido só nesta espécie. PROPAGAÇÃO: divisão só no IRC, por isso uma_fonte. INVASÃO: naturalizada em Kaua'i e O'ahu, Havaí (plantsofhawaii.org), sem fonte que a chame de invasora; não virou alerta. Ausente de ameacadas.csv (só consta S. scabriflorum).",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram reabertas e conferidas, inclusive as Tabelas 06 e 07 do IFB (imagens). MUDOU: acrescentado o guia da Rede de Sementes do Cerrado 2019 (RSC, p. 56-57) em porte_m, solo, propagacao, floracao_meses e frutificacao_meses; resumo reescrito, sem a afirmação de que é dos capins mais lembrados (não vinha de fonte citada na ficha); alerta de transplante suavizado, porque o teste teve só 4 mudas; citações de pets e poda detalhadas. Nenhum valor de campo mudou. RSC e Embrapa têm origem comum (Webambiente) e contam como uma fonte; os campos 'confirmado' têm outra fonte independente. NOME: capim-roxo é o nome principal na Embrapa, RSC, UnB 2018 e UNESP 2025; 'capim-vermelho' (slug) aparece na Embrapa p. 374 e no IFB 2023. SOLO: Embrapa p. 374 diz 'moderadamente drenado' e a tabela da p. 830 usa MDPF; a RSC diz 'bem a moderadamente drenados' e o IRC 'bem drenado', o que sustenta o valor. DIVERGENTE: solo arenoso — o IRC (Flórida) aceita solo arenoso; UnB 2018 p. 40-41 viu pior crescimento em substrato de areia e a RSC indica solos médios a argilosos; por isso 'arenoso' não entrou. DIVERGENTE: porte_m — Embrapa até 1 m; IRC 0,6-0,9 m; RSC 0,7-1,2 m; UNESP 2025 p. 65 0,4-1,2 m; UnB 2018 p. 17 colmos de 0,6-3,0 m (planta em geral, não cultivo). DIVERGENTE: frutificacao_meses — a RSC começa em abril; IFB e Embrapa, em maio; mantido maio-junho. No IFB os frutos maduros ficam na planta até agosto. DIVERGENTE: transplante — mortes em Bauru, mas mudas usadas com êxito no Jardim Louise Ribeiro (Siqueira et al. 2021, Tabela 2) e plantio por mudas no IFB (p. 7 do PDF). DIVERGENTE: germinação — Embrapa e RSC < 10%; UNESP 1,94%; UnB 2018 cita > 80%. REGA: única fonte específica é o IRC, do sul da Flórida, onde a espécie também é nativa. PODA: resultado do conjunto de gramíneas, não medido só nesta espécie. PROPAGAÇÃO: divisão só no IRC, por isso uma_fonte. INVASÃO: naturalizada em Kaua'i e O'ahu, Havaí (plantsofhawaii.org), sem fonte que a chame de invasora; não virou alerta. Ausente de ameacadas.csv (só consta S. scabriflorum). | Completar (28/12/2026): vaso_ou_chao, rega_quando, floracao_meses (corrigido), frutificacao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "capim-vermelho",
@@ -294,5 +313,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Depois que a planta pegar, não precisa de rega extra.",
+    "citacoes": [
+      {
+        "fonte_id": "irc-nfyn-schizachyrium-sanguineum",
+        "local": "Drought Tolerance: não precisa de água suplementar depois de estabelecida"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }
