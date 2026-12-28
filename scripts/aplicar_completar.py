@@ -1,0 +1,112 @@
+"""Propostas de curadoria/completar/<lote>.json → fichas. Só entra o que o revisor aprovou ou corrigiu.
+Uso: PYTHONPATH=. python scripts/aplicar_completar.py [--conferir] <lote> [<lote> …]
+--conferir só valida o formato e as fontes, sem gravar nada."""
+import datetime as dt, json, sys
+from pathlib import Path
+
+import yaml
+from nativas.ficha import Ficha
+
+RAIZ = Path('curadoria')
+ENTRA = {'aprovada', 'corrigida'}
+
+
+def fontes() -> dict[str, str]:
+    r = {}
+    for p in [RAIZ / 'fontes.yaml', *sorted((RAIZ / 'fontes.d').glob('*.yaml'))]:
+        for x in yaml.safe_load(p.read_text()) or []:
+            r[x['id']] = x['url']
+    return r
+
+
+def aplicar(f: dict, p: dict, substituir: bool = False) -> str | None:
+    """Põe a proposta na ficha; devolve o motivo se não couber."""
+    c = p['campo']
+    if c == 'foto':
+        if any(x['url'] == p['valor']['url'] for x in f['fotos']):
+            return 'foto repetida'
+        f['fotos'].append(p['valor'])
+        return None
+    if c == 'alerta_novo':
+        a = f.setdefault('alertas', {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'})
+        if any(x['texto'] == p['valor']['texto'] for x in a['valor'] or []):
+            return 'alerta repetido'
+        a['valor'] = [*(a['valor'] or []), p['valor']]
+        a['citacoes'] = [*a['citacoes'], *[x for x in p['citacoes'] if x not in a['citacoes']]]
+        if a['confianca'] == 'sem_dados':
+            a['confianca'] = 'uma_fonte'
+        return None
+    if (f.get(c) or {}).get('valor') not in (None, []) and not substituir:
+        return 'campo já tinha valor'
+    f[c] = {'valor': p['valor'], 'citacoes': p['citacoes'], 'confianca': p['confianca']}
+    return None
+
+
+def main(lotes: list[str], gravar: bool) -> int:
+    registradas = fontes()
+    urls = {u: i for i, u in registradas.items()}
+    erros, feitas = [], 0
+    for lote in lotes:
+        d = json.loads((RAIZ / 'completar' / f'{lote}.json').read_text())
+        arq = RAIZ / 'completar' / f'{lote}-fontes.yaml'
+        novas = (yaml.safe_load(arq.read_text()) or []) if arq.exists() else []
+        for x in novas:
+            if faltam := {'id', 'titulo', 'autor', 'url', 'licenca'} - set(x):
+                erros.append(f"{lote}: fonte {x.get('id')} sem {', '.join(sorted(faltam))}")
+            elif x['id'] in registradas and registradas[x['id']] != x['url']:
+                erros.append(f"{lote}: id {x['id']} já existe com outra URL")
+            elif urls.get(x['url'], x['id']) != x['id']:
+                erros.append(f"{lote}: a URL de {x['id']} já é a fonte {urls[x['url']]}")
+        validas = set(registradas) | {x.get('id') for x in novas}
+        por_ficha: dict[str, list[dict]] = {}
+        for p in d['propostas']:
+            onde = f"{lote}: {p['slug']}.{p['campo']}"
+            if p.get('revisao') not in (None, 'recusada', *ENTRA):
+                erros.append(f'{onde}: revisao inválida')
+            if gravar and 'revisao' not in p:
+                erros.append(f'{onde}: sem revisão')
+            if p.get('revisao') == 'recusada':
+                continue
+            if fora := [c['fonte_id'] for c in p.get('citacoes', []) if c['fonte_id'] not in validas]:
+                erros.append(f"{onde}: fonte não registrada {', '.join(fora)}")
+            por_ficha.setdefault(p['slug'], []).append(p)
+        usadas, prontas = set(), {}
+        for slug, ps in por_ficha.items():
+            arq_f = RAIZ / 'fichas' / f'{slug}.json'
+            if not arq_f.exists():
+                erros.append(f'{lote}: ficha {slug} não existe')
+                continue
+            cru = arq_f.read_text()
+            f = json.loads(cru)
+            mudou = []
+            for p in ps:
+                if motivo := aplicar(f, p, p.get('substituir', False)):
+                    erros.append(f"{lote}: {slug}.{p['campo']}: {motivo}")
+                    continue
+                mudou.append(p['campo'])
+                usadas |= {c['fonte_id'] for c in p.get('citacoes', [])}
+            hoje = dt.date.today()
+            f['revisado_em'] = hoje.isoformat()
+            f['revisao_notas'] = f"{f.get('revisao_notas') or ''} | Completar ({hoje:%d/%m/%Y}): {', '.join(mudou)}."
+            try:
+                Ficha.model_validate(f)
+            except Exception as e:
+                erros.append(f'{lote}: {slug}: {str(e)[:300]}')
+                continue
+            prontas[arq_f] = json.dumps(f, ensure_ascii=False, indent=2) + ('\n' if cru.endswith('\n') else '')
+            feitas += len(mudou)
+        if gravar and not erros:
+            for a, t in prontas.items():
+                a.write_text(t)
+            if entram := [x for x in novas if x['id'] in usadas and x['id'] not in registradas]:
+                (RAIZ / 'fontes.d' / f'completar-{lote}.yaml').write_text(yaml.safe_dump(entram, allow_unicode=True, sort_keys=False))
+                registradas |= {x['id']: x['url'] for x in entram}
+                urls |= {x['url']: x['id'] for x in entram}
+    print('\n'.join(erros) or 'ok')
+    print(f"{feitas} propostas {'aplicadas' if gravar and not erros else 'válidas'}")
+    return 1 if erros else 0
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    sys.exit(main([x for x in a if x != '--conferir'], '--conferir' not in a))

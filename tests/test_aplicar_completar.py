@@ -1,0 +1,25 @@
+from scripts.aplicar_completar import aplicar
+
+CIT = [{'fonte_id': 'a', 'local': 'p. 1'}]
+VAZIO = {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
+
+
+def test_nao_troca_valor_que_ja_existe():
+    f = {'rega': {'valor': 'pouca', 'citacoes': CIT, 'confianca': 'uma_fonte'}}
+    p = {'campo': 'rega', 'valor': 'muita', 'citacoes': CIT, 'confianca': 'uma_fonte'}
+    assert aplicar(f, p) == 'campo já tinha valor'
+    assert f['rega']['valor'] == 'pouca'
+    assert aplicar(f, p, substituir=True) is None and f['rega']['valor'] == 'muita'
+
+
+def test_alerta_novo_soma_sem_repetir():
+    f = {'alertas': dict(VAZIO)}
+    p = {'campo': 'alerta_novo', 'valor': {'tipo': 'outro', 'texto': 'x', 'para': ['pets']}, 'citacoes': CIT}
+    assert aplicar(f, p) is None
+    assert f['alertas'] == {'valor': [p['valor']], 'citacoes': CIT, 'confianca': 'uma_fonte'}
+    assert aplicar(f, p) == 'alerta repetido'
+
+
+def test_foto_repetida_nao_entra():
+    f = {'fotos': [{'url': 'u'}]}
+    assert aplicar(f, {'campo': 'foto', 'valor': {'url': 'u'}}) == 'foto repetida'
