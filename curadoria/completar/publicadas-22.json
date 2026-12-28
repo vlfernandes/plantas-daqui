@@ -1,0 +1,699 @@
+{
+  "propostas": [
+    {
+      "slug": "mata-pasto",
+      "campo": "rega",
+      "valor": "media",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-senna-alata",
+          "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Water Preference: Moderate Water",
+      "nota": "A mesma página diz que tolera seca e solo encharcado.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "mata-pasto",
+      "campo": "poda",
+      "valor": "drastica",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-gardeningsg-senna-alata",
+          "local": "Growing: precisa de poda forte e regular; a poda controla o tamanho e areja a planta"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "can rapidly grow up to 4m in height and will need to be hard pruned regularly",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "mata-pasto",
+      "campo": "vaso_ou_chao",
+      "valor": "chao",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-gardeningsg-senna-alata",
+          "local": "Sun and soil needs: vai melhor plantada direto no chão"
+        },
+        {
+          "fonte_id": "nparks-senna-alata",
+          "local": "Landscape Uses: parques, jardins e jardins pequenos"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Plants do best in loamy soil in true ground",
+      "nota": "As duas páginas são do mesmo órgão: uma fonte. A do UF/IFAS (ST125) não abriu; o resumo da busca diz que ela aceita recipiente, o que daria \"ambos\".",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "mata-pasto",
+      "campo": "alerta_novo",
+      "valor": {
+        "tipo": "outro",
+        "texto": "Pode ser venenosa para animais de criação, aves e peixes, segundo uma base da FAO; outra fonte fala sobretudo em cabras. Nenhuma das duas descreve um caso.",
+        "para": [
+          "pets"
+        ]
+      },
+      "citacoes": [
+        {
+          "fonte_id": "ecocrop-senna-alata",
+          "local": "Further information: pode ser venenosa para gado, aves de criação e peixes"
+        },
+        {
+          "fonte_id": "pfaf-senna-alata",
+          "local": "Known Hazards: há relato de que é venenosa, sobretudo para cabras; a casca é usada para matar peixe"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "It may be poisonous to stock, poultry, and fish",
+      "nota": "As duas fontes são compilações, sem caso descrito. Não falam de cães e gatos: por isso pets fica sem_dados.",
+      "revisao": "corrigida",
+      "motivo": "O texto dava como uma só suspeita o que são duas fontes diferentes; agora diz quem corre risco em cada uma e que falta caso descrito."
+    },
+    {
+      "slug": "sene-do-campo",
+      "campo": "poda",
+      "valor": "leve",
+      "citacoes": [
+        {
+          "fonte_id": "rhs-senna-corymbosa",
+          "local": "How to Grow, Pruning: grupo de poda 1; em estufa, pode precisar de poda de contenção no fim do inverno"
+        },
+        {
+          "fonte_id": "rhs-grupos-de-poda",
+          "local": "Pruning group 1: Light pruning — muito pouca poda; tirar ramos doentes, cruzados ou fora do lugar"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "pruning group 1 (…) Pruning group 1: Light pruning",
+      "nota": "As duas páginas são da RHS: uma fonte.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sena-aleluia",
+      "campo": "vaso_ou_chao",
+      "valor": "chao",
+      "citacoes": [
+        {
+          "fonte_id": "nparks-senna-pendula",
+          "local": "Landscape Uses: Parks & Gardens, Small Gardens"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Landscape Uses: Parks & Gardens, Small Gardens",
+      "nota": "A fonte a indica para jardim e não fala de vaso.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sena-aleluia",
+      "campo": "borboletas",
+      "valor": [
+        "Phoebis sennae"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ufifas-gardening-cloudless-sulphur",
+          "local": "Introduced Host Species: Senna pendula var. glabrata entre as plantas que alimentam as lagartas"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Introduced Host Species (…) Christmas senna, Senna pendula var. glabrata",
+      "nota": "A lagarta come a planta. O registro é da Flórida, para a variedade glabrata; a ficha de mata-pasto já traz que a borboleta ocorre até a Argentina.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "espinilho",
+      "campo": "vaso_ou_chao",
+      "valor": "ambos",
+      "citacoes": [
+        {
+          "fonte_id": "rhs-vachellia-caven",
+          "local": "How to Grow, Cultivation: em estufa, em vaso com substrato; ao ar livre, no solo, em lugar quente e abrigado"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Under glass, grow in pots of loam-based potting compost (…) Outdoors grow in moist but well-drained, humus-rich soil",
+      "nota": "O vaso é para cultivo em estufa, no Reino Unido; mesmo critério usado em erva-da-vida.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "espinilho",
+      "campo": "frutificacao_meses",
+      "valor": [
+        10,
+        11,
+        12
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-vachellia-caven",
+          "local": "fruto em etiquetas de 4 ou mais coletores em outubro, novembro e dezembro (RS e MS), quase sempre ainda verde"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "frutos imaturos; frutos verdes; com frutos (etiquetas de coletores diferentes)",
+      "nota": "Contagem refeita em 28/12/2026: outubro 4, novembro 5, dezembro 4 (sem uma etiqueta de trepadeira com nome errado e uma de fruto ausente). Março, junho, agosto e setembro têm 2 cada. Na Argentina (Lillo 2022), frutifica de janeiro a março, e o fruto fica no galho grande parte do ano.",
+      "revisao": "corrigida",
+      "motivo": "Janeiro e fevereiro só tinham a fonte argentina, e o campo pede fontes brasileiras; março tem só 2 coletores e fica separado da época."
+    },
+    {
+      "slug": "espinilho",
+      "campo": "borboletas",
+      "valor": [
+        "Riodina lysippoides"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gba-mariposas-bonaerenses-2022",
+          "local": "p. 31, Ejemplos de mariposas y su planta nutricia: Vachellia caven — Riodina lysippoides"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Vachellia caven, Espinillo — Riodina lysippoides, Mariposa danzarina chica",
+      "nota": "A lagarta come a planta. Registro da província de Buenos Aires.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acacia-esponjinha",
+      "campo": "rega",
+      "valor": "pouca",
+      "citacoes": [
+        {
+          "fonte_id": "ufifas-gs-sweet-acacia",
+          "local": "Planting and Care: depois de estabelecida, regar só de vez em quando"
+        },
+        {
+          "fonte_id": "asu-vachellia-farnesiana",
+          "local": "Watering: pouca ou nenhuma rega depois de estabelecida; com rega, cresce bem mais"
+        },
+        {
+          "fonte_id": "austin-huisache",
+          "local": "Water Needs: Very Low"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "Once your tree is established, water only occasionally",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acacia-esponjinha",
+      "campo": "rega_quando",
+      "valor": "Depois que a planta pegar, uma ou duas regas por mês bastam.",
+      "citacoes": [
+        {
+          "fonte_id": "ufifas-gs-sweet-acacia",
+          "local": "Planting and Care: uma ou duas vezes por mês na época de crescimento bastam"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Once or twice a month during the growing season is plenty",
+      "nota": "A fonte fala da época de crescimento na Flórida; a estação ficou fora da frase.",
+      "revisao": "corrigida",
+      "motivo": "A fonte diz que uma ou duas regas por mês bastam; a frase antiga soava como ordem de regar o ano todo."
+    },
+    {
+      "slug": "acacia-esponjinha",
+      "campo": "poda",
+      "valor": "leve",
+      "citacoes": [
+        {
+          "fonte_id": "austin-huisache",
+          "local": "Comments: podar para dar forma ou levantar a copa, se preciso"
+        },
+        {
+          "fonte_id": "asu-vachellia-farnesiana",
+          "local": "Pruning: podar para dar a forma desejada; cortes grandes soltam brotos e copa alta demais deixa o tronco queimar de sol"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "prune for shape or to raise canopy if needed",
+      "nota": "Nenhuma usa a palavra leve; as duas falam só em poda de forma e a do Arizona alerta contra cortes grandes.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acacia-esponjinha",
+      "campo": "vaso_ou_chao",
+      "valor": "ambos",
+      "citacoes": [
+        {
+          "fonte_id": "ufifas-gs-sweet-acacia",
+          "local": "pode ser mantida como arbusto grande ou até em jardineira (planter); plantar em lugar de sol pleno"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "It can also be maintained as a large shrub or even in a planter",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "acacia-esponjinha",
+      "campo": "borboletas",
+      "valor": [
+        "Ministrymon azia",
+        "Leptotes cassius"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "fernandez-2007-borboletas-camaguey",
+          "local": "PDF p. 20 e 21, Host plants de Ministrymon azia e de Leptotes cassius: lagartas em Acacia farnesiana (Camagüey, Cuba)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "HOST PLANTS: Larvae were found on Acacia farnesiana (L.) Willd.",
+      "nota": "As lagartas comem a planta. Registro de Cuba; as duas borboletas têm registros no Brasil no GBIF. Cyclargus ammon, também na fonte, não tem registro no Brasil e ficou de fora.",
+      "revisao": "corrigida",
+      "motivo": "Lista incompleta: a mesma fonte traz também Leptotes cassius, que ocorre no Brasil."
+    },
+    {
+      "slug": "salvia-azul",
+      "campo": "floracao_meses",
+      "valor": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-salvia-guaranitica",
+          "local": "flor em etiquetas de 5 ou mais coletores em janeiro, fevereiro, março, abril, setembro, outubro (o mês mais forte) e novembro; a maioria do PR, SC, RS e SP"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "flores azuis; flores roxas (etiquetas de coletores diferentes)",
+      "nota": "Contagem de 28/12/2026, com a mesma equipe valendo um. Dezembro só tem uma equipe; maio a agosto têm de 2 a 4 e ficaram de fora. Algumas etiquetas são de planta cultivada.",
+      "revisao": "corrigida",
+      "motivo": "Saiu a fonte do Uruguai: não é brasileira e não dá meses. Os meses conferem na recontagem das etiquetas."
+    },
+    {
+      "slug": "alegria-dos-jardins",
+      "campo": "floracao_meses",
+      "valor": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-salvia-splendens",
+          "local": "flor em etiquetas de 5 ou mais coletores em janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro; mais em outubro e novembro"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "flores vermelhas (etiquetas de coletores diferentes, em todos os meses)",
+      "nota": "Contagem de 28/12/2026. Muitas etiquetas são de planta cultivada, no Sul e no Sudeste.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "alegria-dos-jardins",
+      "campo": "abelhas",
+      "valor": [
+        "abelhas (espécies não identificadas na fonte)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-salvia-splendens",
+          "local": "UFMG 34260 (Oliveira, Belo Horizonte, MG): coletada no projeto \"Plantas visitadas por abelhas\"; JBRJ RB01527722 (Affonso, Rio de Janeiro, RJ): \"fortemente melífera\""
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Levantamento das Abelhas Silvestres da Região Metalúrgica de Minas Gerais - Plantas visitadas por abelhas",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "erva-da-vida",
+      "campo": "floracao_meses",
+      "valor": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-heimia-salicifolia",
+          "local": "flor em etiquetas de 2 ou mais coletores em janeiro (2), fevereiro, março (2), abril, outubro, novembro e dezembro (os dois meses mais fortes); a maioria do RS"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "flores amarelas; pétalas amarelas (etiquetas de coletores diferentes)",
+      "nota": "Contagem de 28/12/2026, com a mesma equipe valendo um. Janeiro e março têm só 2 coletores, mas ficam no meio da época. Junho tem uma equipe só (MS). Etiquetas com flor branca ou roxa não contaram.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "canjiqueira",
+      "campo": "aves",
+      "valor": [
+        "aves (espécies não identificadas na fonte; comem o fruto)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "PDF p. 188 (p. 190 impressa), Byrsonima orbignyana, Utilização: alimento de aves, que espalham as sementes"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Fruto comestível (…) Alimento de aves, dispersoras",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "murici-pequeno",
+      "campo": "frutifera",
+      "valor": true,
+      "citacoes": [
+        {
+          "fonte_id": "gbif-etiquetas-byrsonima-intermedia",
+          "local": "\"fruto comestível\" em etiquetas de três equipes: UFU 64124 (Rocha, MG), UFG 30346 (Vilela, TO: \"de pouco valor\") e UNESP-IS 9859 e 9852 (Melo; Ferreira, MS)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Arbusto de 0,8m; fruto comestível de pouco valor",
+      "nota": "A auditoria retirou o valor porque o livro do Cerrado não dizia que parte se come; as etiquetas dizem que é o fruto. Nenhuma diz como se come. Se faltar uma publicação, deixar sem_dados.",
+      "revisao": "recusada",
+      "motivo": "Só etiquetas de herbário dizem que o fruto se come; em 4 buscas não achei publicação que diga isso desta espécie, só de outros muricis."
+    },
+    {
+      "slug": "murici-pequeno",
+      "campo": "borboletas",
+      "valor": [
+        "Cerconota achatina (mariposa)",
+        "Lasiothyris pervicax (mariposa)",
+        "Netechma formosa (mariposa)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "carregaro-2011-insetos-botoes-cerrado",
+          "local": "PDF p. 89 e 91 (Anexo I): adultos obtidos de inflorescências de Byrsonima intermedia — DF"
+        },
+        {
+          "fonte_id": "borges-2013-cerconota-byrsonima-intermedia",
+          "local": "resumo: a lagarta de Cerconota achatina faz abrigos nas folhas de Byrsonima intermedia — Uberlândia, MG"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Cerconota achatina (…) Byrsonima intermedia; Netechma formosa (…) Byrsonima intermedia",
+      "nota": "As lagartas comem a planta. Só Cerconota achatina está nas duas fontes. Uma Lycaenidae sem nome (sp. 106) ficou de fora.",
+      "revisao": "aprovada"
+    }
+  ],
+  "nao_achado": [
+    {
+      "slug": "mata-pasto",
+      "campos": [
+        "rega_quando",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "NParks, PFAF, EcoCrop, PIER, busca de toxicidade em cabras; UF/IFAS ST125 e governo do Território do Norte não abriram"
+    },
+    {
+      "slug": "fedegoso-do-mato",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "vaso_ou_chao",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "busca de cultivo, poda e rega em português: só a Useful Tropical Plants, já usada, e bases de nomes"
+    },
+    {
+      "slug": "sene-do-campo",
+      "campos": [
+        "rega_quando",
+        "crescimento",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "RHS (rega farta no verão só em estufa), cartilha de borboletas de Buenos Aires; o resto eram lojas e guias comerciais"
+    },
+    {
+      "slug": "sena-aleluia",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "Plant Pono/HPWRA (p. 7: sem prova de toxicidade; p. 13: pede poda regular para conter os ramos, sem dizer se leve ou forte), NParks, UF/IFAS"
+    },
+    {
+      "slug": "fedegoso-da-praia",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "poda",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "NCSU, NParks (a página que a busca traz é de Sesbania grandiflora), protocolo de Buenos Aires (rega só de viveiro); base de polinizadores do Pampa (ICMBio, 2026) deu erro 404; banco HOSTS recusou acesso"
+    },
+    {
+      "slug": "feijao-da-praia",
+      "campos": [
+        "rega_quando",
+        "pets"
+      ],
+      "onde": "UF/IFAS Gardening Solutions, Universidade de Guam, buscas de toxicidade: nada sobre cães, gatos ou animais em geral nesta espécie"
+    },
+    {
+      "slug": "espinilho",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "crescimento",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "RHS (rega só em estufa); Universidade do Chile (ensaio de poda para forragem, sem recomendação); Lillo p. 11 (semente torrada vira bebida, não diz que se come o fruto); crescimento: Useful Tropical Plants diz 2 m em 2 anos, mas o resumo de um documento do Currículo Nacional do Chile diz muito lento e ele não abriu; ficha de Santa Fé e PDF de Ñuñoa não abriram"
+    },
+    {
+      "slug": "acacia-esponjinha",
+      "campos": [
+        "frutifera",
+        "pets"
+      ],
+      "onde": "UF/IFAS, Arizona State, Austin, Sunnylands (fala de alcaloide na semente, sem fonte): nada que diga se gente come o fruto; toxicidade segue contraditória"
+    },
+    {
+      "slug": "fruta-de-papagaio-do-cerrado",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "poda",
+        "frutifera"
+      ],
+      "onde": "busca com A. verticillata e A. lhotzkiana, etiquetas do GBIF (nenhuma fala em fruto comestível)"
+    },
+    {
+      "slug": "salvia-azul",
+      "campos": [
+        "rega_quando",
+        "frutificacao_meses",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "NCSU, Wisconsin, UF/IFAS Nassau, etiquetas do GBIF (fruto só em uma equipe), buscas de toxicidade"
+    },
+    {
+      "slug": "alegria-dos-jardins",
+      "campos": [
+        "crescimento",
+        "frutificacao_meses",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "crescimento segue divergente (NCSU rápido, IFAS moderado); fruto em só 3 etiquetas soltas; \"Scarlet Sage\" da ASPCA é Salvia coccinea, outra espécie"
+    },
+    {
+      "slug": "salvia-celeste",
+      "campos": [
+        "rega_quando",
+        "frutificacao_meses",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "NCSU, RHS, etiquetas do GBIF (nenhuma com fruto), buscas de toxicidade"
+    },
+    {
+      "slug": "erva-da-vida",
+      "campos": [
+        "rega_quando",
+        "poda",
+        "frutificacao_meses",
+        "frutifera",
+        "pets",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "Native Plant Project, RHS, buscas em espanhol; NPSOT recusou acesso; fruto em poucas etiquetas soltas"
+    },
+    {
+      "slug": "canjiqueira",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "crescimento",
+        "vaso_ou_chao",
+        "poda",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "Teodoro e Aoki 2024, estudos de aves do Pantanal; embrapa fora do ar: Circular Técnica 127 (canjiqueira)"
+    },
+    {
+      "slug": "murici-pequeno",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "vaso_ou_chao",
+        "poda",
+        "pets"
+      ],
+      "onde": "buscas de cultivo e consumo, teses da UFU e da UnB, etiquetas do GBIF"
+    }
+  ],
+  "erros_vistos": [
+    {
+      "slug": "mata-pasto",
+      "campo": "propagacao",
+      "problema": "Incompleto: também pega de estaca.",
+      "fonte": "nparks-gardeningsg-senna-alata",
+      "valor": [
+        "semente",
+        "estaquia"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 648, Sementes e Plantio: plantio por mudas ou semeadura direta; semear em sementeira para repicagem, ou a lanço no campo"
+        },
+        {
+          "fonte_id": "pier-senna-alata",
+          "local": "seção Propagation: por sementes, dispersas pela água ou por animais (citando Csurhes & Edwards, 1998)"
+        },
+        {
+          "fonte_id": "nparks-gardeningsg-senna-alata",
+          "local": "Propagation: semente ou estaca lenhosa com hormônio de enraizamento"
+        },
+        {
+          "fonte_id": "nparks-senna-alata",
+          "local": "Cultivation: semente, divisão ou estaca semilenhosa"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    },
+    {
+      "slug": "alegria-dos-jardins",
+      "campo": "borboletas",
+      "problema": "Incompleto: uma etiqueta de herbário dá o nome de uma borboleta que visita a flor.",
+      "fonte": "gbif-etiquetas-salvia-splendens",
+      "valor": [
+        "Parides ascanius (borboleta-da-praia; visita a flor)",
+        "outras borboletas (espécies não identificadas nas fontes)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "ncsu-toolbox-salvia-splendens",
+          "local": "Attracts: Butterflies"
+        },
+        {
+          "fonte_id": "nparks-salvia-splendens",
+          "local": "Fauna Pollination Dispersal Associated Fauna: Butterfly-Attracting Plant"
+        },
+        {
+          "fonte_id": "silva-2015-salvia-neem",
+          "local": "p. 78, Introdução: atrai borboletas"
+        },
+        {
+          "fonte_id": "gbif-etiquetas-salvia-splendens",
+          "local": "JBRJ RB00555660 (Almeida, Parque de Marapendi, RJ, 09/02/2009): flor visitada pela borboleta Parides ascanius"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    },
+    {
+      "slug": "murici-pequeno",
+      "campo": "luz",
+      "problema": "Incompleto: a ficha só traz meia-sombra, mas muitos coletores descrevem a planta como de sol.",
+      "fonte": "gbif-etiquetas-byrsonima-intermedia",
+      "valor": [
+        "sol_pleno",
+        "meia_sombra"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 262, ficha Byrsonima intermedia, Plantio: tolerância à sombra: sim (sustenta só meia_sombra; não fala de sol)"
+        },
+        {
+          "fonte_id": "gbif-etiquetas-byrsonima-intermedia",
+          "local": "heliófila (de sol) em etiquetas de mais de 8 coletores, entre eles JBRJ RB01620267 (MS), IBGE00086162 (GO), UTFPR-CP 16409 (MG), UFRN00024896 (SP) e UFJF 40801 (MG); três outras dizem semi-ciófila, semi-umbrófila ou umbrófila"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    },
+    {
+      "slug": "murici-pequeno",
+      "campo": "aves",
+      "problema": "Incompleto: há estudo com os nomes das aves que comem o fruto.",
+      "fonte": "silva-aves-frugivoras-cerrado-ufu",
+      "valor": [
+        "Turdus leucomelas (come o fruto)",
+        "Tangara palmarum (come o fruto)",
+        "Elaenia cristata (come o fruto)",
+        "Pitangus sulphuratus (come o fruto)",
+        "Saltator similis (come o fruto)",
+        "Icterus pyrrhopterus (come o fruto)",
+        "Patagioenas picazuro (come o fruto)",
+        "Neothraupis fasciata (come o fruto)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 262, Identificação: dispersão: aves e morcegos"
+        },
+        {
+          "fonte_id": "sp-cidade-amiga-fauna",
+          "local": "pdf p. 96, Lista das espécies vegetais atrativas à fauna, Arbustos: Byrsonima intermedia (murici) — insetos e aves"
+        },
+        {
+          "fonte_id": "silva-aves-frugivoras-cerrado-ufu",
+          "local": "PDF p. 24 a 26, Tabela 2, coluna B (Byrsonima intermedia): aves que comeram o fruto — Uberlândia, MG"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "nota": "A Tabela 3 conta 9 espécies, mas a coluna B da Tabela 2 só mostra 8, que somam os mesmos 20 registros.",
+      "confere": true
+    }
+  ]
+}

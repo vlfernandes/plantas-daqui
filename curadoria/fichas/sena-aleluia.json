@@ -98,9 +98,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-senna-pendula",
+        "local": "Landscape Uses: Parks & Gardens, Small Gardens"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -214,9 +219,16 @@
     "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Phoebis sennae"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-gardening-cloudless-sulphur",
+        "local": "Introduced Host Species: Senna pendula var. glabrata entre as plantas que alimentam as lagartas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -270,6 +282,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: meses de flor (o ano todo; o forte é de março a junho) e de fruto (fevereiro a dezembro; janeiro só tem um coletor), com mais uma fonte; texto do alerta de invasora. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. DIVERGENTE: floracao_meses e frutificacao_meses — o artigo de Belo Horizonte dá flor de março a maio e fruto de abril a julho; as etiquetas do país mostram mais meses (usada a união). Nome: a Flora não dá nome popular. 'Sena-aleluia' é o nome no Registro Nacional de Cultivares (mapa-rnc-2026, registro 25519). 'Canudo-de-pito' tem etiquetas de vários coletores, mas já é o principal da Escallonia bifida; 'fedegoso' serve a muitas sennas, uma delas tóxica (S. occidentalis). 'Chuva-de-ouro' e 'fedegoso-bravo' também são nomes de outras plantas do site. Pets: sem_dados, mesmo critério de manduirana, pau-cigarra, fedegoso-grande e sene-do-campo: Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Mas há sennas tóxicas para animais. A avaliação da Universidade da Flórida (2015) não achou prova de toxicidade desta espécie. DIVERGENTE: luz — NParks sol pleno (usado); a avaliação da Flórida repete de um site de jardinagem 'sol pleno a sombra parcial'; no Brasil, etiquetas a chamam de heliófila (RB01612887, HCF 41493) e, algumas, de semi-ciófila (HCF 36881). DIVERGENTE: porte_m — Brisbane 2 a 4 m; Queensland até cerca de 5 m; livro do Pantanal 1 a 3 m. O livro do Pantanal diz que tem flor e vagem em grande parte do ano. Invasora: as duas fontes falam da variedade glabrata. O guia da EDP lista 'Cassia bicapsularis' como canudo-de-pito, mas a Flora não traz esse nome como sinônimo: não usado para calçada. Não consta em ameacadas.csv. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: meses de flor (o ano todo; o forte é de março a junho) e de fruto (fevereiro a dezembro; janeiro só tem um coletor), com mais uma fonte; texto do alerta de invasora. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. DIVERGENTE: floracao_meses e frutificacao_meses — o artigo de Belo Horizonte dá flor de março a maio e fruto de abril a julho; as etiquetas do país mostram mais meses (usada a união). Nome: a Flora não dá nome popular. 'Sena-aleluia' é o nome no Registro Nacional de Cultivares (mapa-rnc-2026, registro 25519). 'Canudo-de-pito' tem etiquetas de vários coletores, mas já é o principal da Escallonia bifida; 'fedegoso' serve a muitas sennas, uma delas tóxica (S. occidentalis). 'Chuva-de-ouro' e 'fedegoso-bravo' também são nomes de outras plantas do site. Pets: sem_dados, mesmo critério de manduirana, pau-cigarra, fedegoso-grande e sene-do-campo: Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Mas há sennas tóxicas para animais. A avaliação da Universidade da Flórida (2015) não achou prova de toxicidade desta espécie. DIVERGENTE: luz — NParks sol pleno (usado); a avaliação da Flórida repete de um site de jardinagem 'sol pleno a sombra parcial'; no Brasil, etiquetas a chamam de heliófila (RB01612887, HCF 41493) e, algumas, de semi-ciófila (HCF 36881). DIVERGENTE: porte_m — Brisbane 2 a 4 m; Queensland até cerca de 5 m; livro do Pantanal 1 a 3 m. O livro do Pantanal diz que tem flor e vagem em grande parte do ano. Invasora: as duas fontes falam da variedade glabrata. O guia da EDP lista 'Cassia bicapsularis' como canudo-de-pito, mas a Flora não traz esse nome como sinônimo: não usado para calçada. Não consta em ameacadas.csv. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas. | Completar (28/12/2026): vaso_ou_chao, borboletas."
 }

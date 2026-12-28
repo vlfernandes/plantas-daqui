@@ -68,12 +68,17 @@
   ],
   "luz": {
     "valor": [
+      "sol_pleno",
       "meia_sombra"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 262, ficha Byrsonima intermedia, Plantio: tolerância à sombra: sim (sustenta só meia_sombra; não fala de sol)"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-byrsonima-intermedia",
+        "local": "heliófila (de sol) em etiquetas de mais de 8 coletores, entre eles JBRJ RB01620267 (MS), IBGE00086162 (GO), UTFPR-CP 16409 (MG), UFRN00024896 (SP) e UFJF 40801 (MG); três outras dizem semi-ciófila, semi-umbrófila ou umbrófila"
       }
     ],
     "confianca": "uma_fonte"
@@ -239,7 +244,14 @@
   },
   "aves": {
     "valor": [
-      "aves (espécies não identificadas nas fontes)"
+      "Turdus leucomelas (come o fruto)",
+      "Tangara palmarum (come o fruto)",
+      "Elaenia cristata (come o fruto)",
+      "Pitangus sulphuratus (come o fruto)",
+      "Saltator similis (come o fruto)",
+      "Icterus pyrrhopterus (come o fruto)",
+      "Patagioenas picazuro (come o fruto)",
+      "Neothraupis fasciata (come o fruto)"
     ],
     "citacoes": [
       {
@@ -249,14 +261,31 @@
       {
         "fonte_id": "sp-cidade-amiga-fauna",
         "local": "pdf p. 96, Lista das espécies vegetais atrativas à fauna, Arbustos: Byrsonima intermedia (murici) — insetos e aves"
+      },
+      {
+        "fonte_id": "silva-aves-frugivoras-cerrado-ufu",
+        "local": "PDF p. 24 a 26, Tabela 2, coluna B (Byrsonima intermedia): aves que comeram o fruto — Uberlândia, MG"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Cerconota achatina (mariposa)",
+      "Lasiothyris pervicax (mariposa)",
+      "Netechma formosa (mariposa)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "carregaro-2011-insetos-botoes-cerrado",
+        "local": "PDF p. 89 e 91 (Anexo I): adultos obtidos de inflorescências de Byrsonima intermedia — DF"
+      },
+      {
+        "fonte_id": "borges-2013-cerconota-byrsonima-intermedia",
+        "local": "resumo: a lagarta de Cerconota achatina faz abrigos nas folhas de Byrsonima intermedia — Uberlândia, MG"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": null,
@@ -264,8 +293,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (22/12/2026). CONFERIDO na fonte e mantido: luz meia_sombra (Guia de recomposição do Cerrado p. 262 e tabela p. 823: tolerância à sombra 'Sim', que a legenda da p. 834 define como 'tolerante em todo o ciclo de vida'; nenhuma fonte achada fala em sol pleno, por isso sol_pleno não entrou; uma_fonte); porte_m 6 m (Guia p. 262: altura adulta 1 a 6 m); crescimento moderado (Guia p. 262 e p. 823 — mesmo livro, uma_fonte); solo bem drenado e fértil (Guia p. 262; tabela p. 823: BDF); propagação por semente (Guia p. 262); floracao_meses dez–fev (Zambão 2011, p. 26 do PDF: pico de dez. a fev., flores em todos os meses menos agosto, Dourados-MS); frutificacao_meses out–jun (Guia p. 823: coleta out.–jun.; Zambão p. 26–27: primeiros frutos em outubro, mais plantas com frutos em fev.–mar., últimos em setembro) — confirmado; frutifera (Guia p. 262: usos 'alimentício'; nenhuma segunda fonte achada) — uma_fonte; abelhas (Oliveira et al. 2007, UFMS, p. 756–757: Epicharis polinizadoras efetivas, Arhysoceble e Xanthopedia eventuais, Tetrapedia, Paratrigona lineata e Trigona pilhadoras; Zambão 2011, UFGD, Tabela da p. 39 do PDF: Centris, Epicharis, Exomalopsis, Plebeia, Trigona, Augochlorini; grupos de pesquisa distintos) — confirmado; aves (Guia p. 262: dispersão por aves e morcegos; Manual Cidade Amiga da Fauna, SP, pdf p. 96: insetos e aves) — confirmado. tipo arbusto = Flora do Brasil (catálogo: só 'Arbusto'). pets sem_relatos: baixei de novo em 22/12/2026 as listas completas da ASPCA para cães e para gatos (de Adam-and-Eve a Zinnia, tóxicas e não tóxicas) e a tabela do Manual MSD Vet (de Abrus a Zantedeschia) e procurei 'Byrsonima', 'Malpighiaceae', 'murici', 'nance', 'acerola' e 'Barbados cherry': nenhum aparece; o gênero não tem espécie tóxica conhecida; mantido. Fotos: as 5 (iNaturalist, CC BY) mostram a planta (cachos de flores amarelas, folhas, touceira no campo); mantidas. MUDOU: resumo — 'arbusto baixo' virou 'arbusto, em geral baixo', para não contradizer o porte de até 6 m do Guia. Nome: 'murici-pequeno' é o do Guia (p. 262 e p. 823); uma matéria de jornal (Diário do Nordeste, fonte não usada) chama a espécie de 'murici-do-campo' e dá 'murici-pequeno' a B. verbascifolia — o Guia da Embrapa dá 'muricizão' para B. verbascifolia, então o nome fica. DIVERGENTE: porte_m — nenhum manual de arborização urbana cobre a espécie (ausente de calcada-especies.csv), então vale a altura adulta do Guia de recomposição (1 a 6 m); as populações estudadas tinham 0,4 a 1,6 m (Oliveira et al. 2007, Campo Grande-MS, p. 756) e 0,38 a 0,94 m (Zambão 2011, Dourados-MS, p. 23 do PDF). Tipo: o Guia diz 'arbusto, árvore' (p. 262) e 'árvore' (p. 823); seguida a Flora do Brasil (arbusto). calcada e sob_fiacao: sem fonte, sem_dados. Ameaçada: ausente de ameacadas.csv (só outras 17 espécies de Byrsonima). Invasora: busca na web não achou relato de invasão ou naturalização fora da área natural; alertas seguem sem_dados. Nenhuma fonte nova registrada.\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: casca de murici tóxica em dose alta (mesmo critério de murici e muricizão). Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados.\nAuditoria de risco (23/12/2026): frutifera true → sem_dados e resumo sem o uso alimentício: a única fonte (Guia de recomposição do Cerrado, p. 262) só diz 'Usos: Alimentício', sem dizer que parte se come nem como; a busca só achou consumo do fruto em outras espécies de Byrsonima.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (22/12/2026). CONFERIDO na fonte e mantido: luz meia_sombra (Guia de recomposição do Cerrado p. 262 e tabela p. 823: tolerância à sombra 'Sim', que a legenda da p. 834 define como 'tolerante em todo o ciclo de vida'; nenhuma fonte achada fala em sol pleno, por isso sol_pleno não entrou; uma_fonte); porte_m 6 m (Guia p. 262: altura adulta 1 a 6 m); crescimento moderado (Guia p. 262 e p. 823 — mesmo livro, uma_fonte); solo bem drenado e fértil (Guia p. 262; tabela p. 823: BDF); propagação por semente (Guia p. 262); floracao_meses dez–fev (Zambão 2011, p. 26 do PDF: pico de dez. a fev., flores em todos os meses menos agosto, Dourados-MS); frutificacao_meses out–jun (Guia p. 823: coleta out.–jun.; Zambão p. 26–27: primeiros frutos em outubro, mais plantas com frutos em fev.–mar., últimos em setembro) — confirmado; frutifera (Guia p. 262: usos 'alimentício'; nenhuma segunda fonte achada) — uma_fonte; abelhas (Oliveira et al. 2007, UFMS, p. 756–757: Epicharis polinizadoras efetivas, Arhysoceble e Xanthopedia eventuais, Tetrapedia, Paratrigona lineata e Trigona pilhadoras; Zambão 2011, UFGD, Tabela da p. 39 do PDF: Centris, Epicharis, Exomalopsis, Plebeia, Trigona, Augochlorini; grupos de pesquisa distintos) — confirmado; aves (Guia p. 262: dispersão por aves e morcegos; Manual Cidade Amiga da Fauna, SP, pdf p. 96: insetos e aves) — confirmado. tipo arbusto = Flora do Brasil (catálogo: só 'Arbusto'). pets sem_relatos: baixei de novo em 22/12/2026 as listas completas da ASPCA para cães e para gatos (de Adam-and-Eve a Zinnia, tóxicas e não tóxicas) e a tabela do Manual MSD Vet (de Abrus a Zantedeschia) e procurei 'Byrsonima', 'Malpighiaceae', 'murici', 'nance', 'acerola' e 'Barbados cherry': nenhum aparece; o gênero não tem espécie tóxica conhecida; mantido. Fotos: as 5 (iNaturalist, CC BY) mostram a planta (cachos de flores amarelas, folhas, touceira no campo); mantidas. MUDOU: resumo — 'arbusto baixo' virou 'arbusto, em geral baixo', para não contradizer o porte de até 6 m do Guia. Nome: 'murici-pequeno' é o do Guia (p. 262 e p. 823); uma matéria de jornal (Diário do Nordeste, fonte não usada) chama a espécie de 'murici-do-campo' e dá 'murici-pequeno' a B. verbascifolia — o Guia da Embrapa dá 'muricizão' para B. verbascifolia, então o nome fica. DIVERGENTE: porte_m — nenhum manual de arborização urbana cobre a espécie (ausente de calcada-especies.csv), então vale a altura adulta do Guia de recomposição (1 a 6 m); as populações estudadas tinham 0,4 a 1,6 m (Oliveira et al. 2007, Campo Grande-MS, p. 756) e 0,38 a 0,94 m (Zambão 2011, Dourados-MS, p. 23 do PDF). Tipo: o Guia diz 'arbusto, árvore' (p. 262) e 'árvore' (p. 823); seguida a Flora do Brasil (arbusto). calcada e sob_fiacao: sem fonte, sem_dados. Ameaçada: ausente de ameacadas.csv (só outras 17 espécies de Byrsonima). Invasora: busca na web não achou relato de invasão ou naturalização fora da área natural; alertas seguem sem_dados. Nenhuma fonte nova registrada.\nFechamento da rodada 3 (23/12/2026): pets sem_relatos → sem_dados: casca de murici tóxica em dose alta (mesmo critério de murici e muricizão). Critério único: ausente das listas, mas com indício de toxicidade na espécie ou no gênero, fica sem_dados.\nAuditoria de risco (23/12/2026): frutifera true → sem_dados e resumo sem o uso alimentício: a única fonte (Guia de recomposição do Cerrado, p. 262) só diz 'Usos: Alimentício', sem dizer que parte se come nem como; a busca só achou consumo do fruto em outras espécies de Byrsonima. | Completar (28/12/2026): borboletas, luz (corrigido), aves (corrigido).",
   "nomes_populares": [
     {
       "nome": "murici",

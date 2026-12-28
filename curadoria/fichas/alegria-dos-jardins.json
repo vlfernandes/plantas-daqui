@@ -203,9 +203,27 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-salvia-splendens",
+        "local": "flor em etiquetas de 5 ou mais coletores em janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro; mais em outubro e novembro"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": null,
@@ -223,9 +241,16 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-salvia-splendens",
+        "local": "UFMG 34260 (Oliveira, Belo Horizonte, MG): coletada no projeto \"Plantas visitadas por abelhas\"; JBRJ RB01527722 (Affonso, Rio de Janeiro, RJ): \"fortemente melífera\""
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
@@ -245,7 +270,8 @@
   },
   "borboletas": {
     "valor": [
-      "borboletas (espécies não identificadas nas fontes)"
+      "Parides ascanius (borboleta-da-praia; visita a flor)",
+      "outras borboletas (espécies não identificadas nas fontes)"
     ],
     "citacoes": [
       {
@@ -259,9 +285,13 @@
       {
         "fonte_id": "silva-2015-salvia-neem",
         "local": "p. 78, Introdução: atrai borboletas"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-salvia-splendens",
+        "local": "JBRJ RB00555660 (Almeida, Parque de Marapendi, RJ, 09/02/2009): flor visitada pela borboleta Parides ascanius"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": null,
@@ -379,6 +409,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 23/12/2026. Todos os campos conferidos nas fontes. Nome principal mantido: alegria-dos-jardins é o primeiro nome na Flora e no artigo da UFSC (2015), que também dá sálvia e sangue-de-adão; sálvia-vermelha só aparece na Flora; RNC e Cesumar usam apenas sálvia, nome que também é o do tempero. Mudou: aves passou a confirmado; fonte brasileira nova em luz, rega, propagação e borboletas; local da propagação na NCSU corrigido. Fotos: saiu a 128356082 (planta cultivada na Índia, sem grau de pesquisa), entrou a 110764589 (planta inteira, São Paulo) e a principal agora é do Rio de Janeiro. Pets: sem_dados; a espécie não está nas listas ASPCA e MSD, mas Salvia reflexa, do mesmo gênero, é tóxica para o gado (guia da Texas A&M, visto só pelo resumo da busca). DIVERGENTE: porte_m — RHS até 0,5 m e IFAS em geral 0,3–0,45 m; NCSU 0,3–0,9 m. DIVERGENTE: crescimento — NCSU rápido, IFAS moderado; sem_dados. DIVERGENTE: luz — RHS e NParks só sol pleno; NCSU e IFAS aceitam meia-sombra. Floração: só estações dos EUA e da Europa."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 23/12/2026. Todos os campos conferidos nas fontes. Nome principal mantido: alegria-dos-jardins é o primeiro nome na Flora e no artigo da UFSC (2015), que também dá sálvia e sangue-de-adão; sálvia-vermelha só aparece na Flora; RNC e Cesumar usam apenas sálvia, nome que também é o do tempero. Mudou: aves passou a confirmado; fonte brasileira nova em luz, rega, propagação e borboletas; local da propagação na NCSU corrigido. Fotos: saiu a 128356082 (planta cultivada na Índia, sem grau de pesquisa), entrou a 110764589 (planta inteira, São Paulo) e a principal agora é do Rio de Janeiro. Pets: sem_dados; a espécie não está nas listas ASPCA e MSD, mas Salvia reflexa, do mesmo gênero, é tóxica para o gado (guia da Texas A&M, visto só pelo resumo da busca). DIVERGENTE: porte_m — RHS até 0,5 m e IFAS em geral 0,3–0,45 m; NCSU 0,3–0,9 m. DIVERGENTE: crescimento — NCSU rápido, IFAS moderado; sem_dados. DIVERGENTE: luz — RHS e NParks só sol pleno; NCSU e IFAS aceitam meia-sombra. Floração: só estações dos EUA e da Europa. | Completar (28/12/2026): floracao_meses, abelhas, borboletas (corrigido)."
 }

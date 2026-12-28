@@ -84,9 +84,14 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "media",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-senna-alata",
+        "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 4,
@@ -128,9 +133,18 @@
     "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-gardeningsg-senna-alata",
+        "local": "Sun and soil needs: vai melhor plantada direto no chão"
+      },
+      {
+        "fonte_id": "nparks-senna-alata",
+        "local": "Landscape Uses: parques, jardins e jardins pequenos"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -146,13 +160,19 @@
     "confianca": "uma_fonte"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "drastica",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-gardeningsg-senna-alata",
+        "local": "Growing: precisa de poda forte e regular; a poda controla o tamanho e areja a planta"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
-      "semente"
+      "semente",
+      "estaquia"
     ],
     "citacoes": [
       {
@@ -162,9 +182,17 @@
       {
         "fonte_id": "pier-senna-alata",
         "local": "seção Propagation: por sementes, dispersas pela água ou por animais (citando Csurhes & Edwards, 1998)"
+      },
+      {
+        "fonte_id": "nparks-gardeningsg-senna-alata",
+        "local": "Propagation: semente ou estaca lenhosa com hormônio de enraizamento"
+      },
+      {
+        "fonte_id": "nparks-senna-alata",
+        "local": "Cultivation: semente, divisão ou estaca semilenhosa"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "floracao_meses": {
     "valor": [
@@ -263,6 +291,13 @@
       {
         "tipo": "outro",
         "texto": "Tem raízes superficiais; o guia de arborização que registra isso lembra que esse tipo de raiz pode estragar calçadas, encanamentos e muros próximos."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Pode ser venenosa para animais de criação, aves e peixes, segundo uma base da FAO; outra fonte fala sobretudo em cabras. Nenhuma das duas descreve um caso.",
+        "para": [
+          "pets"
+        ]
       }
     ],
     "citacoes": [
@@ -281,12 +316,20 @@
       {
         "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
         "local": "PDF p. 82, Tabela 13: entre as nove espécies da matriz de seleção com sistema radicular superficial; PDF p. 52, item Sistema Radicular: raízes superficiais causam problemas em calçadas, encanamentos e muros"
+      },
+      {
+        "fonte_id": "ecocrop-senna-alata",
+        "local": "Further information: pode ser venenosa para gado, aves de criação e peixes"
+      },
+      {
+        "fonte_id": "pfaf-senna-alata",
+        "local": "Known Hazards: há relato de que é venenosa, sobretudo para cabras; a casca é usada para matar peixe"
       }
     ],
     "confianca": "confirmado"
   },
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "REVISÃO 22/12/2026 (revisor independente). CONFERIDO na fonte: luz (Cerrado p. 648 'Tolerância à sombra: Parcial' e tabela p. 821; PIER: cresce melhor ao sol — sol_pleno tem 2 fontes, meia_sombra só o Cerrado, mantido uma_fonte); porte_m 4 (Guia Goeldi PDF p. 199 'arvoreta de até 4 m', citando [54] p. 518; Tabela 3, PDF p. 61, altura pequena); crescimento rápido (Cerrado p. 648/821; Goeldi Tabela 7, PDF p. 72–73); solo (Cerrado p. 648); propagação por semente (Cerrado p. 648; PIER); floração jan–jun e out–dez (BP91 p. 30, Tabela 1, Pantanal); frutificação jul–set (coleta de sementes, Cerrado p. 821); abelhas (Cerrado p. 648 'Polinização: Abelhas'; BP91 p. 30 — grupos distintos); borboletas Phoebis sennae (UF/IFAS IN929: S. alata entre os hospedeiros introduzidos na Flórida, figura 20; borboleta ocorre até a Argentina). Fotos: as 5 mostram a planta (vagens, inflorescência, folhas), licença cc-by, iNaturalist. tipo arbusto confere (Flora: Arbusto/Árvore/Subarbusto; Cerrado e Pantanal: arbusto). Não ameaçada (ausente de ameacadas.csv). Nativa do Brasil; invasora fora da área natural (PIER: Austrália — NT e Queensland — e ilhas do Pacífico; UF/IFAS Gardening Solutions: não plantar na Flórida). ALTERADO: alertas — (1) texto da invasora reescrito: a frase antiga ligava 'moitas fechadas' à Flórida, o que a fonte não diz; Austrália agora sustentada pela seção Presence do PIER (citada como invasora no NT e QLD), não só pela avaliação de risco; (2) alerta de purgante: retirado o conselho 'não use como chá caseiro', que não está na fonte; ficou só o que Plantas do Pantanal p. 141 impressa diz (raiz purgante violento, folha jovem e semente purgantes, suspeita de abortiva); (3) alerta de raiz: Goeldi Tabela 13 (PDF p. 82) dá raiz superficial e o item Sistema Radicular (PDF p. 52) diz que raízes superficiais causam problemas em calçadas, encanamentos e muros — texto ficou mais claro para o leigo (tipo mantido 'outro': a fonte não chama a raiz desta espécie de agressiva). calcada e sob_fiacao continuam sem_dados: Goeldi (PDF p. 106) recomenda as espécies de pequeno porte da Tabela 3 para vias estreitas sob rede elétrica com calçada ≥ 1,9 m, mas é recomendação genérica do grupo, não explícita para S. alata, e o mesmo guia a lista com raiz superficial; não está em calcada-especies.csv. pets mantido sem_dados (congênere S. occidentalis tóxica/suspeita para bovinos e partes desta espécie são purgantes; não aceito sem_relatos por parentesco). Nome popular: 'mata-pasto' (Pantanal p. 141, BP91, Goeldi PDF p. 133) é razoável; 'fedegosão' (Cerrado p. 648, nome do arquivo) também; 'mata-pasto' é ambíguo com S. obtusifolia/S. reticulata. Busca na web por registro brasileiro de lagartas em S. alata: não achei (banco HOSTS e uma página da Texas A&M citam Phoebis philea, mas não foram conferidos/usados). DIVERGENTE: porte_m — Goeldi (paisagismo) até 4 m (usado); Cerrado p. 648: 1–3 m adulta; Plantas do Pantanal: 1–2 m; PIER (Flora of China): 1,5–3 (–5) m. DIVERGENTE: frutificacao_meses — Cerrado: coleta de sementes jul–set; Plantas do Pantanal: quase sempre com flor e vagem. DIVERGENTE: alertas (Flórida) — Gardening Solutions diz para não plantar; o rodapé do IN929 mostra a avaliação UF/IFAS como 'Caution' (manejar para não escapar); texto do alerta segue a recomendação de não plantar, a mais conservadora.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/6060222, escolhida a olho entre as da ficha.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → true, por Museu Goeldi. calcada segue sem_dados: o Museu Goeldi e o IFS (Sergipe) a indicam, mas outra fonte da ficha diz que as raízes superficiais estragam calçadas.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "REVISÃO 22/12/2026 (revisor independente). CONFERIDO na fonte: luz (Cerrado p. 648 'Tolerância à sombra: Parcial' e tabela p. 821; PIER: cresce melhor ao sol — sol_pleno tem 2 fontes, meia_sombra só o Cerrado, mantido uma_fonte); porte_m 4 (Guia Goeldi PDF p. 199 'arvoreta de até 4 m', citando [54] p. 518; Tabela 3, PDF p. 61, altura pequena); crescimento rápido (Cerrado p. 648/821; Goeldi Tabela 7, PDF p. 72–73); solo (Cerrado p. 648); propagação por semente (Cerrado p. 648; PIER); floração jan–jun e out–dez (BP91 p. 30, Tabela 1, Pantanal); frutificação jul–set (coleta de sementes, Cerrado p. 821); abelhas (Cerrado p. 648 'Polinização: Abelhas'; BP91 p. 30 — grupos distintos); borboletas Phoebis sennae (UF/IFAS IN929: S. alata entre os hospedeiros introduzidos na Flórida, figura 20; borboleta ocorre até a Argentina). Fotos: as 5 mostram a planta (vagens, inflorescência, folhas), licença cc-by, iNaturalist. tipo arbusto confere (Flora: Arbusto/Árvore/Subarbusto; Cerrado e Pantanal: arbusto). Não ameaçada (ausente de ameacadas.csv). Nativa do Brasil; invasora fora da área natural (PIER: Austrália — NT e Queensland — e ilhas do Pacífico; UF/IFAS Gardening Solutions: não plantar na Flórida). ALTERADO: alertas — (1) texto da invasora reescrito: a frase antiga ligava 'moitas fechadas' à Flórida, o que a fonte não diz; Austrália agora sustentada pela seção Presence do PIER (citada como invasora no NT e QLD), não só pela avaliação de risco; (2) alerta de purgante: retirado o conselho 'não use como chá caseiro', que não está na fonte; ficou só o que Plantas do Pantanal p. 141 impressa diz (raiz purgante violento, folha jovem e semente purgantes, suspeita de abortiva); (3) alerta de raiz: Goeldi Tabela 13 (PDF p. 82) dá raiz superficial e o item Sistema Radicular (PDF p. 52) diz que raízes superficiais causam problemas em calçadas, encanamentos e muros — texto ficou mais claro para o leigo (tipo mantido 'outro': a fonte não chama a raiz desta espécie de agressiva). calcada e sob_fiacao continuam sem_dados: Goeldi (PDF p. 106) recomenda as espécies de pequeno porte da Tabela 3 para vias estreitas sob rede elétrica com calçada ≥ 1,9 m, mas é recomendação genérica do grupo, não explícita para S. alata, e o mesmo guia a lista com raiz superficial; não está em calcada-especies.csv. pets mantido sem_dados (congênere S. occidentalis tóxica/suspeita para bovinos e partes desta espécie são purgantes; não aceito sem_relatos por parentesco). Nome popular: 'mata-pasto' (Pantanal p. 141, BP91, Goeldi PDF p. 133) é razoável; 'fedegosão' (Cerrado p. 648, nome do arquivo) também; 'mata-pasto' é ambíguo com S. obtusifolia/S. reticulata. Busca na web por registro brasileiro de lagartas em S. alata: não achei (banco HOSTS e uma página da Texas A&M citam Phoebis philea, mas não foram conferidos/usados). DIVERGENTE: porte_m — Goeldi (paisagismo) até 4 m (usado); Cerrado p. 648: 1–3 m adulta; Plantas do Pantanal: 1–2 m; PIER (Flora of China): 1,5–3 (–5) m. DIVERGENTE: frutificacao_meses — Cerrado: coleta de sementes jul–set; Plantas do Pantanal: quase sempre com flor e vagem. DIVERGENTE: alertas (Flórida) — Gardening Solutions diz para não plantar; o rodapé do IN929 mostra a avaliação UF/IFAS como 'Caution' (manejar para não escapar); texto do alerta segue a recomendação de não plantar, a mais conservadora.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/6060222, escolhida a olho entre as da ficha.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → true, por Museu Goeldi. calcada segue sem_dados: o Museu Goeldi e o IFS (Sergipe) a indicam, mas outra fonte da ficha diz que as raízes superficiais estragam calçadas. | Completar (28/12/2026): rega, poda, vaso_ou_chao, alerta_novo, propagacao (corrigido).",
   "nomes_populares": [
     {
       "nome": "fedegosão",
