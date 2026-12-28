@@ -10,3 +10,4 @@ Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lot
 - No fim: exportar o site, medir fotos das fichas novas, testes completos.
 - Conferir: cipo-cruz, altura no Waterwise (15 a 25 pés) contra 3,7 m na ficha.
 - Antes de publicar ficha que estava fora do site: preencher `para` nos alertas de toxicidade (lista em c05f3f4 em diante).
+- `para` já preenchido: maracuja-poranga, maracuja-folha-de-uva, bons-dias, jetirana. No fim, passar em todas as fichas curadas com alerta de toxicidade sem `para` (philodendron-mayoi, philodendron-brandtianum, imbe-veruga, amarilis, bertalha-coracao, miomiquinho, balaozinho e outras).
