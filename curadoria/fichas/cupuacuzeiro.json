@@ -111,9 +111,14 @@
     "confianca": "confirmado"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "medio",
+    "citacoes": [
+      {
+        "fonte_id": "utp-theobroma-grandiflorum",
+        "local": "Cultivation Details, citando Lorenzi, Árvores Brasileiras v. 2: mudas crescem moderadamente bem; Growth Rate: Medium"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "raiz": {
     "valor": "precisa_de_espaco",
@@ -141,9 +146,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-norte",
+        "local": "PDF p. 535 (impressa 534): cultura de fundo de quintal; plantas coletadas em pomares caseiros"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -547,8 +557,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes (PDFs da Embrapa baixados, capítulo do Plantas para o Futuro Norte na biblioteca, Shanley, listas ASPCA e MSD): luz, porte, solo, poda, propagação, floração, frutificação, frutífera, abelhas, pets e alerta de frutos pesados que caem — todos sustentados. Mudanças: porte_m ganhou a citação da Embrapa 1995 (4–8 m em cultivo); valor 10 m mantido (teto em cultivo pelo PPF Norte e Shanley; na mata passa de 18–30 m, por isso não usar em calçada/fiação sem poda). floracao_meses: + PPF Norte (pico jul–set, flores esparsas o ano todo) e Embrapa 2025 (pico jul–ago, Belém) → confirmado; as fontes divergem no mês de pico (Embrapa 1995: nov–jan no Pará), mas todas caem dentro de jun–mar. frutificacao_meses: + Shanley (1º semestre) e Embrapa Amapá (fev–mai) → confirmado; nov–dez só vêm da Embrapa 1995 (Pará). abelhas: as 5 espécies são polinizadoras efetivas na Tabela 5.1 (Embrapa 2025); o PPF confirma só Plebeia minima, Ptilotrigona lurida e Trigonisca (gênero). pets: Theobroma ausente das listas ASPCA (cães e gatos) e MSD, reconferidas em 20/12/2026 → sem_relatos mantido; atenção humana: é do mesmo gênero do cacau (chocolate/teobromina é tóxico para cães em fontes veterinárias de alimentos, não nas listas de plantas); a semente de cupuaçu tem teacrina no lugar de teobromina e não achei fonte sobre toxicidade do cupuaçu para pets. Não consta em ameacadas.csv; não é conhecida como invasora: avaliação HPWRA (hpwra-theobroma-grandiflorum, 2022) classifica como baixo risco e sem registro de naturalização. Fotos (5, iNaturalist, cc-by/cc-by-sa) mostram fruto e flores da espécie. calcada segue sem_dados (nenhum manual de arborização cita a espécie). | Mantenedor (20/12/2026): pets rebaixado para sem_dados — mesmo gênero do cacau (Theobroma), cuja teobromina é tóxica para cães; ausência nas listas ASPCA/MSD não basta aqui.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/31152366, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 20/12/2026. Conferidos nas fontes (PDFs da Embrapa baixados, capítulo do Plantas para o Futuro Norte na biblioteca, Shanley, listas ASPCA e MSD): luz, porte, solo, poda, propagação, floração, frutificação, frutífera, abelhas, pets e alerta de frutos pesados que caem — todos sustentados. Mudanças: porte_m ganhou a citação da Embrapa 1995 (4–8 m em cultivo); valor 10 m mantido (teto em cultivo pelo PPF Norte e Shanley; na mata passa de 18–30 m, por isso não usar em calçada/fiação sem poda). floracao_meses: + PPF Norte (pico jul–set, flores esparsas o ano todo) e Embrapa 2025 (pico jul–ago, Belém) → confirmado; as fontes divergem no mês de pico (Embrapa 1995: nov–jan no Pará), mas todas caem dentro de jun–mar. frutificacao_meses: + Shanley (1º semestre) e Embrapa Amapá (fev–mai) → confirmado; nov–dez só vêm da Embrapa 1995 (Pará). abelhas: as 5 espécies são polinizadoras efetivas na Tabela 5.1 (Embrapa 2025); o PPF confirma só Plebeia minima, Ptilotrigona lurida e Trigonisca (gênero). pets: Theobroma ausente das listas ASPCA (cães e gatos) e MSD, reconferidas em 20/12/2026 → sem_relatos mantido; atenção humana: é do mesmo gênero do cacau (chocolate/teobromina é tóxico para cães em fontes veterinárias de alimentos, não nas listas de plantas); a semente de cupuaçu tem teacrina no lugar de teobromina e não achei fonte sobre toxicidade do cupuaçu para pets. Não consta em ameacadas.csv; não é conhecida como invasora: avaliação HPWRA (hpwra-theobroma-grandiflorum, 2022) classifica como baixo risco e sem registro de naturalização. Fotos (5, iNaturalist, cc-by/cc-by-sa) mostram fruto e flores da espécie. calcada segue sem_dados (nenhum manual de arborização cita a espécie). | Mantenedor (20/12/2026): pets rebaixado para sem_dados — mesmo gênero do cacau (Theobroma), cuja teobromina é tóxica para cães; ausência nas listas ASPCA/MSD não basta aqui.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/31152366, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Completar (28/12/2026): crescimento, vaso_ou_chao.",
   "nomes_populares": [
     {
       "nome": "cupu",

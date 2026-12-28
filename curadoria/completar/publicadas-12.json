@@ -1,0 +1,572 @@
+{
+ "propostas": [
+  {
+   "slug": "cacaueiro",
+   "campo": "rega",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-hs1057-cacau",
+     "local": "PDF p. 3, Rainfall: precisa de água no solo quase o ano todo e ganha com rega regular na seca; p. 4, rega de árvore em jardim"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Cocoa require access to soil moisture (water) nearly year round",
+   "nota": "Guia para jardim de casa na Flórida. A falta de água derruba folhas e flores; o excesso apodrece a raiz (p. 5).",
+   "revisao": "aprovada",
+   "motivo": "É da espécie e trata de jardim de casa, não de pomar."
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "rega_quando",
+   "valor": "No calor seco, regue a cada 3 ou 4 dias; em terra arenosa, todo dia ou dia sim, dia não. Não encharque.",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-hs1057-cacau",
+     "local": "PDF p. 4, Irrigation: no calor seco, terra arenosa ou pedregosa todo dia ou dia sim, dia não; terra que segura água a cada 3 ou 4 dias, sem excesso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "should be watered every other day or every day during hot, dry conditions",
+   "nota": "Fonte da Flórida: ficou só a condição (calor seco e tipo de solo), sem os meses de lá.",
+   "revisao": "corrigida",
+   "motivo": "Em terra arenosa a fonte diz dia sim, dia não ou todo dia; faltava \"todo dia\"."
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-hs1057-cacau",
+     "local": "PDF p. 3–4, Site Selection e plantio: jardim de casa, no chão"
+    },
+    {
+     "fonte_id": "rhs-theobroma-cacao",
+     "local": "Seção Pruning: planta em vaso, podada uma ou duas vezes por ano para segurar a altura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "For container-grown trees, prune once or twice a year",
+   "nota": "Uma fonte sustenta o chão e a outra, o vaso. A do vaso é inglesa, onde o clima não deixa plantar fora.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "sob_fiacao",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-hs1057-cacau",
+     "local": "PDF p. 3, Site Selection: plantar longe da rede elétrica, porque sem poda fica moderadamente grande; p. 5: com poda, manter entre 1,8 e 2,4 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "away from power lines. Cocoa trees can become moderately large if not pruned",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: a fonte fala da rede elétrica. O local agora explica a altura, para combinar com os 3 m da ficha, que são de planta conduzida em cultivo."
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "utp-theobroma-cacao",
+     "local": "Quadro de características, Growth Rate: Medium"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Growth Rate Medium",
+   "nota": "Último recurso: IFAS, CEPLAC, RHS, Fairchild e a biblioteca não dão a velocidade. A página não diz de onde tirou o dado.",
+   "revisao": "recusada",
+   "motivo": "A página se contradiz: \"Medium\" no quadro, mas \"slow to establish\" e 1,5 m em 2 anos no texto (Lorenzi). A do Arizona Campus Arboretum não abriu (503). Sem fonte melhor."
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "floracao_meses",
+   "valor": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ceplac-bt-218-cacau-bahia",
+     "local": "PDF p. 19: na Bahia, sem picos definidos, trajetória constante de novembro a junho"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "da floração não se observou picos definidos e sim uma trajetória constante",
+   "nota": "Só vale para a Bahia; no Pará há fruto o ano todo, então os meses podem ser outros.",
+   "revisao": "recusada",
+   "motivo": "O boletim não dá época: fala de trajetória média de novembro a junho, mas diz que a floração cai muito de abril a junho (p. 8 e 22) e não diz que falta flor de julho a outubro. A ficha tem fruto o ano todo no Pará."
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "borboletas",
+   "valor": [
+    "Archaeoprepona demophon (a lagarta come a planta)",
+    "Archaeoprepona demophoon (a lagarta come a planta)",
+    "Pseudolycaena marsyas (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "borboletas-ninfalideos-rn-lima-2022",
+     "local": "PDF p. 48–49, Apêndice 1: Theobroma cacao entre as plantas hospedeiras das duas Archaeoprepona"
+    },
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "PDF p. 30, plantas hospedeiras de Pseudolycaena marsyas: Theobroma cacao [Trinidad]"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Theobroma cacao [Trinidad]",
+   "nota": "As duas fontes compilam registros de outros autores. Cada borboleta vem de uma só; a terceira foi registrada em Trinidad.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "utp-theobroma-grandiflorum",
+     "local": "Cultivation Details, citando Lorenzi, Árvores Brasileiras v. 2: mudas crescem moderadamente bem; Growth Rate: Medium"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Freshly planted young trees usually grow away moderately well",
+   "nota": "Último recurso: Embrapa e Plantas para o Futuro Norte só dão dados de lavoura.",
+   "revisao": "aprovada",
+   "motivo": "Texto e quadro concordam. Procurei fonte melhor: Ecocrop e biblioteca não dão a velocidade; o NParks recusa acesso."
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 535 (impressa 534): cultura de fundo de quintal; plantas coletadas em pomares caseiros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ciclo de extrativismo e cultura de fundo de quintal",
+   "nota": "A frase descreve o costume, não é um conselho de plantio.",
+   "revisao": "aprovada",
+   "motivo": "Quintal e pomar caseiro mostram plantio no chão."
+  },
+  {
+   "slug": "cacaui",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "utp-theobroma-speciosum",
+     "local": "Cultivation Details, citando Lorenzi, Árvores Brasileiras v. 2: mal chega a 1,5 m em 2 anos; Growth Rate: Slow"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "grow away quite slowly, barely reaching 1.5 metres tall after 2 years",
+   "nota": "Último recurso: a biblioteca e as fontes da ficha não dão a velocidade.",
+   "revisao": "aprovada",
+   "motivo": "Texto e quadro concordam. Procurei fonte melhor e não achei."
+  },
+  {
+   "slug": "manaca-da-serra",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "uninter-witt-2023-manaca",
+     "local": "Penúltimos parágrafos: plantar no jardim ou em espaços públicos (texto de bióloga, professora da Uninter)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plantar uma espécie manacá em nosso jardim ou em espaços públicos",
+   "nota": "O texto trata da forma selvagem e da anã. Vaso para a anã só apareceu em sites de jardinagem; não entrou.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "quaresmeira-da-serra",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "PDF p. 822: ornamental de médio porte para jardins, ruas e praças (como Tibouchina sellowiana)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "tanto em jardins como em ruas e praças",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "andiroba",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "PDF p. 96, Paisagístico: parques e grandes jardins"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "parques e grandes jardins",
+   "nota": "Árvore de grande porte: só jardim grande.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cedro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 394, Paisagístico: parques e grandes jardins"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "PDF p. 445: parques e jardins"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "parques e grandes jardins",
+   "nota": "Plantas para o Futuro cita a Embrapa, por isso conta como uma fonte.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mogno",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas sem ferrão (Meliponina, espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-visitadas-meliponinas",
+     "local": "PDF p. 2, Meliaceae: mogno visitado por diversas espécies de Meliponina"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "o mogno (Swietenia macrophylla) é visitado por diversas espécies de Meliponina",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mama-cadela",
+   "campo": "borboletas",
+   "valor": [
+    "Archaeoprepona demophon (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "borboletas-ninfalideos-rn-lima-2022",
+     "local": "PDF p. 48, Apêndice 1 (Brosimum gaudichaudi entre as hospedeiras) e p. 62 (tabela de plantas)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Brosimum gaudichaudi (Moraceae)",
+   "nota": "A fonte compila registros de outros autores.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "taiuva",
+   "campo": "borboletas",
+   "valor": [
+    "Marpesia chiron (a lagarta come a planta)",
+    "Marpesia petreus (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "borboletas-ninfalideos-rn-lima-2022",
+     "local": "PDF p. 55–56, Apêndice 1: Maclura tinctoria entre as hospedeiras das duas"
+    },
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "PDF p. 21, plantas hospedeiras de Marpesia petreus: Maclura tinctoria [Costa Rica]"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Maclura tinctoria [Costa Rica]",
+   "nota": "As duas fontes compilam registros de outros autores e podem partir da mesma base; o único local informado é a Costa Rica.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "calabura",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-hillsborough-calabura",
+     "local": "Texto principal: galhos fracos; recomenda podar com frequência os ramos compridos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The branches are weak",
+   "nota": "Guia da Flórida para jardim. A fonte não usa a palavra leve; é a leitura mais próxima.",
+   "revisao": "aprovada",
+   "motivo": "Encurtar ramos compridos já entra como leve em outras fichas."
+  },
+  {
+   "slug": "calabura",
+   "campo": "solo",
+   "valor": [
+    "bem drenado"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-ecocrop-muntingia-calabura",
+     "local": "Quadro Ecology, Soil drainage, Optimal: well (dry spells)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Soil drainage well (dry spells)",
+   "nota": "Também vai bem em solo pobre, ácido ou alcalino (Morton 1987).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "calabura",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "morton-1987-jamaica-cherry",
+     "local": "Seção Description: crescimento muito rápido"
+    },
+    {
+     "fonte_id": "figueiredo-2008-muntingia-calabura",
+     "local": "Crescimento rápido"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "This is a very fast-growing tree of slender proportions",
+   "nota": "DIVERGENTE: o NParks de Singapura diz moderado, e a revisão deixou o campo vazio por isso. Morton é fonte nova; agora são duas contra uma.",
+   "revisao": "recusada",
+   "motivo": "As fontes não se conciliam: Morton e Figueiredo dizem rápido; o NParks, já citado na ficha, diz moderado. Mesmo motivo da revisão de 24/12."
+  },
+  {
+   "slug": "calabura",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "Os galhos são fracos e quebram com facilidade.",
+    "para": []
+   },
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-hillsborough-calabura",
+     "local": "Texto principal: galhos fracos e quebradiços"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The branches are weak",
+   "nota": "",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "cacaueiro",
+   "campos": [
+    "calcada",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; abelhas: quem poliniza são mosquinhas, e não achei abelha com nome ligada às flores; aves: só pica-paus e papagaios em geral"
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; rega só em lavoura; pets: segue vazio por ser do gênero do cacau. A base HOSTS recusou o acesso por script (403)."
+  },
+  {
+   "slug": "cacaui",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; aves: estudo no Xingu só viu macacos e esquilo; vaso_ou_chao: só menção a quintais no Useful Tropical Plants. A base HOSTS recusou o acesso por script (403)."
+  },
+  {
+   "slug": "brasa-apagada",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; solo: só os solos onde nasce na natureza, no Useful Tropical Plants. A base HOSTS recusou o acesso por script (403)."
+  },
+  {
+   "slug": "puca-preto",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web: nada sobre cultivo. A base HOSTS recusou o acesso por script (403)."
+  },
+  {
+   "slug": "quaresmeira-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; borboletas: a HOSTS, numa consulta anterior ao gênero Tibouchina, só trouxe mariposas"
+  },
+  {
+   "slug": "manaca-da-serra",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "solo",
+    "poda",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; rega, solo e poda só em sites de jardinagem que se contradizem; borboletas: a HOSTS só trouxe mariposas"
+  },
+  {
+   "slug": "jacatirao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; plantas-futuro-sul p. 520 fala em arborização urbana e paisagismo, sem dizer calçada nem jardim; borboletas: a HOSTS só trouxe mariposas no gênero Tibouchina"
+  },
+  {
+   "slug": "quaresmeira-da-serra",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; poda: a Embrapa v. 4 p. 479 só trata de plantio florestal; borboletas: a HOSTS só trouxe mariposas no gênero Tibouchina"
+  },
+  {
+   "slug": "andiroba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; calcada: nenhum manual do Norte a indica"
+  },
+  {
+   "slug": "cedro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; crescimento: as fontes seguem em contradição (rápido, lento e variável); IPÊ não respondeu. A base HOSTS recusou o acesso por script (403)."
+  },
+  {
+   "slug": "mogno",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; poda: a Embrapa v. 2 p. 374 pede poda de condução e o ICRAF diz que ela não é necessária, ambos em plantio florestal. A base HOSTS recusou o acesso por script (403)."
+  },
+  {
+   "slug": "mama-cadela",
+   "campos": [
+    "rega_quando",
+    "calcada",
+    "raiz",
+    "pets",
+    "abelhas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; abelhas: só abelhas sem nome"
+  },
+  {
+   "slug": "taiuva",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "pets"
+   ],
+   "onde": "dossiê, biblioteca e busca na web"
+  },
+  {
+   "slug": "calabura",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca e busca na web; borboletas: só espécies da Índia numa página de lá, sem dizer a relação com a planta. A base HOSTS recusou o acesso por script (403)."
+  }
+ ],
+ "erros_vistos": []
+}
