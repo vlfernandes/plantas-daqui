@@ -190,9 +190,25 @@
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+        "local": "p. 96-97 e Figuras 1b e 2 (PDF p. 118 e 119, leitura dos gráficos), São José dos Cordeiros-PB, 7 plantas: em 2003, frutos em abril, julho, setembro e outubro; em 2004, em março, de maio a outubro e em dezembro (Fig. 1b); frutos maduros até o começo de novembro nos dois anos (Fig. 2); pico em julho de 2003 e setembro de 2004"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -225,7 +241,8 @@
   },
   "aves": {
     "valor": [
-      "Chlorostilbon lucidus (besourinho-de-bico-vermelho)"
+      "Chlorostilbon lucidus (besourinho-de-bico-vermelho)",
+      "Coereba flaveola (cambacica), come o fruto"
     ],
     "citacoes": [
       {
@@ -235,9 +252,13 @@
       {
         "fonte_id": "kiill-2012-arrojadoa-polinizacao",
         "local": "p. 4 (PDF), Introdução — cita Locatelli & Machado (1999a): M. zehntneri e Tacinga palmadora partilham o polinizador Chlorostilbon aureoventris (sinônimo de C. lucidus)"
+      },
+      {
+        "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+        "local": "Tabela 4, p. 116, São José dos Cordeiros-PB: fruto disperso por aves (Coereba flaveola) e lagartos"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -272,6 +293,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-20",
-  "revisao_notas": "revisão 20/12/2026. Confirmado nas fontes: luz, porte_m, vaso_ou_chao, solo, propagacao, floracao_meses, frutifera (Plantas para o Futuro NE, cap. de Correia & Nascimento, p. 1175–1179 impressas); crescimento e solo também em Magnani & Cardoso 2022; aves em Las-Casas et al. 2012 e Kiill et al. 2012 (p. 4, citando Locatelli & Machado 1999a; C. aureoventris é sinônimo de C. lucidus); pets: listas ASPCA (cães e gatos) e MSD conferidas em 20/12/2026, Melocactus e Cactaceae ausentes das tóxicas; único 'cactus' tóxico da ASPCA é Euphorbia tirucalli (outra família). Fotos conferidas: as 5 mostram a planta. Mudanças: alertas — removidas as citações embrapa-ornamentais-caatinga (fala de Melocactus spp., não da espécie), insa-cultivo-cactos (cactos em geral) e correia-2018 (coleta predatória dita do gênero); o alerta de espinhos fica sustentado por Plantas para o Futuro (espécie) e o de extrativismo por Plantas para o Futuro p. 1179 + Magnani & Cardoso + Portaria MMA 1.783/2026. crescimento: locais reescritos para apontar o dado da espécie (cefálio só após 4 anos em vaso; mudas com crescimento lento); obs.: Correia 2018 e o capítulo de Plantas para o Futuro são do mesmo grupo (Embrapa Agroindústria Tropical), contam como uma fonte — o 'confirmado' vem de Magnani & Cardoso (UFSCar) + esse grupo. solo: local de Magnani corrigido (o artigo diz que matéria orgânica retém umidade e que os melhores substratos drenam mais). porte_m: 0,48 m é a altura máxima do caule na natureza (descrição botânica); o cefálio pode somar até 0,30 m; não há fonte de altura em cultivo. rega: segue sem_dados — nenhuma fonte confiável dá rega para planta estabelecida desta espécie (Magnani: rega semanal só para mudas em estufa; Embrapa Ornamentais da Caatinga fala do gênero/M. bahiensis; guias de jardinagem populares não valem); por isso a ficha não fica curada. Conservação: M. zehntneri não consta da Portaria MMA 1.783/2026 (9 espécies e 1 subespécie de Melocactus constam); Plantas para o Futuro (p. 1179) a dá como fora de risco (IUCN 2015), enquanto Magnani & Cardoso relatam declínio por retirada da natureza — o alerta de comprar só muda de viveiro cobre os dois. Invasora: nenhum registro encontrado (busca web 20/12/2026).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/404796535, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "revisão 20/12/2026. Confirmado nas fontes: luz, porte_m, vaso_ou_chao, solo, propagacao, floracao_meses, frutifera (Plantas para o Futuro NE, cap. de Correia & Nascimento, p. 1175–1179 impressas); crescimento e solo também em Magnani & Cardoso 2022; aves em Las-Casas et al. 2012 e Kiill et al. 2012 (p. 4, citando Locatelli & Machado 1999a; C. aureoventris é sinônimo de C. lucidus); pets: listas ASPCA (cães e gatos) e MSD conferidas em 20/12/2026, Melocactus e Cactaceae ausentes das tóxicas; único 'cactus' tóxico da ASPCA é Euphorbia tirucalli (outra família). Fotos conferidas: as 5 mostram a planta. Mudanças: alertas — removidas as citações embrapa-ornamentais-caatinga (fala de Melocactus spp., não da espécie), insa-cultivo-cactos (cactos em geral) e correia-2018 (coleta predatória dita do gênero); o alerta de espinhos fica sustentado por Plantas para o Futuro (espécie) e o de extrativismo por Plantas para o Futuro p. 1179 + Magnani & Cardoso + Portaria MMA 1.783/2026. crescimento: locais reescritos para apontar o dado da espécie (cefálio só após 4 anos em vaso; mudas com crescimento lento); obs.: Correia 2018 e o capítulo de Plantas para o Futuro são do mesmo grupo (Embrapa Agroindústria Tropical), contam como uma fonte — o 'confirmado' vem de Magnani & Cardoso (UFSCar) + esse grupo. solo: local de Magnani corrigido (o artigo diz que matéria orgânica retém umidade e que os melhores substratos drenam mais). porte_m: 0,48 m é a altura máxima do caule na natureza (descrição botânica); o cefálio pode somar até 0,30 m; não há fonte de altura em cultivo. rega: segue sem_dados — nenhuma fonte confiável dá rega para planta estabelecida desta espécie (Magnani: rega semanal só para mudas em estufa; Embrapa Ornamentais da Caatinga fala do gênero/M. bahiensis; guias de jardinagem populares não valem); por isso a ficha não fica curada. Conservação: M. zehntneri não consta da Portaria MMA 1.783/2026 (9 espécies e 1 subespécie de Melocactus constam); Plantas para o Futuro (p. 1179) a dá como fora de risco (IUCN 2015), enquanto Magnani & Cardoso relatam declínio por retirada da natureza — o alerta de comprar só muda de viveiro cobre os dois. Invasora: nenhum registro encontrado (busca web 20/12/2026).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/404796535, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Completar (28/12/2026): frutificacao_meses, aves (corrigido)."
 }

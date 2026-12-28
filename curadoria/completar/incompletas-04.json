@@ -1,0 +1,686 @@
+{
+ "propostas": [
+  {
+   "slug": "pitainha",
+   "campo": "floracao_meses",
+   "valor": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "carneiro-2016-cactos-rs",
+     "local": "p. 71 (PDF p. 72), Observações ecológicas: floresce de setembro a dezembro (RS)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Floresce de setembro a dezembro. A flor é noturna.",
+   "nota": "Dado do Rio Grande do Sul.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pitainha",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "carneiro-2016-cactos-rs",
+     "local": "p. 71 (PDF p. 72), Observações ecológicas: o fruto é apreciado no consumo humano"
+    },
+    {
+     "fonte_id": "pitainha-useful-tropical-plants",
+     "local": "seção Edible Uses: fruto cru, polpa mucilaginosa levemente doce (cita Lorenzi e Véliz); seção Medicinal: no Equador, comido com um copo de água, é usado como purgante"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "O fruto é apreciado no consumo humano. / Fruit - raw. Succulent, mucilaginous pulp with a slightly sweet flavour.",
+   "nota": "A segunda fonte também registra que o fruto é usado como purgante, com água.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; a citação agora diz também o uso do fruto como purgante, que a mesma página traz."
+  },
+  {
+   "slug": "pitainha",
+   "campo": "solo",
+   "valor": [
+    "rico em matéria orgânica",
+    "bem drenado",
+    "ácido"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pitainha-useful-tropical-plants",
+     "local": "seção Cultivation Details: solo rico em húmus, que drene bem, com pH abaixo de 6"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Requires a shady position in a humus rich, free-draining soil and a pH below 6.",
+   "nota": "Useful Tropical Plants é a única fonte. Antes: RHS (página da espécie sem cultivo), NParks, artigos de Chaves 2022 e Simão 2010, Carneiro 2016. A planta é epífita: \"solo\" é o substrato.",
+   "revisao": "corrigida",
+   "motivo": "A fonte pede pH abaixo de 6: faltava \"ácido\"."
+  },
+  {
+   "slug": "xique-xique",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 132 e Figuras 3 e 7 (PDF p. 145 e 149), Pilosocereus gounellei, Boa Vista-PB, 2006 a 2007: flores em todos os meses menos novembro (1, 2, 3, 4, 5, 6, 7, 8, 9, 10 e 12), com picos em janeiro, abril e junho"
+    },
+    {
+     "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+     "local": "p. 95, São José dos Cordeiros-PB: em 2003, flores em janeiro, março, julho, agosto e novembro; em 2004, de janeiro a julho e em dezembro"
+    },
+    {
+     "fonte_id": "cactos-caatinga-costa-2019-biologia-floral",
+     "local": "p. 23, Bananeiras-PB: flores em outubro de 2018 e de dezembro a março de 2019 (10, 12, 1, 2 e 3), com pausa em novembro; o autor chama a floração de sazonal"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pilosocereus gounellei apresentou floração contínua com vários picos ao longo do ano",
+   "nota": "União das fontes. A flor vem em ondas depois da chuva, não sem parar. Rocha e Quirino são do mesmo grupo (UFPE); Costa é da UFPB. Novembro só aparece em Quirino.",
+   "revisao": "corrigida",
+   "motivo": "Meses certos, mas abril a setembro e novembro só vêm de Rocha e Quirino, do mesmo grupo, e Costa chama a floração de sazonal: uma_fonte."
+  },
+  {
+   "slug": "xique-xique",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 133 e Figura 3 (PDF p. 145), Boa Vista-PB: frutos em todos os meses menos dezembro (1 a 11), mais de maio a agosto, poucos de setembro a dezembro"
+    },
+    {
+     "fonte_id": "cactos-caatinga-costa-2019-biologia-floral",
+     "local": "p. 23 e Tabela 1, Bananeiras-PB: frutos de janeiro a maio de 2019; em dezembro de 2018, só verdes"
+    },
+    {
+     "fonte_id": "barros-2022-fenofases-cactaceas",
+     "local": "PDF p. 23, Bananeiras-PB: frutos verdes durante todo o estudo; maduros em outubro de 2020 e de fevereiro a maio de 2021"
+    },
+    {
+     "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+     "local": "Figura 1d, p. 118 (leitura do gráfico), São José dos Cordeiros-PB: frutos também em dezembro de 2004"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "só houve presença de frutos maduros em outubro 2020, surgindo posteriormente em fevereiro até maio de 2021",
+   "nota": "Inclui fruto verde. Costa e Barros são do mesmo campus; Rocha e Quirino, do mesmo grupo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "xique-xique",
+   "campo": "abelhas",
+   "valor": [
+    "Xylocopa grisescens (mamangava)",
+    "Trigona spinipes (irapuá)",
+    "Apis mellifera (abelha-europeia)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 66 e 74, Pilosocereus gounellei, Boa Vista-PB: as três visitam as flores de manhã; só Xylocopa grisescens ajuda na polinização; Trigona spinipes fura e estraga flores e botões"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "apenas a abelha Xylocopa grisescens pode atuar como eficiente vetor de pólen, ao contrário das pequenas abelhas (Apis mellifera e Trigona spinipes)",
+   "nota": "Os nomes populares não estão na fonte. Os principais polinizadores são mariposas esfingídeas, que não têm campo na ficha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "coroa-de-frade",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+     "local": "p. 96-97 e Figuras 1b e 2 (PDF p. 118 e 119, leitura dos gráficos), São José dos Cordeiros-PB, 7 plantas: em 2003, frutos em abril, julho, setembro e outubro; em 2004, em março, de maio a outubro e em dezembro (Fig. 1b); frutos maduros até o começo de novembro nos dois anos (Fig. 2); pico em julho de 2003 e setembro de 2004"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "a frutificação deu-se no final da estação chuvosa, apresentando dois picos",
+   "nota": "Os meses vêm da leitura do gráfico; só 7 plantas acompanhadas. O texto dá apenas as datas médias (16/07, 29/07 e 11/09).",
+   "revisao": "corrigida",
+   "motivo": "Gráfico conferido; faltava novembro, que a Figura 2 mostra com fruto maduro nos dois anos."
+  },
+  {
+   "slug": "parodia-magnifica",
+   "campo": "floracao_meses",
+   "valor": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "carneiro-2016-cactos-rs",
+     "local": "p. 159 (PDF p. 160), Observações ecológicas: floresce de outubro a março no RS (10, 11, 12, 1, 2 e 3)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Floresce de outubro a março. A flor é diurna.",
+   "nota": "DIVERGENTE: na área natural (RS), de outubro a março; maio só no cactário da Paraíba, em cultivo. União das fontes brasileiras, como manda a rodada 8.",
+   "revisao": "corrigida",
+   "motivo": "A regra é a união das fontes brasileiras: entrou maio, com a fonte do INSA citada."
+  },
+  {
+   "slug": "pingo-de-sangue",
+   "campo": "abelhas",
+   "valor": [
+    "Xylocopa sp. (mamangava; rouba néctar)",
+    "Ceratina chloris (rouba néctar e pólen)",
+    "Exomalopsis auropilosa (rouba néctar)",
+    "Apis mellifera (abelha-europeia; rouba néctar)",
+    "Augochloropsis cupreola (rouba néctar)",
+    "Augochlora sp. (rouba néctar)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sigrist-sazima-2002-ruellia-brevifolia",
+     "local": "Tabela 2 e Resultados, Campinas-SP: seis abelhas pilham néctar sem polinizar, em poucas visitas (três de Xylocopa, uma de cada outra); Ceratina chloris também pilha pólen; Xylocopa sp. fura a base da flor"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Cinco espécies de abelhas entravam na flor, pilhavam néctar e não contatavam o estigma",
+   "nota": "Poucas visitas: três de Xylocopa e uma de cada uma das outras. A revisão antiga deixou o campo vazio porque elas não polinizam; a regra atual pede quem visita a flor. O revisor decide. Os nomes populares não estão na fonte.",
+   "revisao": "corrigida",
+   "motivo": "As seis visitam a flor, mas todas são pilhadoras na tabela: isso agora está dito em cada nome."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "pitainha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS (página da espécie vazia; o guia é do gênero), NParks (só outras espécies), Carneiro 2016, Useful Tropical Plants (não fala de rega). Aves: Tomazi e Figueiredo 2002 só deram o fruto a um sabiá em cativeiro; o INSA diz \"aves\", sem espécie. Sem rega, segue incompleta"
+  },
+  {
+   "slug": "caixa-cobri",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "TCC da UFPB 2020 (rega e tela só de muda), tese da UFPE 2025, Rocha 2007, INSA (aves sem espécie), Useful Tropical Plants (só clima do gênero)"
+  },
+  {
+   "slug": "rabo-de-porco",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "RHS (só dados botânicos), NParks, NYBG, Useful Tropical Plants (sem cultivo), Carneiro 2016 (cultivo sob tela dito do gênero); só lojas, blogs e sites de colecionador falam da espécie"
+  },
+  {
+   "slug": "cacto-serrote",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "RHS (página da espécie sem cultivo), Useful Tropical Plants (não tem a espécie), Carneiro 2016; só lojas, blogs e sites de colecionador falam da espécie"
+  },
+  {
+   "slug": "lepismio",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "RHS e Useful Tropical Plants (não têm a espécie), Carneiro 2016; só lojas, blogs e sites de colecionador falam da espécie"
+  },
+  {
+   "slug": "cabeca-de-frade",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UFS 2017, 2022 e 2023 (rega só de experimento), Zamith 2013, Oecologia Australis 2016, Useful Tropical Plants (cultivo \"not known\"). Fruto: só pico de setembro a novembro em estufa, citado de trabalho no prelo, e colheita de maio no Rio. O doce é feito do cacto, não do fruto"
+  },
+  {
+   "slug": "coroa-de-frade",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Bioscience Journal 2024, Quirino 2006, Embrapa e INSA (gênero), Useful Tropical Plants (cultivo \"not known\"); a página da sociedade britânica de cactos recusou o acesso"
+  },
+  {
+   "slug": "parodia-magnifica",
+   "campos": [
+    "foto",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist em 28/12/2026: as 3 observações com grau de pesquisa não têm licença livre; as 27 de licença livre são de plantas cultivadas, sem grau de pesquisa. RHS: a época de rega vem por estação do ano europeia e a poda, como \"não precisa\""
+  },
+  {
+   "slug": "quipa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda"
+   ],
+   "onde": "Barros 2022, Quirino 2006, INSA (cactos em geral), Useful Tropical Plants (não tem a espécie); só lojas, blogs e sites de colecionador falam da espécie"
+  },
+  {
+   "slug": "palmatoria",
+   "campos": [
+    "luz",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Centeno-Alvarado 2021 relida (não cita abelhas nem luz pedida pela espécie), INSA (cactos em geral), Useful Tropical Plants (não tem a espécie)"
+  },
+  {
+   "slug": "xique-xique",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Rocha 2007, Costa 2019, Barros 2022, INSA (cactos em geral), RHS (só outro Pilosocereus). Visitam a flor mariposas esfingídeas, não borboletas"
+  },
+  {
+   "slug": "pingo-de-sangue",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "RHS (página da espécie sem cultivo), NParks e Flórida (só outras Ruellia), Miranda e Vieira 2016 (água de experimento); Backyard Gardener recusou o acesso"
+  },
+  {
+   "slug": "para-tudo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Embrapa (só outra Gomphrena), Useful Tropical Plants (não tem a espécie), Europe PMC, NC State (só G. globosa)"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "pitainha",
+   "campo": "propagacao",
+   "problema": "Falta a estaca de caule, que a fonte dá ao lado da semente.",
+   "fonte": "pitainha-useful-tropical-plants",
+   "valor": [
+    "semente",
+    "estaquia"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "simao-2010-germinacao-epiphyllum",
+     "local": "resumo (p. 115) e Fig. 1 (p. 117): sementes germinam de 10 a 40 °C, germinação completa entre 15 e 30 °C; sementes muito sensíveis à luz"
+    },
+    {
+     "fonte_id": "cota-sanchez-2007-viviparidade-epiphyllum",
+     "local": "resultados: germinação de 97,5–99% das sementes dentro de frutos maduros (viviparidade) e ~40% em placa para frutos mais novos; o estabelecimento das mudas, não a germinação, é o fator limitante"
+    },
+    {
+     "fonte_id": "pitainha-useful-tropical-plants",
+     "local": "seção Propagation: semente e estacas de caule"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "xique-xique",
+   "campo": "aves",
+   "problema": "Faltam os beija-flores que visitam as flores; a ficha só traz as aves que comem o fruto.",
+   "fonte": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+   "valor": [
+    "Sporophila albogularis (golinho)",
+    "Tangara sayaca (sanhaço-cinzento)",
+    "Paroaria dominicana (galo-de-campina)",
+    "Tachyphonus rufus (pipira-preta)",
+    "Mimus saturninus (sabiá-do-campo)",
+    "Forpus xanthopterygius (tuim)",
+    "Columbina picui (rolinha-picuí)",
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho), visita a flor",
+    "Heliomaster squamosus (bico-reto-de-banda-branca), visita a flor",
+    "Phaethornis gounellei (rabo-branco-de-cauda-larga), visita a flor"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "santos-2019-frugivoria-cactaceae-caatinga",
+     "local": "Resultados, Tab. I–II e Discussão ('das sete espécies de aves observadas se alimentando dos frutos de P. gounellei subsp. gounellei'; Forpus xanthopterygius nos Resultados), Parque Nacional do Catimbau-PE, fev.–ago./2017"
+    },
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 67 e 74, Boa Vista-PB: Chlorostilbon aureoventris (nome antigo de C. lucidus), Heliomaster squamosus e Phaethornis gounellei tomam néctar das flores de manhã, sem ajudar a formar frutos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "caixa-cobri",
+   "campo": "floracao_meses",
+   "problema": "Faltam fevereiro, março e abril: três anos de acompanhamento de 10 plantas no Catimbau.",
+   "fonte": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+   "valor": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "lima-2007-fenologia-caatinga",
+     "local": "p. 53 impressa (PDF p. 66) e Fig. 2, p. 58 impressa (PDF p. 71), Betânia/Floresta-PE, ago/2003–jul/2006, 3 indivíduos: flores em out.–nov. 2003, dez. 2004–jan. 2005 e dez. 2005, logo com as primeiras chuvas"
+    },
+    {
+     "fonte_id": "santos-2011-fenologia-tres-cactaceas",
+     "local": "resumo, p. 1–2 (Petrolina-PE, ago/2010–fev/2011): floresceu após as chuvas de dezembro"
+    },
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 131 e Figuras 3 e 5 (PDF p. 145 e 147), Parque Nacional do Catimbau-PE, dez/2003 a dez/2006, 10 plantas: flores de meados de dezembro a abril (12, 1, 2, 3 e 4), com pico em fevereiro e março"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "caixa-cobri",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam abril e maio.",
+   "fonte": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+   "valor": [
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "lima-2007-fenologia-caatinga",
+     "local": "p. 53 impressa (PDF p. 66) e Fig. 2, p. 58 impressa (PDF p. 71), Betânia/Floresta-PE, ago/2003–jul/2006, 3 indivíduos: frutos de dez. a mar. nas duas primeiras estações e em jan.–fev. 2006"
+    },
+    {
+     "fonte_id": "santos-2011-fenologia-tres-cactaceas",
+     "local": "resumo, p. 2 (Petrolina-PE): fruto amadurece em 53 dias; frutificação ligada às chuvas"
+    },
+    {
+     "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+     "local": "PDF p. 133: frutos entre janeiro e abril; Figuras 3 e 5 (PDF p. 145 e 147): frutos também em maio, com pico em março e abril; Parque Nacional do Catimbau-PE, 10 plantas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "coroa-de-frade",
+   "campo": "aves",
+   "problema": "Falta a ave que come o fruto.",
+   "fonte": "cactos-caatinga-quirino-2006-fenologia",
+   "valor": [
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho)",
+    "Coereba flaveola (cambacica), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "las-casas-2012-beija-flores-caatinga",
+     "local": "Resultados — M. zehntneri entre as 5 espécies ornitófilas; C. lucidus visitou todas as ornitófilas (Serra do Pará, Santa Cruz do Capibaribe, PE)"
+    },
+    {
+     "fonte_id": "kiill-2012-arrojadoa-polinizacao",
+     "local": "p. 4 (PDF), Introdução — cita Locatelli & Machado (1999a): M. zehntneri e Tacinga palmadora partilham o polinizador Chlorostilbon aureoventris (sinônimo de C. lucidus)"
+    },
+    {
+     "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+     "local": "Tabela 4, p. 116, São José dos Cordeiros-PB: fruto disperso por aves (Coereba flaveola) e lagartos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "quipa",
+   "campo": "aves",
+   "problema": "Falta a ave que come o fruto.",
+   "fonte": "cactos-caatinga-quirino-2006-fenologia",
+   "valor": [
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho)",
+    "Thalurania glaucopis (beija-flor-de-fronte-violeta)",
+    "Anodorhynchus leari (arara-azul-de-lear)",
+    "Thectocercus acuticaudatus (periquito-de-cabeça-azul)",
+    "Coereba flaveola (cambacica), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "costa-2021-biologia-floral-tacinga-inamoena",
+     "local": "p. 51, Tabela 7: Chlorostilbon lucidus é o principal polinizador (Paraíba)"
+    },
+    {
+     "fonte_id": "gonzaga-2025-tacinga-inamoena-jbrj",
+     "local": "Results, Table 1 e Fig. 2P: Thalurania glaucopis visitando as flores (5 visitas), JBRJ"
+    },
+    {
+     "fonte_id": "blanco-2016-papagaios-dispersao-sementes",
+     "local": "Table 1: sementes de Tacinga inamoena ('inamoema') em fezes de Anodorhynchus leari (3 de 75 amostras) e Thectocercus acuticaudatus (1 de 43), Canudos-BA, jan–abr/2015"
+    },
+    {
+     "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+     "local": "Tabela 4, p. 116, São José dos Cordeiros-PB: fruto disperso por aves (Coereba flaveola) e roedores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "quipa",
+   "campo": "floracao_meses",
+   "problema": "A ficha para em fevereiro porque o estudo citado só foi de agosto a fevereiro. Dois acompanhamentos mais longos na Paraíba viram flores também de março a julho.",
+   "fonte": "cactos-caatinga-quirino-2006-fenologia",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "costa-2021-biologia-floral-tacinga-inamoena",
+     "local": "p. 45, Resultados 3.1: floração de agosto a dezembro de 2019 nas áreas II e III (Paraíba); na área I, de setembro/2019 até o fim do acompanhamento (fev/2020; p. 40, métodos: ago/2019–fev/2020); pico em setembro–outubro"
+    },
+    {
+     "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+     "local": "p. 96, São José dos Cordeiros-PB: flores de maio de 2003 a junho de 2004, o que cobre os meses 1 a 12; pico em setembro, picos menores em março e maio de 2004"
+    },
+    {
+     "fonte_id": "barros-2022-fenofases-cactaceas",
+     "local": "PDF p. 23, Bananeiras-PB, 2020 a 2021: floração contínua durante todo o estudo"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "pingo-de-sangue",
+   "campo": "aves",
+   "problema": "Lista incompleta: faltam dois beija-flores da mesma tabela e um visitante raro citado no texto.",
+   "fonte": "sigrist-sazima-2002-ruellia-brevifolia",
+   "valor": [
+    "Amazilia lactea (beija-flor-de-peito-azul)",
+    "Phaethornis ruber (besourinho-da-mata)",
+    "Phaethornis squalidus (rabo-branco-miúdo)",
+    "Phaethornis pretrei (rabo-branco-de-sobre-amarelo)",
+    "Amazilia versicolor (beija-flor-de-banda-branca)",
+    "Eupetomena macroura (beija-flor-tesoura)",
+    "Thalurania glaucopis (beija-flor-de-fronte-violeta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "abreu-vieira-2004-beija-flores-vicosa",
+     "local": "p. 132, Tabela 2 — visitas de P. ruber, P. squalidus e P. pretrei a R. brevifolia (Viçosa-MG); p. 130 (Resultados) nomes populares de P. ruber, P. squalidus, P. pretrei e A. lactea; p. 133 (Discussão) — P. pretrei visitante raro de R. brevifolia"
+    },
+    {
+     "fonte_id": "sigrist-sazima-2002-ruellia-brevifolia",
+     "local": "Resumo e Resultados (Tabela 2) — Amazilia lactea é o principal beija-flor polinizador; Phaethornis pretrei visitante raro (Campinas-SP); Tabela 2 e Resultados, Campinas-SP: Amazilia versicolor e Eupetomena macroura, 4 visitas cada, polinizadores ocasionais; Thalurania glaucopis (fêmea), visitante rara"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "pingo-de-sangue",
+   "campo": "borboletas",
+   "problema": "Lista incompleta: a mesma tabela traz outras oito espécies.",
+   "fonte": "sigrist-sazima-2002-ruellia-brevifolia",
+   "valor": [
+    "Heliconius ethilla narcaea",
+    "Phoebis argante",
+    "Heliconius erato phyllis",
+    "Phoebis philea",
+    "Parides agavus",
+    "Parides anchises nephalion",
+    "Parides bunichus",
+    "Aeria olena",
+    "Eurema arbela",
+    "Lychnuchoides ozias",
+    "Lycas argentea"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sigrist-sazima-2002-ruellia-brevifolia",
+     "local": "Resumo e Resultados (Tabela 2) — H. ethilla narcaea (ca. 35% das visitas) e P. argante polinizadores principais; H. erato phyllis ca. 9% das visitas; Tabela 2, Campinas-SP: Phoebis philea, três Parides, Aeria olena, Eurema arbela, Lychnuchoides ozias e Lycas argentea nas flores; Aeria olena e Eurema arbela só pilham néctar"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}

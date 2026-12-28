@@ -164,14 +164,70 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+        "local": "PDF p. 132 e Figuras 3 e 7 (PDF p. 145 e 149), Pilosocereus gounellei, Boa Vista-PB, 2006 a 2007: flores em todos os meses menos novembro (1, 2, 3, 4, 5, 6, 7, 8, 9, 10 e 12), com picos em janeiro, abril e junho"
+      },
+      {
+        "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+        "local": "p. 95, São José dos Cordeiros-PB: em 2003, flores em janeiro, março, julho, agosto e novembro; em 2004, de janeiro a julho e em dezembro"
+      },
+      {
+        "fonte_id": "cactos-caatinga-costa-2019-biologia-floral",
+        "local": "p. 23, Bananeiras-PB: flores em outubro de 2018 e de dezembro a março de 2019 (10, 12, 1, 2 e 3), com pausa em novembro; o autor chama a floração de sazonal"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+        "local": "PDF p. 133 e Figura 3 (PDF p. 145), Boa Vista-PB: frutos em todos os meses menos dezembro (1 a 11), mais de maio a agosto, poucos de setembro a dezembro"
+      },
+      {
+        "fonte_id": "cactos-caatinga-costa-2019-biologia-floral",
+        "local": "p. 23 e Tabela 1, Bananeiras-PB: frutos de janeiro a maio de 2019; em dezembro de 2018, só verdes"
+      },
+      {
+        "fonte_id": "barros-2022-fenofases-cactaceas",
+        "local": "PDF p. 23, Bananeiras-PB: frutos verdes durante todo o estudo; maduros em outubro de 2020 e de fevereiro a maio de 2021"
+      },
+      {
+        "fonte_id": "cactos-caatinga-quirino-2006-fenologia",
+        "local": "Figura 1d, p. 118 (leitura do gráfico), São José dos Cordeiros-PB: frutos também em dezembro de 2004"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "frutifera": {
     "valor": true,
@@ -197,9 +253,18 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Xylocopa grisescens (mamangava)",
+      "Trigona spinipes (irapuá)",
+      "Apis mellifera (abelha-europeia)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+        "local": "PDF p. 66 e 74, Pilosocereus gounellei, Boa Vista-PB: as três visitam as flores de manhã; só Xylocopa grisescens ajuda na polinização; Trigona spinipes fura e estraga flores e botões"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
@@ -209,12 +274,19 @@
       "Tachyphonus rufus (pipira-preta)",
       "Mimus saturninus (sabiá-do-campo)",
       "Forpus xanthopterygius (tuim)",
-      "Columbina picui (rolinha-picuí)"
+      "Columbina picui (rolinha-picuí)",
+      "Chlorostilbon lucidus (besourinho-de-bico-vermelho), visita a flor",
+      "Heliomaster squamosus (bico-reto-de-banda-branca), visita a flor",
+      "Phaethornis gounellei (rabo-branco-de-cauda-larga), visita a flor"
     ],
     "citacoes": [
       {
         "fonte_id": "santos-2019-frugivoria-cactaceae-caatinga",
         "local": "Resultados, Tab. I–II e Discussão ('das sete espécies de aves observadas se alimentando dos frutos de P. gounellei subsp. gounellei'; Forpus xanthopterygius nos Resultados), Parque Nacional do Catimbau-PE, fev.–ago./2017"
+      },
+      {
+        "fonte_id": "cactos-caatinga-rocha-2007-fenologia-polinizacao",
+        "local": "PDF p. 67 e 74, Boa Vista-PB: Chlorostilbon aureoventris (nome antigo de C. lucidus), Heliomaster squamosus e Phaethornis gounellei tomam néctar das flores de manhã, sem ajudar a formar frutos"
       }
     ],
     "confianca": "uma_fonte"
@@ -258,8 +330,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 21/12/2026. Confirmado nas fontes (sinônimo Pilosocereus gounellei): luz (PFF NE p. 721 impressa, cita Silva et al. 2007), porte 3 m (altura na natureza; nenhuma fonte de cultivo dá altura, sem divergência), crescimento lento, propagação (semente em PFF e CT40; estaquia só PFF), frutífera, espinhos (até 10 cm na Embrapa Ornamentais; centrais 10–150 mm no PFF), aves (Santos et al. 2019: a Discussão fala em sete espécies em P. gounellei, incluindo Columbina picui e Forpus xanthopterygius — a contradição com 'seis' nos Resultados se resolve; mantidas as sete). pets sem_relatos conferido: ASPCA (listas de cães e de gatos, 21/12/2026) só traz Cactaceae na parte não tóxica e o único 'cactus' tóxico é Euphorbia tirucalli; MSD sem nenhuma Cactaceae. Mudanças: (1) rega — retirada a citação da CT40 (a frase sobre baixa exigência de água fala das cactáceas nativas em geral, não desta espécie); entra a Embrapa Ornamentais da Caatinga p. 93 impressa (aridez, jardins xéricos), segue confirmado. (2) vaso_ou_chao — retirada a CT40 (frase sobre vasos é das cactáceas em geral; Fig. 5C só mostra uso ornamental); 'ambos' (vaso + jardim) fica só com Kiill 2016, que cita o xique-xique nominalmente; a Embrapa Ornamentais (mesma autora/grupo) só sustenta o plantio no chão → uma_fonte. (3) solo — 'pobre' trocado por 'degradado', que é o que o PFF diz. Não usados: Embrapa Ornamentais p. 89 (aves de frutos de cactos em geral); CT40 e INSA sobre cactos em geral; Abud et al. 2012 (Braz. J. Bot.) repete o crescimento lento das plântulas do mesmo grupo citado pelo PFF — não conta como 2ª fonte. floracao/frutificacao, abelhas, borboletas, poda seguem sem_dados (ver notas da extração: Gomes et al. 2017 não lido). Não é ameaçada (ausente de ameacadas.csv e da Portaria MMA 1.783/2026; PFF: não ameaçada pela IUCN 2016); a CT40 p. 2 cita populações afetadas por extrativismo, sem categoria oficial. Não achei registro como invasora fora da área natural. Fotos: as cinco mostram o cacto; vieram do iNaturalist com o nome do catálogo (sem uso de sinônimo). Sem fontes novas. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: ratas que tomaram o suco da planta por 28 dias tiveram queda de hemoglobina e hematócrito, e a autora pede mais estudos sobre o fígado (tese de W. R. C. de A. G. Pires, UFPB, repositorio.ufpb.br/jspui/handle/123456789/24776). DIVERGENTE: pets — em camundongos, o extrato do caule por 28 dias não teve efeito tóxico importante (PMID 30703489, resumo). rega pouca → sem_dados: as fontes só falam de resistência à seca, não de rega, e não achei outra para a espécie; sem rega, a ficha deixa de ser curada. alertas: saiu o conselho de onde plantar, que as fontes não dão.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 21/12/2026. Confirmado nas fontes (sinônimo Pilosocereus gounellei): luz (PFF NE p. 721 impressa, cita Silva et al. 2007), porte 3 m (altura na natureza; nenhuma fonte de cultivo dá altura, sem divergência), crescimento lento, propagação (semente em PFF e CT40; estaquia só PFF), frutífera, espinhos (até 10 cm na Embrapa Ornamentais; centrais 10–150 mm no PFF), aves (Santos et al. 2019: a Discussão fala em sete espécies em P. gounellei, incluindo Columbina picui e Forpus xanthopterygius — a contradição com 'seis' nos Resultados se resolve; mantidas as sete). pets sem_relatos conferido: ASPCA (listas de cães e de gatos, 21/12/2026) só traz Cactaceae na parte não tóxica e o único 'cactus' tóxico é Euphorbia tirucalli; MSD sem nenhuma Cactaceae. Mudanças: (1) rega — retirada a citação da CT40 (a frase sobre baixa exigência de água fala das cactáceas nativas em geral, não desta espécie); entra a Embrapa Ornamentais da Caatinga p. 93 impressa (aridez, jardins xéricos), segue confirmado. (2) vaso_ou_chao — retirada a CT40 (frase sobre vasos é das cactáceas em geral; Fig. 5C só mostra uso ornamental); 'ambos' (vaso + jardim) fica só com Kiill 2016, que cita o xique-xique nominalmente; a Embrapa Ornamentais (mesma autora/grupo) só sustenta o plantio no chão → uma_fonte. (3) solo — 'pobre' trocado por 'degradado', que é o que o PFF diz. Não usados: Embrapa Ornamentais p. 89 (aves de frutos de cactos em geral); CT40 e INSA sobre cactos em geral; Abud et al. 2012 (Braz. J. Bot.) repete o crescimento lento das plântulas do mesmo grupo citado pelo PFF — não conta como 2ª fonte. floracao/frutificacao, abelhas, borboletas, poda seguem sem_dados (ver notas da extração: Gomes et al. 2017 não lido). Não é ameaçada (ausente de ameacadas.csv e da Portaria MMA 1.783/2026; PFF: não ameaçada pela IUCN 2016); a CT40 p. 2 cita populações afetadas por extrativismo, sem categoria oficial. Não achei registro como invasora fora da área natural. Fotos: as cinco mostram o cacto; vieram do iNaturalist com o nome do catálogo (sem uso de sinônimo). Sem fontes novas. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados: ratas que tomaram o suco da planta por 28 dias tiveram queda de hemoglobina e hematócrito, e a autora pede mais estudos sobre o fígado (tese de W. R. C. de A. G. Pires, UFPB, repositorio.ufpb.br/jspui/handle/123456789/24776). DIVERGENTE: pets — em camundongos, o extrato do caule por 28 dias não teve efeito tóxico importante (PMID 30703489, resumo). rega pouca → sem_dados: as fontes só falam de resistência à seca, não de rega, e não achei outra para a espécie; sem rega, a ficha deixa de ser curada. alertas: saiu o conselho de onde plantar, que as fontes não dão. | Completar (28/12/2026): floracao_meses, frutificacao_meses, abelhas, aves (corrigido).",
   "nomes_populares": [
     {
       "nome": "alastrado",

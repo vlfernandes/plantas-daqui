@@ -101,9 +101,21 @@
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "carneiro-2016-cactos-rs",
+        "local": "p. 159 (PDF p. 160), Observações ecológicas: floresce de outubro a março no RS (10, 11, 12, 1, 2 e 3)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": null,
@@ -172,6 +184,6 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "REVISÃO independente em 23/12/2026: todas as fontes abertas. NÃO CURADA: ficou sem foto. A única foto com licença livre (1538265) não está em nenhuma observação da espécie com licença livre, e não há observação com grau de pesquisa e licença livre no iNaturalist (conferido pela API). MUDOU: saíram as citações da ficha do gênero Parodia (NC State), que não valem para a espécie; luz, rega, solo, propagacao e vaso_ou_chao ficaram só com a RHS (uma_fonte); vaso_ou_chao passou de \"ambos\" para \"vaso\"; solo perdeu \"arenoso\"; crescimento virou sem_dados. porte_m ficou: na NC State, a linha é desta espécie. DIVERGENTE: porte_m — NC State dá até 30 cm e a RHS, caule de até 15 cm. rega: a RHS fala em regar moderadamente só na época de crescimento e deixar quase seco no resto do ano; ficou \"pouca\", o mais cauteloso para cacto. Nome popular: NÃO ACHADO em fonte aceitável; \"cacto-bola\" só aparece em lojas e blogs para esta espécie e, com fonte, é de Parodia ottonis (cacto-bola.json). \"Paródia-magnífica\" é só o nome científico adaptado, porque o campo é obrigatório: trocar se aparecer fonte. floracao: a RHS diz verão, sem meses; sem_dados. Ameaça: EN no Decreto RS 52.109/2014; a CNCFlora (2012) a deixa como DD, mas cita coleta e represamento; não consta em ameacadas.csv."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "REVISÃO independente em 23/12/2026: todas as fontes abertas. NÃO CURADA: ficou sem foto. A única foto com licença livre (1538265) não está em nenhuma observação da espécie com licença livre, e não há observação com grau de pesquisa e licença livre no iNaturalist (conferido pela API). MUDOU: saíram as citações da ficha do gênero Parodia (NC State), que não valem para a espécie; luz, rega, solo, propagacao e vaso_ou_chao ficaram só com a RHS (uma_fonte); vaso_ou_chao passou de \"ambos\" para \"vaso\"; solo perdeu \"arenoso\"; crescimento virou sem_dados. porte_m ficou: na NC State, a linha é desta espécie. DIVERGENTE: porte_m — NC State dá até 30 cm e a RHS, caule de até 15 cm. rega: a RHS fala em regar moderadamente só na época de crescimento e deixar quase seco no resto do ano; ficou \"pouca\", o mais cauteloso para cacto. Nome popular: NÃO ACHADO em fonte aceitável; \"cacto-bola\" só aparece em lojas e blogs para esta espécie e, com fonte, é de Parodia ottonis (cacto-bola.json). \"Paródia-magnífica\" é só o nome científico adaptado, porque o campo é obrigatório: trocar se aparecer fonte. floracao: a RHS diz verão, sem meses; sem_dados. Ameaça: EN no Decreto RS 52.109/2014; a CNCFlora (2012) a deixa como DD, mas cita coleta e represamento; não consta em ameacadas.csv. | Completar (28/12/2026): floracao_meses."
 }

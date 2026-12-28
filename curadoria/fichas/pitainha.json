@@ -114,9 +114,18 @@
     "confianca": "sem_dados"
   },
   "solo": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "rico em matéria orgânica",
+      "bem drenado",
+      "ácido"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "pitainha-useful-tropical-plants",
+        "local": "seção Cultivation Details: solo rico em húmus, que drene bem, com pH abaixo de 6"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "poda": {
     "valor": null,
@@ -125,7 +134,8 @@
   },
   "propagacao": {
     "valor": [
-      "semente"
+      "semente",
+      "estaquia"
     ],
     "citacoes": [
       {
@@ -135,14 +145,28 @@
       {
         "fonte_id": "cota-sanchez-2007-viviparidade-epiphyllum",
         "local": "resultados: germinação de 97,5–99% das sementes dentro de frutos maduros (viviparidade) e ~40% em placa para frutos mais novos; o estabelecimento das mudas, não a germinação, é o fator limitante"
+      },
+      {
+        "fonte_id": "pitainha-useful-tropical-plants",
+        "local": "seção Propagation: semente e estacas de caule"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "carneiro-2016-cactos-rs",
+        "local": "p. 71 (PDF p. 72), Observações ecológicas: floresce de setembro a dezembro (RS)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
@@ -157,9 +181,18 @@
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "carneiro-2016-cactos-rs",
+        "local": "p. 71 (PDF p. 72), Observações ecológicas: o fruto é apreciado no consumo humano"
+      },
+      {
+        "fonte_id": "pitainha-useful-tropical-plants",
+        "local": "seção Edible Uses: fruto cru, polpa mucilaginosa levemente doce (cita Lorenzi e Véliz); seção Medicinal: no Equador, comido com um copo de água, é usado como purgante"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "pets": {
     "valor": "sem_relatos",
@@ -206,6 +239,6 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "Revisão (22/12/2026). Confirmado nas fontes: luz 'sombra' e o alerta de sol (Chaves et al. 2022, resumo: morte de todas as plantas a pleno sol e a 35% de sombra; 85% de sombra deu mais massa; autores chamam a espécie de ciófita que precisa de sombra); propagacao 'semente' (Simão et al. 2010, PDF Redalyc pp. 115/117: germina de 10 a 40 °C, completa de 15 a 30 °C; Cota-Sánchez & Abreu 2007: 97,5–99% de germinação vivípara e ~40% em placa) — grupos distintos, mantém 'confirmado'; frutificacao_meses [3] (frutos coletados em março em SP; é data de coleta, não estudo fenológico). Pets: abri as listas da ASPCA (cães e gatos) e a tabela do MSD em 22/12/2026 — Epiphyllum e Cactaceae ausentes das tóxicas em todas; várias Cactaceae constam como não tóxicas na ASPCA; o gênero não é de planta tóxica conhecida; 'sem_relatos' mantido. Nome popular: 'pitainha' é o único nome vernáculo da Flora do Brasil (catálogo) e não é nome principal de outra ficha ('pitaia-do-cerrado' é outra); 'rabo-de-arara' não foi achado para esta espécie. tipo cacto_suculenta bate com a Flora (erva/subarbusto/suculenta). Rega, solo, vaso_ou_chao seguem sem_dados: nova busca só achou guias do gênero/híbridos (RHS, epiphyllums.org), não da espécie — por isso a ficha NÃO fica curada (falta rega). Fotos: 5 do iNaturalist, licenças ok; a foto 268446736 é de observação 'research' de E. phyllanthus var. plattsii (Cayman Brac), planta pouco destacada mas visível no hábitat, mantida. Não é ameaçada (ausente de ameacadas.csv); nenhuma fonte a aponta como invasora. Alterações: só refinamento dos 'local' de pets, propagacao e frutificacao; nenhum valor mudou. Sem divergências."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão (22/12/2026). Confirmado nas fontes: luz 'sombra' e o alerta de sol (Chaves et al. 2022, resumo: morte de todas as plantas a pleno sol e a 35% de sombra; 85% de sombra deu mais massa; autores chamam a espécie de ciófita que precisa de sombra); propagacao 'semente' (Simão et al. 2010, PDF Redalyc pp. 115/117: germina de 10 a 40 °C, completa de 15 a 30 °C; Cota-Sánchez & Abreu 2007: 97,5–99% de germinação vivípara e ~40% em placa) — grupos distintos, mantém 'confirmado'; frutificacao_meses [3] (frutos coletados em março em SP; é data de coleta, não estudo fenológico). Pets: abri as listas da ASPCA (cães e gatos) e a tabela do MSD em 22/12/2026 — Epiphyllum e Cactaceae ausentes das tóxicas em todas; várias Cactaceae constam como não tóxicas na ASPCA; o gênero não é de planta tóxica conhecida; 'sem_relatos' mantido. Nome popular: 'pitainha' é o único nome vernáculo da Flora do Brasil (catálogo) e não é nome principal de outra ficha ('pitaia-do-cerrado' é outra); 'rabo-de-arara' não foi achado para esta espécie. tipo cacto_suculenta bate com a Flora (erva/subarbusto/suculenta). Rega, solo, vaso_ou_chao seguem sem_dados: nova busca só achou guias do gênero/híbridos (RHS, epiphyllums.org), não da espécie — por isso a ficha NÃO fica curada (falta rega). Fotos: 5 do iNaturalist, licenças ok; a foto 268446736 é de observação 'research' de E. phyllanthus var. plattsii (Cayman Brac), planta pouco destacada mas visível no hábitat, mantida. Não é ameaçada (ausente de ameacadas.csv); nenhuma fonte a aponta como invasora. Alterações: só refinamento dos 'local' de pets, propagacao e frutificacao; nenhum valor mudou. Sem divergências. | Completar (28/12/2026): floracao_meses, frutifera, solo, propagacao (corrigido)."
 }
