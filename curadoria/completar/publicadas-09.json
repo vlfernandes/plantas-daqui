@@ -1,0 +1,880 @@
+{
+ "propostas": [
+  {
+   "slug": "pau-brasil",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "pau-brasil-usp-jardim-botanica",
+     "local": "Local no Jardim"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 726, Paisagístico: parques, praças e jardins"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Local no Jardim: Canteiros sombreados",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-brasil",
+   "campo": "aves",
+   "valor": [
+    "Amazilia cf. fimbriata (beija-flor-de-garganta-verde, identificação provável), visita a flor",
+    "Phaethornis ruber (rabo-branco-rubro), visita a flor",
+    "Forpus xanthopterygius (tuim), registrado comendo na árvore"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pau-brasil-borges-2006-dissertacao",
+     "local": "PDF p. 44, Tabela 2, e p. 32 e 33: beija-flores nas flores em São Lourenço da Mata (PE), cada um visto em uma só ocasião (abril e dezembro de 2005)"
+    },
+    {
+     "fonte_id": "psitacideos-sao-carlos-leoni-2023",
+     "local": "Tabela 1: Paubrasilia echinata, 2 registros de alimentação de Forpus xanthopterygius (São Carlos, SP)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Amazilia cf. fimbriata [...] Phaethornis ruber [...] Néctar, polinizador ocasional",
+   "nota": "A identificação do primeiro beija-flor é provável (cf.). A fonte do tuim não diz que parte da árvore ele come.",
+   "revisao": "corrigida",
+   "motivo": "Tabelas conferidas. Cada beija-flor foi visto uma vez só (PDF p. 32 e 33); isso agora está dito."
+  },
+  {
+   "slug": "pau-brasil",
+   "campo": "borboletas",
+   "valor": [
+    "Proteides mercurius (visita a flor)",
+    "Panoquina sp. (visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pau-brasil-borges-2006-dissertacao",
+     "local": "PDF p. 32 e p. 44, Tabela 2: visitantes das flores em São Lourenço da Mata (PE), família Hesperiidae; as duas tomam néctar; Proteides mercurius vista em um só dia"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lepidoptera – Hesperiidae Panoquina sp. [...] Proteides mercurius",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; a citação agora diz que Proteides mercurius foi vista em um só dia."
+  },
+  {
+   "slug": "canafistula",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 292, Paisagístico: praças, parques e jardins"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "praças, parques e jardins",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "canafistula",
+   "campo": "aves",
+   "valor": [
+    "Pionus maximiliani (maitaca-verde), abre a vagem e come a semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "canafistula-oeco-maitacas",
+     "local": "PDF p. 1 a 3 e 5: coluna assinada por Marcos Rodrigues, doutor em zoologia e professor da UFMG; bando de maitacas em duas árvores do jardim dele, em Minas Gerais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "São duas ibirapitás (Peltophorum dubium)",
+   "nota": "Coluna assinada por zoólogo da UFMG, observação no próprio jardim; não é artigo científico.",
+   "revisao": "corrigida",
+   "motivo": "Valor confere; a citação agora diz quem assina e que é uma coluna."
+  },
+  {
+   "slug": "canafistula",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufgd-abelhas-canafistula",
+     "local": "PDF p. 15, 27 e 33 (Tabela II): borboletas coletadas nas flores em Dourados (MS)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Horas Abelhas Vespas Formigas Besouros Moscas Borboletas Percevejos",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "canafistula",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "canafistula-uf-ifas-orange",
+     "local": "seção Considerations (Peltophorum dubium): raízes em geral superficiais, madeira quebradiça, pouca resistência a vento forte; cautela ao plantar perto de construções, carros e pessoas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "These trees tend to have shallow root systems [...] caution is recommended before planting them too close to structures",
+   "nota": "DIVERGENTE: a Embrapa (vol. 1, PDF p. 292) descreve raiz bem desenvolvida e árvore dificilmente tombada pelo vento; ficou o valor mais cauteloso. A fonte da Flórida não fala de calçada, muro ou cano quebrado.",
+   "revisao": "corrigida",
+   "motivo": "Valor confere: a página é de Peltophorum dubium, que ela distingue de P. pterocarpum, e fala de raiz rasa. Citação e nota acertadas."
+  },
+  {
+   "slug": "madeira-nova",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "suzano-cartilha-arborizacao-2019",
+     "local": "PDF p. 12: na lista de grande porte; p. 6: grande porte só em canteiros centrais, praças, parques e quintais grandes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "canteiros centrais, praças, parques e quintais grandes",
+   "nota": "A indicação de lugar é da classe de porte em que a cartilha põe a espécie.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bordao-de-velho",
+   "campo": "aves",
+   "valor": [
+    "Thraupis episcopus (sanhaço-da-amazônia), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "registro de Samanea tubulosa, estudo Silva R 2007: uma espécie de ave"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Samanea tubulosa; Thraupis episcopus",
+   "nota": "Um só registro na base.",
+   "revisao": "recusada",
+   "motivo": "Um registro só na base, sem o lugar do estudo."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "guapuruvu-nparks",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference Moderate Water",
+   "revisao": "recusada",
+   "motivo": "Não abriu: o NParks recusa o acesso e a biblioteca não tem a página. Sem ver a página, não dá para saber se a classe de água é dita para a espécie em cultivo."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "aves",
+   "valor": [
+    "Brotogeris chiriri (periquito-de-encontro-amarelo), registrado comendo na árvore"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "psitacideos-sao-carlos-leoni-2023",
+     "local": "Tabela 1: Schizolobium parahyba, 10 registros de alimentação (São Carlos, SP)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Fabaceae Schizolobium parahyba 10 0 0 0",
+   "nota": "A fonte não diz que parte da árvore a ave come.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "manduirana",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 350, Paisagístico: jardins e parques"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "jardins e parques",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-cigarra",
+   "campo": "borboletas",
+   "valor": [
+    "Placidina euryanassa (visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registro de Senna multijuga em Antonina (PR), estudo de Souza, 2013: Placidina euryanassa (Nymphalidae)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Senna multijuga; Lepidoptera; Nymphalidae; Placidina euryanassa",
+   "nota": "Um só registro; as abelhas são os polinizadores.",
+   "revisao": "recusada",
+   "motivo": "Um registro só na base (uma visita, em Antonina, PR)."
+  },
+  {
+   "slug": "cassia-do-nordeste",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "cassia-do-nordeste-nparks",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference Moderate Water",
+   "revisao": "recusada",
+   "motivo": "Não abriu: o NParks recusa o acesso e a biblioteca não tem a página. Sem ver a página, não dá para saber se a classe de água é dita para a espécie em cultivo."
+  },
+  {
+   "slug": "cassia-do-nordeste",
+   "campo": "borboletas",
+   "valor": [
+    "Phoebis philea (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "PDF p. 28, Anexo 1: Phoebis philea, planta hospedeira Senna spectabilis (Argentina, Costa Rica, El Salvador e Venezuela)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Phoebis philea [...] Senna spectabilis",
+   "nota": "Nenhum dos registros da planta como hospedeira é do Brasil.",
+   "revisao": "recusada",
+   "motivo": "A lista só traz esta planta como hospedeira na Argentina, na Costa Rica, em El Salvador e na Venezuela; nenhum registro no Brasil."
+  },
+  {
+   "slug": "taruma",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas das famílias Hesperiidae e Nymphalidae (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "taruma-egea-amela-2023",
+     "local": "Tabla 3: duas espécies de Hesperiidae e uma de Nymphalidae, em Mariano Roque Alonso, Paraguai"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lepidoptera Hesperiidae Hesperiidae sp. 1 Legítima",
+   "revisao": "corrigida",
+   "motivo": "Valor confere na Tabela 3; faltava dizer que o estudo é do Paraguai."
+  },
+  {
+   "slug": "taruma-preto",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-pampa-ornamentais",
+     "local": "PDF p. 159: ajardinamento de grandes áreas e ruas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ajardinamento de grandes áreas",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "pau-brasil",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "canafistula",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web; ficha do arboreto da Universidade do Arizona (rega) fora do ar em três tentativas"
+  },
+  {
+   "slug": "catanduva",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "jacaranda-rosa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "madeira-nova",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web; a rega moderada achada (Tucumán) é de viveiro"
+  },
+  {
+   "slug": "bordao-de-velho",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web; frutifera em branco de propósito pela suspeita de toxicidade"
+  },
+  {
+   "slug": "guapuruvu",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web; Embrapa só cita poda após geada"
+  },
+  {
+   "slug": "manduirana",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "pau-cigarra",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "cassia-do-nordeste",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "barbatimao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web; boletim da UFMG com erro no servidor e caderno do MMA sem o texto; borboletas: banco HOSTS recusa robôs, não usado"
+  },
+  {
+   "slug": "baga-de-jaboti",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "tamanqueiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "frutifera"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "taruma",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "pets"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web"
+  },
+  {
+   "slug": "taruma-preto",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca do projeto, ATLANTIC-FRUGIVORY e ATLANTIC-FLOWER-INVERTEBRATE (Mata Atlântica) e buscas na web; Embrapa vol. 2 p. 531 pede poda sem dizer o tipo; borboletas: banco HOSTS recusa robôs, não usado"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "pau-brasil",
+   "campo": "abelhas",
+   "problema": "Lista genérica (Centris spp., Xylocopa spp.) e incompleta: a dissertação da mesma pesquisa dá as espécies.",
+   "fonte": "pau-brasil-borges-2006-dissertacao",
+   "valor": [
+    "Apis mellifera (abelha-europeia)",
+    "Centris aenea",
+    "Centris analis",
+    "Xylocopa frontalis (mamangava)",
+    "Xylocopa grisescens (mamangava)",
+    "Xylocopa suspecta (mamangava)",
+    "Frieseomelitta doederleini",
+    "Trigona spinipes (irapuá)",
+    "Trigona sp.",
+    "Augochlora sp.",
+    "Pseudaugochlora sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "borges-2009-pau-brasil-polinizacao",
+     "local": "resumo (Estação Ecológica de Tapacurá, PE): polinizadores efetivos são principalmente abelhas médias e grandes dos gêneros Centris e Xylocopa, além da introduzida Apis mellifera; texto completo não consultado"
+    },
+    {
+     "fonte_id": "borges-2009-pau-brasil-polinizacao-zenodo",
+     "local": "resumo (Estação Ecológica de Tapacurá, PE, 2004-2006): polinizadores efetivos principalmente abelhas médias e grandes de Centris e Xylocopa; Apis mellifera também visita"
+    },
+    {
+     "fonte_id": "pau-brasil-borges-2006-dissertacao",
+     "local": "PDF p. 44, Tabela 2: visitantes florais em São Lourenço da Mata (PE): 11 espécies de abelha"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "As 11 abelhas estão na Tabela 2. O artigo de 2009 é o mesmo estudo: uma fonte só."
+  },
+  {
+   "slug": "canafistula",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: a Tabela IV da mesma dissertação e a base ATLANTIC trazem outras abelhas.",
+   "fonte": "ufgd-abelhas-canafistula",
+   "valor": [
+    "Xylocopa sp. (mamangava)",
+    "Bombus sp. (mamangava)",
+    "Oxaea flavescens",
+    "Trigona spinipes (irapuá)",
+    "Geotrigona mombuca",
+    "Scaptotrigona depilis",
+    "Apis mellifera (abelha-europeia)",
+    "Centris sp.",
+    "Epicharis sp.",
+    "Exomalopsis sp.",
+    "Mesoplia sp.",
+    "Melissoptila sp.",
+    "Thygater analis",
+    "Eufriesea sp.",
+    "Plebeia catamarcensis",
+    "Ceratina sp.",
+    "Augochloropsis sp.",
+    "Augochlorella sp.",
+    "Augochlora sp.",
+    "Pseudaugochlora sp.",
+    "Megachile sp.",
+    "Coelioxys sp.",
+    "Eulaema nigrita",
+    "Euglossa cordata",
+    "Exaerete smaragdina",
+    "Centris analis",
+    "Diadasina sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufgd-abelhas-canafistula",
+     "local": "pdf pp. 6-7 e 16 — visitantes das flores em Dourados, MS; as três primeiras são os polinizadores legítimos"
+    },
+    {
+     "fonte_id": "ufgd-abelhas-canafistula",
+     "local": "PDF p. 35 e 36, Tabela IV: abelhas coletadas nas flores"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registros de Peltophorum dubium em Araras e Ribeirão Preto (SP): Eulaema nigrita, Euglossa cordata, Exaerete smaragdina, Diadasina sp. e Centris analis"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Lista conferida na Tabela IV e na base; o que só está identificado até a família ficou fora."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: faltam abelhas registradas em Ubatuba, Araras e Ribeirão Preto (SP), entre elas as principais polinizadoras.",
+   "fonte": "leguminosas-abelhas-pinheiro-2018",
+   "valor": [
+    "Apis mellifera (abelha-europeia ou africanizada)",
+    "Friesella schrottkyi (mirim-preguiça)",
+    "Plebeia remota (mirim)",
+    "Paratrigona subnuda (jataí-da-terra)",
+    "Tetragonisca angustula (jataí)",
+    "Trigona spinipes (irapuá)",
+    "Bombus morio (mamangaba)",
+    "Bombus atratus (mamangaba)",
+    "Centris labrosa",
+    "Centris varia",
+    "Centris analis",
+    "Xylocopa frontalis (mamangava)",
+    "Eulaema seabrai",
+    "Oxaea flavescens",
+    "Cephalotrigona sp.",
+    "Ceratina sp.",
+    "Exomalopsis sp.",
+    "Mesoplia sp.",
+    "Megachile sp.",
+    "Ctenioschelus goryi",
+    "Tetragonisca sp.",
+    "Trigona sp.",
+    "Melissodes sp.",
+    "Ptilothrix aff. tricolor"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 498 impressa (PDF p. 500), Vetor de polinização"
+    },
+    {
+     "fonte_id": "leguminosas-abelhas-pinheiro-2018",
+     "local": "Tabela 3 e seção Pollination mechanisms: Centris labrosa, Megachile sp. e Xylocopa frontalis são os principais polinizadores (Ubatuba, SP)"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registros de Schizolobium parahyba em Araras e Ribeirão Preto (SP): Oxaea flavescens, Xylocopa frontalis, Ceratina sp., Melissodes sp., Ptilothrix aff. tricolor e Centris analis"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Lista conferida na Tabela 3 do artigo e na base."
+  },
+  {
+   "slug": "manduirana",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: faltam abelhas registradas em SP, SC, RS e BA.",
+   "fonte": "leguminosas-abelhas-pinheiro-2018",
+   "valor": [
+    "Bombus morio (mamangava-de-chão)",
+    "Centris dorsata",
+    "Xylocopa frontalis (mamangava-de-toco)",
+    "Exomalopsis sp.",
+    "Apis mellifera (abelha-europeia)",
+    "Oxaea flavescens",
+    "Centris decipiens",
+    "Centris sp.",
+    "Eulaema cingulata",
+    "Xylocopa brasilianorum (mamangava-de-toco)",
+    "Augochloropsis sp.",
+    "Epicharis fasciata",
+    "Pseudaugochlora graminea",
+    "Tetragonisca angustula (jataí)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "pdf p. 346 — visitantes e polinizadores"
+    },
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "pdf p. 24 — mamangavas dos gêneros Bombus e Xylocopa, que buscam pólen"
+    },
+    {
+     "fonte_id": "leguminosas-abelhas-pinheiro-2018",
+     "local": "Tabela 3, Senna macranthera (Ubatuba, SP)"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registros de Senna macranthera em Maracajá, Criciúma e Florianópolis (SC), Viamão (RS), Ribeirão Preto (SP), Ruy Barbosa e Itaberaba (BA); Tetragonisca angustula pelo pólen achado no mel e no pólen guardados no ninho (BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Lista conferida na Tabela 3 e na base. Em Tetragonisca angustula a prova é o pólen guardado no ninho. confirmado → uma_fonte, porque a maioria tem uma fonte só."
+  },
+  {
+   "slug": "pau-cigarra",
+   "campo": "abelhas",
+   "problema": "Valor genérico (\"espécies não identificadas\"): há listas com espécies para Ubatuba, Antonina, Florianópolis e outras cidades.",
+   "fonte": "leguminosas-abelhas-pinheiro-2018",
+   "valor": [
+    "Bombus morio (mamangava)",
+    "Bombus brasiliensis (mamangava)",
+    "Oxaea flavescens",
+    "Centris decipiens",
+    "Centris similis",
+    "Centris analis",
+    "Centris sp.",
+    "Epicharis flava",
+    "Epicharis rustica",
+    "Epicharis pygialis",
+    "Eulaema cingulata",
+    "Eulaema seabrai",
+    "Euglossa annectans",
+    "Xylocopa brasilianorum (mamangava-de-toco)",
+    "Xylocopa frontalis (mamangava-de-toco)",
+    "Trigona spinipes (irapuá)",
+    "Plebeia droryana (mirim)",
+    "Pseudaugochlora graminea",
+    "Augochloropsis sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 732 do PDF: polinizada por abelhas e pequenos insetos"
+    },
+    {
+     "fonte_id": "sp-cidade-amiga-fauna",
+     "local": "p. 96 do PDF: abelhas"
+    },
+    {
+     "fonte_id": "leguminosas-abelhas-pinheiro-2018",
+     "local": "Tabela 3 e seção Pollination mechanisms, Senna multijuga (Ubatuba, SP): Bombus morio, Xylocopa brasilianorum e uma Centris sem espécie são as principais polinizadoras"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registros de Senna multijuga em Antonina (PR), Florianópolis (SC), Mogi das Cruzes e Ribeirão Preto (SP)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Lista conferida; faltava Centris sp., que o artigo põe entre as principais polinizadoras."
+  },
+  {
+   "slug": "cassia-do-nordeste",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: faltam abelhas registradas na Chapada Diamantina (BA).",
+   "fonte": "atlantic-flower-invertebrate",
+   "valor": [
+    "Xylocopa frontalis (mamangava)",
+    "Xylocopa suspecta (mamangava)",
+    "Bombus morio (mamangava)",
+    "Centris scopipes",
+    "Centris similis",
+    "Oxaea flavescens",
+    "Epicharis rustica flava",
+    "Pseudaugochloropsis graminea",
+    "Tetragonisca angustula (jataí)",
+    "Apis mellifera (abelha-europeia)",
+    "Trigona spinipes (irapuá)",
+    "Exomalopsis fulvofasciata",
+    "Augochloropsis sp.",
+    "Pseudaugochlora sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 150, Vetor de polinização: flores visitadas pela mamangava (Xylocopa spp.), fonte de pólen e néctar (citando Freitas & Oliveira Filho, 2001)"
+    },
+    {
+     "fonte_id": "manente-balestieri-machado-1999-cassia-spectabilis",
+     "local": "resumo (como Cassia spectabilis, Rio Claro, SP): polinizadores legítimos X. frontalis, X. suspecta, B. morio e C. scopipes; ocasionais C. similis, O. flavescens e E. rustica flava; pilhadoras P. graminea, T. angustula e A. mellifera"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registros de Senna spectabilis em Mucugê e Ibicoara (BA), estudo de Moreira, Boscolo e Viana, 2015"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "As quatro abelhas novas estão na base (Mucugê e Ibicoara, BA). confirmado → uma_fonte, porque a maioria tem uma fonte só."
+  },
+  {
+   "slug": "tamanqueiro",
+   "campo": "aves",
+   "problema": "Valor genérico (\"espécies não identificadas\"): a base ATLANTIC-FRUGIVORY traz 34 espécies de ave que comem o fruto.",
+   "fonte": "atlantic-frugivory",
+   "valor": [
+    "Turdus rufiventris (sabiá-laranjeira), come o fruto",
+    "Turdus leucomelas (sabiá-barranco), come o fruto",
+    "Turdus amaurochalinus (sabiá-poca), come o fruto",
+    "Turdus albicollis (sabiá-coleira), come o fruto",
+    "Thraupis sayaca (sanhaço-cinzento), come o fruto",
+    "Thraupis palmarum (sanhaço-do-coqueiro), come o fruto",
+    "Tangara cayana (saíra-amarela), come o fruto",
+    "Tangara mexicana (saíra-de-bando), come o fruto",
+    "Dacnis cayana (saí-azul), come o fruto",
+    "Coereba flaveola (cambacica), come o fruto",
+    "Tachyphonus coronatus (tiê-preto), come o fruto",
+    "Tachyphonus cristatus (tiê-galo), come o fruto",
+    "Ramphocelus bresilius (tiê-sangue), come o fruto",
+    "Saltator similis (trinca-ferro), come o fruto",
+    "Saltator maximus (tempera-viola), come o fruto",
+    "Cacicus haemorrhous (guaxe), come o fruto",
+    "Pitangus sulphuratus (bem-te-vi), come o fruto",
+    "Megarynchus pitangua (neinei), come o fruto",
+    "Myiozetetes similis (bentevizinho-de-penacho-vermelho), come o fruto",
+    "Myiodynastes maculatus (bem-te-vi-rajado), come o fruto",
+    "Tyrannus melancholicus (suiriri), come o fruto",
+    "Myiarchus ferox (maria-cavaleira), come o fruto",
+    "Elaenia flavogaster (guaracava-de-barriga-amarela), come o fruto",
+    "Mionectes oleagineus (abre-asa), come o fruto",
+    "Cnemotriccus fuscatus (guaracavuçu), come o fruto",
+    "Vireo olivaceus (juruviara), come o fruto",
+    "Hylophilus amaurocephalus (vite-vite-de-olho-cinza), come o fruto",
+    "Manacus manacus (rendeira), come o fruto",
+    "Chiroxiphia caudata (tangará), come o fruto",
+    "Pipra rubrocapilla (cabeça-encarnada), come o fruto",
+    "Picumnus cirratus (picapauzinho-barrado), come o fruto",
+    "Leptotila verreauxi (juriti-pupu), come o fruto",
+    "Ramphastos dicolorus (tucano-de-bico-verde), come o fruto",
+    "Penelope superciliaris (jacupemba), come o fruto"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 428: dispersão principalmente pela avifauna"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 662: dispersão por aves"
+    },
+    {
+     "fonte_id": "unesp-atlas-corumbatai-aegiphila",
+     "local": "Informações ecológicas: sementes disseminadas por pássaros"
+    },
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "registros de Aegiphila integrifolia numa base só de animais que comem fruto: 34 aves, entre outros em Itatiba e Parque Estadual Carlos Botelho (SP), Viçosa (MG) e Reserva Biológica Poço das Antas (RJ)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "As 34 aves estão na base com Aegiphila integrifolia, o nome da ficha. A base reúne só registros de animais que comem fruto; os estudos originais não foram abertos. Várias aves têm um registro só."
+  },
+  {
+   "slug": "taruma",
+   "campo": "abelhas",
+   "problema": "Valor genérico: o estudo de biologia floral da espécie identifica as abelhas visitantes.",
+   "fonte": "taruma-egea-amela-2023",
+   "valor": [
+    "Apis mellifera (abelha-europeia)",
+    "Bombus sp. (mamangava)",
+    "Centris sp.",
+    "Plebeia sp. (mirim)",
+    "Tetragonisca fiebrigi (jataí)",
+    "Trigona sp."
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 289 do PDF, verbete Vitex cymosa (Pantanal): 'Importante apícola', confirmado por análise de pólen em mel"
+    },
+    {
+     "fonte_id": "embrapa-bp91-apicolas-pantanal",
+     "local": "p. 32, Tabela 1 (Lamiaceae, Vitex cymosa, 'tarumeiro'): listada como espécie apícola do Pantanal"
+    },
+    {
+     "fonte_id": "taruma-egea-amela-2023",
+     "local": "Tabla 3: visitantes das flores de Vitex cymosa em Mariano Roque Alonso, Paraguai"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "As seis abelhas estão na Tabela 3; faltava dizer que o estudo é do Paraguai."
+  },
+  {
+   "slug": "taruma-preto",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: faltam as abelhas nativas registradas em Florianópolis e Palhoça (SC).",
+   "fonte": "atlantic-flower-invertebrate",
+   "valor": [
+    "Apis mellifera (abelha-europeia)",
+    "Bombus morio (mamangava)",
+    "Xylocopa brasilianorum (mamangava-de-toco)",
+    "Xylocopa ciliata",
+    "Centris tarsata",
+    "Centris vulpecula",
+    "Epicharis dejeanii",
+    "Thygater analis",
+    "Tropidopedia caracicola",
+    "Caupolicana lugubris",
+    "Augochloropsis cognata",
+    "Dialictus opacus",
+    "Pseudagapostemon pissisi",
+    "Pseudaugochlora graminea",
+    "Thectochlora hamata",
+    "Coelioxys cf. insolita"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 528, Vetor de polinização: essencialmente abelhas, com destaque para Apis mellifera"
+    },
+    {
+     "fonte_id": "embrapa-pampa-ornamentais",
+     "local": "PDF p. 159: flores melíferas (sem citar espécies)"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "registros de Vitex megapotamica em Florianópolis (Steiner e outros, 2010) e Palhoça (SC)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Lista conferida na base; grafia acertada: Caupolicana lugubris (a base escreve \"lugubres\")."
+  }
+ ]
+}

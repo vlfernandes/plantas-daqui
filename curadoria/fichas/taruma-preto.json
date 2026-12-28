@@ -112,9 +112,14 @@
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-pampa-ornamentais",
+        "local": "PDF p. 159: ajardinamento de grandes áreas e ruas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -232,7 +237,22 @@
   },
   "abelhas": {
     "valor": [
-      "Apis mellifera (abelha-europeia)"
+      "Apis mellifera (abelha-europeia)",
+      "Bombus morio (mamangava)",
+      "Xylocopa brasilianorum (mamangava-de-toco)",
+      "Xylocopa ciliata",
+      "Centris tarsata",
+      "Centris vulpecula",
+      "Epicharis dejeanii",
+      "Thygater analis",
+      "Tropidopedia caracicola",
+      "Caupolicana lugubris",
+      "Augochloropsis cognata",
+      "Dialictus opacus",
+      "Pseudagapostemon pissisi",
+      "Pseudaugochlora graminea",
+      "Thectochlora hamata",
+      "Coelioxys cf. insolita"
     ],
     "citacoes": [
       {
@@ -242,6 +262,10 @@
       {
         "fonte_id": "embrapa-pampa-ornamentais",
         "local": "PDF p. 159: flores melíferas (sem citar espécies)"
+      },
+      {
+        "fonte_id": "atlantic-flower-invertebrate",
+        "local": "registros de Vitex megapotamica em Florianópolis (Steiner e outros, 2010) e Palhoça (SC)"
       }
     ],
     "confianca": "uma_fonte"
@@ -378,5 +402,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (rodada 8, 28/12/2026): fontes, nomes, fotos e licenças abertos e conferidos. MUDOU: nome principal e arquivo, de azeitona-brava para tarumã-preto; luz passa a uma_fonte (a UFSC fala de sementes e plantinhas, não da árvore); floracao_meses e frutificacao_meses passam a uma_fonte (só uma fonte cobre todos os meses); alerta de rua ampliado. NOME: a Flora do Brasil não dá nome popular a esta espécie. Azeitona-brava, o nome buscado, só tem uma linha da Embrapa v. 2, sem estado, e o iNaturalist; na Flora é de outras duas plantas (Eugenia egensis e Connarus suberosus) e também é nome da capororoca. Tarumã-preto vem de duas publicações da Embrapa (PR e RS). Azeitona-brava continua nos outros nomes, para a busca. Tarumã sozinho já é o principal da ficha de Vitex cymosa. PETS sem_dados, pelo mesmo critério das outras fichas de Vitex: há estudo em ratas com Vitex agnus-castus com efeito em fetos e relatos de coceira em pessoas (PubMed 35837144 e 15783241). Na própria espécie, 90 dias de extrato não fizeram mal a ratos (PubMed 33494633); ausência em listas não foi usada. DIVERGENTE: calcada — Joinville e Campo Bom a indicam para calçada; Curitiba (PDF p. 150) só para canteiro central, porte pequeno; Clevelândia, para praças, parques e avenidas; João Pessoa a dá como de porte grande. DIVERGENTE: porte_m — manuais dizem 10 e 6 a 12 m; o livro do Pampa, cerca de 15 m; na mata chega a 25 m. DIVERGENTE: floracao_meses — agosto e de fevereiro a abril só em Plantas para o Futuro Sul; o mais citado é outubro a dezembro. DIVERGENTE: crescimento — o Guia de Mudas e a UFSC falam em mudas de crescimento rápido no viveiro. A Embrapa diz que precisa de poda, sem dizer qual: poda sem_dados. Rega e vaso: sem fonte. Foto 429456743 (Mato Grosso) ficou de fora por dúvida com Vitex cymosa."
+  "revisao_notas": "Revisão independente (rodada 8, 28/12/2026): fontes, nomes, fotos e licenças abertos e conferidos. MUDOU: nome principal e arquivo, de azeitona-brava para tarumã-preto; luz passa a uma_fonte (a UFSC fala de sementes e plantinhas, não da árvore); floracao_meses e frutificacao_meses passam a uma_fonte (só uma fonte cobre todos os meses); alerta de rua ampliado. NOME: a Flora do Brasil não dá nome popular a esta espécie. Azeitona-brava, o nome buscado, só tem uma linha da Embrapa v. 2, sem estado, e o iNaturalist; na Flora é de outras duas plantas (Eugenia egensis e Connarus suberosus) e também é nome da capororoca. Tarumã-preto vem de duas publicações da Embrapa (PR e RS). Azeitona-brava continua nos outros nomes, para a busca. Tarumã sozinho já é o principal da ficha de Vitex cymosa. PETS sem_dados, pelo mesmo critério das outras fichas de Vitex: há estudo em ratas com Vitex agnus-castus com efeito em fetos e relatos de coceira em pessoas (PubMed 35837144 e 15783241). Na própria espécie, 90 dias de extrato não fizeram mal a ratos (PubMed 33494633); ausência em listas não foi usada. DIVERGENTE: calcada — Joinville e Campo Bom a indicam para calçada; Curitiba (PDF p. 150) só para canteiro central, porte pequeno; Clevelândia, para praças, parques e avenidas; João Pessoa a dá como de porte grande. DIVERGENTE: porte_m — manuais dizem 10 e 6 a 12 m; o livro do Pampa, cerca de 15 m; na mata chega a 25 m. DIVERGENTE: floracao_meses — agosto e de fevereiro a abril só em Plantas para o Futuro Sul; o mais citado é outubro a dezembro. DIVERGENTE: crescimento — o Guia de Mudas e a UFSC falam em mudas de crescimento rápido no viveiro. A Embrapa diz que precisa de poda, sem dizer qual: poda sem_dados. Rega e vaso: sem fonte. Foto 429456743 (Mato Grosso) ficou de fora por dúvida com Vitex cymosa. | Completar (28/12/2026): vaso_ou_chao, abelhas (corrigido)."
 }

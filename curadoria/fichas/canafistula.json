@@ -127,9 +127,14 @@
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 292, Paisagístico: praças, parques e jardins"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -246,25 +251,67 @@
       "Trigona spinipes (irapuá)",
       "Geotrigona mombuca",
       "Scaptotrigona depilis",
-      "Apis mellifera (abelha-europeia)"
+      "Apis mellifera (abelha-europeia)",
+      "Centris sp.",
+      "Epicharis sp.",
+      "Exomalopsis sp.",
+      "Mesoplia sp.",
+      "Melissoptila sp.",
+      "Thygater analis",
+      "Eufriesea sp.",
+      "Plebeia catamarcensis",
+      "Ceratina sp.",
+      "Augochloropsis sp.",
+      "Augochlorella sp.",
+      "Augochlora sp.",
+      "Pseudaugochlora sp.",
+      "Megachile sp.",
+      "Coelioxys sp.",
+      "Eulaema nigrita",
+      "Euglossa cordata",
+      "Exaerete smaragdina",
+      "Centris analis",
+      "Diadasina sp."
     ],
     "citacoes": [
       {
         "fonte_id": "ufgd-abelhas-canafistula",
         "local": "pdf pp. 6-7 e 16 — visitantes das flores em Dourados, MS; as três primeiras são os polinizadores legítimos"
+      },
+      {
+        "fonte_id": "ufgd-abelhas-canafistula",
+        "local": "PDF p. 35 e 36, Tabela IV: abelhas coletadas nas flores"
+      },
+      {
+        "fonte_id": "atlantic-flower-invertebrate",
+        "local": "registros de Peltophorum dubium em Araras e Ribeirão Preto (SP): Eulaema nigrita, Euglossa cordata, Exaerete smaragdina, Diadasina sp. e Centris analis"
       }
     ],
     "confianca": "uma_fonte"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Pionus maximiliani (maitaca-verde), abre a vagem e come a semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "canafistula-oeco-maitacas",
+        "local": "PDF p. 1 a 3 e 5: coluna assinada por Marcos Rodrigues, doutor em zoologia e professor da UFMG; bando de maitacas em duas árvores do jardim dele, em Minas Gerais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "borboletas (visitam as flores; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufgd-abelhas-canafistula",
+        "local": "PDF p. 15, 27 e 33 (Tabela II): borboletas coletadas nas flores em Dourados (MS)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -542,6 +589,16 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: citação de sob_fiacao, que apontava uma frase inexistente no Quadro 6 (a regra está na Tabela 31); alerta reescrito, sem 'longe de casa', que não tinha fonte. calcada fica apta porque São Paulo e Curitiba a listam para plantio em via; Curitiba pede calçada de 5 m ou mais, sem fiação. Pets: a Embrapa v1 (p. 292) cita saponina nas folhas e forragem imprópria, sem relato de intoxicação. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: calcada — SP e Curitiba a listam para plantio em via; Embrapa v1 e CPFL a reservam para áreas amplas, praças e parques. DIVERGENTE: sob_fiacao — Curitiba diz que não; São Paulo aceita com condução por poda. DIVERGENTE: porte_m — Embrapa v1 dá 10-20 m, até 40 m; IPÊ até 35 m; CPFL 20 m. DIVERGENTE: crescimento — Embrapa Cerrado (pdf p. 634) diz moderado. Plantas para o Futuro Sul repete a Embrapa v1 e não foi contada como fonte independente; ela diz que a espécie está na lista de ameaçadas de 2008, mas ela não consta de ameacadas.csv (2026). A Embrapa v1 registra que as flores 'seriam' nocivas às abelhas (Correa, 1952), o que o estudo de Dourados não menciona nas páginas lidas. Não há mistura com Cassia fistula/ferruginea: todas as fontes tratam de Peltophorum dubium. Angico, amendoim, barbatimão, cambuí e tamboril são nomes mais conhecidos de outras plantas. Variedades: no RNC só 'canafístula-branca', nome da espécie.\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Joinville. DIVERGENTE: calcada — Recife, Salvador, Campo Grande, Cuiabá, São Paulo, Curitiba, Rio, Jundiaí e Campo Bom a indicam para calçada; ficou o valor mais cauteloso. Resumo e alerta ajustados ao novo valor.\nCalçada (23/12/2026): a recusa da Embrapa, que só estava no alerta, entrou como segunda citação."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: citação de sob_fiacao, que apontava uma frase inexistente no Quadro 6 (a regra está na Tabela 31); alerta reescrito, sem 'longe de casa', que não tinha fonte. calcada fica apta porque São Paulo e Curitiba a listam para plantio em via; Curitiba pede calçada de 5 m ou mais, sem fiação. Pets: a Embrapa v1 (p. 292) cita saponina nas folhas e forragem imprópria, sem relato de intoxicação. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: calcada — SP e Curitiba a listam para plantio em via; Embrapa v1 e CPFL a reservam para áreas amplas, praças e parques. DIVERGENTE: sob_fiacao — Curitiba diz que não; São Paulo aceita com condução por poda. DIVERGENTE: porte_m — Embrapa v1 dá 10-20 m, até 40 m; IPÊ até 35 m; CPFL 20 m. DIVERGENTE: crescimento — Embrapa Cerrado (pdf p. 634) diz moderado. Plantas para o Futuro Sul repete a Embrapa v1 e não foi contada como fonte independente; ela diz que a espécie está na lista de ameaçadas de 2008, mas ela não consta de ameacadas.csv (2026). A Embrapa v1 registra que as flores 'seriam' nocivas às abelhas (Correa, 1952), o que o estudo de Dourados não menciona nas páginas lidas. Não há mistura com Cassia fistula/ferruginea: todas as fontes tratam de Peltophorum dubium. Angico, amendoim, barbatimão, cambuí e tamboril são nomes mais conhecidos de outras plantas. Variedades: no RNC só 'canafístula-branca', nome da espécie.\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Joinville. DIVERGENTE: calcada — Recife, Salvador, Campo Grande, Cuiabá, São Paulo, Curitiba, Rio, Jundiaí e Campo Bom a indicam para calçada; ficou o valor mais cauteloso. Resumo e alerta ajustados ao novo valor.\nCalçada (23/12/2026): a recusa da Embrapa, que só estava no alerta, entrou como segunda citação. | Completar (28/12/2026): vaso_ou_chao, aves, borboletas, raiz, abelhas (corrigido).",
+  "raiz": {
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "canafistula-uf-ifas-orange",
+        "local": "seção Considerations (Peltophorum dubium): raízes em geral superficiais, madeira quebradiça, pouca resistência a vento forte; cautela ao plantar perto de construções, carros e pessoas"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }
