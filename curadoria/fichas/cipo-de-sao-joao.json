@@ -93,9 +93,14 @@
     "confianca": "uma_fonte"
   },
   "porte_m": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": 12,
+    "citacoes": [
+      {
+        "fonte_id": "rhs-pyrostegia-venusta",
+        "local": "Size: Max Height 8-12 metres"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": true,
@@ -131,9 +136,18 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-pyrostegia-venusta",
+        "local": "Landscape Uses: Parks & Gardens, Trellis / Arbour / Pergola"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 793: já usada em cercas e muros de casas nas cidades"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -216,9 +230,19 @@
     "confianca": "confirmado"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-pyrostegia-venusta",
+        "local": "etiquetas do Brasil que citam fruto, um registro por coletor e mês: jan 4, fev 2, mar 2, abr 3, mai 7, jun 8, jul 8, ago 27, set 31, out 35, nov 10, dez 8 (sem as de junho e novembro com cor de flor que não é a da espécie); entram os meses com pelo menos um quarto do mês mais forte"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -272,9 +296,16 @@
     "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "borboletas (visitam as flores em busca de néctar; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "malerbo-souza-2023-cipo-abelhas",
+        "local": "p. 93 do livro: cita Hortenci et al. 2012, São Carlos (SP), 37 visitas de borboletas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -319,8 +350,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 2 (20/12/2026, regras novas): conferidos UF/IFAS FPS496, Embrapa Florestas 2003, Embrapa BPD 350, Polatto 2007 e a biblioteca (Plantas para o Futuro Sul p. 791–793 e 857; SP Cidade Amiga da Fauna p. 40 e 97). tipo trepadeira confere com a Flora (Liana/volúvel/trepadeira). Não consta em ameacadas.csv (Portaria MMA 1.783/2026). Novo: suporte=true (UF/IFAS + PPF Sul + SP), o que torna a ficha curada; pets=sem_relatos (ASPCA cães e gatos e MSD conferidos por completo em 20/12/2026, Pyrostegia ausente; um site de baixa qualidade a chama de tóxica para cães, sem fonte — ignorado); alertas (invasora na Flórida, abafa árvores, daninha de pastagens no Cerrado) saíram das notas para o campo, com fonte. Mudou: luz só sol_pleno; rega pouca→media; solo sem 'pobre em nutrientes'; citações da PPF Sul acrescentadas a propagação e floração. DIVERGENTE: luz — UF/IFAS diz sol pleno a meia-sombra; PPF Sul diz sempre a sol pleno e que precisa de insolação constante para florescer (mantido sol_pleno). DIVERGENTE: rega — UF/IFAS dá alta tolerância à seca; PPF Sul pede regas regulares (mantido media, mais cauteloso). DIVERGENTE: solo — Embrapa Florestas 2003 diz que se adapta a terrenos de baixa fertilidade (contexto de recuperação ambiental); PPF Sul pede solo fértil no cultivo (retirado 'pobre em nutrientes'). Seguem sem_dados: porte_m (UF/IFAS: depende do suporte), calcada (não é árvore), vaso_ou_chao, frutificacao_meses, frutifera (fruto seco, mas nenhuma fonte diz se é comestível), borboletas. SP Cidade Amiga da Fauna (p. 97) indica atração de aves sem citar espécies.\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: o manual de plantas tóxicas da UNIFAL-MG (2024, PDF p. 53-55) lista a espécie, com flores e látex tóxicos (saponinas) e relatos em bovinos e pessoas. Não virou 'toxica' porque a fonte não cita cães, gatos nem animais em geral. DIVERGENTE: pets — Viel et al. (Bioscience Journal) não viram efeito tóxico na reprodução de ratos com extrato das flores. (2) alerta novo sobre flores e látex, com essa fonte. (3) saiu 'evite plantar perto de pastos', conselho que nenhuma fonte dá.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 2 (20/12/2026, regras novas): conferidos UF/IFAS FPS496, Embrapa Florestas 2003, Embrapa BPD 350, Polatto 2007 e a biblioteca (Plantas para o Futuro Sul p. 791–793 e 857; SP Cidade Amiga da Fauna p. 40 e 97). tipo trepadeira confere com a Flora (Liana/volúvel/trepadeira). Não consta em ameacadas.csv (Portaria MMA 1.783/2026). Novo: suporte=true (UF/IFAS + PPF Sul + SP), o que torna a ficha curada; pets=sem_relatos (ASPCA cães e gatos e MSD conferidos por completo em 20/12/2026, Pyrostegia ausente; um site de baixa qualidade a chama de tóxica para cães, sem fonte — ignorado); alertas (invasora na Flórida, abafa árvores, daninha de pastagens no Cerrado) saíram das notas para o campo, com fonte. Mudou: luz só sol_pleno; rega pouca→media; solo sem 'pobre em nutrientes'; citações da PPF Sul acrescentadas a propagação e floração. DIVERGENTE: luz — UF/IFAS diz sol pleno a meia-sombra; PPF Sul diz sempre a sol pleno e que precisa de insolação constante para florescer (mantido sol_pleno). DIVERGENTE: rega — UF/IFAS dá alta tolerância à seca; PPF Sul pede regas regulares (mantido media, mais cauteloso). DIVERGENTE: solo — Embrapa Florestas 2003 diz que se adapta a terrenos de baixa fertilidade (contexto de recuperação ambiental); PPF Sul pede solo fértil no cultivo (retirado 'pobre em nutrientes'). Seguem sem_dados: porte_m (UF/IFAS: depende do suporte), calcada (não é árvore), vaso_ou_chao, frutificacao_meses, frutifera (fruto seco, mas nenhuma fonte diz se é comestível), borboletas. SP Cidade Amiga da Fauna (p. 97) indica atração de aves sem citar espécies.\nAuditoria de risco (23/12/2026): (1) pets sem_relatos → sem_dados: o manual de plantas tóxicas da UNIFAL-MG (2024, PDF p. 53-55) lista a espécie, com flores e látex tóxicos (saponinas) e relatos em bovinos e pessoas. Não virou 'toxica' porque a fonte não cita cães, gatos nem animais em geral. DIVERGENTE: pets — Viel et al. (Bioscience Journal) não viram efeito tóxico na reprodução de ratos com extrato das flores. (2) alerta novo sobre flores e látex, com essa fonte. (3) saiu 'evite plantar perto de pastos', conselho que nenhuma fonte dá. | Completar (28/12/2026): porte_m, vaso_ou_chao, borboletas, frutificacao_meses.",
   "nomes_populares": [
     {
       "nome": "flor-de-são-joão",

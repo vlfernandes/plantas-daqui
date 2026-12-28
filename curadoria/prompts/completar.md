@@ -18,6 +18,7 @@ Prioridade: o que impede a ficha de aparecer (foto, `luz`, `porte_m`, `suporte`,
 - A fonte nomeia a espécie ou um sinônimo que a Flora leva a ela. Gênero, planta parecida e nome popular sozinho não valem. Em página de fora, confira na Flora se o sinônimo que ela usa leva mesmo a esta espécie.
 - Manejo de lavoura, de viveiro ou de experimento não é conselho para casa: não sustenta `rega`, `rega_quando`, `vaso_ou_chao` nem `crescimento`.
 - `rega`: a fonte fala de regar ou da água que a planta cultivada pede. "Tolera seca", clima, habitat úmido e rega de viveiro não bastam.
+- Texto igual em todas as páginas de um site (rega padrão) não fala da espécie. Comprimento de ramo não é altura.
 - `crescimento`: a fonte usa a palavra (lento, médio, rápido) ou dá altura por ano. Nada de deduzir de "pioneira".
 - `poda`: a fonte fala de podar esta espécie. "Rebrota" não basta. `leve` aparece no site como "só poda leve"; `drastica` diz que ela aguenta corte forte.
 - `vaso_ou_chao`: a fonte diz que vai em vaso, ou que é para canteiro, jardim ou pomar. Muda em saquinho não é vaso.
@@ -43,7 +44,7 @@ Não edite fichas. Escreva `curadoria/completar/<lote>.json`:
 
 - `campo`: um campo da ficha, com o valor final completo; `alerta_novo`, com `valor` = `{"tipo","texto","para"}`; `foto`, com `valor` = a foto no formato da ficha (só grau de pesquisa e licença cc0, cc-by ou cc-by-sa; olhe a imagem).
 - `erros_vistos`: valor já publicado que a fonte contradiz ou que está incompleto. Escreva também `valor`, `citacoes` (as antigas que continuam valendo mais a nova) e `confianca` como deveriam ficar. Um campo por item.
-- Fonte nova em `curadoria/completar/<lote>-fontes.yaml`, no formato de `curadoria/fontes.yaml`. Antes, procure a URL em `curadoria/fontes.yaml`, `curadoria/fontes.d/` e reaproveite o id. Id novo começa com o assunto, sem número de lote.
+- Fonte nova em `curadoria/completar/<lote>-fontes.yaml`, no formato de `curadoria/fontes.yaml`. Antes, procure a URL (também sem `.html` e sem barra final) em `curadoria/fontes.yaml`, `curadoria/fontes.d/` e reaproveite o id. Id novo começa com o assunto, sem número de lote.
 
 Se um site recusa o acesso, ele fica de fora: não tente por outra ferramenta. Useful Tropical Plants é o último recurso; quando for a única fonte, diga na `nota` o que procurou antes.
 

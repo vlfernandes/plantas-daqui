@@ -1,0 +1,702 @@
+{
+ "propostas": [
+  {
+   "slug": "bertalha-coracao",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-anredera-cordifolia",
+     "local": "Plant Growth Rate: Fast"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant Growth Rate: Fast",
+   "nota": "A EPAMIG (p. 9) diz que o crescimento inicial é lento; o valor vale para a planta já pegada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bertalha-coracao",
+   "campo": "porte_m",
+   "valor": 6,
+   "citacoes": [
+    {
+     "fonte_id": "nparks-anredera-cordifolia",
+     "local": "Growth Form: ramos de 3 a 6 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The stems can grow up to 3 to 6m in length",
+   "nota": "DUVIDOSO: é comprimento de ramo em página de planta de jardim, não altura medida; a ficha deixou o campo vazio antes por motivo parecido.",
+   "revisao": "recusada",
+   "motivo": "a fonte dá comprimento dos ramos (3 a 6 m), não altura alcançada; é o mesmo motivo que já deixou o campo vazio"
+  },
+  {
+   "slug": "cipo-cruz",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-miami-dade-vines",
+     "local": "tabela, linha Clytostoma callistegioides (sinônimo): Fast"
+    },
+    {
+     "fonte_id": "waterwise-clytostoma-callistegioides",
+     "local": "Growth Rate: Fast"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Growth Rate: Fast",
+   "nota": "O LADWP, já citado na ficha, diz \"Fast, Moderate\".",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-cruz",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-miami-dade-vines",
+     "local": "tabela, linha Clytostoma callistegioides: precisa de muito espaço, melhor em cerca ou pérgola"
+    },
+    {
+     "fonte_id": "waterwise-clytostoma-callistegioides",
+     "local": "descrição: plantios residenciais e comerciais"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Needs lots of room; best to grow on fence or pergola",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-cruz",
+   "campo": "rega_quando",
+   "valor": "Regue uma vez por semana. Se choveu forte, espere a terra secar uns 10 cm abaixo da superfície.",
+   "citacoes": [
+    {
+     "fonte_id": "waterwise-clytostoma-callistegioides",
+     "local": "Watering Schedule: uma vez por semana depois de pegar; após chuva forte, conferir se o solo secou a 4 polegadas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "watering once per week after establishment; significantly dry at least 4 inches below the soil surface before watering again",
+   "nota": "Recomendação do interior da Califórnia (clima seco), igual para todas as plantas de rega média do site.",
+   "revisao": "recusada",
+   "motivo": "o texto é igual para toda planta de rega média do site e feito para o clima seco do interior do sul da Califórnia; a página manda ajustar em outros lugares"
+  },
+  {
+   "slug": "cipo-cruz",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-miami-dade-vines",
+     "local": "tabela, linha Clytostoma callistegioides: atrai borboletas e beija-flores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Attracts butterflies and hummingbirds",
+   "nota": "Observação da Flórida.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-tai",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-bignonia-corymbosa",
+     "local": "Landscape Uses: Parks & Gardens, Trellis / Arbour / Pergola"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Parks & Gardens, Trellis / Arbour / Pergola",
+   "nota": "A fonte só lista usos em jardim e pérgola; não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-de-sao-joao",
+   "campo": "porte_m",
+   "valor": 12,
+   "citacoes": [
+    {
+     "fonte_id": "rhs-pyrostegia-venusta",
+     "local": "Size: Max Height 8-12 metres"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Max Height 8-12 metres; Time to Maturity 2-5 years",
+   "nota": "O NParks diz até 6 m; o UF/IFAS diz que depende do suporte. Fica o maior valor em cultivo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-de-sao-joao",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-pyrostegia-venusta",
+     "local": "Landscape Uses: Parks & Gardens, Trellis / Arbour / Pergola"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 793: já usada em cercas e muros de casas nas cidades"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Parks & Gardens, Trellis / Arbour / Pergola",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-de-sao-joao",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores em busca de néctar; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "malerbo-souza-2023-cipo-abelhas",
+     "local": "p. 93 do livro: cita Hortenci et al. 2012, São Carlos (SP), 37 visitas de borboletas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "37 visitas de borboletas, como pilhadoras de néctar (São Carlos, SP)",
+   "nota": "Dado de segunda mão: o trabalho original não foi aberto.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-de-sao-joao",
+   "campo": "frutificacao_meses",
+   "valor": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-pyrostegia-venusta",
+     "local": "etiquetas do Brasil que citam fruto, um registro por coletor e mês: jan 4, fev 2, mar 2, abr 3, mai 7, jun 8, jul 8, ago 27, set 31, out 35, nov 10, dez 8 (sem as de junho e novembro com cor de flor que não é a da espécie); entram os meses com pelo menos um quarto do mês mais forte"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "\"Frutos imaturos verdes\", \"frutos secos\": coletores por mês com pico de agosto a outubro",
+   "nota": "Corte: um quarto do mês mais forte (8,75). Junho dá 10, mas uma etiqueta descreve flor branca (outra espécie?) e julho não passa; ficou só a época contínua. Uma etiqueta de novembro descreve flor roxa; sem ela, nov dá 10. A maioria fala de fruto ainda verde.",
+   "revisao": "corrigida",
+   "motivo": "valor mantido; contagem de junho e novembro acertada: junho cai para 8 sem as etiquetas de flor branca e de flor amarela, abaixo do corte"
+  },
+  {
+   "slug": "ora-pro-nobis",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "epamig-ct280-ora-pro-nobis",
+     "local": "p. 2: cultivada em cercas-vivas ou como arbusto isolado"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "em cercas-vivas ou arbusto isolado",
+   "nota": "Nenhuma fonte séria aberta fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "escova-de-macaco",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-fps138-combretum-fruticosum",
+     "local": "p. 3: plantada no jardim, com 5 a 8 pés (1,5 a 2,4 m) entre plantas para formar maciço; p. 4: vai melhor em caramanchões grandes, pérgolas e cercas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plantio no jardim, com 1,5 a 2,4 m entre plantas, em pérgolas e cercas",
+   "revisao": "corrigida",
+   "motivo": "o espaçamento de 5 a 8 pés é para formar maciço de arbusto, não para pérgola; valor mantido, local acertado"
+  },
+  {
+   "slug": "boa-noite",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores à noite; espécies que ocorrem no Brasil não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufl-gardening-solutions-moonflower",
+     "local": "descrição: flores polinizadas por mariposas noturnas"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-ipomoea-alba",
+     "local": "Wildlife Value: o néctar atrai mariposas noturnas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "The flowers are pollinated by night-feeding moths",
+   "nota": "A Flórida cita Hemaris, gênero norte-americano; por isso não entrou.",
+   "revisao": "corrigida",
+   "motivo": "a página da Flórida já era fonte registrada com outra forma da URL; id reaproveitado"
+  },
+  {
+   "slug": "boa-noite",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-ipomoea-alba",
+     "local": "etiquetas do Brasil que citam fruto, um registro por coletor e mês: jan 0, fev 1, mar 2, abr 4, mai 3, jun 6, jul 3, ago 2, set 2, out 4, nov 2, dez 1 (sem uma coleta que aparece com data de maio e de novembro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "\"Frutos castanhos\", \"fruto imaturo verde\", \"cápsula\": pico em junho",
+   "nota": "Contagens baixas: mar, ago e set entram com 2 coletores, o mínimo da regra.",
+   "revisao": "corrigida",
+   "motivo": "etiquetas relidas mês a mês; a coleta Bernacci 1836 aparece em maio e em novembro; sem ela os dois meses ainda passam"
+  },
+  {
+   "slug": "pitaia-do-cerrado",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-selenicereus-setaceus",
+     "local": "etiquetas do Brasil que citam fruto, um registro por coletor e mês: jan 2, fev 2, mar 4, abr 0, mai 1, jun 1, jul 0, ago 0, set 1, out 4, nov 10, dez 6"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "\"Fruto maduro vermelho\", \"frutos imaturos\": pico em novembro e dezembro",
+   "nota": "Corte: um quarto do mês mais forte (2,5). Jan e fev têm 2 coletores e ficam logo abaixo; março vem de PB, RJ, ES e PE. Em outubro quase tudo é fruto verde.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jitirana-vermelha",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas grandes (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fnps-ipomoea-hederifolia",
+     "local": "Wildlife: atrai borboletas grandes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Attracts larger butterflies such as swallowtails and fritillaries",
+   "nota": "Observação da Flórida.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "unha-de-gato",
+   "campo": "abelhas",
+   "valor": [
+    "Apis mellifera (abelha-europeia)",
+    "Trigona sp. (arapuá)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "dolichandra-unguis-cati-etiqueta-uem-34123",
+     "local": "notas da etiqueta: visitada por abelhas Apis e Trigona"
+    },
+    {
+     "fonte_id": "dolichandra-unguis-cati-etiqueta-ufv-7667",
+     "local": "notas da etiqueta: abelhas observadas, Apis mellifera"
+    },
+    {
+     "fonte_id": "dolichandra-unguis-cati-etiqueta-uesb-3665",
+     "local": "notas da etiqueta: visitadas por arapuá"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Visitada por abelhas Apis e Trigona; Abelhas observadas: Apis mellifera; Visitadas por arapuá",
+   "nota": "Cada abelha tem duas etiquetas de coletores diferentes; nenhum estudo de polinização da espécie foi achado.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pente-de-macaco",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "amphilophium-crucigerum-etiqueta-inma-49822",
+     "local": "notas da etiqueta: abelhas polinizando"
+    },
+    {
+     "fonte_id": "amphilophium-crucigerum-etiqueta-cor-4138",
+     "local": "notas da etiqueta: flores brancas, visitadas por abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas polinizando; flores brancas, visitadas por abelhas",
+   "nota": "Só etiquetas de herbário, duas de coletores diferentes.",
+   "revisao": "corrigida",
+   "motivo": "a etiqueta do INMA descreve flores amarelas, e a flor da espécie é branca com o interior amarelo; identificação menos segura, por isso uma_fonte"
+  },
+  {
+   "slug": "crajiru",
+   "campo": "solo",
+   "valor": [
+    "bem drenado",
+    "úmido",
+    "fértil"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "utp-fridericia-chica",
+     "local": "Cultivation Details: solo bem drenado, mas úmido, razoavelmente fértil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefers a well-drained but moist, reasonably fertile soil",
+   "nota": "Única fonte é o Useful Tropical Plants. Procurado antes: Embrapa (fora do ar), core.ac.uk (recusou), NParks e RHS. A Circular Técnica 99 da Embrapa deve ter dado melhor.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-alho",
+   "campo": "porte_m",
+   "valor": 3,
+   "citacoes": [
+    {
+     "fonte_id": "utp-mansoa-alliacea",
+     "local": "descrição: ramos de 2 a 3 m, aspecto de arbusto"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "each stem grows around 2 - 3 metres tall, the plant having a shrub-like appearance",
+   "nota": "DUVIDOSO: única fonte é o Useful Tropical Plants, que não diz se é altura em cultivo. Procurado antes: Embrapa (fora do ar), NParks e UF/IFAS (tratam de outras espécies).",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "guaco",
+   "campos": [
+    "rega",
+    "poda",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao"
+   ],
+   "onde": "EPAMIG CT 355 trata de rega no plantio e poda na colheita, mas os ensaios são de Mikania laevigata; vaso de 5 L só em experimento (UNESP 2017)"
+  },
+  {
+   "slug": "guaco",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "pets",
+    "aves"
+   ],
+   "onde": "buscas em português e inglês, NParks, RHS, UF/IFAS, NC State, sem fonte séria sobre a espécie; uma só etiqueta de herbário fala em aves"
+  },
+  {
+   "slug": "bertalha-coracao",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "EPAMIG (diz só que quase não dá semente), NParks, UTP; 2 meses soltos nas etiquetas"
+  },
+  {
+   "slug": "pente-de-macaco",
+   "campos": [
+    "rega",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "buscas em português e inglês, NParks, RHS, UF/IFAS, NC State, sem fonte séria sobre a espécie"
+  },
+  {
+   "slug": "cipo-cruz",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "buscas em português e inglês, NParks, RHS, UF/IFAS, NC State, sem fonte séria sobre a espécie; beija-flor só sem espécie; poucas etiquetas com fruto"
+  },
+  {
+   "slug": "cipo-tai",
+   "campos": [
+    "porte_m",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "NParks diz \"Fast to Moderate\", já julgado ambíguo; o resto sem fonte"
+  },
+  {
+   "slug": "unha-de-gato",
+   "campos": [
+    "rega",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "NParks (água moderada) e UF/IFAS FOR323 (pouca água) divergem; a RHS só dá o grupo de poda 11, genérico"
+  },
+  {
+   "slug": "unha-de-gato",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "etiquetas do GBIF: fruto em todos os meses acima do corte, sem época clara"
+  },
+  {
+   "slug": "crajiru",
+   "campos": [
+    "porte_m",
+    "rega",
+    "crescimento",
+    "poda",
+    "vaso_ou_chao"
+   ],
+   "onde": "embrapa fora do ar: Circular Técnica 99, crajiru (infoteca doc/709461) e produção de biomassa de três tipos de crajiru (alice doc/683995)"
+  },
+  {
+   "slug": "crajiru",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "etiquetas do GBIF: 11 dos 12 meses passam do corte, sem época clara"
+  },
+  {
+   "slug": "crajiru",
+   "campos": [
+    "calcada",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "buscas em português e inglês, NParks, RHS, UF/IFAS, NC State, sem fonte séria sobre a espécie; o UTP diz \"None known\" para uso comestível, o que não prova"
+  },
+  {
+   "slug": "cipo-alho",
+   "campos": [
+    "rega",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS e NParks falam de outras espécies com o mesmo nome popular; UTP; uma só etiqueta com fruto"
+  },
+  {
+   "slug": "cipo-de-sao-joao",
+   "campos": [
+    "calcada",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "buscas em português e inglês, NParks, RHS, UF/IFAS, NC State, sem fonte séria sobre a espécie"
+  },
+  {
+   "slug": "ora-pro-nobis",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "EPAMIG CT 280, UFRRJ, NParks"
+  },
+  {
+   "slug": "pitaia-do-cerrado",
+   "campos": [
+    "porte_m",
+    "vaso_ou_chao",
+    "poda"
+   ],
+   "onde": "embrapa fora do ar: Documentos 374 (infoteca doc/1139508) e livro da pitaya (infoteca doc/1140650)"
+  },
+  {
+   "slug": "pitaia-do-cerrado",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UTP, tabela ATLANTIC-Frugivory (sem registro da espécie), etiquetas do GBIF"
+  },
+  {
+   "slug": "escova-de-macaco",
+   "campos": [
+    "porte_m",
+    "calcada",
+    "sob_fiacao",
+    "frutifera",
+    "pets",
+    "alertas"
+   ],
+   "onde": "UF/IFAS FPS138: a altura depende do suporte; toxicidade só achada para outros Combretum"
+  },
+  {
+   "slug": "boa-noite",
+   "campos": [
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "UF/IFAS, NC State (abelhas dos EUA, só no nível do gênero Ipomoea), NParks; poda só em blog; Galetto e Bernardello 2004 (Argentina) não abriu"
+  },
+  {
+   "slug": "jitirana-vermelha",
+   "campos": [
+    "rega",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "abelhas"
+   ],
+   "onde": "FNPS; as páginas do NParks são de Ipomoea quamoclit e a do NC State é de I. coccinea"
+  },
+  {
+   "slug": "melao-de-morcego",
+   "campos": [
+    "porte_m",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "crescimento diverge (NParks moderado, NC State rápido); monografia do NYBG dá só tamanho na natureza; sem visitantes"
+  },
+  {
+   "slug": "guaco",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "EPAMIG CT 355 só fala de rega em lavoura de Mikania laevigata"
+  },
+  {
+   "slug": "pente-de-macaco",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "cipo-tai",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "unha-de-gato",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "crajiru",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "cipo-alho",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "cipo-de-sao-joao",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "pitaia-do-cerrado",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "boa-noite",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "jitirana-vermelha",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  },
+  {
+   "slug": "melao-de-morcego",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "nenhuma fonte séria aberta dá frequência de rega para a espécie"
+  }
+ ],
+ "erros_vistos": []
+}
