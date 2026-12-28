@@ -1,4 +1,5 @@
 """Propostas de curadoria/completar/<lote>.json → fichas. Só entra o que o revisor aprovou ou corrigiu.
+"retirar" esvazia um campo, também só com o "confere": true do revisor.
 Uso: PYTHONPATH=. python scripts/aplicar_completar.py [--conferir] <lote> [<lote> …]
 --conferir só valida o formato e as fontes, sem gravar nada."""
 import datetime as dt, json, sys
@@ -42,6 +43,14 @@ def aplicar(f: dict, p: dict, substituir: bool = False) -> str | None:
     return None
 
 
+def retirar(f: dict, campo: str) -> str | None:
+    """Esvazia um campo da ficha; devolve o motivo se não havia valor."""
+    if (f.get(campo) or {}).get('valor') in (None, []):
+        return 'nada para retirar'
+    f[campo] = {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
+    return None
+
+
 def main(lotes: list[str], gravar: bool) -> int:
     registradas = fontes()
     urls = {u: i for i, u in registradas.items()}
@@ -73,6 +82,11 @@ def main(lotes: list[str], gravar: bool) -> int:
             if fora := [c['fonte_id'] for c in p.get('citacoes', []) if c['fonte_id'] not in validas]:
                 erros.append(f"{onde}: fonte não registrada {', '.join(fora)}")
             por_ficha.setdefault(p['slug'], []).append(p)
+        for r in d.get('retirar', []):
+            if gravar and 'confere' not in r:
+                erros.append(f"{lote}: {r['slug']}.{r['campo']}: retirada sem revisão")
+            if r.get('confere') is not False:
+                por_ficha.setdefault(r['slug'], []).append({**r, 'retirar': True})
         usadas, prontas = set(), {}
         for slug, ps in por_ficha.items():
             arq_f = RAIZ / 'fichas' / f'{slug}.json'
@@ -83,10 +97,10 @@ def main(lotes: list[str], gravar: bool) -> int:
             f = json.loads(cru)
             mudou = []
             for p in ps:
-                if motivo := aplicar(f, p, p.get('substituir', False)):
+                if motivo := retirar(f, p['campo']) if p.get('retirar') else aplicar(f, p, p.get('substituir', False)):
                     erros.append(f"{lote}: {slug}.{p['campo']}: {motivo}")
                     continue
-                mudou.append(p['campo'] + (' (corrigido)' if p.get('substituir') else ''))
+                mudou.append(p['campo'] + (' (retirado)' if p.get('retirar') else ' (corrigido)' if p.get('substituir') else ''))
                 usadas |= {c['fonte_id'] for c in p.get('citacoes', [])}
             hoje = dt.date.today()
             f['revisado_em'] = hoje.isoformat()

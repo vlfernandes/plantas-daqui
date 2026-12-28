@@ -78,7 +78,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 ## 5. Raiz
 
 - `comportada`: a fonte diz que não danifica calçada ou não é agressiva, **e** que serve perto de construção ou calçada.
-- `precisa_de_espaco`: a fonte pede distância por causa da raiz, ou descreve raiz superficial, tabular ou sapopema na espécie.
+- `precisa_de_espaco`: a fonte pede distância por causa da raiz, ou descreve raiz superficial, tabular ou sapopema em árvore ou palmeira. Em arbusto, trepadeira, cacto e erva, raiz rasa sozinha não decide: vai no `raiz_tipo`.
 - `agressiva`: a fonte liga a raiz a dano em piso, muro ou cano. "Aggressive" no sentido de se espalhar não conta.
 - Não vale: porte grande, "indicada para calçada" sem falar de raiz, raiz pivotante sozinha, raiz de muda, profundidade medida sem dizer o efeito. Isso pode ir em `raiz_texto`, com citação.
 - **Inventário de rua:** some os inventários que dão, por espécie, as árvores contadas e as com dano, e compare com o dano esperado: árvores da espécie vezes a taxa das outras árvores do mesmo lugar. Cada inventário conta uma vez, com 10 árvores ou mais da espécie.
@@ -93,7 +93,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
   - `pivotante`: uma raiz principal que desce. `fasciculada`: muitas raízes finas, sem principal.
   - `superficial` ou `profunda`: onde fica a maior parte das raízes, nas palavras da fonte. Se as fontes discordam, não ponha nenhuma das duas e conte no `raiz_texto`.
   - `tabular`: sapopema, em forma de tábua na base do tronco. `aerea`: fora do chão, inclusive raiz-escora e a que gruda em muro ou árvore.
-  - `tuberosa`: engrossada, guarda reserva; o xilopódio entra aqui. `rizoma`: caule que corre por baixo da terra e se espalha.
+  - `tuberosa`: parte engrossada debaixo da terra, que guarda reserva; xilopódio e tubérculo entram aqui, bulbo não. `rizoma`: caule que corre por baixo da terra e se espalha; rizoma curto, que só forma touceira, fica fora.
   - Raiz de muda, regra só da família ou do gênero e enraizamento de estaca não valem.
 
 ## 6. Cultivo

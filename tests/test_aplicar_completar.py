@@ -1,4 +1,4 @@
-from scripts.aplicar_completar import aplicar
+from scripts.aplicar_completar import aplicar, retirar
 
 CIT = [{'fonte_id': 'a', 'local': 'p. 1'}]
 VAZIO = {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
@@ -23,3 +23,11 @@ def test_alerta_novo_soma_sem_repetir():
 def test_foto_repetida_nao_entra():
     f = {'fotos': [{'url': 'u'}]}
     assert aplicar(f, {'campo': 'foto', 'valor': {'url': 'u'}}) == 'foto repetida'
+
+
+def test_retirar_esvazia_o_campo_e_avisa_se_ja_estava_vazio():
+    f = {'raiz_texto': {'valor': 'x', 'citacoes': CIT, 'confianca': 'uma_fonte'}}
+    assert retirar(f, 'raiz_texto') is None
+    assert f['raiz_texto'] == VAZIO
+    assert retirar(f, 'raiz_texto') == 'nada para retirar'
+    assert retirar(f, 'campo-que-nao-existe') == 'nada para retirar'
