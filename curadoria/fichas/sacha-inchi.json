@@ -97,9 +97,14 @@
     "confianca": "confirmado"
   },
   "porte_m": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": 2.0,
+    "citacoes": [
+      {
+        "fonte_id": "echo-plukenetia-volubilis",
+        "local": "p. 2, Cultivation: os ramos costumam subir a 2 m e precisam de apoio"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": true,
@@ -140,9 +145,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "echo-plukenetia-volubilis",
+        "local": "p. 1-2: boa para plantio pequeno em volta da casa; semear no campo ou transplantar a muda, com 2,5 a 3 m entre plantas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -284,8 +294,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 22/12/2026. Conferidos no texto: Plantas para o Futuro Norte pp. 1261-1267 (luz, rega, suporte, solo, poda, propagação, frutífera, não ameaçada); Alvarez et al. 2021 (PDF, pp. 97-98: luz, água 1000-1250 mm, solos e pH 5,5-7,8, espaldeiras, podas, ecótipo pinto recondo); Kodahl e Sørensen 2021 (seções 1.2, 3 e 5); Srichamnong et al. 2018 (resumo, via Europe PMC); ComTec 137 da Embrapa (p. 2: 'desenvolvimento vigoroso e rápido', 1 a 5 m); Cardoso et al. 2018 (resumo). Mudanças: alerta ampliado para folhas cruas e lectinas (o resumo de Srichamnong fala de sementes e folhas frescas); variedade renomeada para 'pinto recondo' (minúsculo, regra de nomes); citações de Kodahl em frutifera (seção 1.2, não 1) e de Alvarez em poda (p. 98 manda deixar 2 ramos; o ensaio achou 3 melhor) corrigidas. Mantidos: crescimento uma_fonte (ComTec 137 é do mesmo grupo Embrapa/UFAM do capítulo, que só diz 'vigorosa'); rega 'media' é interpretação de 'disponibilidade permanente de água' com 1000-1250 mm (Alvarez, capítulo) — Kodahl diz que irrigação na seca aumenta a produção. porte_m sem_dados: só há comprimento de caule (>10 m no capítulo; 1-5 m no ComTec 137), não altura em cultivo. pets sem_relatos: conferi as listas da ASPCA (cães e gatos; Euphorbiaceae listadas só Ricinus, Acalypha e Euphorbia) e do MSD (só Euphorbia pulcherrima): gênero Plukenetia ausente; não achei relato veterinário. Observação: sementes e folhas cruas têm fitotoxinas (Srichamnong 2018, estudo para consumo humano) — o capítulo diz que as folhas são usadas como forragem. DIVERGENTE: propagacao — Plantas para o Futuro Norte p. 1267 diz que a espécie se propaga apenas por semente; Cardoso et al. 2018 (estacas apicais enraízam até sem AIB) e Kodahl e Sørensen 2021 (estacas com auxina ou enxertia) relatam propagação vegetativa; mantidas semente e estaquia. Não consta em ameacadas.csv; o capítulo (p. 1265) diz que não está ameaçada. Não achei registro de invasora fora da área natural (só cultivo introduzido no Sudeste Asiático). Nome popular: 'sacha-inchi' é o primeiro nome do catálogo da Flora e o usado pela Embrapa; o capítulo usa 'amendoim-amazônico'. Fotos conferidas (frutos, flores, folhas, sementes), todas CC0/CC BY-SA do iNaturalist.\nAuditoria de risco (23/12/2026): pets de sem_relatos para sem_dados: a própria ficha cita Srichamnong et al. 2018, que acharam saponinas, alcaloides e lectinas nas sementes e folhas cruas.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 22/12/2026. Conferidos no texto: Plantas para o Futuro Norte pp. 1261-1267 (luz, rega, suporte, solo, poda, propagação, frutífera, não ameaçada); Alvarez et al. 2021 (PDF, pp. 97-98: luz, água 1000-1250 mm, solos e pH 5,5-7,8, espaldeiras, podas, ecótipo pinto recondo); Kodahl e Sørensen 2021 (seções 1.2, 3 e 5); Srichamnong et al. 2018 (resumo, via Europe PMC); ComTec 137 da Embrapa (p. 2: 'desenvolvimento vigoroso e rápido', 1 a 5 m); Cardoso et al. 2018 (resumo). Mudanças: alerta ampliado para folhas cruas e lectinas (o resumo de Srichamnong fala de sementes e folhas frescas); variedade renomeada para 'pinto recondo' (minúsculo, regra de nomes); citações de Kodahl em frutifera (seção 1.2, não 1) e de Alvarez em poda (p. 98 manda deixar 2 ramos; o ensaio achou 3 melhor) corrigidas. Mantidos: crescimento uma_fonte (ComTec 137 é do mesmo grupo Embrapa/UFAM do capítulo, que só diz 'vigorosa'); rega 'media' é interpretação de 'disponibilidade permanente de água' com 1000-1250 mm (Alvarez, capítulo) — Kodahl diz que irrigação na seca aumenta a produção. porte_m sem_dados: só há comprimento de caule (>10 m no capítulo; 1-5 m no ComTec 137), não altura em cultivo. pets sem_relatos: conferi as listas da ASPCA (cães e gatos; Euphorbiaceae listadas só Ricinus, Acalypha e Euphorbia) e do MSD (só Euphorbia pulcherrima): gênero Plukenetia ausente; não achei relato veterinário. Observação: sementes e folhas cruas têm fitotoxinas (Srichamnong 2018, estudo para consumo humano) — o capítulo diz que as folhas são usadas como forragem. DIVERGENTE: propagacao — Plantas para o Futuro Norte p. 1267 diz que a espécie se propaga apenas por semente; Cardoso et al. 2018 (estacas apicais enraízam até sem AIB) e Kodahl e Sørensen 2021 (estacas com auxina ou enxertia) relatam propagação vegetativa; mantidas semente e estaquia. Não consta em ameacadas.csv; o capítulo (p. 1265) diz que não está ameaçada. Não achei registro de invasora fora da área natural (só cultivo introduzido no Sudeste Asiático). Nome popular: 'sacha-inchi' é o primeiro nome do catálogo da Flora e o usado pela Embrapa; o capítulo usa 'amendoim-amazônico'. Fotos conferidas (frutos, flores, folhas, sementes), todas CC0/CC BY-SA do iNaturalist.\nAuditoria de risco (23/12/2026): pets de sem_relatos para sem_dados: a própria ficha cita Srichamnong et al. 2018, que acharam saponinas, alcaloides e lectinas nas sementes e folhas cruas. | Completar (28/12/2026): porte_m, rega_quando, vaso_ou_chao.",
   "nomes_populares": [
     {
       "nome": "amendoim-amazônico",
@@ -305,5 +315,15 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Regue nos meses secos, sem encharcar: água demais traz doenças.",
+    "citacoes": [
+      {
+        "fonte_id": "echo-plukenetia-volubilis",
+        "local": "p. 1, Rainfall: irrigar é importante nos meses secos, mas água demais aumenta as doenças"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

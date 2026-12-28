@@ -1,0 +1,971 @@
+{
+ "propostas": [
+  {
+   "slug": "cara-roxo",
+   "campo": "rega_quando",
+   "valor": "Não deixe a terra secar nos primeiros cinco meses depois de a planta brotar.",
+   "citacoes": [
+    {
+     "fonte_id": "mercado-2015-dioscorea-trifida-irrigacao",
+     "local": "Introdução, p. 32-33: a fase crítica são os cinco primeiros meses depois da brotação, quando é preciso garantir umidade no solo; Resumo: com irrigação, a produção subiu 78,9% (Sucre, Colômbia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A fase crítica são os cinco meses após a brotação; é preciso garantir umidade adequada no solo.",
+   "nota": "A frase da fonte vale para as duas espécies do ensaio (D. trifida e D. esculenta), citando Montaldo 1991. Não dá nível de rega.",
+   "revisao": "recusada",
+   "motivo": "Vem de ensaio de lavoura irrigada na Colômbia; manejo de lavoura não é conselho para casa."
+  },
+  {
+   "slug": "sacha-inchi",
+   "campo": "porte_m",
+   "valor": 2.0,
+   "citacoes": [
+    {
+     "fonte_id": "echo-plukenetia-volubilis",
+     "local": "p. 2, Cultivation: os ramos costumam subir a 2 m e precisam de apoio"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Os ramos costumam subir a 2 m de altura e precisam de apoio.",
+   "nota": "É a altura em cultivo, no suporte. O comprimento do caule passa de 10 m na natureza (nota da ficha).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "sacha-inchi",
+   "campo": "rega_quando",
+   "valor": "Regue nos meses secos, sem encharcar: água demais traz doenças.",
+   "citacoes": [
+    {
+     "fonte_id": "echo-plukenetia-volubilis",
+     "local": "p. 1, Rainfall: irrigar é importante nos meses secos, mas água demais aumenta as doenças"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A irrigação é importante nos meses secos, mas o excesso de água aumenta problemas de doença.",
+   "nota": "\"Meses secos\" é a falta de chuva, não uma estação do ano.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "sacha-inchi",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "echo-plukenetia-volubilis",
+     "local": "p. 1-2: boa para plantio pequeno em volta da casa; semear no campo ou transplantar a muda, com 2,5 a 3 m entre plantas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Boa para produção pequena em volta da casa; plantar no campo com 2,5 a 3 m entre plantas.",
+   "nota": "Nenhuma fonte achada fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cochliasanthus-caracalla",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade o ano todo: ela sente a falta de água.",
+   "citacoes": [
+    {
+     "fonte_id": "asu-vigna-caracalla",
+     "local": "Watering: regar com regularidade o ano todo; sensível à seca (Arizona, como Vigna caracalla)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regar com regularidade o ano todo; sensível à seca.",
+   "nota": "A fonte também diz para usar a água para conter o vigor da planta.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mucuna",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-macropsychanthus-grandiflorus",
+     "local": "etiquetas do Brasil que citam flor, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 26, fev 40, mar 45, abr 54, mai 27, jun 23, jul 11, ago 4, set 5, out 12, nov 9, dez 7)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com flor em todos os meses, com pico de fevereiro a abril.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. Combina com o INSA (flor na estação chuvosa); Delgado-Junior 2017 diz flor nas duas estações.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mucuna",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-macropsychanthus-grandiflorus",
+     "local": "etiquetas do Brasil que citam fruto ou vagem, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 8, fev 16, mar 16, abr 24, mai 17, jun 20, jul 21, ago 16, set 14, out 13, nov 13, dez 8)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com fruto em todos os meses, mais em abril.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. A vagem é lenhosa e fica muito tempo na planta: a contagem mistura vagem verde e seca.",
+   "revisao": "recusada",
+   "motivo": "A vagem lenhosa fica seca na planta por meses: etiquetas com vagem no ano todo não marcam a época do fruto."
+  },
+  {
+   "slug": "heteropterys-glabra",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-heteropterys-glabra",
+     "local": "lista de características: reproduz-se por sementes, levadas pelo vento e, de propósito, por pessoas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Reproduz-se por sementes; dispersas pelo vento e, de propósito, por pessoas.",
+   "nota": "A fonte fala da reprodução da planta, não de como fazer mudas. Estaca só apareceu em viveiro comercial.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cipo-de-ouro",
+   "campo": "abelhas",
+   "valor": [
+    "Centris nitida (coleta óleo na flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "bugoftheweek-centris-nitida",
+     "local": "texto e legendas: Centris nitida coleta óleo nas flores de Stigmaphyllon ciliatum em Sarasota, Flórida; abelha identificada por Sam Droege"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A abelha segura a pétala e esfrega as pernas na flor para coletar óleo.",
+   "nota": "Observação em jardim botânico na Flórida, onde a abelha é introduzida (nativa das Américas do Sul e Central). Não achei estudo de visitantes no Brasil.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campo": "rega_quando",
+   "valor": "Em vaso, regue com regularidade e nunca deixe a terra secar por completo.",
+   "citacoes": [
+    {
+     "fonte_id": "monaco-norantea-guianensis",
+     "local": "parágrafo sobre cultivo em vasos grandes: regas regulares, mais espaçadas no inverno, sem deixar o substrato secar por completo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regas regulares e abundantes no verão, mais espaçadas no inverno, sem deixar o substrato secar de todo.",
+   "nota": "A frase fala de planta em vaso. As estações ficaram de fora, por ser fonte da Europa.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campo": "aves",
+   "valor": [
+    "beija-flores (visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "nparks-norantea-guianensis",
+     "local": "descrição: flores polinizadas por beija-flores e outras aves pequenas que pousam"
+    },
+    {
+     "fonte_id": "monaco-norantea-guianensis",
+     "local": "descrição: as bolsas de néctar atraem insetos e aves, sobretudo beija-flores"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Flores polinizadas por beija-flores e outras aves pequenas que pousam.",
+   "nota": "A revisão anterior deixou vazio por falta de espécie. Proponho pela família (Trochilidae); se a regra exigir gênero, recusar. As listas com espécies são de Norantea brasiliensis.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campo": "frutificacao_meses",
+   "valor": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-norantea-guianensis",
+     "local": "etiquetas do Brasil que citam fruto, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 2, fev 1, mar 1, abr 0, mai 2, jun 1, jul 0, ago 3, set 6, out 8, nov 11, dez 6)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com fruto, quase sempre verde, concentradas de agosto a dezembro.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. Todas as etiquetas com fruto foram listadas; a maioria diz fruto imaturo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "tres-marias",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-bougainvillea-glabra",
+     "local": "etiquetas do Brasil que citam flor ou bráctea, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 13, fev 18, mar 13, abr 21, mai 7, jun 10, jul 10, ago 13, set 12, out 15, nov 26, dez 21); sem as marcadas como cultivadas, os 12 meses continuam acima desse corte (8 a 20 coletores por mês)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com flor em todos os meses, mais em novembro e dezembro.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. Inclui plantas cultivadas e nativas; as espécies de Bougainvillea são confundidas nos herbários.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: refiz a contagem sem as plantas cultivadas e os 12 meses ficam; isso agora está dito na citação."
+  },
+  {
+   "slug": "tres-marias",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-bougainvillea-glabra",
+     "local": "Wildlife Value e Attracts: atrai abelhas, borboletas e aves"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A planta atrai abelhas, borboletas e aves.",
+   "nota": "Nenhuma fonte achada diz quais espécies.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "primavera",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-bougainvillea-spectabilis",
+     "local": "etiquetas do Brasil que citam flor ou bráctea, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 13, fev 19, mar 21, abr 17, mai 29, jun 30, jul 25, ago 30, set 36, out 31, nov 29, dez 19); sem as marcadas como cultivadas, os 12 meses continuam acima desse corte (10 a 33 coletores por mês)"
+    },
+    {
+     "fonte_id": "sp-arbustivas",
+     "local": "p. 16, ficha Primavera: época de florescimento \"Outono primavera\""
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com flor em todos os meses, mais de maio a novembro.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. O manual de São Paulo escreve \"Outono primavera\", sem dizer se é intervalo; é coerente com o pico das etiquetas. Inclui plantas cultivadas.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: refiz a contagem sem as plantas cultivadas e os 12 meses ficam; isso agora está dito na citação."
+  },
+  {
+   "slug": "primavera",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-bougainvillea-spectabilis",
+     "local": "Wildlife Value: polinizada por mariposas noturnas, abelhas e borboletas"
+    },
+    {
+     "fonte_id": "padua-2016-bougainvillea-visitantes",
+     "local": "Resultados: borboleta entre os visitantes da planta de brácteas roxas (campus da UFMS, Campo Grande-MS, setembro de 2016)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Borboleta registrada entre os visitantes da planta de brácteas roxas.",
+   "nota": "O estudo da UFMS observou só duas plantas, por dois dias.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-de-morcego",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "utp-passiflora-actinia",
+     "local": "General Information: crescimento bastante rápido; ficha: Growth Rate, Fast"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Trepadeira de crescimento bastante rápido.",
+   "nota": "Useful Temperate Plants, compilação, única fonte. Antes: Plantas para o Futuro Sul, RHS e buscas por P. actinia; Embrapa fora do ar.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-de-morcego",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 85 impressa (PDF p. 89), Passiflora actinia, Etnobotânica: pode ir em vaso médio ou grande, ou direto no chão, onde fica maior e produz bem"
+    },
+    {
+     "fonte_id": "utp-passiflora-actinia",
+     "local": "Cultivation Details: muito adequada para vaso, em jardim de inverno ou janela ensolarada"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 191, cap. Passiflora actinia, Cultivo e manejo: serve para ornamentar cercas; a muda passa do recipiente para o solo com cerca de 20 cm, em cova fértil e drenada"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Podem ser plantadas em vasos médios ou grandes, ou diretamente no chão.",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "A tese da UNESP diz vaso médio ou grande, ou direto no chão; a Useful Temperate Plants também indica vaso. \"chao\" era incompleto."
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "porte_m",
+   "valor": 8.0,
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-alata",
+     "local": "Max Height: 4-8 metres (usado o limite superior); a descrição diz 6 m ou mais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Altura máxima de 4 a 8 metres.",
+   "nota": "Fonte do Reino Unido, planta em estufa.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "rega",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-alata",
+     "local": "Cultivation: regar à vontade (water freely) na época de crescimento e pouco no inverno (Reino Unido, em estufa)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regar bastante durante o crescimento e pouco no inverno.",
+   "nota": "Reino Unido, planta em estufa. Mesmo critério das outras fichas com fonte RHS.",
+   "revisao": "corrigida",
+   "motivo": "\"Water freely\" virou \"muita\" nas outras fichas, como em Passiflora vitifolia."
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "rega_quando",
+   "valor": "Regue bem enquanto a planta cresce. Em vaso, regue quando a terra secar por cima.",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-alata",
+     "local": "Cultivation: regar bastante durante o crescimento; remete ao guia de cultivo do maracujá"
+    },
+    {
+     "fonte_id": "rhs-passiflora-cultivo",
+     "local": "Ongoing Care, Watering: planta em vaso, regar assim que a superfície da terra parecer seca"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regar bastante no crescimento; em vaso, assim que a superfície da terra parecer seca.",
+   "nota": "A segunda frase vem do guia geral de maracujás da RHS, para o qual a ficha da espécie remete e que cita P. alata entre os de estufa.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "solo",
+   "valor": [
+    "bem drenado",
+    "úmido",
+    "franco ou arenoso"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-alata",
+     "local": "Soil Types: Loam, Sand; Moisture: Moist but well-drained"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Solo franco ou arenoso, úmido mas bem drenado.",
+   "nota": "Plantas para o Futuro Sul (p. 667) pede solo areno-argiloso, profundo e drenado, mas fala do maracujazeiro em geral.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 93 impressa (PDF p. 97), Passiflora alata: plantar direto no chão ou em recipiente grande, para dar frutos maduros; comum em quintais agroflorestais"
+    },
+    {
+     "fonte_id": "rhs-passiflora-alata",
+     "local": "Cultivation: em estufa, em substrato de vaso à base de terra (John Innes No. 3)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Precisam ser plantadas diretamente no chão ou em contentores de grandes dimensões.",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; a parte do chão vinha de experimento de lavoura e agora vem da tese da UNESP, que fala do cultivo da espécie."
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-alata",
+     "local": "Pruning: grupo 11 ou 12, no começo da primavera"
+    },
+    {
+     "fonte_id": "rhs-poda-trepadeiras",
+     "local": "grupos 11 e 12: só aparar para caber no espaço, ou encurtar os ramos laterais"
+    },
+    {
+     "fonte_id": "silva-1998-maracuja-doce-selviria",
+     "local": "Resumo, item n, e seção 4.4: poda em agosto, com a planta em flor e fruto e tempo seco e quente, matou plantas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Grupo 11 ou 12: aparar para caber no espaço ou encurtar ramos laterais.",
+   "nota": "A tese põe a morte das plantas na conta da época e do tempo seco, não só do corte. Não podar em floração.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-doce",
+   "campo": "borboletas",
+   "valor": [
+    "Heliconius ethilla (lagarta usa a planta como alimento)",
+    "Eueides isabella (lagarta usa a planta como alimento)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "Anexo 1, PDF p. 18-20: Passiflora alata [Brasil] entre as plantas hospedeiras de Eueides isabella e de Heliconius ethilla"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Passiflora alata [Brasil] na lista de plantas hospedeiras das duas borboletas.",
+   "nota": "Mesma fonte já usada em maracuja-azul; é compilação. Heliconius erato phyllis ficou de fora: põe ovos em P. alata, mas todas as lagartas morrem (Menna-Barreto e Araújo 1986, Tab. 2).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-azul",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 89 impressa (PDF p. 93), Passiflora amethystina: frutos comestíveis, muito amargos antes do ponto; Tabela 4.1: uso alimentar e ornamental"
+    },
+    {
+     "fonte_id": "utp-passiflora-amethystina",
+     "local": "texto inicial e Edible Uses: fruto comido cru, colhido na natureza, pouco apreciado"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Os frutos são comestíveis, embora muito amargos quando ainda não estão no ponto para o consumo.",
+   "nota": "Levar junto o alerta_novo (só o fruto maduro).",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido com fonte melhor: tese da UNESP, que nomeia a espécie, diz que os frutos são comestíveis. Não achei prova contrária na espécie."
+  },
+  {
+   "slug": "maracuja-azul",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "Coma só o fruto maduro: antes disso é muito amargo, e o ponto é difícil de ver, porque a casca continua clara. As folhas podem fazer mal: em teste, as de um maracujá de espécie não identificada intoxicaram cabras.",
+    "para": [
+     "pessoas"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 89 impressa (PDF p. 93), Passiflora amethystina: fruto muito amargo fora do ponto, que é difícil de determinar porque a cor segue clara mesmo maduro"
+    },
+    {
+     "fonte_id": "carvalho-2009-passiflora-caprinos",
+     "local": "Resumo, p. 1 do PDF: folhas frescas de Passiflora sp. intoxicaram caprinos; planta cianogênica (outra espécie do gênero, não identificada)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Folhas frescas de Passiflora sp. causaram intoxicação em caprinos.",
+   "nota": "Mesmo alerta das fichas maracuja-de-morcego e maracuja-doce.",
+   "revisao": "corrigida",
+   "motivo": "Faltava dizer que só o fruto maduro se come e que o ponto é difícil de ver; a tese da UNESP sustenta."
+  },
+  {
+   "slug": "maracuja-de-cobra",
+   "campo": "aves",
+   "valor": [
+    "Hylocharis chrysura (beija-flor-dourado; come o fruto)",
+    "Chlorostilbon lucidus (besourinho-de-bico-vermelho; come o fruto)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "palacio-2019-beija-flores-frugivoros",
+     "local": "Resumo, Tabela 1 e Results: dois H. chrysura e um C. lucidus comendo frutos de P. caerulea em Magdalena, Buenos Aires, Argentina"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Dois Hylocharis chrysura e um Chlorostilbon lucidus observados comendo frutos de Passiflora caerulea.",
+   "nota": "São três observações. O artigo diz que outras aves também bicam o fruto, sem nomear.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-de-cobra",
+   "campo": "rega_quando",
+   "valor": "No chão, regue uma vez por semana quando não chover. Em vaso, regue quando a terra secar por cima.",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-passiflora-cultivo",
+     "local": "Ongoing Care, Watering: no jardim, uma vez por semana na estiagem; em vaso, assim que a superfície da terra parecer seca"
+    },
+    {
+     "fonte_id": "rhs-passiflora-caerulea",
+     "local": "Cultivation: remete ao guia de cultivo do maracujá"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "No jardim, uma vez por semana na estiagem; em vaso, assim que a superfície secar.",
+   "nota": "Guia geral dos maracujás, mas a ficha da espécie na RHS remete a ele e ele trata P. caerulea como o maracujá de jardim.",
+   "revisao": "corrigida",
+   "motivo": "\"Na seca\" podia ser lido como estação do ano; a fonte fala de períodos sem chuva. O guia nomeia P. caerulea."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "cara-roxo",
+   "campos": [
+    "rega",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS, Plantas para o Futuro Norte, artigo da PAB sobre tutor e adubo, ensaio da Colômbia: não dizem"
+  },
+  {
+   "slug": "cara-roxo",
+   "campos": [
+    "vaso_ou_chao",
+    "poda"
+   ],
+   "onde": "embrapa fora do ar: Documentos 147 (Doc147rev.pdf)"
+  },
+  {
+   "slug": "sacha-inchi",
+   "campos": [
+    "floracao_meses",
+    "frutificacao_meses",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "fontes dão meses depois do plantio, não do ano; etiquetas brasileiras são poucas; teses da UNSM (Peru) sobre visitantes atrás de verificação contra robôs, não abertas"
+  },
+  {
+   "slug": "cochliasanthus-caracalla",
+   "campos": [
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS sem dados; ASU só dá comprimento de ramo; páginas da Univ. do Arizona (404) e da SNWA (não respondeu) parecem dar altura e crescimento; o resto é loja"
+  },
+  {
+   "slug": "mucuna",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "nenhuma fonte de cultivo; buscas em português e inglês pelos dois nomes"
+  },
+  {
+   "slug": "cunha-da-flor-vermelha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "sem fonte de cultivo; estudos de polinização são de Periandra mediterranea"
+  },
+  {
+   "slug": "heteropterys-glabra",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State e Plant Pono não dizem; visita de abelhas e estaca só em viveiro comercial"
+  },
+  {
+   "slug": "cipo-de-ouro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS sem dados; alturas, rega e poda só em lojas, que divergem (2 a 6 m); estudo de polinização é de S. lalandianum"
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campos": [
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "a Monaco fala em conduzir com podas, sem dizer quanto; Smithsonian e Palmengarten recusaram acesso"
+  },
+  {
+   "slug": "tres-marias",
+   "campos": [
+    "frutificacao_meses",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "poucas etiquetas com fruto, espalhadas; NC State cita aves e abelhas sem espécie; toxicidade só em sites gerais"
+  },
+  {
+   "slug": "primavera",
+   "campos": [
+    "frutificacao_meses",
+    "pets",
+    "aves"
+   ],
+   "onde": "poucas etiquetas com fruto, espalhadas; nenhuma ave nomeada"
+  },
+  {
+   "slug": "baunilha-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "fontes falam de V. planifolia ou de baunilhas em geral; patente e revista da UADY não abriram"
+  },
+  {
+   "slug": "maracuja-de-morcego",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "poda",
+    "pets",
+    "aves"
+   ],
+   "onde": "Useful Temperate Plants dá 10 m de comprimento de ramo, e a frase de poda é igual à de outros maracujás; livro da Embrapa (Junghans) fora do ar"
+  },
+  {
+   "slug": "maracuja-doce",
+   "campos": [
+    "crescimento",
+    "pets",
+    "aves"
+   ],
+   "onde": "UNESP 1998 diz só vigorosa; nenhuma ave nomeada"
+  },
+  {
+   "slug": "maracuja-doce",
+   "campos": [
+    "crescimento",
+    "poda"
+   ],
+   "onde": "embrapa fora do ar: Documentos 34 de 2024 (doc/1165679) e folder BRS Mel do Cerrado"
+  },
+  {
+   "slug": "maracuja-azul",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "solo",
+    "poda",
+    "propagacao",
+    "pets",
+    "aves"
+   ],
+   "onde": "só orientações do gênero"
+  },
+  {
+   "slug": "maracuja-azul",
+   "campos": [
+    "propagacao"
+   ],
+   "onde": "embrapa fora do ar: Potencial de enraizamento de diferentes acessos de Passiflora (doc/1115333), que inclui a espécie"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "maracuja-de-cobra",
+   "campo": "porte_m",
+   "valor": 12,
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-passiflora-caerulea",
+     "local": "Description: 10 a 40 pés de altura (3 a 12 m); usado o limite superior"
+    },
+    {
+     "fonte_id": "rhs-passiflora-caerulea",
+     "local": "Max Height: 8-12 metres"
+    },
+    {
+     "fonte_id": "ufl-ifas-nassau-blue-passion-flower",
+     "local": "Blue Passion Flower: cerca de 30 ft (9 m)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "NC State: 10 a 40 pés; RHS: 8 a 12 metros.",
+   "nota": "",
+   "problema": "A ficha traz 9 m (UF/IFAS). A regra da rodada 8 manda ficar com a maior altura em cultivo, e duas fontes chegam a 12 m.",
+   "fonte": "ncsu-toolbox-passiflora-caerulea; rhs-passiflora-caerulea",
+   "confere": true
+  },
+  {
+   "slug": "maracuja-de-cobra",
+   "campo": "borboletas",
+   "valor": [
+    "Heliconius erato phyllis",
+    "Eueides isabella (lagarta usa a planta como alimento)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "menna-barreto-1986-heliconius-passiflora",
+     "local": "p. 42, Tab. 1 (fêmeas aceitaram P. coerulea para pôr ovos em 50% dos testes) e p. 43, Tab. 2 (3 de 5 lagartas criadas nela chegaram a adulto); Rio Grande do Sul"
+    },
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "Anexo 1, PDF p. 19: Passiflora caerulea [Brasil, Uruguai] entre as plantas hospedeiras de Eueides isabella"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Passiflora caerulea [Brasil, Uruguai] na lista de hospedeiras de Eueides isabella.",
+   "nota": "",
+   "problema": "Lista incompleta: falta Eueides isabella.",
+   "fonte": "carrion-ufsc-borboletas-corrego-grande",
+   "confere": true
+  },
+  {
+   "slug": "maracuja-de-morcego",
+   "campo": "borboletas",
+   "valor": [
+    "Heliconius erato phyllis (borboleta-do-maracujá)",
+    "Heliconius ethilla (lagarta usa a planta como alimento)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "menna-barreto-1986-heliconius-passiflora",
+     "local": "p. 42, Tab. 1: fêmeas puseram ovos em P. actinia em 33% dos testes (aceitação baixa); criação das lagartas nela não foi testada (p. 43, nota da Tab. 2); Rio Grande do Sul"
+    },
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "Anexo 1, PDF p. 20: Passiflora actinia [Brasil] entre as plantas hospedeiras de Heliconius ethilla"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Passiflora actinia [Brasil] na lista de hospedeiras de Heliconius ethilla.",
+   "nota": "",
+   "problema": "Lista incompleta: falta Heliconius ethilla.",
+   "fonte": "carrion-ufsc-borboletas-corrego-grande",
+   "confere": true
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cardoso-2025-norantea-carajas",
+     "local": "p. 5 do PDF: inflorescências na estação seca, de junho a setembro na Serra de Carajás"
+    },
+    {
+     "fonte_id": "esalq-dplant-norantea",
+     "local": "verbete Rabo-de-arara: inflorescências formadas no verão (dezembro a março)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-norantea-guianensis",
+     "local": "etiquetas do Brasil que citam flor, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 7, fev 6, mar 7, abr 2, mai 2, jun 9, jul 11, ago 24, set 30, out 23, nov 28, dez 16); dá junho a dezembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Outubro e novembro estão entre os meses com mais etiquetas com flor.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. ",
+   "problema": "Faltam outubro e novembro, dois dos quatro meses com mais coletas em flor no Brasil.",
+   "fonte": "gbif-etiquetas-norantea-guianensis",
+   "confere": true
+  },
+  {
+   "slug": "maracuja-azul",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-trepadeiras-cerrado",
+     "local": "p. 50, calendário circular (conferido na imagem do PDF; Cerrado/DF): flores/frutos em mai"
+    },
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 89 impressa (PDF p. 93): floresce e frutifica de junho a setembro (junho, julho, agosto e setembro)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-passiflora-amethystina",
+     "local": "etiquetas do Brasil que citam fruto, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 9, fev 15, mar 18, abr 26, mai 30, jun 17, jul 12, ago 8, set 8, out 8, nov 6, dez 5)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com fruto de janeiro a outubro, com pico em abril e maio.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. ",
+   "problema": "A ficha só traz maio; as etiquetas mostram fruto de janeiro a outubro, com pico em abril e maio.",
+   "fonte": "gbif-etiquetas-passiflora-amethystina",
+   "confere": true
+  },
+  {
+   "slug": "maracuja-azul",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-trepadeiras-cerrado",
+     "local": "p. 50, calendário circular (conferido na imagem do PDF; Cerrado/DF): flores fev–mai"
+    },
+    {
+     "fonte_id": "koschnitzke-sazima-1997-passiflora",
+     "local": "p. 120, Tabela 1 (Reserva Santa Genebra, Campinas/SP): floração abr–jun"
+    },
+    {
+     "fonte_id": "duarte-2009-passiflora-uberlandia",
+     "local": "p. 2, Resultados (cerrado da Estação Ecológica do Panga, Uberlândia/MG): algumas flores de março a maio de 2009"
+    },
+    {
+     "fonte_id": "villamil-montero-etnobotanica-passiflora",
+     "local": "p. 89 impressa (PDF p. 93): floresce e frutifica de junho a setembro (junho, julho, agosto e setembro)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-passiflora-amethystina",
+     "local": "etiquetas do Brasil que citam flor, por coletor (sobrenome), sem campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 25, fev 34, mar 58, abr 74, mai 56, jun 28, jul 14, ago 12, set 22, out 25, nov 22, dez 19)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Etiquetas com flor em todos os meses, com pico de março a maio.",
+   "nota": "Contagem automática das etiquetas do GBIF, com o mesmo critério das fichas já publicadas, e leitura de uma amostra de vários meses. Julho e agosto entraram na revisão pela tese da UNESP; as etiquetas têm flor nesses meses, com menos coletores.",
+   "problema": "Incompleto: as etiquetas trazem flor também de setembro a janeiro, com pico em abril.",
+   "fonte": "gbif-etiquetas-passiflora-amethystina",
+   "confere": true
+  }
+ ]
+}
