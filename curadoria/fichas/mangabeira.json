@@ -134,10 +134,14 @@
     "citacoes": [
       {
         "fonte_id": "ifs-arborizacao-urbana-2016",
-        "local": "PDF p. 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais"
+        "local": "PDF p. 44 e 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais; PDF p. 62: usada na arborização urbana em locais mais estreitos"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "PDF p. 111 e 112, Apêndice F, espécies indicadas para calçadas: porte médio, calçada de 2,4 m ou mais, sem fiação ou com rede compacta; não sob rede convencional"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "vaso_ou_chao": {
     "valor": "chao",
@@ -339,6 +343,11 @@
       {
         "tipo": "outro",
         "texto": "Não ponha esterco na cova de plantio: pode apodrecer as raízes e matar a muda."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na rua, as fontes não concordam: Palmas e um guia de Sergipe a indicam para calçada, mas um guia nacional, no capítulo de Mato Grosso do Sul, só a indica para espaços abertos, porque o látex atrapalha a poda.",
+        "para": []
       }
     ],
     "citacoes": [
@@ -357,13 +366,21 @@
       {
         "fonte_id": "embrapa-sdc249-polinizacao-mangabeira",
         "local": "p. 73 impressa (pdf p. 74): autoincompatível; evitar plantios com muitos indivíduos clonados"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 420 (p. 388 impressa), Mato Grosso do Sul: uso recomendado apenas para espaços abertos, porque o látex dificulta as podas frequentes das calçadas"
+      },
+      {
+        "fonte_id": "palmas-plano-arborizacao",
+        "local": "PDF p. 111 e 112, Apêndice F, espécies indicadas para calçadas: porte médio, calçada de 2,4 m ou mais, sem fiação ou com rede compacta; não sob rede convencional"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos nas fontes, página a página: luz, rega, porte, crescimento, vaso/chão, solo, poda, propagação, floração, frutífera, abelhas, borboletas e os 4 alertas (Plantas para o Futuro NE p. 177–184 e CO p. 238–243; Embrapa Recomposição do Cerrado p. 80; Manual de viveiro do Cerrado p. 74; Plantas do Pantanal p. 41; Embrapa SDC 249 p. 67–73; Darrault & Schlindwein 2002 p. 441) — todos confirmados. pets: ASPCA (cães e gatos) e MSD Vet reconferidas hoje, Hancornia ausente nas duas; mantido sem_relatos (o fruto verde é descrito como indigesto/purgante para pessoas no Plantas do Pantanal, sem menção a animais). Mudança: frutificação passou de out–dez para set–dez, acrescentando o Manual de viveiro do Cerrado (set–nov); ajustado o texto do local da ASPCA (Carissa também aparece entre as Apocynaceae listadas). Porte: 7 m é o típico (4–7 m NE; 3–7 m Recomposição), mas CO e Pantanal citam 2–10 m e até 15 m — calçada segue sem_dados (nenhum manual de arborização cita a espécie). aves segue sem_dados: CO p. 242 só diz que o fruto alimenta 'aves', sem nomes. Não consta em ameacadas.csv/Portaria MMA 1783/2026; nenhuma fonte a aponta como invasora fora da área natural. Fotos (5) conferidas: todas mostram a planta, licença cc-by. DIVERGENTE: frutificacao_meses (litoral do Nordeste) — PPF Nordeste p. 181 diz safras dez–abr e jun–jul; PPF Centro-Oeste p. 241 (Aguiar-Filho et al. 1998) diz colheitas jan–mar e jul–set; mantidos só os meses do Cerrado, com a região indicada nas citações. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta do fruto verde reforçado: Pott & Pott 1994 (p. 41), já citado, diz que o fruto verde é purgante e pode ser tóxico; não achei relato em cães e gatos.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por IFS (Sergipe).",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 20/12/2026. Conferidos nas fontes, página a página: luz, rega, porte, crescimento, vaso/chão, solo, poda, propagação, floração, frutífera, abelhas, borboletas e os 4 alertas (Plantas para o Futuro NE p. 177–184 e CO p. 238–243; Embrapa Recomposição do Cerrado p. 80; Manual de viveiro do Cerrado p. 74; Plantas do Pantanal p. 41; Embrapa SDC 249 p. 67–73; Darrault & Schlindwein 2002 p. 441) — todos confirmados. pets: ASPCA (cães e gatos) e MSD Vet reconferidas hoje, Hancornia ausente nas duas; mantido sem_relatos (o fruto verde é descrito como indigesto/purgante para pessoas no Plantas do Pantanal, sem menção a animais). Mudança: frutificação passou de out–dez para set–dez, acrescentando o Manual de viveiro do Cerrado (set–nov); ajustado o texto do local da ASPCA (Carissa também aparece entre as Apocynaceae listadas). Porte: 7 m é o típico (4–7 m NE; 3–7 m Recomposição), mas CO e Pantanal citam 2–10 m e até 15 m — calçada segue sem_dados (nenhum manual de arborização cita a espécie). aves segue sem_dados: CO p. 242 só diz que o fruto alimenta 'aves', sem nomes. Não consta em ameacadas.csv/Portaria MMA 1783/2026; nenhuma fonte a aponta como invasora fora da área natural. Fotos (5) conferidas: todas mostram a planta, licença cc-by. DIVERGENTE: frutificacao_meses (litoral do Nordeste) — PPF Nordeste p. 181 diz safras dez–abr e jun–jul; PPF Centro-Oeste p. 241 (Aguiar-Filho et al. 1998) diz colheitas jan–mar e jul–set; mantidos só os meses do Cerrado, com a região indicada nas citações. Auditoria de risco (23/12/2026): pets sem_relatos → sem_dados e alerta do fruto verde reforçado: Pott & Pott 1994 (p. 41), já citado, diz que o fruto verde é purgante e pode ser tóxico; não achei relato em cães e gatos.\nÁrvores de rua (23/12/2026): calcada: sem_dados → apta, por IFS (Sergipe). | Completar (28/12/2026): calcada (corrigido), alertas (corrigido).",
   "nomes_populares": [
     {
       "nome": "mangava",

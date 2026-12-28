@@ -1,0 +1,562 @@
+{
+  "propostas": [
+    {
+      "slug": "erva-mate",
+      "campo": "poda",
+      "valor": "drastica",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 465 e 466 (erval, não jardim): cortar o tronco, em setembro, recupera plantas velhas e fracas; brota da touça depois do corte; nas podas anuais ficam 20% a 30% das folhas"
+        },
+        {
+          "fonte_id": "una-jica-2019-guia-yerba-mate",
+          "local": "PDF p. 46 a 48 (p. 44 a 46 impressas; erval): tronco cortado a 50 a 60 cm no segundo ano; colheita de até 80% dos ramos maduros; tirar todas as folhas enfraquece o erval"
+        },
+        {
+          "fonte_id": "stuepp-2016-erva-mate-decepa",
+          "local": "resumo (erval): boa brotação depois do corte a 15, 30 ou 60 cm do solo; melhor em plantas de 17 anos que nas de mais de 80, e no corte a 60 cm"
+        }
+      ],
+      "confianca": "confirmado",
+      "trecho": "de manera equilibrada, hasta un máximo de 80%, para que la planta pueda recuperarse rápidamente",
+      "nota": "As três fontes tratam de erval, não de jardim; o que elas provam é que a espécie aguenta corte forte. Do artigo de 2016 li só o resumo. Embrapa Florestas (2014, 2017 e 2023) tem guias só de poda, fora do ar hoje.",
+      "revisao": "corrigida",
+      "motivo": "O valor fica: as fontes mostram que a espécie aguenta corte forte. Os locais agora dizem que é erval, que se deixam folhas e que cortar tudo enfraquece; não há fonte de jardim."
+    },
+    {
+      "slug": "erva-mate",
+      "campo": "borboletas",
+      "valor": [
+        "Adelpha calliphane (a lagarta come as folhas)",
+        "Adelpha hyas (a lagarta come as folhas)",
+        "Adelpha serpa (a lagarta come as folhas)",
+        "Adelpha thessalia (a lagarta come as folhas)",
+        "Adelpha thoasa (a lagarta come as folhas)",
+        "Adelpha zea (a lagarta come as folhas)",
+        "Astraptes fulgerator (a lagarta come as folhas)",
+        "Chalodeta theodora (a lagarta come as folhas)",
+        "Emesis mandana (a lagarta come as folhas)",
+        "Urbanus proteus (a lagarta come as folhas)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "fronza-2011-lepidoptera-erva-mate",
+          "local": "p. 497 a 499, Tabela 1: Nymphalidae, Hesperiidae e Riodinidae ligadas à erva-mate no RS; p. 497: lagartas criadas com folhas da planta e registros da literatura que a citam como hospedeira"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Lepidoptera occurring on erva-mate plants (…) the first bibliographical reference which cites the erva-mate as a host plant",
+      "nota": "Só as borboletas; as outras 65 da lista de 75 são mariposas e ficaram fora. Parte dos registros vem da literatura; os autores viram eles mesmos Adelpha hyas, Adelpha thessalia e Chalodeta theodora, entre outras. É lagarta na folha, não visita à flor: Pires e outros (2014, UDESC) viram um só lepidóptero nas flores, sem nome.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "araucaria",
+      "campo": "poda",
+      "valor": "evitar",
+      "citacoes": [
+        {
+          "fonte_id": "rhs-araucaria-angustifolia",
+          "local": "seção Pruning: pouca ou nenhuma poda; podar pode estragar para sempre a forma da árvore"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "little or no pruning is required, as this can permanently spoil the shape of the tree",
+      "nota": "DIVERGENTE: a Embrapa v. 1 (p. 808 impressa) cita um autor que acha a poda desnecessária e recomenda tirar galhos só para madeira sem nós; isso não é conselho para casa e não contradiz a RHS.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "janaguba",
+      "campo": "crescimento",
+      "valor": "lento",
+      "citacoes": [
+        {
+          "fonte_id": "utp-himatanthus-drasticus",
+          "local": "seções Properties (Growth Rate: Slow) e Cultivation Details"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "A slow-growing plant",
+      "nota": "Useful Tropical Plants é compilação e a única fonte; antes procurei em português e inglês (teses, artigos, manuais de arborização, jardins botânicos). A página cita Lorenzi, Árvores Brasileiras, v. 3.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "sorva",
+      "campo": "crescimento",
+      "valor": "medio",
+      "citacoes": [
+        {
+          "fonte_id": "utp-couma-utilis",
+          "local": "seções Properties (Growth Rate: Medium) e Cultivation Details"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Trees have a moderate rate of growth",
+      "nota": "Useful Tropical Plants é compilação e a única fonte; antes procurei em português e inglês (teses, artigos, manuais de arborização, jardins botânicos). Combina com as medidas já anotadas na ficha: 0,8 m por ano aos 11 anos e cerca de 5 m em 4 a 5 anos.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "rabo-de-cotia",
+      "campo": "solo",
+      "valor": [
+        "úmido",
+        "bem drenado"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "utp-stifftia-chrysantha",
+          "local": "seção Cultivation Details: solo úmido, mas bem drenado, franco (cita o dicionário de jardinagem da RHS, 1992)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Prefers a moist but well-drained, loamy soil",
+      "nota": "Useful Tropical Plants é compilação e a única fonte; antes procurei em português e inglês (teses, artigos, manuais de arborização, jardins botânicos). A mesma página diz crescimento moderado; a ficha diz lento, por Lavras. Não usei a frase para rega.",
+      "revisao": "aprovada"
+    }
+  ],
+  "nao_achado": [
+    {
+      "slug": "biribazeiro",
+      "campos": [
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "UF/IFAS HS1523 e buscas: polinizam besouros e formigas; nenhuma ave com nome. A base HOSTS liga uma borboleta (Milanion leucaspis) à espécie, mas o site recusou o acesso"
+    },
+    {
+      "slug": "araticum-do-mato",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "vaso_ou_chao",
+        "poda",
+        "pets",
+        "abelhas",
+        "borboletas"
+      ],
+      "onde": "Embrapa v. 3, Useful Tropical Plants, manuais e buscas: nada de cultivo em casa; polinizam besouros (Embrapa v. 3, p. 76)"
+    },
+    {
+      "slug": "pimenta-de-macaco",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "poda",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "Embrapa v. 4 (só rebrota da touça), manuais e buscas; a única lagarta com nome é de mariposa (Stenoma scitiorella), vista só na busca"
+    },
+    {
+      "slug": "peroba-do-cerrado",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "calcada",
+        "sob_fiacao",
+        "raiz",
+        "poda",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves",
+        "borboletas"
+      ],
+      "onde": "manuais de arborização, coletâneas do MMA, Useful Tropical Plants e buscas"
+    },
+    {
+      "slug": "pereiro",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "poda",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves"
+      ],
+      "onde": "Embrapa v. 4 (só rebrota), manuais e buscas; as coletâneas do MMA só marcam a raiz como apropriada, e isso não decide"
+    },
+    {
+      "slug": "sorva",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "calcada",
+        "sob_fiacao",
+        "vaso_ou_chao",
+        "poda",
+        "aves"
+      ],
+      "onde": "MMA Norte: o texto (PDF p. 172) a indica para ruas pela raiz pivotante, mas as tabelas (p. 317 e 357) só para espaços abertos, e a FAO descreve raízes superficiais extensas: calcada fica vazia. Na fauna, só primatas"
+    },
+    {
+      "slug": "mangabeira",
+      "campos": [
+        "rega_quando",
+        "sob_fiacao",
+        "raiz",
+        "pets",
+        "aves"
+      ],
+      "onde": "Plantas para o Futuro NE e CO: água só no manejo de lavoura; aves sem nome. Notícias de jornal não usadas"
+    },
+    {
+      "slug": "mangabeira",
+      "campos": [
+        "rega_quando",
+        "raiz"
+      ],
+      "onde": "embrapa fora do ar: Sistema de Produção de Mangaba (documento 1155762)"
+    },
+    {
+      "slug": "janaguba",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "sob_fiacao",
+        "raiz",
+        "poda",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves"
+      ],
+      "onde": "buscas só acham outras espécies de Himatanthus; Useful Tropical Plants só diz que tolera seca"
+    },
+    {
+      "slug": "tiborna-do-cerrado",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "poda",
+        "frutifera",
+        "pets",
+        "abelhas",
+        "aves"
+      ],
+      "onde": "buscas, coletâneas do MMA e Useful Tropical Plants (só tolerância à seca)"
+    },
+    {
+      "slug": "cobrina",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "sob_fiacao",
+        "raiz",
+        "vaso_ou_chao",
+        "solo",
+        "frutifera",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "manuais, Useful Tropical Plants e buscas; o resto é cultivo em laboratório"
+    },
+    {
+      "slug": "leiteiro-jasmim",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "crescimento",
+        "raiz",
+        "solo",
+        "poda",
+        "propagacao",
+        "frutifera",
+        "pets",
+        "borboletas"
+      ],
+      "onde": "manuais, Useful Tropical Plants (sinônimos) e buscas; brotos de raiz em pasto não são modo de fazer muda"
+    },
+    {
+      "slug": "erva-mate",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "frutifera",
+        "pets"
+      ],
+      "onde": "guia da Universidade de Assunção (2019, PDF p. 20) pede muita umidade na terra, mas é lavoura; raiz pivotante ali e na Embrapa, sem falar de dano; fruto com saponinas amargas, sem fonte que diga se se come"
+    },
+    {
+      "slug": "erva-mate",
+      "campos": [
+        "poda"
+      ],
+      "onde": "embrapa fora do ar: Sistemas de podas em erva-mate (Embrapa Florestas/Senar, 2023), para somar à proposta"
+    },
+    {
+      "slug": "araucaria",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "crescimento",
+        "raiz",
+        "pets",
+        "abelhas",
+        "borboletas"
+      ],
+      "onde": "RHS (só solo úmido e drenado) e buscas. Crescimento: lento no começo e 1 m por ano depois (Embrapa v. 1), sem um valor único. Raiz: nenhum inventário com dano da espécie"
+    },
+    {
+      "slug": "araucaria",
+      "campos": [
+        "rega",
+        "rega_quando"
+      ],
+      "onde": "embrapa fora do ar: Cultivo da Araucária (2014)"
+    },
+    {
+      "slug": "rabo-de-cotia",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "vaso_ou_chao",
+        "poda",
+        "frutifera",
+        "abelhas",
+        "borboletas"
+      ],
+      "onde": "só lojas falam de rega, vaso e poda; MMA Sul (PDF p. 222) só cita beija-flores e insetos sem nome"
+    },
+    {
+      "slug": "ipe-verde",
+      "campos": [
+        "rega",
+        "rega_quando",
+        "raiz",
+        "vaso_ou_chao",
+        "poda",
+        "frutifera",
+        "pets",
+        "aves"
+      ],
+      "onde": "manuais, coletâneas do MMA, Useful Tropical Plants e buscas; as fontes de fauna só dão abelhas, insetos e mariposas"
+    }
+  ],
+  "erros_vistos": [
+    {
+      "slug": "pimenta-de-macaco",
+      "campo": "aves",
+      "problema": "Lista incompleta: faltam as aves de Brasília (base ATLANTIC-Frugivory, de Motta 1991) e as da área urbana de Uberlândia (tese da UFU). Todas comem o fruto ou as sementes com arilo.",
+      "fonte": "atlantic-frugivory; oliveira-2014-ufu-frugivoria-urbana",
+      "valor": [
+        "Turdus leucomelas (sabiá-barranco)",
+        "Cyanocorax cristatellus (gralha-do-campo)",
+        "Elaenia cristata (guaracava-de-topete-uniforme)",
+        "Elaenia flavogaster (guaracava-de-barriga-amarela)",
+        "Conirostrum speciosum (figuinha-de-rabo-castanho)",
+        "Nemosia pileata (saíra-de-chapéu-preto)",
+        "Camptostoma obsoletum (risadinha)",
+        "Cnemotriccus fuscatus (guaracavuçu)",
+        "Serpophaga subcristata (alegrinho)",
+        "Antilophia galeata (soldadinho)",
+        "Dacnis cayana (saí-azul)",
+        "Hemithraupis guira (saíra-de-papo-preto)",
+        "Mionectes rufiventris (abre-asa-de-cabeça-cinza)",
+        "Myiopagis caniceps (guaracava-cinzenta)",
+        "Phyllomyias fasciatus (piolhinho)",
+        "Saltator similis (trinca-ferro)",
+        "Tangara cayana (saíra-amarela)",
+        "Brotogeris chiriri (periquito-de-encontro-amarelo)",
+        "Coereba flaveola (cambacica)",
+        "Empidonomus varius (peitica)",
+        "Megarynchus pitangua (neinei)",
+        "Myiarchus tyrannulus (maria-cavaleira-de-rabo-enferrujado)",
+        "Myiozetetes similis (bentevizinho-de-penacho-vermelho)",
+        "Pitangus sulphuratus (bem-te-vi)",
+        "Saltator maximus (tempera-viola)",
+        "Thraupis sayaca (sanhaço-cinzento)",
+        "Tyrannus albogularis (suiriri-de-garganta-branca)",
+        "Tyrannus melancholicus (suiriri)"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "christianini-oliveira-2010-xylopia",
+          "local": "p. 577, Fig. 2a e Frugivorous birds (Itirapina, SP): oito aves comendo as sementes com arilo; o sabiá-barranco, a gralha-do-campo e as guaracavas (Elaenia spp.) engolem e espalham as sementes"
+        },
+        {
+          "fonte_id": "atlantic-frugivory",
+          "local": "registros 6867 a 6877, Xylopia aromatica (Motta 1991, Brasília-DF): 11 aves comendo o fruto"
+        },
+        {
+          "fonte_id": "oliveira-2014-ufu-frugivoria-urbana",
+          "local": "PDF p. 46 e 47 (p. 38 e 39 impressas), Tabela 1, coluna Xa: 13 aves comendo o fruto na área urbana de Uberlândia-MG"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "nota": "Só Turdus leucomelas está nas três fontes e Nemosia pileata em duas, por isso uma_fonte. A coluna Xa foi lida na imagem da página e soma 13 aves, como diz o texto. \"Elaenia spp.\" deu lugar às duas espécies nomeadas em Brasília; nomes populares acrescentados por mim. Tangara sayaca na tese = Thraupis sayaca. Revisão: os 28 nomes conferidos um a um na Fig. 2a, na planilha da base e na Tabela 1; as três fontes registram consumo do fruto ou do arilo, não só presença. O trabalho de Motta (1991) não foi aberto, só a base.",
+      "confere": true
+    },
+    {
+      "slug": "mangabeira",
+      "campo": "calcada",
+      "problema": "Fontes discordam. O guia do MMA (capítulo de Mato Grosso do Sul) só a indica para espaços abertos, por causa do látex; Palmas e o IFS a indicam para calçada. Fica apta, com mais uma fonte, e a ressalva entra nos alertas.",
+      "fonte": "mma-coletanea-arborizacao-centro-oeste-2026",
+      "valor": "apta",
+      "citacoes": [
+        {
+          "fonte_id": "ifs-arborizacao-urbana-2016",
+          "local": "PDF p. 44 e 45: lista de árvores nativas de pequeno porte (3 a 6 m), indicadas para calçadas estreitas e canteiros centrais; PDF p. 62: usada na arborização urbana em locais mais estreitos"
+        },
+        {
+          "fonte_id": "palmas-plano-arborizacao",
+          "local": "PDF p. 111 e 112, Apêndice F, espécies indicadas para calçadas: porte médio, calçada de 2,4 m ou mais, sem fiação ou com rede compacta; não sob rede convencional"
+        }
+      ],
+      "confianca": "confirmado",
+      "nota": "DIVERGENTE: calcada. Contra: MMA Centro-Oeste, PDF p. 420 e tabela da p. 422 (Mato Grosso do Sul, só espaços abertos). O próprio MMA não é uniforme: as tabelas dão calçada em Mato Grosso (CO, p. 386), Ceará (NE, p. 322) e Amapá (Norte, p. 335) e rua no Tocantins (Norte, p. 452); outra tabela do Nordeste (p. 437) dá só espaços abertos.",
+      "confere": true
+    },
+    {
+      "slug": "mangabeira",
+      "campo": "alertas",
+      "problema": "Falta avisar que as fontes discordam sobre a calçada (látex e poda). Os alertas antigos ficam iguais.",
+      "fonte": "mma-coletanea-arborizacao-centro-oeste-2026",
+      "valor": [
+        {
+          "tipo": "outro",
+          "texto": "Toda a planta solta um leite (látex) branco e grudento quando cortada."
+        },
+        {
+          "tipo": "outro",
+          "texto": "Coma só a fruta bem madura: verde ela é indigesta e purgante, pode ser tóxica e tem mais látex.",
+          "para": [
+            "pessoas"
+          ]
+        },
+        {
+          "tipo": "outro",
+          "texto": "Para dar frutos precisa de outra mangabeira por perto (de semente, não clone da mesma planta)."
+        },
+        {
+          "tipo": "outro",
+          "texto": "Não ponha esterco na cova de plantio: pode apodrecer as raízes e matar a muda."
+        },
+        {
+          "tipo": "outro",
+          "texto": "Na rua, as fontes não concordam: Palmas e um guia de Sergipe a indicam para calçada, mas um guia nacional, no capítulo de Mato Grosso do Sul, só a indica para espaços abertos, porque o látex atrapalha a poda.",
+          "para": []
+        }
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-nordeste",
+          "local": "p. 177 impressa (pdf p. 178): toda a planta exsuda látex branco ou róseo; p. 181 (pdf p. 182): esterco de curral na cova pode matar as plantas"
+        },
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 240 impressa (pdf p. 241): planta laticífera; p. 241 (pdf p. 242): frutos maduros com menos látex; autoincompatível, precisa de fecundação cruzada; p. 242 (pdf p. 243): clones exigem plantio intercalado com outros genótipos; p. 243 (pdf p. 244): evitar esterco na cova (podridão-de-raízes)"
+        },
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "p. 41 impressa (pdf p. 39), Utilização: fruto verde é indigesto e purgante e pode ser tóxico"
+        },
+        {
+          "fonte_id": "embrapa-sdc249-polinizacao-mangabeira",
+          "local": "p. 73 impressa (pdf p. 74): autoincompatível; evitar plantios com muitos indivíduos clonados"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 420 (p. 388 impressa), Mato Grosso do Sul: uso recomendado apenas para espaços abertos, porque o látex dificulta as podas frequentes das calçadas"
+        },
+        {
+          "fonte_id": "palmas-plano-arborizacao",
+          "local": "PDF p. 111 e 112, Apêndice F, espécies indicadas para calçadas: porte médio, calçada de 2,4 m ou mais, sem fiação ou com rede compacta; não sob rede convencional"
+        }
+      ],
+      "confianca": "confirmado",
+      "nota": "Acrescentado na revisão, a pedido do coordenador: é a ressalva de calcada.",
+      "confere": true
+    },
+    {
+      "slug": "cobrina",
+      "campo": "calcada",
+      "problema": "O guia do MMA (capítulo de Mato Grosso do Sul) só a indica para espaços abertos, por causa do látex; Limeira e Campo Bom a indicam para calçada. O valor da ficha fica; faltava a ressalva, que entra nos alertas.",
+      "fonte": "mma-coletanea-arborizacao-centro-oeste-2026, PDF p. 420",
+      "valor": "apta",
+      "citacoes": [
+        {
+          "fonte_id": "limeira-cartilha-arborizacao",
+          "local": "p. 14, continuação da lista 'Árvores de calçadas com fiação' (começa na p. 13)"
+        },
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 88: Cobrina, porte pequeno, 6 m, passeio público e área verde"
+        }
+      ],
+      "confianca": "confirmado",
+      "nota": "DIVERGENTE: calcada. Contra: MMA Centro-Oeste, PDF p. 420 e tabela da p. 422. A favor, além das duas citadas: Joinville (Anexo I) e as tabelas do MMA Sul (p. 322 e 348) e Nordeste (p. 368 e 406).",
+      "confere": true
+    },
+    {
+      "slug": "cobrina",
+      "campo": "alertas",
+      "problema": "Falta avisar que as fontes discordam sobre a calçada (látex e poda). Os alertas antigos ficam iguais.",
+      "fonte": "mma-coletanea-arborizacao-centro-oeste-2026",
+      "valor": [
+        {
+          "tipo": "outro",
+          "texto": "Solta látex branco quando cortada e tem alcaloides, substâncias que agem no corpo, como a ibogamina. Não achamos relato de intoxicação de pessoas, cães ou gatos, nem estudo que mostre que ela é segura para eles.",
+          "para": []
+        },
+        {
+          "tipo": "outro",
+          "texto": "Em São Paulo tem fama de praga de pasto: rebrota com força a partir das raízes.",
+          "para": []
+        },
+        {
+          "tipo": "outro",
+          "texto": "Pode passar da altura dos fios: chega a 10 m, e os manuais que a aceitam sob a rede elétrica pedem árvore de até 6 m ou poda de condução.",
+          "para": []
+        },
+        {
+          "tipo": "outro",
+          "texto": "Na rua, as fontes não concordam: Limeira (SP) e Campo Bom (RS) a indicam para calçada, mas um guia nacional, no capítulo de Mato Grosso do Sul, só a indica para espaços abertos, porque o látex atrapalha a poda.",
+          "para": []
+        }
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "naidoo-2021-tabernaemontana",
+          "local": "Tabela 1: alcaloides da espécie, entre eles ibogamina e voacangina"
+        },
+        {
+          "fonte_id": "embrapa-guia-mudas",
+          "local": "PDF p. 28: látex esbranquiçado ou leitoso"
+        },
+        {
+          "fonte_id": "flora-sp-v4-apocynaceae",
+          "local": "p. 84 (PDF p. 50): invasora e praga de pastagens; rebrota de raízes"
+        },
+        {
+          "fonte_id": "joinville-pma-anexos",
+          "local": "Anexo II, nº 36, PDF p. 4: 6 a 10 m; Anexo I, nº 35, PDF p. 2, e legenda na p. 3: sob rede, poda de condução obrigatória"
+        },
+        {
+          "fonte_id": "campo-bom-plano-arborizacao",
+          "local": "p. 67: sob rede comum, espécies de até 6 m"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 420 (p. 388 impressa), Mato Grosso do Sul: uso recomendado apenas para espaços abertos, porque o látex dificulta as podas frequentes das calçadas"
+        },
+        {
+          "fonte_id": "limeira-cartilha-arborizacao",
+          "local": "p. 14, continuação da lista 'Árvores de calçadas com fiação' (começa na p. 13)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "nota": "Acrescentado na revisão, a pedido do coordenador: é a ressalva de calcada.",
+      "confere": true
+    }
+  ]
+}
