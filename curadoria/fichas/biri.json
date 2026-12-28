@@ -219,14 +219,50 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-canna-indica",
+        "local": "flor em etiquetas de muitos coletores em todos os meses, mais de julho a novembro; exemplos: janeiro: UTFPR-CP 13542 (M. Macieski et al.), IFAM 14349 (Lins, J); fevereiro: UFMG 184610 (Mota, RC da), FUVATES 2340 (C. E. Schneider); março: JBRJ RB01607570 (G. Martinelli), SAMES SAMES00013339 (Felix, A.S.); abril: UNIVASF 17458 (M.S.M. Barbosa), UFRN UFRN00015637 (Souza, A.C.D.); maio: UFRB 36328 (G.Costa), UFBA 148601 (Guedes, ML); junho: UFJF 87598 (V.A.O. Dittrich), UEM 37988 (scoarize, MMR); julho: UFJF 76003 (M.L. Barroso), FURB 77811 (L.A. Funez); agosto: JBRJ RB01615354 (I.M. Kessous), UCS 60700 (Gonzatti, F); setembro: EVB EVB00005132 (Orgas, M. A.), VIES VIES00053616 (Wandekoken, D.T.); outubro: UFES 66297 (Maestri, C.A.), PUCPR 30770 (Kersten, RA); novembro: MBM 452802 (Chiquiti, J.R.P.), UFSM 21774 (Essi, L.); dezembro: UFC 67648 (Loiola, M.I.B.), JBRJ RB01453457 (G.S. Guimarães)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-canna-indica",
+        "local": "fruto em etiquetas de 5 ou mais coletores por mês; exemplos: janeiro: UFS 39966 (Santana Júnior, JA), UTFPR-CP 13542 (M. Macieski et al.); fevereiro: UEM 28169 (Maria Júlia Camillo Silva), UTFPR-CP 16356 (A.P. Fontana , R.C. Forzza, C.N. Fraga, L. Kollmann); março: UTFPR-CP 36407 (E.L. Siqueira), UFSC 50006 (Ferreira, J.P.R.); abril: UFES 68273 (Maestri, C.A.), UFMG 130110 (Felix, DF); maio: UTFPR-CP 33542 (M.G. Caxambú , E.L. Siqueira, B.M. Castignaro), UFBA 148601 (Guedes, ML); junho: UNICAMP 209240 (Campos-Rocha, A), UEFS 83258 (Cardoso, D.); julho: UTFPR-CP 37230 (E.L. Siqueira , G. Procópio), UNOP UNOP009749 (Silva, D.R. da); agosto: JBRJ RB01615354 (I.M. Kessous), UTFPR-CP 43045 (M.G. Caxambú , T.M. Ré, B.S. de Almeida); setembro: UEFS 284512 (Moura-Silva, L.), UFSC 76343 (Paula-Souza, J.); outubro: UFES 66297 (Maestri, C.A.), UFPR 17364 (Dall Agnol, R.T.); novembro: MBM 452802 (Chiquiti, J.R.P.), VIES VIES00054052 (Monjardim, G.M.); dezembro: UFC 67648 (Loiola, M.I.B.), JBRJ RB01453457 (G.S. Guimarães)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -308,8 +344,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-21",
-  "revisao_notas": "Revisão 21/12/2026. Conferidas na web todas as fontes citadas (NCSU, RHS, NParks, folder EPAMIG p. 2, ASPCA cães e gatos, MSD Vet, Brisbane, NSW WeedWise, Maruyama et al. 2015); biblioteca local sem registro de Canna indica/sinônimos. Confirmado: luz, porte_m (RHS 1,5–2,5 m, ~2 m; NParks até 2 m), crescimento (só NParks), vaso_ou_chao, solo, poda, propagacao, pets (ASPCA lista Canna só como não tóxica; MSD sem Canna/Cannaceae, só Cannabis), abelhas/borboletas (só NCSU), aves, alerta de invasora (Austrália: NSW e SE de Queensland, touceiras densas em margens de rios). Mudou: rega — valor 'muita' mantido, mas citações ajustadas (NParks dá 'Lots of Water, Moderate Water' e sensível à seca; NCSU diz que prefere locais úmidos; acrescentado RHS 'water freely'); local da citação ASPCA reescrito. Nenhum campo rebaixado. Observações: aves — H. furcifer é registro da Argentina (Glinos & Cocucci 2011, via Maruyama 2015); não achei registro brasileiro de visitantes florais. Floração/frutificação seguem sem_dados (só datas do Hemisfério Norte). Nome 'biri': EPAMIG usa para C. indica; C. edulis (sinônimo na Flora do Brasil) também é chamada de biri (UFGD); Flora do Brasil lista parirí, caeté, caité-de-thallo-roxo. 'cana-da-índia' no resumo é nome popular corrente, sem fonte institucional conferida. Não consta em ameacadas.csv (Portaria MMA). Fotos: as 5 do iNaturalist mostram a planta (flores, frutos, touceira), licenças CC BY/CC BY-SA; nenhuma removida. Sem fontes novas (biri-revisao.yaml não foi necessário). Sem DIVERGENTE.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 21/12/2026. Conferidas na web todas as fontes citadas (NCSU, RHS, NParks, folder EPAMIG p. 2, ASPCA cães e gatos, MSD Vet, Brisbane, NSW WeedWise, Maruyama et al. 2015); biblioteca local sem registro de Canna indica/sinônimos. Confirmado: luz, porte_m (RHS 1,5–2,5 m, ~2 m; NParks até 2 m), crescimento (só NParks), vaso_ou_chao, solo, poda, propagacao, pets (ASPCA lista Canna só como não tóxica; MSD sem Canna/Cannaceae, só Cannabis), abelhas/borboletas (só NCSU), aves, alerta de invasora (Austrália: NSW e SE de Queensland, touceiras densas em margens de rios). Mudou: rega — valor 'muita' mantido, mas citações ajustadas (NParks dá 'Lots of Water, Moderate Water' e sensível à seca; NCSU diz que prefere locais úmidos; acrescentado RHS 'water freely'); local da citação ASPCA reescrito. Nenhum campo rebaixado. Observações: aves — H. furcifer é registro da Argentina (Glinos & Cocucci 2011, via Maruyama 2015); não achei registro brasileiro de visitantes florais. Floração/frutificação seguem sem_dados (só datas do Hemisfério Norte). Nome 'biri': EPAMIG usa para C. indica; C. edulis (sinônimo na Flora do Brasil) também é chamada de biri (UFGD); Flora do Brasil lista parirí, caeté, caité-de-thallo-roxo. 'cana-da-índia' no resumo é nome popular corrente, sem fonte institucional conferida. Não consta em ameacadas.csv (Portaria MMA). Fotos: as 5 do iNaturalist mostram a planta (flores, frutos, touceira), licenças CC BY/CC BY-SA; nenhuma removida. Sem fontes novas (biri-revisao.yaml não foi necessário). Sem DIVERGENTE. | Completar (28/12/2026): floracao_meses, frutificacao_meses.",
   "nomes_populares": [
     {
       "nome": "cana-da-índia",

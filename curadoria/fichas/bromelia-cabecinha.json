@@ -203,9 +203,16 @@
     "confianca": "sem_dados"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Thalurania watertonii (beija-flor-de-costas-violetas), visita a flor"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "siqueira-filho-2003-bromeliaceae-fan",
+        "local": "PDF p. 68, Figura 5, coluna Tb (T. bulbosa; sigla na Tabela 4, PDF p. 61): só T. watertonii (RPPN Frei Caneca, Pernambuco)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -248,6 +255,16 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Conferidos na RHS e em Plantas para o Futuro todos os campos. MUDOU: solo passou a confirmado (as duas fontes mandam prender em suporte, sem terra); a foto principal agora é a 48533, que mostra a planta inteira. As cinco fotos, do Brasil, mostram a espécie. Luz e rega vêm só da RHS (Reino Unido, em estufa), na página da própria espécie. DIVERGENTE: porte_m — Plantas para o Futuro dá 7 a 30 cm na descrição botânica; a RHS também marca a faixa de 0,1 a 0,5 m. vaso_ou_chao: \"vaso\" segue as outras fichas de Tillandsia; na prática, vai presa em um suporte. crescimento sem_dados: a fonte diz lento nos 3 primeiros anos e rápido depois. PETS sem_dados: mesmo critério das outras Tillandsia (siroka-2023-plantas-toxicas-pets põe o gênero entre as bromélias que podem irritar pele e boca); ausente da ASPCA e do MSD. VARIEDADES omitidas: Plantas para o Futuro (PDF p. 1223) lista 14 cultivares, sem dizer quais são híbridos. Não consta em ameacadas.csv."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Conferidos na RHS e em Plantas para o Futuro todos os campos. MUDOU: solo passou a confirmado (as duas fontes mandam prender em suporte, sem terra); a foto principal agora é a 48533, que mostra a planta inteira. As cinco fotos, do Brasil, mostram a espécie. Luz e rega vêm só da RHS (Reino Unido, em estufa), na página da própria espécie. DIVERGENTE: porte_m — Plantas para o Futuro dá 7 a 30 cm na descrição botânica; a RHS também marca a faixa de 0,1 a 0,5 m. vaso_ou_chao: \"vaso\" segue as outras fichas de Tillandsia; na prática, vai presa em um suporte. crescimento sem_dados: a fonte diz lento nos 3 primeiros anos e rápido depois. PETS sem_dados: mesmo critério das outras Tillandsia (siroka-2023-plantas-toxicas-pets põe o gênero entre as bromélias que podem irritar pele e boca); ausente da ASPCA e do MSD. VARIEDADES omitidas: Plantas para o Futuro (PDF p. 1223) lista 14 cultivares, sem dizer quais são híbridos. Não consta em ameacadas.csv. | Completar (28/12/2026): rega_quando, aves.",
+  "rega_quando": {
+    "valor": "Mergulhe a planta em água duas vezes por semana (mais, se estiver quente e seco), escorra e deixe secar.",
+    "citacoes": [
+      {
+        "fonte_id": "rhs-tillandsia-bulbosa",
+        "local": "Cultivation: da primavera ao outono, mergulhar em água de chuva 2 vezes por semana, mais se estiver quente e seco; escorrer bem e deixar secar (Reino Unido, em estufa; não fala do inverno)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

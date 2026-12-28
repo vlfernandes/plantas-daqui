@@ -73,9 +73,14 @@
     "confianca": "uma_fonte"
   },
   "porte_m": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": 0.4,
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-ep587-ipomoea-pes-caprae",
+        "local": "PDF p. 2, Stems: a planta costuma ter de 6 a 16 polegadas de altura (15 a 40 cm)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": null,
@@ -107,9 +112,18 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-railroad-vine",
+        "local": "1º e 2º parágrafos: forração para jardins do litoral; no interior, em lugar com sol, bem drenado e com espaço"
+      },
+      {
+        "fonte_id": "ufifas-ep587-ipomoea-pes-caprae",
+        "local": "PDF p. 4, Uses: forração de praias, dunas e jardins, com 60 cm a 1,5 m entre mudas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -233,9 +247,16 @@
     "confianca": "uma_fonte"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-ep587-ipomoea-pes-caprae",
+        "local": "PDF p. 3, Flowers: as abelhas são os principais polinizadores (Flórida)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
@@ -243,9 +264,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "borboletas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ufifas-ep587-ipomoea-pes-caprae",
+        "local": "PDF p. 3, Flowers: borboletas e mariposas também podem visitar as flores (Flórida)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -259,6 +287,13 @@
       {
         "tipo": "outro",
         "texto": "Espalha-se muito: os ramos correm pelo chão e passam de 9 metros. Precisa de espaço e de alguma poda."
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não coma nenhuma parte desta planta: todas podem ser venenosas para pessoas.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [
@@ -277,11 +312,15 @@
       {
         "fonte_id": "nparks-ipomoea-pes-caprae",
         "local": "Growth Form: ramos de até 30 m"
+      },
+      {
+        "fonte_id": "ufifas-ep587-ipomoea-pes-caprae",
+        "local": "PDF p. 1, Human Hazards: todas as partes podem ser venenosas se comidas (o NParks, de Singapura, lista as folhas como comestíveis; ficou o mais cauteloso)"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente 24/12/2026: fontes abertas e conferidas. Nome: a Flora dá batata-da-praia, salsa-brava e outros seis; fica batata-da-praia, que o guia da UFSC usa para esta espécie. 'Salsa' também é nome de comida, então a troca não resolveria; o resumo avisa que não é a batata de comer. pets: os casos de bois são mesmo desta espécie (material da Ilha da Convivência, São Francisco de Itabapoana, RJ, identificado como I. pes-caprae na UENF; 4 bovinos doentes no campo e 1 bezerro no teste, que se recuperou). É um só tipo de animal; 'toxica' se apoia na ASPCA, que lista Ipomoea spp. para cães, gatos e cavalos, mesmo critério de boa-noite e batata-de-teiú (a ASPCA dá I. batatas como não tóxica; MSD: gênero ausente). Busca de casos em ovinos, caprinos e equinos: nada desta espécie. DIVERGENTE: pets — estudo dos anos 1960, citado no mesmo artigo, não achou toxicidade em bois, provavelmente por dose baixa e pouco tempo. DIVERGENTE: rega — o NParks marca pouca, moderada e muita água; ficou a orientação da Flórida (rega regular só até pegar). DIVERGENTE: floracao_meses — união de SC (nov–mai) e PB (jan–nov). DIVERGENTE: frutificacao_meses — SC jan–jun e PB jul–ago. Comestível: o NParks lista as folhas e um levantamento do Maranhão (Passos 2023), folhas e raízes; fora do texto por causa da toxicidade. porte_m: só há comprimento dos ramos. abelhas: sem fonte aberta. RNC: 'Ipomea-roxa' (nº 47097), sem cultivar. Não consta em ameacadas.csv. Fotos: 5 vistas, grau de pesquisa e licença conferidos, todas do Brasil."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente 24/12/2026: fontes abertas e conferidas. Nome: a Flora dá batata-da-praia, salsa-brava e outros seis; fica batata-da-praia, que o guia da UFSC usa para esta espécie. 'Salsa' também é nome de comida, então a troca não resolveria; o resumo avisa que não é a batata de comer. pets: os casos de bois são mesmo desta espécie (material da Ilha da Convivência, São Francisco de Itabapoana, RJ, identificado como I. pes-caprae na UENF; 4 bovinos doentes no campo e 1 bezerro no teste, que se recuperou). É um só tipo de animal; 'toxica' se apoia na ASPCA, que lista Ipomoea spp. para cães, gatos e cavalos, mesmo critério de boa-noite e batata-de-teiú (a ASPCA dá I. batatas como não tóxica; MSD: gênero ausente). Busca de casos em ovinos, caprinos e equinos: nada desta espécie. DIVERGENTE: pets — estudo dos anos 1960, citado no mesmo artigo, não achou toxicidade em bois, provavelmente por dose baixa e pouco tempo. DIVERGENTE: rega — o NParks marca pouca, moderada e muita água; ficou a orientação da Flórida (rega regular só até pegar). DIVERGENTE: floracao_meses — união de SC (nov–mai) e PB (jan–nov). DIVERGENTE: frutificacao_meses — SC jan–jun e PB jul–ago. Comestível: o NParks lista as folhas e um levantamento do Maranhão (Passos 2023), folhas e raízes; fora do texto por causa da toxicidade. porte_m: só há comprimento dos ramos. abelhas: sem fonte aberta. RNC: 'Ipomea-roxa' (nº 47097), sem cultivar. Não consta em ameacadas.csv. Fotos: 5 vistas, grau de pesquisa e licença conferidos, todas do Brasil. | Completar (28/12/2026): porte_m, vaso_ou_chao, abelhas, borboletas, alerta_novo."
 }

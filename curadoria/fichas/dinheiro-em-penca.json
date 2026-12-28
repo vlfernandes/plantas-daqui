@@ -120,9 +120,18 @@
     "confianca": "uma_fonte"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "asu-callisia-repens",
+        "local": "Pruning: podar de leve e só de vez em quando, para conter o espalhamento"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-callisia-repens",
+        "local": "Description: o crescimento pode ser controlado com poda"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -147,9 +156,24 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "moraes-2022-commelinaceae-es",
+        "local": "2. Callisia repens: flores e frutos de junho a agosto (Espírito Santo)"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-callisia-repens",
+        "local": "flor em etiquetas de coletores diferentes, mais de julho a setembro; exemplos: junho: UFRN UFRN00026170 (Moreira, V.P.), UFOP 41933 (Pedrosa, L.G.); julho: UNIVASF 8414 (M.R.L. Constantino), UFRB 31487 (Reis, J.); agosto: UFOP 37761 (Pedrosa, L.G.), MBM 396899 (Funez, LA); setembro: UFS 35590 (Freire, GS), UEFS 227858 (Melo, E.); outubro: JBRJ RB01093067 (M.S. Wängler), IMA 44730 (Chagas-Mota)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": null,
@@ -263,6 +287,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes abertas e todos os campos conferidos; nenhum valor mudou. Fotos: as duas são da mesma observação do iNaturalist (93099092, Teresópolis, RJ), com grau de pesquisa, e o que se vê (tapete de folhas miúdas, ovais, empilhadas, e caule arroxeado) bate com a descrição da NC State e do NParks. Outras 3 fotos do comando, do México, ficaram de fora na extração por parecerem de outra espécie. DIVERGENTE: luz — NParks e Prefeitura de SP dão sol pleno; a NC State diz que sol direto forte pode queimar as folhas. ASPCA e MSD não listam Callisia; a toxicidade vem só da NC State. Floração só achada para o hemisfério norte, por isso sem_dados."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes abertas e todos os campos conferidos; nenhum valor mudou. Fotos: as duas são da mesma observação do iNaturalist (93099092, Teresópolis, RJ), com grau de pesquisa, e o que se vê (tapete de folhas miúdas, ovais, empilhadas, e caule arroxeado) bate com a descrição da NC State e do NParks. Outras 3 fotos do comando, do México, ficaram de fora na extração por parecerem de outra espécie. DIVERGENTE: luz — NParks e Prefeitura de SP dão sol pleno; a NC State diz que sol direto forte pode queimar as folhas. ASPCA e MSD não listam Callisia; a toxicidade vem só da NC State. Floração só achada para o hemisfério norte, por isso sem_dados. | Completar (28/12/2026): poda, floracao_meses."
 }
