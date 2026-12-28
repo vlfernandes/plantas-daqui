@@ -201,7 +201,7 @@ def test_citacoes_viram_indices(tmp_path):
     fontes = json.loads((tmp_path / "s" / "fontes.json").read_text(encoding="utf-8"))
     ids = [f["id"] for f in fontes]
     assert ids == sorted(ids) and set(ids) <= {"t1", "t2"}
-    assert set(fontes[0]) == {"id", "titulo", "autor", "ano", "url", "licenca"}
+    assert set(fontes[0]) == {"id", "titulo", "autor", "ano", "url", "licenca", "lida"}
     p = json.loads((tmp_path / "s" / "plantas" / "a.json").read_text(encoding="utf-8"))
     original = _boa()
     for nome, campo in p["campos"].items():
@@ -365,7 +365,7 @@ def test_fontes_regras_resolve_ids_na_ordem_de_id():
     from nativas.exportar import fontes_regras
     lista = fontes_regras(FONTES, ["t2", "t1", "t2"])
     assert [f["id"] for f in lista] == ["t1", "t2"]
-    assert set(lista[0]) == {"id", "titulo", "autor", "ano", "url", "licenca"}
+    assert set(lista[0]) == {"id", "titulo", "autor", "ano", "url", "licenca", "lida"}
 
 
 def _troca(**k):
