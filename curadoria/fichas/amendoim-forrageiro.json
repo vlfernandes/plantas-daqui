@@ -240,9 +240,14 @@
     "confianca": "sem_dados"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "ctahr-arachis-pintoi",
+        "local": "Mature Plant Description: uma semente por vagem, debaixo da terra, que não é comestível"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "pets": {
     "valor": "sem_relatos",
@@ -293,8 +298,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 21/12/2026. Conferidos na fonte e mantidos: luz, rega, porte_m (0,4 m; PPF Centro-Oeste p. 461 e Recomposição p. 192 dão 20-40 cm), crescimento, vaso_ou_chao, solo, propagacao, floracao_meses (uma_fonte: PPF p. 461/470; Tropical Forages só diz 'ao longo da estação de crescimento, limitada pela umidade'), pets (listas ASPCA cães e gatos e MSD Vet reconferidas em 21/12/2026: Arachis ausente das tóxicas; de Fabaceae só Abrus no MSD) e alertas (Tropical Forages 'Weed potential' e PPF p. 468). Fotos: as 5 mostram a planta, licenças ok. Não consta em ameacadas.csv (só A. villosa). Mudado: abelhas -> sem_dados: em Oliveira et al. 2019 (Acta Amazonica) a frase com Centris, Trigona, Megachile e Apis mellifera fala de 'espécies silvestres de Arachis' em geral, não desta espécie; a fonte primária (Drumond & Cardoso, Embrapa Acre, Com. Técnico 177) seguiu fora do ar (infoteca/ainfo sem resposta em 21/12/2026), e segundo o resumo dela as visitas de abelhas não aumentam a produção de sementes — conferir no PDF antes de repor. Ajustadas as descrições (local) das citações do Tropical Forages em luz, solo e porte_m, e da Recomposição em luz. DIVERGENTE: luz — Recomposição do Cerrado p. 192 diz 'tolerância à sombra: não' (atributo para restauração, grupo SC1 de pleno sol), enquanto PPF Centro-Oeste p. 463-464 ('boa tolerância ao sombreamento', indicada sob pomares) e Tropical Forages ('entre as mais tolerantes à sombra', testada experimentalmente) dizem que tolera sombra; mantido sol_pleno + meia_sombra pelo peso de duas fontes independentes e específicas (não é campo de risco). Obs.: Recomposição p. 192 dá 'longevidade: até 1 ano', mas PPF p. 461 descreve a planta como perene e persistente; nenhum campo depende disso. Invasora fora da área: UF/IFAS (ifas-assessment-arachis-pintoi, 2026) classifica como 'High Invasion Risk' e 'previsto como invasora, não recomendada' em toda a Flórida (previsão por ferramenta de risco, não invasão documentada); por isso não virou alerta 'invasora_fora_da_area', mas reforça o alerta de espalhamento já existente. Não é ameaçada.\nAuditoria de risco (23/12/2026): rega segue media, mas passa de confirmado a uma_fonte: Plantas para o Futuro só fala de chuva e de resistência à seca; Tropical Forages fala de irrigação para esta espécie ('media' é leitura disso). alertas: saiu o conselho de onde plantar, que as fontes não dão. pets mantido: Tropical Forages diz não haver registro de efeito adverso e os bichos comem a planta como forragem. No gênero há o amendoim comum, que causa alergia alimentar e dermatite em pessoas; não foi contado como toxicidade.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 21/12/2026. Conferidos na fonte e mantidos: luz, rega, porte_m (0,4 m; PPF Centro-Oeste p. 461 e Recomposição p. 192 dão 20-40 cm), crescimento, vaso_ou_chao, solo, propagacao, floracao_meses (uma_fonte: PPF p. 461/470; Tropical Forages só diz 'ao longo da estação de crescimento, limitada pela umidade'), pets (listas ASPCA cães e gatos e MSD Vet reconferidas em 21/12/2026: Arachis ausente das tóxicas; de Fabaceae só Abrus no MSD) e alertas (Tropical Forages 'Weed potential' e PPF p. 468). Fotos: as 5 mostram a planta, licenças ok. Não consta em ameacadas.csv (só A. villosa). Mudado: abelhas -> sem_dados: em Oliveira et al. 2019 (Acta Amazonica) a frase com Centris, Trigona, Megachile e Apis mellifera fala de 'espécies silvestres de Arachis' em geral, não desta espécie; a fonte primária (Drumond & Cardoso, Embrapa Acre, Com. Técnico 177) seguiu fora do ar (infoteca/ainfo sem resposta em 21/12/2026), e segundo o resumo dela as visitas de abelhas não aumentam a produção de sementes — conferir no PDF antes de repor. Ajustadas as descrições (local) das citações do Tropical Forages em luz, solo e porte_m, e da Recomposição em luz. DIVERGENTE: luz — Recomposição do Cerrado p. 192 diz 'tolerância à sombra: não' (atributo para restauração, grupo SC1 de pleno sol), enquanto PPF Centro-Oeste p. 463-464 ('boa tolerância ao sombreamento', indicada sob pomares) e Tropical Forages ('entre as mais tolerantes à sombra', testada experimentalmente) dizem que tolera sombra; mantido sol_pleno + meia_sombra pelo peso de duas fontes independentes e específicas (não é campo de risco). Obs.: Recomposição p. 192 dá 'longevidade: até 1 ano', mas PPF p. 461 descreve a planta como perene e persistente; nenhum campo depende disso. Invasora fora da área: UF/IFAS (ifas-assessment-arachis-pintoi, 2026) classifica como 'High Invasion Risk' e 'previsto como invasora, não recomendada' em toda a Flórida (previsão por ferramenta de risco, não invasão documentada); por isso não virou alerta 'invasora_fora_da_area', mas reforça o alerta de espalhamento já existente. Não é ameaçada.\nAuditoria de risco (23/12/2026): rega segue media, mas passa de confirmado a uma_fonte: Plantas para o Futuro só fala de chuva e de resistência à seca; Tropical Forages fala de irrigação para esta espécie ('media' é leitura disso). alertas: saiu o conselho de onde plantar, que as fontes não dão. pets mantido: Tropical Forages diz não haver registro de efeito adverso e os bichos comem a planta como forragem. No gênero há o amendoim comum, que causa alergia alimentar e dermatite em pessoas; não foi contado como toxicidade. | Completar (28/12/2026): rega_quando, frutifera.",
   "variedades": [
     {
       "nome": "BRS Mandobi",
@@ -366,5 +371,19 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Regue na seca: 3 a 4 meses sem água ela aguenta, mas perde muitas folhas.",
+    "citacoes": [
+      {
+        "fonte_id": "ctahr-arachis-pintoi",
+        "local": "seções Water e Maintenance: aguenta 3 a 4 meses de seca, mas solta muitas folhas; irrigar quando precisar (Havaí)"
+      },
+      {
+        "fonte_id": "tropicalforages-arachis-pintoi",
+        "local": "seção Moisture: a irrigação mantém a planta viva nos períodos secos, sem fazê-la crescer muito"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

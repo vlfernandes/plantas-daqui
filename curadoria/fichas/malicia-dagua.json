@@ -32,19 +32,24 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno"
+      "sol_pleno",
+      "meia_sombra"
     ],
     "citacoes": [
       {
-        "fonte_id": "nparks-neptunia-oleracea",
-        "local": "Light Preference: Full Sun; Cultivation: a sombra prejudica (Singapura)"
+        "fonte_id": "mbg-neptunia-oleracea",
+        "local": "Sun: Full sun to part shade; Culture: melhor em sol pleno a meia-sombra"
       },
       {
         "fonte_id": "pott-pott-2000-aquaticas-pantanal",
         "local": "p. 168, como Neptunia prostrata, Cultivo: adapta-se à sombra ou ao pleno sol"
+      },
+      {
+        "fonte_id": "nparks-neptunia-oleracea",
+        "local": "Light Preference: Full Sun; Cultivation: a sombra prejudica (Singapura); sustenta só sol pleno"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": "muita",
@@ -57,9 +62,14 @@
     "confianca": "uma_fonte"
   },
   "porte_m": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": 0.15,
+    "citacoes": [
+      {
+        "fonte_id": "mbg-neptunia-oleracea",
+        "local": "Height: 0.25 to 0.50 feet; texto: até 6 polegadas (15 cm) de altura, com ramos de 0,9 a 1,5 m espalhados na água"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": null,
@@ -87,9 +97,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "ambos",
+    "citacoes": [
+      {
+        "fonte_id": "mbg-neptunia-oleracea",
+        "local": "Culture: pode crescer em recipientes; também na margem rasa de laguinhos e jardins aquáticos ou solta, boiando"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -281,6 +296,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente em 24/12/2026: alerta de comer reescrito: saiu o conselho sobre fervura e entrou o risco de parasita, com fonte do CDC, que fala de plantas de água doce em geral. Entrou a invasão de canais de irrigação (Embrapa). O resumo diz que ela precisa de água o tempo todo. Nome conferido nas duas etiquetas; não é o principal de outra ficha. Fotos conferidas. Kew (WCVP, lido pelo GBIF) e Flora concordam que é nativa no Brasil. NOME: a Flora não dá nome a esta espécie. Malícia-d'água vem de duas etiquetas do Museu Goeldi, Pará (MG011998, Ducke, 1912; MG035842, Cavalcante, 1968; fonte gbif-etiquetas-neptunia-oleracea). Dorme-dorme, da Embrapa, ficou como outro nome porque também é nome da jurema-d'água (N. plena), já com ficha. ORIGEM: a Flora dá como nativa; o NParks diz que a origem é incerta, mas inclui a América do Sul na área nativa. DIVERGENTE: luz, NParks diz que a sombra prejudica e Pott diz que se adapta à sombra; mantido sol pleno, comum às duas. pets: sem_dados, pelo mesmo critério da ficha de N. plena (ASPCA (listas de cães e de gatos) e MSD não citam a espécie nem o gênero; N. amplexicaulis acumula selênio). O estudo de metais usou água contaminada de propósito, de 0,5 a 20 mg/L, e foi lido só o resumo. frutifera: sem_dados; o que se come é vagem verde, não fruto maduro. porte_m: sem fonte de altura; os caules deitados chegam a 1,5 m. FOTOS: só as de caule branco e esponjoso ou da África, onde N. plena não é nativa; nenhuma repete as da jurema-d'água. Descartadas as de Porto Rico, com vagem comprida, que podem ser N. plena."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 24/12/2026: alerta de comer reescrito: saiu o conselho sobre fervura e entrou o risco de parasita, com fonte do CDC, que fala de plantas de água doce em geral. Entrou a invasão de canais de irrigação (Embrapa). O resumo diz que ela precisa de água o tempo todo. Nome conferido nas duas etiquetas; não é o principal de outra ficha. Fotos conferidas. Kew (WCVP, lido pelo GBIF) e Flora concordam que é nativa no Brasil. NOME: a Flora não dá nome a esta espécie. Malícia-d'água vem de duas etiquetas do Museu Goeldi, Pará (MG011998, Ducke, 1912; MG035842, Cavalcante, 1968; fonte gbif-etiquetas-neptunia-oleracea). Dorme-dorme, da Embrapa, ficou como outro nome porque também é nome da jurema-d'água (N. plena), já com ficha. ORIGEM: a Flora dá como nativa; o NParks diz que a origem é incerta, mas inclui a América do Sul na área nativa. DIVERGENTE: luz, NParks diz que a sombra prejudica e Pott diz que se adapta à sombra; mantido sol pleno, comum às duas. pets: sem_dados, pelo mesmo critério da ficha de N. plena (ASPCA (listas de cães e de gatos) e MSD não citam a espécie nem o gênero; N. amplexicaulis acumula selênio). O estudo de metais usou água contaminada de propósito, de 0,5 a 20 mg/L, e foi lido só o resumo. frutifera: sem_dados; o que se come é vagem verde, não fruto maduro. porte_m: sem fonte de altura; os caules deitados chegam a 1,5 m. FOTOS: só as de caule branco e esponjoso ou da África, onde N. plena não é nativa; nenhuma repete as da jurema-d'água. Descartadas as de Porto Rico, com vagem comprida, que podem ser N. plena. | Completar (28/12/2026): porte_m, vaso_ou_chao, luz (corrigido)."
 }

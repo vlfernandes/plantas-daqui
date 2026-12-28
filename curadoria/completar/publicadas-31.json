@@ -1,0 +1,597 @@
+{
+ "propostas": [
+  {
+   "slug": "canarana-da-folha-lisa",
+   "campo": "rega_quando",
+   "valor": "Regue sempre que precisar: ela não aguenta seca. Cobrir a terra com palha ajuda.",
+   "citacoes": [
+    {
+     "fonte_id": "ufifas-charlotte-costus-arabicus",
+     "local": "texto: não aguenta seca, dar água conforme a necessidade; 5 a 8 cm de cobertura morta ajudam (Flórida)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "not drought-tolerant, so supply water as needed; two to three inches of mulch will help",
+   "nota": "A fonte trata da forma de folha rajada (Variegatus), como as outras fontes de cultivo da ficha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "canarana-da-folha-lisa",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-costus-arabicus",
+     "local": "etiquetas do Brasil que descrevem fruto, equipes de coleta por mês, contadas uma a uma: mar 8, abr 5, mai 6, jun 5, jul 3; soltos, fora da época: fev 1, ago 1, out 3, nov 2"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "etiquetas: frutos brancos, frutos alvos com sementes negras",
+   "nota": "Ficaram fora as etiquetas \"fruto ausente\" ou \"não visto\" e uma de \"árvore de 8 m\" (Pará, 1960), que não pode ser esta planta.",
+   "revisao": "corrigida",
+   "motivo": "Meses certos; contagem refeita: saiu a planta do arboreto do JBRJ (março) e a de \"frutos pilosos\" (julho), entraram etiquetas que faltavam em junho e outubro."
+  },
+  {
+   "slug": "priprioca",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "useful-tropical-plants-cyperus-articulatus",
+     "local": "General Information: às vezes cultivada em pequena escala e em jardins, pelos usos do rizoma"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sometimes cultivated on a small scale and in gardens",
+   "nota": "Compilação, usada como último recurso: Plantas para o Futuro só descreve canteiro de lavoura; NC State, IRC e a página da Flórida não falam do uso em jardim ou vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-cyperus-giganteus",
+     "local": "etiquetas do Brasil que descrevem flor ou inflorescência, equipes de coleta por mês, contadas uma a uma; entram os meses com 3 ou mais: jan 4, fev 3, mar 4, abr 4, out 6, nov 5, dez 5 (fora: mai 1, jun 2, jul 2, set 2)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "etiquetas: inflorescência marrom, flores amareladas, flor verde-clara",
+   "nota": "Números pequenos e espalhados pelo país; de maio a setembro há poucas flores, não nenhuma. A inflorescência seca dura na planta e pode alongar a época.",
+   "revisao": "recusada",
+   "motivo": "Não forma época: há flor anotada em todos os meses, menos agosto; out. e nov. têm mais etiquetas porque têm mais coletas (50 e 37, contra 16 a 18 de mai. a ago.). E \"inflorescência marrom\" ou \"restos de flores secas\" não é flor."
+  },
+  {
+   "slug": "samambaia-preta",
+   "campo": "rega_quando",
+   "valor": "Regue sempre enquanto ela solta folhas novas. Quando parar de crescer, regue bem menos.",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-rumohra-adiantiformis",
+     "local": "How to grow, Cultivation: regar e borrifar com regularidade no crescimento, pouco no inverno (Reino Unido, em estufa)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water and mist the plant regularly when in active growth and sparingly in the winter",
+   "nota": "A fonte diz \"inverno\"; troquei por \"quando parar de crescer\", para não trazer estação de fora do Brasil.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amendoim-forrageiro",
+   "campo": "rega_quando",
+   "valor": "Regue na seca: 3 a 4 meses sem água ela aguenta, mas perde muitas folhas.",
+   "citacoes": [
+    {
+     "fonte_id": "ctahr-arachis-pintoi",
+     "local": "seções Water e Maintenance: aguenta 3 a 4 meses de seca, mas solta muitas folhas; irrigar quando precisar (Havaí)"
+    },
+    {
+     "fonte_id": "tropicalforages-arachis-pintoi",
+     "local": "seção Moisture: a irrigação mantém a planta viva nos períodos secos, sem fazê-la crescer muito"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "It can withstand 3-4 months of drought, but will shed many of its leaves; irrigate as needed",
+   "nota": "A página do Havaí trata de cobertura de solo em pomar e em jardim.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amendoim-forrageiro",
+   "campo": "frutifera",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "ctahr-arachis-pintoi",
+     "local": "Mature Plant Description: uma semente por vagem, debaixo da terra, que não é comestível"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The seed is an underground nut, one per pod, which is not edible",
+   "nota": "DIVERGENTE: o Guia de recomposição do Cerrado (p. 192) lista \"alimentício\" entre os usos, sem dizer que parte; no guia a palavra costuma ser comida de gente. Vale o Havaí, que fala da semente; Useful Tropical Plants não conhece uso comestível.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "malicia-dagua",
+   "campo": "porte_m",
+   "valor": 0.15,
+   "citacoes": [
+    {
+     "fonte_id": "mbg-neptunia-oleracea",
+     "local": "Height: 0.25 to 0.50 feet; texto: até 6 polegadas (15 cm) de altura, com ramos de 0,9 a 1,5 m espalhados na água"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plants typically grow to as much as 6\" tall, but stems will spread in the water to 3-5' long",
+   "nota": "Altura em cultivo; o 1,5 m das outras fontes é comprimento de ramo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "malicia-dagua",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "mbg-neptunia-oleracea",
+     "local": "Culture: pode crescer em recipientes; também na margem rasa de laguinhos e jardins aquáticos ou solta, boiando"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plants may be grown in containers. Site plant roots along water margins of small ponds or water gardens",
+   "nota": "\"Chão\" aqui é a margem alagada de um laguinho, não canteiro comum.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jurema-dagua",
+   "campo": "porte_m",
+   "valor": 2,
+   "citacoes": [
+    {
+     "fonte_id": "nparks-neptunia-plena",
+     "local": "Maximum Height: 1 m to 2 m (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Maximum Height 1 m to 2 m",
+   "nota": "Dúvida: é a altura máxima, da forma ereta em terra; na água ela se espalha deitada. A revisão deixou vazio pela tese (0,2 a 5 m), sem comentar este campo do NParks.",
+   "revisao": "recusada",
+   "motivo": "1 a 2 m é a altura máxima, e a mesma página a classifica como rasteira e flutuante; em lago ou vaso com água ela se espalha deitada. Nenhuma fonte dá altura típica em cultivo; a ficha já ficou vazia por isso."
+  },
+  {
+   "slug": "jurema-dagua",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "nparks-neptunia-plena",
+     "local": "Associated Fauna: Bee-Attracting Plant (planta que atrai abelhas; Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Caterpillar Host Plant, Bee-Attracting Plant",
+   "nota": "A fonte não dá espécies. Também a chama de planta de lagartas, sem dizer quais; borboletas ficou de fora.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "begonia-negra",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade: a terra deve ficar sempre úmida, mas sem encharcar.",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-chrysothemis-pulchella",
+     "local": "Cultivation: rega regular, solo úmido o tempo todo e bem drenado, senão as raízes apodrecem (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "requires regular watering. The soil must be kept moist at all times",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "begonia-negra",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-chrysothemis-pulchella",
+     "local": "texto: cultivada como planta de casa ou como destaque em jardins sombreados (Havaí)"
+    },
+    {
+     "fonte_id": "hpwra-chrysothemis-pulchella",
+     "local": "p. 3, item 301: citada como planta ornamental e de vaso nas Ilhas Marshall (Vander Velde 2003)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "most often cultivated as a houseplant or as an accent plant in shaded gardens and landscapes",
+   "nota": "As duas páginas são do mesmo projeto e contam como uma fonte.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "begonia-negra",
+   "campo": "propagacao",
+   "valor": [
+    "estaquia",
+    "divisao"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hpwra-chrysothemis-pulchella",
+     "local": "p. 5, itens 602, 606 e 607: estacas de ramo e divisão da batata (Staples e Herbst 2005); estacas e bulbilhos (Whistler 2000)"
+    },
+    {
+     "fonte_id": "plantpono-chrysothemis-pulchella",
+     "local": "Reproduces Vegetatively: espalha-se com facilidade por estacas e divisão da batata (Havaí)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plants are easily propagated by stem cuttings, single node cuttings, or tuber division",
+   "nota": "Citação indireta: a avaliação transcreve os dois livros, que não foram abertos. Ela diz também que a planta raramente dá semente em cultivo.",
+   "revisao": "corrigida",
+   "motivo": "Os dois livros só aparecem transcritos na avaliação; entrou a página Plant Pono, que diz o mesmo com palavras próprias. É o mesmo projeto: segue uma fonte."
+  },
+  {
+   "slug": "codonanthe-gracilis",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida, mas sem exagero: água demais apodrece as raízes.",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-codonanthe-gracilis",
+     "local": "Planting Remarks: vai bem com o substrato úmido; evitar rega em excesso, que apodrece as raízes (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "if the soil/growing media is kept moist. Care should be taken to avoid over watering",
+   "nota": "Repete em parte o alerta que já está na ficha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "gloxinia-perennis",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-gloxinia-perennis",
+     "local": "Description: tirar as flores murchas para estimular novas flores"
+    },
+    {
+     "fonte_id": "rhs-gloxinia-perennis",
+     "local": "Pruning: não precisa de poda"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Deadhead the spent blooms to encourage additional flowering",
+   "nota": "É só a retirada de flores murchas; a RHS diz que não precisa de poda. Mesmo tipo de leitura usado nas fichas gloxinia e peixinho.",
+   "revisao": "recusada",
+   "motivo": "Tirar flor murcha não é poda, e a RHS diz que a planta não precisa de poda. Na ficha gloxinia a fonte manda também cortar a haste; aqui, não."
+  },
+  {
+   "slug": "semania",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida.",
+   "citacoes": [
+    {
+     "fonte_id": "chicago-botanic-gesneriads",
+     "local": "p. 3, Bolivian Sunset Gloxinia (Gloxinia sylvatica), Moisture: úmida o tempo todo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Moisture: moist at all times",
+   "nota": "A fonte usa Gloxinia sylvatica, sinônimo na Flora.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "gloxinia",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-sinningia-speciosa",
+     "local": "etiquetas do Brasil que descrevem flor, sem as de planta cultivada, equipes de coleta por mês, contadas uma a uma: jan 5, fev 4, mar 2, abr 3, mai 4, ago 4, set 5, out 4, nov 9, dez 10 (fora: jun 0, jul 1)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "etiquetas: corola roxa, flores lilás",
+   "nota": "Planta silvestre, quase toda do RJ, ES e MG; o pico é novembro e dezembro. O híbrido de floricultura floresce conforme o cultivo.",
+   "revisao": "corrigida",
+   "motivo": "Entrou março: há 2 equipes com planta silvestre em só 9 coletas do mês, entre meses com flor; deixá-lo fora diria que ela para de florir. Contagem refeita."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "canarana-da-folha-lisa",
+   "campos": [
+    "abelhas",
+    "aves"
+   ],
+   "onde": "existe um painel da Unicamp (PIBIC, XXI Congresso, 105544) sobre visitantes das flores em Ubatuba, mas o site recusou o acesso até o fim do recesso; vale reabrir"
+  },
+  {
+   "slug": "canarana-da-folha-lisa",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS (três páginas), RHS, revisão botânica de 2026, buscas na web; só lojas falam de poda"
+  },
+  {
+   "slug": "cana-do-brejo",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro (três volumes), HPWRA, artigo de Araújo e Oliveira 2007 inteiro: só duas visitas de uma borboleta Hesperiidae, sem espécie, que os autores chamam de muito raras"
+  },
+  {
+   "slug": "priprioca",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Native Plant Project (crescimento \"lento a moderado\"; aves sem espécie), Universidade da Flórida, IRC, Plantas para o Futuro (come-se o tubérculo, não o fruto)"
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "La Nación (aves granívoras, sem espécie), Plantas para o Futuro, Useful Tropical Plants; etiquetas com fruto são poucas e não formam época"
+  },
+  {
+   "slug": "samambaia-preta",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS (diz que não precisa de poda), PROSEA (crescimento só de um cultivar), Kwantlen, NZPCN, Plantas para o Futuro Sul; só lojas dão o crescimento"
+  },
+  {
+   "slug": "samambaia-preta",
+   "campos": [
+    "floracao_meses",
+    "frutificacao_meses"
+   ],
+   "onde": "samambaia não tem flor nem fruto: os campos não se aplicam"
+  },
+  {
+   "slug": "amendoim-forrageiro",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "embrapa fora do ar: As abelhas e a produção de sementes do amendoim forrageiro (Drumond e Cardoso, Comunicado Técnico 177), infoteca doc/993697"
+  },
+  {
+   "slug": "amendoim-forrageiro",
+   "campos": [
+    "poda",
+    "frutificacao_meses",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Universidade do Havaí (só altura de corte de gramado), Tropical Forages, NParks, Plantas para o Futuro; etiquetas com fruto só em dois meses"
+  },
+  {
+   "slug": "amendoim-rasteiro",
+   "campos": [
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro Norte e Nordeste, busca na web; etiquetas com flor espalhadas pelo ano, muitas de plantas de jardim, sem época clara"
+  },
+  {
+   "slug": "malicia-dagua",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Missouri Botanical Garden, PROSEA, NParks, HPWRA; de fruto, só se fala da vagem verde como legume"
+  },
+  {
+   "slug": "jurema-dagua",
+   "campos": [
+    "rega_quando",
+    "propagacao",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks, Arizona-Sonora Desert Museum, IRC (página sem dados), buscas na web"
+  },
+  {
+   "slug": "begonia-negra",
+   "campos": [
+    "crescimento",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "HPWRA (polinização por abelhas só suposta), RHS, Gesneriad Society; 50 etiquetas do Brasil, poucas com flor"
+  },
+  {
+   "slug": "codonanthe-gracilis",
+   "campos": [
+    "porte_m",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks, Flora de São Paulo, Gesneriad Society, RHS; poda só em site de jardinagem que fala do gênero"
+  },
+  {
+   "slug": "gloxinia-perennis",
+   "campos": [
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "etiquetas do Brasil com 1 a 4 equipes por mês, espalhadas de fevereiro a dezembro e com identificações duvidosas; NC State, RHS"
+  },
+  {
+   "slug": "peixinho",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "NC State, RHS, Chicago Botanic Garden (só o gênero), Flora de São Paulo; etiquetas com fruto são poucas"
+  },
+  {
+   "slug": "semania",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera"
+   ],
+   "onde": "NParks, Chicago Botanic Garden, ESALQ, Flora de São Paulo, artigo de 2011; a página da Universidade da Geórgia não abriu"
+  },
+  {
+   "slug": "gloxinia",
+   "campos": [
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "artigos de polinização tratam de outras Sinningia; etiquetas com fruto só de poucos coletores"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "semania",
+   "campo": "porte_m",
+   "problema": "A ficha dá 0,4 m (NParks, até 40 cm). O Chicago Botanic Garden dá 30 a 60 cm em cultivo, e entre alturas em cultivo fica a maior.",
+   "fonte": "chicago-botanic-gesneriads",
+   "valor": 0.6,
+   "citacoes": [
+    {
+     "fonte_id": "chicago-botanic-gesneriads",
+     "local": "p. 3, Bolivian Sunset Gloxinia (Gloxinia sylvatica), Size: 12 a 24 polegadas de altura (30 a 60 cm)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "malicia-dagua",
+   "campo": "luz",
+   "problema": "Só traz sol pleno, mas duas fontes aceitam menos sol. DIVERGENTE: o NParks diz que a sombra prejudica. O livro de Pott não foi reaberto (embrapa fora do ar); vale a citação da ficha.",
+   "fonte": "mbg-neptunia-oleracea",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mbg-neptunia-oleracea",
+     "local": "Sun: Full sun to part shade; Culture: melhor em sol pleno a meia-sombra"
+    },
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 168, como Neptunia prostrata, Cultivo: adapta-se à sombra ou ao pleno sol"
+    },
+    {
+     "fonte_id": "nparks-neptunia-oleracea",
+     "local": "Light Preference: Full Sun; Cultivation: a sombra prejudica (Singapura); sustenta só sol pleno"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Missouri conferido (sol pleno a meia-sombra); o NParks discorda e o livro de Pott não abriu nesta revisão, por isso uma_fonte."
+  },
+  {
+   "slug": "malicia-dagua",
+   "campo": "abelhas",
+   "problema": "A lista diz só \"abelhas não identificadas\"; há registro de abelha-do-mel. A fonte escreve \"honeybees\", sem nome científico, e a tabela original não foi aberta: conferir antes de aplicar.",
+   "fonte": "hpwra-neptunia-oleracea",
+   "valor": [
+    "Apis mellifera (abelha-europeia)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hpwra-neptunia-oleracea",
+     "local": "p. 10, item 605: visitada por abelhas-do-mel na região de Mubi, Nigéria (Tabela 1 de Abdullahi et al. 2011)"
+    },
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 168, Utilização: apícola"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "A tabela original (Abdullahi et al. 2011) não abriu; a avaliação só diz \"honeybees\", sem nome científico. Fica o que está na ficha."
+  }
+ ]
+}
