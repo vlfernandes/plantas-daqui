@@ -145,9 +145,26 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium: espiga com flor e fruto de agosto a fevereiro"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 423 do PDF: Piper angustifolium Ruiz & Pav. é sinônimo de Piper aduncum"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
@@ -157,20 +174,49 @@
       4,
       5,
       6,
+      8,
+      9,
+      10,
+      11,
       12
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 827 do PDF, tabela de atributos: coleta de sementes de dezembro a junho (Cerrado)"
+      },
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium: espiga com flor e fruto de agosto a fevereiro"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 423 do PDF: Piper angustifolium Ruiz & Pav. é sinônimo de Piper aduncum"
       }
     ],
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium, Utilização: fruto comestível quando bem maduro"
+      },
+      {
+        "fonte_id": "plantas-futuro-centro-oeste",
+        "local": "p. 423 do PDF: Piper angustifolium Ruiz & Pav. é sinônimo de Piper aduncum"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 746, Usos: alimentício"
+      },
+      {
+        "fonte_id": "useful-tropical-plants-piper-aduncum",
+        "local": "Edible Uses: frutos usados como tempero; pretos e maduros, seriam muito doces (compilação)"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "pets": {
     "valor": null,
@@ -204,9 +250,20 @@
     "confianca": "uma_fonte"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Heraclides thoas (caixão-de-defunto; a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "graca-2014-heraclides-thoas",
+        "local": "p. 521: ovos coletados em folhas de Piper aduncum em Belém; lagartas criadas com as folhas"
+      },
+      {
+        "fonte_id": "hosts-nhm-plantas-de-lagartas",
+        "local": "busca por Piper aduncum: registro 94062, Papilio thoas, nas folhas, Brasil"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "alertas": {
     "valor": [
@@ -220,10 +277,15 @@
       },
       {
         "tipo": "outro",
-        "texto": "Tem uso popular como remédio, mas há registro de que as raízes são tóxicas.",
+        "texto": "Não coma nem use a raiz: há registro de que é tóxica. A planta tem uso popular como remédio.",
         "para": [
+          "pessoas",
           "remedio"
         ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "O fruto só se come bem maduro; antes disso, trava a boca."
       }
     ],
     "citacoes": [
@@ -238,6 +300,10 @@
       {
         "fonte_id": "plantpono-hpwra-piper-aduncum",
         "local": "avaliação de 15/07/2003: High Risk, 18 pontos"
+      },
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium, Utilização: fruto comestível quando bem maduro, senão trava a boca"
       }
     ],
     "confianca": "uma_fonte"
@@ -324,6 +390,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes e fotos conferidas. Mudou: poda saiu, porque a fonte fala de corte de colheita de folhas, não de poda de jardim. pets: sem_dados porque o Plantas para o Futuro Norte (p. 649 do PDF, citando Lainetti e Brito 1980) diz que as raízes são tóxicas, e o gênero tem espécies ricas em safrol; em sentido contrário, a avaliação de risco do Havaí não achou prova de toxicidade. Listas ASPCA (cães e gatos) e MSD consultadas em 23/12/2026: gênero ausente nas duas. DIVERGENTE: porte_m — 6 m é o limite de cima do guia de plantio da Embrapa (2 a 6 m); o Plantas para o Futuro e o NParks dão até 8 m. DIVERGENTE: solo — o guia do Cerrado indica solo maldrenado fértil; o PPF Norte avisa que água em excesso apodrece a raiz de planta jovem; ficou só \"fértil\". Rega: NParks (Moderate Water); o PPF Norte (p. 651-652) diz que murcha com mais de três dias sem água. DIVERGENTE: luz — cresce também na sombra (guia do Cerrado: tolera), mas ramifica pouco. frutificacao_meses: meses de coleta de sementes no Cerrado. O guia do Cerrado marca uso alimentício sem dizer a parte nem o modo; por isso a ficha não diz que se come. \"Pimenta-de-macaco\" é o nome principal de outra ficha (Xylopia aromatica). Variedades: nada na biblioteca nem no RNC (só o registro da espécie, nº 24593)."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes e fotos conferidas. Mudou: poda saiu, porque a fonte fala de corte de colheita de folhas, não de poda de jardim. pets: sem_dados porque o Plantas para o Futuro Norte (p. 649 do PDF, citando Lainetti e Brito 1980) diz que as raízes são tóxicas, e o gênero tem espécies ricas em safrol; em sentido contrário, a avaliação de risco do Havaí não achou prova de toxicidade. Listas ASPCA (cães e gatos) e MSD consultadas em 23/12/2026: gênero ausente nas duas. DIVERGENTE: porte_m — 6 m é o limite de cima do guia de plantio da Embrapa (2 a 6 m); o Plantas para o Futuro e o NParks dão até 8 m. DIVERGENTE: solo — o guia do Cerrado indica solo maldrenado fértil; o PPF Norte avisa que água em excesso apodrece a raiz de planta jovem; ficou só \"fértil\". Rega: NParks (Moderate Water); o PPF Norte (p. 651-652) diz que murcha com mais de três dias sem água. DIVERGENTE: luz — cresce também na sombra (guia do Cerrado: tolera), mas ramifica pouco. frutificacao_meses: meses de coleta de sementes no Cerrado. O guia do Cerrado marca uso alimentício sem dizer a parte nem o modo; por isso a ficha não diz que se come. \"Pimenta-de-macaco\" é o nome principal de outra ficha (Xylopia aromatica). Variedades: nada na biblioteca nem no RNC (só o registro da espécie, nº 24593). | Completar (28/12/2026): borboletas, frutifera, floracao_meses, frutificacao_meses (corrigido), alertas (corrigido)."
 }

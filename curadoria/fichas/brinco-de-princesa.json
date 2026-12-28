@@ -212,20 +212,33 @@
     "confianca": "uma_fonte"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Apis mellifera (abelha-europeia, exótica)",
+      "Bombus brasiliensis (mamangava)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "archer-2021-fuchsia-itatiaia",
+        "local": "p. 6-7, Tabela 3 e texto: polinizadores de Fuchsia regia no Parque Nacional do Itatiaia"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": [
-      "beija-flores (Trochilidae)",
-      "Euphonia pectoralis (ferro-velho)",
-      "Tachyphonus coronatus (tiê-preto)",
-      "Turdus albicollis (sabiá-coleira)",
-      "Chiroxiphia caudata (tangará)",
-      "Carpornis cucullata (corocoxó)",
-      "Thraupis cyanoptera (sanhaço-de-encontro-azul)",
-      "Thraupis sayaca (sanhaço-cinzento)"
+      "Euphonia pectoralis (ferro-velho, come o fruto)",
+      "Tachyphonus coronatus (tiê-preto, come o fruto)",
+      "Turdus albicollis (sabiá-coleira, come o fruto)",
+      "Chiroxiphia caudata (tangará, come o fruto)",
+      "Carpornis cucullata (corocoxó, come o fruto)",
+      "Thraupis cyanoptera (sanhaço-de-encontro-azul, come o fruto)",
+      "Thraupis sayaca (sanhaço-cinzento, come o fruto)",
+      "Clytolaema rubricauda (beija-flor-rubi, visita a flor)",
+      "Leucochloris albicollis (beija-flor-de-papo-branco, visita a flor)",
+      "Colibri serrirostris (beija-flor-de-orelha-violeta, visita a flor)",
+      "Stephanoxis lalandi (beija-flor-de-topete, visita a flor)",
+      "Spinus magellanicus (pintassilgo, come o fruto)",
+      "Stephanophorus diadematus (sanhaço-frade, come o fruto)"
     ],
     "citacoes": [
       {
@@ -239,6 +252,10 @@
       {
         "fonte_id": "atlantic-frugivory",
         "local": "ATLANTIC_frugivory.csv (versão 2018_04_d18, repositório LEEClab/Atlantic_series), Plant_Species = Fuchsia regia: IDs 2239-2241 (Euphonia pectoralis, Tachyphonus coronatus; M.A. Pizo inéd.) e 7384-7389 (Turdus albicollis, Chiroxiphia caudata, Tachyphonus coronatus, Carpornis cucullata, Thraupis cyanoptera, Thraupis sayaca; Wesley et al. 2002, PE Intervales, SP); consultado em 22/12/2026"
+      },
+      {
+        "fonte_id": "archer-2021-fuchsia-itatiaia",
+        "local": "p. 6-7, Tabela 3 e texto: beija-flores polinizadores e aves vistas comendo frutos no Parque Nacional do Itatiaia"
       }
     ],
     "confianca": "confirmado"
@@ -263,8 +280,8 @@
     ],
     "confianca": "uma_fonte"
   },
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026: conferidos todos os campos nas fontes citadas — PPF Sul p. 764-767 (porte 0,4-2,5 m como arbusto, sol pleno, estaquia, jardim e vaso, beija-flores, hábitat de serra), RHS (1,5-2,5 m, sol/meia-sombra, solo fértil úmido e bem drenado, estacas), Iheringia 2014 (floração nov-mar no RS; plantas cultivadas de semente), Cidade Amiga da Fauna p. 39 e 97 (beija-flores, lista de trepadeiras), ATLANTIC-FRUGIVORY (9 registros, IDs 2239-2241 e 7384-7389, conferidos no CSV 2018_04_d18), ASPCA (Fuchsia spp. e F. triphylla nas listas de NÃO tóxicas para cães e gatos) e MSD (Fuchsia/Onagraceae ausentes); fotos conferidas (todas mostram a planta). Nenhum valor alterado. TIPO: mantido 'arbusto' (Flora: Arbusto e Liana; RHS: hábito arbustivo/pendente em cultivo; Iheringia p. 3: no RS ocorre preferencialmente como arbusto em bordas de mata), mas PPF p. 767 o recomenda como trepadeira ornamental que precisa de suporte e o manual Cidade Amiga da Fauna o lista em Trepadeiras. DIVERGENTE: porte_m — 2,5 m como arbusto (RHS, PPF), mas como trepadeira dentro da mata chega a 15-20 m (PPF p. 764). luz: sol_pleno nas duas fontes; meia_sombra só na RHS ('ambientes bem iluminados' do PPF não equivale a meia-sombra). floração: PPF p. 765 diz primavera e principalmente verão, mas também outono e inverno (sem meses); Iheringia diz nov-mar, ocasionalmente em outros meses. Alerta: Iheringia (PDF p. 3 e 5) registra as duas subespécies no RS desde quase o nível do mar (Torres, Montenegro) até 1.100-1.200 m; o texto do alerta diz 'em geral', compatível. frutifera: RHS diz que bagas de Fuchsia (gênero) são comestíveis mas pouco saborosas — mantido sem_dados. AMEAÇA: não consta da lista nacional (ameacadas.csv; constam F. alpestris VU e F. glazioviana EN, outras espécies). Iheringia 2014 (PDF p. 2): vulnerável na lista estadual do RS de 2002 (Decreto 42.099); a lista atual (Decreto 52.109/2014) não pôde ser conferida. INVASORA: busca rápida não achou registro de F. regia invasora fora da área natural (as Fuchsia invasoras citadas são F. magellanica e F. boliviana). Fotos vêm do nome aceito. Iheringia: flor-símbolo do RS pelo Decreto 38.400/1998.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/15209764, escolhida a olho entre as da ficha.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "revisão 22/12/2026: conferidos todos os campos nas fontes citadas — PPF Sul p. 764-767 (porte 0,4-2,5 m como arbusto, sol pleno, estaquia, jardim e vaso, beija-flores, hábitat de serra), RHS (1,5-2,5 m, sol/meia-sombra, solo fértil úmido e bem drenado, estacas), Iheringia 2014 (floração nov-mar no RS; plantas cultivadas de semente), Cidade Amiga da Fauna p. 39 e 97 (beija-flores, lista de trepadeiras), ATLANTIC-FRUGIVORY (9 registros, IDs 2239-2241 e 7384-7389, conferidos no CSV 2018_04_d18), ASPCA (Fuchsia spp. e F. triphylla nas listas de NÃO tóxicas para cães e gatos) e MSD (Fuchsia/Onagraceae ausentes); fotos conferidas (todas mostram a planta). Nenhum valor alterado. TIPO: mantido 'arbusto' (Flora: Arbusto e Liana; RHS: hábito arbustivo/pendente em cultivo; Iheringia p. 3: no RS ocorre preferencialmente como arbusto em bordas de mata), mas PPF p. 767 o recomenda como trepadeira ornamental que precisa de suporte e o manual Cidade Amiga da Fauna o lista em Trepadeiras. DIVERGENTE: porte_m — 2,5 m como arbusto (RHS, PPF), mas como trepadeira dentro da mata chega a 15-20 m (PPF p. 764). luz: sol_pleno nas duas fontes; meia_sombra só na RHS ('ambientes bem iluminados' do PPF não equivale a meia-sombra). floração: PPF p. 765 diz primavera e principalmente verão, mas também outono e inverno (sem meses); Iheringia diz nov-mar, ocasionalmente em outros meses. Alerta: Iheringia (PDF p. 3 e 5) registra as duas subespécies no RS desde quase o nível do mar (Torres, Montenegro) até 1.100-1.200 m; o texto do alerta diz 'em geral', compatível. frutifera: RHS diz que bagas de Fuchsia (gênero) são comestíveis mas pouco saborosas — mantido sem_dados. AMEAÇA: não consta da lista nacional (ameacadas.csv; constam F. alpestris VU e F. glazioviana EN, outras espécies). Iheringia 2014 (PDF p. 2): vulnerável na lista estadual do RS de 2002 (Decreto 42.099); a lista atual (Decreto 52.109/2014) não pôde ser conferida. INVASORA: busca rápida não achou registro de F. regia invasora fora da área natural (as Fuchsia invasoras citadas são F. magellanica e F. boliviana). Fotos vêm do nome aceito. Iheringia: flor-símbolo do RS pelo Decreto 38.400/1998.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/15209764, escolhida a olho entre as da ficha. | Completar (28/12/2026): abelhas, aves (corrigido).",
   "nomes_populares": [
     {
       "nome": "brinco-de-princesa-do-mato",

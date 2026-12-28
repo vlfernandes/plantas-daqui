@@ -165,9 +165,18 @@
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "museu-do-cerrado-frutos-atrativos",
+        "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce, com potencial para geleias, conservas, licores e xaropes"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 390, Usos: alimentício, medicinal"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "pets": {
     "valor": null,
@@ -213,13 +222,17 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não é o jenipapo comum, de comer. Um livro sobre o Pantanal diz que o fruto deste é bonito, mas tem péssimo sabor. Não achamos fonte que explique se é seguro comer."
+        "texto": "Não é o jenipapo comum. Come-se a polpa do fruto maduro, mas as fontes discordam do gosto: o Museu do Cerrado diz que é muito doce; um livro sobre o Pantanal, que tem péssimo sabor."
       }
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "p. 255 impressa (marcador 253 do texto), Utilização: fruto de aspecto atrativo, cor laranja, com péssimo sabor"
+      },
+      {
+        "fonte_id": "museu-do-cerrado-frutos-atrativos",
+        "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce"
       }
     ],
     "confianca": "uma_fonte"
@@ -271,6 +284,6 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: meses de flor (entraram maio a agosto, com menos registros) e texto do alerta. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. O livro do Pantanal põe a flor na época chuvosa, que concentra a maioria das etiquetas (outubro a março). Nome: a Flora dá 'genipapo-bravo'; usada a grafia atual, com j, que também está em etiquetas (UFPB 64487, IBGE 73158). Nome confirmado na Flora e em etiquetas de coletores diferentes; a Embrapa registra que 'jenipapo-bravo' também é nome do jenipapo comum no Pará. Luz: etiquetas de coletores diferentes também a chamam de heliófila (RB01612477, VIES 67206, HCF 43664); uma a chama de semi-ciófila (VIES 68764). Porte: o livro do Pantanal dá 1 a 4 m na natureza. DIVERGENTE: frutifera — a Embrapa Cerrados põe 'alimentício' entre os usos, sem dizer a parte nem como; o livro do Pantanal diz que o fruto tem péssimo sabor. Ficou sem_dados. Pets: Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Ficou sem_dados porque o livro do Pantanal diz que às vezes é suspeita de tóxica no planalto, embora nada conste contra ela e o gado a coma; em roedores, o extrato da folha teve baixa toxicidade (doi 10.1016/j.sjbs.2018.01.008). Mariposas: os dois trabalhos têm autores em comum (F. Amorim), por isso uma_fonte. Aves: o livro do Pantanal também diz que aves comem o fruto. Fruto o ano todo: o livro do Pantanal diz que frutos velhos ficam meses na planta; a semente é colhida em março e abril. Rega e vaso: nada achado. 'Olho-de-boi' e 'jenipapo-de-cavalo' também são nomes de outras plantas do site. Não consta em ameacadas.csv. No RNC só há registro da espécie. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: meses de flor (entraram maio a agosto, com menos registros) e texto do alerta. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. O livro do Pantanal põe a flor na época chuvosa, que concentra a maioria das etiquetas (outubro a março). Nome: a Flora dá 'genipapo-bravo'; usada a grafia atual, com j, que também está em etiquetas (UFPB 64487, IBGE 73158). Nome confirmado na Flora e em etiquetas de coletores diferentes; a Embrapa registra que 'jenipapo-bravo' também é nome do jenipapo comum no Pará. Luz: etiquetas de coletores diferentes também a chamam de heliófila (RB01612477, VIES 67206, HCF 43664); uma a chama de semi-ciófila (VIES 68764). Porte: o livro do Pantanal dá 1 a 4 m na natureza. DIVERGENTE: frutifera — a Embrapa Cerrados põe 'alimentício' entre os usos, sem dizer a parte nem como; o livro do Pantanal diz que o fruto tem péssimo sabor. Ficou sem_dados. Pets: Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Ficou sem_dados porque o livro do Pantanal diz que às vezes é suspeita de tóxica no planalto, embora nada conste contra ela e o gado a coma; em roedores, o extrato da folha teve baixa toxicidade (doi 10.1016/j.sjbs.2018.01.008). Mariposas: os dois trabalhos têm autores em comum (F. Amorim), por isso uma_fonte. Aves: o livro do Pantanal também diz que aves comem o fruto. Fruto o ano todo: o livro do Pantanal diz que frutos velhos ficam meses na planta; a semente é colhida em março e abril. Rega e vaso: nada achado. 'Olho-de-boi' e 'jenipapo-de-cavalo' também são nomes de outras plantas do site. Não consta em ameacadas.csv. No RNC só há registro da espécie. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas. | Completar (28/12/2026): frutifera, alertas (corrigido)."
 }

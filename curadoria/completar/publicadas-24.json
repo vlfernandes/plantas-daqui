@@ -1,0 +1,800 @@
+{
+ "propostas": [
+  {
+   "slug": "vassoura-vermelha",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "havai-ctahr-plantas-para-lei",
+     "local": "p. 6-7: cultivo em recipientes: sim, a partir de 2 galões; também usada como arbusto e cerca"
+    },
+    {
+     "fonte_id": "plantpono-dodonaea-viscosa",
+     "local": "Characteristics: planta de vaso e cerca viva"
+    },
+    {
+     "fonte_id": "poa-smamus-ornamentais-logradouros-2024",
+     "local": "p. 9, tabela de espaçamento: maciços, 80 a 100 cm entre mudas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "adaptation to growing in containers: yes, 2-gallon tubs or larger",
+   "nota": "As duas fontes que falam de vaso são do Havaí, onde a espécie também é nativa.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "vassoura-vermelha",
+   "campo": "frutifera",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-dodonaea-viscosa",
+     "local": "Characteristics: não comestível; tóxica para pessoas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Non-edible. Toxic to humans.",
+   "nota": "A ficha já traz o aviso de fruto venenoso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "vassoura-vermelha",
+   "campo": "rega_quando",
+   "valor": "Regue pouco ou moderado no começo e diminua depois que a planta pegar.",
+   "citacoes": [
+    {
+     "fonte_id": "havai-ctahr-jardim-polinizadores",
+     "local": "p. 1, Dodonaea viscosa, Moisture: rega moderada a leve, menor depois de estabelecida"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Moisture: moderate to light watering, reduce once plants are established",
+   "nota": "Fonte do Havaí.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "hamelia",
+   "campo": "abelhas",
+   "valor": [
+    "Apis mellifera (abelha-europeia, exótica; vista na Costa Rica)",
+    "Trigona fulviventris (vista na Costa Rica)",
+    "Trigona corvina (vista na Costa Rica)",
+    "Partamona orizabaensis (vista na Costa Rica)",
+    "Tetragonisca angustula (jataí; vista na Costa Rica)",
+    "Bombus pullatus (vista na Costa Rica)",
+    "Exaerete frontalis (vista na Costa Rica)",
+    "Euglossa viridissima (vista na Costa Rica)",
+    "Euglossa sp. (vista na Costa Rica)",
+    "Ceratina sp. (vista na Costa Rica)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "peters-2009-tese-hamelia-abelhas",
+     "local": "p. 93 impressa (p. 105 do PDF), Tabela 3.1: abelhas coletadas nas flores de Hamelia patens no vale de San Luis, Costa Rica"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Identified bee species collected from flowers of Hamelia patens",
+   "nota": "Estudo na Costa Rica: parte das espécies não ocorre no Brasil. O revisor decide se corta a lista.",
+   "revisao": "corrigida",
+   "motivo": "Lugar do estudo dito em cada nome; saiu Halictidae, que é só família."
+  },
+  {
+   "slug": "hamelia",
+   "campo": "rega_quando",
+   "valor": "Regue com regularidade até a muda pegar; em vaso, ela pede mais água.",
+   "citacoes": [
+    {
+     "fonte_id": "ufl-gardening-solutions-firebush",
+     "local": "cultivo: regar com regularidade até a planta se estabelecer"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-hamelia-patens",
+     "local": "Description: em recipiente, precisa de mais água"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "will do best if it is watered regularly until it is established / If grown in a container, it will require additional water",
+   "nota": "Cada fonte sustenta metade da frase; as duas são dos EUA.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guarana",
+   "campo": "aves",
+   "valor": [
+    "Ramphastos spp. (tucanos, comem o fruto)",
+    "Penelope spp. (jacus, comem o fruto)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-hpwra-paullinia-cupana",
+     "local": "p. 13 do PDF, itens 706-707, citando Baumann e outros (1995): tucanos e jacus engolem as sementes com o arilo e depois as regurgitam"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "large birds such as toucans (Ramphastos spp.) and guans (Penelope spp.) have been reported to gulp guarana seeds",
+   "nota": "A fonte só dá o gênero.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guarana",
+   "campo": "borboletas",
+   "valor": [
+    "Thecla syedra (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Paullinia cupana: registro 44313, Thecla syedra (Lycaenidae), Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Thecla syedra, Lycaenidae, Paullinia cupana, Brazil",
+   "nota": "Nome do gênero como está na base; pode ter mudado.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "brinco-de-princesa",
+   "campo": "abelhas",
+   "valor": [
+    "Apis mellifera (abelha-europeia, exótica)",
+    "Bombus brasiliensis (mamangava)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "archer-2021-fuchsia-itatiaia",
+     "local": "p. 6-7, Tabela 3 e texto: polinizadores de Fuchsia regia no Parque Nacional do Itatiaia"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "to a lesser extent, bees of A. mellifera and B. brasiliensis pollinated the remainder",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "brinco-de-princesa",
+   "campo": "poda",
+   "valor": "drastica",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-fuchsia-regia",
+     "local": "Pruning: grupo de poda 6"
+    },
+    {
+     "fonte_id": "rhs-grupos-de-poda",
+     "local": "Pruning group 6: podar no começo ou meio da primavera; cita Fuchsia"
+    },
+    {
+     "fonte_id": "rhs-poda-arbustos-flor-de-verao",
+     "local": "cortar os ramos do ano anterior até 1 ou 2 gemas da estrutura velha; Fuchsia pode precisar de corte quase rente ao chão"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "cut back the previous year's flowering stems to within one or two buds / Fuchsia may need cutting back to near ground level",
+   "nota": "A página da espécie só dá o número do grupo; a intensidade vem do guia do grupo, que cita o gênero. Inverno britânico: o corte rente ao chão pode ser por causa do frio.",
+   "revisao": "recusada",
+   "motivo": "A página da espécie só dá o número do grupo; o corte forte vem de guia que cita só o gênero e trata do inverno britânico."
+  },
+  {
+   "slug": "sarandi",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "poa-smamus-ornamentais-logradouros-2024",
+     "local": "p. 9, tabela de espaçamento: arbusto para maciços, 100 cm entre mudas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Sarandi, Phyllanthus sellowianus, arbusto, maciços, 100 cm entre mudas",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "marmelada-de-bezerro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "castro-cardoso-2021-alibertia",
+     "local": "p. 181: ornamental em parques e jardins"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "uso ornamental em parques e jardins",
+   "nota": "Página lida na revisão de 21/12/2026, segundo as notas da ficha; hoje o PDF não abriu. A fonte não fala de vaso.",
+   "revisao": "recusada",
+   "motivo": "Não abriu: o PDF do artigo devolve erro 500, e a página do resumo não fala de parque nem de jardim."
+  },
+  {
+   "slug": "marmelada-de-bezerro",
+   "campo": "rega_quando",
+   "valor": "Regue a muda até ela pegar.",
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-alibertia-edulis",
+     "local": "Characteristics: precisa de água até se estabelecer"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Requires water until established",
+   "nota": "Fonte do Havaí.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pimenta-longa",
+   "campo": "borboletas",
+   "valor": [
+    "Heraclides thoas (caixão-de-defunto; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "graca-2014-heraclides-thoas",
+     "local": "p. 521: ovos coletados em folhas de Piper aduncum em Belém; lagartas criadas com as folhas"
+    },
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Piper aduncum: registro 94062, Papilio thoas, nas folhas, Brasil"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Piper aduncum was the preferred host plant",
+   "nota": "A HOSTS usa o nome antigo, Papilio thoas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pimenta-longa",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium, Utilização: fruto comestível quando bem maduro"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 423 do PDF: Piper angustifolium Ruiz & Pav. é sinônimo de Piper aduncum"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 746, Usos: alimentício"
+    },
+    {
+     "fonte_id": "useful-tropical-plants-piper-aduncum",
+     "local": "Edible Uses: frutos usados como tempero; pretos e maduros, seriam muito doces (compilação)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Fruto comestível, quando bem maduro, senão trava a boca",
+   "nota": "A Flora do Brasil leva Piper angustifolium Ruiz & Pav. a Piper aduncum (FB86560). O livro do Pantanal cita P. aduncum à parte, entre \"outras espécies\", mas pelo nome é a mesma. O guia do Cerrado só diz \"alimentício\", sem a parte.",
+   "revisao": "corrigida",
+   "motivo": "Parte e modo ditos: o fruto bem maduro. Entrou uma segunda fonte com o nome aceito; o aviso muda junto (ver erros_vistos)."
+  },
+  {
+   "slug": "pimenta-longa",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium: espiga com flor e fruto de agosto a fevereiro"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 423 do PDF: Piper angustifolium Ruiz & Pav. é sinônimo de Piper aduncum"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "espiga com flor e fruto ago-fev",
+   "nota": "O livro usa o sinônimo e junta flor e fruto na mesma época.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pimenta-longa",
+   "campo": "rega_quando",
+   "valor": "Não deixe passar mais de três dias sem água; na planta jovem, não exagere.",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 651-652 do PDF: sem água por mais de três dias, perde folhas; excesso apodrece a raiz da planta jovem"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Na ausência de água, por período acima de três dias, as plantas desidratam e perdem as folhas",
+   "nota": "Vem de plantio na Amazônia; descreve a reação da planta, não uma rega de lavoura. O revisor decide.",
+   "revisao": "recusada",
+   "motivo": "Vem de experimento de cultivo em campo: descreve a reação da planta à seca e não diz quando regar em casa."
+  },
+  {
+   "slug": "caapeba",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 678, Ornamental: raramente usada como ornamental; cultivo em jardins ligado ao uso medicinal"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "o cultivo em jardins é associado ao uso medicinal da espécie",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "caapeba",
+   "campo": "borboletas",
+   "valor": [
+    "Heraclides thoas (caixão-de-defunto; a lagarta come as folhas)",
+    "Heraclides hectorides (a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Piper umbellatum: registros 94051 (Papilio thoas brasiliensis) e 93215 (Papilio hectorides), nas folhas, Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Papilio thoas brasiliensis / Papilio hectorides, on leaves, Piper umbellatum, Brazil",
+   "nota": "A base usa o nome antigo do gênero, Papilio.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "araca-guineense",
+   "campo": "borboletas",
+   "valor": [
+    "Euselasia apisaon (a lagarta come a planta)",
+    "Pyrrhopyge charybdis (a lagarta come a planta)",
+    "Pyrrhopyge phidias (a lagarta come a planta)",
+    "Phocides palemon (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Psidium guineense: registros HOSTS 40456, 32359, 32364 e 32036, todos do Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Euselasia apisaon, Pyrrhopyge charybdis, Pyrrhopyge phidias, Phocides palemon; Psidium guineense, Brazil",
+   "nota": "Nomes como estão na base; alguns podem ter mudado. As mariposas da base ficaram fora.",
+   "revisao": "corrigida",
+   "motivo": "O número citado era o interno da base; trocado pelo código HOSTS."
+  },
+  {
+   "slug": "jenipapo-bravo",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "museu-do-cerrado-frutos-atrativos",
+     "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce, com potencial para geleias, conservas, licores e xaropes"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 390, Usos: alimentício, medicinal"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "its flavour is very sweet, with potential for jellies, preserves, liqueurs, and syrups",
+   "nota": "O livro do Pantanal diz que o fruto tem péssimo sabor e que a planta às vezes é suspeita de tóxica no planalto, sem nada que conste contra ela. Busca própria: nenhum caso de intoxicação achado. O aviso muda junto (ver erros_vistos).",
+   "revisao": "corrigida",
+   "motivo": "Uma fonte só: Marcelo Kuhlmann é autor dos dois trabalhos. As duas opiniões são sobre Tocoyena formosa; péssimo sabor não é o mesmo que não comestível."
+  },
+  {
+   "slug": "amor-dobrado",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 1394 do PDF: qualidades ornamentais para arborização de parques e jardins"
+    },
+    {
+     "fonte_id": "useful-tropical-plants-warszewiczia-coccinea",
+     "local": "introdução: plantada em jardins e usada em paisagismo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "grandes qualidades ornamentais, especialmente para a arborização urbana de parques e jardins",
+   "nota": "Nenhuma das duas fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amor-dobrado",
+   "campo": "solo",
+   "valor": [
+    "úmido",
+    "fértil",
+    "argiloso"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "useful-tropical-plants-warszewiczia-coccinea",
+     "local": "Cultivation Details: prefere solo úmido, fértil e argiloso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefers a moist, fertile, clayey soil",
+   "nota": "Último recurso. Antes: Plantas para o Futuro Norte (só habitat), Duncan 2007, RHS (sem dados) e NParks (recusou acesso).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amor-dobrado",
+   "campo": "aves",
+   "valor": [
+    "Trochilidae (beija-flores, visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "useful-tropical-plants-warszewiczia-coccinea",
+     "local": "Pollinators: beija-flores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pollinators: Hummingbirds",
+   "nota": "Último recurso; só a família. Plantas para o Futuro Norte fala em pólen levado por aves, sem nome. Duncan 2007 e RHS não ajudam.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amor-dobrado",
+   "campo": "borboletas",
+   "valor": [
+    "Adelpha cocala (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Warszewiczia coccinea: registro 78630, Adelpha cocala, região neotropical"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Adelpha cocala, Nymphalidae, Warszewiczia coccinea, Neotropical",
+   "nota": "A base não dá o país, mas a borboleta ocorre no Brasil: coleção da Universidade Federal de Rondônia (Silva et al. 2020, RBCA 9(3)) e lista do Cristalino, MT (Biota Neotropica).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-amargoso",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-quassia-amara",
+     "local": "Landscape Uses: parques e jardins, jardins pequenos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Landscape Uses: Parks & Gardens, Small Gardens",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-amargoso",
+   "campo": "borboletas",
+   "valor": [
+    "Bungalotis diophorus (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Quassia amara: registro HOSTS 30307, Bungalotis diophorus (Hesperiidae), Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Bungalotis diophorus, Hesperiidae, Quassia amara, Brazil",
+   "nota": "Nome como está na base.",
+   "revisao": "corrigida",
+   "motivo": "O número citado era o interno da base; trocado pelo código HOSTS."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "vassoura-vermelha",
+   "campos": [
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "CTAHR, Plant Pono, HOSTS e web: a única borboleta (Udara blackburni) só existe no Havaí; no Brasil, a HOSTS só traz uma mariposa; tóxica para pessoas, sem fonte para cães e gatos"
+  },
+  {
+   "slug": "guarana",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao"
+   ],
+   "onde": "embrapa fora do ar: Fisiologia do guaranazeiro (alice, doc 1157530); a tese da UFRB só fala de irrigação de lavoura nos veranicos"
+  },
+  {
+   "slug": "brinco-de-princesa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "frutificacao_meses",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "RHS, Plantas para o Futuro Sul, Iheringia 2021 e HOSTS: fruto comestível só para o gênero; frutos sem meses; duas borboletas ou mariposas nas flores, sem nome"
+  },
+  {
+   "slug": "sarandi",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web, HOSTS e folheto do governo do Uruguai (flor de setembro a dezembro, fruto de novembro a março): nada sobre estes campos"
+  },
+  {
+   "slug": "marmelada-de-bezerro",
+   "campos": [
+    "rega",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "Plant Pono, Useful Tropical Plants e HOSTS: a HOSTS traz Adelpha phliassa e A. basiloides só como 'Neotropical', sem país; não confirmei que ocorram no Brasil"
+  },
+  {
+   "slug": "pimenta-longa",
+   "campos": [
+    "vaso_ou_chao",
+    "poda",
+    "pets"
+   ],
+   "onde": "embrapa fora do ar: tensão de água no solo em pimenta-de-macaco (doc 1097921), útil para a rega; vaso, poda e pets: nada na web"
+  },
+  {
+   "slug": "caapeba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "Revista Fitos 2010, Plantas para o Futuro Sul e web: só habitat úmido e insetos sem nome. Frutífera não foi proposta, por decisão já tomada"
+  },
+  {
+   "slug": "camu-camu",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "embrapa fora do ar: doc 1160495 (5274.pdf). Revista Chapingo 2020 (Roraima) e Villachica 1996 só dão irrigação e plantio de lavoura; HOSTS sem registro"
+  },
+  {
+   "slug": "araca-rasteiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web, Useful Tropical Plants e HOSTS (Psidium firmum, P. grandifolium, P. australe): nada da espécie"
+  },
+  {
+   "slug": "araca-guineense",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "pets",
+    "aves"
+   ],
+   "onde": "web, Plant Pono, UFV e Unesp: aves só para a goiabeira (P. guajava); rega só de pomar irrigado"
+  },
+  {
+   "slug": "grandiuva-d-anta",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "web, Useful Tropical Plants e artigos de Psychotria nuda: só ecologia na mata"
+  },
+  {
+   "slug": "jenipapo-bravo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "abelhas"
+   ],
+   "onde": "web, artigos de polinização de Tocoyena formosa e HOSTS: flor de mariposa; nenhuma abelha com nome"
+  },
+  {
+   "slug": "amor-dobrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda"
+   ],
+   "onde": "NParks (contraditório nas notas da ficha; recusou acesso hoje), RHS e Duncan 2007: nada; só lojas falam de rega e poda"
+  },
+  {
+   "slug": "pau-amargoso",
+   "campos": [
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "RHS, Useful Tropical Plants e Lankesteriana: só corte de colheita e poda da muda no transplante"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "brinco-de-princesa",
+   "campo": "aves",
+   "problema": "Lista incompleta: o estudo do Itatiaia identifica quatro beija-flores nas flores e mais duas aves que comem o fruto.",
+   "fonte": "archer-2021-fuchsia-itatiaia",
+   "valor": [
+    "Euphonia pectoralis (ferro-velho, come o fruto)",
+    "Tachyphonus coronatus (tiê-preto, come o fruto)",
+    "Turdus albicollis (sabiá-coleira, come o fruto)",
+    "Chiroxiphia caudata (tangará, come o fruto)",
+    "Carpornis cucullata (corocoxó, come o fruto)",
+    "Thraupis cyanoptera (sanhaço-de-encontro-azul, come o fruto)",
+    "Thraupis sayaca (sanhaço-cinzento, come o fruto)",
+    "Clytolaema rubricauda (beija-flor-rubi, visita a flor)",
+    "Leucochloris albicollis (beija-flor-de-papo-branco, visita a flor)",
+    "Colibri serrirostris (beija-flor-de-orelha-violeta, visita a flor)",
+    "Stephanoxis lalandi (beija-flor-de-topete, visita a flor)",
+    "Spinus magellanicus (pintassilgo, come o fruto)",
+    "Stephanophorus diadematus (sanhaço-frade, come o fruto)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sp-cidade-amiga-fauna",
+     "local": "PDF p. 97, apêndice, Trepadeiras: Fuchsia regia (brinco-de-princesa), grupo de fauna mais atraído: beija-flores; e PDF p. 39: flores de Fuchsia regia como exemplo de flor tubular visitada por beija-flores"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 766: 'as flores são bastante procuradas por beija-flores'; flores ornitofílicas e baga ornitocórica (p. 764)"
+    },
+    {
+     "fonte_id": "atlantic-frugivory",
+     "local": "ATLANTIC_frugivory.csv (versão 2018_04_d18, repositório LEEClab/Atlantic_series), Plant_Species = Fuchsia regia: IDs 2239-2241 (Euphonia pectoralis, Tachyphonus coronatus; M.A. Pizo inéd.) e 7384-7389 (Turdus albicollis, Chiroxiphia caudata, Tachyphonus coronatus, Carpornis cucullata, Thraupis cyanoptera, Thraupis sayaca; Wesley et al. 2002, PE Intervales, SP); consultado em 22/12/2026"
+    },
+    {
+     "fonte_id": "archer-2021-fuchsia-itatiaia",
+     "local": "p. 6-7, Tabela 3 e texto: beija-flores polinizadores e aves vistas comendo frutos no Parque Nacional do Itatiaia"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "pimenta-longa",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam os meses do Pantanal: o livro dá espiga com flor e fruto de agosto a fevereiro.",
+   "fonte": "embrapa-plantas-do-pantanal-1994",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 827 do PDF, tabela de atributos: coleta de sementes de dezembro a junho (Cerrado)"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium: espiga com flor e fruto de agosto a fevereiro"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 423 do PDF: Piper angustifolium Ruiz & Pav. é sinônimo de Piper aduncum"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "jenipapo-bravo",
+   "campo": "alertas",
+   "problema": "O aviso diz que não há fonte sobre comer o fruto; o Museu do Cerrado o apresenta entre os frutos comestíveis do Cerrado.",
+   "fonte": "museu-do-cerrado-frutos-atrativos",
+   "valor": [
+    {
+     "tipo": "outro",
+     "texto": "Não é o jenipapo comum. Come-se a polpa do fruto maduro, mas as fontes discordam do gosto: o Museu do Cerrado diz que é muito doce; um livro sobre o Pantanal, que tem péssimo sabor."
+    }
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 255 impressa (marcador 253 do texto), Utilização: fruto de aspecto atrativo, cor laranja, com péssimo sabor"
+    },
+    {
+     "fonte_id": "museu-do-cerrado-frutos-atrativos",
+     "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "pimenta-longa",
+   "campo": "alertas",
+   "problema": "Com frutifera = true, o aviso tem de dizer que só se come o fruto bem maduro e que a raiz é tóxica também para quem come. Item posto na revisão.",
+   "fonte": "embrapa-plantas-do-pantanal-1994",
+   "valor": [
+    {
+     "tipo": "outro",
+     "texto": "Pode tomar conta do terreno: nasce sozinha em área aberta, cresce rápido e não deixa outras plantas crescerem em volta."
+    },
+    {
+     "tipo": "invasora_fora_da_area",
+     "texto": "É invasora em ilhas do Pacífico, como Fiji."
+    },
+    {
+     "tipo": "outro",
+     "texto": "Não coma nem use a raiz: há registro de que é tóxica. A planta tem uso popular como remédio.",
+     "para": [
+      "pessoas",
+      "remedio"
+     ]
+    },
+    {
+     "tipo": "outro",
+     "texto": "O fruto só se come bem maduro; antes disso, trava a boca."
+    }
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 649 do PDF, Uso econômico (uso popular; raízes com propriedades tóxicas) e p. 651 do PDF (invasora no próprio habitat)"
+    },
+    {
+     "fonte_id": "gisd-piper-aduncum",
+     "local": "Habitat: erva daninha agressiva em Fiji"
+    },
+    {
+     "fonte_id": "plantpono-hpwra-piper-aduncum",
+     "local": "avaliação de 15/07/2003: High Risk, 18 pontos"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 237 impressa (p. 235 do PDF), Piper angustifolium, Utilização: fruto comestível quando bem maduro, senão trava a boca"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}
