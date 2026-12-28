@@ -1,0 +1,638 @@
+{
+ "propostas": [
+  {
+   "slug": "maranta-cascavel",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida, sem encharcar.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-insignis",
+     "local": "Description: regar com regularidade para manter o solo úmido, não encharcado; excesso de rega apodrece a raiz (dentro de casa, EUA)"
+    },
+    {
+     "fonte_id": "nparks-goeppertia-insignis",
+     "local": "Cultivation: solo fértil, bem drenado e mantido úmido (Singapura; como Calathea lancifolia)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Water regularly to keep soils moist (but not wet); reduce watering when plant growth slows down.",
+   "nota": "A fonte fala em regar menos no inverno, \"quando o crescimento diminui\"; ficou só o crescimento, sem a estação.",
+   "revisao": "corrigida",
+   "motivo": "\"Se a planta parar de crescer\" não está na fonte, que fala do inverno: saiu. A frase da RHS é a mesma em todas as calateias do site: saiu. Entrou o NParks, que diz o mesmo da espécie."
+  },
+  {
+   "slug": "goeppertia-majestica",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida, sem encharcar e sem deixar secar.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-majestica",
+     "local": "Description: regar com regularidade para manter o solo úmido, não encharcado; Problems: não tolera solo encharcado nem seco (dentro de casa, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water regularly to keep soils moist (but not wet); reduce watering when plant growth slows down.",
+   "nota": "A fonte fala em regar menos no inverno, \"quando o crescimento diminui\"; ficou só o crescimento, sem a estação.",
+   "revisao": "corrigida",
+   "motivo": "\"Se a planta parar de crescer\" não está na fonte, que fala do inverno: saiu. A frase da RHS é a mesma em todas as calateias do site: saiu. Com uma fonte só, uma_fonte. A mesma página diz que a planta não tolera solo seco nem encharcado."
+  },
+  {
+   "slug": "goeppertia-micans",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida, sem encharcar.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-micans",
+     "local": "Description: regar com regularidade para manter o solo úmido, não encharcado; Problems: excesso de rega apodrece a raiz (dentro de casa, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water regularly to keep soils moist but not wet; reduce watering when plant growth slows down.",
+   "nota": "A fonte fala em regar menos no inverno, \"quando o crescimento diminui\"; ficou só o crescimento, sem a estação.",
+   "revisao": "corrigida",
+   "motivo": "\"Se a planta parar de crescer\" não está na fonte, que fala do inverno: saiu. O resto está na página da espécie."
+  },
+  {
+   "slug": "goeppertia-lietzei",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida, sem encharcar. Folha enrolada pode ser falta de água ou ar seco.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-lietzei",
+     "local": "Description: umidade constante e mistura bem drenada; Problems: excesso de rega apodrece a raiz; folhas enroladas podem vir de falta de água ou de ar seco (dentro de casa, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Provide consistent moisture; curling of the leaves can result from lack of water or low humidity.",
+   "revisao": "corrigida",
+   "motivo": "A fonte diz umidade constante, não \"levemente\"; entrou o aviso de não encharcar, que está na mesma página."
+  },
+  {
+   "slug": "goeppertia-roseopicta",
+   "campo": "rega_quando",
+   "valor": "Regue para a terra ficar úmida, sem encharcar. Folha enrolada pode ser falta de água ou ar seco.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-roseopicta",
+     "local": "Description: solo úmido, sem encharcar; folhas enroladas vêm de ar seco ou pouca rega (dentro de casa, EUA)"
+    },
+    {
+     "fonte_id": "mobot-goeppertia-roseopicta",
+     "local": "Culture: regar com regularidade para manter o solo úmido, não encharcado, enquanto a planta cresce"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water regularly to keep soils moist (but not wet); curling results from low humidity or inadequate watering.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo. A folha enrolada só está na NC State, e a rega da NC State nas calateias repete o texto do Missouri: uma_fonte."
+  },
+  {
+   "slug": "calateia-zebra",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida, sem encharcar. Quando falta água, as folhas enrolam.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-zebrina",
+     "local": "Description: solo úmido, sem excesso de rega; folhas enroladas vêm de falta de água ou ar seco (dentro de casa, EUA)"
+    },
+    {
+     "fonte_id": "nparks-goeppertia-zebrina",
+     "local": "Plant Morphology: com falta de água, as folhas enrolam (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The soil needs to be moist, but avoid overwatering; when under drought stress, leaves curl up.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo. O NParks só confirma a folha enrolada, não a terra úmida sem encharcar: uma_fonte."
+  },
+  {
+   "slug": "maranta",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida, sem encharcar, enquanto a planta estiver crescendo.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-maranta-leuconeura",
+     "local": "Description: manter o substrato úmido por igual em toda a época de crescimento; menos água no inverno (EUA)"
+    },
+    {
+     "fonte_id": "mobot-maranta-leuconeura",
+     "local": "Culture: manter o solo sempre úmido na época de crescimento e reduzir do outono ao fim do inverno; solo bem drenado (EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Keep potting soil evenly moist throughout the growing season.",
+   "nota": "As duas mandam regar menos no inverno; a estação ficou de fora por ser fonte de clima frio.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo. A página da NC State repete trechos da do Missouri: contam como uma fonte."
+  },
+  {
+   "slug": "goeppertia-loeseneri",
+   "campo": "rega_quando",
+   "valor": "Não deixe a terra secar: ela deve ficar sempre úmida, mas sem encharcar.",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-goeppertia-loeseneri",
+     "local": "Cultivation: cresce melhor em solo sempre úmido e bem drenado (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Grows best in consistently moist, but well-drained soils.",
+   "revisao": "aprovada",
+   "motivo": "Texto escrito para a espécie, não o campo padrão do site."
+  },
+  {
+   "slug": "caete-bravo",
+   "campo": "rega_quando",
+   "valor": "Regue antes de a terra secar: a planta não aguenta solo seco.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-stromanthe-thalia",
+     "local": "Description: não tolera solo seco; prefere solo úmido e bem drenado (EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "It is intolerant of dry soils.",
+   "nota": "A RHS manda regar bastante enquanto ela cresce, o que combina, mas não diz quando.",
+   "revisao": "aprovada",
+   "motivo": "Texto da página da espécie."
+  },
+  {
+   "slug": "caete",
+   "campo": "rega_quando",
+   "valor": "Nunca deixe a terra secar: ela deve ficar sempre molhada.",
+   "citacoes": [
+    {
+     "fonte_id": "fnps-thalia-geniculata",
+     "local": "Moisture Tolerance: de aquática a solo sempre molhado (Flórida)"
+    },
+    {
+     "fonte_id": "fwf-thalia-geniculata",
+     "local": "Soil: molhado; Garden tips: vai bem em lugar muito molhado, até com água parada (Flórida)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Can be grown in moist soil or water up to 25 cm deep.",
+   "nota": "Planta de brejo: a frase diz a água de que ela precisa, não a hora de regar.",
+   "revisao": "corrigida",
+   "motivo": "Os 25 cm são profundidade de plantio, não rega, e convidam a deixar água parada; a PROTA diz só solo úmido. Ficou o que as duas fontes da Flórida dizem."
+  },
+  {
+   "slug": "goeppertia-roseopicta",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-goeppertia-roseopicta-dottie",
+     "local": "página da cultivar 'Dottie', Plant Growth Rate: Moderate (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant Growth Rate: Moderate",
+   "nota": "A página é da cultivar; as páginas da espécie (NC State, RHS e Missouri) não dão a velocidade.",
+   "revisao": "recusada",
+   "motivo": "Só a página da cultivar 'Dottie' diz isso; a da 'Cynthia', no mesmo site, não informa, e a RHS dá 5 a 10 anos até o tamanho final da espécie. A revisão de 24/12/2026 já tinha deixado vazio com essa página aberta."
+  },
+  {
+   "slug": "goeppertia-villosa",
+   "campo": "abelhas",
+   "valor": [
+    "Eufrisea cf. mussitans (abelha-das-orquídeas)",
+    "Exaerete smaragdina (abelha-das-orquídeas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "teixeira-2005-marantaceae-tapacura",
+     "local": "p. 80 impressa (PDF p. 81), Tabela 2, coluna Calathea villosa: as duas polinizam as flores, a primeira com muita frequência; p. 51 (PDF p. 52)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Eufrisea cf. mussitans PO (MF); Exaerete smaragdina PO (F)",
+   "nota": "Eulaema bombiformis aparece no texto para as duas Calathea, mas na tabela só para C. pernambucica: ficou de fora.",
+   "revisao": "aprovada",
+   "motivo": "Tabela e texto conferidos."
+  },
+  {
+   "slug": "goeppertia-villosa",
+   "campo": "aves",
+   "valor": [
+    "Phaethornis ruber (rabo-branco-rubro; tenta tirar o néctar da flor, raras vezes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "teixeira-2005-marantaceae-tapacura",
+     "local": "p. 80 impressa (PDF p. 81), Tabela 2, coluna Calathea villosa: pilhador, raro; p. 52 (PDF p. 53) e p. 59 (PDF p. 60)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Phaethornis ruber PI (R); tentou pilhar pela base do tubo floral, sem sucesso",
+   "nota": "Dado fraco: a p. 59 diz que ele tentou em duas ocasiões, sem sucesso. O nome popular não está na tese. Borboletas: a tabela não registra nenhuma nesta espécie.",
+   "revisao": "recusada",
+   "motivo": "O beija-flor só tentou tirar néctar, em duas ocasiões e sem sucesso (p. 59): a planta não o alimenta."
+  },
+  {
+   "slug": "goeppertia-micans",
+   "campo": "abelhas",
+   "valor": [
+    "Melipona sp.",
+    "abelhas-das-orquídeas (tribo Euglossini; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "teixeira-2005-marantaceae-tapacura",
+     "local": "p. 26 impressa (PDF p. 27), tabela de polinizadores, Calathea micans: abelhas Euglossini e Melipona (Costa Rica e México; cita Kress e Beach 1994 e Kennedy 2000)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "C. micans: Costa Rica, México; Abelhas Euglossini, Melipona; Cleistogamia obrigatória",
+   "nota": "Lido na tabela da tese, não nos artigos originais. A mesma linha diz que a flor se fecunda fechada (Kennedy 2000), o que não combina com visita de abelha: conferir.",
+   "revisao": "recusada",
+   "motivo": "Segunda mão (tabela de revisão de uma tese), dado da Costa Rica e do México, e a mesma linha diz que a flor se fecunda sempre fechada, o que contradiz a visita de abelhas."
+  },
+  {
+   "slug": "calateia-zebra",
+   "campo": "borboletas",
+   "valor": [
+    "Caligo beltrao (borboleta-coruja; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "registro 79900: lagarta de Caligo beltrao em Calathea zebrina, região neotropical"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Caligo beltrao, Nymphalidae, Neotropical, Calathea zebrina",
+   "nota": "O banco não dá o país nem o nome popular. O texto entre parênteses explica o uso, que é o da base: planta de que a lagarta se alimenta.",
+   "revisao": "aprovada",
+   "motivo": "Registro 79900 conferido na base."
+  },
+  {
+   "slug": "batata-d-agua",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (vistas com frequência na planta; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-1086979977-nymphaea-amazonum",
+     "local": "etiqueta nº 15 (Piauí, janeiro de 2006): erva aquática, flor branca, presença frequente de abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Erva aquática; flor branca; frequente presença de abelhas.",
+   "nota": "Uma só etiqueta, que não diz se as abelhas estavam na flor. Quem poliniza é besouro (Cyclocephala), que não tem campo na ficha.",
+   "revisao": "recusada",
+   "motivo": "Uma etiqueta só não basta para bichos, e ela não dá espécie nem diz que as abelhas estavam na flor."
+  },
+  {
+   "slug": "caete",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-thalia-geniculata",
+     "local": "coletas com frutos, muitos ainda verdes, em março (Santos, MS; Neves, RS), abril (Sossai, ES; Conceição, MS), maio (Martinelli e Faria, MT), junho (V. J. Pott, Soares e Costa, MS; Rosa, MA), julho (Caxambú, MS; Luceño, PI) e agosto (Rocha, PA; Ferreira, PB; Sanches, MS; Andersson, BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com \"frutos verdes\", \"frutos imaturos\" ou \"fruto marrom\" de março a agosto",
+   "nota": "Dois coletores ou mais em cada mês. Fora da época ficaram fevereiro, setembro e outubro (um coletor cada) e novembro e dezembro (dois cada, a maioria do Nordeste). Muitos frutos eram imaturos.",
+   "revisao": "corrigida",
+   "motivo": "Meses mantidos na recontagem. Harley saiu: a mesma etiqueta aparece com duas datas (4/4 e 4/7/1996)."
+  },
+  {
+   "slug": "ludwigia-sedioides",
+   "campo": "frutificacao_meses",
+   "valor": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-ludwigia-sedioides",
+     "local": "coletas com frutos em maio (Rosado, MS), junho (Machado, MS), julho (Kinupp e V. J. Pott, MS; Hill, AM), agosto (A. Pott, MS), setembro (V. J. Pott, MS) e outubro (Scremin-Dias, MS)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com \"fruto avermelhado\", \"frutos imaturos\" de maio a outubro",
+   "nota": "Meses seguidos, com seis equipes no total, mas só julho tem mais de um coletor. Abril ficou de fora (uma coleta da Bahia).",
+   "revisao": "recusada",
+   "motivo": "Um coletor por mês não dá época; a regra pede dois. Na recontagem só achei seis etiquetas com fruto, uma por mês de abril a setembro, e nenhuma em outubro."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "goeppertia-lietzei",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State, RHS, tese de Saka, etiquetas no GBIF (nenhuma com fruto), HOSTS; a RHS só diz que não precisa de poda. Pets: segue a dúvida da seiva que irrita a pele"
+  },
+  {
+   "slug": "maranta-cascavel",
+   "campos": [
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State, RHS, NParks, Saka, etiquetas, HOSTS. A tese de Teixeira traz abelhas e beija-flor para \"Calathea insignis Petersen\" da Costa Rica, que pode ser outra espécie com o mesmo nome: não usado"
+  },
+  {
+   "slug": "goeppertia-loeseneri",
+   "campos": [
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "só o NParks trata do cultivo; etiquetas com flores de dois coletores (novembro) e um (abril e dezembro)"
+  },
+  {
+   "slug": "goeppertia-majestica",
+   "campos": [
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State, RHS, NParks, HOSTS; etiquetas soltas, algumas de planta cultivada"
+  },
+  {
+   "slug": "goeppertia-micans",
+   "campos": [
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State, HOSTS; duas etiquetas com fruto (março e novembro)"
+  },
+  {
+   "slug": "goeppertia-roseopicta",
+   "campos": [
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State, RHS, Missouri, NParks; etiquetas com flor amarela, que não bate com a espécie"
+  },
+  {
+   "slug": "goeppertia-villosa",
+   "campos": [
+    "rega_quando",
+    "solo",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "NParks, Saka, tese de Teixeira (nenhuma borboleta na tabela para esta espécie)"
+  },
+  {
+   "slug": "calateia-zebra",
+   "campos": [
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "NC State, RHS, NParks, HPWRA, Saka; etiquetas com fruto só em fevereiro (SP, ES e RS), mês solto"
+  },
+  {
+   "slug": "maranta",
+   "campos": [
+    "poda",
+    "frutifera",
+    "aves"
+   ],
+   "onde": "NC State, RHS (diz que não precisa de poda), Missouri, HOSTS"
+  },
+  {
+   "slug": "caete-bravo",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "NC State, RHS, HPWRA (diz médio e rápido), tese de Teixeira (só outras Stromanthe), HOSTS"
+  },
+  {
+   "slug": "caete",
+   "campos": [
+    "poda",
+    "frutifera"
+   ],
+   "onde": "FNPS, Florida Wildflower Foundation, PROTA (fala de comer a folha, não o fruto), ENH988"
+  },
+  {
+   "slug": "estrela-branca",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "busca na web e etiquetas; frutos em julho, setembro, outubro e dezembro, sem formar uma época"
+  },
+  {
+   "slug": "estrela-branca",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "embrapa fora do ar: Pott e Pott 2000, p. 209 (\"apícola\", segundo a nota da ficha; é o mesmo termo aceito em ludwigia-sedioides)"
+  },
+  {
+   "slug": "batata-d-agua",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "busca na web, Moreira e Bove 2017, etiquetas"
+  },
+  {
+   "slug": "vitoria-regia",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "vaso_ou_chao",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro Norte, Clifford 2005 (tinas grandes dentro do tanque, não vaso), artigo de Bauru (besouros), etiquetas soltas. Come-se flor, semente, talo e rizoma; do fruto nada é dito"
+  },
+  {
+   "slug": "ludwigia-sedioides",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NC State, NParks, UF/IFAS, HOSTS, busca na web"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "caete-bravo",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "faria-2025-marantaceae-corrego-veado",
+     "local": "p. 28 (PDF p. 41), Stromanthe thalia: coletas com flores em 04/12/2024 (Pinheiros, ES) e 27/11/1989 (Linhares, ES)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-stromanthe-thalia",
+     "local": "coletas com flores em janeiro, fevereiro, agosto, setembro, outubro, novembro e dezembro, com quatro coletores ou mais em cada mês e o maior número de outubro a dezembro, quase todas do ES, RJ e SP"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "problema": "Incompleto: só novembro e dezembro, de duas coletas; as etiquetas mostram flores de agosto a fevereiro.",
+   "fonte": "gbif-etiquetas-stromanthe-thalia",
+   "nota": "Etiquetas relidas em amostra de cada mês, sem as cultivadas. Março, abril e junho têm dois coletores cada, maio um e julho nenhum: ficaram de fora.",
+   "confere": true,
+   "motivo": "Março saiu: das quatro etiquetas, uma descreve outra planta (rasteira, folhas em roseta manchadas) e outra diz flor amarela. A coleta de 2024 da monografia também está no GBIF: uma_fonte."
+  },
+  {
+   "slug": "caete-bravo",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "faria-2025-marantaceae-corrego-veado",
+     "local": "p. 28 (PDF p. 41), Stromanthe thalia, Material adicional: uma coleta com frutos em 03/12/2003 (Linhares, ES)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-stromanthe-thalia",
+     "local": "coletas com frutos, com dois coletores ou mais em cada mês de outubro a junho (dois em maio e em outubro), quase todas do ES, RJ e SP; frutos maduros alaranjados ou vermelhos em abril, junho, outubro e novembro, entre outros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "problema": "Incompleto: só dezembro, de uma coleta; as etiquetas mostram frutos de outubro a junho.",
+   "fonte": "gbif-etiquetas-stromanthe-thalia",
+   "nota": "Agosto tem dois coletores (BA e RJ), mas é mês solto e ficou de fora.",
+   "confere": true,
+   "motivo": "Etiquetas lidas uma a uma; meses certos. A coleta citada da monografia (Braga 7302) está também no GBIF: uma_fonte."
+  },
+  {
+   "slug": "goeppertia-villosa",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    4,
+    5
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "saka-2016-goeppertia-breviscapus",
+     "local": "p. 210 (PDF p. 233), 'Material examinado selecionado': frutos em março (Santos, GO), abril (Lima Verde, CE) e maio (três coletas do Ceará, de coletores diferentes)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-goeppertia-villosa",
+     "local": "frutos em março (Melo, TO, 2016)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "problema": "Incompleto: só maio; março tem dois coletores (Saka e etiqueta do Tocantins) e abril, um.",
+   "fonte": "gbif-etiquetas-goeppertia-villosa",
+   "nota": "Fevereiro e junho têm uma coleta cada em Saka; agosto (SE), setembro (AC) e outubro (AL), uma cada: ficaram de fora.",
+   "confere": false,
+   "motivo": "Abril tem um coletor só, motivo pelo qual já tinha ficado de fora; sem ele, março (dois coletores) fica solto de maio."
+  },
+  {
+   "slug": "caete",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (dois grupos não identificados na fonte; visitam as flores)",
+    "Calpodes ethlius (a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "santana-et-al-2019-thalia",
+     "local": "p. 1087 (PDF p. 5), Results: dois grupos de borboletas visitaram as flores; p. 1084: segundo Davis (1987), borboletas-saltadoras (Hesperiidae) visitam as flores na Costa Rica, sem acionar o mecanismo de polinização"
+    },
+    {
+     "fonte_id": "fnps-thalia-geniculata",
+     "local": "Ecology, Wildlife: planta de que se alimenta a lagarta de Calpodes ethlius, que dobra as folhas e pode desfolhar muito (Flórida)"
+    },
+    {
+     "fonte_id": "fwf-thalia-geniculata",
+     "local": "planta hospedeira de Calpodes ethlius (Flórida)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "problema": "Incompleto: falta a borboleta cuja lagarta come as folhas.",
+   "fonte": "fnps-thalia-geniculata",
+   "confere": true,
+   "motivo": "Fontes conferidas. Cada item da lista vem de um lado: as visitas à flor do artigo, a lagarta de duas páginas da Flórida; uma_fonte."
+  }
+ ]
+}
