@@ -1,0 +1,487 @@
+{
+ "propostas": [
+  {
+   "slug": "guanandi",
+   "campo": "frutifera",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-calophyllum-brasiliense",
+     "local": "PDF p. 3, Use and Management: o fruto é venenoso e duro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "the golfball-sized fruit is poisonous and hard",
+   "nota": "DIVERGENTE: a Embrapa Cerrado (p. 518) lista uso \"alimentício\", sem dizer a parte nem o modo; não sustenta true.",
+   "revisao": "recusada",
+   "motivo": "A página da Flórida leva o nome C. brasiliense, mas a própria universidade diz, em outra página, que esse nome é mal aplicado lá a C. antillanum. A Embrapa Cerrado (p. 518) lista uso alimentício, sem dizer a parte. Fica sem dados; o alerta diz para não comer."
+  },
+  {
+   "slug": "guanandi",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "Não coma o fruto: a Universidade da Flórida o chama de venenoso. Ela pode estar falando de uma parente muito próxima, das Antilhas (Calophyllum antillanum), que lá às vezes leva o mesmo nome. Não achamos estudo com cães ou gatos.",
+    "para": [
+     "pessoas"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-calophyllum-brasiliense",
+     "local": "PDF p. 3, Use and Management: o fruto é venenoso e duro; não diz para quem"
+    },
+    {
+     "fonte_id": "uf-ifas-assessment-calophyllum-antillanum",
+     "local": "Synonyms: Calophyllum antillanum, \"Calophyllum brasiliense misapplied\" (nome mal aplicado)"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 496, Espécies Afins: muito próxima de Calophyllum antillanum, das Antilhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "the golfball-sized fruit is poisonous and hard",
+   "nota": "A fonte não diz para quem é venenoso nem descreve sintomas. Não fala de cão e gato: pets continua sem dados. Morcegos comem o fruto (Embrapa v. 1, p. 490).",
+   "revisao": "corrigida",
+   "motivo": "O texto agora diz de quem é a informação e que ela pode ser da parente C. antillanum. Pets segue sem_dados: a fonte não diz para quem é venenoso."
+  },
+  {
+   "slug": "guanandi",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 495, Paisagístico: arborização de praças, ruas e avenidas"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 441 do PDF: arborização de ruas, avenidas e praças, com espaço suficiente"
+    },
+    {
+     "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+     "local": "PDF p. 18: calçadas sem fiação, praças e jardins"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "espécie usada em arborização de praças, ruas e avenidas",
+   "nota": "Só a fonte da Flórida fala em vaso, e lá a árvore fica com 9 a 12 m. Com 30 m na ficha, o revisor pode preferir \"chao\", que a Embrapa sustenta.",
+   "revisao": "corrigida",
+   "motivo": "\"ambos\" só vinha da Flórida, cuja página pode ser de C. antillanum, com 9 a 12 m; três fontes brasileiras a indicam no chão."
+  },
+  {
+   "slug": "trapia",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "crateva-carneiro-2022-morcegos-ufpe",
+     "local": "PDF p. 69 e 80: evitar podas drásticas nas árvores de Crateva tapia na cidade"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "recomendamos evitar podas drásticas nestes indivíduos, sejam eles de Crateva tapia ou de outras plantas quiropterófilas",
+   "nota": "O motivo é manter a copa grande, que recebe mais visitas de morcegos; não é limite de tolerância da planta.",
+   "revisao": "recusada",
+   "motivo": "A frase existe (PDF p. 69 e 80), mas vale para qualquer planta visitada por morcegos e visa manter a copa grande; não diz que poda a espécie pede ou aguenta."
+  },
+  {
+   "slug": "trapia",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "campo-grande-manual-arborizacao-2025",
+     "local": "PDF p. 22, Tabela 1: espécies de médio porte indicadas para plantio em calçadas (cabaceira, Crateva tapia)"
+    },
+    {
+     "fonte_id": "joao-pessoa-cartilha-arborizacao",
+     "local": "PDF p. 6: trapiá, porte médio; p. 5: porte médio em calçada acima de 2,0 m, parques, praças, grandes jardins e quintais"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Lista de espécies (…) indicadas para plantio em calçadas na área urbana",
+   "nota": "Reaproveita citações da ficha (calcada), não relidas hoje; o trecho é paráfrase. Nenhuma fonte fala de vaso.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido, com as duas fontes relidas; acertadas as páginas."
+  },
+  {
+   "slug": "jaracatia",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+     "local": "PDF p. 18-19: nativas indicadas para calçadas sem fiação, praças e jardins; inclui Jacaratia spinosa"
+    },
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "Anexo II, PDF p. 100: árvores para área interna"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "indicadas para calçadas sem fiação de rede elétrica, praças e jardins",
+   "nota": "Reaproveita citações da ficha (sob_fiacao e calcada); o PDF de Embu não abriu hoje para reler. Nenhuma fonte fala de vaso.",
+   "revisao": "aprovada",
+   "motivo": "O PDF de Embu abriu (p. 18-19) e o manual de São Paulo está na biblioteca."
+  },
+  {
+   "slug": "orelha-de-burro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "limeira-cartilha-arborizacao",
+     "local": "p. 13, lista 'Árvores de calçadas com fiação' (escrita Clusia nemerosa)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Árvores de calçadas com fiação: Clusia nemerosa, pequeno (4-6m)",
+   "nota": "Nenhuma fonte fala de vaso.",
+   "revisao": "corrigida",
+   "motivo": "Salvador recusou a conexão e saiu. Limeira abriu: árvore de calçada, logo no chão; uma fonte."
+  },
+  {
+   "slug": "bacupari",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "PDF p. 130: recomendada para quintais caseiros, para produção de frutos"
+    },
+    {
+     "fonte_id": "useful-tropical-plants-garcinia-gardneriana",
+     "local": "Resumo inicial: muito cultivada em quintais"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "espécie recomendada para quintais caseiros, exclusivamente para produção de frutos",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bacurizeiro",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+     "local": "PDF p. 127, Tabela 25: espécies usadas na arborização urbana de Belém (PA)"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 252: pomar no campo, com 7 a 9 m entre as árvores"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Espécies vegetais usadas na arborização urbana de Belém (PA): Platonia insignis",
+   "nota": "A tabela de Belém não diz se é calçada ou praça: não sustenta calcada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mamaozinho-do-mato",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "urtasun-2020-vasconcellea-quercifolia-germinacao",
+     "local": "PDF p. 4, Material and methods: precisa de polinizadores (mariposas), citando Cerino et al. 2014"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "xenogamous species that requires pollinators (moths)",
+   "nota": "Cerino et al. 2014 (doi 10.1007/s00606-014-1097-6), que estudou a polinização, não abriu; o título a chama de moth-pollinated.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "anani",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "symphonia-ttsm-fournier",
+     "local": "PDF p. 1 (p. 732 impressa): árvore de crescimento lento"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Symphonia globulifera is a slow-growing, medium-to-tall tree",
+   "nota": "Fonte da Costa Rica. O dado da Embrapa v. 4 (p. 102) só dá alturas em plantio.",
+   "revisao": "aprovada",
+   "motivo": "A PROTA também diz que o começo é lento (cerca de 15 cm por ano)."
+  },
+  {
+   "slug": "anani",
+   "campo": "abelhas",
+   "valor": [
+    "Tetragonisca angustula (jataí)",
+    "Trigona spp. (três espécies não identificadas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "symphonia-sanfiorenzo-2018-visitantes",
+     "local": "PDF p. 4, Tabela 1: visitantes filmados nas flores, na Costa Rica"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "We observed four species of bees: Tetragonisca angustula and three species of Trigona",
+   "nota": "Estudo na Costa Rica, em árvores baixas de sub-bosque; a jataí e o gênero Trigona também ocorrem no Brasil.",
+   "revisao": "aprovada",
+   "motivo": "Tabela 1 conferida; é a mesma espécie de árvore, estudada na Costa Rica."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "guanandi",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, UF/IFAS (só tolerância à seca), ICRAF, UTP; IFAS diz fruto venenoso, sem citar animais"
+  },
+  {
+   "slug": "pau-santo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "biblioteca, UTP, buscas; a dieta da arara-canindé em Emas só a cita na vegetação"
+  },
+  {
+   "slug": "trapia",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UFPE 2022 (morcegos), UTP, buscas; NParks trata de Crateva religiosa"
+  },
+  {
+   "slug": "jaracatia",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "pets"
+   ],
+   "onde": "biblioteca, UTP, buscas; página do IPÊ não abriu"
+  },
+  {
+   "slug": "mamaozinho-do-mato",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "pets",
+    "aves"
+   ],
+   "onde": "UTP, RHS, Ecocrop, Bishop Museum; guias de rega achados são de lojas"
+  },
+  {
+   "slug": "pequizeiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "pets"
+   ],
+   "onde": "buscas: só irrigação de mudas e de pomar experimental; toxicidade só em camundongos"
+  },
+  {
+   "slug": "bom-nome",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca e buscas; estudo da Furna Feia (Acta Oecologica 2020) não abriu"
+  },
+  {
+   "slug": "fruta-de-ema",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UTP, livro de mariposas do Cerrado (Embrapa), buscas: os estudos são de Couepia uiti"
+  },
+  {
+   "slug": "oiticica",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "biblioteca, UTP, buscas; Plantas para o Futuro (PDF p. 1051) pede poda de renovação, que não cabe em leve, para produzir"
+  },
+  {
+   "slug": "oiti",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Goeldi, UFOPA (Belterra), UTP, buscas: abelhas e aves sempre sem espécie"
+  },
+  {
+   "slug": "carne-de-vaca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UTP (rápido, via Lorenzi) contra Embrapa (lento); buscas sem visitantes nem aves"
+  },
+  {
+   "slug": "orelha-de-burro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UTP e buscas: guias são de Clusia fluminensis"
+  },
+  {
+   "slug": "bacupari",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "UTP, EPAMIG CT 387, buscas; NParks trata de Garcinia macrophylla; rega só em portais de notícias"
+  },
+  {
+   "slug": "bacurizeiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "borboletas"
+   ],
+   "onde": "biblioteca (rega só de pomar comercial), Goeldi, UTP"
+  },
+  {
+   "slug": "anani",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Embrapa v. 4, manual de sementes tropicais, UTP; lista de Marabá não abriu"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "oiticica",
+   "campo": "abelhas",
+   "problema": "Lista incompleta: falta Apis mellifera, contada nas flores.",
+   "fonte": "oiticica-silva-2010-apis-forrageamento",
+   "valor": [
+    "Trigona spinipes (irapuá, arapuá)",
+    "Apis mellifera (abelha-europeia, exótica)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "PDF p. 386, Vetor de polinização: essencialmente abelhas irapuá (Trigona spinipes) e insetos pequenos; p. 390, Apícola: fornece pólen e néctar, principalmente para a irapuá/arapuá, que faz colmeias na própria árvore"
+    },
+    {
+     "fonte_id": "oiticica-silva-2010-apis-forrageamento",
+     "local": "PDF p. 2-3 (p. 443-444 impressas): visitas de Apis mellifera às flores, em busca de néctar, em Catolé do Rocha (PB)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "pequizeiro",
+   "campo": "aves",
+   "problema": "Lista incompleta: falta a arara-vermelha, que come as sementes.",
+   "fonte": "arara-vermelha-ragusa-netto-dieta-cerrado",
+   "valor": [
+    "Rhea americana (ema)",
+    "Cyanocorax cristatellus (gralha-do-cerrado)",
+    "Ara ararauna (arara-canindé)",
+    "seriema",
+    "Ara chloropterus (arara-vermelha; come a semente)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-pequi-boas-praticas",
+     "local": "p. 28–29 (emas, seriemas, gralhas comem os frutos)"
+    },
+    {
+     "fonte_id": "ppf-centro-oeste-pequi",
+     "local": "p. 195 (ema, gralha e arara-canindé)"
+    },
+    {
+     "fonte_id": "embrapa-ct230-pequizeiro",
+     "local": "p. 2, Dispersão (gralha-do-cerrado)"
+    },
+    {
+     "fonte_id": "arara-vermelha-ragusa-netto-dieta-cerrado",
+     "local": "Tabela da dieta: Caryocar brasiliense, semente, 19 araras (8,2%), no Cerrado, em novembro e dezembro"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  }
+ ]
+}

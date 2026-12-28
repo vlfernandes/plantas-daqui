@@ -130,9 +130,18 @@
     "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "PDF p. 18-19: nativas indicadas para calçadas sem fiação, praças e jardins; inclui Jacaratia spinosa"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "Anexo II, PDF p. 100: árvores para área interna"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "solo": {
     "valor": [
@@ -337,8 +346,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). luz: mantido sol_pleno e meia_sombra. São duas fontes contra uma, e nas etiquetas do GBIF heliófita/heliófila é maioria (Caxambú, Quinet RB00066335, Marquete RB00059503) contra semi-ciófila (Caxambú UTFPR-CP 17970, Silva Neto RB00066216); nenhuma diz sombra. alertas: novo aviso sobre exagero, de Luiz 2021 (lido só o resumo, pelo OpenAlex; a página da revista pede verificação de navegador); a dissertação da mesma autora (UFPR 2016) achou alterações também com o fruto em calda. resumo: saiu \"fruto verde vira doce\", porque a ficha do IPÊ manda evitar o fruto verde (látex irritante e purgativo) e a Embrapa v. 2 (p. 298) cita doce de fruto verde: DIVERGENTE. crescimento: confirmado → uma_fonte, pois o IPÊ repete a própria Embrapa v. 2. floracao_meses e frutificacao_meses: agora a união das fontes. Consta como rara na lista do Paraná de 1995 (Embrapa v. 2, p. 297); não está em ameacadas.csv. As 8 fotos foram olhadas e mostram a espécie. Notas da extração, com o que mudou já corrigido: DIVERGENTE: luz — Embrapa Arbóreas v. 2 (p. 297) chama a espécie de esciófila (de sombra); a Embrapa Cerrado dá sombra parcial e o IPÊ, exigente em luz; etiquetas de herbário também variam (heliófita e semi-ciófila). DIVERGENTE: porte_m — manual de SP 10–20 m (usado 20, regra do manual urbano); Embrapa Cerrado 6–15 m; Embrapa v. 2 até 30 m. DIVERGENTE: crescimento — moderado em duas fontes, rápido na Embrapa Cerrado. DIVERGENTE: solo — v. 2 fala em várzeas úmidas; as outras duas, em solo bem drenado. calcada: mesmo critério do biribazeiro (só no Anexo II de SP). aves: visitantes das flores; no ATLANTIC-Frugivory os registros do fruto são só de mamíferos e lagarto. pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados: látex cáustico e estudo com camundongos (Luiz 2021), citado nos alertas. propagacao: a Embrapa Cerrado cita propagação vegetativa sem dizer o método. Sem fonte para rega e poda.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Jundiaí a indica para calçada; ficou o valor mais cauteloso. sob_fiacao: Nome e lista conferidos.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). luz: mantido sol_pleno e meia_sombra. São duas fontes contra uma, e nas etiquetas do GBIF heliófita/heliófila é maioria (Caxambú, Quinet RB00066335, Marquete RB00059503) contra semi-ciófila (Caxambú UTFPR-CP 17970, Silva Neto RB00066216); nenhuma diz sombra. alertas: novo aviso sobre exagero, de Luiz 2021 (lido só o resumo, pelo OpenAlex; a página da revista pede verificação de navegador); a dissertação da mesma autora (UFPR 2016) achou alterações também com o fruto em calda. resumo: saiu \"fruto verde vira doce\", porque a ficha do IPÊ manda evitar o fruto verde (látex irritante e purgativo) e a Embrapa v. 2 (p. 298) cita doce de fruto verde: DIVERGENTE. crescimento: confirmado → uma_fonte, pois o IPÊ repete a própria Embrapa v. 2. floracao_meses e frutificacao_meses: agora a união das fontes. Consta como rara na lista do Paraná de 1995 (Embrapa v. 2, p. 297); não está em ameacadas.csv. As 8 fotos foram olhadas e mostram a espécie. Notas da extração, com o que mudou já corrigido: DIVERGENTE: luz — Embrapa Arbóreas v. 2 (p. 297) chama a espécie de esciófila (de sombra); a Embrapa Cerrado dá sombra parcial e o IPÊ, exigente em luz; etiquetas de herbário também variam (heliófita e semi-ciófila). DIVERGENTE: porte_m — manual de SP 10–20 m (usado 20, regra do manual urbano); Embrapa Cerrado 6–15 m; Embrapa v. 2 até 30 m. DIVERGENTE: crescimento — moderado em duas fontes, rápido na Embrapa Cerrado. DIVERGENTE: solo — v. 2 fala em várzeas úmidas; as outras duas, em solo bem drenado. calcada: mesmo critério do biribazeiro (só no Anexo II de SP). aves: visitantes das flores; no ATLANTIC-Frugivory os registros do fruto são só de mamíferos e lagarto. pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados: látex cáustico e estudo com camundongos (Luiz 2021), citado nos alertas. propagacao: a Embrapa Cerrado cita propagação vegetativa sem dizer o método. Sem fonte para rega e poda.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Jundiaí a indica para calçada; ficou o valor mais cauteloso. sob_fiacao: Nome e lista conferidos. | Completar (28/12/2026): vaso_ou_chao.",
   "nomes_populares": [
     {
       "nome": "mamão-bravo",
