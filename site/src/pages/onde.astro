@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import Camadas from '../components/Camadas.astro';
 import FormLugar from '../components/FormLugar.astro';
+import ImagemMandar from '../components/ImagemMandar.astro';
 import LinhaPlanta from '../components/LinhaPlanta.astro';
 import Selos from '../components/Selos.astro';
 import { biomasPorUf, TEXTO_OUTRAS } from '../lib/regiao';
@@ -21,6 +22,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
 >
   <Selos />
   <LinhaPlanta />
+  <ImagemMandar />
 
   <div class="onde" data-onde data-uf-biomas={JSON.stringify(ufBiomas)}>
     <noscript>
@@ -66,6 +68,7 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
         </p>
         <p class="explica">
           <a href={url('mudas/')} data-r-mudas-topo>Onde conseguir mudas</a>
+          <button type="button" class="link-imagem" data-r-imagem>Imagem para WhatsApp</button>
         </p>
       </header>
 
@@ -117,6 +120,18 @@ const ufBiomas = biomasPorUf(municipios as Municipio[]);
 </script>
 
 <style>
+  .link-imagem {
+    margin-left: var(--e-4);
+    min-height: var(--alvo);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--bioma-forte);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+  }
   .onde {
     /* o rodapé fica fora da tela enquanto a lista carrega: a página não pula */
     min-height: 100svh;

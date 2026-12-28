@@ -22,6 +22,7 @@ export function atalhoDaBusca(texto: string, cidade: { g: number; n: string } | 
   const palavras = simples(texto).split(/\s+/).filter(Boolean);
   if (palavras.length === 0) return null;
   if (palavras.some((p) => /^(mudas?|viveiros?|sementes?)$/.test(p))) return { texto: 'Onde conseguir mudas e sementes', caminho: 'mudas/' };
+  if (palavras.some((p) => /^(podas?|podar)$/.test(p))) return { texto: 'Poda de árvore: quem pode e onde cortar', caminho: 'poda/' };
   if (palavras.some((p) => /^calcadas?$/.test(p))) return { texto: 'Árvore para a minha calçada', caminho: 'arvore-na-calcada/' };
   const comFiltro = (nome: string, f: string): Atalho =>
     cidade

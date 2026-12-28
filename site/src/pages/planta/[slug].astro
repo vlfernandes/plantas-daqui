@@ -9,6 +9,7 @@ import NomesDivididos from '../../components/NomesDivididos.astro';
 import NomesPopulares from '../../components/NomesPopulares.astro';
 import FonteBioma from '../../components/FonteBioma.astro';
 import Favoritar from '../../components/Favoritar.astro';
+import ImagemMandar from '../../components/ImagemMandar.astro';
 import FotoComCredito from '../../components/FotoComCredito.astro';
 import NotasFonte from '../../components/NotasFonte.astro';
 import QuemAlimenta, { type GrupoFauna } from '../../components/QuemAlimenta.astro';
@@ -35,6 +36,7 @@ import {
 } from '../../lib/ficha';
 import { dadosFicha } from '../../lib/dadosEstruturados';
 import { selosDestaque, type SeloTexto } from '../../lib/selos';
+import { cartaoPlanta } from '../../lib/imagem';
 import { linkGoogleImagens } from '../../lib/galeria';
 import { absoluta, descricaoFicha, fotoDaPrevia, imagemDaFoto } from '../../lib/seo';
 import { url } from '../../lib/rotas';
@@ -300,6 +302,7 @@ const dados = pagina
 
         <div class="acoes">
           <Favoritar slug={p.slug} popular={p.popular} />
+          <button type="button" class="fazer-imagem" data-fazer-imagem={JSON.stringify(cartaoPlanta({ ...p, foto: fotoPrincipal }))} hidden>Imagem para WhatsApp</button>
         </div>
       </div>
     </header>
@@ -426,7 +429,29 @@ const dados = pagina
     <NotasFonte notas={notas.lista()} fontes={fontes} />
   </article>
   {fotoPrincipal && <Visualizador />}
+  <ImagemMandar />
 </Base>
+
+<script>
+  import type { CartaoPlanta } from '../../lib/imagem';
+  import { abrirImagem, imagemPlanta } from '../../scripts/imagem';
+
+  document.addEventListener('astro:page-load', () => {
+    const botao = document.querySelector<HTMLButtonElement>('[data-fazer-imagem]');
+    if (!botao || botao.dataset.pronto) return;
+    botao.dataset.pronto = '1';
+    botao.hidden = false;
+    const p = JSON.parse(botao.dataset.fazerImagem!) as CartaoPlanta;
+    botao.addEventListener('click', () =>
+      void abrirImagem({
+        gerar: () => imagemPlanta(p),
+        arquivo: `${p.slug}.jpg`,
+        alt: `Imagem com a foto e os dados de ${p.nome}`,
+        texto: `${p.nome}: ${location.origin}${location.pathname}`,
+      }),
+    );
+  });
+</script>
 
 <script>
   import { url } from '../../lib/rotas';
@@ -645,6 +670,26 @@ const dados = pagina
     flex-wrap: wrap;
     gap: var(--e-3);
     padding-top: var(--e-2);
+  }
+
+  .fazer-imagem {
+    min-height: var(--alvo);
+    padding: 0 var(--e-4);
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .fazer-imagem[hidden] {
+    display: none;
+  }
+  .fazer-imagem:hover {
+    background: var(--bioma-claro);
   }
 
   /* ----- quadros de legenda ----- */

@@ -14,7 +14,7 @@ export function getStaticPaths() {
   for (const e of lerCatalogo()) if (noSitemap(e)) especies.push(completa(`especie/${e.slug}/`));
   const arquivos = gerarSitemaps(
     {
-      paginas: ['', 'explorar/', 'busca/', 'arvore-na-calcada/', 'troque-por-nativa/', 'mudas/', 'sobre/'].map(completa),
+      paginas: ['', 'explorar/', 'busca/', 'arvore-na-calcada/', 'troque-por-nativa/', 'mudas/', 'poda/', 'sobre/'].map(completa),
       fichas: curadas.map((p) => completa(`planta/${p.slug}/`)).sort(),
       nomes: nomes.map((n) => completa(`nome/${n.slug}/`)),
       especies: especies.sort(),

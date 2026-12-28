@@ -27,6 +27,7 @@ Ao citar:
 - [Árvore para a minha calçada](${link('arvore-na-calcada/')}): nativas que cabem na calçada, pela cidade, pela largura e pelo fio
 - [Troque esta por uma nativa](${link('troque-por-nativa/')}): plantas de fora comuns no Brasil e as nativas que fazem o mesmo papel
 - [Onde conseguir mudas](${link('mudas/')}): programas públicos que doam ou vendem mudas e sementes, por estado
+- [Poda de árvore](${link('poda/')}): quem pode podar na calçada e no quintal, o corte certo e o que a poda drástica faz
 - [Como funciona e fontes](${link('sobre/')}): regras de pets e calçada e a lista de fontes
 `;
   return new Response(texto, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

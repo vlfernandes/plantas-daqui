@@ -45,7 +45,7 @@ Não generalizar de uma cidade para outra.
 |---|---|---|---|
 | São Paulo | prefeitura ou autorizados | comunicar antes, com laudo | 156 |
 | Rio | Comlurb | autorização da FPJ | 1746 / Carioca Digital |
-| Belo Horizonte | a confirmar | a confirmar | a confirmar |
+| Belo Horizonte | prefeitura | sem autorização para podar | PBH APP / Portal de Serviços |
 | Curitiba | prefeitura | autorização | 156 / SIMA |
 | Recife | Emlurb | autorização | 156 / Portal de Licenciamento |
 | Goiânia | proibido ao morador; pedir vistoria | não achei exigência geral na lei lida | site da prefeitura |
@@ -75,9 +75,11 @@ Lei 17.794/2022 (https://www.saopaulo.sp.leg.br/iah/fulltext/leis/L17794.pdf) e 
 - Divergência: a cartilha, p. 8, fala em processo para podas acima de 25% do volume da copa; a página do serviço não traz esse limite.
 - Regra dos 45 dias no Rio: exige pedido formal, laudo com ART ou RRT e profissional credenciado; documento faltando suspende o prazo. Fonte: Portaria FPJ "N" 001/2026, arts. 2º a 4º, https://parquesejardins.prefeitura.rio/wp-content/uploads/sites/76/2026/03/Portaria-FPJ-no-001-de-2026.pdf
 
-### Belo Horizonte (a confirmar)
+### Belo Horizonte (confirmado em 28/12/2026)
 
-O site da prefeitura recusou o acesso à página principal sobre o tema.
+- Calçada: prefeitura, pelo PBH APP ou Portal de Serviços. Quintal: poda sem autorização; corte precisa. Fonte: https://prefeitura.pbh.gov.br/noticias/pbh-realiza-monitoramento-de-arvores-e-orienta-populacao-sobre-podas-e-supressoes-0 (17/3/2026).
+- Tirar toda a galhada conta como corte irregular, com multa. Fonte: https://sufis.pbh.gov.br/ginfi/bhdtickets/public/componenteLei/2947
+- PL 517/2023: não achei o desfecho. As linhas abaixo são de antes desta conferência.
 
 - **[só busca]** Quintal: poda sem autorização, por conta do dono; corte da árvore precisa. Calçada: pedido pelo PBH APP ou Portal de Serviços. Página a conferir: https://prefeitura.pbh.gov.br/noticias/pbh-realiza-monitoramento-de-arvores-e-orienta-populacao-sobre-podas-e-supressoes-0
 - Em 16/10/2023 a Câmara debatia o PL 517/2023, que deixaria qualquer pessoa tirar galho abaixo de 2,5 m que atrapalhe o pedestre. Não sei se virou lei. Fonte: https://cmbh.mg.gov.br/print/comunica%C3%A7%C3%A3o/not%C3%ADcias/2023/10/poss%C3%ADvel-mudan%C3%A7a-na-pol%C3%ADtica-de-arboriza%C3%A7%C3%A3o-gera-receio-de-corte
@@ -237,7 +239,7 @@ Explicar para a pessoa reconhecer uma poda bem-feita. O guia da Enel diz que a p
 - Árvore ou galho caído: não mexer por conta própria, principalmente perto de fio ou poste. Chamar prefeitura, bombeiros ou defesa civil. Fonte: Cemig, 15/12/2025 (URL na seção 4).
 - Fio envolvido: distribuidora. O 116 vale para a Cemig (mesma fonte) e a Coelba (seção 3); em outras, conferir na conta de luz (sugestão nossa).
 - Manter distância de fio partido e de árvore caída sobre a rede; na chuva, não se abrigar sob árvore perto da rede. `neoenergia-guia-arborizacao` p. 14.
-- Números 193 (Bombeiros) e 199 (Defesa Civil): **[só busca]**, conferir em página oficial antes de publicar.
+- Números 193 (Bombeiros) e 199 (Defesa Civil): https://www.gov.br/anatel/pt-br/regulado/numeracao/codigos-nacionais/servicos-de-utilidade-publica-e-de-emergencia
 
 **Sinais para pedir vistoria**: orelha-de-pau, oco ou rachadura no tronco, galhos secando do topo para baixo, inclinação com raiz recém-exposta ou solo mexido. `cemig-arborizacao-2011` p. 71. São sinais de alerta; quem avalia o risco é profissional.
 
@@ -268,7 +270,7 @@ Para desenharmos do zero, sem copiar figura de manual.
 
 - Definição legal de poda drástica, nacional ou no regulamento de São Paulo.
 - Altura ou grossura de galho que uma pessoa leiga pode podar com segurança. **Não inventar um número.**
-- Belo Horizonte: regra e canais em página oficial aberta; destino do PL 517/2023.
+- Belo Horizonte: destino do PL 517/2023.
 - São Paulo: decreto que teria mudado o 61.859 e situação da ADIN.
 - Porto Alegre: texto da LC 757/2015 (exceções sem laudo).
 - Goiânia: se outra norma exige autorização no quintal.

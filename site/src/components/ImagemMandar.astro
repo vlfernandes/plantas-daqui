@@ -1,0 +1,87 @@
+---
+// Quadro da imagem para mandar no WhatsApp: mostra a imagem pronta e os botões (scripts/imagem.ts).
+---
+
+<dialog class="imagem" data-imagem aria-label="Imagem para mandar">
+  <form method="dialog"><button class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></form>
+  <p role="status" data-i-estado></p>
+  <img data-i-img alt="" width="1080" height="1350" hidden />
+  <div class="botoes">
+    <button type="button" class="mandar" data-i-mandar hidden>Mandar</button>
+    <a class="baixar" data-i-baixar hidden>Baixar</a>
+  </div>
+</dialog>
+
+<style>
+  .imagem {
+    width: min(26rem, calc(100vw - 2rem));
+    max-height: calc(100dvh - 2rem);
+    padding: var(--e-3);
+    border: var(--fio-grosso);
+    background: var(--papel);
+    color: var(--tinta);
+  }
+  .imagem::backdrop {
+    background: rgb(20 25 31 / 0.7);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  form {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .fechar {
+    display: grid;
+    place-items: center;
+    width: var(--alvo);
+    height: var(--alvo);
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  .fechar svg {
+    width: 1.5rem;
+    fill: none;
+    stroke: var(--tinta);
+    stroke-width: 2;
+  }
+  p:not(:empty) {
+    padding: var(--e-3);
+  }
+  img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 12rem);
+    margin-inline: auto;
+    border: var(--fio);
+  }
+  .botoes {
+    display: flex;
+    gap: var(--e-3);
+    padding-top: var(--e-3);
+  }
+  .mandar,
+  .baixar {
+    display: grid;
+    flex: 1;
+    place-items: center;
+    min-height: 3rem;
+    border: var(--fio-grosso);
+    background: var(--papel-claro);
+    color: var(--tinta);
+    font-family: var(--fonte-titulo);
+    font-weight: var(--peso-titulo);
+    font-size: 1.125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .mandar {
+    background: var(--bioma-forte);
+    color: #fff;
+  }
+</style>

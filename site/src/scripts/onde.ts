@@ -17,9 +17,11 @@ import {
   type EstadoFiltro,
   type Porte,
 } from '../lib/filtros';
+import { itensCidade } from '../lib/imagem';
 import { biomaEscolhido, ordenarRegiao } from '../lib/regiao';
 import { url } from '../lib/rotas';
 import type { Bioma, Municipio, PlantaResumo } from '../lib/tipos';
+import { abrirImagem, imagemCidade } from './imagem';
 import { preencherLinha } from './linhaPlanta';
 import { marcarSaida, reporPosicao } from '../lib/voltar';
 import { ligarFormLugar, municipios, q } from './lugar';
@@ -62,6 +64,8 @@ function iniciar() {
   const catalogo = q<HTMLAnchorElement>(raiz, '[data-r-catalogo]');
   const mudas = [...raiz.querySelectorAll<HTMLAnchorElement>('[data-r-mudas], [data-r-mudas-topo]')];
   const catalogo2 = q<HTMLAnchorElement>(raiz, '[data-r-catalogo-2]');
+
+  const fazerImagem = q<HTMLButtonElement>(raiz, '[data-r-imagem]');
 
   const detalhes = q<HTMLDetailsElement>(raiz, '[data-camadas]');
   const formCamadas = q<HTMLFormElement>(raiz, '[data-form-camadas]');
@@ -374,6 +378,18 @@ function iniciar() {
     }
   }
 
+  // A imagem leva as primeiras da lista como ela está na tela, com os filtros ligados.
+  fazerImagem.addEventListener('click', () => {
+    const lugar = `${municipio!.n}-${municipio!.uf}`;
+    const visiveis = filtrar(regiao, filtro.camadas);
+    void abrirImagem({
+      gerar: () => imagemCidade({ cidade: lugar, bioma: bioma!, itens: itensCidade(visiveis), total: visiveis.length }),
+      arquivo: `plantas-${municipio!.g}.jpg`,
+      alt: `Imagem com plantas nativas para ${lugar}`,
+      texto: `Plantas nativas para plantar em ${lugar}: ${location.href}`,
+    });
+  });
+
   /* ---------- lista ---------- */
 
   function linha(p: PlantaResumo, jaVistas: Set<string>, guardadas: Set<string>): HTMLLIElement {
@@ -469,6 +485,7 @@ function iniciar() {
     }
 
     // Nada passa nas camadas: diferente de região vazia.
+    fazerImagem.hidden = !visiveis.some((p) => p.foto);
     vazioCamadas.hidden = !(total > 0 && visiveis.length === 0);
     vazioCamadasTexto.textContent = `${total === 1 ? 'A planta desta região não passa' : `Nenhuma das ${total} plantas desta região passa`} ${ligadas === 1 ? 'no filtro ligado' : `nos ${ligadas} filtros ligados`}. Planta sem dado num campo não passa no filtro dele. Desligue algum ou limpe todos.`;
 
