@@ -130,14 +130,34 @@
     "confianca": "uma_fonte"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      10,
+      11
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-renealmia-alpinia",
+        "local": "etiquetas do Brasil que citam flor, cada equipe uma vez por mês: out 8 (7 de GO e DF, 1 sem estado) e nov 8 (5 de GO e DF; PE, CE e AM, 1 cada); nos outros meses, de 0 a 3"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-renealmia-alpinia",
+        "local": "etiquetas do Brasil que citam fruto, cada equipe uma vez por mês: dez 5, jan 7, fev 7, mar 4, abr 8, mai 6. Em todos esses meses há etiqueta de fruto maduro ou escuro (Engels, dez, MT; Walter, jan, GO, e mar, MG; Machado, fev, GO; Córdova, abr, MT; Alvarenga, mai, DF); as outras são de fruto vermelho, ainda verde, ou não dizem"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -235,8 +255,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). INCOMPLETA: falta rega. Plantas para o Futuro Nordeste só fala de solo úmido e 'condições úmidas', e solo úmido não vale como rega; busca na web só achou lojas e textos sobre Alpinia, outro gênero. NOME: 'pacová' mantido (Plantas para o Futuro Nordeste p. 1193; etiquetas UEC 48050, GO, e SPFR 11913, MG). Aviso novo no resumo e nos alertas: a Flora do Brasil também dá 'pacová' a Philodendron martianum, Heliconia hirsuta, H. rostrata, Ischnosiphon arouma e Costus spiralis. COMESTÍVEL: segue true, só pela polpa (arilo) cozida que Macía descreve no México; confirmado → uma_fonte, porque Plantas para o Futuro (p. 1194) e Negrelle citam Macía. Os dois falam em 'folhas' como alimento, mas em Macía a folha só embrulha comida e dá sabor. Não achei relato de consumo no Brasil nem do fruto cru. DIVERGENTE: consumo — a NC State desaconselha comer plantas do gênero e lista como tóxicos folhas, caules e raízes, não o fruto; a página usa fotos e pronúncia de Alpinia zerumbet, por isso vale com cautela. poda: confirmado → uma_fonte, pelo mesmo motivo (Macía é fonte do capítulo). PETS: sem_dados; o gênero não está na ASPCA nem no MSD, mas a NC State aponta toxicidade e há uso abortivo. Em ratos, extrato de folhas não mostrou toxicidade em 14 dias (Patiño 2012, em Negrelle). DIVERGENTE: luz — em Macía a planta é levada para lugar aberto, com pouca sombra, para produzir mais. DIVERGENTE: propagacao — Macía diz que a semente não dá certo. DIVERGENTE: porte_m — 2 a 6 m em Macía. Floração: o INPA só diz a estação; frutos de setembro a novembro só no México, não usados. Não consta em ameacadas.csv (R. brasiliensis, sim). As 4 fotos mostram a planta e têm grau de pesquisa.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). INCOMPLETA: falta rega. Plantas para o Futuro Nordeste só fala de solo úmido e 'condições úmidas', e solo úmido não vale como rega; busca na web só achou lojas e textos sobre Alpinia, outro gênero. NOME: 'pacová' mantido (Plantas para o Futuro Nordeste p. 1193; etiquetas UEC 48050, GO, e SPFR 11913, MG). Aviso novo no resumo e nos alertas: a Flora do Brasil também dá 'pacová' a Philodendron martianum, Heliconia hirsuta, H. rostrata, Ischnosiphon arouma e Costus spiralis. COMESTÍVEL: segue true, só pela polpa (arilo) cozida que Macía descreve no México; confirmado → uma_fonte, porque Plantas para o Futuro (p. 1194) e Negrelle citam Macía. Os dois falam em 'folhas' como alimento, mas em Macía a folha só embrulha comida e dá sabor. Não achei relato de consumo no Brasil nem do fruto cru. DIVERGENTE: consumo — a NC State desaconselha comer plantas do gênero e lista como tóxicos folhas, caules e raízes, não o fruto; a página usa fotos e pronúncia de Alpinia zerumbet, por isso vale com cautela. poda: confirmado → uma_fonte, pelo mesmo motivo (Macía é fonte do capítulo). PETS: sem_dados; o gênero não está na ASPCA nem no MSD, mas a NC State aponta toxicidade e há uso abortivo. Em ratos, extrato de folhas não mostrou toxicidade em 14 dias (Patiño 2012, em Negrelle). DIVERGENTE: luz — em Macía a planta é levada para lugar aberto, com pouca sombra, para produzir mais. DIVERGENTE: propagacao — Macía diz que a semente não dá certo. DIVERGENTE: porte_m — 2 a 6 m em Macía. Floração: o INPA só diz a estação; frutos de setembro a novembro só no México, não usados. Não consta em ameacadas.csv (R. brasiliensis, sim). As 4 fotos mostram a planta e têm grau de pesquisa. | Completar (28/12/2026): floracao_meses, frutificacao_meses.",
   "nomes_populares": [
     {
       "nome": "pacová",
