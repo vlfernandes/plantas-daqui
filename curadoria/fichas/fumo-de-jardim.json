@@ -230,9 +230,21 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "mariposas da família Sphingidae (visitam a flor à noite; espécies não identificadas na fonte)",
+      "borboletas (espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "couto-2026-nicotiana-alata-odor",
+        "local": "Introdução: esfingídeos (hawkmoths) são os principais polinizadores de Nicotiana alata"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-nicotiana-alata",
+        "local": "Description: o perfume atrai polinizadores noturnos, como mariposas; Wildlife Value: Birds, butterflies, moths"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -313,6 +325,16 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente 24/12/2026: fontes abertas e conferidas. pets: a RHS fala da espécie e de cães; o Missouri fala das Nicotiana de jardim (cita N. alata) e de pessoas e animais; a ASPCA só lista N. glauca, e o MSD não cita o gênero. MUDOU alerta de nicotina: agora fala em crianças, adultos e animais e diz os sinais, que são da ASPCA para N. glauca. A fonte diz 'pessoas'; crianças estão incluídas nisso. Luvas: a RHS manda usar. MUDOU rega: valor igual, mas saiu o Missouri, que trata do gênero e de híbridas; confianca passou a uma_fonte. MUDOU variedades: saiu Saratoga Rose, porque o Missouri põe a série Saratoga entre as híbridas novas. O aviso sobre híbridas vem dos EUA; nada achado sobre o mercado brasileiro. Mariposas visitam a flor à noite (NC State), sem nome de espécie. Cor: no RS quase sempre branca; nas Missões e no Planalto Médio há rosa e roxa (Vignoli-Silva & Mentz 2005). Nada no RNC. Não consta em ameacadas.csv. Fotos: 5 vistas, grau de pesquisa e licença conferidos; quatro do Brasil e uma da França."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente 24/12/2026: fontes abertas e conferidas. pets: a RHS fala da espécie e de cães; o Missouri fala das Nicotiana de jardim (cita N. alata) e de pessoas e animais; a ASPCA só lista N. glauca, e o MSD não cita o gênero. MUDOU alerta de nicotina: agora fala em crianças, adultos e animais e diz os sinais, que são da ASPCA para N. glauca. A fonte diz 'pessoas'; crianças estão incluídas nisso. Luvas: a RHS manda usar. MUDOU rega: valor igual, mas saiu o Missouri, que trata do gênero e de híbridas; confianca passou a uma_fonte. MUDOU variedades: saiu Saratoga Rose, porque o Missouri põe a série Saratoga entre as híbridas novas. O aviso sobre híbridas vem dos EUA; nada achado sobre o mercado brasileiro. Mariposas visitam a flor à noite (NC State), sem nome de espécie. Cor: no RS quase sempre branca; nas Missões e no Planalto Médio há rosa e roxa (Vignoli-Silva & Mentz 2005). Nada no RNC. Não consta em ameacadas.csv. Fotos: 5 vistas, grau de pesquisa e licença conferidos; quatro do Brasil e uma da França. | Completar (28/12/2026): rega_quando, borboletas.",
+  "rega_quando": {
+    "valor": "Regue antes de a terra secar: a planta aguenta mal a falta de água.",
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-nicotiana-alata",
+        "local": "Description: baixa tolerância à seca; cuidar para que o solo continue úmido (Carolina do Norte, EUA)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

@@ -181,14 +181,54 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "biondi-2007-fenologia-campos",
+        "local": "p. 273 (PDF p. 6), Figura 1, linha Verbena rigida: flores de setembro a dezembro e de janeiro a abril (meses 9, 10, 11, 12, 1, 2, 3 e 4) (Curitiba, PR, 2004)"
+      },
+      {
+        "fonte_id": "bastos-grimaldi-2020-fenologia-serra-oratorio",
+        "local": "Results, Verbena rigida, e Table 2: plena floração de janeiro a março (meses 1, 2 e 3) (Serra do Oratório, SC)"
+      },
+      {
+        "fonte_id": "ufrgs-flora-campestre-verbena-rigida",
+        "local": "Floração: primavera e verão"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "biondi-2007-fenologia-campos",
+        "local": "p. 273 (PDF p. 6), Figura 1, linha Verbena rigida: frutos de meados de outubro a dezembro e de janeiro a meados de maio (meses 10, 11, 12, 1, 2, 3, 4 e 5) (Curitiba, PR, 2004)"
+      },
+      {
+        "fonte_id": "bastos-grimaldi-2020-fenologia-serra-oratorio",
+        "local": "Results, Verbena rigida, e Table 2: frutos em abril, maduros em maio (meses 4 e 5) (Serra do Oratório, SC)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -275,8 +315,8 @@
     ],
     "confianca": "uma_fonte"
   },
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 22/12/2026: conferidos no PFF Sul (p. 829–832) luz, rega, porte (maciços até 0,50 m), solo, poda drástica, propagação, borboletas e alertas; NCSU Plant Toolbox reaberto e conferido (luz, solo, altura 1–2 ft, Growth Rate Medium, Container, Seed/Root Cutting, tags bee friendly/butterflies); SP Cidade Amiga da Fauna p. 96 do PDF confirma borboletas. pets: listas ASPCA (cães e gatos, tóxicas até Yucca) e MSD (Abrus a Zamia) reabertas em 22/12/2026 — Verbena ausente; só Lantana e Aloysia (outros gêneros de Verbenaceae) como tóxicas; sem_relatos mantido. Alterações: resumo passou a incluir o Centro-Oeste (Flora do Brasil: MS e GO; Cerrado, Mata Atlântica, Pampa); locais das citações NCSU ajustados ao texto real da página (removido 'stems root at the nodes', que não consta); alerta de invasora fora da área reforçado com o Global Invasive Species Database (IUCN), fonte nova em fontes.d/verbena-rigida-revisao.yaml — naturalizada/invasora em ~20 países, incl. Austrália, EUA, Reino Unido, Nova Caledônia e África do Sul. Invasora fora da área natural: sim (PFF citando PIER; GISD). Não consta em ameacadas.csv. DIVERGENTE: crescimento — PFF (p. 830–831) diz que as plântulas crescem rápido e a planta logo se alastra, GISD a chama de agressiva; NCSU dá Growth Rate: Medium; mantido 'medio' com uma_fonte. Mantidos da extração: nome popular 'erva-arame' (PFF p. 830 e Quadro 1; SP Cidade Amiga da Fauna); 'verbena-comum' e 'camaradinha' também no PFF. floracao_meses sem_dados (fontes sem meses para o Brasil). aves: NCSU só lista 'songbirds', não usado. NCSU cita root cutting (estaquia de raiz), não incluído em propagacao. Fotos conferidas a olho: todas mostram a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a Botanical Dermatology Database (cópia do Internet Archive) registra dermatite por esta espécie, e em Verbena litoralis, do mesmo gênero, o extrato dado a ratos por 28 dias alterou enzimas do fígado (de Lima et al. 2018, PMID 29772354). Alerta de alergia novo. rega segue pouca, com fonte trocada: as anteriores só falavam de resistência à seca; a GISD fala de pouca água e de irrigação a cada poucas semanas (uma_fonte).",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 22/12/2026: conferidos no PFF Sul (p. 829–832) luz, rega, porte (maciços até 0,50 m), solo, poda drástica, propagação, borboletas e alertas; NCSU Plant Toolbox reaberto e conferido (luz, solo, altura 1–2 ft, Growth Rate Medium, Container, Seed/Root Cutting, tags bee friendly/butterflies); SP Cidade Amiga da Fauna p. 96 do PDF confirma borboletas. pets: listas ASPCA (cães e gatos, tóxicas até Yucca) e MSD (Abrus a Zamia) reabertas em 22/12/2026 — Verbena ausente; só Lantana e Aloysia (outros gêneros de Verbenaceae) como tóxicas; sem_relatos mantido. Alterações: resumo passou a incluir o Centro-Oeste (Flora do Brasil: MS e GO; Cerrado, Mata Atlântica, Pampa); locais das citações NCSU ajustados ao texto real da página (removido 'stems root at the nodes', que não consta); alerta de invasora fora da área reforçado com o Global Invasive Species Database (IUCN), fonte nova em fontes.d/verbena-rigida-revisao.yaml — naturalizada/invasora em ~20 países, incl. Austrália, EUA, Reino Unido, Nova Caledônia e África do Sul. Invasora fora da área natural: sim (PFF citando PIER; GISD). Não consta em ameacadas.csv. DIVERGENTE: crescimento — PFF (p. 830–831) diz que as plântulas crescem rápido e a planta logo se alastra, GISD a chama de agressiva; NCSU dá Growth Rate: Medium; mantido 'medio' com uma_fonte. Mantidos da extração: nome popular 'erva-arame' (PFF p. 830 e Quadro 1; SP Cidade Amiga da Fauna); 'verbena-comum' e 'camaradinha' também no PFF. floracao_meses sem_dados (fontes sem meses para o Brasil). aves: NCSU só lista 'songbirds', não usado. NCSU cita root cutting (estaquia de raiz), não incluído em propagacao. Fotos conferidas a olho: todas mostram a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a Botanical Dermatology Database (cópia do Internet Archive) registra dermatite por esta espécie, e em Verbena litoralis, do mesmo gênero, o extrato dado a ratos por 28 dias alterou enzimas do fígado (de Lima et al. 2018, PMID 29772354). Alerta de alergia novo. rega segue pouca, com fonte trocada: as anteriores só falavam de resistência à seca; a GISD fala de pouca água e de irrigação a cada poucas semanas (uma_fonte). | Completar (28/12/2026): floracao_meses, frutificacao_meses.",
   "nomes_populares": [
     {
       "nome": "verbena-comum",

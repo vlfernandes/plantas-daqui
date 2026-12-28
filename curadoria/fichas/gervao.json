@@ -122,9 +122,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "nparks-stachytarpheta-cayennensis",
+        "local": "Landscape Uses: General, Parks & Gardens, Small Gardens, Flowerbed / Border (Singapura)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -167,6 +172,7 @@
       2,
       3,
       4,
+      5,
       6,
       7,
       8,
@@ -179,14 +185,36 @@
       {
         "fonte_id": "fonseca-2006-stachytarpheta-lepidopteros",
         "local": "Resultados e Discussão — floração longa, sem flores apenas em maio de 2003; picos de out a jan (Estação Ambiental de Peti, MG, jun/2002–mai/2003)"
+      },
+      {
+        "fonte_id": "verbenaceae-espirito-santo-2021",
+        "local": "p. 30-31, Phenology: coletada com flores e frutos o ano todo (Espírito Santo): meses 1 a 12"
       }
     ],
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "verbenaceae-espirito-santo-2021",
+        "local": "p. 30-31, Stachytarpheta cayennensis, Phenology: coletada com flores e frutos o ano todo (Espírito Santo): meses 1 a 12"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -275,8 +303,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO conferindo cada fonte: NParks (luz, rega, crescimento, solo, propagação, abelhas; sinônimo S. australis e flores brancas a azul-claras batem com S. cayennensis), UNIRIO/HUNI (subarbusto 1–1,5 m, flores violeta/azul/lilás, abelhas e borboletas, potencialmente invasora/ruderal), Fonseca et al. 2006 (sem flores só em maio/2003 em Peti-MG; 445 lepidópteros de 98 espécies, 4 espécies dominantes de Hesperiidae; não fala de abelhas), SP Cidade Amiga da Fauna p. 96 (gervão: abelhas), dissertação Unesp 2019 (estacas de ~20 cm; invasora no Pacífico/Austrália/Flórida citando PIER). MUDOU: removida a ficha do UNF Botanical Garden de todos os campos — ela trata S. urticifolia como sinônimo (o GBIF/backbone aceita S. urticifolia como espécie distinta) e descreve flores azul-escuras e 0,9–1,2 m, o que corresponde a S. urticifolia, não às flores azul-pálidas de S. cayennensis (Fonseca et al.; NParks); com isso luz e rega caíram para uma_fonte (só NParks) — não achei outra fonte confiável de luz/rega para a espécie (UF/IFAS Florida Bee Gardens trata só 'Stachytarpheta spp.'; página do CEPLAMT/UFMG fora do ar). porte_m: trocada a citação UNF pela Unesp 2019 (0,5–1,5 m; 70–100 cm; clones cultivados 34–106 cm); valor 1,0 m mantido. alertas: incluída fonte nova NSW WeedWise (fontes.d/gervao-revisao.yaml) para a invasão na Austrália; retirada do texto a recomendação 'evite plantar perto de áreas naturais' (nenhuma fonte diz isso); resumo ajustado para a cor real das flores (azul-claras a lilás, às vezes brancas) e sem o superlativo sobre borboletas. Pets: conferidas as listas ASPCA (cães e gatos) e MSD Vet (pt) em 21/12/2026 — Stachytarpheta ausente; da família só Lantana camara e Aloysia triphylla (outros gêneros) constam na ASPCA; busca rápida não achou relato de toxicidade da espécie; sem_relatos mantido. Não consta em ameacadas.csv (vários outros Stachytarpheta constam, não este). Invasora fora da área natural: Austrália (NSW WeedWise; UNIRIO), ilhas do Pacífico e Flórida (Unesp citando PIER). Fotos: 5 fotos conferidas visualmente (flores azul-claras e brancas, folha, planta inteira), todas cc-by do iNaturalist com o nome do catálogo (sem sinônimo). Nome popular 'gervão' (UNIRIO, Fonseca, SP Cidade Amiga, Plantas do Pantanal p. 290) mantido; tipo erva coerente com Flora do Brasil (Erva, Subarbusto). DIVERGENTE: porte_m — Fonseca et al. 2006: até 70 cm (MG); NSW WeedWise: em geral 1,5 m, até 2,5 m (Austrália); NParks 0,4–1,5 m; UNIRIO 1–1,5 m; mantido 1,0 m. DIVERGENTE: luz — UNF (táxon duvidoso, removido) dizia sol pleno a meia-sombra; NParks só sol pleno; mantido sol_pleno. Seguem sem_dados: calcada, vaso_ou_chao, poda, frutificacao_meses, frutifera, aves.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em ratos, o extrato das folhas desta espécie em doses repetidas deu sinais de dano no fígado e nos rins, sem recuperação completa em 21 dias (olayode-2020-stachytarpheta-cayennensis, resumo). DIVERGENTE: pets — outro estudo não viu sinais de toxicidade em roedores com até 2 g/kg do extrato aquoso (doi 10.1055/s-2006-957599, resumo). A ficha não indica uso como chá; por isso não virou alerta.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 21/12/2026. CONFIRMADO conferindo cada fonte: NParks (luz, rega, crescimento, solo, propagação, abelhas; sinônimo S. australis e flores brancas a azul-claras batem com S. cayennensis), UNIRIO/HUNI (subarbusto 1–1,5 m, flores violeta/azul/lilás, abelhas e borboletas, potencialmente invasora/ruderal), Fonseca et al. 2006 (sem flores só em maio/2003 em Peti-MG; 445 lepidópteros de 98 espécies, 4 espécies dominantes de Hesperiidae; não fala de abelhas), SP Cidade Amiga da Fauna p. 96 (gervão: abelhas), dissertação Unesp 2019 (estacas de ~20 cm; invasora no Pacífico/Austrália/Flórida citando PIER). MUDOU: removida a ficha do UNF Botanical Garden de todos os campos — ela trata S. urticifolia como sinônimo (o GBIF/backbone aceita S. urticifolia como espécie distinta) e descreve flores azul-escuras e 0,9–1,2 m, o que corresponde a S. urticifolia, não às flores azul-pálidas de S. cayennensis (Fonseca et al.; NParks); com isso luz e rega caíram para uma_fonte (só NParks) — não achei outra fonte confiável de luz/rega para a espécie (UF/IFAS Florida Bee Gardens trata só 'Stachytarpheta spp.'; página do CEPLAMT/UFMG fora do ar). porte_m: trocada a citação UNF pela Unesp 2019 (0,5–1,5 m; 70–100 cm; clones cultivados 34–106 cm); valor 1,0 m mantido. alertas: incluída fonte nova NSW WeedWise (fontes.d/gervao-revisao.yaml) para a invasão na Austrália; retirada do texto a recomendação 'evite plantar perto de áreas naturais' (nenhuma fonte diz isso); resumo ajustado para a cor real das flores (azul-claras a lilás, às vezes brancas) e sem o superlativo sobre borboletas. Pets: conferidas as listas ASPCA (cães e gatos) e MSD Vet (pt) em 21/12/2026 — Stachytarpheta ausente; da família só Lantana camara e Aloysia triphylla (outros gêneros) constam na ASPCA; busca rápida não achou relato de toxicidade da espécie; sem_relatos mantido. Não consta em ameacadas.csv (vários outros Stachytarpheta constam, não este). Invasora fora da área natural: Austrália (NSW WeedWise; UNIRIO), ilhas do Pacífico e Flórida (Unesp citando PIER). Fotos: 5 fotos conferidas visualmente (flores azul-claras e brancas, folha, planta inteira), todas cc-by do iNaturalist com o nome do catálogo (sem sinônimo). Nome popular 'gervão' (UNIRIO, Fonseca, SP Cidade Amiga, Plantas do Pantanal p. 290) mantido; tipo erva coerente com Flora do Brasil (Erva, Subarbusto). DIVERGENTE: porte_m — Fonseca et al. 2006: até 70 cm (MG); NSW WeedWise: em geral 1,5 m, até 2,5 m (Austrália); NParks 0,4–1,5 m; UNIRIO 1–1,5 m; mantido 1,0 m. DIVERGENTE: luz — UNF (táxon duvidoso, removido) dizia sol pleno a meia-sombra; NParks só sol pleno; mantido sol_pleno. Seguem sem_dados: calcada, vaso_ou_chao, poda, frutificacao_meses, frutifera, aves.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: em ratos, o extrato das folhas desta espécie em doses repetidas deu sinais de dano no fígado e nos rins, sem recuperação completa em 21 dias (olayode-2020-stachytarpheta-cayennensis, resumo). DIVERGENTE: pets — outro estudo não viu sinais de toxicidade em roedores com até 2 g/kg do extrato aquoso (doi 10.1055/s-2006-957599, resumo). A ficha não indica uso como chá; por isso não virou alerta. | Completar (28/12/2026): vaso_ou_chao, frutificacao_meses, floracao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "gervão-roxo",

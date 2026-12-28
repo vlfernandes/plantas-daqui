@@ -1,0 +1,736 @@
+{
+ "propostas": [
+  {
+   "slug": "fumo-de-jardim",
+   "campo": "rega_quando",
+   "valor": "Regue antes de a terra secar: a planta aguenta mal a falta de água.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-nicotiana-alata",
+     "local": "Description: baixa tolerância à seca; cuidar para que o solo continue úmido (Carolina do Norte, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tem baixa tolerância à seca; garanta que o solo continue úmido.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "fumo-de-jardim",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas da família Sphingidae (visitam a flor à noite; espécies não identificadas na fonte)",
+    "borboletas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "couto-2026-nicotiana-alata-odor",
+     "local": "Introdução: esfingídeos (hawkmoths) são os principais polinizadores de Nicotiana alata"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-nicotiana-alata",
+     "local": "Description: o perfume atrai polinizadores noturnos, como mariposas; Wildlife Value: Birds, butterflies, moths"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Esfingídeos são os principais polinizadores de Nicotiana alata.",
+   "nota": "Nenhuma fonte aberta dá a espécie da mariposa. A primeira fonte diz a família; a NC State só diz mariposas.",
+   "revisao": "corrigida",
+   "motivo": "A lista estava incompleta: a NC State também traz borboletas em Wildlife Value."
+  },
+  {
+   "slug": "miomiquinho",
+   "campo": "rega_quando",
+   "valor": "Regue de modo que a terra fique sempre úmida.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-nierembergia-linariifolia",
+     "local": "Description: solo fértil, úmido e bem drenado; manter úmido (\"keep moist\")"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefere solo fértil, úmido e bem drenado; manter úmido.",
+   "nota": "A Wisconsin diz que o gênero aguenta seca depois de estabelecido.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "miomiquinho",
+   "campo": "abelhas",
+   "valor": [
+    "Chalepogenus parvus (coleta óleo na flor)",
+    "Chalepogenus nigripes (coleta óleo na flor)",
+    "Chalepogenus brevipilli (coleta óleo na flor)",
+    "Centris tricolor (coleta óleo na flor)",
+    "Tapinotaspis chalybaea (coleta óleo na flor)",
+    "Apis mellifera (abelha-europeia, exótica)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cosacov-2008-nierembergia-linariifolia",
+     "local": "Study species (visitas de T. chalybaea, C. tricolor, Ch. nigripes, Ch. brevipilli e Ch. parvus); Results, Pollinator assemblage composition, e Fig. 2: Ch. parvus, C. tricolor e Ch. nigripes são as mais frequentes; Apis mellifera em duas populações (Argentina)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "As mais frequentes foram Ch. parvus, C. tricolor e Ch. nigripes; Apis mellifera em duas populações.",
+   "nota": "Estudo na Argentina central. As sete espécies do artigo são estas seis e uma Halictidae não identificada, que ficou fora.",
+   "revisao": "aprovada",
+   "motivo": "Lista conferida no artigo."
+  },
+  {
+   "slug": "cariru",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "flora-paraiba-talinaceae-2022",
+     "local": "Talinum fruticosum: encontrada com flores e frutos de janeiro a setembro; no material examinado, também em outubro, por dois coletores (2008 e 2011) (Paraíba): meses 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Encontrada com flores e frutos de janeiro a setembro.",
+   "nota": "Só Paraíba. A frase do artigo vai até setembro; outubro vem do material examinado.",
+   "revisao": "corrigida",
+   "motivo": "Entrou outubro: o material do mesmo artigo tem duas coletas com flor e fruto nesse mês, de coletores diferentes (15/10/2008 e 29/10/2011), e não uma."
+  },
+  {
+   "slug": "cariru",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas solitárias (visitam a flor; espécies não identificadas na fonte)",
+    "Apis mellifera (abelha-europeia/africanizada, exótica)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "PDF p. 80, Talinum triangulare: abelhas, sobretudo as solitárias, são os principais visitantes das flores"
+    },
+    {
+     "fonte_id": "talinum-triangulare-insetos-camaroes-2021",
+     "local": "Table 1 (PDF p. 4): Apis mellifera colheu néctar e pólen nas flores de Talinum triangulare (Bafut, Camarões)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Muitas espécies de abelhas, principalmente as solitárias, são os principais visitantes florais.",
+   "nota": "O estudo de Camarões também traz Ceratina sp. e Lasioglossum sp., e as borboletas Acraea acerata e Papilio demodocus; ficaram fora por serem registros da África.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "gervao",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-stachytarpheta-cayennensis",
+     "local": "Landscape Uses: General, Parks & Gardens, Small Gardens, Flowerbed / Border (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Usos: jardins, jardins pequenos, canteiro e bordadura.",
+   "nota": "A fonte não fala de vaso; não achei fonte da espécie que fale.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "gervao",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "verbenaceae-espirito-santo-2021",
+     "local": "p. 30-31, Stachytarpheta cayennensis, Phenology: coletada com flores e frutos o ano todo (Espírito Santo): meses 1 a 12"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Coletada com flores e frutos ao longo de todo o ano.",
+   "nota": "Só Espírito Santo. O material citado no texto traz fruto em janeiro, fevereiro, março, abril, junho, agosto, novembro e dezembro.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "chanana",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "unirio-herbario-turnera-subulata",
+     "local": "ficha da espécie: cultivada como ornamental, pelo efeito das flores na composição de canteiros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Cultivada para fins ornamentais, pelo efeito das flores na composição de canteiros.",
+   "nota": "A fonte não fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "verbena-roxa",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-verbena-bonariensis",
+     "local": "Suggested planting locations and garden types: Patio/Container Plants; Flower borders and beds"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Locais sugeridos: vasos e pátio; canteiros e bordas de flores.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "erva-arame",
+   "campo": "floracao_meses",
+   "valor": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "biondi-2007-fenologia-campos",
+     "local": "p. 273 (PDF p. 6), Figura 1, linha Verbena rigida: flores de setembro a dezembro e de janeiro a abril (meses 9, 10, 11, 12, 1, 2, 3 e 4) (Curitiba, PR, 2004)"
+    },
+    {
+     "fonte_id": "bastos-grimaldi-2020-fenologia-serra-oratorio",
+     "local": "Results, Verbena rigida, e Table 2: plena floração de janeiro a março (meses 1, 2 e 3) (Serra do Oratório, SC)"
+    },
+    {
+     "fonte_id": "ufrgs-flora-campestre-verbena-rigida",
+     "local": "Floração: primavera e verão"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Plena floração entre janeiro e março (SC); em Curitiba, da primavera a abril.",
+   "nota": "Meses de Curitiba lidos nas barras da figura: a barra vai do começo de setembro a meados de maio. Em maio a legenda já diz \"terminada ou terminando\"; por isso maio ficou fora.",
+   "revisao": "aprovada",
+   "motivo": "Figura conferida barra a barra."
+  },
+  {
+   "slug": "erva-arame",
+   "campo": "frutificacao_meses",
+   "valor": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "biondi-2007-fenologia-campos",
+     "local": "p. 273 (PDF p. 6), Figura 1, linha Verbena rigida: frutos de meados de outubro a dezembro e de janeiro a meados de maio (meses 10, 11, 12, 1, 2, 3, 4 e 5) (Curitiba, PR, 2004)"
+    },
+    {
+     "fonte_id": "bastos-grimaldi-2020-fenologia-serra-oratorio",
+     "local": "Results, Verbena rigida, e Table 2: frutos em abril, maduros em maio (meses 4 e 5) (Serra do Oratório, SC)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Frutificou em abril; em maio, no fim do ciclo, tinha frutos maduros.",
+   "nota": "Outubro a março só na figura de Curitiba, lida pelas barras.",
+   "revisao": "corrigida",
+   "motivo": "Meses mantidos; o local da citação foi acertado: na figura a barra acaba em meados de maio, não no começo."
+  },
+  {
+   "slug": "alamanda",
+   "campo": "rega_quando",
+   "valor": "Regue bem e deixe a terra secar um pouco, mas não de todo, antes de regar de novo.",
+   "citacoes": [
+    {
+     "fonte_id": "wisc-allamanda-cathartica",
+     "local": "cultivo: regar com regularidade e a fundo, deixando o solo secar um pouco entre as regas, mas não por completo, o que derruba as flores (Wisconsin, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regar a fundo, deixando o solo secar um pouco, mas não por completo, entre as regas.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alamanda",
+   "campo": "poda",
+   "valor": "drastica",
+   "citacoes": [
+    {
+     "fonte_id": "wisc-allamanda-cathartica",
+     "local": "cultivo: pode ser cortada até 1 ou 2 nós na primavera, pouco antes de voltar a crescer, para ficar compacta e florir (Wisconsin, EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pode ser cortada até 1 ou 2 nós, pouco antes de voltar a crescer, para ficar mais compacta e florir.",
+   "nota": "Cultivo em vaso, com inverno dentro de casa.",
+   "revisao": "corrigida",
+   "motivo": "De leve para drastica: no site, leve aparece como \"só poda leve\", e a Wisconsin diz que a planta pode ser cortada até 1 ou 2 nós. A NParks só fala em poda de vez em quando, sem dizer a intensidade, e não contradiz."
+  },
+  {
+   "slug": "alamanda",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "nparks-allamanda-cathartica",
+     "local": "texto de abertura e Associated Fauna: flores visitadas por abelhas; Bee-Attracting Plant (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "As flores são visitadas por abelhas, aves e borboletas.",
+   "nota": "Registro de Singapura.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alamanda",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam a flor; espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "nparks-allamanda-cathartica",
+     "local": "texto de abertura e Associated Fauna: flores visitadas por borboletas; Butterfly-Attracting Plant (Singapura)"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-allamanda-cathartica",
+     "local": "Attracts: Butterflies; indicada para jardim de borboletas (EUA)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "As flores são visitadas por abelhas, aves e borboletas.",
+   "nota": "Registros de Singapura e dos EUA.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alamanda",
+   "campo": "aves",
+   "valor": [
+    "Trochilidae (beija-flores, visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "wisc-allamanda-cathartica",
+     "local": "descrição: beija-flores visitam as flores (EUA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Beija-flores visitam as flores.",
+   "nota": "Só a família. O revisor decide se vale: a verbena-roxa já usa Trochilidae assim. A ave citada pela NParks não existe no Brasil.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "costela-de-adao",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-gardeningsg-monstera-adansonii",
+     "local": "texto de cuidados: a poda regular deixa a planta mais cheia (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A poda regular deixa a planta mais cheia.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "costela-de-adao",
+   "campo": "floracao_meses",
+   "valor": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mayo-andrade-2013-monstera-bahia",
+     "local": "PDF p. 17 e 19 (p. 23 e 25 impressas), Phenology: subsp. blanchetii, flores de outubro a abril; subsp. klotzschiana, de dezembro a abril: meses 10, 11, 12, 1, 2, 3 e 4 (estudo da Bahia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flores de outubro a abril em uma subespécie e de dezembro a abril na outra.",
+   "nota": "União das duas subespécies comuns na Bahia. Dentro de casa, em geral não floresce (NC State).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "costela-de-adao",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mayo-andrade-2013-monstera-bahia",
+     "local": "PDF p. 17 e 19 (p. 23 e 25 impressas), Phenology: frutos o ano todo nas subsp. blanchetii e klotzschiana: meses 1 a 12 (estudo da Bahia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Frutificação ao longo de todo o ano, nas duas subespécies.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "filodendro-cordato",
+   "campo": "rega_quando",
+   "valor": "Regue quando os 2 ou 3 cm de cima da terra estiverem secos ao toque.",
+   "citacoes": [
+    {
+     "fonte_id": "ufifas-gs-heartleaf-philodendron",
+     "local": "cuidados: regar quando a primeira polegada (2,5 cm) do solo ficar seca ao toque (Flórida, planta de interior)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Regue quando a primeira polegada do solo ficar seca ao toque.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "filodendro-cordato",
+   "campo": "frutificacao_meses",
+   "valor": [
+    4,
+    5
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pontes-2010-araceae-pernambuco",
+     "local": "p. 39-40 impressas (PDF p. 51-52), Philodendron hederaceum var. hederaceum: frutifica em abril e maio (meses 4 e 5)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Frutifica em abril e maio.",
+   "nota": "A frase vem logo depois de dados de Croat (1997); não fica claro se é do autor. O material de Pernambuco confirma só maio (6/5/2009). Revisor decide.",
+   "revisao": "recusada",
+   "motivo": "Só dois meses, em frase que vem logo depois de dados de Croat (1997); o material de Pernambuco tem um único fruto, de maio, e a coleta de abril está estéril. Pouco para uma época."
+  },
+  {
+   "slug": "papo-de-peru",
+   "campo": "rega",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-aristolochia-gigantea",
+     "local": "Cultivation: regar à vontade na época de crescimento e com mais economia no inverno (Reino Unido, em estufa)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Na época de crescimento, regar à vontade; no inverno, com mais economia.",
+   "nota": "Mesmo valor dado em outras fichas com a mesma frase da RHS (bons-dias, maracujá-folha-de-uva).",
+   "revisao": "aprovada",
+   "motivo": "A RHS nomeia a espécie e fala de regar (\"water freely\"). A mesma frase já deu \"muita\" em outras fichas; o local diz que é estufa no Reino Unido."
+  },
+  {
+   "slug": "papo-de-peru",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-aristolochia-gigantea",
+     "local": "Landscape Location: Container, Vertical Spaces; Tags: container plant, arbor, trellis; Description: também em estufa ou jardim de inverno"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Locais: vaso e espaços verticais, com treliça ou caramanchão.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "papo-de-peru",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-aristolochia-gigantea",
+     "local": "Pruning: grupo de poda 11"
+    },
+    {
+     "fonte_id": "rhs-grupos-de-poda",
+     "local": "Pruning group 11, Vigorous climbers: não precisam de poda regular; aparar para caber no espaço"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-aristolochia-gigantea",
+     "local": "Description: podar no fim do inverno ou começo da primavera"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Grupo 11: não precisa de poda regular; pode ser preciso aparar para caber no espaço.",
+   "nota": "A NC State confirma que se poda, mas não diz quanto; por isso uma_fonte.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "fumo-de-jardim",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "RHS diz \"no pruning required\", sem valor correspondente; Missouri só fala do gênero; estudos de polinização sem espécie de ave"
+  },
+  {
+   "slug": "miomiquinho",
+   "campos": [
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS diz que não precisa de poda; NC State e Wisconsin nada dizem; estudo da Argentina só tem abelhas"
+  },
+  {
+   "slug": "sororoca",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks e busca do artigo de Kress e Stone 1993 (só resumo): morcegos polinizam; sem frugívoros por nome"
+  },
+  {
+   "slug": "cariru",
+   "campos": [
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "borboletas só em Camarões, espécies africanas; pets mantido vazio pelo oxalato"
+  },
+  {
+   "slug": "major-gomes",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks, PROTA e ECHO já usados; só sites de loja falam de quando regar e podar"
+  },
+  {
+   "slug": "chanana",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "UNIRIO e NParks reabertos; sem estudo de toxicidade da espécie"
+  },
+  {
+   "slug": "verbena-vermelha",
+   "campos": [
+    "crescimento",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "guia fenológico do Pampa (Bio Diverso, 2025, p. 17) marca fruto só em dezembro, e a barra da flor não aparece: pouco para uma época"
+  },
+  {
+   "slug": "gervao",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "estudos de beija-flor são de outras Stachytarpheta; dicas de poda, de S. jamaicensis e S. mutabilis"
+  },
+  {
+   "slug": "verbena-roxa",
+   "campos": [
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "flora de Ibitipoca só com flor em fevereiro e março; Flora Campestre da UFRGS sem página da espécie; tese de Mosconi (UBA) com certificado vencido"
+  },
+  {
+   "slug": "erva-arame",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "GISD e NC State já usados; NC State só diz \"songbirds\""
+  },
+  {
+   "slug": "bico-de-nambu",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS sem água; tese de Hofreiter fala de beija-flores e de aves que comem a semente só no gênero; Smithsonian recusou acesso"
+  },
+  {
+   "slug": "alamanda",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "floras do Pará e buscas de fenologia: sem meses"
+  },
+  {
+   "slug": "costela-de-adao",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Penn State dá quando regar só para o gênero; polinização estudada em outras Monstera"
+  },
+  {
+   "slug": "filodendro-cordato",
+   "campos": [
+    "poda",
+    "floracao_meses",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "floração de Croat não é do Brasil, com uma só coleta brasileira com flor (julho, BA); Clemson fora do ar"
+  },
+  {
+   "slug": "papo-de-peru",
+   "campos": [
+    "rega_quando",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "Flora do Espírito Santo: flor em abril e julho, fruto em maio e julho, meses soltos; polinização por moscas, sem abelhas"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "gervao",
+   "campo": "floracao_meses",
+   "problema": "Falta maio: em Minas não houve flor só em maio de 2003, mas no Espírito Santo a espécie foi coletada com flores o ano todo; a regra é a união das fontes brasileiras.",
+   "fonte": "verbenaceae-espirito-santo-2021",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fonseca-2006-stachytarpheta-lepidopteros",
+     "local": "Resultados e Discussão — floração longa, sem flores apenas em maio de 2003; picos de out a jan (Estação Ambiental de Peti, MG, jun/2002–mai/2003)"
+    },
+    {
+     "fonte_id": "verbenaceae-espirito-santo-2021",
+     "local": "p. 30-31, Phenology: coletada com flores e frutos o ano todo (Espírito Santo): meses 1 a 12"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Soma: todos menos maio (MG) mais o ano todo (ES) dá os 12 meses. A frase do artigo do Espírito Santo é explícita."
+  },
+  {
+   "slug": "cariru",
+   "campo": "floracao_meses",
+   "problema": "Faltam junho e julho: na Paraíba a espécie foi encontrada com flores de janeiro a setembro; a regra é a união das fontes brasileiras.",
+   "fonte": "flora-paraiba-talinaceae-2022",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-bp91-apicolas-pantanal",
+     "local": "Tabela 1, PDF p. 38, Portulacaceae, Talinum triangulare (caruru): meses de floração 1-5 e 8-12 (Pantanal, herbário CPAP e literatura)"
+    },
+    {
+     "fonte_id": "flora-paraiba-talinaceae-2022",
+     "local": "Talinum fruticosum: encontrada com flores e frutos de janeiro a setembro; no material examinado, também em outubro (Paraíba): meses 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Soma: 1-5 e 8-12 (Pantanal) mais 1-10 (Paraíba) dá os 12 meses. O BP91 não abriu em 28/12/2026 (Embrapa fora do ar); os meses dele já estavam publicados e foram conferidos na revisão de 22/12/2026."
+  }
+ ]
+}

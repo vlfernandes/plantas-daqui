@@ -221,9 +221,21 @@
     "confianca": "confirmado"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Chalepogenus parvus (coleta óleo na flor)",
+      "Chalepogenus nigripes (coleta óleo na flor)",
+      "Chalepogenus brevipilli (coleta óleo na flor)",
+      "Centris tricolor (coleta óleo na flor)",
+      "Tapinotaspis chalybaea (coleta óleo na flor)",
+      "Apis mellifera (abelha-europeia, exótica)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cosacov-2008-nierembergia-linariifolia",
+        "local": "Study species (visitas de T. chalybaea, C. tricolor, Ch. nigripes, Ch. brevipilli e Ch. parvus); Results, Pollinator assemblage composition, e Fig. 2: Ch. parvus, C. tricolor e Ch. nigripes são as mais frequentes; Apis mellifera em duas populações (Argentina)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
@@ -297,6 +309,16 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-24",
-  "revisao_notas": "Revisão independente 24/12/2026: fontes abertas e conferidas. pets: 'toxica' mantido, por casos naturais em bois e ovelhas e teste em cabras (vários tipos de animal); sem fonte para cães ou gatos, e o alerta diz isso. Os casos em bois e ovelhas estão sob N. hippomanica, sinônimo desta espécie na Flora do Brasil (conferido no arquivo da Flora) e em Vignoli-Silva & Mentz 2006; os autores argentinos tratam as duas como separadas. ASPCA (cães e gatos) e MSD: gênero ausente. A calcinose em ovelhas é de outras espécies (N. veitchii e N. rivularis). Rega: 'media' vem de 'manter úmido' (NC State); Wisconsin só fala em resistir à seca, o que não é rega. MUDOU resumo: saiu o conselho de manter longe, que a fonte não dá. DIVERGENTE: porte_m — RHS até 20 cm; 10 a 37 cm na natureza (Vignoli-Silva & Mentz 2006). Nome: miomiquinho é o único que esse trabalho dá como brasileiro; os outros da Flora são da Argentina e do Uruguai. O mesmo trabalho cita que ela se comporta como invasora de pastagens (Sacco et al. 1982), no Sul, onde é nativa. Variedades: conferidas em Wisconsin e na NC State; nada no RNC. Não consta em ameacadas.csv. Fotos: 5 vistas, grau de pesquisa e licença conferidos; só a quarta é do Brasil (Santa Maria, RS)."
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente 24/12/2026: fontes abertas e conferidas. pets: 'toxica' mantido, por casos naturais em bois e ovelhas e teste em cabras (vários tipos de animal); sem fonte para cães ou gatos, e o alerta diz isso. Os casos em bois e ovelhas estão sob N. hippomanica, sinônimo desta espécie na Flora do Brasil (conferido no arquivo da Flora) e em Vignoli-Silva & Mentz 2006; os autores argentinos tratam as duas como separadas. ASPCA (cães e gatos) e MSD: gênero ausente. A calcinose em ovelhas é de outras espécies (N. veitchii e N. rivularis). Rega: 'media' vem de 'manter úmido' (NC State); Wisconsin só fala em resistir à seca, o que não é rega. MUDOU resumo: saiu o conselho de manter longe, que a fonte não dá. DIVERGENTE: porte_m — RHS até 20 cm; 10 a 37 cm na natureza (Vignoli-Silva & Mentz 2006). Nome: miomiquinho é o único que esse trabalho dá como brasileiro; os outros da Flora são da Argentina e do Uruguai. O mesmo trabalho cita que ela se comporta como invasora de pastagens (Sacco et al. 1982), no Sul, onde é nativa. Variedades: conferidas em Wisconsin e na NC State; nada no RNC. Não consta em ameacadas.csv. Fotos: 5 vistas, grau de pesquisa e licença conferidos; só a quarta é do Brasil (Santa Maria, RS). | Completar (28/12/2026): rega_quando, abelhas.",
+  "rega_quando": {
+    "valor": "Regue de modo que a terra fique sempre úmida.",
+    "citacoes": [
+      {
+        "fonte_id": "ncsu-toolbox-nierembergia-linariifolia",
+        "local": "Description: solo fértil, úmido e bem drenado; manter úmido (\"keep moist\")"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }
