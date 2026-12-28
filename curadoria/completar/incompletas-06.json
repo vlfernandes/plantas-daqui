@@ -1,0 +1,376 @@
+{
+ "propostas": [
+  {
+   "slug": "caroa",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ecocrop-neoglaziovia-variegata",
+     "local": "Ecology, Light intensity: ótimo 'very bright'; limites de 'very bright' a 'clear skies' (céu aberto)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Light intensity: very bright (optimal); very bright – clear skies (absolute).",
+   "nota": "Ficha de exigências de cultivo da FAO, não descrição de habitat. Useful Tropical Plants repete ('requires a sunny position') citando o Ecocrop: é a mesma fonte. A ficha grafa 'Neoglazovia variegata Mez.'. Na natureza também cresce em caatinga sombreada (Plantas para o Futuro).",
+   "revisao": "aprovada",
+   "motivo": "Conferido na FAO: é exigência de cultivo, e \"very bright\" é o ótimo. Plantas para o Futuro cita caroazais em caatinga sombreada, mas só como lugar de colheita na natureza; não sustenta meia_sombra."
+  },
+  {
+   "slug": "caroa",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "O resíduo fresco das folhas desfibradas pode fazer mal a bois, cabras e ovelhas que o comem, pela fibra e pelo suco.",
+    "para": [
+     "pets"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 456 do PDF (p. 455 impressa): resíduos in natura do desfibramento podem ocasionar problemas a bovinos, ovinos e caprinos, pela fibra (bucha) e pelo suco (seiva)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "in natura esses resíduos podem ocasionar problemas aos animais, pela presença de uma grande quantidade de fibra (bucha) e suco (seiva)",
+   "nota": "Fala do resíduo industrial, não da planta no jardim; não prova nada para cães e gatos. O revisor decide se interessa ao leigo.",
+   "revisao": "recusada",
+   "motivo": "A fonte fala do resíduo industrial fresco dado ao gado, por excesso de fibra e suco; não diz que a planta no jardim faz mal. Mesmo caso do urucum."
+  },
+  {
+   "slug": "estrela-da-terra",
+   "campo": "rega_quando",
+   "valor": "Regue quando a terra estiver seca ao toque.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-cryptanthus-bivittatus",
+     "local": "Description: regar quando o solo estiver seco ao toque; em clima quente, rega regular"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Watering should be done when the soil is dry to the touch.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "banana-do-mato",
+   "campo": "abelhas",
+   "valor": [
+    "Bombus morio (mamangava)",
+    "Trigona spinipes (irapuá; rouba pólen e néctar)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "bromelias-canela-2005-polinizacao-antiacantha",
+     "local": "Resumo: 38% das visitas foram de abelhas, 96% delas de Bombus morio; Trigona spinipes rouba pólen e néctar de manhã cedo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Of the 38% of bee visits, 96% were made by Bombus morio […]. Trigona spinipes frequently acted as a pollen and nectar thief",
+   "nota": "Lido só o resumo, no Europe PMC; o site da editora (Thieme) recusou o acesso. A lista pode ter mais espécies no artigo inteiro.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "macambira",
+   "campo": "frutifera",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "bromelias-souza-2022-plantas-alimenticias-bahia",
+     "local": "Tabela 2 (Serra dos Morgados, Jaguarari-BA): Macambira, Bromelia laciniosa, parte usada: fruto, consumido in natura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Macambira — Bromelia laciniosa — Fruit — In natura",
+   "nota": "Responde ao motivo da retirada (faltava dizer como se come). Uso pouco citado pelos moradores (saliência 0,02). Em outras espécies do gênero o fruto cru irrita a boca; nada achado para esta.",
+   "revisao": "aprovada",
+   "motivo": "A Tabela 2 traz a espécie, o fruto e o consumo in natura; responde ao motivo da retirada. Busca própria não achou relato de irritação nesta espécie, só em outras do gênero."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "macela-da-terra",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro, dois TCCs da UFC (só irrigação do experimento), Europe PMC, buscas por visitantes florais"
+  },
+  {
+   "slug": "begonia-azedinha",
+   "campos": [
+    "foto",
+    "luz",
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "propagacao",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist junta a espécie em B. cucullata; Kew também a trata como sinônimo. Quase toda fonte de cultivo fala de B. cucullata ou das híbridas"
+  },
+  {
+   "slug": "bromelia-recurvata",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "propagacao",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS (4 páginas, sem cultivo), Jardim Botânico de Montevidéu (403), HortFlora Victoria (sem conexão); o resto são lojas e blogs"
+  },
+  {
+   "slug": "banana-do-mato",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "RHS e Useful Tropical Plants (sem cultivo), Jardim Botânico de Montevidéu (403), buscas em português e espanhol"
+  },
+  {
+   "slug": "gravateiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS (só tolerância à seca), RHS, Useful Tropical Plants; congresso de Barbosa-Filho e Araújo 2007 não achado"
+  },
+  {
+   "slug": "macambira",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "pets"
+   ],
+   "onde": "TCC da UFPB (roçado), Cavalcante 2017, UFCG 2022, RHS; luz só para germinar semente"
+  },
+  {
+   "slug": "estrela-da-terra",
+   "campos": [
+    "foto",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist: 7 observações com licença livre, todas de cultivo (casual), nenhuma com grau de pesquisa"
+  },
+  {
+   "slug": "dyckia",
+   "campos": [
+    "foto",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "iNaturalist sem observação. Em Plantas para o Futuro (p. 982-983), rega por estação e crescimento lento são de D. marnier-lapostollei"
+  },
+  {
+   "slug": "gravateirinho",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "abelhas"
+   ],
+   "onde": "RHS (sem cultivo) e buscas em três línguas: só lojas e guias do gênero"
+  },
+  {
+   "slug": "macambira-de-flecha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutificacao_meses",
+    "frutifera"
+   ],
+   "onde": "Jorge 2018 e resumos de 2016, 2021 e 2024; artigos sobre plantas alimentícias citam folha e semente, não o fruto"
+  },
+  {
+   "slug": "caroa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "pets"
+   ],
+   "onde": "Ecocrop (dá chuva anual, não rega), Plantas para o Futuro, Useful Tropical Plants, artigos de micropropagação"
+  },
+  {
+   "slug": "vriesea",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "RHS (página da espécie sem cultivo; a que traz rega é de V. splendens), HortFlora Victoria (sem conexão), projeto do IAT-PR (404), teses"
+  },
+  {
+   "slug": "trapoeraba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro (só adapta T. zanonia) e busca na web: só outras Tradescantia"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "banana-do-mato",
+   "campo": "aves",
+   "problema": "Lista incompleta: faltam os três beija-flores que mais polinizam a espécie no Sudeste.",
+   "fonte": "https://europepmc.org/article/MED/16025414",
+   "valor": [
+    "Leucochloris albicollis (beija-flor-de-papo-branco; visita a flor)",
+    "Thalurania glaucopis (beija-flor-de-fronte-violeta; visita a flor)",
+    "Amazilia fimbriata (beija-flor-de-garganta-verde; visita a flor)",
+    "Ramphodon naevius (beija-flor-rajado; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 570: espécie ornitófila, visitada por várias espécies de beija-flor; Leucochloris albicollis provavelmente o polinizador principal (Santos 2001)"
+    },
+    {
+     "fonte_id": "ufrgs-cartilha-bananinha-do-mato",
+     "local": "p. 2, 'Uso ornamental': inflorescência muito apreciada por beija-flores"
+    },
+    {
+     "fonte_id": "sp-cidade-amiga-fauna",
+     "local": "p. 96 (PDF), apêndice, tabela Herbáceas: Bromelia antiacantha atrai aves e mamíferos"
+    },
+    {
+     "fonte_id": "bromelias-canela-2005-polinizacao-antiacantha",
+     "local": "Resumo: Thalurania glaucopis, Amazilia fimbriata e Ramphodon naevius foram os polinizadores mais frequentes (55% das visitas)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "Conferido no resumo do artigo, que nomeia as três espécies como os polinizadores mais frequentes (55% das visitas). Cada beija-flor tem uma fonte só; por isso uma_fonte. Nomes populares iguais aos de outras fichas.",
+   "confere": true
+  },
+  {
+   "slug": "caroa",
+   "campo": "frutifera",
+   "problema": "Valor certo, com uma fonte só; achada uma segunda, independente.",
+   "fonte": "https://doi.org/10.1186/s13002-022-00542-8",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "kiill-santos-2013-caroa",
+     "local": "fôlder, painel Morfologia: fruto baga com polpa mucilaginosa, comestível e adocicada"
+    },
+    {
+     "fonte_id": "bromelias-souza-2022-plantas-alimenticias-bahia",
+     "local": "Tabela 2 (Serra dos Morgados, Jaguarari-BA): Caroá, Neoglaziovia variegata, fruto consumido in natura, cozido ou assado"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "nota": "Tabela 2 conferida no texto completo do artigo. O fôlder da Embrapa não abriu hoje (site fora do ar); vale a conferência de 21/12/2026 escrita na ficha."
+  },
+  {
+   "slug": "macambira",
+   "campo": "vaso_ou_chao",
+   "problema": "Ficha diz só 'chao'; uma lista de uso paisagístico indica a espécie para maciço e/ou vaso.",
+   "fonte": "https://dialnet.unirioja.es/descarga/articulo/6294768.pdf",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "ufpb-andrade-2016-macambira-rocados",
+     "local": "PDF p. 18-19: plantio em campo, em covas, no espaçamento de 2 m x 1 m"
+    },
+    {
+     "fonte_id": "souza-2021-macambiras",
+     "local": "p. 3 (Introduction) e p. 9 (Potentials and Uses): usada como planta ornamental e cerca viva"
+    },
+    {
+     "fonte_id": "beckmann-cavalcante-2017-ornamentais-caatinga",
+     "local": "p. 49, Tabela 2: Bromelia laciniosa, uso multifuncional, maciço e/ou vaso; p. 52: maciços e cultivo em vaso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "Tabela 2 conferida no PDF. O vaso tem uma fonte só, que indica potencial, sem ensaio de cultivo.",
+   "confere": true
+  },
+  {
+   "slug": "estrela-da-terra",
+   "campo": "pets",
+   "problema": "Ficha diz sem_relatos, mas a ASPCA traz a espécie como não tóxica para cães e gatos, e a NC State repete.",
+   "fonte": "https://plants.ces.ncsu.edu/plants/cryptanthus-bivittatus/",
+   "valor": "nao_toxica",
+   "citacoes": [
+    {
+     "fonte_id": "aspca-plantas",
+     "local": "listas de plantas para cães e para gatos, conferidas em 28/12/2026: Cryptanthus bivittatus (grafado \"bivattus minor\"; Earth Star, Pink Starlite, Star Plant) entre as não tóxicas"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-cryptanthus-bivittatus",
+     "local": "Tags: 'non-toxic for cats' e 'non-toxic for dogs'"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "uma_fonte: a NC State usa os mesmos nomes populares da ASPCA e não diz de onde tirou; pode ser cópia. Um blog da Universidade da Califórnia parece pôr \"Earth Star\" entre as tóxicas, sem nome científico; visto só na busca, a página recusou o acesso (403).",
+   "confere": true
+  }
+ ]
+}
