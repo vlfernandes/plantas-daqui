@@ -127,9 +127,18 @@
     "confianca": "confirmado"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "seringueira-tratos-culturais-pesagro-2010",
+        "local": "PDF p. 2, Desbrota e Formação de copa (seringal, árvore jovem): tirar brotos laterais até 2,20 a 2,50 m; se houver brotos demais na copa, tirar ramos fracos e deixar 4 a 5 por haste (a fonte diz que formar a copa é pouco usado hoje)"
+      },
+      {
+        "fonte_id": "icraf-hevea-brasiliensis",
+        "local": "PDF p. 4, Tree management (plantio comercial): poda para dar forma e retirada dos brotos laterais"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "propagacao": {
     "valor": [
@@ -191,9 +200,16 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas-melíferas (Apis; espécie não identificada na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "icraf-hevea-brasiliensis",
+        "local": "PDF p. 1: flores polinizadas por insetos como abelhas-melíferas e mosquitinhos"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
@@ -248,8 +264,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente em 23/12/2026. Mudou: rega de 'pouca' para sem_dados. A fonte fala em tolerância à seca e conta que, na seca de 1985 em São Paulo, só os seringais plantados naquele ano precisaram de irrigação (Embrapa Cerrados, Documentos 70, PDF p. 15); é um relato, não orientação de rega. Entrou alerta de alergia ao látex. Fotos: todas conferidas; as originais eram da espécie certa, mas quatro das cinco eram só fruto ou semente. Saíram duas repetitivas (30552279 e 104186800) e entraram duas de folhas, do mesmo comando do iNaturalist (504862381 e 598274501). Várias são de plantas cultivadas fora do Brasil. DIVERGENTE: porte_m — em cultivo até 25 m (usado); IPÊ 20-30 m; na natureza até 40 m (Feedipedia) ou 50 m (Embrapa). Floração: usada a parte comum das duas fontes (Acre, julho a setembro; IPÊ, agosto a novembro). A ficha do IPÊ dá frutificação 'abril a março', provável erro, não usada. Pets: gênero ausente da ASPCA e do MSD, mas a semente é tóxica para animais (Feedipedia), então sem_dados. Calçada: não achei indicação de arborização urbana. Não consta na lista oficial de ameaçadas (Portaria MMA 1.783/2026). Variedades conferidas uma a uma no RNC. Nos plantios comerciais a muda é enxertada, método fora da lista de valores. DIVERGENTE: luz — estudo de Senevirathna et al. 2003 (Tree Physiology), citado na extração e não relido nesta revisão, diz que mudas toleram sombra leve; mantido sol_pleno.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente em 23/12/2026. Mudou: rega de 'pouca' para sem_dados. A fonte fala em tolerância à seca e conta que, na seca de 1985 em São Paulo, só os seringais plantados naquele ano precisaram de irrigação (Embrapa Cerrados, Documentos 70, PDF p. 15); é um relato, não orientação de rega. Entrou alerta de alergia ao látex. Fotos: todas conferidas; as originais eram da espécie certa, mas quatro das cinco eram só fruto ou semente. Saíram duas repetitivas (30552279 e 104186800) e entraram duas de folhas, do mesmo comando do iNaturalist (504862381 e 598274501). Várias são de plantas cultivadas fora do Brasil. DIVERGENTE: porte_m — em cultivo até 25 m (usado); IPÊ 20-30 m; na natureza até 40 m (Feedipedia) ou 50 m (Embrapa). Floração: usada a parte comum das duas fontes (Acre, julho a setembro; IPÊ, agosto a novembro). A ficha do IPÊ dá frutificação 'abril a março', provável erro, não usada. Pets: gênero ausente da ASPCA e do MSD, mas a semente é tóxica para animais (Feedipedia), então sem_dados. Calçada: não achei indicação de arborização urbana. Não consta na lista oficial de ameaçadas (Portaria MMA 1.783/2026). Variedades conferidas uma a uma no RNC. Nos plantios comerciais a muda é enxertada, método fora da lista de valores. DIVERGENTE: luz — estudo de Senevirathna et al. 2003 (Tree Physiology), citado na extração e não relido nesta revisão, diz que mudas toleram sombra leve; mantido sol_pleno. | Completar (28/12/2026): poda, abelhas.",
   "nomes_populares": [
     {
       "nome": "seringueira-real",
