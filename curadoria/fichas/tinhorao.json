@@ -225,14 +225,24 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
       3,
       4,
-      5
+      5,
+      6,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
         "fonte_id": "maia-2006-ufpe-annonaceae-araceae",
         "local": "p. 35 (49 do PDF): em Goiana, Pernambuco, floração do fim de março ao fim de maio de 2005, logo após as primeiras chuvas fortes"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-caladium-bicolor",
+        "local": "etiquetas com flor, por mês, de pelo menos dois coletores: jan (IFAM 14364, UFC 21841, IMA 9399), fev (ALCB 5870, RB01485922), mar (UFC 33731, IMA 47632, UFRN 18977), abr (UFPE 18659, CPAP 19549, IMA 32546), mai (IMA 57307, UFS 42496, UEFS 44823), jun (IMA 2692, IMA 51644), out (UFAC 22258, UFJF 72000, RB00699066), nov (UnB 184320, UFJF 22763, UFC 43706), dez (IFAM 14307, UFJF 22806, UFBA 97749)"
       }
     ],
     "confianca": "uma_fonte"
@@ -558,8 +568,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente: todas as citações foram abertas e conferidas; nenhum valor existente precisou ser corrigido. Pets: conferido na ficha da ASPCA (C. hortulanum, tóxica para cães, gatos e cavalos) e na tabela do MSD (Caladium spp). Mudou: porte_m passou a confirmado (UF/IFAS FPS83, que trata C. x hortulanum, sinônimo de C. bicolor na Flora do Brasil); semente ganhou segunda fonte; floração e abelhas preenchidas com a dissertação de Maia (UFPE, 2006), só de uma população de Pernambuco, em 2005. As abelhas só coletam pólen; o polinizador é o besouro Cyclocephala celata, sem campo próprio. DIVERGENTE: porte_m — NC State e UF/IFAS dão 0,3–0,6 m; NParks dá até 0,9 m, 'often shorter'; usado 0,6. DIVERGENTE: luz — NParks inclui sol pleno, UF/IFAS o aceita com solo rico e úmido e Wisconsin o restringe a cultivares tolerantes; sol_pleno ficou fora. DIVERGENTE: crescimento — NParks diz moderado; UF/IFAS diz rápido; mantido medio, o mais conservador. Rega: 'muita' vale na fase de crescimento, com solo úmido, não encharcado; no repouso (folhas secando), Wisconsin manda suspender a rega. Invasora: PIER a cita como invasora também em Palau e no Havaí (Big Island); UF/IFAS diz que não é conhecida como invasora. Não consta em ameacadas.csv. Fontes de cultivo são estrangeiras e descrevem sobretudo cultivares ornamentais, não a forma silvestre. Fotos abertas: todas mostram a planta viva; ordem mantida.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente: todas as citações foram abertas e conferidas; nenhum valor existente precisou ser corrigido. Pets: conferido na ficha da ASPCA (C. hortulanum, tóxica para cães, gatos e cavalos) e na tabela do MSD (Caladium spp). Mudou: porte_m passou a confirmado (UF/IFAS FPS83, que trata C. x hortulanum, sinônimo de C. bicolor na Flora do Brasil); semente ganhou segunda fonte; floração e abelhas preenchidas com a dissertação de Maia (UFPE, 2006), só de uma população de Pernambuco, em 2005. As abelhas só coletam pólen; o polinizador é o besouro Cyclocephala celata, sem campo próprio. DIVERGENTE: porte_m — NC State e UF/IFAS dão 0,3–0,6 m; NParks dá até 0,9 m, 'often shorter'; usado 0,6. DIVERGENTE: luz — NParks inclui sol pleno, UF/IFAS o aceita com solo rico e úmido e Wisconsin o restringe a cultivares tolerantes; sol_pleno ficou fora. DIVERGENTE: crescimento — NParks diz moderado; UF/IFAS diz rápido; mantido medio, o mais conservador. Rega: 'muita' vale na fase de crescimento, com solo úmido, não encharcado; no repouso (folhas secando), Wisconsin manda suspender a rega. Invasora: PIER a cita como invasora também em Palau e no Havaí (Big Island); UF/IFAS diz que não é conhecida como invasora. Não consta em ameacadas.csv. Fontes de cultivo são estrangeiras e descrevem sobretudo cultivares ornamentais, não a forma silvestre. Fotos abertas: todas mostram a planta viva; ordem mantida. | Completar (28/12/2026): rega_quando, floracao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "caládio",
@@ -592,5 +602,19 @@
         }
       ]
     }
-  ]
+  ],
+  "rega_quando": {
+    "valor": "Mantenha a terra sempre úmida, sem encharcar. Quando as folhas começarem a secar, pare de regar.",
+    "citacoes": [
+      {
+        "fonte_id": "psu-extension-caladiums",
+        "local": "Fertilizer and Water: terra sempre úmida por igual, nunca encharcada"
+      },
+      {
+        "fonte_id": "wisc-extension-caladiums",
+        "local": "quando as folhas começam a morrer, parar de regar; voltar quando surgir broto novo"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

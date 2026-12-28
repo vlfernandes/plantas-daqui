@@ -202,14 +202,54 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-asclepias-curassavica",
+        "local": "etiquetas com flor em todos os meses (jan a dez), de mais de 20 coletores por mês; ex.: jan FURB 56623, abr UCS 56377, jul UEMA 9999, out UEMA 11206"
+      },
+      {
+        "fonte_id": "wisc-extension-tropical-milkweed",
+        "local": "em clima tropical pode ter flor em qualquer época do ano"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-asclepias-curassavica",
+        "local": "etiquetas com fruto em todos os meses, de vários coletores: jan (UFPB 57061, UFRPE 34238, UNICAMP 62436), fev (UNICAMP 214088, UFU 67760), mar (IMA 32554, RB00049229, USP 128234), abr (UFSM 16589, FURB 12100, UFJ 2850), mai (UFPR 114510, RB01390463), jun (FURB 59277, IMA 18545), jul (RB01492704, UFPB 67045, IF 38513), ago (UNIVASF 21672, UFS 37647), set (UTFPR-CP 43219, UTFPR-DV 1277), out (UNIVASF 23394, UFBA 146887), nov (UEFS 236388, UFSJ 7325), dez (UFS 27182, RB00556059, INMA 39909)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": false,
@@ -435,8 +475,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão independente (22/12/2026). Conferidos nas fontes: luz (NCSU, UW, FPS-49), rega, porte_m (NCSU 0,6–0,9 m; UW 0,9–1,2 m; FPS-49 intro 0,6–1,2 m → 1,0 m), crescimento (FPS-49 'fast'), vaso_ou_chao, solo, poda (FPS-49 p. 3: cortar plantas velhas e lenhosas para rebrotar da base), propagacao (NCSU divisão/semente; UW estaca/semente), frutifera false (todas as partes venenosas), aves, abelhas (só legenda de foto da UW), borboletas (SJC p. 1 e Fuhro et al. 2010 conferidos no texto), alertas, fotos (5 fotos abertas, todas mostram a planta; licenças cc-by/cc-by-sa iNaturalist). pets: toxica confirmada — ASPCA (listas de cães e de gatos, abertas e conferidas: 'Milkweed, Asclepias species' na seção de tóxicas) e MSD (Asclepias spp. entre plantas com glicosídeos cardíacos); NCSU marca esta espécie como problema para cães, gatos e cavalos. nome_popular_principal 'oficial-de-sala': Tokarnia et al. 1972 p. 31 ('conhecida mais comumente pelo nome popular de oficial de sala'); também no catálogo da Flora; não é nome principal de outra ficha. SJC usa 'erva-de-rato'. Alterado: nota da variedade 'Red Butterfly' (era 'vermelho-escuras', só NCSU; UW descreve sépalas escarlates e corola amarela) e textos de local das citações de pets. Nenhum campo rebaixado. INVASORA fora da área natural: UF/IFAS Assessment (2025) — 'Invasive and not recommended by IFAS' nas três zonas da Flórida; HPWRA/Plant Pono (2015) — High Risk (score 14), naturalizada no Havaí. Não consta em ameacadas.csv. DIVERGENTE: crescimento — FPS-49: fast; NCSU: Medium; ficou rapido (uma_fonte). DIVERGENTE: rega — FPS-49 p. 2 'Drought tolerance: high'; NCSU/UW: solo úmido/umidade constante; ficou media. luz: FPS-49 p. 3 também aceita meia-sombra (uma fonte só; mantido sol_pleno). floracao_meses: Fuhro et al. 2010 (RS) pico em abril, retomadas em jul, out, nov e mar; UW: o ano todo em clima tropical — sem_dados.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "revisão independente (22/12/2026). Conferidos nas fontes: luz (NCSU, UW, FPS-49), rega, porte_m (NCSU 0,6–0,9 m; UW 0,9–1,2 m; FPS-49 intro 0,6–1,2 m → 1,0 m), crescimento (FPS-49 'fast'), vaso_ou_chao, solo, poda (FPS-49 p. 3: cortar plantas velhas e lenhosas para rebrotar da base), propagacao (NCSU divisão/semente; UW estaca/semente), frutifera false (todas as partes venenosas), aves, abelhas (só legenda de foto da UW), borboletas (SJC p. 1 e Fuhro et al. 2010 conferidos no texto), alertas, fotos (5 fotos abertas, todas mostram a planta; licenças cc-by/cc-by-sa iNaturalist). pets: toxica confirmada — ASPCA (listas de cães e de gatos, abertas e conferidas: 'Milkweed, Asclepias species' na seção de tóxicas) e MSD (Asclepias spp. entre plantas com glicosídeos cardíacos); NCSU marca esta espécie como problema para cães, gatos e cavalos. nome_popular_principal 'oficial-de-sala': Tokarnia et al. 1972 p. 31 ('conhecida mais comumente pelo nome popular de oficial de sala'); também no catálogo da Flora; não é nome principal de outra ficha. SJC usa 'erva-de-rato'. Alterado: nota da variedade 'Red Butterfly' (era 'vermelho-escuras', só NCSU; UW descreve sépalas escarlates e corola amarela) e textos de local das citações de pets. Nenhum campo rebaixado. INVASORA fora da área natural: UF/IFAS Assessment (2025) — 'Invasive and not recommended by IFAS' nas três zonas da Flórida; HPWRA/Plant Pono (2015) — High Risk (score 14), naturalizada no Havaí. Não consta em ameacadas.csv. DIVERGENTE: crescimento — FPS-49: fast; NCSU: Medium; ficou rapido (uma_fonte). DIVERGENTE: rega — FPS-49 p. 2 'Drought tolerance: high'; NCSU/UW: solo úmido/umidade constante; ficou media. luz: FPS-49 p. 3 também aceita meia-sombra (uma fonte só; mantido sol_pleno). floracao_meses: Fuhro et al. 2010 (RS) pico em abril, retomadas em jul, out, nov e mar; UW: o ano todo em clima tropical — sem_dados. | Completar (28/12/2026): floracao_meses, frutificacao_meses.",
   "nomes_populares": [
     {
       "nome": "algodãozinho-do-campo",

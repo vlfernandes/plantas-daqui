@@ -1,0 +1,590 @@
+{
+ "propostas": [
+  {
+   "slug": "chicoria-do-para",
+   "campo": "porte_m",
+   "valor": 0.4,
+   "citacoes": [
+    {
+     "fonte_id": "echo-culantro-eryngium-foetidum",
+     "local": "Description: planta de 8 a 40 cm de altura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plants grow 8 to 40 cm tall",
+   "nota": "Ficha técnica de cultivo. Etiquetas brasileiras de quintal dão quase sempre 20 a 50 cm.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "chicoria-do-para",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "echo-culantro-eryngium-foetidum",
+     "local": "Cultivation: vai bem em vaso"
+    },
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "cap. Eryngium foetidum, p. 732 impressa (PDF p. 733): cultivada em quintais urbanos e hortas; p. 736 impressa (PDF p. 737): mudas passam para o canteiro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Culantro grows well in containers",
+   "nota": "Vaso só na ECHO; quintal, horta e canteiro em Plantas para o Futuro Norte.",
+   "revisao": "corrigida",
+   "motivo": "O manual da Embrapa não abriu; o cultivo no chão passa a vir de Plantas para o Futuro Norte, relido na biblioteca."
+  },
+  {
+   "slug": "chicoria-do-para",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-eryngium-foetidum",
+     "local": "etiquetas com flor, por mês, de dois coletores ou mais: jan (IMA 35267, UNISANTA 8309, RB00439855), fev (UFRPE 24041, UEFS 32956, UFAC 36449), mar (UFRB 42491, UFS 9130), abr (IFAM 10960, UEFS 296549, UFPB 53247), mai (UFMS 12653, UFMT 46231, IPA 60012), jun (UFBA 129482, UFPB 55948, UFC 59964), jul (UFMA 15692, UFRPE 16514, IMA 19598), ago (UESB 14760, UFMT 16778), set (UFMT 12452, UESB 13853, UFS 41706), nov (URCA 12733, UFPB 61829, UFJF 73211), dez (IMA 8540, UFBA 98518, RB00439840)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas brasileiras com flor em todos os meses, menos outubro, que só tem uma",
+   "nota": "Março tem dois coletores claros (o terceiro, RB00933771, é duvidoso) e agosto também dois. Outubro tem só IFAM 7572, por isso ficou fora; a ficha já diz que dá semente o ano todo, então deve florir também em outubro. Decisão do revisor.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "oficial-de-sala",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-asclepias-curassavica",
+     "local": "etiquetas com flor em todos os meses (jan a dez), de mais de 20 coletores por mês; ex.: jan FURB 56623, abr UCS 56377, jul UEMA 9999, out UEMA 11206"
+    },
+    {
+     "fonte_id": "wisc-extension-tropical-milkweed",
+     "local": "em clima tropical pode ter flor em qualquer época do ano"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "In tropical climates may be in flower at any time of the year",
+   "nota": "Contagem por busca de palavras nos 3.000 primeiros registros do GBIF; exemplos lidos em cada mês. Fuhro et al. 2010 (RS), nas notas, dá pico em abril.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "oficial-de-sala",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-asclepias-curassavica",
+     "local": "etiquetas com fruto em todos os meses, de vários coletores: jan (UFPB 57061, UFRPE 34238, UNICAMP 62436), fev (UNICAMP 214088, UFU 67760), mar (IMA 32554, RB00049229, USP 128234), abr (UFSM 16589, FURB 12100, UFJ 2850), mai (UFPR 114510, RB01390463), jun (FURB 59277, IMA 18545), jul (RB01492704, UFPB 67045, IF 38513), ago (UNIVASF 21672, UFS 37647), set (UTFPR-CP 43219, UTFPR-DV 1277), out (UNIVASF 23394, UFBA 146887), nov (UEFS 236388, UFSJ 7325), dez (UFS 27182, RB00556059, INMA 39909)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas brasileiras com fruto em todos os meses do ano",
+   "nota": "Muitas são de fruto ainda verde.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "banana-de-macaco",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-philodendron-bipinnatifidum",
+     "local": "etiquetas com flor, por mês, de pelo menos três coletores: jan (CEN 19465, UNESP-RC 72481, RB01513881), fev (UFMG 184596, UFMG 78650, RB01132655), mar (UTFPR-CP 4938, IBGE 53845, UNESP-RC 72473), abr (UEFS 96432, PMSP 14182, RB00474378), mai (UFMT 49641, RB00600428, RB01402796), ago (UNESP-RC 50139, RB00472580, UC935568), set (CEN 22955, UFPR 42421, RB01498575), out e nov (15 e 17 coletores), dez (UFPR 41893, IAP 44782, RB01510564)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com flor de agosto a maio, com mais coletores em outubro e novembro",
+   "nota": "Pico em outubro e novembro. Junho tem dois coletores e julho um: ficaram de fora. Alguns registros são de plantas cultivadas.",
+   "revisao": "corrigida",
+   "motivo": "Meses mantidos. RB00472592 (março) e RB00718270 (agosto) são de planta com fruto, não com flor: trocadas por etiquetas com flor."
+  },
+  {
+   "slug": "banana-de-macaco",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-philodendron-bipinnatifidum",
+     "local": "etiquetas com fruto, por mês, de pelo menos dois coletores: jan (MBM 396340, UTFPR-CP 4676, RB01602932), fev (RB01381880, RB00706769), mar (FURB 13038, USP 209725, UB 2330), abr (UEFS 118333, PMSP 14182, RB00472599), nov (UTFPR-CP 15558, RB00472569, RB01509009), dez (IBGE 80516, RB01511641)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas com fruto de novembro a abril",
+   "nota": "Fevereiro é o mês mais fraco: uma etiqueta diz só \"provavelmente em início de frutificação\" e a outra é da Paraíba. Outubro ficou fora: uma das duas etiquetas é da inflorescência.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "banana-de-macaco",
+   "campo": "rega_quando",
+   "valor": "Regue quando a terra de cima estiver seca.",
+   "citacoes": [
+    {
+     "fonte_id": "iastate-philodendrons-home",
+     "local": "regar quando o topo da terra secar e não deixar a planta em terra encharcada nem com água no pires; a página inclui P. bipinnatifidum (P. selloum)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water plants when the top of the soil is dry and don't let plants sit in soggy soils or saucers of water",
+   "nota": "Conselho para os filodendros de casa em geral, em página que nomeia esta espécie entre os tipos tratados.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "banana-de-macaco",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-philodendron-bipinnatifidum",
+     "local": "Pruning: pruning group 11, in spring"
+    },
+    {
+     "fonte_id": "rhs-grupos-de-poda",
+     "local": "Pruning group 11: não precisa de poda regular; aparar só para caber no espaço"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "don't need regular pruning. However trimming may be needed to keep them to the space available",
+   "nota": "A ficha da espécie remete ao grupo 11, escrito para trepadeiras vigorosas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "monstera-dubia",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-monstera-dubia",
+     "local": "Pruning: pruning group 11"
+    },
+    {
+     "fonte_id": "rhs-grupos-de-poda",
+     "local": "Pruning group 11: não precisa de poda regular; aparar só para caber no espaço"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "don't need regular pruning. However trimming may be needed to keep them to the space available",
+   "nota": "A ficha da espécie remete ao grupo 11, escrito para trepadeiras vigorosas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "babosa-de-arvore",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-philodendron-martianum",
+     "local": "etiquetas com flor, por mês, de pelo menos dois coletores: out (UNESP-RC 48650, UNESP-RC 9516, RB00348370, RB01495036), nov (UNESP-RC 11223, RB00473519, UB0001089), dez (UNESP-RC 11314, UNESP-RC 27793, UFSC 7513, RB00473582), jan (UTFPR-CP 39324, RB00473510)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Etiquetas de SP, RJ e SC com flor de outubro a janeiro",
+   "nota": "Em janeiro, uma das duas já estava com a espata fechada. A UF/IFAS diz que na Flórida floresce de tempos em tempos o ano todo; março, maio, junho e setembro têm um coletor cada.",
+   "revisao": "corrigida",
+   "motivo": "Meses mantidos. RB00473537 (novembro) já estava depois da flor: trocada por UB0001089, de outra equipe."
+  },
+  {
+   "slug": "tinhorao",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida, sem encharcar. Quando as folhas começarem a secar, pare de regar.",
+   "citacoes": [
+    {
+     "fonte_id": "psu-extension-caladiums",
+     "local": "Fertilizer and Water: terra sempre úmida por igual, nunca encharcada"
+    },
+    {
+     "fonte_id": "wisc-extension-caladiums",
+     "local": "quando as folhas começam a morrer, parar de regar; voltar quando surgir broto novo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Always keep the soil or potting media evenly moist but never saturated",
+   "nota": "A segunda frase vem só de Wisconsin (planta em vaso, dentro de casa).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "tinhorao",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "psu-extension-caladiums",
+     "local": "Problems: retirar as flores pequenas, para a força da planta ir para as folhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "If the caladium produces small flowers, remove them",
+   "nota": "É retirada de flor, não corte de folha; mesmo critério da ficha chicoria-do-para. A página nomeia C. bicolor e C. x hortulanum.",
+   "revisao": "recusada",
+   "motivo": "A fonte só manda tirar as flores; não fala de podar a planta."
+  },
+  {
+   "slug": "lirio-da-paz",
+   "campo": "abelhas",
+   "valor": [
+    "Eulaema cingulata (abelha-das-orquídeas)",
+    "Eulaema nigrita (abelha-das-orquídeas)",
+    "Eufriesea pulchra (abelha-das-orquídeas)",
+    "Exaerete smaragdina (abelha-das-orquídeas)",
+    "Euglossa variabilis (abelha-das-orquídeas)",
+    "Euglossa analis (abelha-das-orquídeas)",
+    "Euglossa viridis (abelha-das-orquídeas)",
+    "Euglossa cordata (abelha-das-orquídeas)",
+    "Eufriesea purpurata (abelha-das-orquídeas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "williams-dressler-1976-spathiphyllum-abelhas",
+     "local": "Tabela 1, p. 350-351, S. cannaefolium: Eulaema cingulata no Rio de Janeiro e em Belém; E. nigrita, Eufriesea pulchra e Exaerete smaragdina em Belém; Euglossa variabilis, E. analis, E. viridis, E. cordata e Euplusia (hoje Eufriesea) purpurata vistas na planta só na Venezuela e na Colômbia; p. 350: os machos raspam o perfume da espiga"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The male bees visit and behave on the spadices of Spathiphyllum in the same manner",
+   "nota": "S. cannaefolium é grafia de S. cannifolium. Só as quatro primeiras foram vistas nesta planta no Brasil; as outras cinco ocorrem no Brasil, mas a visita foi vista fora.",
+   "revisao": "corrigida",
+   "motivo": "Saíram Euglossa cybelia e E. tridentata, sem nenhum registro no Brasil no GBIF. As outras nove ocorrem aqui. Euplusia purpurata passa ao nome atual, Eufriesea purpurata."
+  },
+  {
+   "slug": "mal-me-quer-do-campo",
+   "campo": "abelhas",
+   "valor": [
+    "Scaptotrigona aff. depilis (tubuna, canudo; abelha sem ferrão)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "rcpol-interacoes-abelha-planta",
+     "local": "linha Aspilia montevidensis, visitedBy, Scaptotrigona aff. depilis, 0,28%; Ribeirão Preto-SP, área urbana (Faria et al. 2012)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Aspilia montevidensis visitedBy Scaptotrigona aff. depilis, 0.28, Ribeirão Preto",
+   "nota": "Participação pequena (0,28%). O artigo original (Psyche, 2012) recusou o acesso. A revisão de Oleques e outros conta 9 abelhas na espécie, sem dizer quais.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mal-me-quer-do-campo",
+   "campo": "borboletas",
+   "valor": [
+    "Borboletas visitam as flores (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "oleques-2021-polinizacao-campos-sul",
+     "local": "Tabela 1, Aspilia montevidensis: B (9), Bu (11), Bt (6), F (7), W (2); Bu = borboletas"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "PDF p. 738: as flores amarelas atraem borboletas e outros lepidópteros"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Aspilia montevidensis: B (9), Bu (11), Bt (6), F (7), W (2)",
+   "nota": "Trecho da p. 738 relido na biblioteca.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "chicoria-do-para",
+   "campos": [
+    "crescimento",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "ECHO, Useful Tropical Plants (só \"insects\"), listas de plantas de abelhas; pets fica vazio pelo motivo das notas"
+  },
+  {
+   "slug": "gravata-do-banhado",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS; Pinheiro et al. 2008 e Oleques et al. 2021 (tabelas sem a espécie); etiquetas com fruto só em março com 3 coletores; a base de polinizadores do Pampa do ICMBio (Bovoy 2026) não abriu (NotFound e, na pasta, 403): vale reabrir"
+  },
+  {
+   "slug": "oficial-de-sala",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "UF/IFAS, Wisconsin, NParks: só dizem solo úmido"
+  },
+  {
+   "slug": "anthurium-plowmanii",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks e buscas por polinização e dispersão: nada da espécie"
+  },
+  {
+   "slug": "tinhorao",
+   "campos": [
+    "frutificacao_meses",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "etiquetas: fruto só em maio com 2 coletores; extensões americanas"
+  },
+  {
+   "slug": "comigo-ninguem-pode",
+   "campos": [
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "busca por frugivoria e polinização; Plant Pono diz besouros e que ave não conta na dispersão"
+  },
+  {
+   "slug": "monstera-dubia",
+   "campos": [
+    "rega_quando",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS só fala por estação britânica; etiquetas com fruto em meses soltos (fev, abr, ago, out)"
+  },
+  {
+   "slug": "aninga",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "propagacao",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks; Junqueira et al. 2014 (Goeldi): 3 abelhas sem nome e besouros, e Trigona só em botões; Portal et al. 2002 trata de M. linifera; propagação só em sites de compilação e loja"
+  },
+  {
+   "slug": "babosa-de-arvore",
+   "campos": [
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "etiquetas com fruto só em março e novembro (2 coletores cada); buscas sem nada da espécie"
+  },
+  {
+   "slug": "folha-de-urubu",
+   "campos": [
+    "crescimento",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS só dá 5 a 10 anos até o tamanho final; buscas de polinização sem a espécie"
+  },
+  {
+   "slug": "philodendron-squamiferum",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS (sem poda; rega por estação); Iowa State não nomeia a espécie; Gibernau e Barabé 2002 não abriu; nenhuma etiqueta brasileira com flor ou fruto"
+  },
+  {
+   "slug": "alface-dagua",
+   "campos": [
+    "rega_quando",
+    "solo",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks, NC State, RHS, Useful Tropical Plants (folha cozida na África, não é fruto); etiquetas com fruto em meses soltos; SP Cidade Amiga da Fauna diz \"aves\" sem espécie"
+  },
+  {
+   "slug": "lirio-da-paz",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "propagacao",
+    "frutificacao_meses",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "UF/IFAS e NC State falam do gênero; propagação da espécie só in vitro; NParks recusou acesso nesta data"
+  },
+  {
+   "slug": "banana-de-macaco",
+   "campos": [
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "frutifera segue vazio pelo motivo das notas; frugivoria: nada com nome de ave para a espécie; polinização por besouros"
+  },
+  {
+   "slug": "mal-me-quer-do-campo",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "Fagundes et al. 2008 (UFSM) mede só nós e fases em vaso de experimento; etiquetas quase sem fruto"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "tinhorao",
+   "campo": "floracao_meses",
+   "problema": "Incompleto: março a maio vem de um só lugar (Goiana-PE, 2005). Etiquetas de vários estados têm flor de outubro a junho, com muitos coletores em abril, outubro e novembro.",
+   "fonte": "gbif-etiquetas-caladium-bicolor",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "maia-2006-ufpe-annonaceae-araceae",
+     "local": "p. 35 (49 do PDF): em Goiana, Pernambuco, floração do fim de março ao fim de maio de 2005, logo após as primeiras chuvas fortes"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-caladium-bicolor",
+     "local": "etiquetas com flor, por mês, de pelo menos dois coletores: jan (IFAM 14364, UFC 21841, IMA 9399), fev (ALCB 5870, RB01485922), mar (UFC 33731, IMA 47632, UFRN 18977), abr (UFPE 18659, CPAP 19549, IMA 32546), mai (IMA 57307, UFS 42496, UEFS 44823), jun (IMA 2692, IMA 51644), out (UFAC 22258, UFJF 72000, RB00699066), nov (UnB 184320, UFJF 22763, UFC 43706), dez (IFAM 14307, UFJF 22806, UFBA 97749)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "gravata-do-banhado",
+   "campo": "floracao_meses",
+   "problema": "Incompleto: dezembro a março vale para o Pampa. Etiquetas de MS, MG, GO, DF e RS têm flor de novembro a junho.",
+   "fonte": "gbif-etiquetas-eryngium-pandanifolium",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-pampa-ornamentais",
+     "local": "PDF p. 67 (p. 66 impressa): dezembro a março (Bioma Pampa)"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-eryngium-pandanifolium",
+     "local": "etiquetas com flor, por mês, de pelo menos três coletores: jan (12 coletores), fev (14), mar (9), abr (UFMS 13625, UFMS 14041, IBGE 19417), mai (IAP 2100, UFMG 71288, IBGE 19419), jun (UFMG 53193, IBGE 28176, RB00443793), nov (MCN 12527, UFJF 79440, IAP 91444), dez (11)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}
