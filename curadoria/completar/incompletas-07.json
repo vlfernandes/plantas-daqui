@@ -1,0 +1,538 @@
+{
+ "propostas": [
+  {
+   "slug": "alfavaca-anis",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-ocimum-selloi",
+     "local": "Water Preference: Moderate Water; Cultivation: pede solo sempre úmido, mas bem drenado (como Ocimum selloi)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Moderate Water. This species requires consistently moist, but well-drained soils.",
+   "nota": "Fecha a ficha. Não usa a Embrapa (Comunicado 139), que a revisão anterior recusou. A página é de Ocimum selloi, sinônimo de O. carnosum na Flora. Dado de Singapura.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alfavaca-anis",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra sempre úmida, sem encharcar.",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-ocimum-selloi",
+     "local": "Cultivation: solo sempre úmido, mas bem drenado"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "This species requires consistently moist, but well-drained soils.",
+   "nota": "A fonte diz a umidade a manter, não de quantos em quantos dias.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alfavaca-anis",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-ocimum-selloi",
+     "local": "Plant Growth Rate: Moderate"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant Growth Rate: Moderate",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "catleia-nobilior",
+   "campo": "luz",
+   "valor": [
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cattleya-nobilior-exsicata-ibge-49163",
+     "local": "etiqueta (GO): epífita semi-ciófila (de meia-sombra), em mata; é o lugar da planta, não recomendação de cultivo"
+    },
+    {
+     "fonte_id": "cattleya-nobilior-exsicata-ufmt-41655",
+     "local": "etiqueta (MT): sombra, em tronco de jequitibá"
+    },
+    {
+     "fonte_id": "cattleya-nobilior-exsicata-rb-801735",
+     "local": "etiqueta (GO): parcialmente exposta ao sol, sobre pedra, em mata seca"
+    },
+    {
+     "fonte_id": "orchidnews-ostetto-cattleya-nobilior",
+     "local": "Luminosidade, ventilação e temperatura: precisa da luz do sol, mas não aguenta mormaço, e calor demais queima a planta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Epífita semi-ciófila. / Sombra, em tronco de jequitibá. / Parcialmente exposta ao sol. / Precisam da luminosidade solar, mas não toleram mormaço.",
+   "nota": "Fecha a ficha, mas é a proposta mais frágil do lote: três coletores, o mínimo da regra. A etiqueta RB00801735 anota \"possível híbrido\"; se o revisor a recusar, sobram dois e a luz cai. Orchid Digest (lugares claros e arejados) não contradiz. Nenhuma fonte aceita diz sol pleno.",
+   "revisao": "recusada",
+   "motivo": "Só dois coletores contam (IBGE 49163, semi-ciófila; UFMT 41655, sombra), e a regra pede três. A RB00801735 anota \"possível híbrido\". Outra etiqueta (Windisch, SJRP 12231, MT) diz \"local exposto\", o lado contrário. A Orchid News não diz se é sol ou meia-sombra; já foi recusada por isso em 23/12."
+  },
+  {
+   "slug": "catleia-nobilior",
+   "campo": "rega_quando",
+   "valor": "Regue sempre que o substrato secar, de preferência depois do pôr do sol.",
+   "citacoes": [
+    {
+     "fonte_id": "orchidnews-ostetto-cattleya-nobilior",
+     "local": "Cuidados com a rega: regar sempre que estiver sem umidade; melhor hora, depois do pôr do sol"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Devem ser regadas sempre que estiverem sem umidade; absorve água após o pôr-do-sol, a melhor hora para regar.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "catleia-nobilior",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas visitam as flores (espécies não identificadas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cattleya-nobilior-exsicata-ufms-8630",
+     "local": "etiqueta (MS, agosto de 1998): flores visitadas por abelhas e beija-flor"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flores visitadas por abelhas e beija-flor.",
+   "nota": "Observação do coletor; não prova polinização.",
+   "revisao": "recusada",
+   "motivo": "Uma etiqueta de herbário só não basta para bichos (regra da rodada 7), e não há espécie nem gênero."
+  },
+  {
+   "slug": "catleia-nobilior",
+   "campo": "aves",
+   "valor": [
+    "beija-flor visita a flor (espécie não identificada)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cattleya-nobilior-exsicata-ufms-8630",
+     "local": "etiqueta (MS, agosto de 1998): flores visitadas por abelhas e beija-flor"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flores visitadas por abelhas e beija-flor.",
+   "nota": "Só o grupo, sem espécie nem gênero: o revisor decide se entra.",
+   "revisao": "recusada",
+   "motivo": "Uma etiqueta de herbário só não basta para bichos, e beija-flor sem espécie nem gênero não entra."
+  },
+  {
+   "slug": "baririco-verdadeiro",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra",
+    "sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-utfpr-41690",
+     "local": "etiqueta, PR: heliófita (de sol) (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-utfpr-16631",
+     "local": "etiqueta, SP: heliófita (de sol) (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-unicamp-174615",
+     "local": "etiqueta, MG: borda de cerrado, sol intenso e solo bastante seco (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-inma-14429",
+     "local": "etiqueta, ES: beira do rio, no sol (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-rb-628411",
+     "local": "etiqueta, RJ: heliófila (de sol) (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-cepec-22281",
+     "local": "etiqueta, BA: semi-heliófila (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-ny-684910",
+     "local": "etiqueta, BA: beira da estrada, à sombra de árvore (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-ufg-47177",
+     "local": "etiqueta, GO: umbrófila (de sombra), grande população (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-rb-628382",
+     "local": "etiqueta, RJ: umbrófila (de sombra) (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-r-98935",
+     "local": "etiqueta, RJ: local sombrio (lugar da planta, não cultivo)"
+    },
+    {
+     "fonte_id": "trimezia-martinicensis-exsicata-unb-6524",
+     "local": "etiqueta, DF: sombra de mata de galeria (lugar da planta, não cultivo)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Heliófita. / Sol intenso e solo bastante seco. / Semi-heliófila. / À sombra de árvore. / Umbrófila. / Sombra de mata de galeria.",
+   "nota": "A revisão de 24/12 tirou a luz por empate entre três etiquetas de sol e duas de sombra. Com outras cinco lidas, são cinco coletores no sol, dois em luz intermediária e quatro na sombra: a leitura proposta é que ela vive nas três. A identificação das plantas não foi conferida. A ficha continua incompleta: falta rega.",
+   "revisao": "recusada",
+   "motivo": "O empate que derrubou o valor em 24/12 continua: seis coletores no sol (contando Lozano, MBM 429138), dois em luz intermediária e cinco na sombra (contando Heringer, UnB 102638). Pela regra, peso parecido é sem_dados; marcar as três luzes não orienta quem planta."
+  },
+  {
+   "slug": "aria",
+   "campo": "floracao_meses",
+   "valor": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-rb-1025055",
+     "local": "etiqueta com flor: dezembro (MT)"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-unicamp-21647",
+     "local": "etiqueta com flor: janeiro (MT)"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-ifam-5247",
+     "local": "etiqueta com flor: janeiro (MT)"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-ufmt-11887",
+     "local": "etiqueta com flor: fevereiro (MT); o mesmo coletor também em dezembro, janeiro e abril"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-unb-199937",
+     "local": "etiqueta com flor: março (MT)"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-rb-1300561",
+     "local": "etiqueta com flor: abril (MT)"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-ifam-6642",
+     "local": "etiqueta com flor: abril (AM)"
+    },
+    {
+     "fonte_id": "goeppertia-allouia-exsicata-us-346459",
+     "local": "etiqueta com flor: abril (PA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flores brancas, frequente (jan., fev., abr.). / Inflorescência com brácteas verdes claras, flores alvas (abr.).",
+   "nota": "Coletores por mês: dezembro 3, janeiro 3, fevereiro 1, março 1, abril 4. Fora, por serem soltos: novembro (1) e maio (flores já passadas). Em cultivo a flor é rara (1 a 2% das plantas, nota da ficha).",
+   "revisao": "recusada",
+   "motivo": "Fevereiro e março têm um coletor cada, e a regra pede dois por mês. Sem eles sobram dezembro e janeiro (3 cada) e abril (5), separados: não formam uma época."
+  },
+  {
+   "slug": "aria",
+   "campo": "rega_quando",
+   "valor": "Não deixe a terra secar: a planta sente qualquer falta de água.",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1994-guinea-arrowroot",
+     "local": "p. 243, Prospects for improvement: irrigação constante no ciclo todo; muito sensível à falta de água"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Irrigation must be constant throughout the plant's cycle. Guinea arrowroot is a species very sensitive to small water shortages.",
+   "nota": "Mesma passagem já citada em rega; reaberta em 28/12/2026.",
+   "revisao": "corrigida",
+   "motivo": "\"Durante todo o cultivo\" é manejo de lavoura; ficou só o que a fonte diz da planta, muito sensível a pequenas faltas de água."
+  },
+  {
+   "slug": "rainha-do-abismo",
+   "campo": "rega_quando",
+   "valor": "Com folhas, mantenha a terra úmida. Quando ela perder as folhas e descansar, deixe a terra seca.",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-sinningia-leucotricha",
+     "local": "Cultivation: úmido na época de crescimento, sem água parada nem no tubérculo; seco enquanto está dormente"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Keep moist during the growing season. Keep soil dry over winter whilst plant is dormant.",
+   "nota": "Escrito pelo ciclo da planta, sem citar estação do ano, porque a fonte é britânica.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maranta-cinza",
+   "campo": "rega_quando",
+   "valor": "No vaso, mantenha a terra sempre úmida.",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-ctenanthe-setosa",
+     "local": "Cultivation: rega farta da primavera ao verão e substrato úmido no inverno"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water freely from spring to summer. Water to keep compost moist in winter.",
+   "nota": "A RHS pede mais água que o \"moderate\" do NParks, que sustenta a rega média.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maranta-pavao",
+   "campo": "rega_quando",
+   "valor": "Mantenha a terra úmida, sem encharcar e sem deixar secar.",
+   "citacoes": [
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-makoyana",
+     "local": "Description: terra úmida, nunca encharcada; Problems: não tolera terra encharcada nem seca"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The soil needs to be moist but not wet or soggy. Intolerant of wet soil, dry soil.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cola-de-sapateiro",
+   "campo": "borboletas",
+   "valor": [
+    "Cremna thasus (as lagartas comem as folhas)",
+    "borboletas visitam a planta (espécies não identificadas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ferreira-2005-catasetum-fimbriatum-ufscar",
+     "local": "p. 65 impressa (PDF p. 70): larvas da borboleta Cremna thasus danificaram folhas de 3 de 97 plantas"
+    },
+    {
+     "fonte_id": "ferreira-2005-catasetum-fimbriatum-ufscar",
+     "local": "p. 88 impressa (PDF p. 93): borboletas vistas visitando a planta em São Carlos-SP"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Larvas da borboleta Cremna thasus provocaram danos nas folhas. Outros animais (borboletas, periquitos) foram vistos visitando C. fimbriatum.",
+   "nota": "Riechia acraeoides, cuja lagarta fura o bulbo, é mariposa e ficou fora. Os periquitos, sem espécie, também.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cola-de-sapateiro",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "Sofre com muitos dias seguidos de chuva: a água parada entre as folhas faz apodrecer. Regue só o substrato, sem molhar as folhas.",
+    "para": []
+   },
+   "citacoes": [
+    {
+     "fonte_id": "ferreira-2005-catasetum-fimbriatum-ufscar",
+     "local": "p. 88 impressa (PDF p. 93): muito sensível a longos períodos de chuva; regar o substrato, sem molhar as folhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "São muito sensíveis a longos períodos de chuvas. É indicada a rega do substrato, evitando-se molhar diretamente as folhas.",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "iris-da-praia",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pbs-neomarica",
+     "local": "conselho de semeadura de Alberto Castillo, que cita Neomarica candida: semear e manter sempre quente"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seed sowing advice for Neomarica caerulea, Neomarica candida and Neomarica northiana: Sow now and always keep warm.",
+   "nota": "A muda da ponta da haste só aparece em fontes do gênero.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "rainha-do-abismo",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist em 28/12/2026: 6 observações com licença livre, todas casuais (cultivadas), nenhuma com grau de pesquisa"
+  },
+  {
+   "slug": "maranta-cinza",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist em 28/12/2026: nenhuma observação com licença livre"
+  },
+  {
+   "slug": "aria",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist em 28/12/2026: a única com grau de pesquisa e licença livre (123844468) mostra só raízes numa cuia, já recusada"
+  },
+  {
+   "slug": "maranta-pavao",
+   "campos": [
+    "foto"
+   ],
+   "onde": "iNaturalist em 28/12/2026: 37 com licença livre, nenhuma com grau de pesquisa"
+  },
+  {
+   "slug": "espeta-nariz",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "crescimento"
+   ],
+   "onde": "Plantas para o Futuro; Jardins de Cerrado (USP 2021: irrigação e poda são do jardim todo, não da espécie); etiquetas; web"
+  },
+  {
+   "slug": "bananeirinha-do-mato",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "Castro 2011 e web; só achei uma loja, para o cultivar Rio, e regas de outras helicônias"
+  },
+  {
+   "slug": "iris-da-praia",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "solo",
+    "poda"
+   ],
+   "onde": "SP Viveiros, PBS, UF/IFAS e Mississippi State: os que falam de rega tratam do gênero"
+  },
+  {
+   "slug": "falsa-iris-graciosa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "propagacao",
+    "solo",
+    "vaso_ou_chao"
+   ],
+   "onde": "ESALQ e PBS sem rega; o NParks (muita água) descreve outra planta e já foi recusado"
+  },
+  {
+   "slug": "baririco-verdadeiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "solo",
+    "propagacao"
+   ],
+   "onde": "PBS sem cultivo; NParks e University of North Florida já recusados por descreverem outra planta"
+  },
+  {
+   "slug": "cola-de-sapateiro",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "porte_m",
+    "propagacao"
+   ],
+   "onde": "Ferreira 2005 diz como regar, não quanto; Brescansin 2013 (UFRGS) rega em dias alternados em experimento de estufa, base igual à já recusada; World Plants com erro 500"
+  },
+  {
+   "slug": "alfavaca-anis",
+   "campos": [
+    "poda",
+    "frutificacao_meses",
+    "pets"
+   ],
+   "onde": "NParks sem poda; INIA Uruguai recusou o acesso (403); etiquetas com fruto em todos os meses, não conferidas uma a uma"
+  },
+  {
+   "slug": "alfavaca-anis",
+   "campos": [
+    "rega"
+   ],
+   "onde": "embrapa fora do ar: Comunicado Técnico 139 (elixir-paregórico)"
+  },
+  {
+   "slug": "catleia-nobilior",
+   "campos": [
+    "frutificacao_meses",
+    "propagacao",
+    "poda"
+   ],
+   "onde": "etiquetas com fruto só em maio e novembro, soltas; teses da UFGD só tratam de laboratório e mudas"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "alfavaca-anis",
+   "campo": "propagacao",
+   "problema": "incompleto: falta a divisão da touceira",
+   "fonte": "nparks-ocimum-selloi",
+   "valor": [
+    "semente",
+    "estaquia",
+    "divisao"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 664, 'Propagação': sementes; estacas de 20 cm também funcionam (De Bona & Biasi, 1998)"
+    },
+    {
+     "fonte_id": "embrapa-doc176-plantas-aromaticas",
+     "local": "p. 26 impressa (PDF p. 27), 'Propagação': sementes e estacas"
+    },
+    {
+     "fonte_id": "florianopolis-guia-plantas-medicinais-2019",
+     "local": "p. 39, 'Características botânicas': estacas feitas dos ramos ou sementes"
+    },
+    {
+     "fonte_id": "nparks-ocimum-selloi",
+     "local": "Propagation Method: Seed, Stem Cutting, Division (como Ocimum selloi)"
+    }
+   ],
+   "confianca": "confirmado",
+   "nota": "semente e estaquia têm várias fontes; a divisão, só o NParks",
+   "confere": true
+  },
+  {
+   "slug": "iris-da-praia",
+   "campo": "luz",
+   "problema": "incompleto: a fonte que cita a espécie aceita também sombra funda",
+   "fonte": "pbs-neomarica",
+   "valor": [
+    "meia_sombra",
+    "sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sp-viveiros-herbaceas-n",
+     "local": "ficha Neomarica branca/íris da praia (Neomarica candida) — Cultivo: meia sombra"
+    },
+    {
+     "fonte_id": "poa-smamus-ornamentais-logradouros-2024",
+     "local": "p. 23, Herbáceas: íris da praia (Neomarica candida) — ideal para meia sombra"
+    },
+    {
+     "fonte_id": "pbs-neomarica",
+     "local": "conselho de Alberto Castillo, que cita Neomarica candida: sombra funda a sol filtrado"
+    }
+   ],
+   "confianca": "confirmado",
+   "nota": "meia-sombra tem as três fontes; sombra, só a PBS entre as citadas. Etiquetas de quatro coletores também anotam sombra (UTFPR-CP 23832, RB00681078, UPCB 24336 e Hatschbach, Ilha do Mel, 1970)",
+   "confere": true
+  }
+ ]
+}
