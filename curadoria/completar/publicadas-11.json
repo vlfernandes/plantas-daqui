@@ -1,0 +1,581 @@
+{
+ "propostas": [
+  {
+   "slug": "muricizao",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "PDF p. 175 (impressa 174): pode ser cultivado em pomares domésticos (Lorenzi, 2002)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "pode ser cultivado em pomares domésticos",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "muricizao",
+   "campo": "borboletas",
+   "valor": [
+    "Allosmaitia strophius (a lagarta come as flores)",
+    "Nicolaea socia (a lagarta come as flores)",
+    "Parrhasius polibetes (a lagarta come as flores)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "lagartas-lycaenidae-cerrado-silva-2011",
+     "local": "PDF p. 30 e 32 (Tabela 1.2), p. 46 (Tabela 2.2, lagartas em inflorescências: A. strophius e P. polibetes) e p. 128 e 130 (apêndice): lagartas das três espécies em Byrsonima verbascifolia, no cerrado do DF"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Allosmaitia strophius … Inflorescência e frutos jovens … Malpighiaceae (… B. verbascifolia …)",
+   "nota": "As lagartas também comem outras plantas; as listas citam B. verbascifolia pelo nome.",
+   "revisao": "corrigida",
+   "motivo": "As tabelas dão a parte comida por espécie de borboleta, somando todas as plantas hospedeiras; \"frutos novos\" e \"folhas novas\" não são ditos para B. verbascifolia. Fica o que o levantamento em inflorescências sustenta."
+  },
+  {
+   "slug": "sumauma",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gribel-1999-ceiba-pentandra",
+     "local": "Resumo (o artigo inteiro não foi lido): abelhas entre os visitantes diurnos das flores, na Amazônia Central; quem poliniza são os morcegos"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v3",
+     "local": "PDF p. 488, Vetor de polinização: vespas, abelhas, pequenos besouros, aves e morcegos (Bawa et al. 1985); PDF p. 492, Apícola: flores melíferas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "diurnal (bees, wasps, hummingbirds) animals",
+   "nota": "Visitam, mas quem poliniza de fato são os morcegos.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido, com duas fontes independentes; a citação agora diz que do artigo só se leu o resumo."
+  },
+  {
+   "slug": "sumauma",
+   "campo": "aves",
+   "valor": [
+    "Trochilidae (beija-flores; visitam as flores)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gribel-1999-ceiba-pentandra",
+     "local": "Resumo (o artigo inteiro não foi lido): beija-flores entre os visitantes diurnos das flores, na Amazônia Central"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "diurnal (bees, wasps, hummingbirds) animals",
+   "nota": "A Embrapa v3 (PDF p. 488) só diz 'aves'. A fonte dá a família, sem espécie.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: o resumo diz que beija-flores visitam as flores; a citação agora diz que só o resumo foi lido."
+  },
+  {
+   "slug": "paineira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 700 (impressa 698), Paisagístico: cultivada em parques, praças, jardins e avenidas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "freqüentemente cultivada em parques, praças, jardins e em avenidas",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "paineira",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "ufifas-enh321-ceiba-speciosa",
+     "local": "Trunk and Branches e Use and Management: poda para estrutura forte; conduzir em tronco único quando jovem; manter os galhos principais com menos da metade do diâmetro do tronco"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pruning requirement: needed for strong structure",
+   "nota": "Lido no PDF da mesma publicação (edis.ifas.ufl.edu/publication/ST162/pdf).",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido: a UF/IFAS fala da árvore em parque e jardim, e a ficha nunca recusou esta leitura. A citação passou à página web da fonte, que foi a lida."
+  },
+  {
+   "slug": "acoita-cavalo",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 65 (impressa 63), Hábito: poda de condução, com podas sucessivas para retirar os galhos grossos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "devendo sofrer poda de condução",
+   "nota": "Dúvida: a frase vem de plantio florestal, e a revisão de 21/12 deixou o campo vazio. A mesma leitura foi aceita em pau-de-jangada.",
+   "revisao": "recusada",
+   "motivo": "A revisão de 21/12 já deixou o campo vazio por esta mesma frase, que vem de plantio para madeira e pede podas sucessivas de galhos grossos: não é \"só poda leve\". Não há fonte nova de jardim ou rua, e o alerta da ficha já fala da poda de formação."
+  },
+  {
+   "slug": "mungubeira",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nybg-pachira-aquatica",
+     "local": "Water and Humidity, para planta em vaso dentro de casa: rotina de umidade moderada; deixar a terra quase secar entre as regas, sem secar as raízes"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-pachira-aquatica",
+     "local": "descrição, para planta em vaso: prefere terra úmida e bem drenada; não tolera água parada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pachira needs a routine of moderate moisture",
+   "nota": "As duas falam sobretudo de planta em vaso.",
+   "revisao": "corrigida",
+   "motivo": "confirmado → uma_fonte: só o NYBG diz rega moderada; a NC State diz terra úmida, sem água parada. As duas falam de planta em vaso, e a citação agora diz isso."
+  },
+  {
+   "slug": "mungubeira",
+   "campo": "rega_quando",
+   "valor": "Em vaso: regue bem quando a terra estiver quase seca e tire a água do pratinho. Não deixe a raiz secar.",
+   "citacoes": [
+    {
+     "fonte_id": "nybg-pachira-aquatica",
+     "local": "Water and Humidity, para planta em vaso: regar a fundo, tirar a água do prato e deixar a terra quase secar entre as regas, sem secar as raízes"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-pachira-aquatica",
+     "local": "descrição e problemas, para planta em vaso: água parada apodrece a raiz; as folhas podem cair se a terra seca demais (não diz quando regar)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Allow the soil to nearly dry between waterings, but do not let the roots dry out",
+   "nota": "Conselho para planta em vaso.",
+   "revisao": "corrigida",
+   "motivo": "O conselho vale para vaso, e a frase agora diz isso. confirmado → uma_fonte: só o NYBG diz quando regar."
+  },
+  {
+   "slug": "mungubeira",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-pachira-aquatica",
+     "local": "Pruning: cortar os ramos quando preciso para controlar o tamanho (planta cultivada dentro de casa)"
+    },
+    {
+     "fonte_id": "nybg-pachira-aquatica",
+     "local": "Pruning, para planta em vaso dentro de casa: tirar ramos mortos a qualquer hora; poda anual ajuda a manter forma e tamanho, sem tirar mais da metade de um ramo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Cut back shoots as necessary to control size",
+   "nota": "As duas tratam da planta de vaso; a estação (primavera do hemisfério norte) ficou de fora.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; a citação agora diz que as duas fontes falam de planta cultivada dentro de casa."
+  },
+  {
+   "slug": "mungubeira",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (coletam pólen nas flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "angel-coca-2014-pachira-aquatica",
+     "local": "PDF p. 9: abelhas coletando pólen das anteras durante o dia, Amazônia Oriental"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "some bees collecting pollen from the anthers during the day",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mungubeira",
+   "campo": "aves",
+   "valor": [
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; come sementes e flores)",
+    "Psittacara leucophthalmus (periquitão; a fonte não diz que parte come)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "psitacideos-uberlandia-marques-2012",
+     "local": "PDF p. 31, Tabela 1: B. chiriri comeu sementes e flores ou botões de Pachira aquatica em praças de Uberlândia"
+    },
+    {
+     "fonte_id": "psitacideos-sao-carlos-leoni-2023",
+     "local": "Tabela 1: Pachira aquatica com 47 registros de B. chiriri e 15 de P. leucophthalmus, São Carlos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pachira aquatica … Sem (B; S) Mai, Jul, Ago, Dez",
+   "nota": "B. chiriri tem as duas fontes; P. leucophthalmus só a de São Carlos.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; confirmado → uma_fonte, porque P. leucophthalmus e a parte comida por B. chiriri vêm de uma fonte só cada."
+  },
+  {
+   "slug": "castanha-do-maranhao",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "PDF p. 218, Vetor de polinização: abelhas e diversos insetos pequenos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Vetor de polinização: abelhas e diversos insetos pequenos",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "castanha-do-maranhao",
+   "campo": "aves",
+   "valor": [
+    "Brotogeris tirica (periquito-rico; come as sementes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "psitacideos-usp-motta-junior-2025",
+     "local": "PDF p. 19, Apêndice: Pachira glabra, 45 registros de B. tirica, 40 deles em sementes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pachira glabra 45 (40 Gra, 1 Nec, 1 Pal, 1 Fol)",
+   "nota": "Campus da USP, em São Paulo.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "algodao-do-brejo",
+   "campo": "frutificacao_meses",
+   "valor": [
+    2,
+    3,
+    4
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+     "local": "PDF p. 286 e 464, tabelas de espécies: Talipariti pernambucense, floração ago-jan, frutificação fev-abr"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Talipariti pernambucense … ago-jan fev-abr",
+   "nota": "A floração da mesma linha bate com a já publicada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cacau-do-peru",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "iiap-frutales-nativos-2007",
+     "local": "PDF p. 13, seção 2.6: macambo entre as fruteiras achadas em hortas e roças familiares; PDF p. 38: horta é o plantio ao redor das casas"
+    },
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 546 (impressa 545): as três espécies do capítulo, T. bicolor entre elas, são cultivadas em quintais na Região Norte"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "registros de la presencia de frutales nativos amazónicos en huertos y chacras familiares … macambo",
+   "nota": "A frase vale para as espécies de Theobroma do capítulo, que inclui T. bicolor.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido. No PFN a frase fala das três espécies do capítulo; entrou o livro do IIAP, já citado na ficha, que põe o macambo (T. bicolor) entre as fruteiras de hortas familiares."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "muricizao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "pets",
+    "aves"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; aves: só 'aves' sem espécie (Plantas para o Futuro CO e NE, Embrapa)"
+  },
+  {
+   "slug": "pau-de-jangada",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; vaso_ou_chao: a Coletânea CO (PDF p. 361) só indica avenidas, praças e parques"
+  },
+  {
+   "slug": "sumauma",
+   "campos": [
+    "rega_quando",
+    "sob_fiacao",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; frutifera: a Embrapa v3 (p. 492) fala de folhas fervidas e óleo da semente, não do fruto"
+  },
+  {
+   "slug": "paineira",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; UF/IFAS só dá tolerância alta à seca"
+  },
+  {
+   "slug": "paineira-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; dissertação UnB 2011: nenhuma lagarta de Lycaenidae em 100 inflorescências"
+  },
+  {
+   "slug": "mutamba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; Embrapa v2 (p. 394) só diz que não há desrama natural"
+  },
+  {
+   "slug": "acoita-cavalo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; nada sobre rega de planta cultivada"
+  },
+  {
+   "slug": "sapota-do-solimoes",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; a Coletânea Norte (PDF p. 361) só dá porte e meses"
+  },
+  {
+   "slug": "mungubeira",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; nada com a espécie"
+  },
+  {
+   "slug": "castanha-do-maranhao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; as páginas de cuidado achadas tratam de Pachira aquatica"
+  },
+  {
+   "slug": "embirucu",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; a Coletânea CO só cita a espécie, sem uso em calçada"
+  },
+  {
+   "slug": "embiratanha",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; crescimento: fontes divergentes, já retirado antes; raiz: a Coletânea não decide"
+  },
+  {
+   "slug": "chicha",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; frutifera e pets já estavam vazios de propósito"
+  },
+  {
+   "slug": "algodao-do-brejo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; nada com a espécie"
+  },
+  {
+   "slug": "cacau-do-peru",
+   "campos": [
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "dossiê, biblioteca, tabelas da Coletânea MMA 2026 e busca na web; o manual do IIAP só fala de rega em viveiro, que não vale para casa"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "paineira",
+   "campo": "aves",
+   "problema": "Incompleto: faltam as espécies de papagaios e periquitos",
+   "fonte": "psitacideos-usp-motta-junior-2025",
+   "valor": [
+    "Trochilidae (beija-flores)",
+    "Brotogeris tirica (periquito-rico; come sementes, néctar, pólen e flores)",
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; come sementes e néctar)",
+    "Psittacara leucophthalmus (periquitão; come as flores)",
+    "Amazona aestiva (papagaio-verdadeiro; come as flores)",
+    "Diopsittaca nobilis (maracanã-pequena; toma néctar)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 696 (impressa 694): beija-flores também são polinizadores (Morellato 1991); PDF p. 700 (impressa 698): periquitos rasgam as cápsulas imaturas para comer as sementes"
+    },
+    {
+     "fonte_id": "ufmg-mhnjb-paineira",
+     "local": "texto da página: flores visitadas também por outros insetos e beija-flores"
+    },
+    {
+     "fonte_id": "psitacideos-usp-motta-junior-2025",
+     "local": "PDF p. 17, Apêndice: Ceiba speciosa com B. tirica (287 registros: sementes, néctar, pólen e flores), B. chiriri (7, sementes), A. aestiva (3, flores) e D. nobilis (2, um de néctar)"
+    },
+    {
+     "fonte_id": "psitacideos-uberlandia-marques-2012",
+     "local": "PDF p. 26, 28 e 31: B. chiriri tomou néctar e comeu sementes de Chorisia speciosa"
+    },
+    {
+     "fonte_id": "almeida-2020-dieta-psittacara",
+     "local": "PDF p. 23: P. leucophthalmus comeu flores de Ceiba speciosa, jan-mar"
+    },
+    {
+     "fonte_id": "psitacideos-sao-carlos-leoni-2023",
+     "local": "Tabela 1: Ceiba speciosa com 21 registros de B. chiriri e 8 de P. leucophthalmus"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Confere. No artigo da USP, \"Pal\" é pólen, não pétala: corrigido em B. tirica. confirmado → uma_fonte, porque três das aves têm uma fonte só."
+  },
+  {
+   "slug": "acoita-cavalo",
+   "campo": "aves",
+   "problema": "Incompleto: falta o periquito-rico",
+   "fonte": "psitacideos-usp-motta-junior-2025",
+   "valor": [
+    "Trochilidae (beija-flores)",
+    "Brotogeris tirica (periquito-rico; come as flores)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 62 (impressa 60), Vetor de polinização (esporadicamente beija-flores, citando Kuhlmann & Kuhn 1947)"
+    },
+    {
+     "fonte_id": "psitacideos-usp-motta-junior-2025",
+     "local": "PDF p. 18, Apêndice: Luehea divaricata, 1 registro de B. tirica em flor"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Confere: a coluna do registro é mesmo a de B. tirica (1 flor). É um registro só."
+  },
+  {
+   "slug": "chicha",
+   "campo": "aves",
+   "problema": "Incompleto: falta a arara-vermelha",
+   "fonte": "arara-vermelha-ragusa-netto-dieta-cerrado",
+   "valor": [
+    "aves que comem as sementes (espécies não identificadas nas fontes)",
+    "Ara chloropterus (arara-vermelha; come as sementes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 178, Dispersão: a maioria das sementes é consumida por aves e animais silvestres"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 698, Dispersão: aves e primatas"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 328 impressa (PDF p. 329): sementes consumidas por aves e roedores (citando Heringer 1947)"
+    },
+    {
+     "fonte_id": "arara-vermelha-ragusa-netto-dieta-cerrado",
+     "local": "Tabela 1: Sterculia striata, sementes, 8 araras comendo (3,5%), agosto, mata seca em Rochedo, MS"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "A arara confere (Tabela 1). Beija-flores saíram: o texto é de placa de trilha e só diz que as flores \"fornecem recursos\", sem dizer que eles as visitam. confirmado → uma_fonte, porque a arara tem uma fonte só."
+  }
+ ]
+}

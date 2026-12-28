@@ -273,14 +273,32 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "abelhas (espécies não identificadas nas fontes)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gribel-1999-ceiba-pentandra",
+        "local": "Resumo (o artigo inteiro não foi lido): abelhas entre os visitantes diurnos das flores, na Amazônia Central; quem poliniza são os morcegos"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v3",
+        "local": "PDF p. 488, Vetor de polinização: vespas, abelhas, pequenos besouros, aves e morcegos (Bawa et al. 1985); PDF p. 492, Apícola: flores melíferas"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "aves": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Trochilidae (beija-flores; visitam as flores)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gribel-1999-ceiba-pentandra",
+        "local": "Resumo (o artigo inteiro não foi lido): beija-flores entre os visitantes diurnos das flores, na Amazônia Central"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "borboletas": {
     "valor": null,
@@ -315,8 +333,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão 23/12/2026: todas as citações abertas e conferidas. MUDOU: pets — sem_relatos → sem_dados: a espécie está fora das listas ASPCA e MSD, mas a Feedipedia (feedipedia-kapok, seção Potential constraints, Toxicity) relata que o farelo das sementes é tóxico para ruminantes e aves em doses altas e que o óleo tem alguma toxicidade para animais de estômago simples. calcada — somada a resolução de Manaus. alertas — tirado o conselho sobre casas e calçadas, que as fontes não dão com essas palavras. Fotos: principal agora é uma árvore inteira no Amazonas; entrou a flor (Salvador); saíram duas repetitivas. DIVERGENTE: porte_m — mantidos 60 m pela regra do maior valor entre manuais (Marabá, 40-60 m); Limeira dá 30-40 m, Manaus 20-30 m, o NParks 18-30 m em cultivo; na natureza, até 60 m (Embrapa v. 3) ou 70 m (Goeldi, p. 59). Não muda a indicação: nenhuma fonte serve de base para calçada. DIVERGENTE: floracao_meses e frutificacao_meses — Marabá dá flores de outubro a março e frutos de abril a junho. DIVERGENTE: crescimento — moderado no NParks, e a Embrapa v. 3 diz que é irregular. As duas fontes da Embrapa repetem os mesmos dados, por isso uma_fonte. rega: vem só do NParks; na natureza vive em várzea muito úmida. Não consta de ameacadas.csv. Variedades: no RNC só há o registro da espécie (nº 23713).\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada, sem mudar o valor.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão 23/12/2026: todas as citações abertas e conferidas. MUDOU: pets — sem_relatos → sem_dados: a espécie está fora das listas ASPCA e MSD, mas a Feedipedia (feedipedia-kapok, seção Potential constraints, Toxicity) relata que o farelo das sementes é tóxico para ruminantes e aves em doses altas e que o óleo tem alguma toxicidade para animais de estômago simples. calcada — somada a resolução de Manaus. alertas — tirado o conselho sobre casas e calçadas, que as fontes não dão com essas palavras. Fotos: principal agora é uma árvore inteira no Amazonas; entrou a flor (Salvador); saíram duas repetitivas. DIVERGENTE: porte_m — mantidos 60 m pela regra do maior valor entre manuais (Marabá, 40-60 m); Limeira dá 30-40 m, Manaus 20-30 m, o NParks 18-30 m em cultivo; na natureza, até 60 m (Embrapa v. 3) ou 70 m (Goeldi, p. 59). Não muda a indicação: nenhuma fonte serve de base para calçada. DIVERGENTE: floracao_meses e frutificacao_meses — Marabá dá flores de outubro a março e frutos de abril a junho. DIVERGENTE: crescimento — moderado no NParks, e a Embrapa v. 3 diz que é irregular. As duas fontes da Embrapa repetem os mesmos dados, por isso uma_fonte. rega: vem só do NParks; na natureza vive em várzea muito úmida. Não consta de ameacadas.csv. Variedades: no RNC só há o registro da espécie (nº 23713).\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada, sem mudar o valor. | Completar (28/12/2026): abelhas, aves.",
   "nomes_populares": [
     {
       "nome": "samaumeira",
