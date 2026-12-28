@@ -146,9 +146,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "esalq-spr83-ora-pro-nobis",
+        "local": "p. 18 impressa (PDF p. 19), 3.2: todas as espécies de Pereskia tratadas podem ser cultivadas como cerca viva, a 1 a 2 m entre plantas; mais adequadas a propriedades rurais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -167,9 +172,18 @@
     "confianca": "confirmado"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "drastica",
+    "citacoes": [
+      {
+        "fonte_id": "esalq-spr83-ora-pro-nobis",
+        "local": "p. 19 impressa (PDF p. 20), 3.2: poda não é obrigatória; o ideal é conduzir no início; quando a planta fica muito grande, aceita poda radical, com corte de toda a ramagem e só a base do caule principal"
+      },
+      {
+        "fonte_id": "desertmuseum-pereskia-grandifolia",
+        "local": "Pruning: conforme a necessidade"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -233,9 +247,16 @@
     "confianca": "sem_dados"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Centris analis"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "rcpol-interacoes-abelha-planta",
+        "local": "linha Pereskia grandifolia, visitada por Centris (Heterocentris) analis: Guatapará, SP; cita Nascimento 2013 (USP)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
@@ -243,9 +264,16 @@
     "confianca": "sem_dados"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      "Chrysobotys cambogialis (mariposa; a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "hosts-nhm-plantas-de-lagartas",
+        "local": "busca por Pereskia grandifolia: registro 101657, nas folhas, Brasil"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -282,8 +310,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). tipo: cacto_suculenta → arbusto, porque a Flora do Brasil dá Arbusto e Árvore (mesma decisão da sacharosa). Fonte nova: ESALQ/USP, Série Produtor Rural 83 (2024). pets: sem_relatos → sem_dados: a ESALQ diz que a folha crua desta espécie causa picância na garganta de pessoas, provavelmente por saponinas; é indício na própria espécie e não atinge ora-pro-nóbis nem sacharosa. As listas ASPCA e MSD não trazem o gênero. propagacao: preenchida pela ESALQ. rega: conferida nas três fontes (NParks, UNF e Desert Museum), média, com solo mais seco no inverno. porte_m: ESALQ dá 3 a 6 m; mantido 5. Nome: rosa-madeira está na Flora, na ESALQ e em Kinupp e Lorenzi (2014), citado por terceiros. No Rio também se diz ora-pro-nóbis (Leuenberger 1986), nome que no site é de P. aculeata; \"ora-pro-nóbis de flor rosa\" não apareceu em fonte. O livro do Centro-Oeste põe rosa-madeira entre os nomes de P. aculeata. As 9 fotos foram olhadas e mostram a espécie. Notas da extração, com o que mudou já corrigido: DIVERGENTE: porte_m — NParks e Leuenberger 5 m (usado), UNF 6 m, Desert Museum 3 m, até 10 m na natureza. DIVERGENTE: crescimento — moderado na NParks, lento no Desert Museum. O Desert Museum usa o nome Pereskia grandiflora, sinônimo na Flora do Brasil. Do capítulo de ora-pro-nóbis (P. aculeata) dos livros Plantas para o Futuro só entrou o que cita P. grandifolia pelo nome. pets, busca de 23/12/2026: extrato aquoso da folha rompeu glóbulos vermelhos em laboratório (in vitro); em camundongos, dose oral única de 2500 mg/kg não causou mortes nem efeitos (Sim et al. 2010, resumo). Oxalato nas folhas aparece em estudos de composição (Anais da ABC), que mostram queda dos antinutrientes com cozimento. Sem fonte para abelhas (motivo do lote), aves, poda e vaso. Uso em cerca viva: Leuenberger 1986.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). tipo: cacto_suculenta → arbusto, porque a Flora do Brasil dá Arbusto e Árvore (mesma decisão da sacharosa). Fonte nova: ESALQ/USP, Série Produtor Rural 83 (2024). pets: sem_relatos → sem_dados: a ESALQ diz que a folha crua desta espécie causa picância na garganta de pessoas, provavelmente por saponinas; é indício na própria espécie e não atinge ora-pro-nóbis nem sacharosa. As listas ASPCA e MSD não trazem o gênero. propagacao: preenchida pela ESALQ. rega: conferida nas três fontes (NParks, UNF e Desert Museum), média, com solo mais seco no inverno. porte_m: ESALQ dá 3 a 6 m; mantido 5. Nome: rosa-madeira está na Flora, na ESALQ e em Kinupp e Lorenzi (2014), citado por terceiros. No Rio também se diz ora-pro-nóbis (Leuenberger 1986), nome que no site é de P. aculeata; \"ora-pro-nóbis de flor rosa\" não apareceu em fonte. O livro do Centro-Oeste põe rosa-madeira entre os nomes de P. aculeata. As 9 fotos foram olhadas e mostram a espécie. Notas da extração, com o que mudou já corrigido: DIVERGENTE: porte_m — NParks e Leuenberger 5 m (usado), UNF 6 m, Desert Museum 3 m, até 10 m na natureza. DIVERGENTE: crescimento — moderado na NParks, lento no Desert Museum. O Desert Museum usa o nome Pereskia grandiflora, sinônimo na Flora do Brasil. Do capítulo de ora-pro-nóbis (P. aculeata) dos livros Plantas para o Futuro só entrou o que cita P. grandifolia pelo nome. pets, busca de 23/12/2026: extrato aquoso da folha rompeu glóbulos vermelhos em laboratório (in vitro); em camundongos, dose oral única de 2500 mg/kg não causou mortes nem efeitos (Sim et al. 2010, resumo). Oxalato nas folhas aparece em estudos de composição (Anais da ABC), que mostram queda dos antinutrientes com cozimento. Sem fonte para abelhas (motivo do lote), aves, poda e vaso. Uso em cerca viva: Leuenberger 1986. | Completar (28/12/2026): vaso_ou_chao, poda, abelhas, borboletas.",
   "nomes_populares": [
     {
       "nome": "ora-pro-nóbis-de-árvore",

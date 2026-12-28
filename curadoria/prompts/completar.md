@@ -18,7 +18,7 @@ Prioridade: o que impede a ficha de aparecer (foto, `luz`, `porte_m`, `suporte`,
 - A fonte nomeia a espécie ou um sinônimo que a Flora leva a ela. Gênero, planta parecida e nome popular sozinho não valem.
 - `rega`: a fonte fala de regar ou da água que a planta cultivada pede. "Tolera seca", clima, habitat úmido e rega de viveiro não bastam.
 - `crescimento`: a fonte usa a palavra (lento, médio, rápido) ou dá altura por ano. Nada de deduzir de "pioneira".
-- `poda`: a fonte fala de podar esta espécie. "Rebrota" não basta.
+- `poda`: a fonte fala de podar esta espécie. "Rebrota" não basta. `leve` aparece no site como "só poda leve"; `drastica` diz que ela aguenta corte forte.
 - `vaso_ou_chao`: a fonte diz que vai em vaso, ou que é para canteiro, jardim ou pomar. Muda em saquinho não é vaso.
 - `calcada`: a fonte indica ou desaconselha para calçada ou rua. Praça e parque não bastam.
 - `pets`: `toxica` se a fonte diz que a espécie é tóxica para cães, gatos ou animais em geral; `nao_toxica` se uma lista a traz assim; `sem_relatos` só pelas regras da auditoria. A maior parte dos vazios é proposital. Risco com fonte, mas sem prova para cão e gato, vira `alerta_novo`.

@@ -1,0 +1,511 @@
+{
+ "propostas": [
+  {
+   "slug": "urucum",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "mobot-bixa-orellana",
+     "local": "ficha, Water: Medium; Culture: umidade média, melhor com umidade constante"
+    },
+    {
+     "fonte_id": "nparks-bixa-orellana",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Water: Medium (…) Best with consistent moisture; Moderate Water",
+   "nota": "Duas instituições de fora do Brasil, onde a planta é cultivada. Nenhuma diz quando regar: rega_quando fica vazio.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "urucum",
+   "campo": "poda",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-bixa-orellana",
+     "local": "Pruning: podar de vez em quando para manter a altura e aumentar a produção de frutos"
+    },
+    {
+     "fonte_id": "fairchild-bixa-orellana",
+     "local": "texto de cultivo: podar para manter pequeno e arbustivo, ou deixar virar arvoreta"
+    },
+    {
+     "fonte_id": "wisconsin-bixa-orellana-2018",
+     "local": "PDF p. 2: responde bem à poda para ficar pequeno"
+    },
+    {
+     "fonte_id": "icraf-bixa-orellana",
+     "local": "PDF p. 4, Tree management: poda para formar copa fácil de colher; pode atrapalhar a segunda colheita no mesmo ramo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Prune occasionally to maintain plant at desirable height and increase yield of fruits",
+   "nota": "Nenhuma fala em poda drástica.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "urucum",
+   "campo": "vaso_ou_chao",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "wisconsin-bixa-orellana-2018",
+     "local": "PDF p. 2: com poda, cabe em vaso grande (45 a 75 cm de largura e 35 cm de fundura); também vai como planta isolada ou cerca viva"
+    },
+    {
+     "fonte_id": "nparks-bixa-orellana",
+     "local": "Landscaping: beira de caminho e jardim pequeno (só chão)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "responds well to pruning to keep it small enough to grow in a large container",
+   "nota": "Vaso só na fonte de Wisconsin, e só vaso grande com poda. A página original deu 404; foi lida a cópia do Internet Archive.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "urucum",
+   "campo": "borboletas",
+   "valor": [
+    "Pyrrhopyge phidias (a lagarta come as folhas)",
+    "Citheronia phoronea (mariposa; a lagarta usa a planta como alimento)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Bixa orellana: registro 32366 (Pyrrhopyge phidias hyperici, nas folhas, Brasil) e 113075 (Citheronia phoronea, região neotropical)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pyrrhopyge phidias — Damage: on leaves — Location: Brazil",
+   "nota": "São lagartas, não visitantes de flor. Ficaram de fora três mariposas registradas só na Malásia.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "urucum",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "outro",
+    "texto": "O embrião da semente tem uma substância tóxica: não dê aos animais o que sobra depois de tirar o corante.",
+    "para": [
+     "pets"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "icraf-bixa-orellana",
+     "local": "PDF p. 3, Products, Fodder: o embrião da semente tem alcaloide venenoso; não é prudente usar direto o resíduo da extração na ração"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "the seed embryo contains a poisonous alkaloid, so it is not wise to use the residues",
+   "nota": "A mesma fonte diz que o farelo de semente é aditivo útil na ração de aves; o risco é o resíduo usado direto. Não fala de cães e gatos: pets segue sem dados.",
+   "revisao": "recusada",
+   "motivo": "Só o ICRAF fala do alcaloide, sem citar estudo, e trata do resíduo industrial na ração. A mesma página diz que o farelo substitui 30% do milho na ração de aves. Num site para leigos, assustaria sobre um tempero comum sem prova de dano."
+  },
+  {
+   "slug": "carobinha-do-campo",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "PDF p. 1006-1007, Uso econômico e Partes usadas: adapta-se a jardins; planta inteira para plantio em jardins"
+    },
+    {
+     "fonte_id": "lima-2022-unb-ornamentais-cerrado",
+     "local": "PDF p. 26: pode ser usada em canteiros e jardins (cita Fukuda 2012)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "a planta inteira pode ser utilizada para plantio em jardins e no paisagismo em geral",
+   "nota": "Plantas para o Futuro diz \"talvez, até mesmo em vasos\": é hipótese, por isso não virou ambos.",
+   "revisao": "corrigida",
+   "motivo": "Valor mantido; confiança de confirmado para uma_fonte: Lima 2022 cita Fukuda 2012, da UnB, coautora da mesma equipe que escreveu o capítulo do Plantas para o Futuro."
+  },
+  {
+   "slug": "rosa-madeira",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "esalq-spr83-ora-pro-nobis",
+     "local": "p. 18 impressa (PDF p. 19), 3.2: todas as espécies de Pereskia tratadas podem ser cultivadas como cerca viva, a 1 a 2 m entre plantas; mais adequadas a propriedades rurais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Todas as espécies de Pereskia podem ser cultivadas como cercas-vivas",
+   "nota": "A fonte trata três espécies pelo nome, entre elas P. grandifolia. Nenhuma fonte séria achada fala de vaso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "rosa-madeira",
+   "campo": "poda",
+   "valor": "drastica",
+   "citacoes": [
+    {
+     "fonte_id": "esalq-spr83-ora-pro-nobis",
+     "local": "p. 19 impressa (PDF p. 20), 3.2: poda não é obrigatória; o ideal é conduzir no início; quando a planta fica muito grande, aceita poda radical, com corte de toda a ramagem e só a base do caule principal"
+    },
+    {
+     "fonte_id": "desertmuseum-pereskia-grandifolia",
+     "local": "Pruning: conforme a necessidade"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "As podas não são obrigatórias, no entanto, o ideal é fazer poda de condução no início",
+   "nota": "DIVERGENTE dentro da própria fonte: para planta grande demais, ela admite cortar toda a ramagem e deixar a base do caule. O trecho fala das três espécies tratadas. O Desert Museum não diz a intensidade.",
+   "revisao": "corrigida",
+   "motivo": "De leve para drastica: no site, leve aparece como \"só poda leve\" e drastica como \"tolera poda drástica\". A ESALQ diz que a planta grande pode ser cortada até a base do caule."
+  },
+  {
+   "slug": "rosa-madeira",
+   "campo": "abelhas",
+   "valor": [
+    "Centris analis"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "rcpol-interacoes-abelha-planta",
+     "local": "linha Pereskia grandifolia, visitada por Centris (Heterocentris) analis: Guatapará, SP; cita Nascimento 2013 (USP)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Pereskia grandifolia — visitedBy — Centris (Heterocentris) analis — Guatapará, São Paulo",
+   "nota": "A tabela dá 0,23 para esta planta. A dissertação original (Nascimento 2013) não foi aberta.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "rosa-madeira",
+   "campo": "borboletas",
+   "valor": [
+    "Chrysobotys cambogialis (mariposa; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Pereskia grandifolia: registro 101657, nas folhas, Brasil"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Chrysobotys cambogialis — Damage: on leaves — Location: Brazil",
+   "nota": "Só mariposa; nenhuma borboleta achada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "feijao-de-boi",
+   "campo": "borboletas",
+   "valor": [
+    "Ascia monuste (a lagarta come a planta)",
+    "Appias drusilla (a lagarta come a planta)",
+    "Perrhybris pyrrha (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "hosts-nhm-plantas-de-lagartas",
+     "local": "busca por Capparis hastata: registro 94920 (Ascia monuste, Porto Rico); por Capparis cynophallophora, sinônimo na Flora: registros 94930, 94774 e 96646 (Ascia monuste, Appias drusilla e Perrhybris pyrrha, todos no Brasil)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Ascia monuste — Capparis hastata — Puerto Rico; Appias drusilla, Perrhybris pyrrha — Capparis cynophallophora — Brazil",
+   "nota": "Só Ascia monuste está registrada com o nome hastata. As outras duas vêm do nome C. cynophallophora, que fora do Brasil é outra espécie; usei só os registros do Brasil. Se o revisor não aceitar o sinônimo, deixe só Ascia monuste.",
+   "revisao": "aprovada",
+   "motivo": "A Flora do Brasil (FB78057) leva Capparis cynophallophora L. a Cynophalla hastata; os três registros do HOSTS com esse nome são do Brasil."
+  },
+  {
+   "slug": "guajiru",
+   "campo": "abelhas",
+   "valor": [
+    "Centris nitens",
+    "Apis mellifera (abelha-europeia)",
+    "Xylocopa frontalis (mamangava)",
+    "Trigona spinipes (irapuá)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "dados brutos (.rda), registros QUIRINO_ETAL_0019 a 0022: restinga de Rio Tinto, PB, 85 horas de observação; cita Sá e Locatelli 2012. Visitas: Centris nitens 173, Apis mellifera 50, Trigona spinipes 23, Xylocopa frontalis 10, de 303"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Chrysobalanus icaco — Centris nitens — effective pollinator — 173 de 303 visitas",
+   "nota": "Trigona spinipes visita, mas não toca as partes reprodutivas da flor. As outras três são polinizadoras efetivas. O resto das visitas é de vespas. Nomes populares não vêm da fonte.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guajiru",
+   "campo": "aves",
+   "valor": [
+    "aves que comem o fruto (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fnps-chrysobalanus-icaco",
+     "local": "Ecology, Wildlife: aves e outros animais comem os frutos, menos úteis para aves pequenas por serem grandes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Wildlife and birds consume the fruits, though they are less useful for small birds",
+   "nota": "Fonte da Flórida, onde a planta também é nativa. Mesmo formato já usado em feijao-bravo. Atenção: o Global Biotic Interactions lista 42 aves, mas é erro de leitura; na tabela original (Fricke e Svenning 2020) só Quiscalus mexicanus, do México, tem interação.",
+   "revisao": "recusada",
+   "motivo": "Ave sem espécie nem gênero não entra. A revisão de 23/12/2026 já tinha visto esta página do FNPS e deixado o campo vazio pelo mesmo motivo."
+  },
+  {
+   "slug": "begonia-maculata",
+   "campo": "poda",
+   "valor": "drastica",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-begonia-maculata",
+     "local": "Pruning: cortar as hastes compridas demais, deixando 2 ou 3 gemas, no fim da primavera (clima britânico)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Cut back over long canes to 2 or 3 buds in late spring",
+   "nota": "Só as hastes compridas demais, não a planta toda; o revisor pode preferir leve. Mesma dúvida de identidade das outras citações da RHS (pode ser a begônia ornamental parecida).",
+   "revisao": "aprovada",
+   "motivo": "Cortar a haste até 2 ou 3 gemas é poda forte, e o site mostra \"tolera poda drástica\". \"Só poda leve\" contrariaria a RHS."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "arnica-do-cerrado",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Plantas para o Futuro, Lima 2022 (UnB), Europe PMC e web: só clima, casa de vegetação e propagação; monografia de Dal Col 2011 fora do ar"
+  },
+  {
+   "slug": "begonia-asa-de-anjo",
+   "campos": [
+    "crescimento",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web, GloBI, HOSTS: crescimento rápido só para híbridos ou em blogs; nenhum bicho"
+  },
+  {
+   "slug": "begonia-maculata",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS (só regar com moderação), NParks (rápido, já retirado na revisão), GloBI; o resto são blogs e lojas"
+  },
+  {
+   "slug": "carobinha-do-campo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Plantas para o Futuro p. 1006-1010, Lima 2022, Europe PMC: diz rústica, sem falar de rega nem poda"
+  },
+  {
+   "slug": "bolsa-de-pastor",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "Lima 2022, Mello e Pastore (SciELO), RCPol, HOSTS, web: só muda em viveiro e uso medicinal"
+  },
+  {
+   "slug": "urucum",
+   "campos": [
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "aves: ATLANTIC-FRUGIVORY, Fricke 2020, GloBI e web sem registro; frutifera: as fontes falam da semente como tempero e corante, não de comer o fruto"
+  },
+  {
+   "slug": "algodaozinho-do-campo",
+   "campos": [
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro p. 722 (PDF) relata corte em experimento, com rebrota rápida, sem recomendar poda; Mello e Pastore só a listam como ornamental; o guia do Havaí é de C. vitifolium; Embrapa Doc. 370 fora do ar"
+  },
+  {
+   "slug": "rosa-madeira",
+   "campos": [
+    "rega_quando",
+    "pets",
+    "aves"
+   ],
+   "onde": "Desert Museum só dá rega por estação do ano, fora do Brasil; aves: Fricke 2020, ATLANTIC-FRUGIVORY e web sem registro"
+  },
+  {
+   "slug": "rosa-do-campo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "web, Europe PMC, RCPol, HOSTS: nada de cultivo em jardim"
+  },
+  {
+   "slug": "feijao-bravo",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "frutifera: duas revisões de plantas alimentícias a listam, mas uma diz semente (PMC7205212) e a outra fruto (PMC10601232), sem preparo; com o registro de planta que causa bolhas, não propus"
+  },
+  {
+   "slug": "feijao-de-boi",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "Plantas para o Futuro Nordeste p. 697-700, Europe PMC, ATLANTIC, GloBI; dois artigos sobre polinização na Caatinga não abriram (PMC4242177 e PMC2803361)"
+  },
+  {
+   "slug": "espinheira-santa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro Sul p. 640 diz que responde bem à irrigação, sem dizer quanto; Embrapa Doc. 177 e Radomski 2004 fora do ar; cadernos do MMA e Epagri não abriram"
+  },
+  {
+   "slug": "guajiru",
+   "campos": [
+    "pets",
+    "borboletas"
+   ],
+   "onde": "FNPS, UF/IFAS, GloBI e HOSTS sem borboleta"
+  },
+  {
+   "slug": "clusia",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "solo",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "cartilha de Porto Alegre só traz cuidados gerais de jardim; ficha da espécie no NParks não achada na busca; tese com pico em março e abril (IBICT) fora do ar, e o resumo pode estar falando de Schinus; o resto são lojas e blogs"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "rosa-do-campo",
+   "campo": "abelhas",
+   "problema": "A ficha diz que as espécies não são identificadas; há registro de Xylocopa frontalis e X. suspecta em Uberlândia, MG (Silva 2009).",
+   "fonte": "rcpol-interacoes-abelha-planta",
+   "confere": true,
+   "valor": [
+    "Xylocopa frontalis (mamangava)",
+    "Xylocopa suspecta (mamangava)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 152, Identificação — Polinização: Abelhas"
+    },
+    {
+     "fonte_id": "rcpol-interacoes-abelha-planta",
+     "local": "linhas Kielmeyera rubriflora: visitada por Xylocopa frontalis (2,34%) e X. suspecta (0,4%) em Uberlândia, MG; cita Silva 2009 (UFU)"
+    }
+   ],
+   "confianca": "uma_fonte"
+  },
+  {
+   "slug": "bolsa-de-pastor",
+   "campo": "abelhas",
+   "problema": "A ficha diz que as espécies não são identificadas; há registro de Xylocopa suspecta em Uberlândia, MG (Silva 2009), com valor muito baixo (0,02).",
+   "fonte": "rcpol-interacoes-abelha-planta",
+   "confere": true,
+   "valor": [
+    "Xylocopa suspecta (mamangava)",
+    "outras abelhas (espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 138, ficha Zeyheria montana, Identificação: polinização por abelhas e beija-flores"
+    },
+    {
+     "fonte_id": "rcpol-interacoes-abelha-planta",
+     "local": "linha Zeyheria montana: visitada por Xylocopa suspecta em Uberlândia, MG, com percentual muito baixo (0,02%); cita Silva 2009 (UFU)"
+    }
+   ],
+   "confianca": "uma_fonte"
+  },
+  {
+   "slug": "feijao-bravo",
+   "campo": "abelhas",
+   "problema": "A ficha diz que as espécies não são identificadas; há registro de Trigona spinipes, Trigonisca pediculana, Melipona aff. rufiventris e Leurotrigona sp. em Guaramiranga, CE (como Capparis flexuosa).",
+   "fonte": "atlantic-flower-invertebrate",
+   "confere": true,
+   "valor": [
+    "Trigona spinipes (irapuá)",
+    "Trigonisca pediculana",
+    "Melipona aff. rufiventris",
+    "Leurotrigona sp.",
+    "outras abelhas nativas (espécies não identificadas nas fontes)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "PDF p. 16 (impressas 30-31): muito néctar, atrai muitas espécies de abelhas nativas na estação seca; plantio recomendado para criação de abelhas"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 704 (impressa 703): flores visitadas por abelhas no início da manhã; PDF p. 703: valor apícola no período seco"
+    },
+    {
+     "fonte_id": "atlantic-flower-invertebrate",
+     "local": "dados brutos (.rda), Capparis flexuosa, registros LV_0150, LV_0153, LV_0228 e LV_0235: abelhas coletadas nas flores em Guaramiranga, CE, em novembro e dezembro de 2008"
+    }
+   ],
+   "confianca": "uma_fonte"
+  }
+ ]
+}
