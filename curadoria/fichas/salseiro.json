@@ -89,7 +89,7 @@
     "confianca": "confirmado"
   },
   "raiz": {
-    "valor": "precisa_de_espaco",
+    "valor": "agressiva",
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
@@ -98,23 +98,35 @@
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "PDF p. 829 (impressa 827), Paisagístico: as raízes entopem drenos"
+      },
+      {
+        "fonte_id": "rosario-2021-arbolado-urbano",
+        "local": "PDF p. 25: não plantar salgueiro na calçada, porque causa danos no passeio e nas casas; PDF p. 44: o salgueiro do caderno é Salix humboldtiana"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "raiz_texto": {
-    "valor": "As raízes podem entupir drenos.",
+    "valor": "As raízes entopem drenos, e Rosário, na Argentina, não quer salgueiro na calçada por causa dos danos. As fontes discordam sobre a profundidade da raiz.",
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "PDF p. 255: ornamental, mas as raízes entopem drenos"
       },
       {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 829 (impressa 827), Paisagístico: as raízes entopem drenos"
+        "fonte_id": "rosario-2021-arbolado-urbano",
+        "local": "PDF p. 25: não plantar salgueiro na calçada, porque causa danos no passeio e nas casas; PDF p. 44: o salgueiro do caderno é Salix humboldtiana"
+      },
+      {
+        "fonte_id": "conabio-arboles-restauracion-j084",
+        "local": "ficha 63-salic1m, DESCRIPCION, Raíz: sistema radical superficial e extenso"
+      },
+      {
+        "fonte_id": "bogota-manual-silvicultura-urbana-2011",
+        "local": "PDF p. 82, ficha, Profundidad: profunda"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -250,8 +262,8 @@
   "alertas": {
     "valor": [
       {
-        "tipo": "outro",
-        "texto": "As raízes entopem drenos."
+        "tipo": "raiz_agressiva",
+        "texto": "Evite plantar na calçada e perto de drenos. As raízes entopem drenos, e Rosário, na Argentina, não quer salgueiro na calçada por causa dos danos."
       },
       {
         "tipo": "invasora_fora_da_area",
@@ -270,6 +282,10 @@
       {
         "fonte_id": "ids-trees-shrubs-salix-humboldtiana",
         "local": "texto da espécie: considerada invasora na Austrália e em partes do Caribe"
+      },
+      {
+        "fonte_id": "rosario-2021-arbolado-urbano",
+        "local": "PDF p. 25: não plantar salgueiro na calçada, porque causa danos no passeio e nas casas; PDF p. 44: o salgueiro do caderno é Salix humboldtiana"
       }
     ],
     "confianca": "uma_fonte"
@@ -332,5 +348,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente 23/12/2026: foto principal antiga (38245519, Argentina) retirada: ramos muito pendentes até o chão, em gramado, podem ser do chorão asiático (Salix babylonica) ou híbrido, e a Embrapa diz que os ramos desta são pouco pendentes; entraram duas fotos do Rio Grande do Sul. floracao e frutificacao: união dos meses por estado (entraram julho e agosto, do Mato Grosso do Sul). crescimento e raiz que entope dreno: segunda fonte (Plantas do Pantanal). Invasora confirmada em Trees and Shrubs Online, que diz que na Austrália é sobretudo um clone de copa estreita; o estado de Victoria também a avaliou como invasora. pets: mantido sem_dados — o ácido salicílico é da casca da própria espécie; não há caso relatado, e a ASPCA só traz S. purpurea. Espinho: nenhuma fonte. | Notas da extração: porte_m: nenhum manual urbano da biblioteca cita a espécie; 15 m é o limite superior da altura comum em Espécies Arbóreas. DIVERGENTE: porte_m — a mesma fonte diz que chega a 30 m na idade adulta; Plantas do Pantanal (PDF p. 255) dá 3 a 6 m. pets: sem_dados — a ASPCA lista outro salgueiro (Salix purpurea) como não tóxico e não cita esta espécie, e o MSD não cita Salix (listas baixadas em 23/12/2026); mas a casca desta espécie tem ácido salicílico (Espécies Arbóreas, p. 829), e a VCA avisa que gatos são mais sensíveis à salicina da casca de Salix alba (vcahospitals.com/know-your-pet/white-willow-bark). Nada achado de intoxicação por S. humboldtiana. rega: sem fonte que fale de regar; só há dados de solo e habitat. calcada: sem_dados — a fonte só diz que as raízes entopem drenos e cita uso em parques, jardins e rodovias; não fala de calçada. O conselho \"longe de cano, fossa e casa\" da seleção não está em fonte e ficou fora. Uso popular como remédio existe na fonte; não entrou no texto. Não consta em ameacadas.csv. sob_fiacao: Os dois conferem e concordam. | Completar (28/12/2026): vaso_ou_chao."
+  "revisao_notas": "Revisão independente 23/12/2026: foto principal antiga (38245519, Argentina) retirada: ramos muito pendentes até o chão, em gramado, podem ser do chorão asiático (Salix babylonica) ou híbrido, e a Embrapa diz que os ramos desta são pouco pendentes; entraram duas fotos do Rio Grande do Sul. floracao e frutificacao: união dos meses por estado (entraram julho e agosto, do Mato Grosso do Sul). crescimento e raiz que entope dreno: segunda fonte (Plantas do Pantanal). Invasora confirmada em Trees and Shrubs Online, que diz que na Austrália é sobretudo um clone de copa estreita; o estado de Victoria também a avaliou como invasora. pets: mantido sem_dados — o ácido salicílico é da casca da própria espécie; não há caso relatado, e a ASPCA só traz S. purpurea. Espinho: nenhuma fonte. | Notas da extração: porte_m: nenhum manual urbano da biblioteca cita a espécie; 15 m é o limite superior da altura comum em Espécies Arbóreas. DIVERGENTE: porte_m — a mesma fonte diz que chega a 30 m na idade adulta; Plantas do Pantanal (PDF p. 255) dá 3 a 6 m. pets: sem_dados — a ASPCA lista outro salgueiro (Salix purpurea) como não tóxico e não cita esta espécie, e o MSD não cita Salix (listas baixadas em 23/12/2026); mas a casca desta espécie tem ácido salicílico (Espécies Arbóreas, p. 829), e a VCA avisa que gatos são mais sensíveis à salicina da casca de Salix alba (vcahospitals.com/know-your-pet/white-willow-bark). Nada achado de intoxicação por S. humboldtiana. rega: sem fonte que fale de regar; só há dados de solo e habitat. calcada: sem_dados — a fonte só diz que as raízes entopem drenos e cita uso em parques, jardins e rodovias; não fala de calçada. O conselho \"longe de cano, fossa e casa\" da seleção não está em fonte e ficou fora. Uso popular como remédio existe na fonte; não entrou no texto. Não consta em ameacadas.csv. sob_fiacao: Os dois conferem e concordam. | Completar (28/12/2026): vaso_ou_chao. | Completar (28/12/2026): raiz (corrigido), raiz_texto (corrigido). | Aviso de raiz (28/12/2026): o aviso passa ao tipo raiz agressiva. | Raiz, última conferência (28/12/2026): aviso de raiz (corrigido), raiz (corrigido). | DIVERGENTE: raiz_texto — profundidade: a CONABIO (México) diz superficial; Bogotá diz superficial em 2010 e profunda em 2011."
 }

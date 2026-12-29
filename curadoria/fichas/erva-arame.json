@@ -316,7 +316,7 @@
     "confianca": "uma_fonte"
   },
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão 22/12/2026: conferidos no PFF Sul (p. 829–832) luz, rega, porte (maciços até 0,50 m), solo, poda drástica, propagação, borboletas e alertas; NCSU Plant Toolbox reaberto e conferido (luz, solo, altura 1–2 ft, Growth Rate Medium, Container, Seed/Root Cutting, tags bee friendly/butterflies); SP Cidade Amiga da Fauna p. 96 do PDF confirma borboletas. pets: listas ASPCA (cães e gatos, tóxicas até Yucca) e MSD (Abrus a Zamia) reabertas em 22/12/2026 — Verbena ausente; só Lantana e Aloysia (outros gêneros de Verbenaceae) como tóxicas; sem_relatos mantido. Alterações: resumo passou a incluir o Centro-Oeste (Flora do Brasil: MS e GO; Cerrado, Mata Atlântica, Pampa); locais das citações NCSU ajustados ao texto real da página (removido 'stems root at the nodes', que não consta); alerta de invasora fora da área reforçado com o Global Invasive Species Database (IUCN), fonte nova em fontes.d/verbena-rigida-revisao.yaml — naturalizada/invasora em ~20 países, incl. Austrália, EUA, Reino Unido, Nova Caledônia e África do Sul. Invasora fora da área natural: sim (PFF citando PIER; GISD). Não consta em ameacadas.csv. DIVERGENTE: crescimento — PFF (p. 830–831) diz que as plântulas crescem rápido e a planta logo se alastra, GISD a chama de agressiva; NCSU dá Growth Rate: Medium; mantido 'medio' com uma_fonte. Mantidos da extração: nome popular 'erva-arame' (PFF p. 830 e Quadro 1; SP Cidade Amiga da Fauna); 'verbena-comum' e 'camaradinha' também no PFF. floracao_meses sem_dados (fontes sem meses para o Brasil). aves: NCSU só lista 'songbirds', não usado. NCSU cita root cutting (estaquia de raiz), não incluído em propagacao. Fotos conferidas a olho: todas mostram a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a Botanical Dermatology Database (cópia do Internet Archive) registra dermatite por esta espécie, e em Verbena litoralis, do mesmo gênero, o extrato dado a ratos por 28 dias alterou enzimas do fígado (de Lima et al. 2018, PMID 29772354). Alerta de alergia novo. rega segue pouca, com fonte trocada: as anteriores só falavam de resistência à seca; a GISD fala de pouca água e de irrigação a cada poucas semanas (uma_fonte). | Completar (28/12/2026): floracao_meses, frutificacao_meses.",
+  "revisao_notas": "Revisão 22/12/2026: conferidos no PFF Sul (p. 829–832) luz, rega, porte (maciços até 0,50 m), solo, poda drástica, propagação, borboletas e alertas; NCSU Plant Toolbox reaberto e conferido (luz, solo, altura 1–2 ft, Growth Rate Medium, Container, Seed/Root Cutting, tags bee friendly/butterflies); SP Cidade Amiga da Fauna p. 96 do PDF confirma borboletas. pets: listas ASPCA (cães e gatos, tóxicas até Yucca) e MSD (Abrus a Zamia) reabertas em 22/12/2026 — Verbena ausente; só Lantana e Aloysia (outros gêneros de Verbenaceae) como tóxicas; sem_relatos mantido. Alterações: resumo passou a incluir o Centro-Oeste (Flora do Brasil: MS e GO; Cerrado, Mata Atlântica, Pampa); locais das citações NCSU ajustados ao texto real da página (removido 'stems root at the nodes', que não consta); alerta de invasora fora da área reforçado com o Global Invasive Species Database (IUCN), fonte nova em fontes.d/verbena-rigida-revisao.yaml — naturalizada/invasora em ~20 países, incl. Austrália, EUA, Reino Unido, Nova Caledônia e África do Sul. Invasora fora da área natural: sim (PFF citando PIER; GISD). Não consta em ameacadas.csv. DIVERGENTE: crescimento — PFF (p. 830–831) diz que as plântulas crescem rápido e a planta logo se alastra, GISD a chama de agressiva; NCSU dá Growth Rate: Medium; mantido 'medio' com uma_fonte. Mantidos da extração: nome popular 'erva-arame' (PFF p. 830 e Quadro 1; SP Cidade Amiga da Fauna); 'verbena-comum' e 'camaradinha' também no PFF. floracao_meses sem_dados (fontes sem meses para o Brasil). aves: NCSU só lista 'songbirds', não usado. NCSU cita root cutting (estaquia de raiz), não incluído em propagacao. Fotos conferidas a olho: todas mostram a planta.\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a Botanical Dermatology Database (cópia do Internet Archive) registra dermatite por esta espécie, e em Verbena litoralis, do mesmo gênero, o extrato dado a ratos por 28 dias alterou enzimas do fígado (de Lima et al. 2018, PMID 29772354). Alerta de alergia novo. rega segue pouca, com fonte trocada: as anteriores só falavam de resistência à seca; a GISD fala de pouca água e de irrigação a cada poucas semanas (uma_fonte). | Completar (28/12/2026): floracao_meses, frutificacao_meses. | Completar (28/12/2026): raiz_tipo, raiz_texto.",
   "nomes_populares": [
     {
       "nome": "verbena-comum",
@@ -377,5 +377,35 @@
         }
       ]
     }
-  ]
+  ],
+  "raiz_tipo": {
+    "valor": [
+      "rizoma"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "PDF p. 829 e 830: erva rizomatosa e estolonífera; rebrota de rizomas e estolões"
+      },
+      {
+        "fonte_id": "gisd-verbena-rigida",
+        "local": "Species Description: caules que sobem de rizomas rasteiros"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-verbena-rigida",
+        "local": "página da espécie, Description: espalha-se por rizomas"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "raiz_texto": {
+    "valor": "Os rizomas (caules que crescem debaixo da terra) são compridos. Eles se espalham em todas as direções e formam grupos densos da planta.",
+    "citacoes": [
+      {
+        "fonte_id": "gisd-verbena-rigida",
+        "local": "Reproduction, citando Russ 2007: rizomas longos e brancos, que se espalham em todas as direções e formam colônias densas"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

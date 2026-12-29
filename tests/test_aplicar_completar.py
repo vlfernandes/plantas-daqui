@@ -1,4 +1,4 @@
-from scripts.aplicar_completar import aplicar, retirar
+from scripts.aplicar_completar import aplicar, divergencia, retirar
 
 CIT = [{'fonte_id': 'a', 'local': 'p. 1'}]
 VAZIO = {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
@@ -31,3 +31,12 @@ def test_retirar_esvazia_o_campo_e_avisa_se_ja_estava_vazio():
     assert f['raiz_texto'] == VAZIO
     assert retirar(f, 'raiz_texto') == 'nada para retirar'
     assert retirar(f, 'campo-que-nao-existe') == 'nada para retirar'
+
+
+def test_divergencia_da_proposta_vai_para_as_notas_da_ficha():
+    def nota(n): return divergencia({'campo': 'raiz', 'nota': n})
+    assert nota('DIVERGENTE: a cidade A diz sim; a B, não.') == 'DIVERGENTE: raiz — a cidade A diz sim; a B, não.'
+    assert nota('DIVERGENTE: raiz — A contra B') == 'DIVERGENTE: raiz — A contra B'
+    assert nota('DIVERGENTE: raiz: A contra B') == 'DIVERGENTE: raiz — A contra B'
+    assert nota('Conta refeita. DIVERGENTE: A contra B') == 'DIVERGENTE: raiz — A contra B'
+    assert nota('sem briga') is None and nota(None) is None

@@ -130,26 +130,46 @@
     "valor": "agressiva",
     "citacoes": [
       {
+        "fonte_id": "faria-2013-tres-rios",
+        "local": "p. 63 (PDF p. 6), Tabela 1, Centro: munguba, 14 árvores, 92,86% (13) causando dano à calçada"
+      },
+      {
+        "fonte_id": "locastro-2014-censo-cafeara",
+        "local": "p. 132-133 (PDF p. 11-12), Tabela 2: munguba, 39 de 236 árvores (16,5%) com raiz em conflito com a calçada"
+      },
+      {
         "fonte_id": "salvador-manual-arborizacao-2018",
-        "local": "PDF p. 139: Pachira aquatica entre as árvores com sistema radicular agressivo, que arrebentam passeios"
+        "local": "PDF p. 139: munguba na lista de árvores com sistema radicular agressivo, que arrebentam passeios"
+      },
+      {
+        "fonte_id": "stranghetti-2010-uchoa",
+        "local": "PDF p. 11: raiz superficial que trinca a calçada quando plantada em área reduzida"
       },
       {
         "fonte_id": "campo-grande-guia-arvores-2025",
-        "local": "PDF p. 51: não recomendada; o crescimento lateral das raízes pode danificar calçadas"
+        "local": "PDF p. 51: raízes laterais podem danificar a calçada"
       }
     ],
     "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "As raízes crescem para os lados e podem arrebentar a calçada.",
+    "valor": "Em Três Rios (RJ), 13 de 14 árvores de rua danificavam a calçada. Em Cafeara (PR), foram 39 de 236. As fontes discordam sobre a profundidade da raiz.",
     "citacoes": [
       {
-        "fonte_id": "salvador-manual-arborizacao-2018",
-        "local": "PDF p. 139: Pachira aquatica entre as árvores com sistema radicular agressivo, que arrebentam passeios"
+        "fonte_id": "faria-2013-tres-rios",
+        "local": "p. 63 (PDF p. 6), Tabela 1, Centro: munguba, 14 árvores, 92,86% (13) causando dano à calçada"
       },
       {
-        "fonte_id": "campo-grande-guia-arvores-2025",
-        "local": "PDF p. 51: não recomendada; o crescimento lateral das raízes pode danificar calçadas"
+        "fonte_id": "locastro-2014-censo-cafeara",
+        "local": "p. 132-133 (PDF p. 11-12), Tabela 2: munguba, 39 de 236 árvores (16,5%) com raiz em conflito com a calçada"
+      },
+      {
+        "fonte_id": "stranghetti-2010-uchoa",
+        "local": "PDF p. 11: sistema radicular superficial"
+      },
+      {
+        "fonte_id": "embrapa-rr-paisagismo-boa-vista-1998",
+        "local": "PDF p. 2, tabela, coluna Raiz: profundo"
       }
     ],
     "confianca": "confirmado"
@@ -393,7 +413,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte: manual SP (Anexo I p. 68 impressa = lista de CALÇADA, 6-14 m; Tabela 05 Médio Porte com a linha da Pachira marcada em uma coluna M; Tabela 02 p. 27 impressa; tabela de características p. 94-95 impressas — realinhei por coordenadas do PDF com pypdf: na mesma linha da Pachira, floração set-nov, 'atrai fauna', frutificação abr-jun, 'higrófita'); Silva 2012 (PDF p. 3: 6-14 m, perenifólia, frutífera, castanhas torradas — dado citado de Lorenzi et al. 2006); Oliveira 2007 (PDF p. 2: germinação a partir de 3 dias, emergência ~12 dias); NParks e NCSU (páginas baixadas em 21/12/2026). Nenhum valor alterado; só ajustei o 'local' de NParks em vaso_ou_chao e de NCSU em luz. Fotos: as 5 conferidas (sementes/valvas no chão, árvore à beira d'água, frutos) e licenças iguais às do fotos_licenciadas com o nome do catálogo (sem sinônimo). Não consta em ameacadas.csv (só P. calophylla, P. moreirae e P. tocantina). Invasora: uma página do arboreto da Univ. do Arizona (apps.cals.arizona.edu/arboretum/taxon.aspx?id=1222) diz, citando o CABI Invasive Species Compendium, que é invasora no Brasil, na Rep. Dominicana e na Micronésia, mas 'raramente escapa de cultivo'; não consegui abrir o CABI (403) nem a base do Instituto Hórus, então NÃO pus alerta — vale reconferir. CUIDADO: não confundir com Pachira glabra (castanha-da-praia), espécie distinta e muitas vezes vendida como 'money tree' com o nome de P. aquatica; os capítulos de P. glabra (Embrapa v5, CPFL) não foram usados. As páginas NParks/NCSU tratam de P. aquatica (área nativa, fruto de até 20-30 cm), mas parte das dicas de NCSU é de vaso/interior. DIVERGENTE: pets — NCSU diz 'Problem for Cats' (desconforto gastrointestinal leve a moderado, sementes; gravidade baixa), mas a ASPCA (listas de gatos e de cães, baixadas em 21/12/2026) põe 'Money Tree, Pachira aquatica' na seção de plantas NÃO tóxicas e o MSD Vet não cita Pachira; mantido toxica (valor mais conservador e fonte que afirma toxicidade). DIVERGENTE: crescimento — NParks moderado vs NCSU rápido (tag 'fast growing'); mantido medio (NParks). DIVERGENTE: luz — sol_pleno só em NParks; NCSU dá meia sombra e fala em queimadura de folhas sob sol direto (contexto de vaso/interior); mantido uma_fonte. DIVERGENTE: porte_m — manual SP e Silva 2012 (que repete Lorenzi) dão 6-14 m (usado 14); NParks até 23 m na natureza, NCSU até 30 ft cultivada. Com 14 m passa do limite de porte médio do site (10 m). sob_fiacao false: pela Tabela 02 de SP, porte médio só sem rede ou com rede compacta isolada (sob rede convencional, não). propagacao: alporquia (layering) só na NCSU, não incluída. rega/poda/aves/abelhas/borboletas sem_dados como na extração (NParks dá rega 'moderate' e 'lots of water' ao mesmo tempo; guia EDP só mostra poda ornamental; Pachira ausente do ATLANTIC-FRUGIVORY). Página impressa do manual SP = PDF+2.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/640459737, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): alertas: o aviso das castanhas ficou mais forte, porque sementes cruas mataram cinco de seis ratos (Oliveira et al. 2000, só o resumo foi lido); saiu 'coma com moderação', que a fonte não diz; novo aviso de largura da calçada. pets toxica mantido (NC State).\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Salvador, Campo Grande e Goiânia. DIVERGENTE: calcada — Marabá, São Paulo e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. O alerta da largura da calçada deu lugar ao aviso para não plantá-la ali. raiz: fontes que dizem o contrário, fora das citações: goeldi-guia-arvores-ornamentais-2024 (p. 87, Tabela 15: Pachira aquatica, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)). | Completar (28/12/2026): rega, rega_quando, poda, abelhas, aves.",
+  "revisao_notas": "Revisão independente (21/12/2026). Conferidos na fonte: manual SP (Anexo I p. 68 impressa = lista de CALÇADA, 6-14 m; Tabela 05 Médio Porte com a linha da Pachira marcada em uma coluna M; Tabela 02 p. 27 impressa; tabela de características p. 94-95 impressas — realinhei por coordenadas do PDF com pypdf: na mesma linha da Pachira, floração set-nov, 'atrai fauna', frutificação abr-jun, 'higrófita'); Silva 2012 (PDF p. 3: 6-14 m, perenifólia, frutífera, castanhas torradas — dado citado de Lorenzi et al. 2006); Oliveira 2007 (PDF p. 2: germinação a partir de 3 dias, emergência ~12 dias); NParks e NCSU (páginas baixadas em 21/12/2026). Nenhum valor alterado; só ajustei o 'local' de NParks em vaso_ou_chao e de NCSU em luz. Fotos: as 5 conferidas (sementes/valvas no chão, árvore à beira d'água, frutos) e licenças iguais às do fotos_licenciadas com o nome do catálogo (sem sinônimo). Não consta em ameacadas.csv (só P. calophylla, P. moreirae e P. tocantina). Invasora: uma página do arboreto da Univ. do Arizona (apps.cals.arizona.edu/arboretum/taxon.aspx?id=1222) diz, citando o CABI Invasive Species Compendium, que é invasora no Brasil, na Rep. Dominicana e na Micronésia, mas 'raramente escapa de cultivo'; não consegui abrir o CABI (403) nem a base do Instituto Hórus, então NÃO pus alerta — vale reconferir. CUIDADO: não confundir com Pachira glabra (castanha-da-praia), espécie distinta e muitas vezes vendida como 'money tree' com o nome de P. aquatica; os capítulos de P. glabra (Embrapa v5, CPFL) não foram usados. As páginas NParks/NCSU tratam de P. aquatica (área nativa, fruto de até 20-30 cm), mas parte das dicas de NCSU é de vaso/interior. DIVERGENTE: pets — NCSU diz 'Problem for Cats' (desconforto gastrointestinal leve a moderado, sementes; gravidade baixa), mas a ASPCA (listas de gatos e de cães, baixadas em 21/12/2026) põe 'Money Tree, Pachira aquatica' na seção de plantas NÃO tóxicas e o MSD Vet não cita Pachira; mantido toxica (valor mais conservador e fonte que afirma toxicidade). DIVERGENTE: crescimento — NParks moderado vs NCSU rápido (tag 'fast growing'); mantido medio (NParks). DIVERGENTE: luz — sol_pleno só em NParks; NCSU dá meia sombra e fala em queimadura de folhas sob sol direto (contexto de vaso/interior); mantido uma_fonte. DIVERGENTE: porte_m — manual SP e Silva 2012 (que repete Lorenzi) dão 6-14 m (usado 14); NParks até 23 m na natureza, NCSU até 30 ft cultivada. Com 14 m passa do limite de porte médio do site (10 m). sob_fiacao false: pela Tabela 02 de SP, porte médio só sem rede ou com rede compacta isolada (sob rede convencional, não). propagacao: alporquia (layering) só na NCSU, não incluída. rega/poda/aves/abelhas/borboletas sem_dados como na extração (NParks dá rega 'moderate' e 'lots of water' ao mesmo tempo; guia EDP só mostra poda ornamental; Pachira ausente do ATLANTIC-FRUGIVORY). Página impressa do manual SP = PDF+2.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/640459737, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta.\nAuditoria de risco (23/12/2026): alertas: o aviso das castanhas ficou mais forte, porque sementes cruas mataram cinco de seis ratos (Oliveira et al. 2000, só o resumo foi lido); saiu 'coma com moderação', que a fonte não diz; novo aviso de largura da calçada. pets toxica mantido (NC State).\nÁrvores de rua (23/12/2026): calcada: apta → nao_recomendada, por Salvador, Campo Grande e Goiânia. DIVERGENTE: calcada — Marabá, São Paulo e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. O alerta da largura da calçada deu lugar ao aviso para não plantá-la ali. raiz: fontes que dizem o contrário, fora das citações: goeldi-guia-arvores-ornamentais-2024 (p. 87, Tabela 15: Pachira aquatica, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)). | Completar (28/12/2026): rega, rega_quando, poda, abelhas, aves. | Completar (28/12/2026): raiz (corrigido), raiz_tipo, raiz_texto (corrigido). | DIVERGENTE: raiz_texto — profundidade. Uchôa diz superficial; Boa Vista diz profundo.",
   "nomes_populares": [
     {
       "nome": "monguba",
@@ -433,5 +453,26 @@
       }
     ],
     "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": [
+      "tabular",
+      "aerea"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "prosea-pachira-aquatica",
+        "local": "seção Observations: sapopemas estreitas, de até 2 m; em brejo pode formar raízes-escora"
+      },
+      {
+        "fonte_id": "nparks-pachira-aquatica",
+        "local": "página da espécie, Growth Form: pode formar sapopemas (may develop buttresses)"
+      },
+      {
+        "fonte_id": "salvador-manual-arborizacao-2018",
+        "local": "PDF p. 139: fortes e grandes raízes aéreas"
+      }
+    ],
+    "confianca": "confirmado"
   }
 }

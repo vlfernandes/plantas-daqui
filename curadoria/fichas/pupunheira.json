@@ -150,13 +150,17 @@
       },
       {
         "fonte_id": "icraf-bactris-gasipaes",
-        "local": "p. 1: emaranhado em parte superficial, de 4 a 5 m em volta da planta"
+        "local": "p. 1: esteira em parte superficial, de 4 a 5 m em volta da planta, a maior parte nos 20 cm de cima"
+      },
+      {
+        "fonte_id": "fao-1994-guinea-arrowroot",
+        "local": "PDF p. 219: sistema radicular extenso e bem superficial"
       }
     ],
     "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "As raízes são superficiais e formam um emaranhado de 4 a 5 m em volta da planta.",
+    "valor": "A maior parte das raízes fica nos primeiros 20 cm do solo. Elas se espalham de 4 a 7 m em volta da planta.",
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-norte",
@@ -164,7 +168,11 @@
       },
       {
         "fonte_id": "icraf-bactris-gasipaes",
-        "local": "p. 1: emaranhado em parte superficial, de 4 a 5 m em volta da planta"
+        "local": "p. 1: esteira em parte superficial, de 4 a 5 m em volta da planta, a maior parte nos 20 cm de cima"
+      },
+      {
+        "fonte_id": "embrapa-palmeiras-nativas-2015",
+        "local": "PDF p. 346: fasciculado, até 7 m do tronco e 2 m de profundidade"
       }
     ],
     "confianca": "confirmado"
@@ -393,7 +401,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão 20/12/2026. Conferidos no texto: ppf-norte-pupunha (mesmo capítulo em biblioteca/plantas-futuro-norte.txt, p. 181–191), shanley-frutiferas-amazonia (p. 203–208) e os 4 PDFs da Embrapa (baixados e lidos). Confirmados: luz, rega, porte_m, crescimento, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, aves (registro id 4782 conferido no CSV original do ATLANTIC-FRUGIVORY), alertas e as 5 fotos (todas mostram a palmeira). PPF-Norte (Rocha, Clement et al.) e Shanley (Cymerys e Clement) têm Clement em comum: tratados como uma fonte (por isso crescimento e floracao_meses ficam uma_fonte). Mudanças: (1) pets sem_relatos → sem_dados: Bactris está ausente das listas da ASPCA (cães e gatos) e do MSD Vet (conferido), mas o PPF-Norte p. 184 diz que o fruto cru tem cristais de oxalato de cálcio que irritam a boca, o mesmo mecanismo de plantas que essas listas tratam como tóxicas; sem fonte que fale de cães/gatos, fica o valor conservador. (2) alertas: acrescentado 'Não aguenta geada' (embrapa-amapa-palmito-pupunheira-2021, p. 17). (3) frutifera: página da Coleção Plantar corrigida (p. 13, não p. 15). (4) frutificacao_meses: a cartilha da Embrapa Florestas não diz que o período é do Paraná/Sul; local corrigido. DIVERGENTE: pets — listas ASPCA/MSD não citam a espécie; PPF-Norte p. 184 relata oxalato de cálcio irritante no fruto cru (para pessoas); o HPWRA (plantpono-hpwra-bactris-gasipaes, q. 405) responde 'não' a 'tóxica para animais'. DIVERGENTE: frutificacao_meses — dez–mar na Amazônia Central (PPF-Norte p. 187; Shanley p. 204), dez–mai na cartilha da Embrapa Florestas; a Coleção Plantar (p. 15) diz que variedades da Amazônia oriental frutificam de fevereiro a maio e as do rio Solimões de setembro a dezembro. DIVERGENTE: porte_m — 20 m nas fontes de cultivo da Embrapa (fôlder 2001, Amapá 2021) e no PPF (estipe passa de 20 m); Shanley p. 203 diz até 25 m. Nenhum manual de arborização urbana cita a espécie. Invasora: não consta como invasora; o HPWRA (Havaí, 2013) dá nota 2 (baixo risco), registra que se naturaliza onde é cultivada mas não como planta daninha ambiental. Ameaçada: não consta em ameacadas.csv (só Bactris timbuiensis, outra espécie).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/57646568, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Completar (28/12/2026): borboletas, abelhas, vaso_ou_chao, sob_fiacao, rega_quando.",
+  "revisao_notas": "Revisão 20/12/2026. Conferidos no texto: ppf-norte-pupunha (mesmo capítulo em biblioteca/plantas-futuro-norte.txt, p. 181–191), shanley-frutiferas-amazonia (p. 203–208) e os 4 PDFs da Embrapa (baixados e lidos). Confirmados: luz, rega, porte_m, crescimento, solo, propagacao, floracao_meses, frutificacao_meses, frutifera, aves (registro id 4782 conferido no CSV original do ATLANTIC-FRUGIVORY), alertas e as 5 fotos (todas mostram a palmeira). PPF-Norte (Rocha, Clement et al.) e Shanley (Cymerys e Clement) têm Clement em comum: tratados como uma fonte (por isso crescimento e floracao_meses ficam uma_fonte). Mudanças: (1) pets sem_relatos → sem_dados: Bactris está ausente das listas da ASPCA (cães e gatos) e do MSD Vet (conferido), mas o PPF-Norte p. 184 diz que o fruto cru tem cristais de oxalato de cálcio que irritam a boca, o mesmo mecanismo de plantas que essas listas tratam como tóxicas; sem fonte que fale de cães/gatos, fica o valor conservador. (2) alertas: acrescentado 'Não aguenta geada' (embrapa-amapa-palmito-pupunheira-2021, p. 17). (3) frutifera: página da Coleção Plantar corrigida (p. 13, não p. 15). (4) frutificacao_meses: a cartilha da Embrapa Florestas não diz que o período é do Paraná/Sul; local corrigido. DIVERGENTE: pets — listas ASPCA/MSD não citam a espécie; PPF-Norte p. 184 relata oxalato de cálcio irritante no fruto cru (para pessoas); o HPWRA (plantpono-hpwra-bactris-gasipaes, q. 405) responde 'não' a 'tóxica para animais'. DIVERGENTE: frutificacao_meses — dez–mar na Amazônia Central (PPF-Norte p. 187; Shanley p. 204), dez–mai na cartilha da Embrapa Florestas; a Coleção Plantar (p. 15) diz que variedades da Amazônia oriental frutificam de fevereiro a maio e as do rio Solimões de setembro a dezembro. DIVERGENTE: porte_m — 20 m nas fontes de cultivo da Embrapa (fôlder 2001, Amapá 2021) e no PPF (estipe passa de 20 m); Shanley p. 203 diz até 25 m. Nenhum manual de arborização urbana cita a espécie. Invasora: não consta como invasora; o HPWRA (Havaí, 2013) dá nota 2 (baixo risco), registra que se naturaliza onde é cultivada mas não como planta daninha ambiental. Ameaçada: não consta em ameacadas.csv (só Bactris timbuiensis, outra espécie).\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/57646568, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Completar (28/12/2026): borboletas, abelhas, vaso_ou_chao, sob_fiacao, rega_quando. | Completar (28/12/2026): raiz (corrigido), raiz_tipo, raiz_texto (corrigido).",
   "variedades": [
     {
       "nome": "BRS 411",
@@ -450,5 +458,26 @@
       }
     ],
     "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": [
+      "fasciculada",
+      "superficial"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-norte",
+        "local": "PDF p. 182: sistema radicular fasciculado e superficial, cerca de 75% das raízes nos primeiros 20 cm do solo"
+      },
+      {
+        "fonte_id": "embrapa-palmeiras-nativas-2015",
+        "local": "PDF p. 346: fasciculado, até 7 m do tronco e 2 m de profundidade"
+      },
+      {
+        "fonte_id": "icraf-bactris-gasipaes",
+        "local": "p. 1: esteira em parte superficial, de 4 a 5 m em volta da planta, a maior parte nos 20 cm de cima"
+      }
+    ],
+    "confianca": "confirmado"
   }
 }

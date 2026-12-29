@@ -2,7 +2,7 @@
 "retirar" esvazia um campo, também só com o "confere": true do revisor.
 Uso: PYTHONPATH=. python scripts/aplicar_completar.py [--conferir] <lote> [<lote> …]
 --conferir só valida o formato e as fontes, sem gravar nada."""
-import datetime as dt, json, sys
+import datetime as dt, json, re, sys
 from pathlib import Path
 
 import yaml
@@ -51,6 +51,14 @@ def retirar(f: dict, campo: str) -> str | None:
     return None
 
 
+def divergencia(p: dict) -> str | None:
+    """O trecho DIVERGENTE da nota, no formato que a parte 2 do REGRAS.md pede em `revisao_notas`."""
+    _, tem, resto = (p.get('nota') or '').partition('DIVERGENTE')
+    if not tem:
+        return None
+    return f"DIVERGENTE: {p['campo']} — {re.sub(rf'^[:\s]*({p['campo']}\s*[—:]\s*)?', '', resto)}"
+
+
 def main(lotes: list[str], gravar: bool) -> int:
     registradas = fontes()
     urls = {u: i for i, u in registradas.items()}
@@ -95,16 +103,18 @@ def main(lotes: list[str], gravar: bool) -> int:
                 continue
             cru = arq_f.read_text()
             f = json.loads(cru)
-            mudou = []
+            mudou, brigas = [], []
             for p in ps:
                 if motivo := retirar(f, p['campo']) if p.get('retirar') else aplicar(f, p, p.get('substituir', False)):
                     erros.append(f"{lote}: {slug}.{p['campo']}: {motivo}")
                     continue
                 mudou.append(p['campo'] + (' (retirado)' if p.get('retirar') else ' (corrigido)' if p.get('substituir') else ''))
                 usadas |= {c['fonte_id'] for c in p.get('citacoes', [])}
+                if briga := divergencia(p):
+                    brigas.append(briga)
             hoje = dt.date.today()
             f['revisado_em'] = hoje.isoformat()
-            f['revisao_notas'] = f"{f.get('revisao_notas') or ''} | Completar ({hoje:%d/%m/%Y}): {', '.join(mudou)}."
+            f['revisao_notas'] = f"{f.get('revisao_notas') or ''} | Completar ({hoje:%d/%m/%Y}): {', '.join(mudou)}." + ''.join(f' | {b}' for b in brigas)
             try:
                 Ficha.model_validate(f)
             except Exception as e:

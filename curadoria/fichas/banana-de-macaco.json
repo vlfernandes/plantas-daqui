@@ -322,7 +322,7 @@
     "confianca": "confirmado"
   },
   "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão 22/12/2026. Fontes tratam a espécie como Philodendron bipinnatifidum / P. selloum (sinônimos). Conferidos e mantidos: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, pets (ASPCA Lacy Tree Philodendron = P. selloum, tóxica para cães/gatos; MSD Philodendron spp, oxalato na planta toda), alertas, tipo (Flora: erva), fotos (5, cc-by, todas mostram a planta). Mudanças: fonte nova Crisci & Gancedo 1971 (Museo de La Plata) — propagacao passou a confirmado (estacas de caule e sementes) e frutifera a confirmado (infrutescência madura comestível, ainda que áspera); citação do NCSU em luz corrigida (só sustenta meia-sombra); alerta de toxicidade passou a mencionar o fruto; alerta da EDP reescrito mais fiel à fonte (epífita em árvores comprometidas, retirada na poda de higienização). DIVERGENTE: frutifera — Plantas para o Futuro e Crisci & Gancedo dizem que o fruto maduro é comido; NCSU lista os frutos entre as partes tóxicas (oxalato de cálcio, gravidade baixa). Mantido true por haver duas fontes de uso alimentar direto, com alerta sobre aspereza/irritação. DIVERGENTE: luz — Plantas para o Futuro e NParks dão meia-sombra ou sol pleno; NCSU diz que sol pleno pode queimar as folhas. Não é ameaçada (fora de ameacadas.csv; Plantas para o Futuro diz que não está ameaçada). Busca rápida não achou registro confiável de invasora fora da área natural (UF/IFAS e invasive.org: não conhecida como invasora). porte_m: nenhum manual de arborização dá porte; 3 m vem do NCSU (cultivo, 1,2–3 m). crescimento: NCSU 'medium', NParks 'fast to moderate'. NParks classifica como 'climber, herbaceous'; Flora do Brasil dá só erva. Sem dados para aves/abelhas/borboletas (polinização por besouros Cyclocephala, NParks; Crisci & Gancedo citam aves comendo o fruto, sem nomear espécies).\nFechamento da rodada 3 (23/12/2026): frutifera → sem_dados: duas fontes dão o fruto maduro como comestível, mas a NC State põe o fruto entre as partes tóxicas.\nAuditoria de risco (23/12/2026): alerta de oxalato reescrito na parte do fruto, para dizer que a NC State o põe entre as partes tóxicas, como já constava na decisão sobre frutifera. | Completar (28/12/2026): floracao_meses, frutificacao_meses, rega_quando, poda.",
+  "revisao_notas": "revisão 22/12/2026. Fontes tratam a espécie como Philodendron bipinnatifidum / P. selloum (sinônimos). Conferidos e mantidos: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, pets (ASPCA Lacy Tree Philodendron = P. selloum, tóxica para cães/gatos; MSD Philodendron spp, oxalato na planta toda), alertas, tipo (Flora: erva), fotos (5, cc-by, todas mostram a planta). Mudanças: fonte nova Crisci & Gancedo 1971 (Museo de La Plata) — propagacao passou a confirmado (estacas de caule e sementes) e frutifera a confirmado (infrutescência madura comestível, ainda que áspera); citação do NCSU em luz corrigida (só sustenta meia-sombra); alerta de toxicidade passou a mencionar o fruto; alerta da EDP reescrito mais fiel à fonte (epífita em árvores comprometidas, retirada na poda de higienização). DIVERGENTE: frutifera — Plantas para o Futuro e Crisci & Gancedo dizem que o fruto maduro é comido; NCSU lista os frutos entre as partes tóxicas (oxalato de cálcio, gravidade baixa). Mantido true por haver duas fontes de uso alimentar direto, com alerta sobre aspereza/irritação. DIVERGENTE: luz — Plantas para o Futuro e NParks dão meia-sombra ou sol pleno; NCSU diz que sol pleno pode queimar as folhas. Não é ameaçada (fora de ameacadas.csv; Plantas para o Futuro diz que não está ameaçada). Busca rápida não achou registro confiável de invasora fora da área natural (UF/IFAS e invasive.org: não conhecida como invasora). porte_m: nenhum manual de arborização dá porte; 3 m vem do NCSU (cultivo, 1,2–3 m). crescimento: NCSU 'medium', NParks 'fast to moderate'. NParks classifica como 'climber, herbaceous'; Flora do Brasil dá só erva. Sem dados para aves/abelhas/borboletas (polinização por besouros Cyclocephala, NParks; Crisci & Gancedo citam aves comendo o fruto, sem nomear espécies).\nFechamento da rodada 3 (23/12/2026): frutifera → sem_dados: duas fontes dão o fruto maduro como comestível, mas a NC State põe o fruto entre as partes tóxicas.\nAuditoria de risco (23/12/2026): alerta de oxalato reescrito na parte do fruto, para dizer que a NC State o põe entre as partes tóxicas, como já constava na decisão sobre frutifera. | Completar (28/12/2026): floracao_meses, frutificacao_meses, rega_quando, poda. | Completar (28/12/2026): raiz_tipo.",
   "nomes_populares": [
     {
       "nome": "imbé-gigante",
@@ -558,5 +558,21 @@
       }
     ],
     "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": [
+      "aerea"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "vianna-2001-philodendron",
+        "local": "resumo: raízes escoras, que apoiam a planta no suporte, e raízes de absorção no solo (como Philodendron bipinnatifidum)"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-philodendron-bipinnatifidum",
+        "local": "página da espécie, Description: solta raízes aéreas do tronco, que ajudam a sustentar a planta"
+      }
+    ],
+    "confianca": "confirmado"
   }
 }

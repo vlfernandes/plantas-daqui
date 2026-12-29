@@ -313,7 +313,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026. Todos os campos com valor foram conferidos nas fontes e mantidos. Mudou só o alerta da queda de cocos: saiu o conselho de plantar longe de casas, que nenhuma fonte dá, e ficou o do capacete, que Plantas para o Futuro Nordeste e o MAPA dão. DIVERGENTE: luz — o Guia do Cerrado p. 478 dá tolerância parcial à sombra; Plantas para o Futuro Norte diz que não se desenvolve bem na floresta fechada; mantido só sol_pleno. DIVERGENTE: porte_m — 20 m (Guia do Cerrado, Plantas para o Futuro Nordeste, MAPA); até 30 m em Plantas para o Futuro Norte e Embrapa Palmeiras Nativas; nenhuma fonte de cultivo urbano dá altura. DIVERGENTE: crescimento — Guia do Cerrado: lento; Plantas para o Futuro fala em avanço rápido do babaçual depois do desmatamento, isto é, da população. DIVERGENTE: polinização — besouro Mystrops mexicana e vento (Norte, Palmeiras Nativas) ou abelhas (Nordeste, Guia do Cerrado), sem espécie de abelha, então sem_dados. Calçada: Plantas para o Futuro Norte p. 1167 só fala em potencial na arborização urbana e rural, sem dizer calçada; sem_dados. Orbignya phalerata, O. martiana e O. speciosa são sinônimos. A cartilha do MAPA cobre babaçu como Attalea spp. Não consta na lista oficial de ameaçadas. Ausente das listas ASPCA e MSD. Fotos conferidas. A Embrapa (Palmeiras Nativas) trata A. vitrivir como espécie à parte; usado só o que é de A. speciosa. Produz a partir de 8 anos (Nordeste) ou 10 a 12 (MAPA). | Completar (28/12/2026): calcada, vaso_ou_chao, abelhas, borboletas.",
+  "revisao_notas": "Revisão independente em 23/12/2026. Todos os campos com valor foram conferidos nas fontes e mantidos. Mudou só o alerta da queda de cocos: saiu o conselho de plantar longe de casas, que nenhuma fonte dá, e ficou o do capacete, que Plantas para o Futuro Nordeste e o MAPA dão. DIVERGENTE: luz — o Guia do Cerrado p. 478 dá tolerância parcial à sombra; Plantas para o Futuro Norte diz que não se desenvolve bem na floresta fechada; mantido só sol_pleno. DIVERGENTE: porte_m — 20 m (Guia do Cerrado, Plantas para o Futuro Nordeste, MAPA); até 30 m em Plantas para o Futuro Norte e Embrapa Palmeiras Nativas; nenhuma fonte de cultivo urbano dá altura. DIVERGENTE: crescimento — Guia do Cerrado: lento; Plantas para o Futuro fala em avanço rápido do babaçual depois do desmatamento, isto é, da população. DIVERGENTE: polinização — besouro Mystrops mexicana e vento (Norte, Palmeiras Nativas) ou abelhas (Nordeste, Guia do Cerrado), sem espécie de abelha, então sem_dados. Calçada: Plantas para o Futuro Norte p. 1167 só fala em potencial na arborização urbana e rural, sem dizer calçada; sem_dados. Orbignya phalerata, O. martiana e O. speciosa são sinônimos. A cartilha do MAPA cobre babaçu como Attalea spp. Não consta na lista oficial de ameaçadas. Ausente das listas ASPCA e MSD. Fotos conferidas. A Embrapa (Palmeiras Nativas) trata A. vitrivir como espécie à parte; usado só o que é de A. speciosa. Produz a partir de 8 anos (Nordeste) ou 10 a 12 (MAPA). | Completar (28/12/2026): calcada, vaso_ou_chao, abelhas, borboletas. | Completar (28/12/2026): raiz_tipo, raiz_texto.",
   "nomes_populares": [
     {
       "nome": "auaçu",
@@ -351,5 +351,28 @@
         }
       ]
     }
-  ]
+  ],
+  "raiz_tipo": {
+    "valor": [
+      "fasciculada",
+      "aerea"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "PDF p. 1018, Características botânicas: raízes subterrâneas fasciculadas; outras raízes podem surgir no tronco, acima do solo, principalmente em mata úmida"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_texto": {
+    "valor": "Também pode soltar raízes no tronco, acima do chão, principalmente em mata úmida.",
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-nordeste",
+        "local": "PDF p. 1018, Características botânicas: raízes subterrâneas fasciculadas; outras raízes podem surgir no tronco, acima do solo, principalmente em mata úmida"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

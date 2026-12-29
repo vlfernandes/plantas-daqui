@@ -100,40 +100,32 @@
     "confianca": "uma_fonte"
   },
   "raiz": {
-    "valor": "precisa_de_espaco",
+    "valor": "agressiva",
     "citacoes": [
       {
-        "fonte_id": "embrapa-arboreas-v2",
-        "local": "PDF p. 370, Tronco: raízes tabulares, com expansões de 2 a 3 m na base"
+        "fonte_id": "usda-sm81-swietenia-macrophylla",
+        "local": "p. 4: as raízes acabam danificando calçadas e meios-fios quando a árvore é plantada perto; árvores velhas com sapopemas; raízes laterais expostas por 1 m ou mais em solo úmido ou argiloso"
       },
       {
-        "fonte_id": "shanley-frutiferas-amazonia",
-        "local": "PDF p. 117: sapopemas de até 5 m de altura"
-      },
-      {
-        "fonte_id": "icraf-swietenia-macrophylla",
-        "local": "p. 1: tronco com base de sapopemas (buttressed base)"
+        "fonte_id": "uprm-manual-forestacion-urbana",
+        "local": "cap. 5, parte 1, p. 15: só em lugar amplo, onde as raízes tabulares não causem dano à infraestrutura; não plantar em espaço apertado nem perto de prédio"
       }
     ],
     "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "Forma raízes em forma de tábua na base do tronco.",
+    "valor": "Segundo o Serviço Florestal dos Estados Unidos, as raízes acabam estragando calçadas e meios-fios quando a árvore fica perto deles. Na base do tronco, as raízes em forma de tábua podem ter de 2 a 3 m de comprimento.",
     "citacoes": [
+      {
+        "fonte_id": "usda-sm81-swietenia-macrophylla",
+        "local": "p. 4: as raízes acabam danificando calçadas e meios-fios quando a árvore é plantada perto; árvores velhas com sapopemas; raízes laterais expostas por 1 m ou mais em solo úmido ou argiloso"
+      },
       {
         "fonte_id": "embrapa-arboreas-v2",
         "local": "PDF p. 370, Tronco: raízes tabulares, com expansões de 2 a 3 m na base"
-      },
-      {
-        "fonte_id": "shanley-frutiferas-amazonia",
-        "local": "PDF p. 117: sapopemas de até 5 m de altura"
-      },
-      {
-        "fonte_id": "icraf-swietenia-macrophylla",
-        "local": "p. 1: tronco com base de sapopemas (buttressed base)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": "nao_recomendada",
@@ -307,6 +299,11 @@
       {
         "tipo": "outro",
         "texto": "Árvores com a raiz apodrecida já tombaram sobre carros em ventanias."
+      },
+      {
+        "tipo": "raiz_agressiva",
+        "texto": "Plante longe de calçadas e meios-fios: com o tempo, as raízes podem estragá-los.",
+        "para": []
       }
     ],
     "citacoes": [
@@ -329,13 +326,21 @@
       {
         "fonte_id": "embrapa-mogno-africano-2019",
         "local": "p. 9: mogno-africano é o gênero Khaya, substituto da madeira de Swietenia macrophylla"
+      },
+      {
+        "fonte_id": "usda-sm81-swietenia-macrophylla",
+        "local": "p. 4: as raízes acabam danificando calçadas e meios-fios quando a árvore é plantada perto; árvores velhas com sapopemas; raízes laterais expostas por 1 m ou mais em solo úmido ou argiloso"
+      },
+      {
+        "fonte_id": "uprm-manual-forestacion-urbana",
+        "local": "cap. 5, parte 1, p. 15: só em lugar amplo, onde as raízes tabulares não causem dano à infraestrutura; não plantar em espaço apertado nem perto de prédio"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão 23/12/2026: todas as citações abertas e conferidas. MUDOU: calcada — continua nao_recomendada, agora com base explícita: Manaus só admite as espécies de grande porte do quadro em praças, recuperação de vegetação e canteiros centrais largos, e Limeira limita a calçada a 12 m (uma_fonte → confirmado). crescimento — mantido medio, com o NParks somado, mas em uma_fonte porque as fontes não são firmes. Fotos: principal passou a ser a árvore inteira, em Goiás; entraram os frutos; saíram três fotos quase iguais da Índia. DIVERGENTE: crescimento — Embrapa v. 2, p. 376: de lento a moderado, mas cita Lamprecht, rápido, 10-12 m aos 10 anos; Shanley (p. 122): 1-2 m por ano no começo; NParks: lento no texto e moderado na tabela. DIVERGENTE: porte_m — 30 m é o limite de Limeira e Manaus; na mata chega a cerca de 70 m (Embrapa v. 2, p. 369) e o NParks dá 40 m. DIVERGENTE: calcada — o NParks o dá como árvore de beira de rua em Singapura. floracao: em São Paulo, outubro a janeiro; frutos em SP, julho a novembro. poda: a Embrapa pede poda de condução (p. 374), o que não corresponde às opções. pets: fora das listas ASPCA e MSD, mas as sementes já causaram lesão no fígado de pessoas, por isso sem_dados. Ameaçada: VU (Portaria MMA 1783/2026). Variedades: no RNC só há o registro da espécie (nº 23303). sob_fiacao: O valor fica, mas a citação de Limeira estava errada: a tabela é a de áreas livres, não a de calçadas sem fiação. Ela ainda sustenta o false pelo porte e pelo limite escrito de 6 m. | Completar (28/12/2026): abelhas.",
+  "revisao_notas": "Revisão 23/12/2026: todas as citações abertas e conferidas. MUDOU: calcada — continua nao_recomendada, agora com base explícita: Manaus só admite as espécies de grande porte do quadro em praças, recuperação de vegetação e canteiros centrais largos, e Limeira limita a calçada a 12 m (uma_fonte → confirmado). crescimento — mantido medio, com o NParks somado, mas em uma_fonte porque as fontes não são firmes. Fotos: principal passou a ser a árvore inteira, em Goiás; entraram os frutos; saíram três fotos quase iguais da Índia. DIVERGENTE: crescimento — Embrapa v. 2, p. 376: de lento a moderado, mas cita Lamprecht, rápido, 10-12 m aos 10 anos; Shanley (p. 122): 1-2 m por ano no começo; NParks: lento no texto e moderado na tabela. DIVERGENTE: porte_m — 30 m é o limite de Limeira e Manaus; na mata chega a cerca de 70 m (Embrapa v. 2, p. 369) e o NParks dá 40 m. DIVERGENTE: calcada — o NParks o dá como árvore de beira de rua em Singapura. floracao: em São Paulo, outubro a janeiro; frutos em SP, julho a novembro. poda: a Embrapa pede poda de condução (p. 374), o que não corresponde às opções. pets: fora das listas ASPCA e MSD, mas as sementes já causaram lesão no fígado de pessoas, por isso sem_dados. Ameaçada: VU (Portaria MMA 1783/2026). Variedades: no RNC só há o registro da espécie (nº 23303). sob_fiacao: O valor fica, mas a citação de Limeira estava errada: a tabela é a de áreas livres, não a de calçadas sem fiação. Ela ainda sustenta o false pelo porte e pelo limite escrito de 6 m. | Completar (28/12/2026): abelhas. | Completar (28/12/2026): raiz (corrigido), raiz_texto (corrigido), raiz_tipo. | Aviso de raiz (28/12/2026): aviso novo, com as fontes do campo raiz. | Raiz, última conferência (28/12/2026): aviso de raiz (corrigido).",
   "nomes_populares": [
     {
       "nome": "cedrorana",
@@ -346,5 +351,25 @@
         }
       ]
     }
-  ]
+  ],
+  "raiz_tipo": {
+    "valor": [
+      "tabular"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "PDF p. 370, Tronco: raízes tabulares, com expansões de 2 a 3 m na base"
+      },
+      {
+        "fonte_id": "shanley-frutiferas-amazonia",
+        "local": "PDF p. 117: sapopemas de até 5 m de altura"
+      },
+      {
+        "fonte_id": "icraf-swietenia-macrophylla",
+        "local": "p. 1: tronco com base de sapopemas (buttressed base)"
+      }
+    ],
+    "confianca": "confirmado"
+  }
 }

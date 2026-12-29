@@ -156,3 +156,14 @@ def test_lida_aprox_so_nas_fontes_antigas():
     """A data aproximada é um remendo do que já existia em 2026-12-28; fonte nova anota o dia."""
     fontes = f.carregar_fontes(RAIZ / "curadoria" / "fontes.yaml").values()
     assert [x.id for x in fontes if x.lida_aprox and str(x.lida_em) > "2026-12-28"] == []
+
+
+def test_raiz_agressiva_e_o_aviso_dela_andam_juntos():
+    """A ficha não pode avisar de raiz agressiva e dizer outra coisa no campo, nem o contrário."""
+    brigam = []
+    for arq in sorted((RAIZ / "curadoria/fichas").glob("*.json")):
+        ficha = f.Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
+        aviso = any(a.tipo == "raiz_agressiva" for a in ficha.alertas.valor or [])
+        if aviso != (ficha.raiz.valor == "agressiva"):
+            brigam.append(f"{arq.stem}: raiz {ficha.raiz.valor}, aviso {'sim' if aviso else 'não'}")
+    assert not brigam

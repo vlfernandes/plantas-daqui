@@ -71,6 +71,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 - `calcada`: `apta` só quando um manual ou lista indica a espécie **para calçada ou rua**. Praça, parque, canteiro central e área interna não bastam. `nao_recomendada` quando a fonte desaconselha.
 - São Paulo: o Anexo II é só a lista de áreas internas, não desaconselha a calçada (a não ser pelos espinhos, na p. 65 do PDF); o grupo "potencial" são espécies a testar e não sustenta `apta`. Joinville: o Anexo I indica para calçada; o "potencial" do Anexo II só diz que a espécie é pouco usada.
 - Uma cidade contra e duas ou mais a favor, sem copiar lista uma da outra: `apta`, com alerta. Fora disso, cidades que discordam dão `nao_recomendada`.
+- `apta` pode conviver com raiz `agressiva`, sempre com o alerta da raiz.
 - Tronco com espinhos: nunca `apta`, mesmo com cidades a favor. `nao_recomendada` se uma fonte desaconselha; senão, `sem_dados`. Espinho só em ramo ou folha vira alerta.
 - `sob_fiacao`: verdadeiro ou falso só se a fonte falar de fiação. Listas que discordam: falso, com DIVERGENTE.
 - **`porte_m`** é a altura típica em cultivo. Altura dita para a espécie vale mais que o teto da classe do manual; entre alturas ditas para a espécie, fica a maior; só com a classe, o teto dela naquele manual. Só a altura máxima na mata: `sem_dados`, com a altura na nota. Comprimento de ramo não é altura.
@@ -79,15 +80,19 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 
 - `comportada`: a fonte diz que não danifica calçada ou não é agressiva, **e** que serve perto de construção ou calçada.
 - `precisa_de_espaco`: a fonte pede distância por causa da raiz, ou descreve raiz superficial, tabular ou sapopema em árvore ou palmeira. Em arbusto, trepadeira, cacto e erva, raiz rasa sozinha não decide: vai no `raiz_tipo`.
-- `agressiva`: a fonte liga a raiz a dano em piso, muro ou cano. "Aggressive" no sentido de se espalhar não conta.
+- `agressiva`: a fonte afirma que a raiz da espécie danifica piso, muro ou cano, ou conta um caso, com lugar. "Pode danificar", sem caso, vale `precisa_de_espaco`. "Aggressive" no sentido de se espalhar não conta.
 - Não vale: porte grande, "indicada para calçada" sem falar de raiz, raiz pivotante sozinha, raiz de muda, profundidade medida sem dizer o efeito. Isso pode ir em `raiz_texto`, com citação.
 - **Inventário de rua:** some os inventários que dão, por espécie, as árvores contadas e as com dano, e compare com o dano esperado: árvores da espécie vezes a taxa das outras árvores do mesmo lugar. Cada inventário conta uma vez, com 10 árvores ou mais da espécie.
   - Dano de pelo menos 2 vezes o esperado, com 30 árvores ou mais: `agressiva`. Com menos árvores, no máximo `precisa_de_espaco`; com uma ou poucas, `sem_dados`.
   - Dano de até metade do esperado, em 2 cidades ou mais e com 10 ou mais árvores danificadas esperadas: pode decidir `comportada`, se nenhuma fonte ligar a raiz a dano.
-  - Na mesma condição, se houver fonte que liga a raiz a dano, mas sem contar árvores: `precisa_de_espaco`, `DIVERGENTE`, e o `raiz_texto` conta os dois lados.
-  - Dano na média não prova `comportada` nem derruba fonte que viu o dano.
-- Nunca decidem sozinhos: guia do Museu Goeldi ("raiz profunda" em quase todas) e a Coletânea Brasileira de Arborização Urbana, MMA 2026 (só "apropriada" ou não). A lista "Roots: not a problem", da Flórida, só vale com uso em rua na mesma ficha, e fica `uma_fonte`.
-- Broto de raiz não é dano a piso.
+  - Na mesma condição, se houver fonte que liga a raiz a dano, mas sem contar árvores: `precisa_de_espaco`, `DIVERGENTE`, e o `raiz_texto` conta os dois lados. É exceção à parte 2: árvore contada vale mais que frase.
+  - Dano perto da média (entre metade e 2 vezes o esperado) não prova `comportada`. Com 30 árvores ou mais, derruba a `comportada` que se apoia só em frase: fica `precisa_de_espaco`, `DIVERGENTE`. O mesmo vale se a fonte contrária só afirma o dano, sem caso, ou só põe a espécie numa lista das que mais danificam. Não derruba fonte que conta um caso da espécie quebrando piso, muro ou cano, com lugar. Inventário não é "caso": nele vale a soma.
+  - Levantamento que só dá um índice entra se der para calcular a faixa de árvores com dano. Vale a ponta da faixa menos favorável à conclusão.
+  - Lista das que mais danificam, sem o número de árvores de cada uma, vale até `precisa_de_espaco`.
+  - Raiz à mostra, sozinha, não é dano.
+- Nunca decidem sozinhos: guia do Museu Goeldi ("raiz profunda" em quase todas) e a tabela da Coletânea Brasileira de Arborização Urbana, MMA 2026 (só "apropriada" ou não; caso contado no texto, com lugar e foto, vale até `precisa_de_espaco`). A lista "Roots: not a problem", da Flórida, só vale se a mesma ficha indica a faixa de terra entre a calçada e a rua, e fica `uma_fonte`; canteiro central e rua sem calçada não bastam.
+- Broto de raiz não é dano a piso. Sapopema pequena, só em árvore velha, não decide se a mesma fonte diz que a raiz não dá problema.
+- **Raiz e alertas combinam:** `raiz` `agressiva` sempre vem com o alerta `raiz_agressiva`, e esse alerta só existe com ela.
 - Grau de risco pronto (baixo, médio, alto) de uma base que não mede árvores não decide sozinho. Lista só do gênero também não.
 - `raiz_tipo` diz a forma da raiz da planta adulta e pode ter mais de um valor. Não diz se ela quebra calçada.
   - `pivotante`: uma raiz principal que desce. `fasciculada`: muitas raízes finas, sem principal.

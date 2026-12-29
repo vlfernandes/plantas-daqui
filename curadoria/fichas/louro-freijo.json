@@ -87,28 +87,36 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v2",
-        "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas; raiz principal profunda em boas condições"
+        "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas, de até 1 ou 1,5 m em solo raso; raiz principal profunda em boas condições"
+      },
+      {
+        "fonte_id": "conabio-arboles-restauracion-j084",
+        "local": "ficha Cordia alliodora (arboles/doctos/16-borag1m.pdf), PDF p. 1, Raíz: em alguns lugares, extensa e superficial; em outros, profunda e extensa; Tronco: às vezes com contrafortes finos"
       },
       {
         "fonte_id": "icraf-cordia-alliodora",
-        "local": "p. 1: pode ter sapopemas, de 1 a 1,5 m em solo raso"
+        "local": "p. 1, Botanic description: pode ter sapopemas, de 1 a 1,5 m em solo raso"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "Tem raízes longas e superficiais e pode formar pequenas raízes em forma de tábua na base do tronco.",
+    "valor": "A raiz muda com o terreno: pode ser rasa e espalhada ou funda. Em solo raso, pode formar raízes em forma de tábua, de até 1,5 m, na base do tronco.",
     "citacoes": [
       {
+        "fonte_id": "conabio-arboles-restauracion-j084",
+        "local": "ficha Cordia alliodora (arboles/doctos/16-borag1m.pdf), PDF p. 1, Raíz: em alguns lugares, extensa e superficial; em outros, profunda e extensa; Tronco: às vezes com contrafortes finos"
+      },
+      {
         "fonte_id": "embrapa-arboreas-v2",
-        "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas; raiz principal profunda em boas condições"
+        "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas, de até 1 ou 1,5 m em solo raso; raiz principal profunda em boas condições"
       },
       {
         "fonte_id": "icraf-cordia-alliodora",
-        "local": "p. 1: pode ter sapopemas, de 1 a 1,5 m em solo raso"
+        "local": "p. 1, Botanic description: pode ter sapopemas, de 1 a 1,5 m em solo raso"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "calcada": {
     "valor": null,
@@ -268,10 +276,6 @@
       {
         "tipo": "alergia",
         "texto": "A madeira tem substâncias que causaram alergia de pele em teste com animais."
-      },
-      {
-        "tipo": "outro",
-        "texto": "Tem raízes longas e superficiais."
       }
     ],
     "citacoes": [
@@ -281,7 +285,7 @@
       },
       {
         "fonte_id": "embrapa-arboreas-v2",
-        "local": "p. 327-328 do PDF: até cerca de 45 m; raízes superficiais e galhos com formigas; p. 331: brotação de raízes muito abundante"
+        "local": "p. 327-328 do PDF: até cerca de 45 m; galhos com formigas; p. 331: brotação de raízes muito abundante"
       },
       {
         "fonte_id": "bodd-boraginaceae",
@@ -330,5 +334,25 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: citações conferidas; as 5 fotos mostram a planta. Mudou: nome principal de freijó para louro-freijó, o título da ficha da Embrapa v2 (p. 327), porque freijó sozinho também é Cordia goeldiana (o slug continua freijo; freijó segue na lista da Flora); entrou o alerta de altura. DIVERGENTE: crescimento — Embrapa v2 moderado, no Sul do Brasil (usado); a ficha do Pacífico diz rápido. O nome 'freijó' também é usado para Cordia goeldiana, outra árvore; o guia do Goeldi lista as duas. DIVERGENTE: porte_m — guia do Goeldi 6 a 15 m (usado, arborização) e Plantas do Pantanal 4 a 15 m; Embrapa v2 (p. 327) até 45 m na natureza: a árvore pode passar bem de 15 m. calcada: sem_dados; o Goeldi fala em arborização paisagística, não em calçada. rega: nenhuma fonte achada. pets: sem_dados, mesmo critério de pau-branco e babosa-branca: o BoDD fala em alcaloides que atacam o fígado na família e em substâncias alergênicas na madeira desta espécie; ausente de ASPCA e MSD (23/12/2026). Fruto: a ficha do Pacífico diz que é comestível, mas pouco saboroso; não marquei frutifera. Polinização por mariposas (Embrapa v2, p. 328), sem espécies citadas. O nome 'chá-de-bugre' (Embrapa v2) ficou de fora por ser ofensivo. As 5 fotos são de fora do Brasil: em 23/12/2026 o iNaturalist tinha 11 observações brasileiras com grau de pesquisa, nenhuma com licença livre; há fotos cc-by do DF, GO, MS, MT e SP que ainda não têm grau de pesquisa. No RNC só há registro da espécie. raiz: fontes que dizem o contrário, fora das citações: goeldi-guia-arvores-ornamentais-2024 (p. 87, Tabela 15: Cordia alliodora, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)). | Completar (28/12/2026): borboletas."
+  "revisao_notas": "Revisão independente em 23/12/2026: citações conferidas; as 5 fotos mostram a planta. Mudou: nome principal de freijó para louro-freijó, o título da ficha da Embrapa v2 (p. 327), porque freijó sozinho também é Cordia goeldiana (o slug continua freijo; freijó segue na lista da Flora); entrou o alerta de altura. DIVERGENTE: crescimento — Embrapa v2 moderado, no Sul do Brasil (usado); a ficha do Pacífico diz rápido. O nome 'freijó' também é usado para Cordia goeldiana, outra árvore; o guia do Goeldi lista as duas. DIVERGENTE: porte_m — guia do Goeldi 6 a 15 m (usado, arborização) e Plantas do Pantanal 4 a 15 m; Embrapa v2 (p. 327) até 45 m na natureza: a árvore pode passar bem de 15 m. calcada: sem_dados; o Goeldi fala em arborização paisagística, não em calçada. rega: nenhuma fonte achada. pets: sem_dados, mesmo critério de pau-branco e babosa-branca: o BoDD fala em alcaloides que atacam o fígado na família e em substâncias alergênicas na madeira desta espécie; ausente de ASPCA e MSD (23/12/2026). Fruto: a ficha do Pacífico diz que é comestível, mas pouco saboroso; não marquei frutifera. Polinização por mariposas (Embrapa v2, p. 328), sem espécies citadas. O nome 'chá-de-bugre' (Embrapa v2) ficou de fora por ser ofensivo. As 5 fotos são de fora do Brasil: em 23/12/2026 o iNaturalist tinha 11 observações brasileiras com grau de pesquisa, nenhuma com licença livre; há fotos cc-by do DF, GO, MS, MT e SP que ainda não têm grau de pesquisa. No RNC só há registro da espécie. raiz: fontes que dizem o contrário, fora das citações: goeldi-guia-arvores-ornamentais-2024 (p. 87, Tabela 15: Cordia alliodora, sistema radicular peso 2 (raízes profundas; critério na p. 53 e p. 81)). | Completar (28/12/2026): borboletas. | Completar (28/12/2026): raiz (corrigido), raiz_tipo, raiz_texto (corrigido). | Aviso de raiz (28/12/2026): saiu o aviso de raiz superficial; o campo raiz já conta. | DIVERGENTE: raiz_tipo — rasa ou funda, conforme o terreno (CONABIO); o guia Goeldi e a Coletânea do MMA dizem profunda. Nenhuma das duas entrou.",
+  "raiz_tipo": {
+    "valor": [
+      "tabular"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "PDF p. 328: raízes longas e superficiais, que se espalham para os lados; sapopemas pequenas, de até 1 ou 1,5 m em solo raso; raiz principal profunda em boas condições"
+      },
+      {
+        "fonte_id": "icraf-cordia-alliodora",
+        "local": "p. 1, Botanic description: pode ter sapopemas, de 1 a 1,5 m em solo raso"
+      },
+      {
+        "fonte_id": "conabio-arboles-restauracion-j084",
+        "local": "ficha Cordia alliodora (arboles/doctos/16-borag1m.pdf), PDF p. 1, Raíz: em alguns lugares, extensa e superficial; em outros, profunda e extensa; Tronco: às vezes com contrafortes finos"
+      }
+    ],
+    "confianca": "confirmado"
+  }
 }

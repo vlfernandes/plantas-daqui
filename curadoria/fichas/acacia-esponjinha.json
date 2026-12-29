@@ -348,13 +348,54 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: alerta da semente, agora com duas fontes e a divergência; dezembro entrou na flor. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. Origem: a Flora do Brasil a dá como nativa em 13 estados; a base mundial de invasoras da IUCN (GISD) põe o Brasil na área nativa; estudo genético de 2017 (PMC5414274) diz que a origem é a América Central e o México, com área nativa do Brasil e do Peru até o sul dos EUA. Nenhuma fonte achada a trata como exótica no Brasil, por isso a ficha foi gravada. Nome: 'espinilho', o nome da Flora, já é o principal de Vachellia caven, e 'esponjinha', o de Calliandra brevipes; 'acácia-esponjinha' é o nome no Registro Nacional de Cultivares (mapa-rnc-2026, registro 23368, como Acacia farnesiana, sinônimo na Flora). DIVERGENTE: porte_m — FNPS 2,4 a 6 m e Embrapa 4 a 7 m (usado 6, dentro das duas); livro do Pantanal 1 a 5 m; Feedipedia 1 a 10 m conforme o manejo. DIVERGENTE: pets — o livro do Pantanal diz 'semente venenosa', sem dizer para quem; a base EcoCrop, da FAO, marca a semente como veneno para mamíferos, sem dar caso nem substância; o Havaí diz que não é tóxica para animais nem pessoas; o Feedipedia relata ovelhas alimentadas com vagens sem sinal de intoxicação. Ficou sem_dados, como em espinilho: no mesmo gênero, Vachellia erioloba pode envenenar animais (ICRAF). Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Não achei caso de intoxicação de animal com esta espécie. Barreira: a FNPS a indica como arbusto de barreira. Rega: só tolerância à seca, que não vale. Calçada: a FNPS manda plantar longe dos caminhos, mas não é guia de arborização: sem_dados. Fotos: todas do Brasil, com pompons amarelos, folhas miúdas e vagem escura e grossa; deixei de fora uma árvore grande de copa larga (São Paulo) que não parece esta espécie. Não consta em ameacadas.csv. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas. | Completar (28/12/2026): rega, rega_quando, poda, vaso_ou_chao, borboletas.",
+  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: alerta da semente, agora com duas fontes e a divergência; dezembro entrou na flor. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. Origem: a Flora do Brasil a dá como nativa em 13 estados; a base mundial de invasoras da IUCN (GISD) põe o Brasil na área nativa; estudo genético de 2017 (PMC5414274) diz que a origem é a América Central e o México, com área nativa do Brasil e do Peru até o sul dos EUA. Nenhuma fonte achada a trata como exótica no Brasil, por isso a ficha foi gravada. Nome: 'espinilho', o nome da Flora, já é o principal de Vachellia caven, e 'esponjinha', o de Calliandra brevipes; 'acácia-esponjinha' é o nome no Registro Nacional de Cultivares (mapa-rnc-2026, registro 23368, como Acacia farnesiana, sinônimo na Flora). DIVERGENTE: porte_m — FNPS 2,4 a 6 m e Embrapa 4 a 7 m (usado 6, dentro das duas); livro do Pantanal 1 a 5 m; Feedipedia 1 a 10 m conforme o manejo. DIVERGENTE: pets — o livro do Pantanal diz 'semente venenosa', sem dizer para quem; a base EcoCrop, da FAO, marca a semente como veneno para mamíferos, sem dar caso nem substância; o Havaí diz que não é tóxica para animais nem pessoas; o Feedipedia relata ovelhas alimentadas com vagens sem sinal de intoxicação. Ficou sem_dados, como em espinilho: no mesmo gênero, Vachellia erioloba pode envenenar animais (ICRAF). Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Não achei caso de intoxicação de animal com esta espécie. Barreira: a FNPS a indica como arbusto de barreira. Rega: só tolerância à seca, que não vale. Calçada: a FNPS manda plantar longe dos caminhos, mas não é guia de arborização: sem_dados. Fotos: todas do Brasil, com pompons amarelos, folhas miúdas e vagem escura e grossa; deixei de fora uma árvore grande de copa larga (São Paulo) que não parece esta espécie. Não consta em ameacadas.csv. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas. | Completar (28/12/2026): rega, rega_quando, poda, vaso_ou_chao, borboletas. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto. | DIVERGENTE: raiz — a Flórida (ST005) diz \"not a problem\" e o SelecTree dá grau baixo. Em Rio Branco, 3 de 17 com dano, contra 1,1% das outras: com menos de 30 árvores, não chega a agressiva. O estudo é de um parque, e chama a planta de acácia-amarela, exótica.",
   "rega_quando": {
     "valor": "Depois que a planta pegar, uma ou duas regas por mês bastam.",
     "citacoes": [
       {
         "fonte_id": "ufifas-gs-sweet-acacia",
         "local": "Planting and Care: uma ou duas vezes por mês na época de crescimento bastam"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz": {
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "santos-2017-parque-tucuma-rio-branco",
+        "local": "Tabela 1 e p. 114 (PDF p. 8 e 12): 17 árvores; das 9 que danificavam o calçamento no parque, um terço era desta espécie"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": [
+      "pivotante",
+      "profunda"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "feedipedia-acacia-farnesiana",
+        "local": "página da espécie, Morphology: raiz principal vertical e funda"
+      },
+      {
+        "fonte_id": "usda-sm49-acacia-farnesiana",
+        "local": "p. 3, Rooting Habit: raiz principal funda ou laterais longas, conforme a fundura da água no solo"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "raiz_texto": {
+    "valor": "Em um parque de Rio Branco (AC), 3 das 17 árvores danificavam a calçada. Conforme a fundura da água no solo, a raiz desce reto ou corre longe para os lados.",
+    "citacoes": [
+      {
+        "fonte_id": "santos-2017-parque-tucuma-rio-branco",
+        "local": "Tabela 1 e p. 114 (PDF p. 8 e 12): 17 árvores; das 9 que danificavam o calçamento no parque, um terço era desta espécie"
+      },
+      {
+        "fonte_id": "usda-sm49-acacia-farnesiana",
+        "local": "p. 3, Rooting Habit: raiz principal funda ou laterais longas, conforme a fundura da água no solo"
       }
     ],
     "confianca": "uma_fonte"

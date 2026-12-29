@@ -1,0 +1,1033 @@
+{
+ "propostas": [
+  {
+   "slug": "falso-barbatimao",
+   "campo": "raiz",
+   "valor": "agressiva",
+   "citacoes": [
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 115 e 117 (impressas 113 e 115), Tabelas 25 e 28: cássia-fastuosa, 83 de 415 árvores (20,00%) com raiz danificando o calçamento; na cidade, 1.244 de 15.979"
+    },
+    {
+     "fonte_id": "sartori-balderi-2011-socorro",
+     "local": "PDF p. 14 e 16 (impressas 81 e 83), Tabela 3: segundo maior índice de dano ao calçamento entre 36 espécies (57 árvores); o texto recomenda evitar em calçada estreita, perto de muro e casa"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "O mais adequado é evitar algumas espécies como [...] Cassia leptophylla [...] em calçamentos estreitos",
+   "nota": "Medido em rua em duas cidades. Curitiba: 2,7 vezes a taxa das outras árvores (7,5%, conta nossa). SelecTree diz risco baixo, mas é nota pronta, sem medida.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "falso-barbatimao",
+   "campo": "raiz_texto",
+   "valor": "Em Curitiba, 83 de 415 árvores de rua (20%) tinham raízes danificando a calçada. Entre as outras árvores da cidade, eram 7,5%.",
+   "citacoes": [
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 115 e 117 (impressas 113 e 115), Tabelas 25 e 28: cássia-fastuosa, 83 de 415 árvores (20,00%) com raiz danificando o calçamento; na cidade, 1.244 de 15.979"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "83 de 415 árvores; na cidade, 1.244 de 15.979",
+   "nota": "Os 7,5% são conta nossa: (1.244 - 83) / (15.979 - 415).",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-branco",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "pujals-2009-tabebuia-roseoalba-maringa",
+     "local": "PDF p. 17 (impressa 123), Tabela 4: 35 de 486 árvores adultas de rua com calçada rachada ou levantada"
+    },
+    {
+     "fonte_id": "floresta-55531-bonito-2018",
+     "local": "PDF p. 7 (impressa 241): entre as espécies com raiz superficial danificando a calçada; cerca de 3 de 19 árvores"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+     "local": "PDF p. 357: as raízes tendem a sair à superfície e podem danificar calçadas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "raízes, que tendem a emergir à superfície, pode danificar calçadas",
+   "nota": "DIVERGENTE: era comportada só pela Cemig (raiz funda, serve em passeio). Maringá: 35 de 486 (7,2%), sem outras árvores para comparar, e os autores culpam o solo compactado. Bonito: 3 de 19, cerca de 2,3 vezes as outras, com menos de 30 árvores. MMA Nordeste: a raiz tende a aflorar. Contra: Socorro, 0 de 30 (2 esperadas); São Tomé, 0 de 38, em plantio recente. Não chega a agressiva nem prova comportada.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Mesmo valor. Saiu a citação de Socorro, que não sustenta o valor; a nota dizia \"na média das outras\" para Maringá, que só avaliou esta espécie."
+  },
+  {
+   "slug": "ipe-branco",
+   "campo": "raiz_texto",
+   "valor": "Em Maringá (PR), 35 de 486 árvores com 3 m ou mais tinham a calçada rachada ou levantada em volta, e o estudo culpa o solo muito compactado. Em Socorro (SP), nenhuma das 30 árvores danificava a calçada.",
+   "citacoes": [
+    {
+     "fonte_id": "pujals-2009-tabebuia-roseoalba-maringa",
+     "local": "PDF p. 17 (impressa 123), Tabela 4: 35 de 486 árvores adultas de rua com calçada rachada ou levantada"
+    },
+    {
+     "fonte_id": "sartori-balderi-2011-socorro",
+     "local": "Tabelas 2 e 3 (impressas 74 a 82): 30 árvores, nenhuma com dano ao calçamento"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "35 de 486 árvores com elevação ou fissura na calçada",
+   "nota": "DIVERGENTE: Cemig (PDF p. 57) e guia de Campo Grande 2025 (PDF p. 34) dizem raiz funda; MMA Nordeste diz que aflora. Por isso não há tipo.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Confiança: cada número vem de uma fonte só. O estudo chama de adulta a árvore de 3 m ou mais e culpa o solo compactado; isso faltava."
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "raiz",
+   "valor": "comportada",
+   "citacoes": [
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 115 e 117 (impressas 113 e 115), Tabelas 25 e 28: ipê-amarelo miúdo, 50 de 1.355 árvores (3,69%) com raiz danificando o calçamento; na cidade, 1.244 de 15.979"
+    },
+    {
+     "fonte_id": "guizzo-jasper-2005-lajeado",
+     "local": "PDF p. 6 (impressa 195): não causa danos ao pavimento; serve em calçada estreita"
+    },
+    {
+     "fonte_id": "coelho-2021-arborizacao-umuarama-ufu",
+     "local": "PDF p. 22: 53 árvores, sem levantar nem rachar calçadas"
+    },
+    {
+     "fonte_id": "sartori-balderi-2011-socorro",
+     "local": "PDF p. 15, Tabela 3: índice de dano ao calçamento de 0,17, com 308 árvores"
+    },
+    {
+     "fonte_id": "uf-ifas-handroanthus-chrysotrichus",
+     "local": "p. 2, Uses: canteiro gramado de 0,9 a 1,2 m; p. 3, Roots: 'not a problem'"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Não causa danos ao pavimento",
+   "nota": "Soma de Curitiba, Campo Grande e João Pessoa: 59 com dano em 1.430, para 128 esperadas (0,46). João Pessoa sozinha fica na média (8 de 21; outras, 37%). Socorro só dá índice: pelo peso, 2 ou 3 árvores em 308. São Tomé (0 de 62) ficou fora, por ser plantio recente. Ressalva: em Curitiba o tronco médio é fino (15 cm).",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Mesmo valor. Saiu a citação de João Pessoa: dano na média não prova comportada."
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "raiz_texto",
+   "valor": "Em Curitiba, 50 de 1.355 árvores de rua (3,7%) danificavam a calçada, contra 8,2% das outras. Em João Pessoa, 8 de 21 atrapalhavam a calçada ou os canos, quase a mesma proporção das outras árvores.",
+   "citacoes": [
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 115 e 117 (impressas 113 e 115), Tabelas 25 e 28: ipê-amarelo miúdo, 50 de 1.355 árvores (3,69%) com raiz danificando o calçamento; na cidade, 1.244 de 15.979"
+    },
+    {
+     "fonte_id": "araujo-2019-joao-pessoa",
+     "local": "PDF p. 5 (impressa 75), Tabela 1: 8 de 21 árvores em conflito com calçada ou canos, na média das outras (37%)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "50 de 1.355 árvores em Curitiba; 8 de 21 em João Pessoa",
+   "nota": "8,2% é conta nossa: (1.244 - 50) / (15.979 - 1.355). João Pessoa: outras, 1.037 de 2.796.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Confiança: cada número vem de uma fonte só. Frase de João Pessoa mais clara."
+  },
+  {
+   "slug": "ipe-amarelo",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "eia-flora-valle-aburra",
+     "local": "https://catalogofloravalleaburra.eia.edu.co/species/331, campo Sistema radicular: profundo"
+    },
+    {
+     "fonte_id": "campo-grande-guia-arvores-2025",
+     "local": "PDF p. 29, ícone de raízes profundas (legenda na PDF p. 14)"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 348, tabela: sistema radicular profundo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Sistema radicular: Profundo",
+   "nota": "Pivotante só aparece em trecho de muda (Embrapa v. 2) e em tabela copiada (Aracruz): ficou fora.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-roxo",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "lima-neto-2010-acessibilidade-curitiba",
+     "local": "PDF p. 12 a 14, Figuras 6 e 7: entre as cinco espécies com mais raiz superficial no passeio do centro (26,3%)"
+    },
+    {
+     "fonte_id": "sartori-balderi-2011-socorro",
+     "local": "PDF p. 16 (impressa 83): recomenda evitar em calçada estreita, perto de muro e casa (só 5 árvores)"
+    },
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 115 e 117 (impressas 113 e 115), Tabelas 25 e 28: ipê-roxo, 55 de 620 árvores (8,87%) com raiz danificando o calçamento; na cidade, 1.244 de 15.979"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "maior percentual de raízes com o Tipo R1 [...] A. colubrina, M. grandiflora, T. tipu, L. lucidum e T. heptaphylla",
+   "nota": "DIVERGENTE: Curitiba inteira fica na média (8,9% contra 7,7%); Campo Grande, 3 de 78, mas plantio recente; a Flórida (ST615) diz 'not a problem'. Dano na média não prova comportada. Socorro apoia, mas com 5 árvores.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-roxo",
+   "campo": "raiz_texto",
+   "valor": "Em Curitiba, 55 de 620 árvores de rua (8,9%) danificavam a calçada, perto da média das outras. No centro da cidade, foi uma das cinco espécies com mais raízes à mostra no passeio.",
+   "citacoes": [
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 115 e 117 (impressas 113 e 115), Tabelas 25 e 28: ipê-roxo, 55 de 620 árvores (8,87%) com raiz danificando o calçamento; na cidade, 1.244 de 15.979"
+    },
+    {
+     "fonte_id": "lima-neto-2010-acessibilidade-curitiba",
+     "local": "PDF p. 12 a 14, Figuras 6 e 7: entre as cinco espécies com mais raiz superficial no passeio do centro (26,3%)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "55 de 620 árvores; 26,3% com raiz superficial no passeio, no centro",
+   "nota": "Sem tipo: Campo Grande 2025 (ícone) e MMA dizem funda; Lima Neto viu raiz à mostra.",
+   "revisao": "corrigida",
+   "motivo": "Só a confiança: cada número vem de uma fonte só."
+  },
+  {
+   "slug": "mogno",
+   "campo": "raiz",
+   "valor": "agressiva",
+   "citacoes": [
+    {
+     "fonte_id": "usda-sm81-swietenia-macrophylla",
+     "local": "p. 4: as raízes acabam danificando calçadas e meios-fios quando a árvore é plantada perto; árvores velhas com sapopemas; raízes laterais expostas por 1 m ou mais em solo úmido ou argiloso"
+    },
+    {
+     "fonte_id": "uprm-manual-forestacion-urbana",
+     "local": "cap. 5, parte 1, p. 15: só em lugar amplo, onde as raízes tabulares não causem dano à infraestrutura; não plantar em espaço apertado nem perto de prédio"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "its roots eventually damage sidewalks and curbs if planted in close proximity",
+   "nota": "Duas instituições de Porto Rico, as duas sobre S. macrophylla. Francis 1996 mediu em rua em San Juan, mas somou duas espécies e o híbrido: só apoia. Embrapa, Shanley e Icraf falam da forma, não de dano.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Mesmo valor. As duas fontes tratam de S. macrophylla, separada de S. mahagoni; a citação do manual agora diz o dano."
+  },
+  {
+   "slug": "mogno",
+   "campo": "raiz_texto",
+   "valor": "Segundo o Serviço Florestal dos Estados Unidos, as raízes acabam estragando calçadas e meios-fios quando a árvore fica perto deles. Na base do tronco, as raízes em forma de tábua podem ter de 2 a 3 m de comprimento.",
+   "citacoes": [
+    {
+     "fonte_id": "usda-sm81-swietenia-macrophylla",
+     "local": "p. 4: as raízes acabam danificando calçadas e meios-fios quando a árvore é plantada perto; árvores velhas com sapopemas; raízes laterais expostas por 1 m ou mais em solo úmido ou argiloso"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 370, Tronco: raízes tabulares, com expansões de 2 a 3 m na base"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "its roots eventually damage sidewalks and curbs if planted in close proximity",
+   "nota": "O dano vem do USDA; a medida da tábua, da Embrapa.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "A fonte não diz que o dano foi visto em Porto Rico. Confiança: o dano e a medida têm uma fonte cada."
+  },
+  {
+   "slug": "mogno",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 370, Tronco: raízes tabulares, com expansões de 2 a 3 m na base"
+    },
+    {
+     "fonte_id": "shanley-frutiferas-amazonia",
+     "local": "PDF p. 117: sapopemas de até 5 m de altura"
+    },
+    {
+     "fonte_id": "icraf-swietenia-macrophylla",
+     "local": "p. 1: tronco com base de sapopemas (buttressed base)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "com raízes tabulares na base",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mangue-de-botao",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "ifas-enh338-conocarpus-erectus",
+     "local": "p. 1, Uses: abertura na calçada e canteiro de 0,9 a 1,2 m; nativa da Flórida; p. 3, Roots: 'not a problem'"
+    },
+    {
+     "fonte_id": "bahrein-invasoras-2015",
+     "local": "Tabela 1, PDF p. 3: raízes danificaram canos de água e esgoto e racharam fundações e pisos; não diz como identificou a espécie"
+    },
+    {
+     "fonte_id": "shamukh-2020-conocarpus-misan",
+     "local": "p. 1224 a 1227: quatro casos de canos atingidos em Misan (Iraque), sem dano a rua ou calçada; recomenda plantar longe de infraestrutura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Roots: not a problem",
+   "nota": "DIVERGENTE: era agressiva só pelo Bahrein. No Golfo planta-se muito o C. lancifolius, e as fontes de lá não mostram como separaram as duas espécies (Keighery e Long 2022, Nuytsia 33:29-33, dizem que as duas são cultivadas no Oriente Médio). Onde a espécie é nativa, a Flórida a usa em calçada. Decisão a confirmar pelo dono.",
+   "substituir": true,
+   "revisao": "recusada",
+   "motivo": "Fica agressiva, uma_fonte, até o dono decidir. O Bahrein nomeia C. erectus e viu dano em cano e piso; na divergência vale o mais cauteloso, e a Flórida só tem a frase padrão. A dúvida é forte no Iraque (as árvores vieram do Kuwait, e a fonte citada ali, Redha 2012, é sobre C. lancifolius), mas nada mostra troca de nome no Bahrein."
+  },
+  {
+   "slug": "mangue-de-botao",
+   "campo": "raiz_texto",
+   "valor": "No Bahrein e no Iraque, raízes de árvores com este nome estragaram canos, e no Bahrein também racharam pisos. Pode ser outra espécie do mesmo gênero. Na Flórida, onde a planta é nativa, as raízes não são vistas como problema.",
+   "citacoes": [
+    {
+     "fonte_id": "ifas-enh338-conocarpus-erectus",
+     "local": "p. 1, Uses: abertura na calçada e canteiro de 0,9 a 1,2 m; nativa da Flórida; p. 3, Roots: 'not a problem'"
+    },
+    {
+     "fonte_id": "bahrein-invasoras-2015",
+     "local": "Tabela 1, PDF p. 3: raízes danificaram canos de água e esgoto e racharam fundações e pisos; não diz como identificou a espécie"
+    },
+    {
+     "fonte_id": "shamukh-2020-conocarpus-misan",
+     "local": "p. 1224 a 1227: quatro casos de canos atingidos em Misan (Iraque), sem dano a rua ou calçada; as árvores vieram do Kuwait, e a referência citada para elas (Redha 2012) trata de Conocarpus lancifolius"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Plant roots have caused severe damage to water pipes and sewage pipes in residential areas",
+   "nota": "DIVERGENTE: conta os dois lados e a dúvida de identidade.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Faltava o dano a pisos no Bahrein; a dúvida de identidade agora tem citação."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 505, Paisagístico: raízes profundas, em solo permeável, causam poucos danos a muros e calçamentos; distância mínima de 2 m de paredes e muros; PDF p. 499, Tronco: pode apresentar sapopemas"
+    },
+    {
+     "fonte_id": "icraf-schizolobium-parahybum",
+     "local": "p. 1, Botanic description: tronco com sapopemas altas (high buttresses)"
+    },
+    {
+     "fonte_id": "eia-flora-valle-aburra",
+     "local": "https://catalogofloravalleaburra.eia.edu.co/species/44, Observaciones: raízes superficiais podem danificar obras civis"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Recomenda-se distância mínima de 2 m de paredes e muros",
+   "nota": "DIVERGENTE: Embrapa fala em poucos danos e pede 2 m; o catálogo da Colômbia, compilado e sem medida, fala em risco a obras. Fonte de outra região não derruba sozinha a daqui.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Mesmo valor e citações; o trecho agora é o que pede a distância."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "raiz_texto",
+   "valor": "A Embrapa diz que a raiz é funda e causa poucos danos em solo permeável, mas pede pelo menos 2 m de distância de paredes e muros. Um catálogo da Colômbia diz que as raízes ficam na superfície e podem estragar construções.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 505, Paisagístico: raízes profundas, em solo permeável, causam poucos danos a muros e calçamentos; distância mínima de 2 m de paredes e muros; PDF p. 499, Tronco: pode apresentar sapopemas"
+    },
+    {
+     "fonte_id": "eia-flora-valle-aburra",
+     "local": "https://catalogofloravalleaburra.eia.edu.co/species/44, Observaciones: raízes superficiais podem danificar obras civis"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sus raíces superficiales pueden dañar obras civiles",
+   "nota": "DIVERGENTE: funda (Embrapa) contra superficial (Colômbia); por isso nenhuma das duas está no tipo.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Faltava o lado bom da Embrapa (poucos danos em solo permeável). Confiança: cada lado tem uma fonte."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 505, Paisagístico: raízes profundas, em solo permeável, causam poucos danos a muros e calçamentos; distância mínima de 2 m de paredes e muros; PDF p. 499, Tronco: pode apresentar sapopemas"
+    },
+    {
+     "fonte_id": "icraf-schizolobium-parahybum",
+     "local": "p. 1, Botanic description: tronco com sapopemas altas (high buttresses)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "high buttresses",
+   "nota": "Embrapa diz que pode apresentar; Flora do Brasil só descreve sapopema na var. amazonicum.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+     "local": "PDF p. 330 e 331 (impressas 298 e 299), Figura 16.2: só para áreas abertas; a raiz aflora e danifica o pavimento, mesmo em calçada com mais de 3 m; foto em São Mateus do Sul (PR)"
+    },
+    {
+     "fonte_id": "guardia-2020-raizes-ancoragem",
+     "local": "PDF p. 98 a 100 (impressas 94 a 96), Figura 29: uma árvore avaliada, com raízes de ancoragem afloradas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "afloramento e enovelamento das raízes, resultando em danos ao pavimento, mesmo quando as calçadas possuem largura superior a 3,0 m",
+   "nota": "DIVERGENTE: SelecTree diz risco baixo (nota pronta) e a tabela do MMA Centro-Oeste diz raiz funda. O MMA não decide sozinho; a segunda fonte é de uma árvore só, por isso não foi para agressiva.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "corticeira-da-serra",
+   "campo": "raiz_texto",
+   "valor": "No Paraná, é comum a raiz sair à superfície e estragar o pavimento, até em calçada com mais de 3 m de largura.",
+   "citacoes": [
+    {
+     "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+     "local": "PDF p. 330 e 331 (impressas 298 e 299), Figura 16.2: só para áreas abertas; a raiz aflora e danifica o pavimento, mesmo em calçada com mais de 3 m; foto em São Mateus do Sul (PR)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "danos ao pavimento, mesmo quando as calçadas possuem largura superior a 3,0 m",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "A fonte diz que é comum, não que sempre acontece."
+  },
+  {
+   "slug": "craibeira",
+   "campo": "raiz",
+   "valor": "comportada",
+   "citacoes": [
+    {
+     "fonte_id": "araujo-2019-joao-pessoa",
+     "local": "PDF p. 5 (impressa 75), Tabela 1: 7 de 107 árvores de rua em conflito com calçada ou canos; nas outras, 1.038 de 2.710"
+    },
+    {
+     "fonte_id": "moreira-1995-craibeira-juca-madeira-nova",
+     "local": "PDF p. 39 (impressa 31): raiz pivotante e profunda; bem plantada, as poucas laterais não afloram; PDF p. 41 e 42: raiz adequada ao plantio em ruas, já usada com sucesso"
+    },
+    {
+     "fonte_id": "uf-ifas-tabebuia-caraiba",
+     "local": "p. 1, Uses: canteiro gramado de 0,9 a 1,2 m e ilha de estacionamento; p. 2, Roots: 'not a problem' (como Tabebuia caraiba)"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "sistema radicular adequado ao seu plantio em ruas e avenidas",
+   "nota": "João Pessoa mediu em rua: 6,5%, contra 38,3% das outras. Saiu a citação do guia do Museu Goeldi, que não decide.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "craibeira",
+   "campo": "raiz_texto",
+   "valor": "Em João Pessoa, 7 de 107 árvores de rua (6,5%) atrapalhavam a calçada ou os canos, contra 38% das outras. As raízes laterais não aparecem quando a muda é bem plantada.",
+   "citacoes": [
+    {
+     "fonte_id": "araujo-2019-joao-pessoa",
+     "local": "PDF p. 5 (impressa 75), Tabela 1: 7 de 107 árvores de rua em conflito com calçada ou canos; nas outras, 1.038 de 2.710"
+    },
+    {
+     "fonte_id": "moreira-1995-craibeira-juca-madeira-nova",
+     "local": "PDF p. 39 (impressa 31): raiz pivotante e profunda; bem plantada, as poucas laterais não afloram; PDF p. 41 e 42: raiz adequada ao plantio em ruas, já usada com sucesso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Quando bem plantada as poucas raízes laterais não afloram a superfície",
+   "nota": "",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Saiu a raiz funda, que já está no tipo; entrou a porcentagem. Confiança: cada número vem de uma fonte só."
+  },
+  {
+   "slug": "craibeira",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante",
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "moreira-1995-craibeira-juca-madeira-nova",
+     "local": "PDF p. 39 (impressa 31): raiz pivotante e profunda; bem plantada, as poucas laterais não afloram; PDF p. 41 e 42: raiz adequada ao plantio em ruas, já usada com sucesso"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 348, tabela: sistema radicular profundo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Seu sistema radicular é axial pivotante e profundo",
+   "nota": "Profunda tem duas fontes; pivotante, só Moreira.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "madeira-nova",
+   "campo": "raiz",
+   "valor": "comportada",
+   "citacoes": [
+    {
+     "fonte_id": "moreira-1995-craibeira-juca-madeira-nova",
+     "local": "PDF p. 40 (impressa 32): raiz pivotante profunda, sem problemas com as laterais; PDF p. 41 e 42: raiz adequada ao plantio em ruas, já usada com sucesso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sistema radicular do tipo axial pivotante profundo, não causando problemas com suas raízes laterais",
+   "nota": "Observação de autor no semiárido da Paraíba, sem contagem de árvores. Nada contra foi achado.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "madeira-nova",
+   "campo": "raiz_texto",
+   "valor": "As raízes laterais não causam problema, segundo um trabalho da Universidade Federal da Paraíba. A árvore já foi usada com sucesso em ruas de cidades do semiárido.",
+   "citacoes": [
+    {
+     "fonte_id": "moreira-1995-craibeira-juca-madeira-nova",
+     "local": "PDF p. 40 (impressa 32): raiz pivotante profunda, sem problemas com as laterais; PDF p. 41 e 42: raiz adequada ao plantio em ruas, já usada com sucesso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "não causando problemas com suas raízes laterais",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "Repetia o tipo e dava a entender que houve medição no semiárido."
+  },
+  {
+   "slug": "madeira-nova",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante",
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "moreira-1995-craibeira-juca-madeira-nova",
+     "local": "PDF p. 40 (impressa 32): raiz pivotante profunda, sem problemas com as laterais; PDF p. 41 e 42: raiz adequada ao plantio em ruas, já usada com sucesso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sistema radicular do tipo axial pivotante profundo",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "manaca-da-serra",
+   "campo": "raiz",
+   "valor": "comportada",
+   "citacoes": [
+    {
+     "fonte_id": "clevelandia-pmau-anexo3",
+     "local": "PDF p. 3: raízes pouco agressivas; indicada para rua sob fiação"
+    },
+    {
+     "fonte_id": "uninter-witt-2023-manaca",
+     "local": "texto da bióloga Nicole Witt: raízes não agressivas; serve para espaços urbanos"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "apresenta raízes pouco agressivas",
+   "nota": "As duas são opinião técnica, sem contagem. Luiziana 2011 também põe a espécie entre as que pouco atrapalham, mas com umas duas árvores: não entrou.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "manduirana",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "santos-1991-bento-goncalves",
+     "local": "PDF p. 9 (impressa 96): ligustro, jacarandá e manduirana têm a maior porcentagem de danos às calçadas, num censo de 2.616 árvores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ligustro [...], jacarandá [...] e manduirana (Cassia macranthera) são as que maior percentagem de danos provocam nas calçadas",
+   "nota": "DIVERGENTE: no centro de Curitiba, 66,7% de 12 árvores tinham raiz subterrânea (Lima Neto 2010). Sem o número de árvores da espécie, o inventário não chega a agressiva.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "manduirana",
+   "campo": "raiz_texto",
+   "valor": "Em Bento Gonçalves (RS), foi uma das três espécies com maior porcentagem de dano às calçadas. O estudo não diz quantas árvores dela foram contadas.",
+   "citacoes": [
+    {
+     "fonte_id": "santos-1991-bento-goncalves",
+     "local": "PDF p. 9 (impressa 96): ligustro, jacarandá e manduirana têm a maior porcentagem de danos às calçadas, num censo de 2.616 árvores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "são as que maior percentagem de danos provocam nas calçadas",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 249, Description: raízes laterais principalmente superficiais; a principal não passa de 2 m"
+    },
+    {
+     "fonte_id": "souza-2017-cupuacuzeiro-iica",
+     "local": "PDF p. 4: raiz pivotante e muitas laterais nos primeiros 20 a 25 cm do solo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "nos primeiros 20-25 cm de profundidade do solo desenvolve grande quantidade de raízes laterais",
+   "nota": "",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campo": "raiz_texto",
+   "valor": "Muitas raízes laterais ficam nos primeiros 20 a 25 cm do solo. A raiz principal não passa de 2 m.",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 249, Description: raízes laterais principalmente superficiais; a principal não passa de 2 m"
+    },
+    {
+     "fonte_id": "souza-2017-cupuacuzeiro-iica",
+     "local": "PDF p. 4: raiz pivotante e muitas laterais nos primeiros 20 a 25 cm do solo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "tap-root never exceeding 2 m long, the lateral roots mainly superficial",
+   "nota": "",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Só a confiança: cada número vem de uma fonte só."
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante",
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 249, Description: raízes laterais principalmente superficiais; a principal não passa de 2 m"
+    },
+    {
+     "fonte_id": "souza-2017-cupuacuzeiro-iica",
+     "local": "PDF p. 4: raiz pivotante e muitas laterais nos primeiros 20 a 25 cm do solo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "tap-root never exceeding 2 m long, the lateral roots mainly superficial",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "goiabeira-serrana",
+   "campo": "raiz_tipo",
+   "valor": [
+    "fasciculada"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "icraf-feijoa-sellowiana",
+     "local": "p. 4, Tree management: raízes rasas e finas (shallow, fibrous root system)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "shallow, fibrous root system which should be left undisturbed",
+   "nota": "DIVERGENTE: NCSU, Flórida e Icraf dizem rasa; Bogotá 2011 diz funda. Por isso nem superficial nem profunda.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "goiabeira-serrana",
+   "campo": "raiz_texto",
+   "valor": "As raízes são rasas, por isso não se deve revolver a terra em volta. Um manual de Bogotá, na Colômbia, diz que elas são fundas.",
+   "citacoes": [
+    {
+     "fonte_id": "feijoa-uf-ifas-hs1424",
+     "local": "PDF p. 3: o enraizamento raso impede revolver a terra em volta da planta"
+    },
+    {
+     "fonte_id": "icraf-feijoa-sellowiana",
+     "local": "p. 4, Tree management: raízes rasas, que não devem ser mexidas"
+    },
+    {
+     "fonte_id": "bogota-manual-silvicultura-urbana-2011",
+     "local": "PDF p. 119, ficha F-56: raiz profunda, intrusividade média"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "shallow, fibrous root system which should be left undisturbed",
+   "nota": "DIVERGENTE: três fontes de cultivo contra o manual de Bogotá.",
+   "revisao": "corrigida",
+   "motivo": "\"Se machucam\" não está nas fontes: elas dizem para não revolver a terra."
+  },
+  {
+   "slug": "jabuticabeira",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-hs1519",
+     "local": "página da espécie, seção de clima e cultivo: raízes rasas; árvores maiores e de copa pesada tendem a se inclinar com vento forte"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Due to their shallow root systems, larger top-heavy trees tend to lean in the presence of strong winds",
+   "nota": "A fonte fala de raiz rasa, não de dano a piso. SelecTree diz risco baixo (nota pronta).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jabuticabeira",
+   "campo": "raiz_texto",
+   "valor": "Na Flórida, as árvores maiores e de copa pesada tendem a se inclinar com vento forte, porque a raiz é rasa.",
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-hs1519",
+     "local": "página da espécie, seção de clima e cultivo: raízes rasas; árvores maiores e de copa pesada tendem a se inclinar com vento forte"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Due to their shallow root systems, larger top-heavy trees tend to lean in the presence of strong winds",
+   "nota": "",
+   "revisao": "corrigida",
+   "motivo": "\"As raízes são rasas\" repetia o tipo; ficou como causa."
+  },
+  {
+   "slug": "jabuticabeira",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "uf-ifas-hs1519",
+     "local": "página da espécie, seção de clima e cultivo: raízes rasas; árvores maiores e de copa pesada tendem a se inclinar com vento forte"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "shallow root systems",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jeriva",
+   "campo": "raiz_texto",
+   "valor": "A Embrapa descreve raízes superficiais e muito ramificadas. Em Socorro e Itanhaém (SP), nenhum dos 54 jerivás de rua contados danificava a calçada.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 315: sistema radicial superficial e bastante ramificado"
+    },
+    {
+     "fonte_id": "sartori-balderi-2011-socorro",
+     "local": "Tabelas 2 e 3 (impressas 74 a 82): 36 jerivás, nenhum com dano ao calçamento"
+    },
+    {
+     "fonte_id": "maria-biondi-2018-arecaceae-itanhaem",
+     "local": "PDF p. 8 (impressa 61), Tabela 2: 18 jerivás, 14 sem raiz à mostra e 4 com raiz à mostra sem dano"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "36 jerivás em Socorro e 18 em Itanhaém, nenhum com dano à calçada",
+   "nota": "DIVERGENTE: o dano esperado era de só 4 palmeiras, pouco para provar comportada; segue precisa_de_espaco pela Embrapa. Plantas para o Futuro Sul copia a Embrapa.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "Só a confiança: cada parte vem de uma fonte."
+  },
+  {
+   "slug": "jeriva",
+   "campo": "raiz_tipo",
+   "valor": [
+    "fasciculada"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "campo-grande-guia-arvores-2025",
+     "local": "PDF p. 28, ícone de raízes fasciculadas (legenda na PDF p. 14)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ícone de raízes fasciculadas",
+   "nota": "DIVERGENTE: superficial (Embrapa) contra funda na maioria (Itanhaém); nenhuma das duas entrou.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cina-cina",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "francis-2004-hibiscus-pernambucensis",
+     "local": "p. 529, capítulo de Parkinsonia aculeata: raiz pivotante, com laterais finas em todas as profundidades"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "It has a taproot, carrot-like in young plants, and slender laterals radiating out from it at all depths",
+   "nota": "raiz segue comportada, uma_fonte. A norma da Austrália do Sul pede 3,5 m até o esgoto, mas não fala em raiz e vale para uma lista longa.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "inga-mirim",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "usda-sm72-inga-fagifolia",
+     "local": "p. 2, Rooting Habit: raízes profundas e entrelaçadas (como Inga fagifolia)"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 356, tabela: sistema radicular profundo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Because of its deep and intertwining root habit, guama was recommended for streambank stabilization",
+   "nota": "raiz segue comportada, uma_fonte. Um levantamento de empresa em Santos (2019) marca 1 de 5 árvores com dano à calçada: pouco para mudar.",
+   "revisao": "corrigida",
+   "motivo": "Mesmo valor. Saiu Leão 2012: \"não são superficiais\" não é o mesmo que fundas."
+  },
+  {
+   "slug": "ipe-amarelo-do-cerrado",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "eia-flora-valle-aburra",
+     "local": "https://catalogofloravalleaburra.eia.edu.co/species/249, campo Sistema radicular: profundo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Sistema radicular: Profundo",
+   "nota": "raiz sem decisão: só há a nota pronta do SelecTree.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo-serratifolius",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular",
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 1341: base do tronco com sapopema baixa e assimétrica"
+    },
+    {
+     "fonte_id": "icraf-tabebuia-serratifolia",
+     "local": "p. 1, Botanic description: tronco com sapopemas frequentes (frequently buttressed)"
+    },
+    {
+     "fonte_id": "cemig-arborizacao-2011",
+     "local": "PDF p. 11 (impressa 10): sistema radicular profundo"
+    },
+    {
+     "fonte_id": "embrapa-rr-paisagismo-boa-vista-1998",
+     "local": "PDF p. 2, tabela, coluna Raiz: profundo; uso em praças e ruas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Trunk usually straight and frequently buttressed",
+   "nota": "raiz e raiz_texto de hoje conferem e ficam.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jenipapeiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "usda-sm58-genipa-americana",
+     "local": "p. 3, Rooting Habit: árvores maiores tendem a ter raiz funda; base sem sapopema"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 367, tabela: sistema radicular profundo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "larger trees tend to be deep rooted (1). The base of the tree is not buttressed",
+   "nota": "raiz sem decisão. DIVERGENTE: a Conabio cita sapopema de cerca de 1 m; o USDA diz que não há.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jucara",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "bovi-1978-palmiteiro",
+     "local": "p. 4 do PDF, Discussão e conclusões: sistema radicular superficial; raízes até 4 m do estipe, em palmeira adulta escavada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "The root system of Euterpe edulis Mart. was found to be mainly superficial",
+   "nota": "Decide a raiz superficial. Nenhuma fonte viu dano: em Socorro, 0 de 14 árvores, pouco para provar.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jucara",
+   "campo": "raiz_tipo",
+   "valor": [
+    "fasciculada",
+    "superficial",
+    "aerea"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "flora-brasil-2020-arecaceae",
+     "local": "p. 461, descrição de Euterpe edulis: cone de raízes aéreas na base"
+    },
+    {
+     "fonte_id": "monaco-euterpe-edulis",
+     "local": "página da espécie: base alargada, com cone de raízes avermelhadas à vista"
+    },
+    {
+     "fonte_id": "bovi-1978-palmiteiro",
+     "local": "p. 4 do PDF, Discussão e conclusões: sistema fasciculado e superficial, em palmeira adulta escavada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "com um cone de raízes aéreas na base",
+   "nota": "Aérea tem duas fontes; fasciculada e superficial, só Bovi (1978), que escavou uma palmeira adulta. A Embrapa diz profundo, mas fala da muda.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jucara",
+   "campo": "raiz_texto",
+   "valor": "Na base do tronco, um cone de raízes avermelhadas fica à mostra, fora do chão. Em uma palmeira adulta escavada em Pariquera-Açu (SP), as raízes iam até 4 m do tronco, e mais da metade ficava nos primeiros 20 cm do solo.",
+   "citacoes": [
+    {
+     "fonte_id": "flora-brasil-2020-arecaceae",
+     "local": "p. 461, descrição de Euterpe edulis: cone de raízes aéreas na base"
+    },
+    {
+     "fonte_id": "monaco-euterpe-edulis",
+     "local": "página da espécie: base alargada, com cone de raízes avermelhadas à vista"
+    },
+    {
+     "fonte_id": "bovi-1978-palmiteiro",
+     "local": "p. 1, 3 e 4 do PDF: uma palmeira adulta, de 9,75 m; raízes até 4 m do estipe e 1,30 m de fundo; 58% do peso nos primeiros 20 cm"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "a cone of visible reddish roots",
+   "nota": "O cone de raízes tem duas fontes; a medida vem de uma palmeira só.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "macauba",
+   "campo": "raiz_texto",
+   "valor": "As raízes costumam se espalhar além da copa. Em um parque de Rio Branco (AC), havia raízes à mostra que não estragavam nada, mas as árvores estavam longe das construções.",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 19: raízes muitas vezes bem mais largas que a copa"
+    },
+    {
+     "fonte_id": "santos-2017-parque-tucuma-rio-branco",
+     "local": "PDF p. 12 (impressa 114): raízes expostas sem prejudicar estruturas, porque estavam longe delas; 22 árvores no parque"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "root system often much greater in diameter than the crown",
+   "nota": "raiz sem decisão. DIVERGENTE: funda (Plantas para o Futuro Centro-Oeste, PDF p. 122) contra superficial (MMA); sem tipo.",
+   "revisao": "corrigida",
+   "motivo": "Faltava o motivo que a fonte dá: não houve dano porque as árvores estavam longe das construções."
+  }
+ ],
+ "retirar": [],
+ "sem_decisao": [
+  {
+   "slug": "cedro",
+   "motivo": "Embrapa v. 1 (PDF p. 388): sapopema ausente ou pouco desenvolvida. Raiz funda só no MMA. O MMA Sul restringe o cedro por praga, não por raiz."
+  },
+  {
+   "slug": "corticeira-do-banhado",
+   "motivo": "Só nota pronta do SelecTree, 6 árvores em Socorro e listas do gênero."
+  },
+  {
+   "slug": "erva-mate",
+   "motivo": "Só a tabela do MMA e uma lista do gênero Ilex."
+  },
+  {
+   "slug": "faveira",
+   "motivo": "Só uma tabela de prefeitura copiada em TCC, com quase tudo pivotante, e o MMA."
+  },
+  {
+   "slug": "guanandi",
+   "motivo": "O valor comportada já saiu porque a ficha da Flórida pode ser de Calophyllum antillanum; não volta pela mesma fonte. Tipo pivotante só num catálogo de El Salvador; raiz funda só no MMA."
+  },
+  {
+   "slug": "inga-cipo",
+   "motivo": "Só a nota pronta do SelecTree."
+  },
+  {
+   "slug": "inga-do-brejo",
+   "motivo": "O próprio USDA diz que se sabe pouco e cita relato de cafeicultores (rasa); o MMA diz funda."
+  },
+  {
+   "slug": "jacaranda-da-bahia",
+   "motivo": "Uma árvore com dano entre 4 em Itajubá; raiz pivotante só em trecho de muda."
+  },
+  {
+   "slug": "marupa",
+   "motivo": "Só o SelecTree, que junta Simarouba glauca na mesma ficha."
+  },
+  {
+   "slug": "mulungu",
+   "motivo": "Só a tabela do MMA e listas do gênero."
+  }
+ ],
+ "nao_achado": [],
+ "erros_vistos": [
+  {
+   "slug": "mangue-de-botao",
+   "campo": "alertas",
+   "problema": "O alerta raiz_agressiva cita o Bahrein sem dizer que a planta de lá pode ser Conocarpus lancifolius. Se o dono aceitar precisa_de_espaco, rever o tipo e o texto do alerta.",
+   "fonte": "https://florabase.dbca.wa.gov.au/science/nuytsia/1020.pdf",
+   "confere": true,
+   "motivo": "O alerta não conta a dúvida de identidade. Como raiz segue agressiva, o tipo do alerta fica; mudar o texto depende da decisão do dono."
+  }
+ ]
+}

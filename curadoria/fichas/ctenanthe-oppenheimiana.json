@@ -254,7 +254,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (24/12/2026): NC State, RHS, NParks, ASPCA, MSD, Flora e RNC reabertos; nenhum valor de campo mudou. Pets continua sem_dados: nenhuma fonte séria sobre a espécie foi achada. Resumo reescrito para dizer como reconhecer, e a foto principal agora mostra bem as listras. Luz e rega são da espécie, dentro de casa (RHS e NC State) e no jardim (NParks). Notas da extração: Nome principal: a Flora não dá nome popular a esta espécie (conferido em vernacularname.txt); o 'maranta' do catálogo vem do RNC (registros nº 50802 e 50969) e já é o nome principal de Maranta leuconeura; por isso ficou o científico. 'Maranta-variegada' aparece num catálogo de alunos do UniCEUB (Catálogo Amor Fati, 2022, p. 142), que copia de lojas e tem erros; não foi usado. Sinônimo Calathea oppenheimiana confirmado na Flora. PETS: sem_dados. O gênero e a espécie não constam na ASPCA nem no MSD (24/12/2026), e a NC State não marca a planta como não tóxica, ao contrário das outras Marantaceae; na espécie vizinha Ctenanthe setosa, o HPWRA (2023, p. 8 e 17) registra possível irritação e mal-estar, o mesmo indício que deixou maranta-cinza em sem_dados. O alerta de alergia não foi copiado, porque a fonte fala só de C. setosa. DIVERGENTE: rega — a RHS manda regar à vontade da primavera ao verão e só manter úmido no inverno (interior, Reino Unido); o NParks dá rega moderada: ficou 'media', como em maranta-cinza. Luz: duas etiquetas de herbário (RB00348385, ciófila; RB00629498, umbrófila) indicam sombra na natureza; não usadas, porque há fonte de cultivo. Estacas: só a NC State; não usado. Poda: a RHS diz que não precisa, o que não equivale a 'evitar'. Floração: RHS e NC State dizem ao longo do ano, fora do Brasil; sem_dados. DIVERGENTE: origem — a NC State diz Nordeste do Brasil; a Flora dá ES, RJ e SC. Não consta em ameacadas.csv. Fotos: seis do Brasil (RJ, SC e SP) e uma da Austrália. | Completar (28/12/2026): rega_quando.",
+  "revisao_notas": "Revisão independente (24/12/2026): NC State, RHS, NParks, ASPCA, MSD, Flora e RNC reabertos; nenhum valor de campo mudou. Pets continua sem_dados: nenhuma fonte séria sobre a espécie foi achada. Resumo reescrito para dizer como reconhecer, e a foto principal agora mostra bem as listras. Luz e rega são da espécie, dentro de casa (RHS e NC State) e no jardim (NParks). Notas da extração: Nome principal: a Flora não dá nome popular a esta espécie (conferido em vernacularname.txt); o 'maranta' do catálogo vem do RNC (registros nº 50802 e 50969) e já é o nome principal de Maranta leuconeura; por isso ficou o científico. 'Maranta-variegada' aparece num catálogo de alunos do UniCEUB (Catálogo Amor Fati, 2022, p. 142), que copia de lojas e tem erros; não foi usado. Sinônimo Calathea oppenheimiana confirmado na Flora. PETS: sem_dados. O gênero e a espécie não constam na ASPCA nem no MSD (24/12/2026), e a NC State não marca a planta como não tóxica, ao contrário das outras Marantaceae; na espécie vizinha Ctenanthe setosa, o HPWRA (2023, p. 8 e 17) registra possível irritação e mal-estar, o mesmo indício que deixou maranta-cinza em sem_dados. O alerta de alergia não foi copiado, porque a fonte fala só de C. setosa. DIVERGENTE: rega — a RHS manda regar à vontade da primavera ao verão e só manter úmido no inverno (interior, Reino Unido); o NParks dá rega moderada: ficou 'media', como em maranta-cinza. Luz: duas etiquetas de herbário (RB00348385, ciófila; RB00629498, umbrófila) indicam sombra na natureza; não usadas, porque há fonte de cultivo. Estacas: só a NC State; não usado. Poda: a RHS diz que não precisa, o que não equivale a 'evitar'. Floração: RHS e NC State dizem ao longo do ano, fora do Brasil; sem_dados. DIVERGENTE: origem — a NC State diz Nordeste do Brasil; a Flora dá ES, RJ e SC. Não consta em ameacadas.csv. Fotos: seis do Brasil (RJ, SC e SP) e uma da Austrália. | Completar (28/12/2026): rega_quando. | Completar (28/12/2026): raiz_tipo.",
   "rega_quando": {
     "valor": "Mantenha a terra úmida. Folha de borda marrom pode ser falta de água; folha amarela, excesso.",
     "citacoes": [
@@ -268,5 +268,21 @@
       }
     ],
     "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": [
+      "rizoma"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "flora-brasil-2020-marantaceae",
+        "local": "PDF p. 31, Ctenanthe oppenheimiana: raízes adventícias finas; caule subterrâneo rizomatoso"
+      },
+      {
+        "fonte_id": "ncsu-toolbox-ctenanthe-oppenheimiana",
+        "local": "campo Stem Description: Rhizomatous"
+      }
+    ],
+    "confianca": "confirmado"
   }
 }

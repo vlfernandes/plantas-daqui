@@ -125,29 +125,29 @@
     "confianca": "confirmado"
   },
   "raiz": {
-    "valor": "precisa_de_espaco",
+    "valor": "agressiva",
     "citacoes": [
       {
-        "fonte_id": "lima-neto-2010-acessibilidade-curitiba",
-        "local": "p. 51-52 (PDF p. 12-13), Figura 6: A. colubrina, 93,8% das árvores com raízes superficiais no passeio (tipo R1); Tabela 1: 1,07% das 1.537 árvores avaliadas"
+        "fonte_id": "duarte-2025-alto-da-gloria-curitiba",
+        "local": "p. 5234 (PDF p. 8): cerca de 87,50% das árvores de A. colubrina com raízes afetando o meio-fio ou a calçada; Tabela 1, p. 5232: 96 árvores"
       },
       {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 125: muda com raiz pivotante acentuada em relação às laterais"
+        "fonte_id": "araujo-2019-joao-pessoa",
+        "local": "Tabela 1, p. 75-76 (PDF p. 5-6), coluna CT: Anadenanthera colubrina, 4 de 18 árvores (22,22%); na amostra toda, 1.045 de 2.817 (37,10%)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "raiz_texto": {
-    "valor": "No centro de Curitiba, quase todas as árvores avaliadas tinham raízes na superfície da calçada.",
+    "valor": "Em um bairro de Curitiba, a raiz de quase 9 em cada 10 das 96 árvores afetava a calçada ou o meio-fio. Em João Pessoa, foram 4 de 18.",
     "citacoes": [
       {
-        "fonte_id": "lima-neto-2010-acessibilidade-curitiba",
-        "local": "p. 51-52 (PDF p. 12-13), Figura 6: A. colubrina, 93,8% das árvores com raízes superficiais no passeio (tipo R1); Tabela 1: 1,07% das 1.537 árvores avaliadas"
+        "fonte_id": "duarte-2025-alto-da-gloria-curitiba",
+        "local": "p. 5234 (PDF p. 8): cerca de 87,50% das árvores de A. colubrina; Tabela 1, p. 5232: 96 árvores"
       },
       {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 125: muda com raiz pivotante acentuada em relação às laterais"
+        "fonte_id": "araujo-2019-joao-pessoa",
+        "local": "Tabela 1, p. 75-76 (PDF p. 5-6), coluna CT: Anadenanthera colubrina, 4 de 18 árvores (22,22%); na amostra toda, 1.045 de 2.817 (37,10%)"
       }
     ],
     "confianca": "uma_fonte"
@@ -371,6 +371,11 @@
         "tipo": "outro",
         "texto": "Pode soltar galhos naturalmente.",
         "para": []
+      },
+      {
+        "tipo": "raiz_agressiva",
+        "texto": "Plante longe de calçadas e meios-fios: as raízes costumam danificá-los.",
+        "para": []
       }
     ],
     "citacoes": [
@@ -397,13 +402,17 @@
       {
         "fonte_id": "sp-arborizacao",
         "local": "Anexo II, Grande Porte, PDF p. 104-105 (impressas 106-107): coluna Desrama natural marcada"
+      },
+      {
+        "fonte_id": "duarte-2025-alto-da-gloria-curitiba",
+        "local": "p. 5234 (PDF p. 8): cerca de 87,50% das árvores de A. colubrina com raízes afetando o meio-fio ou a calçada; Tabela 1, p. 5232: 96 árvores"
       }
     ],
     "confianca": "confirmado"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações abertas e conferidas (biblioteca, folder da Embrapa 2023, Kiill e Silva 2016, Câmara 2014, ficha do IPÊ). Nenhum valor mudou. Mudou só citação: abelhas ganhou a Embrapa (Apis mellifera) e o local do IPÊ em crescimento agora aponta a seção da página. Identidade: só dados de A. colubrina (var. colubrina, 'angico-branco', e var. cebil = A. macrocarpa); nada de A. peregrina nem de Parapiptadenia rigida (ficha angico-vermelho). As variedades botânicas não entraram em 'variedades' porque os nomes populares se confundem com os de outras espécies. DIVERGENTE: porte_m — 18 m é o limite superior do Manual de SP (12-18 m, Anexo II); Curitiba só diz porte grande (>12 m); Embrapa dá 10-20 m, até 35 m (var. colubrina), e 8-20 m, até 30 m, com 3-15 m no Cerrado e na Caatinga (var. cebil); Plantas p/ Futuro NE 7-15 m; Guia do Cerrado 12-30 m. DIVERGENTE: crescimento — Embrapa Espécies Arbóreas, IPÊ e Plantas p/ Futuro NE dizem moderado a rápido e o Guia do Cerrado diz moderado; mantido 'rapido' (guia MMA e Plantas do Pantanal). DIVERGENTE: calcada — Plantas p/ Futuro NE e UERN citam arborização de ruas, e IPÊ, guia MMA e folder 2023 citam arborização ou áreas urbanas, sem tratar de calçada; Embrapa Espécies Arbóreas desaconselha o uso em ruas; mantido o valor conservador. rega: as fontes falam de resistência à seca, não de rega em cultivo; a var. colubrina ocorre em solos com boa disponibilidade de água. luz: o Guia do Cerrado registra tolerância parcial à sombra; Plantas p/ Futuro NE se apoia na Embrapa, mas Plantas do Pantanal é independente. solo: também tolera solo raso e pobre. poda: Plantas p/ Futuro NE e IPÊ repetem a Embrapa, por isso uma_fonte. floracao_meses: varia por região (jul-nov em MS; nov-fev no PR; nov-jan em Petrolina). frutificacao_meses: Sul, Sudeste e Pantanal; na Caatinga vai de janeiro a junho/julho (folder 2023, Kiill e Silva 2016). abelhas: Plantas p/ Futuro NE pode ter usado os dados de Kiill; M. asilvai e F. doederleini são visitantes esporádicas. borboletas: Kiill e Silva 2016 citam visitas, sem nomear espécies. aves: sem nomes de espécies. pets: sem_dados — espécie, sinônimos e gênero ausentes das listas ASPCA (cães e gatos) e da tabela MSD, consultadas em 23/12/2026, mas a planta é cianogênica para ruminantes e as sementes têm bufotenina; nenhuma fonte achada sobre cães e gatos. Ameaça: não consta em ameacadas.csv (Portaria MMA) e Plantas p/ Futuro NE diz que não é ameaçada, embora Kiill e Silva 2016 (citando Melo et al. 2005) a chamem de vulnerável pela extração de tanino. Invasora: busca na web sem registro. Fotos: as cinco conferidas na API do iNaturalist (grau de pesquisa, licenças corretas) e vistas uma a uma; ordem mantida, florida primeiro.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca e de adaptação a terreno seco, não de rega. pets segue sem_dados e os alertas foram mantidos.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Palmas e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. | Completar (28/12/2026): alerta_novo.",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as citações abertas e conferidas (biblioteca, folder da Embrapa 2023, Kiill e Silva 2016, Câmara 2014, ficha do IPÊ). Nenhum valor mudou. Mudou só citação: abelhas ganhou a Embrapa (Apis mellifera) e o local do IPÊ em crescimento agora aponta a seção da página. Identidade: só dados de A. colubrina (var. colubrina, 'angico-branco', e var. cebil = A. macrocarpa); nada de A. peregrina nem de Parapiptadenia rigida (ficha angico-vermelho). As variedades botânicas não entraram em 'variedades' porque os nomes populares se confundem com os de outras espécies. DIVERGENTE: porte_m — 18 m é o limite superior do Manual de SP (12-18 m, Anexo II); Curitiba só diz porte grande (>12 m); Embrapa dá 10-20 m, até 35 m (var. colubrina), e 8-20 m, até 30 m, com 3-15 m no Cerrado e na Caatinga (var. cebil); Plantas p/ Futuro NE 7-15 m; Guia do Cerrado 12-30 m. DIVERGENTE: crescimento — Embrapa Espécies Arbóreas, IPÊ e Plantas p/ Futuro NE dizem moderado a rápido e o Guia do Cerrado diz moderado; mantido 'rapido' (guia MMA e Plantas do Pantanal). DIVERGENTE: calcada — Plantas p/ Futuro NE e UERN citam arborização de ruas, e IPÊ, guia MMA e folder 2023 citam arborização ou áreas urbanas, sem tratar de calçada; Embrapa Espécies Arbóreas desaconselha o uso em ruas; mantido o valor conservador. rega: as fontes falam de resistência à seca, não de rega em cultivo; a var. colubrina ocorre em solos com boa disponibilidade de água. luz: o Guia do Cerrado registra tolerância parcial à sombra; Plantas p/ Futuro NE se apoia na Embrapa, mas Plantas do Pantanal é independente. solo: também tolera solo raso e pobre. poda: Plantas p/ Futuro NE e IPÊ repetem a Embrapa, por isso uma_fonte. floracao_meses: varia por região (jul-nov em MS; nov-fev no PR; nov-jan em Petrolina). frutificacao_meses: Sul, Sudeste e Pantanal; na Caatinga vai de janeiro a junho/julho (folder 2023, Kiill e Silva 2016). abelhas: Plantas p/ Futuro NE pode ter usado os dados de Kiill; M. asilvai e F. doederleini são visitantes esporádicas. borboletas: Kiill e Silva 2016 citam visitas, sem nomear espécies. aves: sem nomes de espécies. pets: sem_dados — espécie, sinônimos e gênero ausentes das listas ASPCA (cães e gatos) e da tabela MSD, consultadas em 23/12/2026, mas a planta é cianogênica para ruminantes e as sementes têm bufotenina; nenhuma fonte achada sobre cães e gatos. Ameaça: não consta em ameacadas.csv (Portaria MMA) e Plantas p/ Futuro NE diz que não é ameaçada, embora Kiill e Silva 2016 (citando Melo et al. 2005) a chamem de vulnerável pela extração de tanino. Invasora: busca na web sem registro. Fotos: as cinco conferidas na API do iNaturalist (grau de pesquisa, licenças corretas) e vistas uma a uma; ordem mantida, florida primeiro.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes só falam de resistência à seca e de adaptação a terreno seco, não de rega. pets segue sem_dados e os alertas foram mantidos.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Palmas e Jundiaí a indicam para calçada; ficou o valor mais cauteloso. | Completar (28/12/2026): alerta_novo. | Completar (28/12/2026): raiz (corrigido), raiz_texto (corrigido). | Aviso de raiz (28/12/2026): aviso novo, com as fontes do campo raiz. | DIVERGENTE: raiz — em João Pessoa o dano ficou abaixo da média. Somando as duas cidades: 114 árvores, 88 com dano, cerca de 36 esperadas (2,4 vezes). Em Curitiba eram árvores velhas, de 67 cm de diâmetro médio.",
   "nomes_populares": [
     {
       "nome": "angico-branco",

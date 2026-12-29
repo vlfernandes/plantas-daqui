@@ -580,5 +580,30 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou só o texto do alerta do óleo, que omitia que o teste não achou toxicidade aguda nem subaguda. Fotos olhadas: as 5 condizem com a espécie (folhas, semente, tronco) e têm grau de pesquisa. DIVERGENTE: crescimento — a Embrapa v5 (p. 94) diz moderado; Plantas para o Futuro e Shanley dizem rápido. Porte: até 55 m na mata; nenhum manual de arborização urbana deu altura. Calçada: a Embrapa v5 (p. 96) cita uso em parques, grandes jardins, na arborização de Manaus e em quadras de Brasília, sem falar em calçada; sem_dados. Pets: ausente de ASPCA e MSD, mas há sinal de toxicidade do óleo em ratos (Plantas para o Futuro, pdf p. 1006); por isso sem_dados. Frutifera sem_dados: nenhuma fonte diz que se come o fruto. As épocas variam muito na Amazônia (em Belém há registro de flores o ano todo). Carapa procera também é chamada de andiroba (Embrapa v5, p. 97); não foi usada. Variedades: no RNC só 'andiroba'.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Recife. calcada segue sem_dados: Recife a aceita em calçada de 4 m ou mais, mas a Embrapa a descreve para parques e grandes jardins. | Completar (28/12/2026): vaso_ou_chao."
+  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou só o texto do alerta do óleo, que omitia que o teste não achou toxicidade aguda nem subaguda. Fotos olhadas: as 5 condizem com a espécie (folhas, semente, tronco) e têm grau de pesquisa. DIVERGENTE: crescimento — a Embrapa v5 (p. 94) diz moderado; Plantas para o Futuro e Shanley dizem rápido. Porte: até 55 m na mata; nenhum manual de arborização urbana deu altura. Calçada: a Embrapa v5 (p. 96) cita uso em parques, grandes jardins, na arborização de Manaus e em quadras de Brasília, sem falar em calçada; sem_dados. Pets: ausente de ASPCA e MSD, mas há sinal de toxicidade do óleo em ratos (Plantas para o Futuro, pdf p. 1006); por isso sem_dados. Frutifera sem_dados: nenhuma fonte diz que se come o fruto. As épocas variam muito na Amazônia (em Belém há registro de flores o ano todo). Carapa procera também é chamada de andiroba (Embrapa v5, p. 97); não foi usada. Variedades: no RNC só 'andiroba'.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Recife. calcada segue sem_dados: Recife a aceita em calçada de 4 m ou mais, mas a Embrapa a descreve para parques e grandes jardins. | Completar (28/12/2026): vaso_ou_chao. | Completar (28/12/2026): raiz_tipo.",
+  "raiz_tipo": {
+    "valor": [
+      "tabular",
+      "superficial"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v5",
+        "local": "PDF p. 90, Tronco: geralmente com sapopemas ou raízes tabulares baixas; PDF p. 94: ramificações horizontais pouco abaixo da superfície"
+      },
+      {
+        "fonte_id": "icraf-carapa-guianensis",
+        "local": "p. 1, Botanic description: sapopemas curtas, de até 2 m; as árvores tendem a ter raízes superficiais"
+      },
+      {
+        "fonte_id": "shanley-frutiferas-amazonia",
+        "local": "PDF p. 43: raízes em forma de tábuas (sapopemas), com frequência"
+      },
+      {
+        "fonte_id": "plantas-futuro-norte",
+        "local": "PDF p. 1003: com ou sem sapopemas"
+      }
+    ],
+    "confianca": "uma_fonte"
+  }
 }

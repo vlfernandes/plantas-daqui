@@ -131,12 +131,16 @@
     "valor": "agressiva",
     "citacoes": [
       {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 894 (impressa 892), Restrições ao seu uso: contraindicada perto de muros e calçadas, porque a raiz pode causar danos futuros"
+      },
+      {
         "fonte_id": "goiania-lc-374-2024",
         "local": "PDF p. 20, Anexo I: orelha-de-macaco na lista de sistema radicular superficial e agressivo"
       },
       {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 894 (impressa 892), Restrições ao seu uso: contraindicada perto de muros e calçadas, porque a raiz pode causar danos futuros"
+        "fonte_id": "buenos-aires-plan-arbolado-tomo2-2021",
+        "local": "PDF p. 192: Enterolobium contortisiliquum descartada para calçada, pelo avanço da raiz e pelos danos"
       },
       {
         "fonte_id": "plantas-futuro-sul",
@@ -146,22 +150,9 @@
     "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "A raiz é em parte superficial e pode danificar muros e calçadas próximos.",
-    "citacoes": [
-      {
-        "fonte_id": "goiania-lc-374-2024",
-        "local": "PDF p. 20, Anexo I: orelha-de-macaco na lista de sistema radicular superficial e agressivo"
-      },
-      {
-        "fonte_id": "embrapa-arboreas-v1",
-        "local": "PDF p. 894 (impressa 892), Restrições ao seu uso: contraindicada perto de muros e calçadas, porque a raiz pode causar danos futuros"
-      },
-      {
-        "fonte_id": "plantas-futuro-sul",
-        "local": "PDF p. 458: só para locais abertos, distantes de calçadas ou muros; raízes em parte superficiais"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "calcada": {
     "valor": "nao_recomendada",
@@ -426,7 +417,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão 22/12/2026. Conferidos na fonte e mantidos: luz, porte_m, crescimento, vaso_ou_chao, solo, poda, propagacao, floração, frutificação, frutifera, abelhas (ESALQ conferida no PDF, p. 27), aves, alertas, fotos (5, licenças cc-by/cc0 reconferidas, todas mostram a planta). Mudanças: (1) pets: sem_relatos → sem_dados. Conferi as listas completas da ASPCA (cães e gatos) e a tabela do MSD em 22/12/2026: Enterolobium/E. contortisiliquum/timbaúva ausentes em todas. Mas a própria espécie é tóxica para animais: favas tóxicas ao gado, podendo matar, com aborto e fotossensibilização (Espécies Arbóreas v1, PDF p. 894; guia de mudas p. 71; UFMG), fruto tóxico e abortivo (Plantas do Pantanal p. 150), sementes com enterolobina citolítica (Espécies Arbóreas PDF p. 892), e favas causaram morte e aborto em cobaias em experimento (Bonel-Raposo et al. 2008, Pesq. Vet. Bras. 28(12), id bonel-raposo-2008-cobaias). Nenhuma fonte fala de cães ou gatos, então não dá para marcar toxica, nem sem_relatos com segurança. (2) calcada: retirada a citação do manual de SP (a ausência no Anexo I não diz nada explícito); seguem 2 fontes explícitas (Espécies Arbóreas e Plantas para o Futuro Sul), confirmado. (3) solo: acrescentado Plantas do Pantanal. (4) resumo reescrito em parte para não repetir a frase da fonte sobre sombra. DIVERGENTE: crescimento — Espécies Arbóreas, Plantas para o Futuro Sul, Plantas do Pantanal e UFMG dizem rápido; Recomposição do Cerrado (p. 594) diz moderado; mantido rapido (maioria). DIVERGENTE: luz — Galvão e Inoue (via Espécies Arbóreas) e Plantas para o Futuro dizem heliófila; Cipolatti diz semi-heliófila e a Recomposição do Cerrado marca tolerância à sombra; 30% de sombra só ajuda a muda; mantido sol_pleno. porte_m: SP Anexo II (área interna) 20–35 m → 35 m; CPFL (PDF p. 24, praças e parques) altura média 20 m; usado o maior. sob_fiacao: CPFL só lista a timbaúva em praças e parques, sem falar de rede elétrica; segue sem_dados. Ameaçada: não consta em ameacadas.csv (lista nacional); Espécies Arbóreas (PDF p. 892) e Plantas para o Futuro Sul (p. 460) citam lista antiga do estado de SP. Invasora: GRIIS via GBIF registra a espécie só como introduzida (Índia, EUA), sem status de invasora; não achei fonte confiável de invasão (busca web limitada nesta revisão). Auditoria de risco (23/12/2026): alertas: textos ajustados ao que as fontes dizem (saíram 'pisos' e 'sítios').\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada, sem mudar o valor. | Completar (28/12/2026): alerta_novo. | Completar (28/12/2026): sob_fiacao.",
+  "revisao_notas": "Revisão 22/12/2026. Conferidos na fonte e mantidos: luz, porte_m, crescimento, vaso_ou_chao, solo, poda, propagacao, floração, frutificação, frutifera, abelhas (ESALQ conferida no PDF, p. 27), aves, alertas, fotos (5, licenças cc-by/cc0 reconferidas, todas mostram a planta). Mudanças: (1) pets: sem_relatos → sem_dados. Conferi as listas completas da ASPCA (cães e gatos) e a tabela do MSD em 22/12/2026: Enterolobium/E. contortisiliquum/timbaúva ausentes em todas. Mas a própria espécie é tóxica para animais: favas tóxicas ao gado, podendo matar, com aborto e fotossensibilização (Espécies Arbóreas v1, PDF p. 894; guia de mudas p. 71; UFMG), fruto tóxico e abortivo (Plantas do Pantanal p. 150), sementes com enterolobina citolítica (Espécies Arbóreas PDF p. 892), e favas causaram morte e aborto em cobaias em experimento (Bonel-Raposo et al. 2008, Pesq. Vet. Bras. 28(12), id bonel-raposo-2008-cobaias). Nenhuma fonte fala de cães ou gatos, então não dá para marcar toxica, nem sem_relatos com segurança. (2) calcada: retirada a citação do manual de SP (a ausência no Anexo I não diz nada explícito); seguem 2 fontes explícitas (Espécies Arbóreas e Plantas para o Futuro Sul), confirmado. (3) solo: acrescentado Plantas do Pantanal. (4) resumo reescrito em parte para não repetir a frase da fonte sobre sombra. DIVERGENTE: crescimento — Espécies Arbóreas, Plantas para o Futuro Sul, Plantas do Pantanal e UFMG dizem rápido; Recomposição do Cerrado (p. 594) diz moderado; mantido rapido (maioria). DIVERGENTE: luz — Galvão e Inoue (via Espécies Arbóreas) e Plantas para o Futuro dizem heliófila; Cipolatti diz semi-heliófila e a Recomposição do Cerrado marca tolerância à sombra; 30% de sombra só ajuda a muda; mantido sol_pleno. porte_m: SP Anexo II (área interna) 20–35 m → 35 m; CPFL (PDF p. 24, praças e parques) altura média 20 m; usado o maior. sob_fiacao: CPFL só lista a timbaúva em praças e parques, sem falar de rede elétrica; segue sem_dados. Ameaçada: não consta em ameacadas.csv (lista nacional); Espécies Arbóreas (PDF p. 892) e Plantas para o Futuro Sul (p. 460) citam lista antiga do estado de SP. Invasora: GRIIS via GBIF registra a espécie só como introduzida (Índia, EUA), sem status de invasora; não achei fonte confiável de invasão (busca web limitada nesta revisão). Auditoria de risco (23/12/2026): alertas: textos ajustados ao que as fontes dizem (saíram 'pisos' e 'sítios').\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada, sem mudar o valor. | Completar (28/12/2026): alerta_novo. | Completar (28/12/2026): sob_fiacao. | Completar (28/12/2026): raiz (corrigido), raiz_tipo. | Raiz, última conferência (28/12/2026): raiz_texto (retirado: repetia o aviso ou o campo raiz).",
   "nomes_populares": [
     {
       "nome": "araribá",
@@ -868,5 +859,25 @@
         }
       ]
     }
-  ]
+  ],
+  "raiz_tipo": {
+    "valor": [
+      "superficial"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "goiania-lc-374-2024",
+        "local": "PDF p. 20, Anexo I: orelha-de-macaco na lista de sistema radicular superficial e agressivo"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "PDF p. 458: só para locais abertos, distantes de calçadas ou muros; raízes em parte superficiais"
+      },
+      {
+        "fonte_id": "machado-2006-arvores-nativas-teresina",
+        "local": "PDF p. 6: raiz superficial"
+      }
+    ],
+    "confianca": "confirmado"
+  }
 }

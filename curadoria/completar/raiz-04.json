@@ -1,0 +1,841 @@
+{
+ "propostas": [
+  {
+   "slug": "abieiro",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 196, Description: raízes superficiais, que se espalham"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "roots spreading, superficial and penetrating the soil surface",
+   "nota": "O valor fica. Saiu a ficha da Flórida (UF/IFAS): a frase sobre raízes além da copa é a mesma em sete fichas de frutas.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "abieiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 196, Description: raízes superficiais, que se espalham"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "roots spreading, superficial and penetrating the soil surface",
+   "nota": "DIVERGENTE: a Coletânea do MMA (Norte, PDF p. 472) diz profundo; não decide sozinha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "acoita-cavalo",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 62, Tronco: base alargada com sapopemas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "tortuoso, nodoso, com reentrâncias, base alargada com sapopemas",
+   "nota": "A Coletânea do MMA dá raiz profunda; não decide sozinha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alecrim-de-campinas",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cemig-arborizacao-2011",
+     "local": "edição de 2011, PDF p. 31, Holocalyx balansae, características botânicas: sistema radicular profundo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sistema radicular profundo",
+   "nota": "A edição de 2022 da Cemig não traz a espécie, por isso fica a de 2011. Pivotante ficou fora: em Curitiba (Biondi e Leal 2009) a palavra só quer dizer raiz que não aparece, sem escavar.",
+   "revisao": "corrigida",
+   "motivo": "A citação passa a dizer a edição do manual. Valor igual."
+  },
+  {
+   "slug": "alecrim-de-campinas",
+   "campo": "raiz_texto",
+   "valor": "Em ruas de Curitiba, 84% das árvores avaliadas não tinham raiz à mostra. Cerca de 10% tinham raiz à mostra na calçada.",
+   "citacoes": [
+    {
+     "fonte_id": "biondi-leal-2009-ruas-curitiba",
+     "local": "Tabela 2, p. 94 (PDF p. 16), Holocalyx balansae: 84% sem raiz aparente (\"pivotante\"), 5% exposta no canteiro, 5% na calçada e 5% nos dois"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Holocalyx balansae: pivotante 84%, canteiro 5%, calçada 5%, canteiro e calçada 5%",
+   "nota": "O trecho resume a linha da tabela. O estudo não diz quantas árvores eram da espécie (116 no total, oito espécies) nem fala de dano: não decide raiz.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "andiroba",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular",
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "PDF p. 90, Tronco: geralmente com sapopemas ou raízes tabulares baixas; PDF p. 94: ramificações horizontais pouco abaixo da superfície"
+    },
+    {
+     "fonte_id": "icraf-carapa-guianensis",
+     "local": "p. 1, Botanic description: sapopemas curtas, de até 2 m; as árvores tendem a ter raízes superficiais"
+    },
+    {
+     "fonte_id": "shanley-frutiferas-amazonia",
+     "local": "PDF p. 43: raízes em forma de tábuas (sapopemas), com frequência"
+    },
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 1003: com ou sem sapopemas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Young plants produce taproots but the trees tend to become surface rooted",
+   "nota": "A Embrapa (PDF p. 94) fala de ramificações horizontais pouco abaixo da superfície, sem dizer que são a maior parte. Pivotante ficou fora: o ICRAF só a vê na planta nova, e a Embrapa a cita em plantios, sem dizer a idade.",
+   "revisao": "corrigida",
+   "motivo": "confirmado → uma_fonte: tabular tem quatro fontes, mas superficial só tem uma clara, o ICRAF."
+  },
+  {
+   "slug": "araticum",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante",
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "almeida-2009-unb-enxertia-araticum",
+     "local": "PDF p. 27: raiz do tipo pivotante, que atinge grandes profundidades (cita Carvalho 2002)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A planta possui sistema radicular do tipo pivotante, que atinge grandes profundidades",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bacurizeiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 187, Description: na árvore adulta, sistema lateral extenso e superficial"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "roots of mature trees forming an extensive, superficial, lateral system",
+   "nota": "DIVERGENTE: a Coletânea do MMA (Norte, PDF p. 456) diz profundo; não decide sozinha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "barauna",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v3",
+     "local": "PDF p. 87, Sistemas agroflorestais: árvore alta, reta e com raiz pivotante (cita Maia 2004)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "sendo uma árvore alta, reta e com raiz pivotante",
+   "nota": "Profunda só na Coletânea do MMA: ficou fora.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "biribazeiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 230, Description: raízes laterais superficiais quase sempre presentes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Root system of mature trees poorly known, superficial lateral roots usually present",
+   "nota": "A própria FAO diz que a raiz da árvore adulta é pouco conhecida.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "bordao-de-velho",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 94: a espécie tem abundantes raízes superficiais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Essa espécie tem abundantes raízes superficiais",
+   "nota": "A frase da Embrapa está na parte de mudas, mas fala da espécie. A Coletânea do MMA do Nordeste (PDF p. 357) também diz muitas raízes superficiais. DIVERGENTE: as tabelas do MMA para Goiás e Tocantins dizem profundo; não decidem sozinhas.",
+   "revisao": "corrigida",
+   "motivo": "Só a nota mudou. Valor igual."
+  },
+  {
+   "slug": "cacau-do-peru",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 242, Description: raízes laterais superficiais, extensas e muito densas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "extensive and extremely dense, lateral, superficial roots develop",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cambroe",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "francis-2004-hibiscus-pernambucensis",
+     "local": "p. 149 (PDF p. 159), capítulo de Casearia: raiz principal forte (strong taproot)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "is supported by a strong taproot, somewhat finer lateral roots, and abundant near-surface fine roots",
+   "nota": "Perto da superfície ficam só as raízes finas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "castanha-do-para",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 59, Description: mudas e árvores adultas com raiz principal forte e funda, que pode passar de 3 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "seedlings and adult trees with deep, strong tap-root which may penetrate 3 m or more",
+   "nota": "DIVERGENTE: as fontes discordam sobre a profundidade; nem superficial nem profunda. O ICRAF copia a FAO.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "castanha-do-para",
+   "campo": "raiz_texto",
+   "valor": "As fontes discordam. A FAO diz que a raiz principal pode descer 3 m ou mais em terra argilosa pesada. Um manual dos países da Amazônia diz que as raízes são bem rasas e que a árvore pode tombar.",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 59, Description: raiz principal forte e funda, que pode passar de 3 m, em mudas e árvores adultas"
+    },
+    {
+     "fonte_id": "embrapa-doc60-castanha-do-brasil-2008",
+     "local": "PDF p. 8: deve ter raiz muito profunda; em áreas desmatadas, não é frequente ver castanheiras isoladas caídas"
+    },
+    {
+     "fonte_id": "otca-frutales-nativos-amazonicos-1997",
+     "local": "PDF p. 72: raízes bastante superficiais, que deixam a árvore sujeita a tombar"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "desarrollo radicular bastante superficial que la hace susceptible a la tumbada",
+   "nota": "DIVERGENTE: funda (FAO e Embrapa, esta como hipótese) contra rasa (OTCA). raiz sem proposta, por causa da dúvida.",
+   "revisao": "corrigida",
+   "motivo": "Faltava a condição da FAO: os 3 m são em argila pesada."
+  },
+  {
+   "slug": "cumaru",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 436, Tronco: na Caatinga, irregular e curto, com sapopema na base"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "na Caatinga é irregular, tortuoso, curto, com sapopema na base",
+   "nota": "Tuberosa ficou fora: as três fontes falam de planta nova.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cumaru-verdadeiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante",
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "prosea-dipteryx-odorata",
+     "local": "Observations: raiz principal vigorosa, só até 1 m de fundo; raízes de sustentação mais fundas e muitas finas na superfície"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v3",
+     "local": "PDF p. 220, Tronco: sapopemas de até 1 m de altura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Root system with a vigorous taproot to only 1 m depth",
+   "nota": "Cada tipo tem uma fonte. Há raízes fundas e rasas: nem profunda nem superficial.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cumaru-verdadeiro",
+   "campo": "raiz_texto",
+   "valor": "O tronco tem na base raízes em forma de tábua, de até 1 m de altura. A raiz principal desce só até 1 m, mas as de sustentação vão mais fundo. Perto da superfície há muitas raízes finas.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v3",
+     "local": "PDF p. 220, Tronco: sapopemas de até 1 m de altura"
+    },
+    {
+     "fonte_id": "prosea-dipteryx-odorata",
+     "local": "Observations: raiz principal vigorosa, só até 1 m de fundo; raízes de sustentação mais fundas; muitas raízes finas na superfície"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "vigorous taproot to only 1 m depth, deeper-growing anchor roots and a dense surface mass of feeding roots",
+   "nota": "A primeira frase já estava na ficha; a segunda é nova.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "O texto omitia que outras raízes descem mais fundo, o que fazia a árvore parecer rasa."
+  },
+  {
+   "slug": "cutite",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 202 (impressa 237), Description: árvores adultas com muitas raízes superficiais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "mature trees with extensive superficial roots",
+   "nota": "O valor fica. Entrou a fonte original no lugar do HPWRA, que só a cita.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 202 (impressa 237), Description: árvores adultas com muitas raízes superficiais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "mature trees with extensive superficial roots",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "embauba",
+   "campo": "raiz_tipo",
+   "valor": [
+    "aerea"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 212, Tronco: apresenta raízes-escora"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "PDF p. 75: raízes-escora"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Raízes-escora. Pé macho e pé fêmea, flor quase no ano todo",
+   "nota": "As duas contam como uma: a Embrapa v. 2 usa o livro do Pantanal como fonte.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "faveleira",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tuberosa"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "mma-guia-abelhas-caatinga",
+     "local": "PDF p. 19: raízes tuberosas, que guardam nutrientes usados na seca"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 691: raízes tuberosas usadas para alimentar porcos"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Suas raízes são tuberosas e armazenam nutrientes, utilizados durante a estação seca",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "goncalo-alves",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "PDF p. 234, Tronco: às vezes com sapopemas na base"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "é reto, às vezes com sapopemas na base",
+   "nota": "A fonte diz \"às vezes\": nem toda árvore tem.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "grumixama",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "eugenia-especies-uf-ifas-hs41",
+     "local": "PDF p. 2, Culture: sistema radicular raso"
+    },
+    {
+     "fonte_id": "machado-2023-grumixama",
+     "local": "PDF p. 14: raízes pouco profundas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "especially the grumichama and the pitomba which have shallow root systems",
+   "nota": "O valor fica e passa a confirmado, com a segunda fonte.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "grumixama",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "eugenia-especies-uf-ifas-hs41",
+     "local": "PDF p. 2, Culture: sistema radicular raso"
+    },
+    {
+     "fonte_id": "machado-2023-grumixama",
+     "local": "PDF p. 14: raízes pouco profundas"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "especially the grumichama and the pitomba which have shallow root systems",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guabiju",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-doc129-frutiferas-nativas-sul",
+     "local": "PDF p. 24, Myrcianthes pungens: sistema radicular pivotante"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "até 27 m de altura e 60 cm de D.A.P. e sistema radicular pivotante",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guabirobeira",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 264, Tronco: acanalado, com sapopemas na base"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "é acanalado, com sapopemas na base",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guacatonga",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-cortinamento-etes-2017",
+     "local": "PDF p. 39, Casearia sylvestris: raízes profundas"
+    },
+    {
+     "fonte_id": "embrapa-doc487-cortinamento-etes-2020",
+     "local": "PDF p. 55, Casearia sylvestris: raízes profundas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "De crescimento inicial bastante rápido e raízes profundas",
+   "nota": "As duas são do mesmo grupo e contam como uma. DIVERGENTE: Francis (2004, PDF p. 161) fala em raízes laterais extensas em solo argiloso, sem dizer que são rasas.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jaca-de-pobre",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 40, Description: sistema extenso e superficial, que vai bem além da copa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Root system extensive and superficial, extending well beyond the diameter of the crown",
+   "nota": "Prova que faltava na coleta; achada na revisão.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jaca-de-pobre",
+   "campo": "raiz_tipo",
+   "valor": [
+    "superficial"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 40, Description: sistema extenso e superficial, que vai bem além da copa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Root system extensive and superficial, extending well beyond the diameter of the crown",
+   "nota": "A raiz principal só é certa na planta nova.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jaca-de-pobre",
+   "campo": "raiz_texto",
+   "valor": "As raízes se espalham bem além da copa.",
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 40, Description: sistema extenso e superficial, que vai bem além da copa"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Root system extensive and superficial, extending well beyond the diameter of the crown",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jatoba",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 1057: na árvore adulta, raízes superficiais e longas"
+    },
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 140, Description: sistema bastante superficial, com raízes grandes muitas vezes à mostra"
+    },
+    {
+     "fonte_id": "prosea-hymenaea-courbaril",
+     "local": "descrição do crescimento: a planta nova tem raiz principal; depois as raízes se espalham perto da superfície"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "root system fairly superficial with large roots often seen on the surface",
+   "nota": "DIVERGENTE: o Serviço Florestal dos EUA e a tabela de Boa Vista dizem raiz funda. O valor fica: três fontes descrevem raiz rasa. Saiu o ICRAF, que copia a FAO.",
+   "substituir": true,
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jatoba",
+   "campo": "raiz_texto",
+   "valor": "As fontes discordam. A maioria diz que, na árvore adulta, as raízes são longas e ficam perto da superfície. As grossas muitas vezes aparecem no chão. O Serviço Florestal dos Estados Unidos diz que, com a idade, as raízes ficam fundas.",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 1057: na árvore adulta, raízes superficiais e longas"
+    },
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 140, Description: sistema bastante superficial, com raízes grandes muitas vezes à mostra"
+    },
+    {
+     "fonte_id": "prosea-hymenaea-courbaril",
+     "local": "descrição do crescimento: a planta nova tem raiz principal; depois as raízes se espalham perto da superfície"
+    },
+    {
+     "fonte_id": "usda-sm27-hymenaea-courbaril",
+     "local": "p. 3, Rooting Habit: com a idade, forma-se um sistema de raízes profundo"
+    },
+    {
+     "fonte_id": "embrapa-rr-paisagismo-boa-vista-1998",
+     "local": "PDF p. 2, tabela de espécies, coluna Raiz: profundo"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "As trees get older, a deep root system develops",
+   "nota": "DIVERGENTE: rasa (três fontes) contra funda (duas); por isso, sem raiz_tipo.",
+   "substituir": true,
+   "revisao": "corrigida",
+   "motivo": "O texto dava a raiz rasa como certa e depois o contrário. Agora diz que as fontes discordam."
+  },
+  {
+   "slug": "jequitiba-branco",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 624, Tronco: grandes expansões tabulares na base, por causa das raízes grossas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "com grandes expansões tabulares na base do tronco, devido às raízes grossas",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "juazeiro",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante",
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "silva-2014-frutiferas-nordeste-ufc",
+     "local": "PDF p. 22: sistema radicular pivotante"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 320, Forma biológica: sistema radicial amplo e profundo; PDF p. 324: profundo sistema radicial"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 965: sistema radicular profundo (cita Carvalho 2007)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "graças ao amplo e profundo sistema radicial, capaz de coletar a escassa umidade existente no subsolo",
+   "nota": "As fontes de profunda contam como uma: Plantas para o Futuro cita Carvalho, autor da Embrapa v. 2. Pivotante só tem uma.",
+   "revisao": "corrigida",
+   "motivo": "Entrou a Embrapa v. 2, origem da frase, no lugar do Documentos 96, que a repete quase igual. Valor igual."
+  }
+ ],
+ "retirar": [
+  {
+   "slug": "abieiro",
+   "campo": "raiz_texto",
+   "motivo": "\"Além da copa\" vinha de uma frase que a Universidade da Flórida repete em sete fichas de frutas; o resto só repete o tipo.",
+   "confere": true,
+   "motivo_revisao": "A frase da Flórida se repete, só com o nome da planta trocado, nas sete fichas (HS300, 303, 307, 309, 310, 312 e 377). O que sobra da FAO já está no raiz_tipo."
+  }
+ ],
+ "sem_decisao": [
+  {
+   "slug": "aldrago",
+   "motivo": "A fonte só diz que não há sapopema."
+  },
+  {
+   "slug": "angelim-doce",
+   "motivo": "A fonte só diz que não há sapopema; o resto é a Coletânea do MMA."
+  },
+  {
+   "slug": "araticum-do-mato",
+   "motivo": "Só raiz de muda e broto de raiz."
+  },
+  {
+   "slug": "babosa-branca",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "bacupari",
+   "motivo": "Na Flora do Brasil, \"pivotante\" está marcado igual para todas as Garcinia nativas: é dado do gênero. O resto é a Coletânea do MMA."
+  },
+  {
+   "slug": "baga-de-jaboti",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "barbatimao",
+   "motivo": "Só uma profundidade medida (0,7 m, no Pantanal), sem dizer o efeito, e a Coletânea do MMA."
+  },
+  {
+   "slug": "brasa-apagada",
+   "motivo": "A fonte fala de raízes laterais com descidas verticais, sem um tipo que caiba na lista."
+  },
+  {
+   "slug": "cacaui",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "cagaiteira",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "cambara",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "carne-de-vaca",
+   "motivo": "Em Curitiba, \"pivotante\" (67%) quer dizer só raiz que não aparece, em poucas árvores."
+  },
+  {
+   "slug": "casca-branca",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "catingueira",
+   "motivo": "Só uma profundidade medida (0,78 m), sem dizer o efeito, e a Coletânea do MMA."
+  },
+  {
+   "slug": "cerejeira-do-rio-grande",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "chal-chal",
+   "motivo": "A tabela de Aracruz marca pivotante em quase todas as espécies; Lajeado só diz raízes semivigorosas e ramificadas."
+  },
+  {
+   "slug": "chapadinha",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "chicha",
+   "motivo": "O tubérculo foi visto só em muda de viveiro."
+  },
+  {
+   "slug": "cocao",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "copaiba",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "falsa-quina",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "folha-de-serra",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "fruta-de-ema",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "fruta-de-sabia",
+   "motivo": "A fonte fala de raízes laterais extensas com descidas verticais, sem um tipo que caiba na lista."
+  },
+  {
+   "slug": "guacatunga-grande",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "guajuvira",
+   "motivo": "Só a Coletânea do MMA (Sul, PDF p. 330-331): foto em Dois Vizinhos e texto que diz ser comum a raiz aflorar e danificar o piso, mesmo em calçada com mais de 3 m. Não decide sozinha, e não há outra fonte nas cópias."
+  },
+  {
+   "slug": "guamirim-de-folha-fina",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "imburana-de-cambao",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "ipe-verde",
+   "motivo": "Só raiz de muda e a Coletânea do MMA."
+  },
+  {
+   "slug": "jacaranda-de-espinho",
+   "motivo": "Só broto de raiz e a Coletânea do MMA."
+  },
+  {
+   "slug": "jacaranda-rosa",
+   "motivo": "Só raiz de muda e a Coletânea do MMA."
+  },
+  {
+   "slug": "janaguba",
+   "motivo": "Só raiz de muda."
+  },
+  {
+   "slug": "jaracatia",
+   "motivo": "A fonte só diz que não há tubérculo; o resto é a Coletânea do MMA."
+  },
+  {
+   "slug": "jatoba",
+   "motivo": "raiz_tipo: as fontes discordam sobre a profundidade e sobre a raiz em forma de tábua (às vezes, em Little e Wadsworth 1964 e na CONABIO; em geral não, no Serviço Florestal dos EUA, 1990)."
+  },
+  {
+   "slug": "jatoba-do-cerrado",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "jatoba-miudo",
+   "motivo": "Só a tabela da Coletânea do MMA, que não decide sozinha."
+  },
+  {
+   "slug": "jeniparana",
+   "motivo": "Só raiz de muda; a fonte diz que não há sapopema."
+  }
+ ],
+ "nao_achado": [],
+ "erros_vistos": []
+}
