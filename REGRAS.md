@@ -91,7 +91,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
   - Levantamento que só dá um índice entra se der para calcular a faixa de árvores com dano. Vale a ponta da faixa menos favorável à conclusão.
   - Lista das que mais danificam, sem o número de árvores de cada uma, vale até `precisa_de_espaco`.
   - Raiz à mostra, sozinha, não é dano.
-- Nunca decidem sozinhos: guia do Museu Goeldi ("raiz profunda" em quase todas) e a tabela da Coletânea Brasileira de Arborização Urbana, MMA 2026 (só "apropriada" ou não; caso contado no texto, com lugar e foto, vale até `precisa_de_espaco`). A lista "Roots: not a problem", da Flórida, só vale se a mesma ficha indica a faixa de terra entre a calçada e a rua, e fica `uma_fonte`; canteiro central e rua sem calçada não bastam.
+- Nunca decidem sozinhos, nem `raiz` nem `raiz_tipo`: guia do Museu Goeldi ("raiz profunda" em quase todas) e a tabela da Coletânea Brasileira de Arborização Urbana, MMA 2026 (só "apropriada" ou não, e "profundo" em quase todas; caso contado no texto, com lugar e foto, vale até `precisa_de_espaco`). A lista "Roots: not a problem", da Flórida, só vale se a mesma ficha indica a faixa de terra entre a calçada e a rua, e fica `uma_fonte`; canteiro central e rua sem calçada não bastam.
 - Broto de raiz não é dano a piso. Sapopema pequena, só em árvore velha, não decide se a mesma fonte diz que a raiz não dá problema.
 - **Raiz e alertas combinam:** `raiz` `agressiva` sempre vem com o alerta `raiz_agressiva`, e esse alerta só existe com ela.
 - Grau de risco pronto (baixo, médio, alto) de uma base que não mede árvores não decide sozinho. Lista só do gênero também não.
