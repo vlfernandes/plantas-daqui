@@ -12,12 +12,6 @@
       "origem": "https://www.inaturalist.org/photos/4335652"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295757157/medium.jpeg",
-      "autor": "(c) Joey Santore, some rights reserved (CC BY), uploaded by Joey Santore",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/295757157"
-    },
-    {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125537101/medium.jpeg",
       "autor": "(c) Anabela Plos, some rights reserved (CC BY), uploaded by Anabela Plos",
       "licenca": "cc-by",
@@ -247,11 +241,17 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Planta medicinal que não é para todos: gestantes, mulheres que amamentam, menores de 18 anos e quem tem alergia a plantas da família das margaridas não devem usar, nem em chá."
+        "texto": "Planta medicinal que não é para todos: gestantes, mulheres que amamentam, menores de 18 anos e quem tem alergia a plantas da família das margaridas não devem usar, nem em chá.",
+        "para": [
+          "remedio"
+        ]
       },
       {
         "tipo": "outro",
-        "texto": "Converse com um profissional de saúde antes de usar. A carqueja pode interferir em remédios para diabetes e para pressão alta."
+        "texto": "Converse com um profissional de saúde antes de usar. A carqueja pode interferir em remédios para diabetes e para pressão alta.",
+        "para": [
+          "remedio"
+        ]
       },
       {
         "tipo": "outro",
@@ -284,7 +284,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026. NÃO CURADA: rega segue sem_dados. Procurei fonte de rega que nomeie Baccharis trimera e não há recomendação para planta estabelecida: Nava et al. 2021 (Revista Verde 16(3):229-237) e a UFFS testaram restrição de água por 30 dias em vaso (cerca de 25% a menos aumentou o crescimento; acima de 50% prejudicou as raízes), o que não é orientação de rega; Garcia 2013 irrigou por gotejamento em dias secos, num experimento; o estudo de irrigação da USP é de Baccharis crispa, aceita à parte na Flora do Brasil. Mudou: alerta de gestantes e de remédios refeito pela 3ª edição do Formulário de Fitoterápicos (Anvisa, 2026), que contraindica também o chá, por falta de dados de segurança. Estudo com ratas prenhes (Grance et al. 2008, J. Ethnopharmacology 117:28-33): li só o resumo; 8,4 mg/kg do extrato foi tóxico para rim e fígado das mães, reversível; a dissertação da UFMS sobre o tema não abriu (PDF corrompido). Floração mantida (fevereiro a junho) e agora com duas fontes: o texto de Scheffer-Basso 2008 e os meses dos registros de visitas às flores. Foto principal trocada pela que mostra a planta inteira. DIVERGENTE: floração — Jardim Medicinal da USP São Carlos diz primavera e verão; o próprio resumo de Scheffer-Basso dá fim do florescimento em março na área estudada. DIVERGENTE: luz — De Bona 2003 manda cultivar a pleno sol (a sombra cortou a produção pela metade); São Paulo admite meia-sombra. DIVERGENTE: altura do corte — 10 cm (Embrapa e outros) ou 30 cm (Palácio et al. 2007, citado em Garcia 2013). Poda 'drastica' vem da colheita, não de poda ornamental. Tipo erva: na Flora é subarbusto. Pets: ausente da ASPCA e do MSD, mas o gênero tem espécie tóxica (B. coridifolia), então sem_dados. Ficaram de fora fontes sobre B. crispa e os nomes 'carqueja-doce' e 'vassoura', de outras plantas. O Jardim Medicinal da USP São Carlos indica sombra parcial, outra divergência na luz, e fala em 'alta umidade' sem dizer se é rega. Também ficaram de fora Plantas para o Futuro Sul p. 550-554 e o registro no RNC, que tratam a planta como B. crispa. | Completar (28/12/2026): borboletas, abelhas (corrigido). | Completar (28/12/2026): raiz_texto.",
+  "revisao_notas": "Revisão independente em 23/12/2026. NÃO CURADA: rega segue sem_dados. Procurei fonte de rega que nomeie Baccharis trimera e não há recomendação para planta estabelecida: Nava et al. 2021 (Revista Verde 16(3):229-237) e a UFFS testaram restrição de água por 30 dias em vaso (cerca de 25% a menos aumentou o crescimento; acima de 50% prejudicou as raízes), o que não é orientação de rega; Garcia 2013 irrigou por gotejamento em dias secos, num experimento; o estudo de irrigação da USP é de Baccharis crispa, aceita à parte na Flora do Brasil. Mudou: alerta de gestantes e de remédios refeito pela 3ª edição do Formulário de Fitoterápicos (Anvisa, 2026), que contraindica também o chá, por falta de dados de segurança. Estudo com ratas prenhes (Grance et al. 2008, J. Ethnopharmacology 117:28-33): li só o resumo; 8,4 mg/kg do extrato foi tóxico para rim e fígado das mães, reversível; a dissertação da UFMS sobre o tema não abriu (PDF corrompido). Floração mantida (fevereiro a junho) e agora com duas fontes: o texto de Scheffer-Basso 2008 e os meses dos registros de visitas às flores. Foto principal trocada pela que mostra a planta inteira. DIVERGENTE: floração — Jardim Medicinal da USP São Carlos diz primavera e verão; o próprio resumo de Scheffer-Basso dá fim do florescimento em março na área estudada. DIVERGENTE: luz — De Bona 2003 manda cultivar a pleno sol (a sombra cortou a produção pela metade); São Paulo admite meia-sombra. DIVERGENTE: altura do corte — 10 cm (Embrapa e outros) ou 30 cm (Palácio et al. 2007, citado em Garcia 2013). Poda 'drastica' vem da colheita, não de poda ornamental. Tipo erva: na Flora é subarbusto. Pets: ausente da ASPCA e do MSD, mas o gênero tem espécie tóxica (B. coridifolia), então sem_dados. Ficaram de fora fontes sobre B. crispa e os nomes 'carqueja-doce' e 'vassoura', de outras plantas. O Jardim Medicinal da USP São Carlos indica sombra parcial, outra divergência na luz, e fala em 'alta umidade' sem dizer se é rega. Também ficaram de fora Plantas para o Futuro Sul p. 550-554 e o registro no RNC, que tratam a planta como B. crispa. | Completar (28/12/2026): borboletas, abelhas (corrigido). | Completar (28/12/2026): raiz_texto. | Revisão antes de ir ao ar (28/12/2026): MUDOU: FOTOS: retirada a 295757157, que hoje é de outra espécie no iNaturalist (Baccharis myriocephala, observação 170514433). As outras 4 conferem em espécie, grau de pesquisa e licença. Os alertas de quem não deve usar e de interação com remédios ganharam para (remedio). O da vassourinha fica com para vazio, porque a tóxica é a outra planta. CONFERIDO na fonte: luz (De Bona 2003: cultivar a pleno sol; São Paulo: pleno sol e meia-sombra), porte, solo, poda, propagação, floração, alertas (Formulário de Fitoterápicos, 3ª edição, p. 70-71 do PDF; Garcia 2013, p. 16 e 29 do PDF) e nome (Embrapa, Anvisa). A regra mudou (REGRAS, parte 10): rega sem fonte não segura mais a ficha; o que as notas antigas dizem sobre \"não fica curada por falta de rega\" não vale mais.",
   "nomes_populares": [
     {
       "nome": "carqueja-amarga",

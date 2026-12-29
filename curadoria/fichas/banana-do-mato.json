@@ -67,42 +67,9 @@
     }
   ],
   "luz": {
-    "valor": [
-      "sol_pleno",
-      "meia_sombra",
-      "sombra"
-    ],
-    "citacoes": [
-      {
-        "fonte_id": "filippon-2009-caraguata",
-        "local": "p. 85 impressa (PDF p. 97): 17 moradores dizem que prefere mato fechado e 1, pleno sol; as plantas sob árvores são mais vigorosas; as do sol se desenvolvem, mas ficam menores, amareladas e às vezes queimadas"
-      },
-      {
-        "fonte_id": "rb-00169754-bromelia-antiacantha",
-        "local": "etiqueta de coleta: sobre rocha, sol pleno (habitat; não é recomendação de cultivo)"
-      },
-      {
-        "fonte_id": "rb-00168128-bromelia-antiacantha",
-        "local": "etiqueta de coleta: na areia, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
-      },
-      {
-        "fonte_id": "rb-00637273-bromelia-antiacantha",
-        "local": "etiqueta de coleta: semi-heliófila (de sol parcial) (habitat; não é recomendação de cultivo)"
-      },
-      {
-        "fonte_id": "rb-00637263-bromelia-antiacantha",
-        "local": "etiqueta de coleta: semi-ciófila (de meia-sombra), em frente ao bromeliário científico"
-      },
-      {
-        "fonte_id": "vies-65484-bromelia-antiacantha",
-        "local": "etiqueta de coleta: ciófila (de sombra), população densa no sub-bosque (habitat; não é recomendação de cultivo)"
-      },
-      {
-        "fonte_id": "rb-00514398-bromelia-antiacantha",
-        "local": "etiqueta de coleta: esciófila (de sombra), frequente no sub-bosque (habitat; não é recomendação de cultivo)"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "rega": {
     "valor": null,
@@ -302,11 +269,14 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Plante longe de passagens e use luvas no manejo. As folhas têm muitos espinhos nas margens, uns voltados para baixo e outros para cima."
+        "texto": "As folhas têm muitos espinhos nas margens, uns voltados para baixo e outros para cima."
       },
       {
         "tipo": "outro",
-        "texto": "Comido cru, o fruto pode irritar de leve a boca e os lábios. Quando ele é assado ou cozido, o efeito some."
+        "texto": "Comido cru, o fruto pode irritar de leve a boca e os lábios. Quando ele é assado ou cozido, o efeito some.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "outro",
@@ -335,7 +305,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão independente (22/12/2026). Conferidos no texto: PFF p. 568-575 (porte 2 m, hábitat em solos muito úmidos, espinhos, floração dez.–jan./início fev., frutificação fev.–jun., ornitofilia e Leucochloris albicollis, propagação por sementes e brotos laterais); Embrapa Pampa p. 118 impressa (cultivo em jardins e cerca viva, margens espinescentes); cartilha UFRGS p. 2, lida por OCR (cresce rapidamente, flores dez.–jan., frutos fev.–jun., leve irritação na boca com fruto cru, beija-flores, espinhos opostos); TCC Nasser/UFFS (germinação por sementes favorecida pela luz); SP Cidade Amiga da Fauna (atrai aves); ASPCA (cães e gatos) e MSD conferidos hoje: Bromeliaceae só na lista de não tóxicas da ASPCA, ausente da tabela MSD; as 5 fotos mostram a planta. Mudança: alerta de espinhos reescrito sem 'em gancho' (nenhuma fonte diz isso; PFF e cartilha dizem espinhos voltados para baixo e para cima) e touceiras com citação extra do TCC Nasser (PDF p. 15-16). Sem fonte de cultivo para luz e rega: tese de Souza (UFRGS 2019, cultivo ex situ) em core.ac.uk/lume.ufrgs.br bloqueada (403/anti-robô) e a busca web só trouxe sites de jornal/loja; a ficha não fica curada. DIVERGENTE: porte_m — PFF p. 568 (Reitz 1983) dá 2 m de altura na natureza; o TCC Nasser (PDF p. 15) cita Lorenzi & Matos (2008) com 40–90 cm e Reitz/Dettke com 2–3 m; mantido 2 m (PFF), sem fonte de cultivo. DIVERGENTE: floracao_meses — PFF (p. 569-570) estende até início de fevereiro; Embrapa Pampa (p. 118) diz que floresce e frutifica ao longo do ano; mantido dez.–jan. (PFF + cartilha). solo 'úmido' vem do hábitat natural (PFF), não de fonte de cultivo. propagacao: semente em PFF e Nasser; divisão (brotos laterais) só na PFF. Nomes populares nas fontes: banana-do-mato, caraguatá, bananinha-de-macaco (PFF p. 568); bananinha-do-mato (Embrapa Pampa; cartilha); gravatá, caraguatá, pacová (cartilha); gravatá-do-campo (SP p. 96). Não consta em ameacadas.csv; a PFF (p. 575) diz que parece estar em bom estado de conservação. Nenhum registro de invasora encontrado.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/762537244, escolhida a olho entre as da ficha.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: o fruto cru desta espécie irrita a boca e os lábios (ufrgs-cartilha-bananinha-do-mato, já citada nos alertas), e em outra do gênero, Bromelia pinguin, o suco do fruto queima a pele e os lábios, com cristais de oxalato de cálcio e enzima (bodd-bromeliaceae, trecho visto na busca). Mesmo critério de gravateiro e macambira. | Resgate (23/12/2026): luz sem_dados → sol_pleno, meia_sombra e sombra: Filippon 2009 (UFSC) e etiquetas de herbário, duas ou mais para cada valor. DIVERGENTE: luz — Filippon diz que vai melhor sob árvores e que ao sol fica menor e amarelada; as etiquetas da restinga dizem heliófila e as da mata, ciófila. Continua NÃO curada: falta rega (nada em Filippon 2009; a tese de cultivo ex situ da UFRGS segue bloqueada). | Completar (28/12/2026): abelhas, aves (corrigido). | Completar (28/12/2026): raiz_tipo.",
+  "revisao_notas": "revisão independente (22/12/2026). Conferidos no texto: PFF p. 568-575 (porte 2 m, hábitat em solos muito úmidos, espinhos, floração dez.–jan./início fev., frutificação fev.–jun., ornitofilia e Leucochloris albicollis, propagação por sementes e brotos laterais); Embrapa Pampa p. 118 impressa (cultivo em jardins e cerca viva, margens espinescentes); cartilha UFRGS p. 2, lida por OCR (cresce rapidamente, flores dez.–jan., frutos fev.–jun., leve irritação na boca com fruto cru, beija-flores, espinhos opostos); TCC Nasser/UFFS (germinação por sementes favorecida pela luz); SP Cidade Amiga da Fauna (atrai aves); ASPCA (cães e gatos) e MSD conferidos hoje: Bromeliaceae só na lista de não tóxicas da ASPCA, ausente da tabela MSD; as 5 fotos mostram a planta. Mudança: alerta de espinhos reescrito sem 'em gancho' (nenhuma fonte diz isso; PFF e cartilha dizem espinhos voltados para baixo e para cima) e touceiras com citação extra do TCC Nasser (PDF p. 15-16). Sem fonte de cultivo para luz e rega: tese de Souza (UFRGS 2019, cultivo ex situ) em core.ac.uk/lume.ufrgs.br bloqueada (403/anti-robô) e a busca web só trouxe sites de jornal/loja; a ficha não fica curada. DIVERGENTE: porte_m — PFF p. 568 (Reitz 1983) dá 2 m de altura na natureza; o TCC Nasser (PDF p. 15) cita Lorenzi & Matos (2008) com 40–90 cm e Reitz/Dettke com 2–3 m; mantido 2 m (PFF), sem fonte de cultivo. DIVERGENTE: floracao_meses — PFF (p. 569-570) estende até início de fevereiro; Embrapa Pampa (p. 118) diz que floresce e frutifica ao longo do ano; mantido dez.–jan. (PFF + cartilha). solo 'úmido' vem do hábitat natural (PFF), não de fonte de cultivo. propagacao: semente em PFF e Nasser; divisão (brotos laterais) só na PFF. Nomes populares nas fontes: banana-do-mato, caraguatá, bananinha-de-macaco (PFF p. 568); bananinha-do-mato (Embrapa Pampa; cartilha); gravatá, caraguatá, pacová (cartilha); gravatá-do-campo (SP p. 96). Não consta em ameacadas.csv; a PFF (p. 575) diz que parece estar em bom estado de conservação. Nenhum registro de invasora encontrado.\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/762537244, escolhida a olho entre as da ficha.\nFichas parentes (23/12/2026): pets sem_relatos → sem_dados: o fruto cru desta espécie irrita a boca e os lábios (ufrgs-cartilha-bananinha-do-mato, já citada nos alertas), e em outra do gênero, Bromelia pinguin, o suco do fruto queima a pele e os lábios, com cristais de oxalato de cálcio e enzima (bodd-bromeliaceae, trecho visto na busca). Mesmo critério de gravateiro e macambira. | Resgate (23/12/2026): luz sem_dados → sol_pleno, meia_sombra e sombra: Filippon 2009 (UFSC) e etiquetas de herbário, duas ou mais para cada valor. DIVERGENTE: luz — Filippon diz que vai melhor sob árvores e que ao sol fica menor e amarelada; as etiquetas da restinga dizem heliófila e as da mata, ciófila. Continua NÃO curada: falta rega (nada em Filippon 2009; a tese de cultivo ex situ da UFRGS segue bloqueada). | Completar (28/12/2026): abelhas, aves (corrigido). | Completar (28/12/2026): raiz_tipo. | Revisão antes de ir ao ar (28/12/2026): MUDOU: luz de sol_pleno, meia_sombra e sombra para sem_dados. Motivo: nenhuma fonte é de cultivo. As etiquetas do GBIF têm peso parecido (cerca de 10 coletores de sol, 6 de meia-sombra e 8 de sombra), e nesse caso a regra manda sem_dados. Filippon 2009 traz a opinião de moradores e o que se vê em plantas do mato (17 dizem que prefere mato fechado, 1 diz pleno sol); o PDF da UFSC não abriu em 28/12/2026 para reler. Buscas em português, espanhol e inglês (jardins botânicos, extensão rural, Useful Tropical Plants, que diz \"Not known\" para o cultivo) não acharam fonte de cultivo. Sem luz, a ficha não vai ao ar. O alerta do fruto cru ganhou para (pessoas). Do alerta de espinhos saíram \"longe de passagens\" e \"use luvas\", conselhos que as fontes não dão. CONFERIDO na fonte: Plantas para o Futuro Sul, Embrapa Pampa e a cartilha da UFRGS (lida por OCR): porte, crescimento, cerca viva, meses, fruto comestível, espinhos e irritação na boca. FOTOS: todas abertas; na API do iNaturalist, espécie, grau de pesquisa e licença conferem. A regra mudou (REGRAS, parte 10): rega sem fonte não segura mais a ficha; o que as notas antigas dizem sobre \"não fica curada por falta de rega\" não vale mais.",
   "nomes_populares": [
     {
       "nome": "banana-do-mato",

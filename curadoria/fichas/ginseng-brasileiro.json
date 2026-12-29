@@ -238,18 +238,9 @@
     "procurado_em": "2026-12-28"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 22/12/2026: Pfaffia, Brazilian ginseng e Hebanthe ausentes; todas as Amaranthaceae listadas (Iresine herbstii, Celosia spp., Amaranthus hypochondriacus) estão na seção de plantas não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas', consultada em 22/12/2026: gênero Pfaffia e família Amaranthaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -280,13 +271,26 @@
     "procurado_em": "2026-12-28"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Não use a raiz como remédio na gravidez, na amamentação ou se tiver pressão alta, asma ou problema de coagulação. A segurança do uso ainda não está bem definida.",
+        "para": [
+          "remedio"
+        ]
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 672, Propriedades químicas e farmacológicas e Contraindicações: segurança do uso não plenamente definida; desaconselhado para hipertensos, asmáticos, pessoas com distúrbio de coagulação, na gravidez e na amamentação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão independente (22/12/2026): conferidas todas as citações — Plantas para o Futuro Centro-Oeste (PDF p. 845-855), Plantas do Pantanal (PDF p. 25), BP91 p. 17, Mattos & Salis 2004 (p. 1-4), Nicoloso et al. 2001 (p. 57-58), listas ASPCA (cães e gatos) e MSD (tabela de plantas tóxicas). Confirmados sem mudança de valor: luz, porte_m, solo, propagacao, floracao_meses, frutificacao_meses, pets, abelhas; fotos conferidas (as 5 mostram a planta, licenças cc0/cc-by do iNaturalist). Mudanças: (1) luz — acrescentada a citação de Plantas para o Futuro Sul (p. 670-671, 'a pleno sol'); continua uma_fonte, porque as três obras repetem o dado 'heliófita' de Smith & Downs 1972 e a frase de pleno sol não traz fonte própria; nenhuma fonte independente encontrada (busca Embrapa sem resultado; Vilela et al. só enraizou estacas em viveiro com 50% de sombra, o que não é recomendação de cultivo). (2) porte_m — acrescentada PF Sul p. 670 (até 2 m); continua uma_fonte, pois as duas obras compilam a mesma literatura (Vasconcelos 1986). (3) propagacao — acrescentada PF Sul p. 673 (estaquia e semente). (4) pets — corrigido o 'local' da ASPCA: a extração dizia que a única Amaranthaceae era Iresine herbstii, mas a lista também traz Celosia spp. e Amaranthus hypochondriacus, todas na seção não tóxica; Pfaffia ausente das duas listas, então sem_relatos se mantém. Abelhas: o BP91 compila Pott & Pott 1994 (marcador 'c'), por isso uma_fonte está certo. Rega: segue sem_dados (hidrófita de beira de rio, mas PFCO p. 851 só manda irrigar em estiagem prolongada; nenhuma fonte diz quanto regar no jardim) — por isso a ficha NÃO fica 'curada' (erva exige luz + rega). DIVERGENTE: porte_m — PFCO e PF Sul até 2,0 m (descrição botânica, natureza); Plantas do Pantanal 0,5-2,5 m; Nicoloso: ramos de 80-140 cm em plantas de 2 anos no Jardim Botânico da UFSM; nenhum manual de cultivo/paisagismo dá altura. DIVERGENTE: solo — PFCO (Marchioretto 2008) dá solos arenosos úmidos; Plantas do Pantanal diz argilosos ricos em cálcio e matéria orgânica, pouco frequente em arenosos; ficaram só 'úmido' e 'rico em matéria orgânica'. Tipo: Flora do Brasil dá Erva/Subarbusto; Plantas do Pantanal 'erva perene'; PFCO 'arbusto semi-lenhoso' — mantido erva. Conservação: não consta em ameacadas.csv (só P. argyrea EN e P. minarum VU); PF Sul p. 674 diz que a coleta predatória de raízes reduz populações e que a espécie entrou na lista de prioritárias para conservação (Vieira et al. 2002) — não é a Portaria MMA, por isso sem alerta. Sem registro de invasora encontrado. PF Sul p. 672: exposição prolongada ao pó da raiz pode causar asma — risco do uso medicinal/processamento, não de jardim; sem alerta. PFCO p. 847: raízes de outras espécies (Hebanthe eriantha, P. tuberosa etc.) são vendidas como P. glomerata. Outros dados não usados: inverno perde folhas e para de crescer (PFCO p. 848); sobrevive ao fogo e rebrota (Pantanal p. 25; PFCO p. 849); crescimento inicial lento e depois rápido (Pantanal), mudas estioladas com 70 cm aos 60 dias (Mattos & Salis) — crescimento deixado sem_dados. Pico de floração em fevereiro em Corumbá (Mattos & Salis). Nome popular: 'ginseng-brasileiro' (PFCO, PF Sul, Nicoloso, catálogo); no Pantanal 'ginseng-do-pantanal'. | Completar (28/12/2026): crescimento. | Completar (28/12/2026): raiz_tipo, raiz_texto.",
+  "revisao_notas": "revisão independente (22/12/2026): conferidas todas as citações — Plantas para o Futuro Centro-Oeste (PDF p. 845-855), Plantas do Pantanal (PDF p. 25), BP91 p. 17, Mattos & Salis 2004 (p. 1-4), Nicoloso et al. 2001 (p. 57-58), listas ASPCA (cães e gatos) e MSD (tabela de plantas tóxicas). Confirmados sem mudança de valor: luz, porte_m, solo, propagacao, floracao_meses, frutificacao_meses, pets, abelhas; fotos conferidas (as 5 mostram a planta, licenças cc0/cc-by do iNaturalist). Mudanças: (1) luz — acrescentada a citação de Plantas para o Futuro Sul (p. 670-671, 'a pleno sol'); continua uma_fonte, porque as três obras repetem o dado 'heliófita' de Smith & Downs 1972 e a frase de pleno sol não traz fonte própria; nenhuma fonte independente encontrada (busca Embrapa sem resultado; Vilela et al. só enraizou estacas em viveiro com 50% de sombra, o que não é recomendação de cultivo). (2) porte_m — acrescentada PF Sul p. 670 (até 2 m); continua uma_fonte, pois as duas obras compilam a mesma literatura (Vasconcelos 1986). (3) propagacao — acrescentada PF Sul p. 673 (estaquia e semente). (4) pets — corrigido o 'local' da ASPCA: a extração dizia que a única Amaranthaceae era Iresine herbstii, mas a lista também traz Celosia spp. e Amaranthus hypochondriacus, todas na seção não tóxica; Pfaffia ausente das duas listas, então sem_relatos se mantém. Abelhas: o BP91 compila Pott & Pott 1994 (marcador 'c'), por isso uma_fonte está certo. Rega: segue sem_dados (hidrófita de beira de rio, mas PFCO p. 851 só manda irrigar em estiagem prolongada; nenhuma fonte diz quanto regar no jardim) — por isso a ficha NÃO fica 'curada' (erva exige luz + rega). DIVERGENTE: porte_m — PFCO e PF Sul até 2,0 m (descrição botânica, natureza); Plantas do Pantanal 0,5-2,5 m; Nicoloso: ramos de 80-140 cm em plantas de 2 anos no Jardim Botânico da UFSM; nenhum manual de cultivo/paisagismo dá altura. DIVERGENTE: solo — PFCO (Marchioretto 2008) dá solos arenosos úmidos; Plantas do Pantanal diz argilosos ricos em cálcio e matéria orgânica, pouco frequente em arenosos; ficaram só 'úmido' e 'rico em matéria orgânica'. Tipo: Flora do Brasil dá Erva/Subarbusto; Plantas do Pantanal 'erva perene'; PFCO 'arbusto semi-lenhoso' — mantido erva. Conservação: não consta em ameacadas.csv (só P. argyrea EN e P. minarum VU); PF Sul p. 674 diz que a coleta predatória de raízes reduz populações e que a espécie entrou na lista de prioritárias para conservação (Vieira et al. 2002) — não é a Portaria MMA, por isso sem alerta. Sem registro de invasora encontrado. PF Sul p. 672: exposição prolongada ao pó da raiz pode causar asma — risco do uso medicinal/processamento, não de jardim; sem alerta. PFCO p. 847: raízes de outras espécies (Hebanthe eriantha, P. tuberosa etc.) são vendidas como P. glomerata. Outros dados não usados: inverno perde folhas e para de crescer (PFCO p. 848); sobrevive ao fogo e rebrota (Pantanal p. 25; PFCO p. 849); crescimento inicial lento e depois rápido (Pantanal), mudas estioladas com 70 cm aos 60 dias (Mattos & Salis) — crescimento deixado sem_dados. Pico de floração em fevereiro em Corumbá (Mattos & Salis). Nome popular: 'ginseng-brasileiro' (PFCO, PF Sul, Nicoloso, catálogo); no Pantanal 'ginseng-do-pantanal'. | Completar (28/12/2026): crescimento. | Completar (28/12/2026): raiz_tipo, raiz_texto. | Revisão antes de ir ao ar (28/12/2026): MUDOU: pets de sem_relatos para sem_dados. A busca achou dano em animal vivo com a própria espécie: extrato da raiz danificou os testículos de camundongos (PubMed 32869402 e 30605740), causou perda de filhotes (37230282) e lesão no fígado (37341252); e há asma em trabalhador exposto ao pó de Pfaffia paniculata, do mesmo gênero (1955631). Lidos só os resumos. DIVERGENTE: pets — um estudo em ratos (PubMed 25500301) e um com camundongos expostos na gestação e na amamentação (31145510) não acharam efeito. ALERTA novo, para remedio, com Plantas para o Futuro Sul p. 672. CONFERIDO na fonte: luz (Plantas para o Futuro Sul p. 670-671: prefere clima de 20 a 30 °C, a pleno sol), porte, solo, meses e nome. FOTOS: todas abertas; na API do iNaturalist, espécie, grau de pesquisa e licença conferem. A regra mudou (REGRAS, parte 10): rega sem fonte não segura mais a ficha; o que as notas antigas dizem sobre \"não fica curada por falta de rega\" não vale mais.",
   "raiz_tipo": {
     "valor": [
       "tuberosa"

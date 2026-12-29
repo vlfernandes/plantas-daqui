@@ -68,13 +68,24 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno",
-      "meia_sombra"
+      "sol_pleno"
     ],
     "citacoes": [
       {
+        "fonte_id": "rb-01607781-tacinga-inamoena",
+        "local": "etiqueta de coleta: planta heliófila (de sol) (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "hvasf-7562-tacinga-inamoena",
+        "local": "etiqueta de coleta: sobre pedra, no sol (habitat; não é recomendação de cultivo)"
+      },
+      {
+        "fonte_id": "r-010022180-tacinga-inamoena",
+        "local": "etiqueta de coleta: sobre pedra, em sol pleno (habitat; não é recomendação de cultivo)"
+      },
+      {
         "fonte_id": "embrapa-ornamentais-caatinga",
-        "local": "p. 102 do PDF (p. 101 impressa), Quipá: encontrado à meia sombra ou exposto à luz intensa"
+        "local": "p. 102 do PDF (p. 101 impressa), Quipá: na Caatinga, encontrado exposto à luz intensa ou à meia-sombra (habitat; não é recomendação de cultivo)"
       }
     ],
     "confianca": "uma_fonte"
@@ -221,18 +232,9 @@
     "confianca": "uma_fonte"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães e para gatos, conferidas em 21/12/2026: Tacinga ausente; Opuntia ('Tree Cactus', gênero do sinônimo Opuntia inamoena) aparece só na lista de NÃO tóxicas; o único 'cactus' tóxico é o pencil cactus (Euphorbia tirucalli)"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' (Abrus a Zamia), consultada em 21/12/2026: Tacinga, Opuntia e Cactaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": [
@@ -307,11 +309,17 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Mexa sempre com luvas. A planta não tem espinhos grandes, mas é coberta de tufos de pelinhos (gloquídios) que se soltam fácil, grudam na pele, irritam e são difíceis de tirar."
+        "texto": "Evite encostar na planta. Ela não tem espinhos grandes, mas é coberta de tufos de pelinhos (gloquídios) que se soltam fácil, grudam na pele, irritam e são difíceis de tirar.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "outro",
-        "texto": "Plante longe de onde cães, gatos ou crianças brincam. Os pelinhos da planta já machucaram olhos e boca de cabras e ovelhas que a pastaram."
+        "texto": "Não deixe bichos comerem a planta. Os pelinhos já machucaram os olhos e a boca de cabras e ovelhas que a pastaram.",
+        "para": [
+          "pets"
+        ]
       },
       {
         "tipo": "outro",
@@ -336,7 +344,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão independente (21/12/2026). CONFIRMADO nas fontes: luz (Embrapa p. 102 do PDF: meia sombra ou luz intensa); vaso_ou_chao (Embrapa: vaso; Gonzaga 2025: canteiro 24 do Cactário do JBRJ desde 2016); porte_m, solo, propagacao, frutificacao_meses (Costa 2021, p. 19, 20, 22-23, 45, 49-50); frutifera (Souza 2007: polpa e pericarpo comestíveis, adequado in natura; frutos maduros colhidos em ago, out e jan); abelhas, borboletas e aves (Costa Tab. 7; Gonzaga Table 1; Blanco 2016 Table 1 via Europe PMC: 3/75 e 1/43 amostras, e 0 de 4 sementes viáveis); pets (listas ASPCA cães e gatos e MSD Vet conferidas de novo em 21/12/2026: Tacinga ausente, Opuntia só na lista de não tóxicas da ASPCA, MSD sem Tacinga/Opuntia/Cactaceae); 5 fotos conferidas pela API do iNaturalist (observações 179543546 e 172738703, taxon Tacinga inamoena, cc-by) e visualmente (todas mostram a planta; as 4 de Joey Santore mostram raquetes amareladas/enrugadas, provavelmente pela seca). MUDANÇAS: (1) floracao_meses 8-12 -> 8-12 + 1-2, porque Costa 2021 p. 45 registra floração na área I de setembro até o fim do acompanhamento (fev/2020); (2) alertas: removida a citação de Gonzaga 2025 — o trecho fala de gloquídios no pericarpelo da flor, comida por lagartos, não do fruto para consumo humano; acrescentada fonte nova pequeno-2021-lesoes-tacinga-ovinos-caprinos (dissertação UFPB, Ciência Animal), que confirma os gloquídios e relata dois surtos de lesões nos olhos e na boca de cabras e ovelhas que pastavam o quipá (lesão mecânica, não toxicidade); acrescentado alerta sobre animais; texto do alerta de frutos ajustado a Souza 2007 (lavar e esfregar); (3) resumo: tirado durante boa parte do ano (na natureza flora ~ago-fev, no JBRJ só fim de jul-set) e incluídas borboletas. pets mantido sem_relatos pela regra (as duas listas conferidas; nenhuma fonte fala de toxicidade), MAS atenção: Pequeno 2021 mostra que os gloquídios machucam animais que mordem a planta — o alerta cobre isso; se o filtro seguro_pets for entendido como seguro em sentido amplo, considerar rebaixar para sem_dados. DIVERGENTE: porte_m — Costa 2021 (citando Quirino & Machado) dá altura média 0,3-0,8 m; Pequeno 2021 (citando Andrade Lima 1989 e Taylor & Zappi 2004) dá 0,2-1,0 m; ambos na natureza, nenhuma fonte de cultivo dá número; mantido 0,8 (Embrapa só diz pequeno porte). Observação: Gonzaga 2025 diz que Costa 2021 registrou floração o ano todo na Paraíba, mas Costa (p. 45) só registra frutificação o ano todo — leitura equivocada de Gonzaga, não usada. rega continua sem_dados: busca na web (INSA cultivo de cactos — genérico para cactos; Embrapa BP 204 — Tacinga subcylindrica in vitro; notícia do JBRJ — sem dados de cultivo; só enciclopédias amadoras/lojas falam de rega, não usadas), por isso a ficha NÃO fica curada. Não é invasora (nenhuma fonte encontrada) nem ameaçada (ameacadas.csv e Portaria MMA 1783/2026: só Tacinga braunii). iNaturalist com o nome aceito, sem sinônimo.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/123312475, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Completar (28/12/2026): aves (corrigido), floracao_meses (corrigido).",
+  "revisao_notas": "revisão independente (21/12/2026). CONFIRMADO nas fontes: luz (Embrapa p. 102 do PDF: meia sombra ou luz intensa); vaso_ou_chao (Embrapa: vaso; Gonzaga 2025: canteiro 24 do Cactário do JBRJ desde 2016); porte_m, solo, propagacao, frutificacao_meses (Costa 2021, p. 19, 20, 22-23, 45, 49-50); frutifera (Souza 2007: polpa e pericarpo comestíveis, adequado in natura; frutos maduros colhidos em ago, out e jan); abelhas, borboletas e aves (Costa Tab. 7; Gonzaga Table 1; Blanco 2016 Table 1 via Europe PMC: 3/75 e 1/43 amostras, e 0 de 4 sementes viáveis); pets (listas ASPCA cães e gatos e MSD Vet conferidas de novo em 21/12/2026: Tacinga ausente, Opuntia só na lista de não tóxicas da ASPCA, MSD sem Tacinga/Opuntia/Cactaceae); 5 fotos conferidas pela API do iNaturalist (observações 179543546 e 172738703, taxon Tacinga inamoena, cc-by) e visualmente (todas mostram a planta; as 4 de Joey Santore mostram raquetes amareladas/enrugadas, provavelmente pela seca). MUDANÇAS: (1) floracao_meses 8-12 -> 8-12 + 1-2, porque Costa 2021 p. 45 registra floração na área I de setembro até o fim do acompanhamento (fev/2020); (2) alertas: removida a citação de Gonzaga 2025 — o trecho fala de gloquídios no pericarpelo da flor, comida por lagartos, não do fruto para consumo humano; acrescentada fonte nova pequeno-2021-lesoes-tacinga-ovinos-caprinos (dissertação UFPB, Ciência Animal), que confirma os gloquídios e relata dois surtos de lesões nos olhos e na boca de cabras e ovelhas que pastavam o quipá (lesão mecânica, não toxicidade); acrescentado alerta sobre animais; texto do alerta de frutos ajustado a Souza 2007 (lavar e esfregar); (3) resumo: tirado durante boa parte do ano (na natureza flora ~ago-fev, no JBRJ só fim de jul-set) e incluídas borboletas. pets mantido sem_relatos pela regra (as duas listas conferidas; nenhuma fonte fala de toxicidade), MAS atenção: Pequeno 2021 mostra que os gloquídios machucam animais que mordem a planta — o alerta cobre isso; se o filtro seguro_pets for entendido como seguro em sentido amplo, considerar rebaixar para sem_dados. DIVERGENTE: porte_m — Costa 2021 (citando Quirino & Machado) dá altura média 0,3-0,8 m; Pequeno 2021 (citando Andrade Lima 1989 e Taylor & Zappi 2004) dá 0,2-1,0 m; ambos na natureza, nenhuma fonte de cultivo dá número; mantido 0,8 (Embrapa só diz pequeno porte). Observação: Gonzaga 2025 diz que Costa 2021 registrou floração o ano todo na Paraíba, mas Costa (p. 45) só registra frutificação o ano todo — leitura equivocada de Gonzaga, não usada. rega continua sem_dados: busca na web (INSA cultivo de cactos — genérico para cactos; Embrapa BP 204 — Tacinga subcylindrica in vitro; notícia do JBRJ — sem dados de cultivo; só enciclopédias amadoras/lojas falam de rega, não usadas), por isso a ficha NÃO fica curada. Não é invasora (nenhuma fonte encontrada) nem ameaçada (ameacadas.csv e Portaria MMA 1783/2026: só Tacinga braunii). iNaturalist com o nome aceito, sem sinônimo.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/123312475, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Completar (28/12/2026): aves (corrigido), floracao_meses (corrigido). | Revisão antes de ir ao ar (28/12/2026): MUDOU: luz de sol_pleno e meia_sombra para sol_pleno. A frase da Embrapa (à meia-sombra ou exposto à luz intensa) diz onde a planta ocorre, não como cultivar. O sol se sustenta por etiquetas de três coletores diferentes (Martinelli, Fontana e Couto), como a regra pede; contra, há uma etiqueta de sombra (Rocha 342). DIVERGENTE: luz — a Embrapa também cita meia-sombra. MUDOU: pets de sem_relatos para sem_dados, porque um alerta da ficha cita risco para bichos: dois surtos de lesões nos olhos e na boca de cabras e ovelhas, com uma ovelha sacrificada (Pequeno 2021), e gloquídios de Opuntia, gênero vizinho, em três cães e um gato (PubMed 31544314). DIVERGENTE: pets — a ASPCA dá Opuntia como não tóxica (o dano é dos pelinhos, não de veneno). ALERTAS: ganharam para (pessoas, no que irrita a pele; pets, no dos bichos); saiu \"use luvas\", conselho que a fonte não dá; o dos bichos perdeu o conselho sobre cães, gatos e crianças, que a fonte não dá, e ficou com o que ela conta. CONFERIDO na fonte: vaso, fruto comestível (Souza 2007), alertas e nome. FOTOS: todas abertas; na API do iNaturalist, espécie, grau de pesquisa e licença conferem. A regra mudou (REGRAS, parte 10): rega sem fonte não segura mais a ficha; o que as notas antigas dizem sobre \"não fica curada por falta de rega\" não vale mais.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],
