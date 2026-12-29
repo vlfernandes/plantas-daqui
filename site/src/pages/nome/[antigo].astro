@@ -1,0 +1,33 @@
+---
+// Página de nome que já esteve no ar e hoje é nome de uma planta só: leva à ficha dela.
+import enderecos from '../../../dados/enderecos-nomes.json';
+import MetaSocial from '../../components/MetaSocial.astro';
+import { maiuscula } from '../../lib/ficha';
+import { url } from '../../lib/rotas';
+
+export function getStaticPaths() {
+  return Object.entries(enderecos).map(([antigo, para]) => ({ params: { antigo }, props: { para } }));
+}
+interface Props {
+  para: { slug: string; nome: string; popular: string };
+}
+const { para } = Astro.props;
+const destino = url(`planta/${para.slug}/`);
+const completo = Astro.site ? new URL(destino, Astro.site).href : destino;
+const titulo = maiuscula(para.popular);
+const frase = `${maiuscula(para.nome)} é outro nome desta planta: ${para.popular}.`;
+---
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>{titulo} · Plantas Daqui</title>
+    <meta http-equiv="refresh" content={`0; url=${destino}`} />
+    <link rel="canonical" href={completo} />
+    <meta name="robots" content="noindex" />
+    <MetaSocial titulo={titulo} descricao={frase} endereco={Astro.site && completo} />
+  </head>
+  <body>
+    <p>{frase} <a href={destino}>Abrir a página</a>.</p>
+  </body>
+</html>

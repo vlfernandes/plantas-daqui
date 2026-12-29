@@ -1,6 +1,6 @@
 import pytest
 
-from nativas.nomes_divididos import montar_nome
+from nativas.nomes_divididos import enderecos_retirados, montar_nome
 
 FLORA = {"titulo": "Flora e Funga do Brasil", "url": "https://floradobrasil.jbrj.gov.br/"}
 COLETADOS = {"fontes": {"flora": {"titulo": "Flora (sinônimos)", "url": "https://f.br"},
@@ -48,3 +48,13 @@ def test_na_ficha_o_nome_principal_vem_na_frente_e_o_cientifico_nao_vira_popular
 def test_nome_de_poucas_especies_e_erro():
     with pytest.raises(ValueError):
         montar_nome("ingá", [esp(1, ["ingá"]), esp(2, ["ingá"])], COLETADOS, {}, [], minimo=2)
+
+
+def test_nome_retirado_leva_a_ficha_e_nao_pode_voltar_a_lista(tmp_path):
+    fichas = [{"slug": "banana-de-macaco", "popular": "guaimbê"}]
+    assert enderecos_retirados({"guembé": "banana-de-macaco"}, ["ingá"], fichas) == {
+        "guembe": {"slug": "banana-de-macaco", "nome": "guembé", "popular": "guaimbê"}}
+    with pytest.raises(ValueError):
+        enderecos_retirados({"ingá": "banana-de-macaco"}, ["ingá"], fichas)
+    with pytest.raises(ValueError):
+        enderecos_retirados({"guembé": "nao-existe"}, ["ingá"], fichas)

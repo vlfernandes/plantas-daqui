@@ -61,6 +61,16 @@ def montar_nome(nome: str, catalogo: list[dict], coletados: dict, fichas: dict[i
     return {"slug": _chave(nome).replace(" ", "-"), "nome": nome, "especies": especies}
 
 
+def enderecos_retirados(retirados: dict[str, str], divididos: list[str], fichas: list[dict]) -> dict[str, dict]:
+    """Página de nome que já esteve no ar e perdeu o motivo (o nome é de uma planta só): o endereço leva à ficha."""
+    por_slug, saida = {f["slug"]: f for f in fichas}, {}
+    for nome, slug in retirados.items():
+        if slug not in por_slug or _chave(nome) in map(_chave, divididos):
+            raise ValueError(f"nomes-retirados: {nome}: sem ficha no ar, ou ainda em nomes-divididos")
+        saida[_chave(nome).replace(" ", "-")] = {"slug": slug, "nome": nome, "popular": por_slug[slug]["popular"]}
+    return saida
+
+
 def exportar_nomes(curadoria: Path, db: Path, coletados: dict, saida: Path) -> int:
     """Precisa do catálogo, das fichas e de fontes.json já exportados em `saida`."""
     ler = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))  # noqa: E731
@@ -74,10 +84,12 @@ def exportar_nomes(curadoria: Path, db: Path, coletados: dict, saida: Path) -> i
         for k in {_chave(n) for n in ([*f["nomes"], f["popular"]] if f else e["populares"])}:
             por_chave.setdefault(k, []).append(e)
     fontes = ler(saida / "fontes.json")
-    nomes = [montar_nome(n, por_chave.get(_chave(n), []), coletados, fichas, fontes)
-             for n in ler(Path(curadoria) / "nomes-divididos.json")]
+    divididos = ler(Path(curadoria) / "nomes-divididos.json")
+    nomes = [montar_nome(n, por_chave.get(_chave(n), []), coletados, fichas, fontes) for n in divididos]
     nomes.sort(key=lambda n: n["slug"])
     if len({n["slug"] for n in nomes}) != len(nomes):
         raise ValueError("nomes-divididos: nome repetido")
+    retirados = enderecos_retirados(ler(Path(curadoria) / "nomes-retirados.json"), divididos, list(fichas.values()))
+    (saida / "enderecos-nomes.json").write_text(json.dumps(retirados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (saida / "nomes.json").write_text(json.dumps(nomes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return len(nomes)

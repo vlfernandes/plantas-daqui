@@ -8,11 +8,17 @@
     {
      "fonte_id": "bolfor-guia-dendrologica-1-2003",
      "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 388 (impressa 386), Tronco: sem sapopemas ou, quando há, pouco desenvolvidas"
     }
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste cilíndrico a cónico, con aletones pequeños de hasta 60 cm de alto",
-   "nota": "Sapopema em árvore vale precisa_de_espaco (REGRAS, 5). A fonte descreve a árvore na natureza, na Bolívia, e não fala de calçada nem de dano. Não briga com o guia de pastagens da Embrapa, que só conta raiz à mostra debaixo da copa."
+   "nota": "A fonte não fala de calçada nem de dano. DIVERGENTE: raiz — a Embrapa v1 (PDF p. 388) diz que o tronco não tem sapopemas ou as tem pouco desenvolvidas; o guia da Bolívia descreve pequenas, de até 60 cm.",
+   "revisao": "corrigida",
+   "motivo": "Faltava a Embrapa v1, que diz que a sapopema pode faltar. O valor fica, como na garapa (\"às vezes forma sapopemas\"); uma_fonte, porque a Embrapa só apoia em parte."
   },
   {
    "slug": "cedro",
@@ -24,11 +30,17 @@
     {
      "fonte_id": "bolfor-guia-dendrologica-1-2003",
      "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 388 (impressa 386), Tronco: sem sapopemas ou, quando há, pouco desenvolvidas"
     }
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste cilíndrico a cónico, con aletones pequeños de hasta 60 cm de alto",
-   "nota": "Mesma descrição usada no campo raiz."
+   "nota": "Mesma descrição usada no campo raiz.",
+   "revisao": "corrigida",
+   "motivo": "Somada a Embrapa v1, que admite sapopema pouco desenvolvida."
   },
   {
    "slug": "abrico-de-macaco",
@@ -42,21 +54,29 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "El fuste recto, cilíndrico, con aletones pequeños de hasta 60 cm de altura",
-   "nota": "Sapopema em árvore vale precisa_de_espaco (REGRAS, 5). A fonte descreve a árvore na natureza, na Bolívia, e não fala de calçada nem de dano."
+   "nota": "A fonte não fala de calçada nem de dano. DIVERGENTE: raiz — o guia da Bolívia descreve pequenas sapopemas, de até 60 cm; o Jardim Botânico de Nova York (Mori e Prance) diz que a árvore não tem sapopemas. Ficou o valor mais cauteloso.",
+   "revisao": "corrigida",
+   "motivo": "Faltava a fonte contrária: o Jardim Botânico de Nova York diz que a árvore não tem sapopemas. Pela parte 2, fica o mais cauteloso, com DIVERGENTE."
   },
   {
    "slug": "abrico-de-macaco",
    "campo": "raiz_texto",
-   "valor": "Forma pequenas sapopemas (raízes em forma de tábua) na base do tronco, de até 60 cm de altura.",
+   "valor": "As fontes discordam. Um guia da Bolívia descreve pequenas sapopemas (raízes em forma de tábua) na base do tronco, de até 60 cm de altura. O Jardim Botânico de Nova York diz que a árvore não forma sapopemas.",
    "citacoes": [
     {
      "fonte_id": "bolfor-guia-dendrologica-2-2003",
      "local": "PDF p. 185 (impressa 178), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
+    {
+     "fonte_id": "nybg-lecythidaceae-couroupita-guianensis",
+     "local": "Description (Mori e Prance): árvore de até 35 m, sem sapopemas (\"unbuttressed\")"
     }
    ],
    "confianca": "uma_fonte",
    "trecho": "El fuste recto, cilíndrico, con aletones pequeños de hasta 60 cm de altura",
-   "nota": "Mesma descrição usada no campo raiz."
+   "nota": "Ver a divergência no campo raiz.",
+   "revisao": "corrigida",
+   "motivo": "O texto dava como certo o que outra fonte nega."
   },
   {
    "slug": "marizeiro",
@@ -70,7 +90,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste acanalado desde la base, presenta pequeños aletones de distribución irregular",
-   "nota": "Sapopema em árvore vale precisa_de_espaco (REGRAS, 5). A fonte descreve a árvore na natureza, na Bolívia, e não fala de calçada nem de dano. Sinônimo conferido no GBIF em 29/12/2026: Geoffroea striata → Geoffroea spinosa."
+   "nota": "Sapopema em árvore vale precisa_de_espaco (REGRAS, 5). A fonte descreve a árvore na natureza, na Bolívia, e não fala de calçada nem de dano. Sinônimo conferido no GBIF em 29/12/2026: Geoffroea striata → Geoffroea spinosa.",
+   "revisao": "aprovada",
+   "motivo": "Sinônimo conferido na Flora do Brasil (data/raw/flora, táxon 105107: Geoffroea striata, sinônimo de G. spinosa) e no Kew."
   },
   {
    "slug": "marizeiro",
@@ -86,7 +108,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste acanalado desde la base, presenta pequeños aletones de distribución irregular",
-   "nota": "Mesma descrição usada no campo raiz."
+   "nota": "Mesma descrição usada no campo raiz.",
+   "revisao": "aprovada",
+   "motivo": "Sinônimo conferido na Flora do Brasil (data/raw/flora, táxon 105107: Geoffroea striata, sinônimo de G. spinosa) e no Kew."
   },
   {
    "slug": "marizeiro",
@@ -100,7 +124,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste acanalado desde la base, presenta pequeños aletones de distribución irregular",
-   "nota": "Mesma descrição usada no campo raiz."
+   "nota": "Mesma descrição usada no campo raiz.",
+   "revisao": "aprovada",
+   "motivo": "Sinônimo conferido na Flora do Brasil (data/raw/flora, táxon 105107: Geoffroea striata, sinônimo de G. spinosa) e no Kew."
   },
   {
    "slug": "ipe-felpudo",
@@ -114,7 +140,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste recto y cilíndrico con aletones poco evidentes",
-   "nota": "Sapopema em árvore vale precisa_de_espaco (REGRAS, 5). A fonte descreve a árvore na natureza, na Bolívia, e não fala de calçada nem de dano. DÚVIDA para o revisor: \"poco evidentes\" é sapopema quase sem relevo; se achar fraco, recuse raiz, raiz_tipo e raiz_texto juntos."
+   "nota": "Sapopema em árvore vale precisa_de_espaco (REGRAS, 5). A fonte descreve a árvore na natureza, na Bolívia, e não fala de calçada nem de dano. DÚVIDA para o revisor: \"poco evidentes\" é sapopema quase sem relevo; se achar fraco, recuse raiz, raiz_tipo e raiz_texto juntos.",
+   "revisao": "recusada",
+   "motivo": "\"Aletones poco evidentes\" é sapopema que quase não se vê, e a Embrapa v1 (PDF p. 553) descreve o tronco reto e cilíndrico, sem sapopema. Fraco demais para pedir espaço por causa da raiz."
   },
   {
    "slug": "ipe-felpudo",
@@ -130,7 +158,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste recto y cilíndrico con aletones poco evidentes",
-   "nota": "Mesma descrição usada no campo raiz."
+   "nota": "Mesma descrição usada no campo raiz.",
+   "revisao": "recusada",
+   "motivo": "\"Aletones poco evidentes\" é sapopema que quase não se vê, e a Embrapa v1 (PDF p. 553) descreve o tronco reto e cilíndrico, sem sapopema. Fraco demais para pedir espaço por causa da raiz."
   },
   {
    "slug": "ipe-felpudo",
@@ -144,7 +174,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste recto y cilíndrico con aletones poco evidentes",
-   "nota": "Mesma descrição usada no campo raiz."
+   "nota": "Mesma descrição usada no campo raiz.",
+   "revisao": "recusada",
+   "motivo": "\"Aletones poco evidentes\" é sapopema que quase não se vê, e a Embrapa v1 (PDF p. 553) descreve o tronco reto e cilíndrico, sem sapopema. Fraco demais para pedir espaço por causa da raiz."
   },
   {
    "slug": "angico",
@@ -160,7 +192,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "tronco largo, con aletas en la base",
-   "nota": "O livro descreve a variedade cebil, no Paraguai. Só diz a forma da raiz: não muda o campo raiz."
+   "nota": "O livro descreve a variedade cebil, no Paraguai. Só diz a forma da raiz: não muda o campo raiz.",
+   "revisao": "aprovada",
+   "motivo": "Uma fonte só, da variedade cebil, que a Flora inclui na espécie. Bolfor 1 (PDF p. 64) e Embrapa v1 não falam de sapopema, nem a negam."
   },
   {
    "slug": "piuva",
@@ -176,7 +210,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste cilíndrico, aletones poco destacables",
-   "nota": "Só diz a forma da raiz: não muda o campo raiz. A ficha deixou o tipo vazio porque as fontes discordam da profundidade, e isso segue de fora."
+   "nota": "Só diz a forma da raiz: não muda o campo raiz. A ficha deixou o tipo vazio porque as fontes discordam da profundidade, e isso segue de fora.",
+   "revisao": "recusada",
+   "motivo": "Mesmo caso do ipê-felpudo: \"poco destacables\" quase não se vê, e a Embrapa v1 (PDF p. 562) descreve o tronco sem sapopema."
   },
   {
    "slug": "manduvi",
@@ -192,7 +228,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Fuste cilíndrico-cónico, recto, con aletones laminares grandes",
-   "nota": "Mesma descrição usada na segunda fonte do campo raiz."
+   "nota": "Mesma descrição usada na segunda fonte do campo raiz.",
+   "revisao": "aprovada"
   },
   {
    "slug": "jequitiba-branco",
@@ -210,7 +247,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "aletones tablares relativamente pequeños",
-   "nota": "As duas fontes concordam na sapopema e discordam do tamanho; por isso uma_fonte."
+   "nota": "As duas fontes concordam na sapopema e discordam do tamanho; por isso uma_fonte.",
+   "revisao": "aprovada"
   },
   {
    "slug": "acai-solteiro",
@@ -227,7 +265,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "En suelos arcillosos, lateríticos y profundos",
-   "nota": "Solo da planta na natureza, na Bolívia; não é orientação de plantio."
+   "nota": "Solo da planta na natureza, na Bolívia; não é orientação de plantio.",
+   "revisao": "aprovada",
+   "motivo": "Solo de habitat, dito no local; mesmo critério já aceito em mofumbo, pombeiro-vermelho e pará-pará."
   },
   {
    "slug": "seringueira",
@@ -243,7 +283,9 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Las semillas son depredadas por parabas (Ara spp.), y dispersadas por el agua",
-   "nota": "A arara destrói a semente, não a espalha. \"Paraba\" é arara na Bolívia."
+   "nota": "A arara destrói a semente, não a espalha. \"Paraba\" é arara na Bolívia.",
+   "revisao": "aprovada",
+   "motivo": "Só o gênero, dito no texto; mesmo formato já aceito na castanha-do-pará."
   },
   {
    "slug": "taruma",
@@ -257,7 +299,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Especie semidecidua, parcialmente tolerante a la sombra, de lento crecimiento",
-   "nota": "A fonte usa a palavra, falando da árvore na natureza, na Bolívia."
+   "nota": "A fonte usa a palavra, falando da árvore na natureza, na Bolívia.",
+   "revisao": "aprovada"
   }
  ],
  "nao_achado": [],
@@ -278,7 +321,8 @@
      "local": "PDF p. 43 (impressa 36), Características dendrológicas: sapopemas pouco desenvolvidas"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "garapa",
@@ -296,7 +340,8 @@
      "local": "PDF p. 20 (impressa 14), Características dendrológicas: base do tronco ondulada ou com sapopemas"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "canjerana",
@@ -314,7 +359,8 @@
      "local": "PDF p. 55 (impressa 48), Características dendrológicas: sapopemas de até 1,5 m de altura"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "jequitiba-branco",
@@ -332,7 +378,8 @@
      "local": "PDF p. 206 (impressa 200), Características dendrológicas: sapopemas relativamente pequenas"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "cedro-cheiroso",
@@ -350,7 +397,8 @@
      "local": "PDF p. 54 (impressa 48), Características dendrológicas: sapopemas grandes"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "cumaru-verdadeiro",
@@ -368,7 +416,8 @@
      "local": "PDF p. 22 (impressa 16), Características dendrológicas: sapopemas mais altas que largas"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "manduvi",
@@ -386,7 +435,8 @@
      "local": "PDF p. 168 (impressa 162), Características dendrológicas: sapopemas grandes"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "abrico-de-macaco",
@@ -407,15 +457,25 @@
      "local": "PDF p. 185 (impressa 178), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "O Jardim Botânico de Nova York diz que não há sapopema. Com fontes contrárias, tabular fica fora, como na mutamba e no anani; o raiz_texto conta os dois lados."
   },
   {
    "slug": "cedro",
    "campo": "raiz_texto",
    "problema": "O texto só fala de raiz à mostra em pasto. Se a proposta de raiz (precisa_de_espaco) entrar, o texto precisa dizer por quê. Só vale junto com ela.",
    "fonte": "bolfor-guia-dendrologica-1-2003",
-   "valor": "Um guia da Bolívia descreve pequenas sapopemas (raízes em forma de tábua) na base do tronco, de até 60 cm de altura. Em pastos do Acre e de Rondônia, a Embrapa viu poucas raízes à mostra debaixo da copa das árvores adultas.",
+   "valor": "Às vezes forma pequenas sapopemas (raízes em forma de tábua) na base do tronco. Um guia da Bolívia fala em até 60 cm de altura. Em pastos do Acre e de Rondônia, a Embrapa viu poucas raízes à mostra debaixo da copa das árvores adultas.",
    "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 388 (impressa 386), Tronco: sem sapopemas ou, quando há, pouco desenvolvidas"
+    },
+    {
+     "fonte_id": "bolfor-guia-dendrologica-1-2003",
+     "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
     {
      "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
      "local": "PDF p. 169, Cedro-rosa (Cedrela fissilis): presença de raízes superficiais sob a copa baixa; p. 108, Tabela 6"
@@ -423,13 +483,11 @@
     {
      "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
      "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
-    },
-    {
-     "fonte_id": "bolfor-guia-dendrologica-1-2003",
-     "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Texto refeito: \"às vezes\", porque a Embrapa v1 diz que a sapopema pode faltar. Entra junto com o campo raiz."
   },
   {
    "slug": "manduvi",
@@ -447,7 +505,8 @@
      "local": "PDF p. 168 (impressa 162), Características dendrológicas: sapopemas grandes"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true
   },
   {
    "slug": "mutamba",
@@ -457,23 +516,25 @@
    "valor": "precisa_de_espaco",
    "citacoes": [
     {
-     "fonte_id": "usda-sm47-guazuma-ulmifolia",
-     "local": "p. 3, usos: plantada para sombra em ruas de cidade e em volta de casas; as raízes não dão problema em espaço apertado"
-    },
-    {
      "fonte_id": "bolfor-guia-dendrologica-1-2003",
      "local": "PDF p. 56 (impressa 50), Características dendrológicas: sapopemas altas"
+    },
+    {
+     "fonte_id": "usda-sm47-guazuma-ulmifolia",
+     "local": "p. 3, Rooting Habit: árvores velhas formam pequena sapopema"
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "DÚVIDA para o revisor: o Serviço Florestal dos EUA fala do efeito em rua, e o guia da Bolívia só descreve a árvore na natureza; as duas são de fora do Brasil. Se ficar comportada, recuse também o raiz_texto. DIVERGENTE: raiz — o Serviço Florestal dos EUA diz que a raiz não dá problema em espaço apertado, com pequena sapopema só em árvore velha; o guia da Bolívia (Bolfor 2003, impressa 50) descreve sapopemas altas; Cancún diz que não há sapopema."
+   "nota": "DIVERGENTE: raiz — o Serviço Florestal dos EUA diz que a raiz não dá problema em espaço apertado e só fala em sapopema pequena, nas árvores velhas; o guia da Bolívia (PDF p. 56) descreve sapopemas altas; Cancún diz que não há sapopema. Ficou o valor mais cauteloso.",
+   "confere": true,
+   "motivo": "Aceito pela parte 2 (fontes que discordam: o mais cauteloso). A exceção da sapopema pequena não cabe: aqui outra fonte fala em sapopemas altas. Nenhuma fonte brasileira fala da raiz; calçada segue apta. Citações trocadas: a frase que nega o problema não sustenta este valor e ficou no texto e na nota."
   },
   {
    "slug": "mutamba",
    "campo": "raiz_texto",
    "problema": "Falta o que diz o guia da Bolívia: \"aletones altos\". Só vale junto com a mudança do campo raiz.",
    "fonte": "bolfor-guia-dendrologica-1-2003",
-   "valor": "As fontes discordam. O Serviço Florestal dos Estados Unidos diz que ela é plantada em ruas e perto de casas, que a raiz não dá problema em espaço apertado e que só árvores velhas formam pequenas tábuas na base do tronco. Um guia da Bolívia descreve tábuas altas.",
+   "valor": "As fontes discordam. O Serviço Florestal dos Estados Unidos diz que ela é plantada em ruas e perto de casas e que a raiz não dá problema em espaço apertado. Nas árvores velhas, ele descreve sapopemas (raízes em forma de tábua) pequenas na base do tronco. Um guia da Bolívia descreve sapopemas altas.",
    "citacoes": [
     {
      "fonte_id": "usda-sm47-guazuma-ulmifolia",
@@ -488,7 +549,9 @@
      "local": "PDF p. 56 (impressa 50), Características dendrológicas: sapopemas altas"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Só o texto: frases separadas e sapopema explicada. Entra junto com o campo raiz."
   },
   {
    "slug": "pau-de-jangada",
@@ -505,10 +568,12 @@
     },
     {
      "fonte_id": "pnud-cr-recarga-2021",
-     "local": "PDF p. 29, Requerimientos de luz: requer luz, na germinação, no estabelecimento e no crescimento (categoria explicada na PDF p. 7); guia de plantio da Costa Rica"
+     "local": "PDF p. 29, Requerimientos de luz: requer luz, para germinar, firmar e crescer (categorias na PDF p. 7; critério para o lugar de plantar na PDF p. 5); guia de plantio da Costa Rica"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Vale como guia de plantio: a PDF p. 5 dá a necessidade de luz como critério para o lugar de plantar, e a categoria cobre firmar e crescer. Mesmo critério já aceito em cana-brava e matapasto-grande."
   },
   {
    "slug": "pacote",
@@ -525,10 +590,12 @@
     },
     {
      "fonte_id": "pnud-cr-recarga-2021",
-     "local": "PDF p. 69, Requerimientos de luz: requer luz, na germinação, no estabelecimento e no crescimento (categoria explicada na PDF p. 7); guia de plantio da Costa Rica"
+     "local": "PDF p. 69, Requerimientos de luz: requer luz, para germinar, firmar e crescer (categorias na PDF p. 7; critério para o lugar de plantar na PDF p. 5); guia de plantio da Costa Rica"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Vale como guia de plantio: a PDF p. 5 dá a necessidade de luz como critério para o lugar de plantar, e a categoria cobre firmar e crescer. Mesmo critério já aceito em cana-brava e matapasto-grande."
   },
   {
    "slug": "calabura",
@@ -545,10 +612,12 @@
     },
     {
      "fonte_id": "pnud-cr-recarga-2021",
-     "local": "PDF p. 150, Requerimientos de luz: requer luz, na germinação, no estabelecimento e no crescimento (categoria explicada na PDF p. 7); guia de plantio da Costa Rica"
+     "local": "PDF p. 150, Requerimientos de luz: requer luz, para germinar, firmar e crescer (categorias na PDF p. 7; critério para o lugar de plantar na PDF p. 5); guia de plantio da Costa Rica"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Vale como guia de plantio: a PDF p. 5 dá a necessidade de luz como critério para o lugar de plantar, e a categoria cobre firmar e crescer. Mesmo critério já aceito em cana-brava e matapasto-grande."
   },
   {
    "slug": "para-para",
@@ -565,10 +634,12 @@
     },
     {
      "fonte_id": "pnud-cr-recarga-pila-2021",
-     "local": "PDF p. 126, Requerimientos de luz: requer luz; guia de plantio da Costa Rica"
+     "local": "PDF p. 126, Requerimientos de luz: requer luz, para germinar, firmar e crescer (categorias na PDF p. 7; critério para o lugar de plantar na PDF p. 5); guia de plantio da Costa Rica"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Vale como guia de plantio: a PDF p. 5 dá a necessidade de luz como critério para o lugar de plantar, e a categoria cobre firmar e crescer. Mesmo critério já aceito em cana-brava e matapasto-grande."
   },
   {
    "slug": "marupa",
@@ -586,10 +657,12 @@
     },
     {
      "fonte_id": "pnud-cr-recarga-2021",
-     "local": "PDF p. 194, Requerimientos de luz: requer luz e tolera sombra (categorias explicadas na PDF p. 7); guia de plantio da Costa Rica"
+     "local": "PDF p. 194, Requerimientos de luz: requer luz e tolera sombra, para germinar, firmar e crescer (categorias na PDF p. 7; critério para o lugar de plantar na PDF p. 5); guia de plantio da Costa Rica"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "Vale como guia de plantio: a PDF p. 5 dá a necessidade de luz como critério para o lugar de plantar, e a categoria cobre firmar e crescer. Mesmo critério já aceito em cana-brava e matapasto-grande."
   },
   {
    "slug": "para-para",
@@ -610,7 +683,8 @@
      "local": "PDF p. 70 (impressa 64), Distribución: solos pesados, pobres e argilosos (habitat)"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "acai-solteiro",
@@ -629,7 +703,9 @@
     }
    ],
    "confianca": "confirmado",
-   "nota": "DÚVIDA para o revisor: as duas alturas são da palmeira adulta na natureza. O guia não cita Henderson 1995, que é a origem do dado da Embrapa."
+   "nota": "DÚVIDA para o revisor: as duas alturas são da palmeira adulta na natureza. O guia não cita Henderson 1995, que é a origem do dado da Embrapa.",
+   "confere": false,
+   "motivo": "O guia dá a altura da palmeira na mata, que não é altura em cultivo (parte 4). Não serve de segunda fonte; o valor fica como está."
   },
   {
    "slug": "marizeiro",
@@ -648,7 +724,98 @@
     }
    ],
    "confianca": "confirmado",
-   "nota": "DÚVIDA para o revisor: a frase não diz com todas as letras que gente come o fruto. Se achar fraca, fica uma_fonte."
+   "nota": "DÚVIDA para o revisor: a frase não diz com todas as letras que gente come o fruto. Se achar fraca, fica uma_fonte.",
+   "confere": false,
+   "motivo": "\"Frutos comestibles e importantes para la fauna\" não diz que gente come: o mesmo guia (PDF p. 93) escreve \"comestibles, a veces consumidos por el ser humano\". O valor fica como está, com a Embrapa."
+  },
+  {
+   "slug": "saboneteira",
+   "campo": "raiz",
+   "problema": "O valor não muda. Falta registrar que o guia da Bolívia descreve sapopemas pouco desenvolvidas.",
+   "fonte": "bolfor-guia-dendrologica-2-2003",
+   "valor": "comportada",
+   "citacoes": [
+    {
+     "fonte_id": "pelegrim-2012-chapadao-do-sul",
+     "local": "p. 131-132 e 138 (PDF p. 6-7 e 13), Tabelas 1 e 4: 206 árvores e nenhuma na tabela de raiz aflorada ou com dano, que soma 311 das 1.228 árvores"
+    },
+    {
+     "fonte_id": "campo-grande-guia-arvores-2025",
+     "local": "PDF p. 61, ícone de raízes profundas (legenda na PDF p. 14: menor risco de danificar calçadas)"
+    },
+    {
+     "fonte_id": "uf-ifas-sapindus-saponaria",
+     "local": "p. 1, Uses: canteiro de rua de 1,2 a 1,8 m (tree lawn 4-6 feet wide); p. 2, Roots: 'not a problem'"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: raiz — o guia da Bolívia (Bolfor 2, PDF p. 97) descreve sapopemas pouco desenvolvidas em árvore de mata. Fica comportada: nenhuma das 206 árvores de rua de Chapadão do Sul tinha dano, e a Flórida diz que a raiz não é problema.",
+   "confere": true,
+   "motivo": "Item acrescentado pelo revisor; falta outra pessoa conferir."
+  },
+  {
+   "slug": "cassia-rosa",
+   "campo": "frutifera",
+   "problema": "O valor não muda. Entra uma segunda fonte (Goeldi: frutos não comestíveis), e a nota registra o guia do Panamá, que diz o contrário.",
+   "fonte": "goeldi-guia-arvores-ornamentais-2024",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 132 (impressa 134), Utilização: não comestível; a polpa da vagem é laxante"
+    },
+    {
+     "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+     "local": "PDF p. 120, Tabela 23, Cassia grandis: frutos não comestíveis (texto de Ducke e Black)"
+    }
+   ],
+   "confianca": "confirmado",
+   "nota": "DIVERGENTE: frutifera — o guia do Panamá (ELTI 2012, PDF p. 33) lista consumo humano de frutos e sementes cozidos; Pott e Pott e o Goeldi dizem que não é comestível, e a Embrapa diz que a polpa é purgativa. Ficou o mais cauteloso.",
+   "confere": true,
+   "motivo": "Item acrescentado pelo revisor; falta outra pessoa conferir."
+  },
+  {
+   "slug": "guapeva",
+   "campo": "luz",
+   "problema": "O valor não muda. Falta registrar que o guia do PNUD da Costa Rica diz o contrário.",
+   "fonte": "pnud-cr-recarga-2021",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v3",
+     "local": "p. 287: espécie heliófila, não tolera baixas temperaturas"
+    },
+    {
+     "fonte_id": "pena-2020-especies-saf-cerrado",
+     "local": "p. 16: heliófita"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: luz — o guia de plantio do PNUD da Costa Rica (PDF p. 173) diz que requer sombra; fica sol pleno, da Embrapa e de Pena, que tratam da planta no Brasil.",
+   "confere": true,
+   "motivo": "Item acrescentado pelo revisor; falta outra pessoa conferir."
+  },
+  {
+   "slug": "anani",
+   "campo": "luz",
+   "problema": "O valor não muda. Falta registrar que o guia do PNUD da Costa Rica pede sombra.",
+   "fonte": "pnud-cr-recarga-2021",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 101: espécie heliófila; p. 102: plantio misto a pleno sol, evitando plantio só dela a pleno sol, e com menos perdas em sombra seletiva; p. 100: tolerante a sombra"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: luz — o guia de plantio do PNUD da Costa Rica (PDF p. 199) diz que requer sombra; a Embrapa v4 relata plantios no Brasil a pleno sol e em sombra seletiva, com menos perdas na sombra. Ficam os dois valores.",
+   "confere": true,
+   "motivo": "Item acrescentado pelo revisor; falta outra pessoa conferir."
   }
  ]
 }

@@ -334,32 +334,46 @@
   "variedades": null,
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisão independente (29/12/2026). Citações conferidas no texto. Corrigido: floração ficou só em julho e agosto (saíram novembro a março); porte_m de 20 para 25; o aviso dos pelos começa pelo que fazer; entrou aviso sobre as sementes (fonte nova: manduvi-oleo-semente-2014); 'manduvi' saiu dos outros nomes, porque é o principal, e entrou 'chichá' (Coletânea MMA Norte, PDF p. 466).\nNome: chicha.json (Sterculia striata) também traz manduvi como outro nome, com fonte (Plantas para o Futuro, Campo Grande 2010, Pott 1986). Os dois podem ter o mesmo nome popular; não precisa mudar.\nFontes do Sudeste e Nordeste que citam 'Sterculia chicha' não foram usadas: o nome é ambíguo (a Embrapa v5 chama S. curiosa de chichá).\nDIVERGENTE: porte_m — 10 a 20 m (Plantas do Pantanal; tabela de MS da Coletânea MMA, PDF p. 431); média de 25 m em Mato Grosso; o catálogo de El Salvador (OPAMSS p. 67) dá 30 a 40 m.\nDIVERGENTE: floracao_meses — tabelas da Coletânea MMA para GO e DF, MS e Norte dão novembro a março, o que não combina com a flor na época sem folhas; tabela do MMA só apoia mês, não decide.\nCalçada: sem_dados; a Coletânea MMA e Campo Grande dão só praças, parques, avenidas e áreas abertas.\nFrutífera: sem_dados, como em chicha.json. O que se come é a semente, e há dúvida sobre a segurança.\nPets: sem_dados (pelos irritantes e ácidos da semente; ASPCA e MSD não citam o gênero).\nAves: as fontes brasileiras dizem periquitos e araras sem nome científico. O papagaio citado para a Costa Rica (Amazona ochrocephala, ((o))eco) hoje é tratado lá como outra espécie, que não vive no Brasil; ficou de fora. Procurado e não achado: rega, poda, borboletas.\nNomes: a ficha citava a Flora para nomes que não estão nela (o catálogo junta outras listas). Cada nome agora cita a lista de onde veio. Saíram axixá, araxixá, pau-de-bóia, boia-unha-d'anta e pau-de-cortiça: vêm do registro 35209 do RNC, que é de 'Sterculia chicha', nome ambíguo.",
+  "revisao_notas": "Revisão independente (29/12/2026). Citações conferidas no texto. Corrigido: floração ficou só em julho e agosto (saíram novembro a março); porte_m de 20 para 25; o aviso dos pelos começa pelo que fazer; entrou aviso sobre as sementes (fonte nova: manduvi-oleo-semente-2014); 'manduvi' saiu dos outros nomes, porque é o principal, e entrou 'chichá' (Coletânea MMA Norte, PDF p. 466).\nNome: chicha.json (Sterculia striata) também traz manduvi como outro nome, com fonte (Plantas para o Futuro, Campo Grande 2010, Pott 1986). Os dois podem ter o mesmo nome popular; não precisa mudar.\nFontes do Sudeste e Nordeste que citam 'Sterculia chicha' não foram usadas: o nome é ambíguo (a Embrapa v5 chama S. curiosa de chichá).\nDIVERGENTE: porte_m — 10 a 20 m (Plantas do Pantanal; tabela de MS da Coletânea MMA, PDF p. 431); média de 25 m em Mato Grosso; o catálogo de El Salvador (OPAMSS p. 67) dá 30 a 40 m.\nDIVERGENTE: floracao_meses — tabelas da Coletânea MMA para GO e DF, MS e Norte dão novembro a março, o que não combina com a flor na época sem folhas; tabela do MMA só apoia mês, não decide.\nCalçada: sem_dados; a Coletânea MMA e Campo Grande dão só praças, parques, avenidas e áreas abertas.\nFrutífera: sem_dados, como em chicha.json. O que se come é a semente, e há dúvida sobre a segurança.\nPets: sem_dados (pelos irritantes e ácidos da semente; ASPCA e MSD não citam o gênero).\nAves: as fontes brasileiras dizem periquitos e araras sem nome científico. O papagaio citado para a Costa Rica (Amazona ochrocephala, ((o))eco) hoje é tratado lá como outra espécie, que não vive no Brasil; ficou de fora. Procurado e não achado: rega, poda, borboletas.\nNomes: a ficha citava a Flora para nomes que não estão nela (o catálogo junta outras listas). Cada nome agora cita a lista de onde veio. Saíram axixá, araxixá, pau-de-bóia, boia-unha-d'anta e pau-de-cortiça: vêm do registro 35209 do RNC, que é de 'Sterculia chicha', nome ambíguo. | Completar (29/12/2026): raiz_tipo, raiz (corrigido), raiz_texto (corrigido).",
   "raiz": {
     "valor": "precisa_de_espaco",
     "citacoes": [
       {
         "fonte_id": "opamss-2020-catalogo-especies",
         "local": "PDF p. 67, Raiz: desenvolve raízes secundárias salientes"
+      },
+      {
+        "fonte_id": "bolfor-guia-dendrologica-1-2003",
+        "local": "PDF p. 168 (impressa 162), Características dendrológicas: sapopemas grandes"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "Desenvolve raízes laterais salientes.",
+    "valor": "Um guia da Bolívia descreve grandes sapopemas (raízes em forma de tábua) na base do tronco. Um catálogo de El Salvador diz que as raízes laterais são salientes.",
     "citacoes": [
       {
         "fonte_id": "opamss-2020-catalogo-especies",
         "local": "PDF p. 67"
+      },
+      {
+        "fonte_id": "bolfor-guia-dendrologica-1-2003",
+        "local": "PDF p. 168 (impressa 162), Características dendrológicas: sapopemas grandes"
       }
     ],
     "confianca": "uma_fonte"
   },
   "raiz_tipo": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": [
+      "tabular"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "bolfor-guia-dendrologica-1-2003",
+        "local": "PDF p. 168 (impressa 162), Características dendrológicas: sapopemas grandes"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega_quando": {
     "valor": null,

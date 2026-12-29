@@ -335,6 +335,7 @@ export function ordenar(q: Consulta, especies: Iterable<EspeciePronta>, familia:
       return (
         ka.g - kb.g ||
         a.pontos - b.pontos ||
+        (a.nome?.tipo ?? 0) - (b.nome?.tipo ?? 0) || // "caju": nome da ficha antes de nome que só a busca conhece
         ka.n - kb.n ||
         comeca(ka.t) - comeca(kb.t) ||
         (ka.t < kb.t ? -1 : ka.t > kb.t ? 1 : a.e.s < b.e.s ? -1 : 1)

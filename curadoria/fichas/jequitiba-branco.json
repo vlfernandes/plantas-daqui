@@ -423,17 +423,21 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 28/12/2026, com as fontes reabertas. Mudou: calçada de sem_dados para nao_recomendada; pets de sem_dados para sem_relatos; porte, floração e frutificação de confirmado para uma_fonte. DIVERGENTE: calcada — Belo Horizonte (Procedimentos, cap. 12, 2026, p. 12) a indica para passeios, canteiros, praças e parques; Jundiaí (Anexo 01, p. 53) a lista como permitida, porte médio a grande; São Paulo só a tem como 'potencial', de porte gigante; Limeira a põe em áreas livres e limita a calçada a 12 m; a Embrapa a recomenda para praças. Ficou o valor mais cauteloso, igual ao do jequitibá-rosa. Pets: a saponina na casca (Embrapa, p. 628) aparece só como composição química, sem falar em veneno, e a mesma página trata a planta como forragem; busca por toxicidade da espécie e do gênero não achou caso. DIVERGENTE: porte_m — São Paulo 35-45 m (usado o teto; as duas páginas são da mesma prefeitura, e Limeira traz a mesma faixa, provável repetição); Embrapa 15-35 m, até 50 m; Guia do Cerrado 25-30 m. DIVERGENTE: crescimento — Embrapa moderado a rápido; Guia do Cerrado (p. 672) lento. Meses: só a Embrapa cobre todos. A Embrapa também registra jequitibá-rosa para esta espécie, nome mais usado para Cariniana legalis. Fora da lista nacional de ameaçadas. Fotos: as 5 são do Brasil, com licença e espécie conferidas. | Completar (28/12/2026): vaso_ou_chao, poda, raiz. | Completar (28/12/2026): sob_fiacao. Lista mais regra geral do mesmo guia, não frase só sobre a espécie (mesmo critério já usado com João Pessoa). DIVERGENTE: São Paulo a tem entre as grandes, porte que aceita sob a rede com poda de condução. | Completar (28/12/2026): raiz_tipo.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 28/12/2026, com as fontes reabertas. Mudou: calçada de sem_dados para nao_recomendada; pets de sem_dados para sem_relatos; porte, floração e frutificação de confirmado para uma_fonte. DIVERGENTE: calcada — Belo Horizonte (Procedimentos, cap. 12, 2026, p. 12) a indica para passeios, canteiros, praças e parques; Jundiaí (Anexo 01, p. 53) a lista como permitida, porte médio a grande; São Paulo só a tem como 'potencial', de porte gigante; Limeira a põe em áreas livres e limita a calçada a 12 m; a Embrapa a recomenda para praças. Ficou o valor mais cauteloso, igual ao do jequitibá-rosa. Pets: a saponina na casca (Embrapa, p. 628) aparece só como composição química, sem falar em veneno, e a mesma página trata a planta como forragem; busca por toxicidade da espécie e do gênero não achou caso. DIVERGENTE: porte_m — São Paulo 35-45 m (usado o teto; as duas páginas são da mesma prefeitura, e Limeira traz a mesma faixa, provável repetição); Embrapa 15-35 m, até 50 m; Guia do Cerrado 25-30 m. DIVERGENTE: crescimento — Embrapa moderado a rápido; Guia do Cerrado (p. 672) lento. Meses: só a Embrapa cobre todos. A Embrapa também registra jequitibá-rosa para esta espécie, nome mais usado para Cariniana legalis. Fora da lista nacional de ameaçadas. Fotos: as 5 são do Brasil, com licença e espécie conferidas. | Completar (28/12/2026): vaso_ou_chao, poda, raiz. | Completar (28/12/2026): sob_fiacao. Lista mais regra geral do mesmo guia, não frase só sobre a espécie (mesmo critério já usado com João Pessoa). DIVERGENTE: São Paulo a tem entre as grandes, porte que aceita sob a rede com poda de condução. | Completar (28/12/2026): raiz_tipo. | Completar (29/12/2026): raiz_texto, raiz (corrigido).",
   "raiz": {
     "valor": "precisa_de_espaco",
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "PDF p. 624, Tronco: grandes expansões tabulares na base, por causa das raízes grossas"
+      },
+      {
+        "fonte_id": "bolfor-guia-dendrologica-1-2003",
+        "local": "PDF p. 206 (impressa 200), Características dendrológicas: sapopemas relativamente pequenas"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "raiz_tipo": {
     "valor": [
@@ -452,5 +456,19 @@
     "citacoes": [],
     "confianca": "sem_dados",
     "procurado_em": "2026-12-28"
+  },
+  "raiz_texto": {
+    "valor": "Forma sapopemas (raízes em forma de tábua) na base do tronco. A Embrapa as descreve como grandes, e um guia da Bolívia, como pequenas.",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 624, Tronco: grandes expansões tabulares na base, por causa das raízes grossas"
+      },
+      {
+        "fonte_id": "bolfor-guia-dendrologica-1-2003",
+        "local": "PDF p. 206 (impressa 200), Características dendrológicas: sapopemas relativamente pequenas"
+      }
+    ],
+    "confianca": "uma_fonte"
   }
 }
