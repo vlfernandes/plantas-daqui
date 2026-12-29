@@ -1,0 +1,92 @@
+# Rodada 9 (29/12/2026): escolhidas em todas as fontes ao mesmo tempo, com scripts/indice_fontes.py e scripts/fila_fichas.py.
+# Critério: boa em duas fontes ou mais, com foto livre e com registro de muda ou WebAmbiente; e um grupo de plantas pequenas.
+# entra = tem o mínimo para aparecer (REGRAS.md, 10). As outras fontes de cada planta estão na própria ficha.
+especies:
+  - {lote: A, nome: Qualea grandiflora, ficha: pau-terra-grande, entra: true}
+  - {lote: A, nome: Eriotheca gracilipes, ficha: paineira-do-campo, entra: true}
+  - {lote: A, nome: Dimorphandra mollis, ficha: faveiro-do-cerrado, entra: true}
+  - {lote: A, nome: Dalbergia miscolobium, ficha: jacaranda-do-cerrado, entra: true}
+  - {lote: A, nome: Magonia pubescens, ficha: tingui, entra: true}
+  - {lote: A, nome: Pterodon emarginatus, ficha: sucupira-branca, entra: true}
+  - {lote: A, nome: Platypodium elegans, ficha: amendoim-do-campo, entra: true}
+  - {lote: A, nome: Anadenanthera peregrina, ficha: angico-do-cerrado, entra: true}
+  - {lote: B, nome: Pouteria ramiflora, ficha: curriola, entra: true}
+  - {lote: B, nome: Pouteria torta, ficha: guapeva, entra: true}
+  - {lote: B, nome: Cordia glabrata, ficha: claraiba, entra: true}
+  - {lote: B, nome: Garcinia brasiliensis, ficha: bacupari-miudo, entra: true}
+  - {lote: B, nome: Myrcia tomentosa, ficha: goiaba-brava, entra: true}
+  - {lote: B, nome: Guettarda viburnoides, ficha: veludo-branco, entra: true}
+  - {lote: B, nome: Annona cacans, ficha: araticum-cagao, entra: true}
+  - {lote: B, nome: Inga sessilis, ficha: inga-ferradura, entra: true}
+  - {lote: C, nome: Mimosa scabrella, ficha: bracatinga, entra: true}
+  - {lote: C, nome: Cupania vernalis, ficha: camboata-vermelho, entra: true}
+  - {lote: C, nome: Eugenia myrcianthes, ficha: pessego-do-mato, entra: true}
+  - {lote: C, nome: Myrrhinium atropurpureum, ficha: murtilho, entra: true}
+  - {lote: C, nome: Acanthosyris spinescens, ficha: sombra-de-touro, entra: true}
+  - {lote: C, nome: Berberis laurina, ficha: espinho-de-sao-joao, entra: true}
+  - {lote: C, nome: Schinus lentiscifolia, ficha: aroeira-cinzenta, entra: true}
+  - {lote: C, nome: Prunus myrtifolia, ficha: pessegueiro-bravo, entra: true}
+  - {lote: D, nome: Aspidosperma polyneuron, ficha: peroba-rosa, entra: true}
+  - {lote: D, nome: Balfourodendron riedelianum, ficha: pau-marfim, entra: true}
+  - {lote: D, nome: Apuleia leiocarpa, ficha: garapa, entra: true}
+  - {lote: D, nome: Cabralea canjerana, ficha: canjerana, entra: true}
+  - {lote: D, nome: Cedrela odorata, ficha: cedro-cheiroso, entra: true}
+  - {lote: D, nome: Plathymenia reticulata, ficha: vinhatico, entra: true}
+  - {lote: D, nome: Centrolobium tomentosum, ficha: arariba, entra: true}
+  - {lote: D, nome: Luehea grandiflora, ficha: acoita-cavalo-graudo, entra: true}
+  - {lote: E, nome: Cassia ferruginea, ficha: sao-joao-preto, entra: true}
+  - {lote: E, nome: Erythrina verna, ficha: mulungu-suina, entra: true}
+  - {lote: E, nome: Handroanthus albus, ficha: ipe-amarelo-da-serra, entra: true}
+  - {lote: E, nome: Zeyheria tuberculosa, ficha: ipe-felpudo, entra: true}
+  - {lote: E, nome: Sparattosperma leucanthum, ficha: caroba-branca, entra: true}
+  - {lote: E, nome: Tabebuia cassinoides, ficha: caixeta, entra: true}
+  - {lote: E, nome: Pseudobombax grandiflorum, ficha: embirucu-da-mata, entra: true}
+  - {lote: E, nome: Magnolia ovata, ficha: pinha-do-brejo, entra: true}
+  - {lote: F, nome: Clusia criuva, ficha: mangue-formiga, entra: true}
+  - {lote: F, nome: Piptadenia gonoacantha, ficha: pau-jacare, entra: true}
+  - {lote: F, nome: Pseudalbizzia niopoides, ficha: farinha-seca, entra: true}
+  - {lote: F, nome: Alchornea triplinervia, ficha: tapia, entra: true}
+  - {lote: F, nome: Myrsine coriacea, ficha: capororoquinha, entra: true}
+  - {lote: F, nome: Pimenta pseudocaryophyllus, ficha: craveiro, entra: true}
+  - {lote: F, nome: Posoqueria acutifolia, ficha: baga-de-macaco-miudo, entra: false, motivo: "sem luz: as fontes do Sul que falavam dela parecem tratar de Posoqueria latifolia"}
+  - {lote: F, nome: Ormosia arborea, ficha: olho-de-cabra, entra: true}
+  - {lote: G, nome: Endopleura uchi, ficha: uxi, entra: true}
+  - {lote: G, nome: Ochroma pyramidale, ficha: pau-de-balsa, entra: true}
+  - {lote: G, nome: Parkia pendula, ficha: visgueiro, entra: true}
+  - {lote: G, nome: Didymopanax morototoni, ficha: mandiocao, entra: true}
+  - {lote: G, nome: Protium heptaphyllum, ficha: almecegueira, entra: true}
+  - {lote: G, nome: Sterculia apetala, ficha: manduvi, entra: true}
+  - {lote: G, nome: Cecropia hololeuca, ficha: embauba-prateada, entra: true}
+  - {lote: G, nome: Cenostigma microphyllum, ficha: catingueira-rasteira, entra: true}
+  - {lote: H, nome: Byrsonima basiloba, ficha: murici-de-ema, entra: true}
+  - {lote: H, nome: Cordiera sessilis, ficha: marmelada-de-cachorro, entra: true}
+  - {lote: H, nome: Davilla elliptica, ficha: lixeirinha, entra: true}
+  - {lote: H, nome: Jacaranda caroba, ficha: caroba-miuda, entra: true}
+  - {lote: H, nome: Colletia paradoxa, ficha: cruzeiro, entra: true}
+  - {lote: H, nome: Guettarda uruguensis, ficha: veludinho, entra: true}
+  - {lote: H, nome: Helicteres sacarolha, ficha: rosquinha, entra: true}
+  - {lote: H, nome: Chaetogastra gracilis, ficha: flor-de-quaresma, entra: true}
+  - {lote: I, nome: Schizachyrium microstachyum, ficha: rabo-de-lobo, entra: true}
+  - {lote: I, nome: Actinocephalus bongardii, ficha: chuveirinho, entra: true}
+  - {lote: I, nome: Trichocline catharinensis, ficha: cravo-do-campo, entra: false, motivo: "nenhuma fonte diz quanto sol pede em cultivo; UFSC, Ortiz 2013, não foi lida"}
+  - {lote: I, nome: Coccocypselum lanceolatum, ficha: erva-de-corococho, entra: true}
+  - {lote: I, nome: Sisyrinchium platense, ficha: alho-macho, entra: true}
+  - {lote: I, nome: Oxalis articulata, ficha: azedinha-de-flor-vermelha, entra: true}
+  - {lote: I, nome: Tradescantia zanonia, ficha: trapoerabarana, entra: true}
+  - {lote: I, nome: Eryngium pristis, ficha: lingua-de-tucano, entra: true}
+  - {lote: J, nome: Trithrinax brasiliensis, ficha: buriti-palito, entra: true}
+  - {lote: J, nome: Iriartea deltoidea, ficha: paxiuba-barriguda, entra: false, motivo: "nenhuma fonte diz quanto sol pede"}
+  - {lote: J, nome: Gomesa uniflora, ficha: chita, entra: true}
+  - {lote: J, nome: Hippeastrum morelianum, ficha: hippeastrum-morelianum, entra: true}
+  - {lote: J, nome: Microgramma vacciniifolia, ficha: cipo-cabeludo, entra: false, motivo: "sem luz: as etiquetas se dividem entre sol e sombra; o texto do INTA não abriu"}
+  - {lote: J, nome: Vriesea friburgensis, ficha: vriesea-friburgensis, entra: true}
+  - {lote: J, nome: Parodia haselbergii, ficha: parodia-haselbergii, entra: true}
+  - {lote: J, nome: Pseudananas sagenarius, ficha: gravata-de-rede, entra: true}
+  - {lote: K, nome: Fridericia florida, ficha: cipo-neve, entra: true}
+  - {lote: K, nome: Ipomoea cairica, entra: false, motivo: "origem em dúvida: Kew e Wood e outros (2020, PhytoKeys 143) a dão como introduzida; sem ficha"}
+  - {lote: K, nome: Mimosa pudica, ficha: dormideira, entra: true}
+  - {lote: K, nome: Salvinia biloba, ficha: salvinia, entra: true}
+  - {lote: K, nome: Equisetum giganteum, ficha: cavalinha, entra: false, motivo: "sem luz: as etiquetas se dividem entre sol e sombra"}
+  - {lote: K, nome: Sanchezia oblonga, ficha: sanquesia, entra: true}
+  - {lote: K, nome: Thalia multiflora, ficha: talia-purpura, entra: true}
+  - {lote: K, nome: Senecio bonariensis, ficha: margarida-do-banhado, entra: true}

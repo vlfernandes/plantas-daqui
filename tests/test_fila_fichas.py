@@ -16,3 +16,7 @@ def test_motivo_diz_o_que_falta_primeiro():
 def test_erva_nao_precisa_de_altura():
     assert motivo(linha(altura=0, forma="Erva")) == "pronta para pesquisar"
     assert motivo(linha(altura=0, forma="Arbusto/Erva")) == "nenhuma fonte lida dá a altura"
+
+
+def test_origem_em_duvida_vem_antes_de_tudo():
+    assert motivo(linha(nome="Ipomoea cairica", foto="não procurada")) == "origem em dúvida"

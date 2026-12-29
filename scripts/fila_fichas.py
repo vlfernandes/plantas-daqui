@@ -43,7 +43,14 @@ COLUNAS = ["id", "nome", "popular", "forma", "biomas", "fontes", "luz", "altura"
            "buscas", "motivo"]
 
 
+# A Flora diz nativa e fonte séria diz introduzida (REGRAS.md, 10). I. cairica: Kew e Wood e outros, 2020 (PhytoKeys
+# 143). I. quamoclit: barrada na rodada 7 (curadoria/lotes/noite-andamento.md).
+ORIGEM_EM_DUVIDA = frozenset({"Ipomoea cairica", "Ipomoea quamoclit"})
+
+
 def motivo(linha: dict) -> str:
+    if linha.get("nome") in ORIGEM_EM_DUVIDA:
+        return "origem em dúvida"
     if linha["foto"] == "não procurada":
         return "foto ainda não procurada"
     if linha["foto"] == "não":
@@ -97,7 +104,7 @@ def main() -> int:
                  "registro_de_muda": "sim" if i in rnc else "", "buscas": buscas[i] or ""}
         linhas.append({**linha, "motivo": motivo(linha)})
     ordem = ["pronta para pesquisar", "foto ainda não procurada", "nenhuma fonte lida dá a altura",
-             "nenhuma fonte lida fala da luz", "sem foto livre"]
+             "nenhuma fonte lida fala da luz", "sem foto livre", "origem em dúvida"]
     linhas.sort(key=lambda x: (ordem.index(x["motivo"]), -x["fontes"], x["nome"]))
     with SAIDA.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, COLUNAS, lineterminator="\n")
