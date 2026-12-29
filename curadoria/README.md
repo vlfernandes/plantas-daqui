@@ -17,9 +17,13 @@ Cada ficha em `fichas/` é um JSON validado por `nativas/ficha.py`. **As regras 
 
 **O que ainda falta procurar:** `python scripts/validar_fichas.py --lacunas`. Campo vazio com data de busca não entra nessa lista; quando ele reabre está em [REGRAS.md](../REGRAS.md), parte 2.
 
+**Dado com fonte fraca:** `python scripts/validar_fichas.py --fonte-fraca` lista o que só tem compilação, clube ou imprensa. Achou fonte melhor? Troque por um lote de completar, com `erros_vistos`.
+
+**Nome principal:** `python scripts/conferir_nomes.py --textos …` conta, nos textos do acervo, que nome cada documento dá a cada planta e aponta em `pesquisa/nomes-uso.json` as fichas em que o nome de hoje quase não aparece ou é mais usado para outra. É pista: quem decide lê a fonte.
+
 Outros trabalhos: `prompts/selecao.md` (escolher espécies), `prompts/nomes.md` (nomes e variedades), `prompts/mudas.md` (programas de mudas).
 
-Depois de qualquer mudança em ficha, exporte e teste como em [docs/publicar.md](../docs/publicar.md). Os documentos não vão para o git: `scripts/guardar_fontes.py` baixa cada fonte para uma pasta privada e anota o dia e a impressão digital em `acervo.json`; se a página é só o resumo de um artigo ou tese, guarda o PDF dela. Para ler um PDF, `scripts/pdf_para_texto.py`.
+Depois de qualquer mudança em ficha, exporte e teste como em [docs/publicar.md](../docs/publicar.md). Os documentos não vão para o git: `scripts/guardar_fontes.py` baixa cada fonte para uma pasta privada e anota o dia e a impressão digital em `acervo.json`; se a página é só o resumo de um artigo ou tese, guarda o PDF dela. Para ler um PDF, `scripts/pdf_para_texto.py`. Página que é só imagem: `scripts/ler_imagens.py`, só no Mac, que erra número e acento.
 
 ## Vigia de fontes (atualização barata)
 Pesquisar de novo gasta muitos tokens; descobrir que uma fonte mudou não gasta nenhum. `scripts/vigiar_fontes.py` só faz HTTP (sem modelo de linguagem), lê `vigia.yaml` e compara com `vigia-estado.json` (versionado). Como cada fonte é checada: Flora (versão do recurso no EML do IPT), IBGE (hash do JSON de metadados; ETag/Last-Modified do shapefile de biomas), ASPCA/MSD/Portaria (hash do texto normalizado: sem script, estilo, menu, rodapé, datas e horas; na Portaria, só o texto entre `desde` e `ate`), manuais de calçada em PDF (ETag/Last-Modified; sem eles, hash do arquivo). Fonte que não responde é aviso, não mudança.

@@ -18,7 +18,8 @@ sys.path.insert(0, str(RAIZ))
 from nativas.catalogo import construir_catalogo, impressao_curadoria  # noqa: E402
 from nativas.ficha import (ids_curados, nomes_populares_das_fichas, outros_nomes_das_fichas,  # noqa: E402
                            variedades_das_fichas)
-from nativas.flora import load_native_species, load_synonym_vernaculars, load_synonyms  # noqa: E402
+from nativas.flora import (load_foreign_vernaculars, load_native_species, load_synonym_vernaculars,  # noqa: E402
+                           load_synonyms)
 from nativas.biomas import aplicar_biomas_extra, carregar_biomas_extra  # noqa: E402
 from nativas.fora import carregar_fora, tirar_de_fora  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
@@ -69,7 +70,7 @@ def main() -> None:
     padrao, das_fichas = carregar_ofensivos(RAIZ / "curadoria" / "nomes-ofensivos.json")
     especies, ofensivos = arrumar_nomes(especies, padrao)
     especies = aplicar_biomas_extra(especies, carregar_biomas_extra(RAIZ / "curadoria" / "biomas-extra.json"))
-    for extra in (ofensivos, das_fichas):
+    for extra in (ofensivos, das_fichas, load_foreign_vernaculars(flora_dir)):
         for i, nomes in extra.items():
             so_busca[i] = [*so_busca.get(i, []), *nomes]
     municipios = load_municipios(

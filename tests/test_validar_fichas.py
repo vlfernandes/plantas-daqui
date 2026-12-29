@@ -63,3 +63,19 @@ def test_aviso_de_fonte_indisponivel_nao_falha(tmp_path):
                        capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
     assert "aviso: fonte indisponível citada: t1" in r.stdout
+
+
+def test_fonte_fraca_so_conta_quando_nao_ha_melhor():
+    from nativas.ficha import Campo, Citacao, Fonte, campos_de_fonte_fraca
+
+    fontes = {i: Fonte(id=i, titulo="t", autor="a", url=u, licenca="l") for i, u in (
+        ("utp", "https://tropical.theferns.info/viewtropical.php?id=1"), ("embrapa", "https://www.embrapa.br/doc.pdf"),
+        ("parecido", "https://minhasaos.org/x"))}
+
+    class F:
+        def campos(self):
+            cita = lambda *ids: Campo(valor=1, citacoes=[Citacao(fonte_id=i, local="p. 1") for i in ids], confianca="uma_fonte")
+            return {"luz": cita("utp"), "solo": cita("utp", "embrapa"), "poda": cita("parecido"),
+                    "rega": Campo(valor=None, citacoes=[], confianca="sem_dados")}
+
+    assert campos_de_fonte_fraca(F(), fontes) == ["luz"]

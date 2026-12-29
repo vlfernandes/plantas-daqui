@@ -1,6 +1,6 @@
 """Valida todas as fichas curadas.
 
-Uso: python scripts/validar_fichas.py [--fichas curadoria/fichas] [--fontes curadoria/fontes.yaml] [--lacunas]
+Uso: python scripts/validar_fichas.py [--fichas curadoria/fichas] [--fontes curadoria/fontes.yaml] [--lacunas] [--fonte-fraca]
 Sai com código 1 se alguma ficha for inválida.
 """
 from __future__ import annotations
@@ -14,7 +14,7 @@ sys.path.insert(0, str(RAIZ))
 
 from pydantic import ValidationError  # noqa: E402
 
-from nativas.ficha import Ficha, avisos_ficha, carregar_fontes, e_curada, validar_contra_catalogo, validar_ficha  # noqa: E402
+from nativas.ficha import Ficha, avisos_ficha, carregar_fontes, campos_de_fonte_fraca, e_curada, validar_contra_catalogo, validar_ficha  # noqa: E402
 
 
 def main() -> int:
@@ -24,6 +24,7 @@ def main() -> int:
     ap.add_argument("--catalogo", type=Path, default=RAIZ / "data" / "catalogo.sqlite",
                     help="confere id e nome com o catálogo (pulado se o arquivo não existir)")
     ap.add_argument("--lacunas", action="store_true", help="lista os campos vazios que ainda ninguém procurou")
+    ap.add_argument("--fonte-fraca", action="store_true", help="lista os dados que só têm compilação, clube ou imprensa")
     args = ap.parse_args()
     get_especie = None
     if args.catalogo.exists():
@@ -31,7 +32,7 @@ def main() -> int:
 
     fontes = carregar_fontes(args.fontes)
     arquivos = sorted(args.fichas.glob("*.json"))
-    invalidas = curadas = abertas = procuradas = 0
+    invalidas = curadas = abertas = procuradas = so_fraca = 0
     for arq in arquivos:
         try:
             ficha = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
@@ -59,10 +60,15 @@ def main() -> int:
         procuradas += sum(c.procurado_em is not None for c in ficha.campos().values())
         if args.lacunas and lacunas:
             print(f"    a procurar: {', '.join(lacunas)}")
+        fracos = campos_de_fonte_fraca(ficha, fontes)
+        so_fraca += len(fracos)
+        if args.fonte_fraca and fracos:
+            print(f"    só fonte fraca: {', '.join(fracos)}")
         for aviso in avisos_ficha(ficha, fontes):
             print(f"    aviso: {aviso}")
     print(f"\n{len(arquivos)} fichas · {invalidas} inválidas · {curadas} curadas")
     print(f"lacunas: {abertas} a procurar · {procuradas} já procuradas, sem fonte")
+    print(f"só com fonte fraca: {so_fraca} dados")
     return 1 if invalidas else 0
 
 

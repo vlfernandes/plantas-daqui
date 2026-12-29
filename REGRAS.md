@@ -14,7 +14,8 @@ Quem lê o site é leigo. Um dado errado quebra uma calçada, adoece um cachorro
 - A fonte tem de **nomear a espécie**, ou um sinônimo que a Flora e Funga do Brasil leva a ela. Gênero, planta parecida e nome popular igual não servem. O gênero só conta contra (risco), nunca a favor.
 - Página de cultivar só vale para a espécie se disser que vale. Texto igual em todas as páginas de um site não fala da espécie.
 - **Dedução não é fonte.** Clima, habitat, porte, "pioneira" ou "tolera seca" não viram conselho de cultivo.
-- Useful Tropical Plants é compilação: último recurso, e conta como uma fonte só. Global Biotic Interactions não basta: abra a tabela original.
+- **Entre duas fontes que servem, fique com a melhor:** 1) quem plantou, mediu ou estudou a espécie no Brasil; 2) jardim botânico ou extensão rural de fora, onde ela é cultivada; 3) compilação, que repete o que outros disseram, e clube de colecionador. Se a de baixo diz o mesmo que a de cima, cite a de cima.
+- Compilações: Useful Tropical Plants, Monaco Nature Encyclopedia, Plant Pono e PIER. São o último recurso, e cada uma conta como uma fonte só. `scripts/validar_fichas.py --fonte-fraca` lista os dados que só têm fonte assim, para trocar quando aparecer melhor. Global Biotic Interactions não basta: abra a tabela original.
 - **Manual com edição nova:** vale a mais nova, e a citação diz o ano e a edição.
 - **Toda fonte tem data.** `ano` é o ano do documento (`null` se ele não diz) e `lida_em` é o dia em que a fonte foi aberta e lida. Leu de novo e conferiu, atualize `lida_em`. `lida_aprox: true` marca só as fontes antigas, com a data tirada do histórico; fonte nova não usa.
 - **Toda fonte nova tem cópia guardada** com `scripts/guardar_fontes.py --ids <id>`. A cópia fica numa pasta privada, fora do repositório; em `curadoria/acervo.json` ficam o dia e a impressão digital (sha256), ou o motivo de não haver cópia.
@@ -125,9 +126,11 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 
 ## 8. Nomes e variedades
 
-- **Nome principal:** 1) Flora do Brasil; 2) outra fonte séria que dá o nome a esta espécie; 3) o nome científico. Nunca juntar, traduzir ou inventar. Nome que só existe no iNaturalist não é principal nem endereço. Não repete o principal de outra ficha.
+- **Nome principal:** aquele pelo qual a maioria das pessoas acharia a planta. 1) O nome em português que mais fontes sérias dão a esta espécie. A Flora conta como uma delas: a ordem da lista dela não diz qual é o mais usado, e ela avisa quando o nome é de uma região só. 2) Sem nome assim, o científico. Nunca juntar, traduzir ou inventar. Nome que só existe no iNaturalist não é principal nem endereço. Não repete o principal de outra ficha.
+- **Nome mais conhecido em outra planta**, nativa ou de fora, não é principal: fica em outros nomes. "Costela-de-adão" é, para quase todo mundo, a *Monstera deliciosa*, do México. `scripts/conferir_nomes.py` aponta os casos para olhar.
+- **Fonte que só vale para nome popular:** nome é uso, não é dado da planta. Além das fontes da parte 1, serve o nome dado a esta espécie em dois lugares ou mais entre jornal ou revista de grande circulação, Registro Nacional de Cultivares e mercado atacadista de flores. Esses lugares não servem para nenhum outro campo.
 - **Endereço (`slug`):** o nome principal sem acento. Depois de publicado, não muda.
-- **Outros nomes:** usados no Brasil, em português, ligados a esta espécie por uma fonte. Nome mais conhecido em outra planta pode entrar. Busca de usuário não é fonte. Nomes ofensivos ficam fora (`curadoria/nomes-ofensivos.json`).
+- **Outros nomes:** usados no Brasil, em português, ligados a esta espécie por uma fonte. Nome que a Flora marca como de outra língua só ajuda na busca. Nome mais conhecido em outra planta pode entrar. Busca de usuário não é fonte. Nomes ofensivos ficam fora (`curadoria/nomes-ofensivos.json`).
 - **Variedades:** só com fonte que as nomeie para esta espécie; em pesquisa nova, até 12, as mais conhecidas; sem código de empresa. Híbrido, só se a nota disser que é.
 - `tipo` segue a Flora e as fichas parecidas; não se troca só para a ficha ficar completa.
 

@@ -73,3 +73,17 @@ def test_especie_sem_bioma_fica_com_o_das_subespecies_nativas(tmp_path):
 
 def test_bioma_da_especie_nao_muda_com_as_subespecies(tmp_path):
     assert _flora_com(tmp_path, ["Cerrado"]).biomas == ("Cerrado",)
+
+
+def test_nome_de_outra_lingua_nao_aparece_mas_fica_para_a_busca(tmp_path):
+    import shutil
+
+    from nativas.flora import load_foreign_vernaculars
+
+    shutil.copytree(FIX / "flora", tmp_path / "flora")
+    e = load_native_species(FIX / "flora")[0]
+    with (tmp_path / "flora" / "vernacularname.txt").open("a", encoding="utf-8") as f:
+        f.write(f"{e.id}\tBog Sage\tINGLES\t\n{e.id}\ttanas kuwe\tKAXINAWA\t\n")
+    depois = next(x for x in load_native_species(tmp_path / "flora") if x.id == e.id)
+    assert depois.nomes_populares == e.nomes_populares
+    assert load_foreign_vernaculars(tmp_path / "flora")[e.id] == ["Bog Sage", "tanas kuwe"]

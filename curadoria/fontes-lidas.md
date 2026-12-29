@@ -25,7 +25,7 @@ Os documentos que mais têm planta sem ficha, em ordem:
 
 ## O que não foi lido
 - **Fontes citadas sem cópia:** o site recusou, estava fora ou proíbe robôs. O motivo de cada uma está em `acervo.json`, em `sem_copia`. Foram lidas na hora de fazer a ficha, mas não estão no índice.
-- **10 documentos que são só imagem**, sem texto para o índice: `embrapa-cpatsa-mudas-camaratuba-1986`, `embrapa-ct26-acaizeiro`, `junqueira-2020-maracuya-suspiro`, `maia-chalco-2002-frutos-varzea`, `neves-2015-ufla-stifftia-mudas`, `pereira-1984-rubiaceas-ornamentais-df`, `redig-2021-clones-priprioca`, `rio-fpj-norma-plantio-anexos`, `ufrgs-cartilha-bananinha-do-mato` e `urucum-milghitea-melanoleuca-coto-1993`. Páginas de imagem dentro dos outros também ficam de fora: `sem_texto`, no índice, conta quantas.
+- **Páginas que são só imagem:** em 29/12/2026, `scripts/ler_imagens.py` tentou todas. O que tinha texto entrou no índice, com a marca `[lido da imagem]`; o resto é foto ou página em branco. Número e acento lidos assim podem estar errados: confira na página do PDF antes de usar.
 - **Banco HOSTS** e os outros sites que recusam acesso (REGRAS.md, 13).
 
 ## A fila das próximas fichas
@@ -34,7 +34,7 @@ Os documentos que mais têm planta sem ficha, em ordem:
 As já escolhidas em todas as fontes estão em `selecao9/especies.yaml`, com o motivo das que não entraram. Ficha que existe mas não aparece no site tem o que falta em `revisao_notas`.
 
 ## Para continuar
-1. Fonte nova: guarde a cópia (`scripts/guardar_fontes.py`), passe o texto para `<id>.txt` com as páginas marcadas e rode `scripts/indice_fontes.py`.
+1. Fonte nova: guarde a cópia (`scripts/guardar_fontes.py`), passe o texto para `<id>.txt` com as páginas marcadas, rode `scripts/ler_imagens.py` se houver página só de imagem e depois `scripts/indice_fontes.py`.
 2. Rode `scripts/fila_fichas.py` e escolha pelo começo da fila (`prompts/selecao.md`).
 3. Leu uma fonte inteira ou acrescentou uma? Atualize este arquivo, com a data.
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 import datetime as dt
 from pathlib import Path
 from typing import Annotated, Generic, Literal, TypeVar
+from urllib.parse import urlparse
 
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
@@ -47,6 +48,22 @@ class Fonte(BaseModel):
     status: str = "ok"
     lida_em: dt.date | None = None  # dia em que a fonte foi aberta e lida pela última vez (REGRAS.md, 1)
     lida_aprox: bool = False  # data tirada do histórico do projeto, não anotada na hora
+
+
+# Compilação, clube de colecionador, imprensa e empresa: último recurso (REGRAS.md, 1)
+SITES_FRACOS = (
+    "theferns.info", "monaconatureencyclopedia.com", "plantpono.org", "hear.org",
+    "gardenology.org", "chestofbooks.com", "southcoastorchidsociety.com", "begonias.org", "aos.org", "pacsoa.org.au",
+    "pacificbulbsociety.org", "palmbeachpalmcycadsociety.com", "miamiblue.org", "nativeplantproject.com",
+    "flawildflowers.org", "gesneriads.info", "lanacion.com.ar", "oeco.org.br",
+    "mongabay.com", "revistapesquisa.fapesp.br", "uninter.com", "fondazioneslowfood.com", "artsandculture.google.com",
+    "slideshare.net", "petpoisonhelpline.com", "csbe.org", "waterwisegardenplanner.org",
+)
+
+
+def e_fonte_fraca(f: Fonte) -> bool:
+    site = urlparse(f.url).netloc.removeprefix("www.")
+    return any(site == s or site.endswith("." + s) for s in SITES_FRACOS)
 
 
 class Citacao(BaseModel):
@@ -250,6 +267,12 @@ def validar_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
     if len({f.origem for f in ficha.fotos}) < len(ficha.fotos):
         erros.append("foto repetida")
     return erros
+
+
+def campos_de_fonte_fraca(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:
+    """Campos com valor em que nenhuma citação é de fonte melhor que compilação, clube ou imprensa."""
+    return [nome for nome, c in ficha.campos().items()
+            if c.citacoes and all(e_fonte_fraca(f) for x in c.citacoes if (f := fontes.get(x.fonte_id)))]
 
 
 def avisos_ficha(ficha: Ficha, fontes: dict[str, Fonte]) -> list[str]:

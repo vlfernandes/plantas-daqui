@@ -98,7 +98,7 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
     for r in _linhas(dwca_dir / "vernacularname.txt"):
         i = int(r["id"])
         nome = (r["vernacularName"] or "").strip()
-        if i in candidatos and nome and nome not in nomes[i]:
+        if i in candidatos and nome and nome not in nomes[i] and _em_portugues(r):
             nomes[i].append(nome)
 
     return [
@@ -114,6 +114,21 @@ def load_native_species(dwca_dir: Path) -> list[Especie]:
         for i, dados in candidatos.items()
         if i in nativas
     ]
+
+
+def _em_portugues(r: dict) -> bool:
+    return (r["language"] or "PORTUGUES") == "PORTUGUES"
+
+
+def load_foreign_vernaculars(dwca_dir: Path) -> dict[int, list[str]]:
+    """Nomes que a Flora marca como de outra língua ("Bog Sage", ESPANHOL, KAXINAWA…): servem para achar a planta
+    na busca, mas não aparecem como nome dela."""
+    nomes: dict[int, list[str]] = defaultdict(list)
+    for r in _linhas(Path(dwca_dir) / "vernacularname.txt"):
+        nome = (r["vernacularName"] or "").strip()
+        if nome and not _em_portugues(r) and nome not in nomes[int(r["id"])]:
+            nomes[int(r["id"])].append(nome)
+    return dict(nomes)
 
 
 def _nomes_aceitos(dwca_dir: Path) -> set[str]:
