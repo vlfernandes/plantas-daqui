@@ -1,0 +1,775 @@
+{
+ "propostas": [
+  {
+   "slug": "amendoim-forrageiro",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Arachis pintoi (busca pelo nome), Período de frutificação: ao longo do ano (janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Ao longo do ano",
+   "revisao": "corrigida",
+   "motivo": "Valor certo; a citação passa a escrever todos os meses (parte 7).",
+   "nota": "DIVERGENTE: frutificacao_meses — o WebAmbiente diz ao longo do ano; as etiquetas de herbário só mostravam fruto em dois meses, mas o fruto fica debaixo da terra."
+  },
+  {
+   "slug": "araucaria",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Araucaria angustifolia (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Embrapa v. 1 diz lento no começo e cerca de 1 m por ano depois do terceiro ano. O WebAmbiente é mais uma voz e não resolve."
+  },
+  {
+   "slug": "peroba-do-cerrado",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Aspidosperma macrocarpon (busca pelo nome), Polinização: Mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "tucuma",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Astrocaryum aculeatum (busca pelo nome), Plantio, Tolerância a sombra: NÃO (Pioneira típica)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "NÃO (Pioneira típica)",
+   "revisao": "corrigida",
+   "motivo": "Valor certo; faltava registrar a fonte que diz outra coisa sobre a planta nova.",
+   "nota": "DIVERGENTE: luz — o WebAmbiente diz que não tolera sombra (pioneira); Shanley (p. 220) diz que a planta nova aguenta bem o sombreamento. Ficou sol_pleno, pela planta adulta."
+  },
+  {
+   "slug": "tucuma",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Astrocaryum aculeatum (busca pelo nome), Polinização: Abelhas, besouros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas, besouros",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-mulato",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Calycophyllum spruceanum (busca pelo nome), Polinização: abelhas, mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas, mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-mulato",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Calycophyllum spruceanum (busca pelo nome), Polinização: abelhas, mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas, mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guacatunga-grande",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Casearia rupestris (busca pelo nome), Polinização: Abelhas, moscas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas, moscas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mari-mari",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Cassia leiandra (busca pelo nome), Polinização: abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cedro",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Cedrela fissilis (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "O valor \"rapido\" já tinha saído da ficha: Plantas para o Futuro Sul e UFMG dizem rápido, o Guia do Cerrado (p. 710) lento, a Embrapa muito variável. Continua divergente."
+  },
+  {
+   "slug": "cedro",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Cedrela fissilis (busca pelo nome), Polinização: Mariposas, abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Mariposas, abelhas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-pretinho",
+   "campo": "frutificacao_meses",
+   "valor": [
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Cenostigma tocantinum (busca pelo nome), Período de frutificação: outubro, novembro e dezembro"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+     "local": "PDF p. 359, tabela do Amazonas: frutificação em outubro, novembro e dezembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "out-dez",
+   "revisao": "corrigida",
+   "motivo": "Valor certo; a citação passa a escrever todos os meses e ganha a tabela do Amazonas, que dá os mesmos.",
+   "nota": "DIVERGENTE: frutificacao_meses — WebAmbiente e a tabela do Amazonas dão outubro a dezembro; Sousa 2008 e 2014 e Plantas para o Futuro Norte só dizem que a semente é produzida no período seco, sem dar meses."
+  },
+  {
+   "slug": "guajuvira",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Cordia americana (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lento (até 30 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "Já pesado no lote embrapa-01: a Embrapa v. 1 diz lento a moderado, outros documentos da Embrapa dizem rápido. Continua divergente."
+  },
+  {
+   "slug": "pau-branco",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Cordia oncocalyx (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lento (até 30 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "Já pesado: Carvalho diz lento; Plantas para o Futuro Nordeste e Girão 2022, rápido (cerca de 1 m por ano em solo fértil). Continua divergente."
+  },
+  {
+   "slug": "fruta-de-ema",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Couepia grandiflora (busca pelo nome), Polinização: Mariposa (SILVA et al., 2012)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Mariposa (SILVA et al., 2012)",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "trapia",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Crateva tapia (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "mulungu",
+   "campo": "pets",
+   "valor": "toxica",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Erythrina velutina (busca pelo nome), Uso Econômico: tóxica para animais (não diz quais)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "... Tóxico para animais",
+   "revisao": "corrigida",
+   "motivo": "Vale toxica pela parte 3 (tóxica para animais, sem dizer quais); faltava registrar o que pesa contra.",
+   "nota": "DIVERGENTE: pets — o WebAmbiente marca a espécie como tóxica para animais, sem dizer quais, e na mesma página como forrageira; a busca não achou caso em cão, gato ou gado. Ficou toxica, o valor mais cauteloso."
+  },
+  {
+   "slug": "pitangueira",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Eugenia uniflora (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Plantas para o Futuro Nordeste diz lento; IPÊ e FPS-202, moderado; WebAmbiente, rápido."
+  },
+  {
+   "slug": "acaizeiro",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Euterpe oleracea (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Plantas para o Futuro Norte (p. 310) diz crescimento inicial lento; Shanley (p. 169), 5 m por ano."
+  },
+  {
+   "slug": "acai-solteiro",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Euterpe precatoria (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Plantas para o Futuro Norte (p. 310) diz crescimento inicial lento; Shanley (p. 174), 5 m por ano."
+  },
+  {
+   "slug": "acai-solteiro",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Euterpe precatoria (busca pelo nome), Polinização: abelhas, besouros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas, besouros",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "sete-cascas",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Handroanthus spongiosus (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lento (até 30 cm/ano)",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "sete-cascas",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Handroanthus spongiosus (busca pelo nome), Polinização: Abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Handroanthus umbellatus (busca pelo nome), Polinização: Abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "boca-de-sapo",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Jacaranda brasiliana (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: a Embrapa Cerrado diz lento (p. 496) e moderado (p. 812); WebAmbiente, rápido."
+  },
+  {
+   "slug": "velame-branco",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Mandevilla velame (busca pelo nome), Polinização: Mariposas, besouros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Mariposas, besouros",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "canela-de-velho",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Miconia albicans (busca pelo nome), Polinização: Abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas",
+   "revisao": "recusada",
+   "motivo": "Já pesado: a Embrapa também diz abelhas, mas Silveira e Oliveira 2013 dizem que as flores não são visitadas por abelhas (a planta forma semente sem polinização)."
+  },
+  {
+   "slug": "camu-camu",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Myrciaria dubia (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lento (até 30 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "Medidas de campo contradizem \"até 30 cm por ano\": Almeida e outros 2014 (J. Agric. Sci. 6(11), tabela 2 e p. 7), em Roraima, mediram em média 0,8 a 1 m aos 12 meses e 1,4 a 1,9 m aos 24, e citam 1,42 a 1,96 m aos 2 anos em Belém. Fica sem_dados."
+  },
+  {
+   "slug": "sarandi",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Phyllanthus sellowianus (busca pelo nome), Polinização: abelhas e outros insetos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas e outros insetos",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pinheiro-bravo",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Podocarpus lambertii (busca pelo nome), Polinização: abelhas e insetos pequenos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "abelhas e insetos pequenos",
+   "revisao": "recusada",
+   "motivo": "Conífera, sem flor que atraia abelhas; a visita já foi julgada duvidosa em lote anterior (polinização pelo vento)."
+  },
+  {
+   "slug": "pinheiro-bravo",
+   "campo": "floracao_meses",
+   "valor": [
+    8,
+    9
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Podocarpus lambertii (busca pelo nome), Período de floração: ago-set"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ago-set",
+   "revisao": "recusada",
+   "motivo": "Conífera sem flor vistosa; e a Embrapa v. 1 dá outros meses: cones masculinos de abril a junho e femininos de setembro a maio."
+  },
+  {
+   "slug": "abieiro",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Pouteria caimito (busca pelo nome), Polinização: Mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Pouteria macrophylla (busca pelo nome), Polinização: Abelhas, mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas, mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cutite",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Pouteria macrophylla (busca pelo nome), Polinização: Abelhas, mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas, mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "sapota-do-solimoes",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Quararibea cordata (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Plantas para o Futuro diz lento; NParks, médio; Morton, rápido."
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "luz",
+   "valor": [
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Socratea exorrhiza (busca pelo nome), Plantio, Tolerância a sombra: SIM (Tolerante em todo o ciclo de vida)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "SIM (Tolerante em todo o ciclo de vida)",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Socratea exorrhiza (busca pelo nome), Período de floração: novembro, dezembro, janeiro, fevereiro e março"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+     "local": "PDF p. 318, tabela do Acre: floração em maio, junho, julho e agosto"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "nov-mar",
+   "revisao": "corrigida",
+   "motivo": "A parte 7 pede a união das fontes brasileiras: entra a tabela do Acre, com meses diferentes, e todos ficam escritos.",
+   "nota": "DIVERGENTE: floracao_meses — WebAmbiente dá novembro a março; a tabela do Acre, na Coletânea do MMA, maio a agosto. Ficou a união."
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Socratea exorrhiza (busca pelo nome), Período de frutificação: janeiro, fevereiro, março, abril, maio, junho e julho"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+     "local": "PDF p. 318, tabela do Acre: frutificação em março, abril, maio, junho, julho, agosto, setembro e outubro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "jan-jul",
+   "revisao": "corrigida",
+   "motivo": "A parte 7 pede a união das fontes brasileiras: entra a tabela do Acre, e todos os meses ficam escritos.",
+   "nota": "DIVERGENTE: frutificacao_meses — WebAmbiente dá janeiro a julho; a tabela do Acre, na Coletânea do MMA, março a outubro. Ficou a união."
+  },
+  {
+   "slug": "taperebazeiro",
+   "campo": "crescimento",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Spondias mombin (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lento (até 30 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Embrapa v. 2 diz moderado; Guia do Cerrado, lento; Plantas para o Futuro Nordeste, clones de crescimento alto."
+  },
+  {
+   "slug": "mogno",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Swietenia macrophylla (busca pelo nome), Polinização: Abelhas, mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Abelhas, mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Theobroma cacao (busca pelo nome), Período de floração: dez-abr"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "dez-abr",
+   "revisao": "recusada",
+   "motivo": "Os meses não batem com o que há da CEPLAC: a florada sobe na primavera, com pico no fim do ano, e segue até o meio do ano; no Pará há colheita o ano todo, o que pede flor fora de dezembro a abril."
+  },
+  {
+   "slug": "unha-de-gato-rasteira",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Uncaria guianensis (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "unha-de-gato-rasteira",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Uncaria guianensis (busca pelo nome), Polinização: Mariposas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Mariposas",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "taruma-do-cerrado",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Vitex polygama (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Rápido (entre 30 e 100 cm/ano)",
+   "revisao": "recusada",
+   "motivo": "As fontes discordam: Embrapa v. 5 diz lento; Embrapa Cerrado, moderado; WebAmbiente, rápido."
+  }
+ ],
+ "nao_achado": [],
+ "erros_vistos": [
+  {
+   "slug": "tucuma",
+   "campo": "porte_m",
+   "problema": "a ficha usa 25 m, mas duas fontes dão até 30 m; pela parte 4 fica a maior altura dita para a espécie",
+   "fonte": "ppf-norte-tucuma",
+   "valor": 30,
+   "citacoes": [
+    {
+     "fonte_id": "ppf-norte-tucuma",
+     "local": "PDF p. 1: 8 a 30 m de altura"
+    },
+    {
+     "fonte_id": "embrapa-palmeiras-nativas-tucuma-2015",
+     "local": "PDF p. 6: estipe que pode atingir até 30 m de altura"
+    }
+   ],
+   "confianca": "confirmado",
+   "nota": "DIVERGENTE: porte_m — Shanley (p. 215) e Plantas para o Futuro (corantes, p. 765) dão até 25 m; Plantas para o Futuro Norte (p. 161), 8 a 30 m; Macêdo e outros 2015 (p. 373), estipe de até 30 m. Ficou a maior altura dita para a espécie.",
+   "confere": true,
+   "motivo": "30 m confere em duas fontes de grupos diferentes; saiu a citação de Shanley, que dá 25 m e não sustenta o valor."
+  }
+ ]
+}

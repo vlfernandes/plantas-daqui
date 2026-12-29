@@ -37,10 +37,16 @@
     }
   ],
   "luz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": [
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "ficha de Socratea exorrhiza (busca pelo nome), Plantio, Tolerância a sombra: SIM (Tolerante em todo o ciclo de vida)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": null,
@@ -132,16 +138,53 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "ficha de Socratea exorrhiza (busca pelo nome), Período de floração: novembro, dezembro, janeiro, fevereiro e março"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 318, tabela do Acre: floração em maio, junho, julho e agosto"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "ficha de Socratea exorrhiza (busca pelo nome), Período de frutificação: janeiro, fevereiro, março, abril, maio, junho e julho"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 318, tabela do Acre: frutificação em março, abril, maio, junho, julho, agosto, setembro e outubro"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -181,7 +224,10 @@
       },
       {
         "tipo": "outro",
-        "texto": "A seiva pegajosa das raízes de fora é um dos ingredientes de um veneno de flecha indígena."
+        "texto": "A seiva pegajosa das raízes de fora é um dos ingredientes de um veneno de flecha indígena.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [
@@ -197,8 +243,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: pets sem_relatos → sem_dados, porque a monografia do NYBG diz que a seiva das raízes entra em um veneno de flecha e que as folhas têm efeito inseticida; Socratea está ausente da ASPCA e do MSD, mas o indício é na própria espécie. O mesmo fato virou alerta. Espinhos: a fonte só os dá nas raízes, não no tronco. Queda de folhas: nenhuma fonte lida trata disso. INCOMPLETA: falta luz. Nenhuma fonte de cultivo diz sol ou sombra: o PACSOA só fala em lugar quente, abrigado e muito úmido; Rebouças 2016 usou viveiro com 50% de sombra, regime de experimento; as etiquetas de herbário achadas só falam de plantas jovens na sombra e são de um mesmo coletor. Rega: umidade do ar não é rega; sem_dados. Frutifera: o NYBG diz que sementes verdes são comidas de vez em quando; insuficiente. Aves e meses de flor e fruto: nada achado com fonte para o Brasil. Rebouças cita potencial para parques e jardins, o que não vale como calçada. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. | Completar (28/12/2026): crescimento. | Completar (28/12/2026): raiz_tipo, raiz_texto.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: pets sem_relatos → sem_dados, porque a monografia do NYBG diz que a seiva das raízes entra em um veneno de flecha e que as folhas têm efeito inseticida; Socratea está ausente da ASPCA e do MSD, mas o indício é na própria espécie. O mesmo fato virou alerta. Espinhos: a fonte só os dá nas raízes, não no tronco. Queda de folhas: nenhuma fonte lida trata disso. INCOMPLETA: falta luz. Nenhuma fonte de cultivo diz sol ou sombra: o PACSOA só fala em lugar quente, abrigado e muito úmido; Rebouças 2016 usou viveiro com 50% de sombra, regime de experimento; as etiquetas de herbário achadas só falam de plantas jovens na sombra e são de um mesmo coletor. Rega: umidade do ar não é rega; sem_dados. Frutifera: o NYBG diz que sementes verdes são comidas de vez em quando; insuficiente. Aves e meses de flor e fruto: nada achado com fonte para o Brasil. Rebouças cita potencial para parques e jardins, o que não vale como calçada. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. | Completar (28/12/2026): crescimento. | Completar (28/12/2026): raiz_tipo, raiz_texto. | Completar (29/12/2026): luz, floracao_meses, frutificacao_meses. | DIVERGENTE: floracao_meses — WebAmbiente dá novembro a março; a tabela do Acre, na Coletânea do MMA, maio a agosto. Ficou a união. | DIVERGENTE: frutificacao_meses — WebAmbiente dá janeiro a julho; a tabela do Acre, na Coletânea do MMA, março a outubro. Ficou a união.",
   "raiz_tipo": {
     "valor": [
       "aerea"

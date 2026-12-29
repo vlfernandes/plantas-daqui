@@ -68,10 +68,14 @@
     "confianca": "confirmado"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "ficha de Uncaria guianensis (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -197,10 +201,16 @@
     "procurado_em": "2026-12-28"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": [
+      "mariposas (visitam as flores; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "ficha de Uncaria guianensis (busca pelo nome), Polinização: Mariposas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
@@ -255,8 +265,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (23/12/2026). Fontes abertas e fotos olhadas. Floração fev-jun → mai-jul e frutificação abr-ago → jul-ago: agora com dado do Acre (Raposo et al. 2010). DIVERGENTE: meses — Shanley (p. 144 do PDF) dá fev-jun e abr-ago, mas cita Alexiades 2002, e Raposo et al. atribuem fevereiro a maio à selva peruana; Quevedo, em Ucayali (Peru), dá maio-junho. luz mantida: a citação de Quevedo agora aponta a recomendação de plantio a campo aberto, não o ensaio. Foto 543895637 retirada: não mostra os ganchos e a identidade não dá para confirmar. Resumo: diz que não é a Dolichandra unguis-cati (ficha unha-de-gato). Nome: Shanley (p. 143-144 do PDF) usa rasteira e trepadeira para separar as duas Uncaria. pets sem_dados: tem alcaloides ativos; a toxicidade dos tetracíclicos citada em Plantas para o Futuro (p. 1097 do PDF) trata de U. tomentosa; sem caso em animais. Nenhum texto ensina uso ou dose. | Notas da extração ainda válidas: DIVERGENTE: solo — Quevedo diz úmido e até mal drenado; Honório et al. 2016 (em Plantas para o Futuro, p. 1102 do PDF) dizem solos mais drenados e menos férteis. DIVERGENTE: comprimento do cipó — 5 a 10 m (Shanley; Quevedo) ou até 30 m (Plantas para o Futuro); é comprimento na natureza, por isso porte_m sem_dados. rega sem_dados: Rengifo só diz que não tolera seca longa. | Completar (28/12/2026): floracao_meses (corrigido), frutificacao_meses (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (23/12/2026). Fontes abertas e fotos olhadas. Floração fev-jun → mai-jul e frutificação abr-ago → jul-ago: agora com dado do Acre (Raposo et al. 2010). DIVERGENTE: meses — Shanley (p. 144 do PDF) dá fev-jun e abr-ago, mas cita Alexiades 2002, e Raposo et al. atribuem fevereiro a maio à selva peruana; Quevedo, em Ucayali (Peru), dá maio-junho. luz mantida: a citação de Quevedo agora aponta a recomendação de plantio a campo aberto, não o ensaio. Foto 543895637 retirada: não mostra os ganchos e a identidade não dá para confirmar. Resumo: diz que não é a Dolichandra unguis-cati (ficha unha-de-gato). Nome: Shanley (p. 143-144 do PDF) usa rasteira e trepadeira para separar as duas Uncaria. pets sem_dados: tem alcaloides ativos; a toxicidade dos tetracíclicos citada em Plantas para o Futuro (p. 1097 do PDF) trata de U. tomentosa; sem caso em animais. Nenhum texto ensina uso ou dose. | Notas da extração ainda válidas: DIVERGENTE: solo — Quevedo diz úmido e até mal drenado; Honório et al. 2016 (em Plantas para o Futuro, p. 1102 do PDF) dizem solos mais drenados e menos férteis. DIVERGENTE: comprimento do cipó — 5 a 10 m (Shanley; Quevedo) ou até 30 m (Plantas para o Futuro); é comprimento na natureza, por isso porte_m sem_dados. rega sem_dados: Rengifo só diz que não tolera seca longa. | Completar (28/12/2026): floracao_meses (corrigido), frutificacao_meses (corrigido). | Completar (29/12/2026): crescimento, borboletas.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

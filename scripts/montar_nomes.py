@@ -2,8 +2,9 @@
 
 Uso: python scripts/montar_nomes.py
 Fontes, nesta ordem: curadoria/nomes-populares.json (à mão), a própria Flora (nomes dados a sinônimos e
-subespécies), o Registro Nacional de Cultivares (data/raw/rnc.csv, exportado de URL_RNC) e o iNaturalist
-(data/raw/nomes_inat.json, de scripts/nomes_inat.py).
+subespécies), o Registro Nacional de Cultivares (data/raw/rnc.csv, exportado de URL_RNC), o WebAmbiente da Embrapa
+(curadoria/pesquisa/nomes-webambiente.json, revisado) e o iNaturalist (data/raw/nomes_inat.json, de
+scripts/nomes_inat.py).
 """
 from __future__ import annotations
 
@@ -27,6 +28,8 @@ FONTES = {
     "flora": {"titulo": "Flora e Funga do Brasil (sinônimos e subespécies)",
               "url": "https://floradobrasil.jbrj.gov.br/"},
     "rnc": {"titulo": "Registro Nacional de Cultivares, Ministério da Agricultura", "url": URL_RNC},
+    "webambiente": {"titulo": "WebAmbiente, Embrapa",
+                    "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"},
     "inat": {"titulo": "iNaturalist", "url": "https://www.inaturalist.org/taxa/{taxon}"},
 }
 
@@ -59,6 +62,14 @@ def nomes_do_rnc(path: Path, ids: dict[str, int]) -> dict[int, list[str]]:
     return nomes
 
 
+def nomes_do_webambiente(path: Path, ids: dict[str, int]) -> dict[int, list[str]]:
+    nomes: dict[int, list[str]] = defaultdict(list)
+    for cientifico, lista in json.loads(path.read_text(encoding="utf-8"))["especies"].items():
+        if (i := ids.get(cientifico)) is not None:
+            nomes[i].extend(lista)
+    return nomes
+
+
 def main() -> None:
     flora = RAW / "flora"
     especies = load_native_species(flora)
@@ -69,7 +80,8 @@ def main() -> None:
     for n, (nome, d) in enumerate(a_mao.items()):
         fontes[f"mao{n}"] = d["fonte"]
         entradas.append((f"mao{n}", {ids[nome]: d["populares"]}))
-    entradas += [("flora", nomes_de_sinonimos(flora)), ("rnc", nomes_do_rnc(RAW / "rnc.csv", ids))]
+    entradas += [("flora", nomes_de_sinonimos(flora)), ("rnc", nomes_do_rnc(RAW / "rnc.csv", ids)),
+                 ("webambiente", nomes_do_webambiente(RAIZ / "curadoria" / "pesquisa" / "nomes-webambiente.json", ids))]
     inat = json.loads((RAW / "nomes_inat.json").read_text(encoding="utf-8"))
     por_id: dict[int, list[str]] = defaultdict(list)
     taxon: dict[int, str] = {}

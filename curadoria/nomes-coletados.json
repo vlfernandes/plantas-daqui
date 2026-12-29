@@ -8,6 +8,10 @@
 "titulo": "Registro Nacional de Cultivares, Ministério da Agricultura",
 "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php"
 },
+"webambiente": {
+"titulo": "WebAmbiente, Embrapa",
+"url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
+},
 "inat": {
 "titulo": "iNaturalist",
 "url": "https://www.inaturalist.org/taxa/{taxon}"
@@ -70,11 +74,17 @@
 "611": {
 "guarantã-rasteiro": "rnc"
 },
+"621": {
+"pau-amarelo-cetim": "webambiente",
+"pau-cetim": "webambiente"
+},
 "746": {
 "guamixinga-jasmim": "rnc"
 },
 "774": {
-"cum-cum": "rnc"
+"cum-cum": "rnc",
+"canela-de-cutia": "webambiente",
+"carrapateiro": "webambiente"
 },
 "786": {
 "pau-paratudo": "rnc",
@@ -92,10 +102,10 @@
 },
 "823": {
 "caputuna-marfim": "rnc",
-"chupa-ferro": "inat:1521622",
-"caputuva": "inat:1521622",
-"cataguaí": "inat:1521622",
-"limoeiro-do-mato": "inat:1521622"
+"chupa-ferro": "webambiente",
+"caputuva": "webambiente",
+"cataguaí": "webambiente",
+"limoeiro-do-mato": "webambiente"
 },
 "847": {
 "aropoca": "inat:1363326"
@@ -124,7 +134,9 @@
 "mamica-laranjeira": "rnc"
 },
 "1081": {
-"mamica-fedorenta": "rnc"
+"mamica-fedorenta": "rnc",
+"laranjeira-brava": "webambiente",
+"mamiqueira": "webambiente"
 },
 "1104": {
 "mamica-tembetari": "rnc",
@@ -142,6 +154,15 @@
 "limãozinho-bravo": "inat:120126"
 },
 "1162": {
+"maminha-de-porca": "webambiente",
+"laranjeira": "webambiente",
+"arruda": "webambiente",
+"espinheiro": "webambiente",
+"laranjeira-do-mato": "webambiente",
+"coentrilho": "webambiente",
+"coentro": "webambiente",
+"juveva": "webambiente",
+"tambetaruga": "webambiente",
 "teta-de-porca": "inat:281420",
 "tembetari": "inat:281420",
 "mamiqueira": "inat:281420",
@@ -150,6 +171,8 @@
 },
 "1169": {
 "mamica-de-porca": "rnc",
+"maminha-de-porca": "webambiente",
+"equimane": "webambiente",
 "tembetari": "inat:210079",
 "mamica-de-cadela": "inat:210079",
 "tembetaíba": "inat:210079"
@@ -170,21 +193,30 @@
 },
 "1381": {
 "marupá-verdadeiro": "rnc",
-"paraíba": "inat:291679",
-"pau-paraíba": "inat:291679",
-"praíba": "inat:291679",
-"paraparaíba": "inat:291679",
-"caxeta": "inat:291679",
-"caixeta": "inat:291679",
-"marupaúba": "inat:291679",
+"praíba": "webambiente",
+"jangadeiro": "webambiente",
+"tamanqueira": "webambiente",
+"pau-paraíba": "webambiente",
+"caraíba": "webambiente",
+"craíba": "webambiente",
+"paraíba": "webambiente",
+"paraíba-da-serra": "webambiente",
+"caxeta": "webambiente",
+"caixeta": "webambiente",
+"pau-de-perdiz": "webambiente",
+"marupaúba": "webambiente",
+"paraparaíba": "webambiente",
+"paparaúba": "webambiente",
+"papariúba": "webambiente",
+"mata-cachorro": "webambiente",
 "arubá": "inat:291679",
 "marubá": "inat:291679"
 },
 "1394": {
 "marupá-do-campo": "rnc",
+"perdiz": "webambiente",
 "praíba": "inat:884622",
 "pau-paraíba": "inat:884622",
-"perdiz": "inat:884622",
 "pé-de-perdiz": "inat:884622",
 "paparaúba": "inat:884622",
 "pau-caixeta": "inat:884622",
@@ -677,7 +709,9 @@
 "lírio-do-vento": "inat:1264664"
 },
 "4381": {
-"cajuí": "inat:122988",
+"cajuí": "webambiente",
+"cajueiro-do-cerrado": "webambiente",
+"cajueiro-do-campo": "webambiente",
 "acaju": "inat:122988",
 "acajuíba": "inat:122988",
 "caju-manso": "inat:122988",
@@ -700,19 +734,29 @@
 },
 "4384": {
 "gonçalo-alves": "rnc",
+"jequira": "webambiente",
+"pau-gonçalves": "webambiente",
+"gonçalave": "webambiente",
+"aroeira": "webambiente",
+"gonçalo": "webambiente",
+"arueira-brava": "webambiente",
+"arueira-da-mata": "webambiente",
+"gonçaleiro": "webambiente",
+"garapeiro": "webambiente",
+"aroeira-do-campo": "webambiente",
+"gonçalves": "webambiente",
+"chibatã": "webambiente",
+"ubatã": "webambiente",
+"birito": "webambiente",
+"aroeira-mole": "webambiente",
+"aroeira-vermelha": "webambiente",
+"angelim": "webambiente",
 "sete-casca": "inat:184431",
-"gonçalves": "inat:184431",
-"chibatã": "inat:184431",
 "aratanha": "inat:184431",
-"aroeira-do-campo": "inat:184431",
 "batão": "inat:184431",
 "cubatã-vermelho": "inat:184431",
-"ubatã": "inat:184431",
 "guarabú": "inat:184431",
-"aroeira-vermelha": "inat:184431",
-"gomável": "inat:184431",
-"jequira": "inat:184431",
-"pau-gonçalves": "inat:184431"
+"gomável": "inat:184431"
 },
 "4385": {
 "gonçalo-guaritá": "rnc",
@@ -726,7 +770,7 @@
 "aroeira": "flora",
 "bugreiro": "flora",
 "falsa-aroeira-de-bugre": "rnc",
-"aroeira-bugre": "inat:543469",
+"aroeira-bugre": "webambiente",
 "aroeira-braba": "inat:543469",
 "pau-de-bugre": "inat:543469",
 "aroeira-negra": "inat:543469",
@@ -740,16 +784,26 @@
 "aroeira-miúda": "flora",
 "aroeirinha": "flora",
 "falsa-aroeira-brava": "rnc",
-"aroeira-do-brejo": "inat:543079",
-"aroeira-da-capoeira": "inat:543079",
-"bugreiro": "inat:543079"
+"aroeira": "webambiente",
+"aroeira-de-fruto-branco": "webambiente",
+"bugreiro": "webambiente",
+"aroeira-preta": "webambiente",
+"corneíba": "webambiente",
+"aroeira-do-brejo": "webambiente",
+"aroeira-da-capoeira": "webambiente"
 },
 "4396": {
 "quebracho-vermelho": "rnc",
+"quebracho-colorado": "webambiente",
+"chamacoco": "webambiente",
+"pau-preto": "webambiente",
+"quebracho": "webambiente",
+"baraúna-do-sertão": "webambiente",
 "braúna-parda": "inat:745716",
 "braúna-do-sertão": "inat:745716"
 },
 "4397": {
+"aroeira": "webambiente",
 "aroeirinha": "inat:1117846",
 "aroeirinha-preta": "inat:1117846",
 "molhe-cinzento": "inat:1117846",
@@ -758,27 +812,35 @@
 },
 "4398": {
 "aroeira-salsa": "rnc",
+"aroeira-mole": "webambiente",
+"aroeira-periquita": "webambiente",
+"anacuita": "webambiente",
+"corneíba": "webambiente",
+"bálsamo": "webambiente",
+"terebinto": "webambiente",
 "pimenteira-bastarda": "inat:57354",
 "aroeira-salso": "inat:57354",
 "aroeira": "inat:57354",
-"aroeira-mole": "inat:57354",
-"corneiba": "inat:57354",
 "corneita": "inat:57354",
 "anacauíta": "inat:57354",
 "fruto-de-sabiá": "inat:57354",
-"aroeira-periquita": "inat:57354",
-"pimenteiro": "inat:57354",
-"terebinto": "inat:57354",
-"bálsamo": "inat:57354"
+"pimenteiro": "inat:57354"
 },
 "4403": {
 "cajazinho": "rnc"
 },
 "4404": {
+"taperebá-de-anta": "webambiente",
+"taperebá-de-veado": "webambiente",
+"cajazeira-brava": "webambiente",
+"cajá-da-mata": "webambiente",
+"acaiá": "webambiente",
+"caiá": "webambiente",
+"cajá-miúdo": "webambiente",
+"cajazeiro-miúdo": "webambiente",
+"cajá-pequeno": "webambiente",
 "cajazeiro": "inat:85098",
 "taperibá": "inat:85098",
-"cajá-pequeno": "inat:85098",
-"cajazeiro-miúdo": "inat:85098",
 "acaíba": "inat:85098",
 "acajá": "inat:85098",
 "acajaíba": "inat:85098",
@@ -807,25 +869,36 @@
 "manguinha-do-espírito-santo": "inat:1401057"
 },
 "4408": {
-"peito-de-pombo": "inat:286726",
-"cupiúba": "inat:286726",
-"copiúva": "inat:286726",
+"cupiúva": "webambiente",
+"fruto-de-pombo": "webambiente",
+"cupiúba": "webambiente",
+"pau-pomba": "webambiente",
+"saboeiro": "webambiente",
+"tatapiririca": "webambiente",
+"pau-pombo-vermelho": "webambiente",
+"fruta-de-pombo": "webambiente",
+"mangueirinha": "webambiente",
+"pombeiro": "webambiente",
+"tapiririca": "webambiente",
+"tatapirica": "webambiente",
+"cupiúva-vermelha": "webambiente",
+"cedro-í": "webambiente",
+"copiúva": "webambiente",
+"peito-de-pombo": "webambiente",
+"pau-de-pomba": "webambiente",
 "guapiruba": "inat:286726",
 "cedrói": "inat:286726",
 "aroeirana": "inat:286726",
-"fruta-de-pombo": "inat:286726",
-"tatapiririca": "inat:286726",
 "jobo": "inat:286726",
 "bom-nome": "inat:286726",
-"fruto-de-pombo": "inat:286726",
 "cedro-novo": "inat:286726",
 "capuba": "inat:286726"
 },
 "4409": {
-"fruto-de-pombo": "inat:860984",
+"fruto-de-pombo": "webambiente",
+"pau-de-pombo": "webambiente",
 "jaobo": "inat:860984",
-"jobo": "inat:860984",
-"pau-de-pombo": "inat:860984"
+"jobo": "inat:860984"
 },
 "4411": {
 "cabatã-de-leite": "inat:83967"
@@ -852,13 +925,14 @@
 },
 "4521": {
 "peroba-tambu": "rnc",
-"pequiá": "inat:1074476",
-"guatambu": "inat:1074476",
-"guatambu-amarelo": "inat:1074476",
-"tambu-verde": "inat:1074476",
-"peroba": "inat:1074476",
-"peroba-branca": "inat:1074476",
-"tambu-canudo": "inat:1074476"
+"guatambu": "webambiente",
+"guatambu-amarelo": "webambiente",
+"peroba": "webambiente",
+"peroba-branca": "webambiente",
+"pereiro": "webambiente",
+"pequiá": "webambiente",
+"tambu-verde": "webambiente",
+"tambu-canudo": "webambiente"
 },
 "4524": {
 "peroba-amargo": "rnc",
@@ -873,7 +947,8 @@
 },
 "4525": {
 "peroba-osso": "rnc",
-"peroba-poca": "inat:1296397",
+"peroba-poca": "webambiente",
+"guatambu": "webambiente",
 "peroba-iquira": "inat:1296397",
 "peroba-de-lagoa-santa": "inat:1296397",
 "peroba-de-minas": "inat:1296397",
@@ -881,16 +956,16 @@
 },
 "4526": {
 "peroba-de-rego": "rnc",
-"pau-falha": "inat:878387",
-"carapanaúba": "inat:878387",
-"canela-de-velho": "inat:878387",
-"carapanaúba-amarela": "inat:878387",
-"pau-pereira": "inat:878387",
-"pau-quina": "inat:878387",
-"peroba": "inat:878387",
-"peroba-de-gomo": "inat:878387",
-"quina-quina": "inat:878387",
-"quina-de-rego": "inat:878387"
+"carapanaúba": "webambiente",
+"canela-de-velho": "webambiente",
+"carapanaúba-amarela": "webambiente",
+"pau-pereira": "webambiente",
+"pau-quina": "webambiente",
+"peroba": "webambiente",
+"peroba-de-gomo": "webambiente",
+"quina-quina": "webambiente",
+"quina-de-rego": "webambiente",
+"pau-falha": "inat:878387"
 },
 "4527": {
 "peroba-nobre": "rnc",
@@ -903,38 +978,50 @@
 },
 "4528": {
 "peroba-cetim": "rnc",
-"peroba-guatambu": "rnc"
+"peroba-guatambu": "rnc",
+"peroba": "webambiente",
+"guatambu": "webambiente"
 },
 "4529": {
 "peroba-da-praia": "rnc",
 "peroba-mica": "rnc",
 "guatambu": "rnc",
-"guatambu-oliva": "inat:790703",
-"guatambu-branco": "inat:790703",
-"guatambu-legítimo": "inat:790703",
-"guatambu-amarelo": "inat:790703",
-"guatambu-rosa": "inat:790703",
-"amarelão": "inat:790703",
-"peroba": "inat:790703",
+"guatambu-branco": "webambiente",
+"guatambu-oliva": "webambiente",
+"guatambu-legítimo": "webambiente",
+"guatambu-amarelo": "webambiente",
+"guatambu-rosa": "webambiente",
+"amarelão": "webambiente",
+"peroba": "webambiente",
+"peroba-vermelha": "webambiente",
 "tambu": "inat:790703",
 "guatambu-peroba": "inat:790703",
 "guatambu-vermelho": "inat:790703",
-"peroba-vermelha": "inat:790703",
 "guatambu-marfim": "inat:790703",
 "pequiá-branco": "inat:790703",
 "pau-de-tanho-branco": "inat:790703",
 "pequiá-marfim": "inat:790703"
 },
 "4530": {
-"peroba": "inat:189511",
+"amargoso": "webambiente",
+"guatambu-amarelo": "webambiente",
+"pau-cabloco": "webambiente",
+"peroba-verdadeira": "webambiente",
+"pereiro": "webambiente",
+"peroba-comum": "webambiente",
+"peroba": "webambiente",
+"peroba-açu": "webambiente",
+"peroba-mirim": "webambiente",
+"perobeira": "webambiente",
+"peroba-osso": "webambiente",
+"peroba-paulista": "webambiente",
+"peroba-rajada": "webambiente",
+"peroba-de-são-paulo": "webambiente",
+"peroba-do-rio": "webambiente",
+"perobinha": "webambiente",
+"perova": "webambiente",
 "peroba-amargosa": "inat:189511",
-"peroba-rajada": "inat:189511",
-"peroba-açu": "inat:189511",
 "sobro": "inat:189511",
-"peroba-comum": "inat:189511",
-"peroba-do-rio": "inat:189511",
-"peroba-paulista": "inat:189511",
-"peroba-mirim": "inat:189511",
 "peroba-miúda": "inat:189511"
 },
 "4532": {
@@ -958,26 +1045,27 @@
 },
 "4534": {
 "peroba-cascuda": "rnc",
-"amargoso": "inat:83757",
-"peroba": "inat:83757",
-"araracanga": "inat:83757",
-"pau-amarelo": "inat:83757",
-"pequiá-marfim": "inat:83757",
-"pitiá": "inat:83757",
-"quina-da-mata": "inat:83757",
-"guatambu-rugoso": "inat:83757"
+"amargoso": "webambiente",
+"peroba": "webambiente",
+"araracanga": "webambiente",
+"pau-amarelo": "webambiente",
+"pequiá-marfim": "webambiente",
+"pitiá": "webambiente",
+"quina-da-mata": "webambiente",
+"guatambu-rugoso": "webambiente"
 },
 "4535": {
 "peroba-vermelho": "rnc",
-"guatambu-vermelho": "inat:785502",
-"carrasco": "inat:785502",
-"pau-pereira-do-mato": "inat:785502",
-"pereira-branca": "inat:785502",
-"pereiro": "inat:785502",
-"guatambu": "inat:785502",
-"perobinha": "inat:785502",
-"pau-pereira-do-campo": "inat:785502",
-"pereira-do-campo": "inat:785502"
+"guatambu-vermelho": "webambiente",
+"carrasco": "webambiente",
+"pau-pereira-do-mato": "webambiente",
+"guatambu": "webambiente",
+"perobinha": "webambiente",
+"pau-pereira-do-campo": "webambiente",
+"pereira-do-campo": "webambiente",
+"peroba-branca": "webambiente",
+"pereiro": "webambiente",
+"pereira-branca": "inat:785502"
 },
 "4551": {
 "mucugê-marfim": "inat:1401164",
@@ -989,19 +1077,25 @@
 },
 "4606": {
 "pau-pereira-amargoso": "rnc",
-"pereirinha": "inat:1401054",
-"pau-pereiro": "inat:1401054",
-"quinarana": "inat:1401054",
+"camará-de-bilro": "webambiente",
+"camará-do-mato": "webambiente",
+"canudo-amargoso": "webambiente",
+"chapéo-de-sol": "webambiente",
+"pau-de-pente": "webambiente",
+"pau-pereiro": "webambiente",
+"pereirinha": "webambiente",
+"pereiro": "webambiente",
+"pereiroá": "webambiente",
+"pignaciba": "webambiente",
+"pinguaciba": "webambiente",
+"quina-amargosa": "webambiente",
+"quinarana": "webambiente",
+"ubá-açu": "webambiente",
+"ubá-assú": "webambiente",
 "quina": "inat:1401054",
-"ubá-açu": "inat:1401054",
 "pau-forquilha": "inat:1401054",
-"pereiro": "inat:1401054",
-"camará-do-mato": "inat:1401054",
 "tringuaba": "inat:1401054",
-"pau-pente": "inat:1401054",
-"pinguaciba": "inat:1401054",
-"canudo-amargoso": "inat:1401054",
-"quina-amargosa": "inat:1401054"
+"pau-pente": "inat:1401054"
 },
 "4610": {
 "mixiú": "inat:1066020",
@@ -1325,8 +1419,8 @@
 "espinho-de-agulha": "inat:560903"
 },
 "5303": {
+"sucará": "webambiente",
 "açucará": "inat:1355418",
-"sucará": "inat:1355418",
 "não-me-toque": "inat:1355418",
 "cambará-de-espinho": "inat:1355418",
 "espinho-de-agulha": "inat:1355418",
@@ -1335,13 +1429,13 @@
 "5315": {
 "candeia": "rnc",
 "candeinha": "rnc",
-"candeia-verdadeira": "inat:627131",
-"cambará": "inat:627131",
-"dedal": "inat:627131",
-"dedaleira": "inat:627131",
-"dedaleiro": "inat:627131",
-"pacari": "inat:627131",
-"pau-de-candeia": "inat:627131"
+"candeia-verdadeira": "webambiente",
+"cambará": "webambiente",
+"dedal": "webambiente",
+"dedaleira": "webambiente",
+"dedaleiro": "webambiente",
+"pacari": "webambiente",
+"pau-de-candeia": "webambiente"
 },
 "5342": {
 "margaridão-do-banhado": "inat:634267"
@@ -1424,14 +1518,14 @@
 },
 "5745": {
 "urucum-bravo": "flora",
-"açafroa": "inat:127676",
+"urucu": "webambiente",
+"açafroa": "webambiente",
+"açafroeira-da-terra": "webambiente",
 "açafrão": "inat:127676",
 "urucuzeiro": "inat:127676",
 "açafroa-da-bahia": "inat:127676",
 "uru-uva": "inat:127676",
 "orucu": "inat:127676",
-"urucu": "inat:127676",
-"açafroeira-da-terra": "inat:127676",
 "tinta": "inat:127676",
 "coloral": "inat:127676",
 "açafroa-do-brasil": "inat:127676",
@@ -1529,6 +1623,10 @@
 "gravatá-do-cerrado": "inat:524223"
 },
 "5957": {
+"gravateiro": "webambiente",
+"caraguateiro": "webambiente",
+"caraguatá": "webambiente",
+"gravatá": "webambiente",
 "caraguatá-do-mato": "inat:482839",
 "caraguatá-da-praia": "inat:482839"
 },
@@ -1598,17 +1696,42 @@
 "breu-de-caatinga": "flora",
 "breu-de-campina": "flora",
 "breu-almécega": "rnc",
-"amescla-de-cheiro": "inat:706945",
-"almecegueira": "inat:706945",
+"guapeva": "webambiente",
+"almecegueira-cheirosa": "webambiente",
+"amescla": "webambiente",
+"amescla-de-cheiro": "webambiente",
+"amescla-cheirosa": "webambiente",
+"amescla-de-resina": "webambiente",
+"breu": "webambiente",
+"amescla-mirim": "webambiente",
+"breu-branco-da-praia": "webambiente",
+"almesca": "webambiente",
+"almíscar": "webambiente",
+"breu-vermelho": "webambiente",
+"ameciqueira": "webambiente",
+"armesca": "webambiente",
+"almecega-cascuda": "webambiente",
+"breu-branco": "webambiente",
+"breu-cascudo": "webambiente",
+"carne-de-vaca": "webambiente",
+"mangueira-brava": "webambiente",
+"mangueirinha": "webambiente",
+"margaridinha": "webambiente",
+"cicatã": "webambiente",
+"almecega-brava": "webambiente",
+"amescla-aroeira": "webambiente",
+"incenso": "webambiente",
+"almecegueira": "webambiente",
+"animé": "webambiente",
+"breu-almesca": "webambiente",
+"mangue": "webambiente",
+"ubiracica": "webambiente",
 "breu-branco-verdadeiro": "inat:706945",
-"almecegueira-cheirosa": "inat:706945",
 "almecegueira-de-cheiro": "inat:706945",
 "almecegueira-vermelha": "inat:706945",
 "almecegueiro-bravo": "inat:706945",
 "guapuicí": "inat:706945",
-"amescla": "inat:706945",
 "almacega": "inat:706945",
-"breu-branco": "inat:706945",
 "manguinha-brava": "inat:706945",
 "pau-de-incenso": "inat:706945"
 },
@@ -1622,9 +1745,13 @@
 },
 "6599": {
 "breu-do-brejo": "rnc",
+"almecegueira-do-brejo": "webambiente",
+"almecegueira": "webambiente",
+"breu-manga": "webambiente",
+"amescla": "webambiente",
+"almésega": "webambiente",
 "guapuicí-graúdo": "inat:1424903",
-"amecegueira-do-brejo": "inat:1424903",
-"almecegueira": "inat:1424903"
+"amecegueira-do-brejo": "inat:1424903"
 },
 "6601": {
 "amescla-grande": "rnc",
@@ -1661,7 +1788,8 @@
 },
 "6678": {
 "congonheira": "flora",
-"laranjeira-do-banhado": "inat:1267930",
+"laranjeira-do-banhado": "webambiente",
+"pau-puleiro": "webambiente",
 "guaré": "inat:1267930",
 "laranjeira-do-brejo": "inat:1267930",
 "chá-do-brejo": "inat:1267930"
@@ -1687,11 +1815,15 @@
 "mamãozinho-anguloso": "inat:1175342"
 },
 "6682": {
+"mamão": "webambiente",
+"mamão-de-veado-branco": "webambiente",
+"mamão-bravo": "webambiente",
+"mamão-do-mato": "webambiente",
+"mamoeiro-bravo": "webambiente",
+"mamuí": "webambiente",
 "barrigudo": "inat:556969",
 "chamburu": "inat:556969",
 "mamão-de-veado": "inat:556969",
-"mamão-do-mato": "inat:556969",
-"mamoeiro-bravo": "inat:556969",
 "mamoeiro-de-espinho": "inat:556969",
 "mamãozinho-da-mata": "inat:556969",
 "bananinha": "inat:556969",
@@ -1699,18 +1831,22 @@
 },
 "6688": {
 "pequizeiro": "rnc",
+"pequiá": "webambiente",
+"pequiá-verdadeiro": "webambiente",
+"pequiá-vermelho": "webambiente",
+"pitiá": "webambiente",
+"pequi-do-cerrado": "webambiente",
+"saco-de-bode": "webambiente",
 "piqui": "inat:464113",
 "piquiá-bravo": "inat:464113",
 "amêndoa-de-espinho": "inat:464113",
 "grão-de-cavalo": "inat:464113",
-"pequiá": "inat:464113",
 "pequiá-pedra": "inat:464113",
 "pequerim": "inat:464113",
 "suari": "inat:464113",
 "piquiá": "inat:464113",
 "pequi-comum": "inat:464113",
-"pequi-mineiro": "inat:464113",
-"pequi-do-cerrado": "inat:464113"
+"pequi-mineiro": "inat:464113"
 },
 "6689": {
 "pequi-vinagreiro": "rnc",
@@ -1731,8 +1867,9 @@
 },
 "6738": {
 "chichuarana": "rnc",
+"bacupari-da-mata": "webambiente",
+"saputá": "webambiente",
 "uarutama": "inat:700672",
-"saputá": "inat:700672",
 "siputá": "inat:700672"
 },
 "6740": {
@@ -1772,7 +1909,7 @@
 "saputá-jabuticaba": "inat:1116885"
 },
 "6791": {
-"saputá": "inat:316840",
+"saputá": "webambiente",
 "siputá-de-árvore": "inat:316840",
 "siputá-arbóreo": "inat:316840",
 "bacupari-do-cerrado": "inat:316840",
@@ -1803,12 +1940,33 @@
 "6827": {
 "jacareúba-angular": "rnc",
 "jacareúba-guanandi": "rnc",
+"bálsamo-jacareúba": "webambiente",
+"beleza": "webambiente",
+"landinho": "webambiente",
+"cedro-mangue": "webambiente",
+"cedro-do-pântano": "webambiente",
+"guanandi-amarelo": "webambiente",
+"guanandi-carvalho": "webambiente",
+"guanandi-poca": "webambiente",
+"guanandi-cedro": "webambiente",
+"guanandi-jaca": "webambiente",
+"guanandi-landim": "webambiente",
+"jacaríuba": "webambiente",
+"olandi-carvalho": "webambiente",
+"guanandi-lombriga": "webambiente",
+"guanandi-vermelho": "webambiente",
+"guanantim": "webambiente",
+"lantim": "webambiente",
+"oanandí": "webambiente",
+"oonandi": "webambiente",
+"pau-de-maria": "webambiente",
+"gulanvin-carvalho": "webambiente",
+"jacareíba": "webambiente",
+"landi-carvalho": "webambiente",
 "olandi": "inat:83122",
 "olandim": "inat:83122",
 "galandim": "inat:83122",
 "gulande-carvalho": "inat:83122",
-"guanandi-carvalho": "inat:83122",
-"guanandi-cedro": "inat:83122",
 "fruta-garapa": "inat:83122",
 "mogno-do-brejo": "inat:83122"
 },
@@ -1822,7 +1980,9 @@
 "tamaquaré-branco": "inat:184309"
 },
 "6832": {
-"mangue-formiga": "inat:461882"
+"criúba": "webambiente",
+"manga-da-praia": "webambiente",
+"mangue-formiga": "webambiente"
 },
 "6834": {
 "manga-da-praia": "inat:604086",
@@ -1853,13 +2013,17 @@
 "bacupari-miúdo": "rnc",
 "bacuparizinho": "rnc",
 "bacuripari": "rnc",
-"bacupari-liso": "inat:474336",
-"bacuri": "inat:474336",
-"bacu": "inat:474336",
-"bacopari-do-rio": "inat:474336",
-"limão-do-mato": "inat:474336",
-"poroco": "inat:474336",
-"sacopari": "inat:474336"
+"bacuri": "webambiente",
+"bacuripari-liso": "webambiente",
+"bacu": "webambiente",
+"bacopari-do-rio": "webambiente",
+"limão-do-mato": "webambiente",
+"poroco": "webambiente",
+"sacopari": "webambiente",
+"cupari": "webambiente",
+"acopari": "webambiente",
+"acupari": "webambiente",
+"bacupari-liso": "inat:474336"
 },
 "6853": {
 "guanandi-branco": "rnc",
@@ -1868,6 +2032,7 @@
 "bacoparé": "rnc",
 "bacopari-miúdo": "rnc",
 "bacuri-miúdo": "rnc",
+"bacuri": "webambiente",
 "bacupari-verdadeiro": "inat:1080463",
 "mangostão-amarelo": "inat:1080463",
 "escropari": "inat:1080463",
@@ -1876,13 +2041,20 @@
 "6854": {
 "achachairú": "rnc",
 "charichuela": "rnc",
+"bacuri": "webambiente",
 "bacupari": "inat:291399",
 "bacuri-pari": "inat:291399",
-"bacuri": "inat:291399",
 "bacuri-selvagem": "inat:291399"
 },
 "6856": {
 "nagib": "inat:186277"
+},
+"6860": {
+"folha-santa": "webambiente",
+"saco-de-boi": "webambiente",
+"pau-de-santo": "webambiente",
+"pau-de-são-josé": "webambiente",
+"gordiana": "webambiente"
 },
 "6869": {
 "pau-santo-da-serra": "rnc",
@@ -1911,6 +2083,10 @@
 "6891": {
 "cana-de-macaco": "rnc"
 },
+"6901": {
+"gabirobinha": "webambiente",
+"jacarezinho": "webambiente"
+},
 "6902": {
 "gaura-escovinha": "rnc"
 },
@@ -1925,13 +2101,14 @@
 },
 "6912": {
 "canapaúba": "rnc",
+"mangue-do-brejo": "webambiente",
 "canaponga": "inat:62854",
 "cereiba": "inat:62854",
 "mangue-canapomba": "inat:62854"
 },
 "6915": {
-"amarelinho": "inat:790464",
-"sarandi": "inat:790464"
+"sarandi": "webambiente",
+"amarelinho": "inat:790464"
 },
 "6917": {
 "capitão-amarelo": "rnc",
@@ -2034,6 +2211,9 @@
 "7112": {
 "ololiuhqui": "rnc"
 },
+"7121": {
+"cangalheiro": "webambiente"
+},
 "7124": {
 "guareperé-canjiquinha": "rnc",
 "guaperê": "inat:956211",
@@ -2095,15 +2275,15 @@
 },
 "7337": {
 "lixeira": "rnc",
-"sambaíba": "inat:84585",
-"cajueiro-bravo": "inat:84585",
-"lixa": "inat:84585",
-"caimbé": "inat:84585",
-"cajueiro-bravo-do-campo": "inat:84585",
-"cajueiro-do-mato": "inat:84585",
-"cambarba": "inat:84585",
-"marajoara": "inat:84585",
-"pentieira": "inat:84585",
+"lixa": "webambiente",
+"cajueiro-bravo": "webambiente",
+"caimbé": "webambiente",
+"cajueiro-bravo-do-campo": "webambiente",
+"pentieira": "webambiente",
+"sambaíba": "webambiente",
+"cajueiro-do-mato": "webambiente",
+"cambarba": "webambiente",
+"marajoara": "webambiente",
 "sobro": "inat:84585"
 },
 "7345": {
@@ -2189,8 +2369,9 @@
 },
 "7437": {
 "caqui-jacu": "rnc",
+"maria-preta": "webambiente",
+"fruto-de-jacu-macho": "webambiente",
 "marmelinho-do-campo": "inat:543021",
-"maria-preta": "inat:543021",
 "cinzeiro": "inat:543021",
 "fruta-de-jacu-macho": "inat:543021",
 "fruta-de-jacu-do-mato": "inat:543021",
@@ -2268,6 +2449,7 @@
 },
 "7735": {
 "escalonia-branca": "rnc",
+"cana-de-pito": "webambiente",
 "espongeira": "inat:401752"
 },
 "7778": {
@@ -2339,7 +2521,7 @@
 "7975": {
 "pixaim": "rnc",
 "umirí-de-cheiro": "rnc",
-"umiri": "inat:120159",
+"umiri": "webambiente",
 "muréua": "inat:120159",
 "mapuranga": "inat:120159",
 "mapirunga": "inat:120159"
@@ -2374,8 +2556,13 @@
 },
 "8032": {
 "sobro": "rnc",
-"pau-de-sobre": "inat:904470",
-"sobre": "inat:904470"
+"pau-sobre": "webambiente",
+"pau-de-sobre": "webambiente",
+"sobre": "webambiente",
+"cabriteiro": "webambiente",
+"bapeba-preta": "webambiente",
+"fruta-de-anta": "webambiente",
+"aderno": "webambiente"
 },
 "8043": {
 "alho-do-campo": "inat:84547",
@@ -2430,11 +2617,13 @@
 "8120": {
 "fruta-de-papagaio-do-cerrado": "rnc",
 "tamanqueiro-grande": "rnc",
+"fruta-de-papagaio": "webambiente",
+"milho-de-grilo": "webambiente",
+"tamanqueiro-do-cerrado": "webambiente",
+"papagaio": "webambiente",
 "tamanqueiro": "inat:983613",
 "minura": "inat:983613",
-"papagaio": "inat:983613",
-"pau-de-tamanco": "inat:983613",
-"tamanqueiro-do-cerrado": "inat:983613"
+"pau-de-tamanco": "inat:983613"
 },
 "8129": {
 "poejo-serrano": "inat:890628"
@@ -2476,9 +2665,12 @@
 },
 "8368": {
 "tarumã-da-várzea": "rnc",
+"tarumã": "webambiente",
+"azeitona-do-mato": "webambiente",
+"tarumã-do-brejo": "webambiente",
+"pau-de-flor": "webambiente",
+"tarumeiro": "webambiente",
 "jaramantaia": "inat:563929",
-"tarumã": "inat:563929",
-"tarumeiro": "inat:563929",
 "tarumã-do-alagado": "inat:563929",
 "tarumã-guaçu": "inat:563929"
 },
@@ -2487,13 +2679,13 @@
 },
 "8371": {
 "tarumã-tuira": "rnc",
-"tarumã-do-cerrado": "inat:563930",
-"maria-preta": "inat:563930",
-"marianeira": "inat:563930",
-"velame-do-campo": "inat:563930",
-"tarumã": "inat:563930",
-"mameira": "inat:563930",
-"mariá-preto": "inat:563930"
+"tarumã-do-cerrado": "webambiente",
+"maria-preta": "webambiente",
+"marianeira": "webambiente",
+"velame-do-campo": "webambiente",
+"tarumã": "webambiente",
+"mameira": "webambiente",
+"mariá-preto": "webambiente"
 },
 "8373": {
 "maria-preta": "inat:904250",
@@ -2509,7 +2701,8 @@
 },
 "8377": {
 "tarumã-azeitona": "rnc",
-"tarumã": "inat:431726",
+"tarumã": "webambiente",
+"tarumã-preto": "webambiente",
 "azeitona-do-mato": "inat:431726",
 "tapinhoan": "inat:431726",
 "tarumã-preta": "inat:431726",
@@ -2597,7 +2790,7 @@
 "caneleira": "inat:1225399"
 },
 "8429": {
-"canela-branca": "inat:1072124",
+"canela-branca": "webambiente",
 "canela-da-várzea": "inat:1072124",
 "canela-louro": "inat:1072124",
 "canela-do-brejo": "inat:1072124",
@@ -2606,14 +2799,24 @@
 "canela-nhoçara": "inat:1072124",
 "espora-de-galo": "inat:1072124"
 },
+"8430": {
+"canela-branca": "webambiente",
+"canela-amarela": "webambiente"
+},
 "8431": {
 "canela-preta": "rnc",
 "canela-imbuía": "rnc",
 "canela-ferrugem": "rnc",
 "canela-louro": "rnc",
-"canela-cheirosa": "rnc"
+"canela-cheirosa": "rnc",
+"canela-batalha": "webambiente",
+"canelinha-branca": "webambiente",
+"canela-amarela": "webambiente",
+"canela-merda": "webambiente"
 },
 "8432": {
+"canela-loura": "webambiente",
+"canela-pinha": "webambiente",
 "canela": "inat:285208",
 "canela-caqui-branca": "inat:285208",
 "canela-fogo": "inat:285208",
@@ -2624,7 +2827,7 @@
 "louro-graveto": "inat:285208"
 },
 "8434": {
-"canela-amarela": "inat:544631",
+"canela-amarela": "webambiente",
 "canela-garuva": "inat:544631",
 "canela-fedorenta": "inat:544631",
 "canela-inuçara": "inat:544631",
@@ -2667,16 +2870,18 @@
 "canela-branca": "inat:1095574"
 },
 "8476": {
-"sassafrás": "inat:866775",
-"sassafrás-amarelo": "inat:866775",
-"canela-funcho": "inat:866775",
-"sassafrás-preto": "inat:866775",
-"sassafrás-rajado": "inat:866775",
-"sassafrazinho": "inat:866775",
-"canela-parda": "inat:866775",
-"canela-cheirosa": "inat:866775",
-"casca-cheirosa": "inat:866775",
-"louro-cheiroso": "inat:866775"
+"canela-sassafrás-de-folha-grande": "webambiente",
+"canela-cheirosa": "webambiente",
+"canela-funcho": "webambiente",
+"canela-parda": "webambiente",
+"casca-preciosa": "webambiente",
+"sassafrás": "webambiente",
+"sassafrás-amarelo": "webambiente",
+"sassafrás-preto": "webambiente",
+"sassafrás-rajado": "webambiente",
+"sassafrazinho": "webambiente",
+"louro-cheiroso": "webambiente",
+"casca-cheirosa": "inat:866775"
 },
 "8479": {
 "imbuia": "inat:441352",
@@ -2694,6 +2899,12 @@
 "imbuia-zebrina": "inat:441352"
 },
 "8480": {
+"louro": "webambiente",
+"louro-abacate": "webambiente",
+"canela-guaicá": "webambiente",
+"canela": "webambiente",
+"canela-pinha": "webambiente",
+"canela-lajeana": "webambiente",
 "canelinha": "inat:865971",
 "canela-lageana": "inat:865971",
 "lageana": "inat:865971",
@@ -2722,16 +2933,29 @@
 "canela": "inat:1072745"
 },
 "8507": {
-"canela-guaicá": "inat:285224",
-"guaicá": "inat:285224",
-"canela-sebo": "inat:285224",
-"canela-parda": "inat:285224",
-"canela-de-corvo": "inat:285224",
+"imbuia": "webambiente",
+"guaicá": "webambiente",
+"canela-sebo": "webambiente",
+"canela": "webambiente",
+"amansa-besta": "webambiente",
+"louro-pimenta": "webambiente",
+"louro-vermelho": "webambiente",
+"canela-amarela": "webambiente",
+"canela-branca": "webambiente",
+"canela-de-corvo": "webambiente",
+"canela-pinho": "webambiente",
+"guaicazeiro": "webambiente",
+"guaitaveiro": "webambiente",
+"canela-guaiaca": "webambiente",
+"canela-guaicá": "webambiente",
+"canela-parda": "webambiente",
 "canela-pimenta": "inat:285224"
 },
 "8509": {
-"canela": "inat:1424750",
-"louro": "inat:1424750",
+"canela": "webambiente",
+"louro": "webambiente",
+"canela-branca": "webambiente",
+"cabelão": "webambiente",
 "canela-de-spix": "inat:1424750",
 "canela-preta": "inat:1424750"
 },
@@ -2745,7 +2969,10 @@
 "pau-andrade": "inat:1102744"
 },
 "8523": {
-"abacateiro-do-mato": "rnc"
+"abacateiro-do-mato": "rnc",
+"pau-de-andrade": "webambiente",
+"maçaranduba": "webambiente",
+"canela-rosa": "webambiente"
 },
 "8535": {
 "canela-verrucosa": "inat:182287",
@@ -2758,18 +2985,25 @@
 "uvarana": "inat:863095"
 },
 "8541": {
-"estopeiro": "inat:462038",
-"cachimbeira": "inat:462038",
-"jequitibá-vermelho": "inat:462038"
+"jequitibá-mestiço": "webambiente",
+"jequetibá": "webambiente",
+"biga-de-macaco": "webambiente",
+"caixão": "webambiente",
+"coatinga": "webambiente",
+"estopeiro": "webambiente",
+"jequitibá-cipó": "webambiente",
+"jequitibá-vermelho": "webambiente",
+"cachimbeira": "inat:462038"
 },
 "8542": {
 "jequitiba-box": "rnc"
 },
 "8543": {
+"estopa": "webambiente",
+"sapucaia-de-apito": "webambiente",
 "jequitibá-vermelho": "inat:190294",
 "jequitibá-cedro": "inat:190294",
 "jequitibá-de-agulheiro": "inat:190294",
-"estopa": "inat:190294",
 "jequitibá-grande": "inat:190294",
 "pau-caixão": "inat:190294",
 "pau-carga": "inat:190294",
@@ -2829,8 +3063,8 @@
 "castanha-sapucaia": "rnc",
 "cumbuca-de-macaco": "rnc",
 "sapucaia-vermelha": "rnc",
-"marmita-de-macaco": "inat:85097",
-"caçamba-do-mato": "inat:85097",
+"marmita-de-macaco": "webambiente",
+"caçamba-do-mato": "webambiente",
 "sapucaia-rosa": "inat:85097"
 },
 "8565": {
@@ -2863,11 +3097,11 @@
 },
 "8680": {
 "falsa-quina": "rnc",
-"quina-do-cerrado": "inat:969840",
-"quina": "inat:969840",
+"quina": "webambiente",
+"quina-do-cerrado": "webambiente",
+"quina-grossa": "webambiente",
 "quineira": "inat:969840",
 "quina-do-campo": "inat:969840",
-"quina-grossa": "inat:969840",
 "quina-branca": "inat:969840",
 "quina-cruzeiro": "inat:969840",
 "quina-da-chapada": "inat:969840",
@@ -2891,13 +3125,14 @@
 },
 "8784": {
 "pacari-verdadeiro": "rnc",
-"dedaleiro": "inat:347879",
-"pacuri": "inat:347879",
-"louro-da-serra": "inat:347879",
-"copinho": "inat:347879",
-"dedal": "inat:347879",
-"mangabeira-brava": "inat:347879",
-"pau-de-bicho": "inat:347879",
+"mangava-brava": "webambiente",
+"mangabeira-brava": "webambiente",
+"dedal": "webambiente",
+"dedaleiro": "webambiente",
+"pacuri": "webambiente",
+"louro-da-serra": "webambiente",
+"copinho": "webambiente",
+"pau-de-bicho": "webambiente",
 "romã-braba": "inat:347879",
 "romã-brava": "inat:347879"
 },
@@ -2906,14 +3141,16 @@
 },
 "8795": {
 "magnólia": "rnc",
-"magnólia-do-brejo": "inat:796452",
-"pinheiro-do-brejo": "inat:796452",
-"canela-do-brejo": "inat:796452",
-"araticum-fruta-de-pau": "inat:796452",
-"magnólia-branca": "inat:796452",
-"pau-palheta": "inat:796452",
-"avaguaçu": "inat:796452",
-"pau-pombo": "inat:796452"
+"magnólia-do-brejo": "webambiente",
+"canela-do-brejo": "webambiente",
+"pinha-brava": "webambiente",
+"uvaguaçu": "webambiente",
+"pinheiro-do-brejo": "webambiente",
+"araticum-fruta-de-pau": "webambiente",
+"magnólia-branca": "webambiente",
+"pau-palheta": "webambiente",
+"pau-pombo": "webambiente",
+"avaguaçu": "inat:796452"
 },
 "8802": {
 "tingui": "inat:1400958",
@@ -2937,11 +3174,11 @@
 },
 "8831": {
 "murici-rosa": "rnc",
+"sumanera": "webambiente",
+"semanera": "webambiente",
+"somanera": "webambiente",
 "murici-do-cerrado": "inat:69977",
-"chaparro-matega": "inat:69977",
-"sumanera": "inat:69977",
-"semanera": "inat:69977",
-"somanera": "inat:69977"
+"chaparro-matega": "inat:69977"
 },
 "8833": {
 "murici-maçã": "inat:1122044",
@@ -2949,6 +3186,7 @@
 "moreci-maçã": "inat:1122044"
 },
 "8835": {
+"murici-pequeno": "webambiente",
 "murici-mirim": "inat:1128552",
 "murici-do-campo": "inat:1128552"
 },
@@ -3023,11 +3261,16 @@
 "benção-de-deus": "rnc"
 },
 "9006": {
-"pau-de-jangada": "inat:209867",
+"jangada-macho": "webambiente",
+"pau-de-jangada": "webambiente",
+"piúba": "webambiente",
+"embira-branca": "webambiente",
+"escova-de-macaco": "webambiente",
+"balseiro": "webambiente",
+"pau-de-balsa": "webambiente",
+"solta-cavaco": "webambiente",
+"cortiça": "webambiente",
 "pau-jangada": "inat:209867",
-"cortiça": "inat:209867",
-"embira-branca": "inat:209867",
-"escova-de-macaco": "inat:209867",
 "jangadeira": "inat:209867"
 },
 "9010": {
@@ -3048,10 +3291,12 @@
 },
 "9035": {
 "paineira-de-espinho": "rnc",
+"paineira-branca": "webambiente",
 "barriguda-branca": "inat:701388"
 },
 "9036": {
 "paineira-de-espinho": "rnc",
+"barriguda": "webambiente",
 "barriguda-rosa": "inat:869521",
 "barriguda-do-pantanal": "inat:869521"
 },
@@ -3137,16 +3382,27 @@
 },
 "9092": {
 "açoita-cavalo-preto": "rnc",
-"mutambo-preto": "inat:564465",
-"açoita-cavalo": "inat:564465",
-"mutamba-preta": "inat:564465"
+"açoita-cavalo": "webambiente",
+"mutamba-preta": "webambiente",
+"mutambo-preto": "inat:564465"
 },
 "9094": {
 "açoita-cavalo-branco": "rnc",
+"açoita-cavalo": "webambiente",
+"açoita-cavalo-do-miúdo": "webambiente",
+"ibitinga": "webambiente",
+"ivantingui": "webambiente",
+"vatinga": "webambiente",
+"açoita-cavalo-vermelho": "webambiente",
+"biatingui": "webambiente",
+"caoveti": "webambiente",
+"envireira-do-campo": "webambiente",
+"estribeiro": "webambiente",
+"estriveira": "webambiente",
+"guaxima-do-campo": "webambiente",
+"ibatingui": "webambiente",
+"ivatingui": "webambiente",
 "açoita-cavalo-miúdo": "inat:135403",
-"ibatingui": "inat:135403",
-"ivatingui": "inat:135403",
-"açoita-cavalo": "inat:135403",
 "pau-de-canga": "inat:135403",
 "caiboti": "inat:135403"
 },
@@ -3164,8 +3420,8 @@
 },
 "9097": {
 "açoita-cavalo-amarelo": "rnc",
-"envireira-do-campo": "inat:796114",
-"açoita-cavalo": "inat:796114"
+"açoita-cavalo": "webambiente",
+"envireira-do-campo": "webambiente"
 },
 "9104": {
 "guaxuma-roxa": "inat:165294"
@@ -3189,7 +3445,8 @@
 },
 "9195": {
 "embiruçu-da-mata": "rnc",
-"embiruçu": "inat:569854",
+"embiruçu": "webambiente",
+"paina-do-brejo": "webambiente",
 "imbiruçu": "inat:569854",
 "paina-amarela": "inat:569854",
 "paina-de-arpoador": "inat:569854",
@@ -3197,10 +3454,12 @@
 },
 "9196": {
 "embiruçu-do-cerrado": "rnc",
-"embiruçu-do-mato": "inat:921361",
-"ibiraçu": "inat:921361",
-"paineira-lisa": "inat:921361",
-"paineira-rosada": "inat:921361"
+"imbiruçu": "webambiente",
+"embiruçu-do-mato": "webambiente",
+"manonarana": "webambiente",
+"ibiraçu": "webambiente",
+"paineira-lisa": "webambiente",
+"paineira-rosada": "webambiente"
 },
 "9198": {
 "pau-rei": "rnc",
@@ -3330,6 +3589,8 @@
 },
 "9668": {
 "jacatirão-folha-branca": "rnc",
+"folha-branca": "webambiente",
+"pixirica": "webambiente",
 "canela-de-velho": "inat:285566",
 "carvãozinho": "inat:285566"
 },
@@ -3343,6 +3604,9 @@
 "pixirica": "inat:48888",
 "jacatirão": "inat:48888"
 },
+"9683": {
+"sabiazeira": "webambiente"
+},
 "9685": {
 "quaresmeira-de-bosque": "rnc"
 },
@@ -3351,7 +3615,7 @@
 },
 "9688": {
 "jacatirão-açu": "rnc",
-"jacatirão": "inat:1394940",
+"jacatirão": "webambiente",
 "jacatirão-de-copada": "inat:1394940",
 "nhacatirão": "inat:1394940",
 "carvalho-vermelho": "inat:1394940",
@@ -3415,7 +3679,8 @@
 "cruerí": "inat:785894"
 },
 "9820": {
-"gurguri": "inat:1143863",
+"gurguri": "webambiente",
+"muirauba": "webambiente",
 "goiabarana": "inat:1143863",
 "ururi": "inat:1143863",
 "murta-de-parida": "inat:1143863",
@@ -3429,28 +3694,54 @@
 "cedro-bravo": "flora",
 "canjerana": "rnc",
 "canjerana-canjerana": "rnc",
+"cacharana": "webambiente",
+"cariarana": "webambiente",
+"cambarana": "webambiente",
+"caroba": "webambiente",
+"cedro-ná": "webambiente",
+"pindaiborana": "webambiente",
+"caierana": "webambiente",
+"cajá-catinga": "webambiente",
+"cajarana": "webambiente",
+"canjerana-vermelha": "webambiente",
+"pau-santo": "webambiente",
+"cancherana": "webambiente",
+"canharana": "webambiente",
 "cedro-canjerana": "inat:184362",
 "canjerana-de-prego": "inat:184362",
-"cajarana": "inat:184362",
-"canharana": "inat:184362",
 "pau-de-santo": "inat:184362",
-"caierana": "inat:184362",
 "cajá-espúrio": "inat:184362"
 },
 "9990": {
 "cedro-vermelha": "rnc",
-"cedro-rosa": "inat:135399",
+"cedro-branco": "webambiente",
+"acaiacá": "webambiente",
+"acaiacatinga": "webambiente",
+"acajá-catinga": "webambiente",
+"acajatinga": "webambiente",
+"acaju": "webambiente",
+"acaju-caatinga": "webambiente",
+"capiúva": "webambiente",
+"cedrinho": "webambiente",
+"cedro-amarelo": "webambiente",
+"cedro-batata": "webambiente",
+"cedro-branco-batata": "webambiente",
+"cedro-fofo": "webambiente",
+"cedro-rosado": "webambiente",
+"cedro-de-carangola": "webambiente",
+"cedro-do-rio": "webambiente",
+"cedro-cetim": "webambiente",
+"cedro-diamantina": "webambiente",
+"cedro-rosa": "webambiente",
+"cedro-roxo": "webambiente",
+"cedro-verdadeiro": "webambiente",
+"cedro-vermelho": "webambiente",
 "cedro": "inat:135399",
-"cedro-vermelho": "inat:135399",
-"cedro-branco": "inat:135399",
-"cedro-batata": "inat:135399",
-"cedro-amarelo": "inat:135399",
-"cedro-cetim": "inat:135399",
 "cedro-da-várzea": "inat:135399"
 },
 "9992": {
 "cedro-cheiroso": "rnc",
-"cedro-do-brejo": "inat:62833",
+"cedro-do-brejo": "webambiente",
 "cedro-pardo": "inat:62833",
 "acujú": "inat:62833"
 },
@@ -3460,9 +3751,11 @@
 "9995": {
 "jite": "rnc",
 "marinheiro-do-mato": "rnc",
+"andirobarana": "webambiente",
+"peloteira": "webambiente",
+"piorreia": "webambiente",
 "camboatã": "inat:83920",
 "carrapeta-verdadeira": "inat:83920",
-"peloteira": "inat:83920",
 "açafroa": "inat:83920",
 "bilreiro": "inat:83920",
 "canjerana-miúda": "inat:83920",
@@ -3497,10 +3790,12 @@
 },
 "10001": {
 "catiguá-guaçu": "rnc",
-"cataguá": "inat:809154",
-"angelim-rosa": "inat:809154",
-"cedrinho": "inat:809154",
-"mangaltô-catinga": "inat:809154",
+"pombeiro": "webambiente",
+"veludo": "webambiente",
+"cataguá": "webambiente",
+"angelim-rosa": "webambiente",
+"cedrinho": "webambiente",
+"mangaltô-catinga": "webambiente",
 "catiguá-vermelho": "inat:809154",
 "lagarteiro": "inat:809154",
 "espeto": "inat:809154"
@@ -3518,6 +3813,7 @@
 },
 "10003": {
 "catiguá-de-ervilha": "rnc",
+"cachuá": "webambiente",
 "pau-de-ervilha": "inat:809219",
 "catiguá": "inat:809219",
 "erva-de-cutia": "inat:809219",
@@ -3546,8 +3842,8 @@
 },
 "10011": {
 "catiguá-de-morcego": "rnc",
+"catiguá": "webambiente",
 "baga-de-morcego": "inat:287096",
-"catiguá": "inat:287096",
 "catiguá-graúdo": "inat:287096",
 "tauvá": "inat:287096",
 "amesca": "inat:287096"
@@ -3629,11 +3925,13 @@
 "10110": {
 "amapá-amargo": "rnc",
 "quiri": "rnc",
+"amapá-amargoso": "webambiente",
+"muirapinima": "webambiente",
+"aitá": "webambiente",
+"leiteira": "webambiente",
+"leiteira-vermelha": "webambiente",
 "muirapimina": "inat:83252",
-"aitá": "inat:83252",
 "quiré": "inat:83252",
-"leiteira": "inat:83252",
-"leiteira-vermelha": "inat:83252",
 "apê-tanga": "inat:83252",
 "mama-cadela-vermelha": "inat:83252"
 },
@@ -3674,10 +3972,15 @@
 "10140": {
 "figueira-do-mato": "rnc",
 "figueira-poliana": "rnc",
-"figueira-de-folha-miúda": "inat:538142"
+"figueira-de-folha-miúda": "webambiente"
 },
 "10147": {
 "caxinguba-de-folha-grande": "inat:285680"
+},
+"10151": {
+"gameleira-apuí": "webambiente",
+"caxinguba": "webambiente",
+"caxinguba-do-igapó": "webambiente"
 },
 "10152": {
 "gameleira": "rnc",
@@ -3753,6 +4056,7 @@
 },
 "10168": {
 "figueira-assasina": "rnc",
+"figueira-de-folha-larga": "webambiente",
 "figueira-mata-pau": "inat:543681",
 "figueira-do-mato": "inat:543681",
 "figueira": "inat:543681",
@@ -3798,6 +4102,8 @@
 },
 "10183": {
 "amora-da-mata": "rnc",
+"muiratinga-folha-peluda-grande": "webambiente",
+"inharé-da-folha-peluda": "webambiente",
 "jaquinha": "inat:193283",
 "cajá-catinga": "inat:193283",
 "pau-de-letras": "inat:193283",
@@ -3809,13 +4115,17 @@
 "10186": {
 "taiuva": "flora",
 "tatajuca": "flora",
-"moreira": "inat:209943",
+"amoreira": "webambiente",
+"amarelinho": "webambiente",
+"tajuba": "webambiente",
+"moreira": "webambiente",
+"mora": "webambiente",
+"amora-brava": "webambiente",
+"amora-do-mato": "webambiente",
 "tajuva": "inat:209943",
 "amora-branca": "inat:209943",
 "tatajuva": "inat:209943",
 "tatajiba": "inat:209943",
-"amarelinho": "inat:209943",
-"amoreira": "inat:209943",
 "jataíba": "inat:209943",
 "limãorana": "inat:209943",
 "tatané": "inat:209943",
@@ -3823,9 +4133,7 @@
 "taúba": "inat:209943",
 "pau-de-fogo": "inat:209943",
 "amora-de-espinho": "inat:209943",
-"amora-do-mato": "inat:209943",
 "amora-amarela": "inat:209943",
-"amora-brava": "inat:209943",
 "apé": "inat:209943",
 "jataiúba": "inat:209943",
 "limorana": "inat:209943",
@@ -3868,7 +4176,20 @@
 },
 "10228": {
 "capororoca": "rnc",
-"pororoca-branca": "rnc"
+"pororoca-branca": "rnc",
+"uvinha": "webambiente",
+"cipó-ponte": "webambiente",
+"costela-de-vaca": "webambiente",
+"azeitona-brava": "webambiente",
+"capororoca-mirim": "webambiente",
+"capororoca-branca": "webambiente",
+"azeitona-do-mato": "webambiente",
+"azeitoneira": "webambiente",
+"camará": "webambiente",
+"canela-azeitona": "webambiente",
+"maria-preta": "webambiente",
+"capororoca-açu": "webambiente",
+"capororoca-miúda": "webambiente"
 },
 "10230": {
 "capororoca-do-campo": "rnc"
@@ -3876,9 +4197,18 @@
 "10232": {
 "cafezinho-do-cerrado": "rnc",
 "capororoca-comum": "rnc",
-"capororoca": "inat:287125",
+"copororoca": "webambiente",
+"pororoca": "webambiente",
+"capororoca": "webambiente",
+"tapiroroca": "webambiente",
+"cajueiro-bravo": "webambiente",
+"cafezinho": "webambiente",
+"jacaré": "webambiente",
+"capiroroca": "webambiente",
+"capororoca-do-cerrado": "webambiente",
+"carne-de-vaca": "webambiente",
+"mangue": "webambiente",
 "capororoca-branca": "inat:287125",
-"capororoca-do-cerrado": "inat:287125",
 "jacaré-do-mato": "inat:287125",
 "capororoca-vermelha": "inat:287125"
 },
@@ -3893,29 +4223,56 @@
 "solteira": "rnc",
 "capororoca-do-banhado": "inat:1293470"
 },
+"10239": {
+"capororoca": "webambiente",
+"capororoca-vermelha": "webambiente"
+},
 "10240": {
 "capororoca-do-brejo": "rnc"
 },
 "10242": {
 "pororocão": "rnc",
-"capororoca": "inat:866669",
-"capororocão": "inat:866669",
-"capororoca-verdadeira": "inat:866669",
-"capororoca-branca": "inat:866669"
+"capororoca-verdadeira": "webambiente",
+"caporoca": "webambiente",
+"caporocão": "webambiente",
+"capororoca-branca": "webambiente",
+"pororoca-da-mata": "webambiente",
+"capororoca-da-graúda": "webambiente",
+"capororoca-da-preta": "webambiente",
+"capororocão": "webambiente",
+"capororoca-vermelha": "webambiente",
+"peroba-d'água": "webambiente",
+"pororoca": "webambiente",
+"capororoca": "webambiente",
+"azeitona-brava": "webambiente",
+"mangue": "webambiente"
 },
 "10243": {
 "capororoca": "rnc"
 },
 "10262": {
 "maria-preta": "rnc",
-"murta": "inat:430728",
-"cambuí": "inat:430728",
-"guamirim": "inat:430728"
+"cambuí": "webambiente",
+"murtinha": "webambiente",
+"guaramirim": "webambiente",
+"guruçuca": "webambiente",
+"guamirim": "webambiente",
+"murta": "webambiente",
+"pitanga-da-várzea": "webambiente",
+"vassourinha": "webambiente",
+"guabiju": "webambiente",
+"pitangueira-do-banhado": "webambiente",
+"murteira": "webambiente",
+"guabiroba": "webambiente",
+"guarunçuca": "webambiente"
 },
 "10265": {
 "barapiroca-açu": "rnc"
 },
 "10308": {
+"gabiroba": "webambiente",
+"guavira": "webambiente",
+"guaviroba": "webambiente",
 "guabiroba-vermelha": "inat:563856"
 },
 "10310": {
@@ -3949,6 +4306,9 @@
 },
 "10316": {
 "gabiroba-capoteira": "rnc",
+"guamirim-araçá": "webambiente",
+"guamirim-chorão": "webambiente",
+"brasa-viva": "webambiente",
 "sete-capotes": "inat:563860",
 "sete-capas": "inat:563860",
 "capoteira": "inat:563860",
@@ -4010,16 +4370,21 @@
 "aguaricara": "rnc"
 },
 "10333": {
-"guabiroba-veludo": "rnc"
+"guabiroba-veludo": "rnc",
+"gabiroba": "webambiente"
 },
 "10335": {
 "gabiroba-de-árvore": "rnc",
 "guabiroba-preta": "rnc",
 "guabiroba-folha-de-maçã": "rnc",
+"guabirobeira": "webambiente",
+"guabiroba-miúda": "webambiente",
+"guabirobeira-do-mato": "webambiente",
+"guavirova-de-folha-lisa": "webambiente",
+"guabiroba-da-folha-grande": "webambiente",
+"guabocaba": "webambiente",
 "guabiroba": "inat:560913",
-"guabirobeira": "inat:560913",
 "guabirova": "inat:560913",
-"guabirobeira-do-mato": "inat:560913",
 "guariba": "inat:560913",
 "gabirobeira": "inat:560913"
 },
@@ -4094,6 +4459,8 @@
 },
 "10400": {
 "pitanga-preta": "rnc",
+"jamelão-do-campo": "webambiente",
+"guará-mirim": "webambiente",
 "murta": "inat:556694",
 "guamirim-cereja": "inat:556694",
 "pitanga": "inat:556694"
@@ -4126,12 +4493,12 @@
 "cereja-anã-da-mata-atlântica": "rnc",
 "pitanga-cerejeira": "rnc",
 "pitanga-do-cerrado": "rnc",
+"cerejeira-do-rio-grande": "webambiente",
+"cerejeira-do-mato": "webambiente",
+"cereja": "webambiente",
 "cerejeira": "inat:560900",
-"cerejeira-do-mato": "inat:560900",
-"cereja": "inat:560900",
 "araçazeiro": "inat:560900",
-"cerejeira-da-terra": "inat:560900",
-"cerejeira-do-rio-grande": "inat:560900"
+"cerejeira-da-terra": "inat:560900"
 },
 "10425": {
 "camarinha": "rnc"
@@ -4196,9 +4563,9 @@
 "ibajaí": "rnc",
 "pêssego-do-mato": "rnc",
 "ubajaí": "rnc",
-"pessegueiro-do-mato": "inat:357300",
-"ivaí": "inat:357300",
-"cereja-do-rio-grande": "inat:357300",
+"pessegueiro-do-mato": "webambiente",
+"ivaí": "webambiente",
+"cereja-do-rio-grande": "webambiente",
 "cerejeira-do-rio-grande": "inat:357300"
 },
 "10472": {
@@ -4239,7 +4606,15 @@
 "murta": "inat:518699"
 },
 "10517": {
-"uvaieira": "inat:430996",
+"eucaliptinho": "webambiente",
+"orvalha": "webambiente",
+"pitanga": "webambiente",
+"uvaieira": "webambiente",
+"azedinha": "webambiente",
+"jaboticaba-do-campo": "webambiente",
+"uvaia-do-mato": "webambiente",
+"cerejeira": "webambiente",
+"eucalipto-do-campo": "webambiente",
 "uvalha": "inat:430996",
 "uvalha-do-campo": "inat:430996"
 },
@@ -4317,13 +4692,16 @@
 },
 "10560": {
 "pitanga-vermelha": "rnc",
-"pitangueira-vermelha": "inat:83642",
+"pitangueira-vermelha": "webambiente",
+"pitanga-do-mato": "webambiente",
 "pitanga-roxa": "inat:83642",
 "pitanga-branca": "inat:83642",
-"pitanga-rósea": "inat:83642",
-"pitanga-do-mato": "inat:83642"
+"pitanga-rósea": "inat:83642"
 },
 "10561": {
+"batinga": "webambiente",
+"batinga-branca": "webambiente",
+"guamirim": "webambiente",
 "guapijuim": "inat:966265"
 },
 "10565": {
@@ -4454,7 +4832,9 @@
 },
 "10737": {
 "gruá-mirim-do-mato": "rnc",
-"guamirim": "inat:560915"
+"pitangueira-do-mato": "webambiente",
+"cambuí": "webambiente",
+"guamirim": "webambiente"
 },
 "10740": {
 "myrciaria": "rnc",
@@ -4476,7 +4856,8 @@
 },
 "10756": {
 "guamirim-cambuí": "rnc",
-"guamirim-do-brejo": "rnc"
+"guamirim-do-brejo": "rnc",
+"guamirim": "webambiente"
 },
 "10758": {
 "aperta-goela": "rnc",
@@ -4486,12 +4867,17 @@
 "fruto-de-tilápia": "rnc",
 "guamirim-de-folha-fina": "rnc",
 "guamirim-tinto": "rnc",
-"guamirim-de-folha-miúda": "inat:285739",
+"folha-miúda-branca": "webambiente",
+"guamirim-chorão": "webambiente",
+"lanceira": "webambiente",
+"guamirim-de-folha-miúda": "webambiente",
+"araçazinho": "webambiente",
 "goipuna": "inat:285739"
 },
 "10772": {
 "guamirim-peludo": "rnc",
-"goiaba-brava": "inat:782314",
+"goiaba-brava": "webambiente",
+"goiabeira": "webambiente",
 "goiabinha": "inat:782314",
 "goiaba-braba": "inat:782314",
 "araçá-mulato": "inat:782314",
@@ -4502,16 +4888,20 @@
 "guamirim": "rnc",
 "cambuí": "rnc"
 },
+"10784": {
+"araçá-do-prata": "webambiente"
+},
 "10785": {
-"guabiju-pelado": "rnc"
+"guabiju-pelado": "rnc",
+"araçá-do-mato": "webambiente"
 },
 "10786": {
 "guabiju": "rnc",
-"guabiroba-açu": "inat:440878",
-"guabiju-guaçu": "inat:440878",
-"guabira-guaçu": "inat:440878",
-"guajaraí-da-várzea": "inat:440878",
-"guavira-guaçu": "inat:440878"
+"guabiroba-açu": "webambiente",
+"guabiju-guaçu": "webambiente",
+"guabira-guaçu": "webambiente",
+"guavira-guaçu": "webambiente",
+"guajaraí-da-várzea": "inat:440878"
 },
 "10788": {
 "camboim": "rnc",
@@ -4583,6 +4973,7 @@
 "jabuticaba-cambuí": "rnc",
 "cambuí-preto-da-restinga": "rnc",
 "jabuticaba-macia": "rnc",
+"camboim": "webambiente",
 "cambuim-pequeno": "inat:868013",
 "cambuí": "inat:868013",
 "cambuim": "inat:868013",
@@ -4594,8 +4985,8 @@
 },
 "10804": {
 "murtilho-carrapatinho": "rnc",
+"pau-ferro": "webambiente",
 "pau-ferro-de-flor-púrpura": "inat:441039",
-"pau-ferro": "inat:441039",
 "carrapato": "inat:441039",
 "carrapatinho": "inat:441039",
 "murtilho": "inat:441039"
@@ -4892,6 +5283,8 @@
 "pau-de-mico": "inat:1066107"
 },
 "10971": {
+"limão-bravo": "webambiente",
+"limãozinho": "webambiente",
 "ameixa-do-mato": "inat:83832"
 },
 "10976": {
@@ -4989,7 +5382,8 @@
 },
 "12518": {
 "maracujá-da-caatinga": "rnc",
-"maracujá-de-boi": "rnc"
+"maracujá-de-boi": "rnc",
+"maracujá-do-cerrado": "webambiente"
 },
 "12523": {
 "maracujá": "rnc"
@@ -5036,20 +5430,21 @@
 "maracujá-silvestre": "inat:868832"
 },
 "12578": {
-"pau-d'alho": "inat:853955",
+"pau-d'alho": "webambiente",
+"guararema": "webambiente",
 "pau-alho": "inat:853955",
 "pau-de-alho": "inat:853955",
-"guararema": "inat:853955",
 "ibirarema": "inat:853955"
 },
 "12582": {
 "bela-sombra": "rnc",
-"cebolão": "inat:129582",
-"umbuzeiro": "inat:129582",
-"ceboleiro": "inat:129582",
-"imbu": "inat:129582",
-"ombu": "inat:129582",
-"figueira": "inat:129582"
+"cebolão": "webambiente",
+"ombu": "webambiente",
+"ceboleiro": "webambiente",
+"imbu": "webambiente",
+"embu": "webambiente",
+"umbuzeiro": "webambiente",
+"figueira": "webambiente"
 },
 "12583": {
 "tinge-ovos": "inat:781546"
@@ -5094,7 +5489,8 @@
 },
 "12748": {
 "jaborandi": "flora",
-"jaborandi-pimenta": "flora"
+"jaborandi-pimenta": "flora",
+"pimenta-de-macaco": "webambiente"
 },
 "12759": {
 "nhuaguarandi-grande": "rnc",
@@ -5134,17 +5530,31 @@
 "12951": {
 "capim-mimoso": "inat:579359"
 },
+"12965": {
+"capim-caninha": "webambiente"
+},
 "12966": {
-"capim-mulungu": "rnc"
+"capim-mulungu": "rnc",
+"capim-membeca": "webambiente"
+},
+"12969": {
+"capim-pluma-branca": "webambiente"
 },
 "12996": {
 "capim-cataparro": "rnc"
 },
+"12997": {
+"capim-rabo-de-burro": "webambiente"
+},
+"13003": {
+"capim-recurvado": "webambiente"
+},
 "13004": {
-"capim-rabo-de-burro": "rnc"
+"capim-rabo-de-burro": "rnc",
+"rabo-de-raposa": "webambiente"
 },
 "13006": {
-"capim-panasco": "inat:906574"
+"capim-panasco": "webambiente"
 },
 "13033": {
 "grama-são-carlos": "mao3",
@@ -5176,7 +5586,12 @@
 "grama-missioneira": "rnc"
 },
 "13046": {
-"grama-são-carlos": "mao1"
+"grama-são-carlos": "mao1",
+"grama-de-folha-larga": "webambiente",
+"grama-dos-pastos": "webambiente"
+},
+"13050": {
+"grama-do-cerrado": "webambiente"
 },
 "13052": {
 "capim-imperial": "inat:140209"
@@ -5221,6 +5636,9 @@
 "capim-de-pendão-roxo": "inat:162374",
 "cheira-cu": "inat:162374"
 },
+"13216": {
+"capim-orvalho": "webambiente"
+},
 "13238": {
 "capim-coqueiro": "inat:162899"
 },
@@ -5237,12 +5655,18 @@
 "13271": {
 "capim-jaraguá-nativo": "rnc"
 },
+"13293": {
+"grama-de-banhado": "webambiente"
+},
 "13308": {
 "capim-brinco-de-princesa": "rnc"
 },
 "13312": {
 "grama-boiadeira": "inat:164938",
 "capim-marreco": "inat:164938"
+},
+"13357": {
+"capim-canivete": "webambiente"
 },
 "13366": {
 "taquarinha": "inat:316882"
@@ -5259,6 +5683,9 @@
 "graminhão": "inat:60297",
 "grama-de-ponta": "inat:60297"
 },
+"13460": {
+"capim-branco": "webambiente"
+},
 "13483": {
 "grama-de-macaé": "flora"
 },
@@ -5268,7 +5695,15 @@
 "13487": {
 "pensacola": "rnc",
 "gramão": "rnc",
+"capim-forquilha": "webambiente",
 "grama-de-forquilha": "inat:166188"
+},
+"13496": {
+"macega-branca": "webambiente",
+"coqueirinho": "webambiente"
+},
+"13498": {
+"palha-branca": "webambiente"
 },
 "13505": {
 "capim-orelha-de-coelho": "rnc"
@@ -5276,11 +5711,17 @@
 "13507": {
 "capim-da-roça": "inat:78356"
 },
+"13527": {
+"flechilhão": "webambiente"
+},
 "13571": {
 "capim-montano": "rnc"
 },
 "13577": {
 "capim-roxo": "rnc"
+},
+"13580": {
+"capim-mimoso": "webambiente"
 },
 "13588": {
 "capim-rabo-de-mucura": "flora",
@@ -5290,7 +5731,13 @@
 "milhã-de-flor-pequena": "inat:79068"
 },
 "13594": {
-"capim-coqueiro": "rnc"
+"capim-coqueiro": "rnc",
+"capim-canoão": "webambiente",
+"canoão": "webambiente",
+"capim-geriva": "webambiente",
+"capim-palmeira": "webambiente",
+"coqueirinho": "webambiente",
+"capim-leque": "webambiente"
 },
 "13596": {
 "capim-de-tabuleiro": "inat:288303"
@@ -5331,6 +5778,9 @@
 "13658": {
 "capim-agulha": "inat:1287668"
 },
+"13660": {
+"aveia-do-cerrado": "webambiente"
+},
 "13696": {
 "folha-de-bolo": "rnc",
 "cauaçu": "inat:993802"
@@ -5361,18 +5811,20 @@
 },
 "13737": {
 "viraró-marmeleiro": "rnc",
+"marmeleiro-do-mato": "webambiente",
 "marmeleiro-bravo": "inat:764620",
 "marmeleiro": "inat:764620",
 "viraro": "inat:764620"
 },
 "13739": {
 "novateiro-rosa": "rnc",
-"pau-formiga": "inat:186651",
-"pau-de-novato": "inat:186651",
-"novateiro-do-mato-grosso": "inat:186651",
-"formigueiro": "inat:186651",
-"novateiro": "inat:186651",
-"pau-de-formiga": "inat:186651"
+"pau-formiga": "webambiente",
+"pau-de-novato": "webambiente",
+"novateiro-de-mato-grosso": "webambiente",
+"formigueiro": "webambiente",
+"novateiro": "webambiente",
+"pau-de-formiga": "webambiente",
+"novateiro-do-mato-grosso": "inat:186651"
 },
 "13745": {
 "falsa-alisma": "inat:48985"
@@ -5417,11 +5869,19 @@
 "carne-de-vaca-amarela": "flora",
 "carnde-de-vaca": "flora",
 "carvalho-nacional-do-cerrado": "rnc",
+"pau-conserva": "webambiente",
+"caxuá": "webambiente",
+"farinha-seca": "webambiente",
+"canjica": "webambiente",
+"catinga-de-barrão": "webambiente",
+"louro-faia": "webambiente",
 "castanheiro": "inat:286045",
 "carvalho-brasileiro": "inat:286045"
 },
 "13821": {
 "mangue-vermelho": "rnc",
+"mangue-verdadeiro": "webambiente",
+"mangue-preto": "webambiente",
 "mangue-guaparaíba": "inat:60335",
 "apareiba": "inat:60335",
 "candapuva": "inat:60335",
@@ -5466,6 +5926,7 @@
 "ipeca": "rnc"
 },
 "13854": {
+"sarandi": "webambiente",
 "sarandi-branco": "inat:425207"
 },
 "13856": {
@@ -5545,7 +6006,7 @@
 },
 "14045": {
 "jenipapo": "rnc",
-"jenipapeiro": "inat:118965",
+"jenipapeiro": "webambiente",
 "jenipá": "inat:118965",
 "jenipapinho": "inat:118965",
 "janipaba": "inat:118965",
@@ -5576,7 +6037,8 @@
 },
 "14057": {
 "veludo-branco": "rnc",
-"veludo": "inat:787917",
+"veludo": "webambiente",
+"angélica": "webambiente",
 "angada": "inat:787917",
 "pereira": "inat:787917"
 },
@@ -5693,6 +6155,10 @@
 "14338": {
 "jenipapo-bravo-araçarana": "rnc",
 "jenipapo-bravo-de-cavalo": "rnc",
+"jenipapo-de-cavalo": "webambiente",
+"olho-de-boi": "webambiente",
+"marmelada-preta": "webambiente",
+"marmelo-preto": "webambiente",
 "jenipapo-bravo": "inat:787921",
 "jenipapo-bravo-peludo": "inat:787921"
 },
@@ -5705,6 +6171,15 @@
 "pau-fernandes-macuco": "rnc",
 "pau-macuco": "inat:1519329"
 },
+"14356": {
+"andorinheira-preta": "webambiente",
+"cruerí": "webambiente",
+"sardinheira": "webambiente",
+"sabineira": "webambiente",
+"durão": "webambiente",
+"arrebenta-laço": "webambiente",
+"mulquem": "webambiente"
+},
 "14360": {
 "cabroé-mirim": "inat:1079005",
 "farinha-seca": "inat:1079005",
@@ -5716,8 +6191,21 @@
 },
 "14367": {
 "guaçatunga-cafezeiro": "rnc",
-"guaçatunga-branca": "inat:83031",
-"pitumba": "inat:83031"
+"brogogó": "webambiente",
+"agustinho": "webambiente",
+"café-de-bugre": "webambiente",
+"pururuca": "webambiente",
+"canela-espeto": "webambiente",
+"erva-lagarto": "webambiente",
+"guaçatunga-preta": "webambiente",
+"carvalinho": "webambiente",
+"vareta": "webambiente",
+"pitumba": "webambiente",
+"canela-de-veado": "webambiente",
+"espeteiro": "webambiente",
+"pau-espeto": "webambiente",
+"vidro-branco": "webambiente",
+"guaçatunga-branca": "inat:83031"
 },
 "14369": {
 "espeteiro": "rnc",
@@ -5743,18 +6231,52 @@
 },
 "14384": {
 "guaçatunga-preta": "rnc",
+"caferane": "webambiente",
+"caiubim": "webambiente",
+"caiumbim": "webambiente",
+"saritan": "webambiente",
+"marinheiro": "webambiente",
+"marinheiro-bravo": "webambiente",
+"são-gonçalo": "webambiente",
+"são-gonçalinho": "webambiente",
+"cabatão": "webambiente",
+"café-bravo": "webambiente",
+"língua-de-tiú": "webambiente",
+"erva-de-tiú": "webambiente",
+"tiú": "webambiente",
+"chá-de-frade": "webambiente",
+"café-do-mato": "webambiente",
+"cafezeiro-do-mato": "webambiente",
+"erva-de-lagarto": "webambiente",
+"espeto": "webambiente",
+"carniceiro": "webambiente",
+"baga-de-pomba": "webambiente",
+"café-de-bugre": "webambiente",
+"cafezeiro-brabo": "webambiente",
+"erva-de-macuco": "webambiente",
+"vaçatunga": "webambiente",
+"arco-de-pipa": "webambiente",
+"ramo-de-carne": "webambiente",
+"carvalhinho": "webambiente",
+"chá-de-bugre": "webambiente",
+"erva-de-bugre": "webambiente",
+"erva-de-pontada": "webambiente",
+"varre-forno": "webambiente",
+"breu-de-tucano": "webambiente",
+"cafeeiro": "webambiente",
+"café-do-diabo": "webambiente",
+"canela-de-veado": "webambiente",
+"fruta-de-pomba": "webambiente",
+"lagarteira": "webambiente",
+"lagarteiro": "webambiente",
+"mata-gado": "webambiente",
+"camarão": "webambiente",
 "cafezinho-do-mato": "inat:273870",
-"chá-de-bugre": "inat:273870",
 "erva-tiú": "inat:273870",
 "erva-de-teiú": "inat:273870",
 "erva-teiú": "inat:273870",
 "guaçatunga": "inat:273870",
-"cafezeiro-do-mato": "inat:273870",
-"cambroé": "inat:273870",
-"varre-forno": "inat:273870",
-"erva-de-pontada": "inat:273870",
-"ramo-de-carne": "inat:273870",
-"carniceiro": "inat:273870"
+"cambroé": "inat:273870"
 },
 "14390": {
 "cuiteleiro": "rnc",
@@ -5763,11 +6285,15 @@
 },
 "14392": {
 "salgueiro-do-rio": "rnc",
+"salso-chorão": "webambiente",
+"salso-comum": "webambiente",
+"chorão": "webambiente",
+"salgueiro": "webambiente",
+"salgueiro-chorão": "webambiente",
+"salso": "webambiente",
 "sarandi": "inat:209991",
-"salgueiro": "inat:209991",
 "salso-salseiro": "inat:209991",
-"oeirana": "inat:209991",
-"chorão": "inat:209991"
+"oeirana": "inat:209991"
 },
 "14394": {
 "sucará": "rnc",
@@ -5804,6 +6330,7 @@
 "vassourinha": "flora",
 "aguaí-preto": "rnc",
 "guatambu-de-leite": "rnc",
+"aguaí-leiteiro": "webambiente",
 "aranhão": "inat:785754",
 "maçarandubarana": "inat:785754",
 "batinga-branca": "inat:785754"
@@ -5841,9 +6368,10 @@
 "14477": {
 "maçaranduba-da-terra-firme": "rnc",
 "maçaranduba-roxa": "rnc",
-"maçaranduba": "inat:334707",
-"maçaranduba-balata": "inat:334707",
-"maçaranduba-mansa": "inat:334707"
+"maçaranduba": "webambiente",
+"maçaranduba-balata": "webambiente",
+"maçaranduba-mansa": "webambiente",
+"maçarandubinha": "webambiente"
 },
 "14478": {
 "maçaranduba-paraju": "rnc"
@@ -5873,7 +6401,8 @@
 "bapeba-preta": "flora",
 "balata-brava": "flora",
 "mangabarana": "flora",
-"maparajuba": "flora"
+"maparajuba": "flora",
+"curupixá": "webambiente"
 },
 "14494": {
 "ripeira": "rnc"
@@ -5909,18 +6438,22 @@
 "aguaí-guaçu": "inat:83125"
 },
 "14503": {
-"abiurana-aguaí": "rnc"
+"abiurana-aguaí": "rnc",
+"mata-olho": "webambiente"
 },
 "14504": {
 "abiu": "flora",
-"abiurana-roxa": "flora"
+"abiurana-roxa": "flora",
+"laranjinha-de-pacu": "webambiente",
+"laranjinha": "webambiente"
 },
 "14506": {
 "abiurana-braba": "flora",
 "abiurana-caramuri": "flora",
 "abiurana-abiu": "rnc",
 "abiurana-guta": "rnc",
-"sapota-de-glaziou": "rnc"
+"sapota-de-glaziou": "rnc",
+"abiu-vermelho": "webambiente"
 },
 "14508": {
 "abiurana-cutite": "rnc",
@@ -5964,11 +6497,14 @@
 "14518": {
 "abiurana-curriola": "rnc",
 "abiurana-curriola-liso": "rnc",
-"abiu-piloso": "inat:273916",
-"curiola": "inat:273916",
-"acá": "inat:273916",
-"guapeba": "inat:273916",
-"pêssego-do-mato": "inat:273916"
+"curriola": "webambiente",
+"mocotó-de-ema": "webambiente",
+"abiu-piloso": "webambiente",
+"abiu-do-cerrado": "webambiente",
+"acá": "webambiente",
+"guapeba": "webambiente",
+"pêssego-do-mato": "webambiente",
+"curiola": "inat:273916"
 },
 "14519": {
 "curitiriba-rana": "flora",
@@ -5997,6 +6533,7 @@
 "barbasco": "inat:742735"
 },
 "14548": {
+"capitu": "webambiente",
 "catingueira-de-paca": "inat:84049",
 "erva-de-rato": "inat:84049",
 "café-do-mato": "inat:84049",
@@ -6139,16 +6676,24 @@
 "fruta-de-pombo": "rnc"
 },
 "14805": {
+"fruto-de-lobo": "webambiente",
+"fruteira-de-lobo": "webambiente",
+"jurubebão": "webambiente",
+"jurubeba-lobeira": "webambiente",
 "lobo": "inat:347865"
 },
 "14809": {
+"capoeira-branca": "webambiente",
+"fumo-bravo": "webambiente",
+"joá": "webambiente",
+"jurubeba-de-árvore": "webambiente",
+"canema": "webambiente",
+"cuvitinga": "webambiente",
+"fumeiro": "webambiente",
+"couvetinga": "webambiente",
+"fumo-brabo": "webambiente",
 "tabaqueira": "inat:133287",
-"fumo-bravo": "inat:133287",
-"capoeira-branca": "inat:133287",
 "jurubeba-brava": "inat:133287",
-"fumo-brabo": "inat:133287",
-"cuvitinga": "inat:133287",
-"couvetinga": "inat:133287",
 "fona-de-porco": "inat:133287"
 },
 "14819": {
@@ -6200,11 +6745,11 @@
 },
 "14894": {
 "benjoeiro-jaguatinga": "rnc",
+"carne-de-vaca": "webambiente",
 "jaguatinga": "inat:1085683",
 "caujuja": "inat:1085683",
 "cuia-de-brejo": "inat:1085683",
 "pau-de-remo": "inat:1085683",
-"carne-de-vaca": "inat:1085683",
 "maria-mole": "inat:1085683",
 "quebra-machado": "inat:1085683"
 },
@@ -6284,36 +6829,47 @@
 "falsa-urtiga": "inat:75832"
 },
 "15039": {
+"imbaúba-vermelha": "webambiente",
+"imbaúba": "webambiente",
+"embaúba": "webambiente",
+"embaúba-dos-periquitos": "webambiente",
+"imbaúva": "webambiente",
 "embaúva-vermelha": "inat:83966",
 "emabaúva": "inat:83966",
-"embaúba": "inat:83966",
 "embaúva": "inat:83966",
-"imbaúva": "inat:83966",
 "embaúba-vermelha-do-sul": "inat:83966"
 },
 "15040": {
 "imbaúba-prateada": "rnc",
+"embaúba": "webambiente",
 "embaúva-prateada": "inat:153019",
 "embaúva-preta": "inat:153019",
 "embaúva-branca": "inat:153019"
 },
 "15041": {
 "imbaúba-branca": "rnc",
+"imbaúba-cinzenta": "webambiente",
+"umbaúba": "webambiente",
+"embaúva": "webambiente",
+"embauveira": "webambiente",
+"imbaúba": "webambiente",
+"embaúba-cinzenta": "webambiente",
+"umbaubeira": "webambiente",
+"bonequeiro": "webambiente",
+"árvore-da-preguiça": "webambiente",
+"embaubeira": "webambiente",
+"embaúva-do-brejo": "webambiente",
+"preguiceira": "webambiente",
 "galamacho": "inat:126742",
 "gala-macho": "inat:126742",
 "galamarte": "inat:126742",
-"embaúva": "inat:126742",
 "imbaúva": "inat:126742",
-"imbaúba": "inat:126742",
-"umbaúba": "inat:126742",
-"umbaubeira": "inat:126742",
 "umbaúba-do-brejo": "inat:126742",
 "ambaíba": "inat:126742",
-"árvore-da-preguiça": "inat:126742",
 "caixeta-do-campo": "inat:126742"
 },
 "15042": {
-"embaúba-vermelha": "inat:160256",
+"embaúba-vermelha": "webambiente",
 "galamacho": "inat:160256",
 "gala-macho": "inat:160256",
 "embaúba-vermelha-do-norte": "inat:160256"
@@ -6364,18 +6920,22 @@
 "15078": {
 "urtigão": "inat:1090236"
 },
+"15118": {
+"canela-de-ema": "webambiente"
+},
 "15119": {
 "canela-de-ema-plissada": "inat:928550"
 },
 "15131": {
 "cambará-de-lixa": "rnc",
-"lixeira": "inat:345537",
-"lixa": "inat:345537",
+"lixeira": "webambiente",
+"lixeirinha": "webambiente",
+"cambará": "webambiente",
+"lixa": "webambiente",
 "mutre": "inat:345537",
 "lixa-branca": "inat:345537",
 "erva-cheirosa": "inat:345537",
-"lixinha": "inat:345537",
-"cambará": "inat:345537"
+"lixinha": "inat:345537"
 },
 "15133": {
 "falso-gervão": "inat:936072",
@@ -6387,20 +6947,27 @@
 },
 "15135": {
 "pau-de-viola-de-espinho": "rnc",
-"tarumã-de-espinho": "inat:430833",
+"tarumã-de-espinho": "webambiente",
 "tarumã": "inat:430833"
 },
 "15136": {
 "pau-de-viola": "rnc",
-"tucaneira": "inat:808361",
+"pau-viola": "webambiente",
+"tarumã-branco": "webambiente",
+"baga-de-tucano": "webambiente",
+"jacareúba": "webambiente",
+"jacataúva": "webambiente",
+"pau-de-gaiola": "webambiente",
+"pau-de-pomba": "webambiente",
+"pau-de-tamanco": "webambiente",
+"tamanqueira": "webambiente",
+"tucaneira": "webambiente",
+"pimenteira": "webambiente",
+"pombeira": "webambiente",
+"tarumã": "webambiente",
+"tucaneiro": "webambiente",
 "salgueiro": "inat:808361",
-"tucaneiro": "inat:808361",
-"jacareúba": "inat:808361",
-"baga-de-tucano": "inat:808361",
-"pombeiro": "inat:808361",
-"tarumã": "inat:808361",
-"tarumã-branco": "inat:808361",
-"pau-viola": "inat:808361"
+"pombeiro": "inat:808361"
 },
 "15137": {
 "pau-de-viola-pequeno": "rnc",
@@ -6487,6 +7054,9 @@
 "cinzeiro": "inat:1424717",
 "quiro-bravo": "inat:1424717"
 },
+"15243": {
+"acariquarana": "webambiente"
+},
 "15257": {
 "butuá": "flora",
 "promeria-do-cerrado": "flora",
@@ -6517,10 +7087,10 @@
 },
 "15275": {
 "pau-de-pilão-do-campo": "rnc",
-"carvoeiro": "inat:563365",
-"itapicuru": "inat:563365",
-"capitão-do-campo": "inat:563365",
-"carvão": "inat:563365"
+"itapicuru": "webambiente",
+"capitão-do-campo": "webambiente",
+"carvão": "webambiente",
+"carvoeiro": "webambiente"
 },
 "15276": {
 "itapicuru": "flora",
@@ -6528,10 +7098,10 @@
 "tapicuru": "flora",
 "joão-farinha": "flora",
 "pau-de-pilão-da-mata": "rnc",
-"itapiúna": "inat:851747",
-"carvoeira": "inat:851747",
-"tiriba": "inat:851747",
-"jacaré-mirim": "inat:851747"
+"itapiúna": "webambiente",
+"carvoeira": "webambiente",
+"tiriba": "webambiente",
+"jacaré-mirim": "webambiente"
 },
 "15278": {
 "pau-de-pilão-pequeno": "rnc",
@@ -6550,18 +7120,23 @@
 },
 "15285": {
 "pau-terra-da-mata": "rnc",
-"pau-terra-da-areia": "inat:790710",
-"pau-terra": "inat:790710"
+"pau-terra": "webambiente",
+"pau-terra-da-areia": "webambiente",
+"pau-jacaré": "webambiente",
+"jacaré": "webambiente",
+"cascudo": "webambiente"
 },
 "15287": {
 "pau-terra-da-mata": "inat:1518178"
 },
 "15288": {
 "pau-terra-grande": "rnc",
-"pau-terra": "inat:803563",
-"pau-terra-do-campo": "inat:803563",
-"pau-terra-do-cerrado": "inat:803563",
-"ariauá": "inat:803563"
+"pau-terra": "webambiente",
+"pau-terra-do-campo": "webambiente",
+"pau-terra-do-cerrado": "webambiente",
+"ariauá": "webambiente",
+"pau-terra-macho": "webambiente",
+"pau-terra-folha-larga": "webambiente"
 },
 "15292": {
 "pau-terra-tarumã": "rnc",
@@ -6576,10 +7151,12 @@
 },
 "15294": {
 "pau-terra-roxo": "rnc",
-"pau-terra": "inat:153005",
-"pau-terra-de-flor-miudinha": "inat:153005",
-"pau-terra-mirim": "inat:153005",
-"coatá-quiçaua": "inat:153005"
+"pau-terrinha": "webambiente",
+"pau-terra-roxa": "webambiente",
+"pau-terra-de-flor-miudinha": "webambiente",
+"pau-terra-mirim": "webambiente",
+"pau-terra": "webambiente",
+"coatá-quiçaua": "webambiente"
 },
 "15300": {
 "quina-doce": "inat:1065230",
@@ -6592,23 +7169,31 @@
 "15308": {
 "cinzeiro-da-serra": "inat:1232986"
 },
+"15312": {
+"gomeira-de-macaco": "webambiente"
+},
 "15316": {
 "vinhatu": "flora",
 "pau-doce": "flora"
 },
 "15321": {
-"árvore-da-goma-arábica": "inat:487526",
-"gomeiro-de-minas": "inat:487526",
-"pau-d'água": "inat:487526",
-"vinheiro-do-campo": "inat:487526",
-"árvore-do-vinho": "inat:487526",
-"goma-arábica-da-lagoa-santa": "inat:487526",
-"casca-doce": "inat:487526",
-"pau-de-goma": "inat:487526"
+"árvore-de-goma-arábica": "webambiente",
+"gomeiro-de-minas": "webambiente",
+"pau-d'água": "webambiente",
+"vinheiro-do-campo": "webambiente",
+"árvore-do-vinho": "webambiente",
+"goma-arábica-da-lagoa-santa": "webambiente",
+"casca-doce": "webambiente",
+"pau-de-goma": "webambiente",
+"árvore-da-goma-arábica": "inat:487526"
 },
 "15322": {
-"cinzeiro": "inat:153008",
-"fruta-de-tucano": "inat:153008",
+"fruta-de-tucano": "webambiente",
+"cambará": "webambiente",
+"caxuta": "webambiente",
+"cinzeiro": "webambiente",
+"guaricica": "webambiente",
+"tucaneira": "webambiente",
 "caixeta": "inat:153008",
 "cinzeira": "inat:153008",
 "coxa-de-frango": "inat:153008",
@@ -6673,6 +7258,10 @@
 "lírio-da-caatinga": "inat:1264666"
 },
 "15462": {
+"caju": "webambiente",
+"caju-bravo": "webambiente",
+"cajueiro-da-mata": "webambiente",
+"cajuí-da-mata": "webambiente",
 "cajuaçu-vermelho": "inat:430644",
 "cajuí-açú": "inat:430644",
 "acajuí-açu": "inat:430644",
@@ -6681,10 +7270,12 @@
 },
 "15463": {
 "cajueiro-do-campo": "rnc",
+"caju": "webambiente",
 "cajuzinho-arbustivo": "inat:563845"
 },
 "15466": {
-"gonçalo-rajado": "rnc"
+"gonçalo-rajado": "rnc",
+"aroeira": "webambiente"
 },
 "15471": {
 "aroeira-negra": "flora",
@@ -6692,18 +7283,19 @@
 "aroeira-de-brejo": "flora",
 "aroeira-de-praia": "flora",
 "aroeira-pimenteira": "rnc",
-"pimenteira-do-brasil": "inat:130872",
-"aroeira-precoce": "inat:130872",
-"aroeira-do-brejo": "inat:130872",
-"aroeira-branca": "inat:130872",
-"aroeira-do-campo": "inat:130872",
-"aroeira-do-sertão": "inat:130872",
-"fruto-de-raposa": "inat:130872",
-"fruto-de-sabiá": "inat:130872",
-"coração-de-bugre": "inat:130872",
-"aguaraíba": "inat:130872",
-"bálsamo": "inat:130872",
-"cambuí": "inat:130872"
+"aroeira-precoce": "webambiente",
+"aroeira-do-brejo": "webambiente",
+"aroeira-branca": "webambiente",
+"aroeira-do-campo": "webambiente",
+"aroeira-do-sertão": "webambiente",
+"fruto-de-raposa": "webambiente",
+"fruto-de-sabiá": "webambiente",
+"coração-de-bugre": "webambiente",
+"aguaraíba": "webambiente",
+"bálsamo": "webambiente",
+"cambuí": "webambiente",
+"cabuí": "webambiente",
+"pimenteira-do-brasil": "inat:130872"
 },
 "15525": {
 "gotu-kola": "rnc",
@@ -6725,26 +7317,26 @@
 "15551": {
 "peroba-paulista": "rnc",
 "peroba-pêra": "rnc",
-"pereiro-branco": "inat:570472",
-"pereiro-preto": "inat:570472",
-"peroba-rosa": "inat:570472",
-"trevo": "inat:570472",
-"pereiro-vermelho": "inat:570472",
-"pau-pereiro": "inat:570472",
-"pereiro-de-saia": "inat:570472"
+"pereiro-branco": "webambiente",
+"pereiro-preto": "webambiente",
+"peroba-rosa": "webambiente",
+"trevo": "webambiente",
+"pereiro-vermelho": "webambiente",
+"pau-pereiro": "webambiente",
+"pereiro-de-saia": "webambiente"
 },
 "15554": {
 "peroba-do-campo": "rnc",
-"peroba-do-cerrado": "inat:987673",
-"peroba-do-cambo": "inat:987673",
-"pau-pereira-do-campo": "inat:987673",
-"pereira-do-campo": "inat:987673",
-"taroba": "inat:987673",
+"peroba-do-cerrado": "webambiente",
+"peroba-do-cambo": "webambiente",
+"pau-pereira-do-campo": "webambiente",
+"pereira-do-campo": "webambiente",
+"taroba": "webambiente",
 "pau-pereiro-do-campo": "inat:987673"
 },
 "15558": {
 "mangabeira": "rnc",
-"mangava": "inat:563886",
+"mangava": "webambiente",
 "mangaua": "inat:563886",
 "manguba": "inat:563886",
 "mangaiba": "inat:563886",
@@ -6753,12 +7345,13 @@
 "15559": {
 "leiteiro": "rnc",
 "pau-de-leite": "rnc",
+"sucuba": "webambiente",
 "agoniada": "inat:186496",
-"sucuúba-verdadeira": "inat:186496",
-"sucuba": "inat:186496"
+"sucuúba-verdadeira": "inat:186496"
 },
 "15563": {
 "tiborna-lírio": "rnc",
+"vaca-leiteira": "webambiente",
 "pau-de-leite-do-cerrado": "inat:601669",
 "leiteiro": "inat:601669",
 "janaguba": "inat:601669",
@@ -6800,6 +7393,14 @@
 "taioba-brava-de-cinco-folhas": "inat:284199"
 },
 "15663": {
+"bocaiúva": "webambiente",
+"coco-babosa": "webambiente",
+"coco-macaúba": "webambiente",
+"coqueiro-de-espinho": "webambiente",
+"macajuba": "webambiente",
+"macaibeira": "webambiente",
+"palmeira-macaúva": "webambiente",
+"coquinho": "webambiente",
 "macaúva": "inat:244459",
 "coco-de-catarro": "inat:244459",
 "bacaiúva": "inat:244459",
@@ -6808,8 +7409,6 @@
 "coco-baboso": "inat:244459",
 "macacaúba": "inat:244459",
 "macaíba": "inat:244459",
-"macajuba": "inat:244459",
-"macaibeira": "inat:244459",
 "mucaiá": "inat:244459",
 "mucajuba": "inat:244459"
 },
@@ -6846,7 +7445,8 @@
 "anajá-mirim": "inat:364333"
 },
 "15682": {
-"anajá": "inat:364334",
+"anajá": "webambiente",
+"inajaí": "webambiente",
 "anajax": "inat:364334",
 "coqueiro-anaiá": "inat:364334",
 "inajazeiro": "inat:364334",
@@ -6860,12 +7460,14 @@
 },
 "15684": {
 "indaiá-bacuri": "rnc",
-"acuri": "inat:67511",
-"ganguri": "inat:67511",
-"guacuri": "inat:67511",
-"coqueiro-acuri": "inat:67511",
-"auacuri": "inat:67511",
-"cabeçudo": "inat:67511"
+"auacuri": "webambiente",
+"cabeçudo": "webambiente",
+"coqueiro-acuri": "webambiente",
+"guacuri": "webambiente",
+"ganguri": "webambiente",
+"acuri": "webambiente",
+"urucuri": "webambiente",
+"motacú": "webambiente"
 },
 "15685": {
 "pindobaçu": "inat:364351",
@@ -6927,6 +7529,7 @@
 "palmeira-de-cipó": "inat:279021"
 },
 "15712": {
+"jussara": "webambiente",
 "palmeira-juçara": "inat:155135",
 "palmiteiro": "inat:155135",
 "jiçara": "inat:155135",
@@ -6936,8 +7539,8 @@
 "palmiteiro-doce": "inat:155135"
 },
 "15713": {
-"palmiteiro": "inat:365244",
-"juçara": "inat:365244"
+"juçara": "webambiente",
+"palmiteiro": "inat:365244"
 },
 "15716": {
 "palmeira-ouricana": "rnc"
@@ -6958,6 +7561,14 @@
 "15725": {
 "buritiana": "rnc"
 },
+"15731": {
+"baxiúba": "webambiente",
+"acunã": "webambiente",
+"coqueiro-acunã": "webambiente",
+"palma-de-cacho": "webambiente",
+"pona": "webambiente",
+"bombom": "webambiente"
+},
 "15735": {
 "coco-gariroba": "rnc",
 "coquinho-do-cerrado": "inat:335921",
@@ -6974,6 +7585,7 @@
 },
 "15737": {
 "coco-acumã": "rnc",
+"coquinho-babão": "webambiente",
 "coco-babão": "inat:366058",
 "coco-de-vassoura": "inat:366058",
 "coco-do-campo": "inat:366058",
@@ -6988,6 +7600,7 @@
 "guabiroba": "rnc",
 "gueroba": "rnc",
 "guerioba": "rnc",
+"gabiroba": "webambiente",
 "gariroba": "inat:366077",
 "coco-babão": "inat:366077",
 "catolé-do-mato": "inat:366077",
@@ -7131,6 +7744,7 @@
 },
 "16244": {
 "vassourão-candeia": "rnc",
+"cambará-do-campo": "webambiente",
 "paratudo": "inat:963325"
 },
 "16256": {
@@ -7171,6 +7785,9 @@
 "inajarana": "inat:1420197",
 "poleiro-de-macuco": "inat:1420197"
 },
+"16505": {
+"freijó-branco": "webambiente"
+},
 "16510": {
 "freijó-laranjeira": "rnc",
 "claraíba": "inat:769402",
@@ -7182,12 +7799,13 @@
 },
 "16511": {
 "freijó-claraíba": "rnc",
-"louro-preto": "inat:355529",
-"claraíba": "inat:355529",
-"claraibeira": "inat:355529",
-"louro-de-mato-grosso": "inat:355529",
-"peteribi": "inat:355529",
-"louro-branco": "inat:355529"
+"peteribi": "webambiente",
+"claraíba": "webambiente",
+"louro-preto": "webambiente",
+"piquana-negra": "webambiente",
+"claraibeira": "webambiente",
+"louro-de-mato-grosso": "webambiente",
+"louro-branco": "webambiente"
 },
 "16522": {
 "freijó-de-formiga": "rnc",
@@ -7203,13 +7821,13 @@
 },
 "16528": {
 "freijó-malvão": "rnc",
-"juruté": "inat:769494",
-"chá-de-bugre": "inat:769494",
-"louro-mole": "inat:769494",
-"louro": "inat:769494",
-"catuteiro-branco": "inat:769494",
-"mata-fome": "inat:769494",
-"capitão-do-mato": "inat:769494",
+"juruté": "webambiente",
+"chá-de-bugre": "webambiente",
+"louro-mole": "webambiente",
+"louro": "webambiente",
+"catuteiro-branco": "webambiente",
+"mata-fome": "webambiente",
+"capitão-do-mato": "webambiente",
 "jureté-amarelo": "inat:769494",
 "jureté": "inat:769494",
 "grão-de-galo": "inat:769494",
@@ -7224,8 +7842,9 @@
 },
 "16530": {
 "freijó-baba-de-boi": "rnc",
-"grão-de-galo": "inat:83908",
-"babosa-branca": "inat:83908",
+"babosa-branca": "webambiente",
+"baba-de-boi": "webambiente",
+"grão-de-galo": "webambiente",
 "acoará-muru": "inat:83908",
 "árvore-de-ranho": "inat:83908",
 "carapiá": "inat:83908",
@@ -7234,7 +7853,6 @@
 "jagoará-muru": "inat:83908",
 "tajaçu-carapiá": "inat:83908",
 "guanhuma": "inat:83908",
-"baba-de-boi": "inat:83908",
 "ranhenta": "inat:83908",
 "babosa-doce": "inat:83908"
 },
@@ -7259,12 +7877,13 @@
 },
 "16536": {
 "freijó-peteribi": "rnc",
-"louro-pardo": "inat:578804",
-"freijó": "inat:578804",
+"freijó": "webambiente",
+"cambará-açu": "webambiente",
+"canela-batata": "webambiente",
+"louro": "webambiente",
+"louro-pardo": "webambiente",
 "frei-jorge": "inat:578804",
-"louro": "inat:578804",
 "louro-batata": "inat:578804",
-"canela-batata": "inat:578804",
 "ajuí": "inat:578804",
 "peterebi": "inat:578804",
 "cascudinho": "inat:578804",
@@ -7300,7 +7919,8 @@
 },
 "16657": {
 "jamburana": "rnc",
-"imburana": "inat:577817",
+"imburana": "webambiente",
+"umburana-de-cambão": "webambiente",
 "imburana-de-cambão": "inat:577817",
 "imburana-de-espinho": "inat:577817",
 "imburana-vermelha": "inat:577817",
@@ -7313,7 +7933,8 @@
 "breu-vermelho": "rnc"
 },
 "16660": {
-"breu-arbustivo": "rnc"
+"breu-arbustivo": "rnc",
+"almecega": "webambiente"
 },
 "16662": {
 "breu": "flora",
@@ -7321,6 +7942,9 @@
 },
 "16668": {
 "amescla": "rnc",
+"breu-manga": "webambiente",
+"amesclão": "webambiente",
+"breu-sucuruba": "webambiente",
 "almécega": "inat:706991",
 "almecegueira": "inat:706991"
 },
@@ -7363,13 +7987,13 @@
 },
 "16721": {
 "pequiá-verdadeiro": "rnc",
-"piquiá": "inat:563864",
-"piquiá-verdadeiro": "inat:563864",
-"piqui": "inat:563864",
-"suari": "inat:563864",
-"petiá": "inat:563864",
-"amêndoa-de-espinho": "inat:563864",
-"grão-de-cavalo": "inat:563864"
+"piquiá": "webambiente",
+"piquiá-verdadeiro": "webambiente",
+"piqui": "webambiente",
+"suari": "webambiente",
+"petiá": "webambiente",
+"grão-de-cavalo": "webambiente",
+"amêndoa-de-espinho": "inat:563864"
 },
 "16743": {
 "embaubarana": "inat:1308978"
@@ -7393,12 +8017,14 @@
 },
 "16765": {
 "oiti-do-sertão": "rnc",
+"genciana": "webambiente",
+"suquiana": "webambiente",
+"uiti": "webambiente",
 "fruta-de-ema": "inat:833540",
 "angelim-branco": "inat:833540",
 "angelim-bravo": "inat:833540",
 "angelim-dos-morcegos": "inat:833540",
 "oiticica": "inat:833540",
-"uiti": "inat:833540",
 "cotó-iba": "inat:833540",
 "oiti-de-ema": "inat:833540",
 "angelim-doce": "inat:833540"
@@ -7450,12 +8076,13 @@
 },
 "16798": {
 "macucurana-vermelhão": "rnc",
-"vermelhão": "inat:784376",
+"vermelhão": "webambiente",
 "guapuatá-azeitona": "inat:784376",
 "bosta-de-rato": "inat:784376"
 },
 "16799": {
-"macucurana-azeitona": "rnc"
+"macucurana-azeitona": "rnc",
+"bosta-de-cabra": "webambiente"
 },
 "16800": {
 "macucurana-cinzeiro": "rnc",
@@ -7517,22 +8144,37 @@
 },
 "16878": {
 "pau-santo-rosa": "rnc",
-"rosa-do-cerrado": "inat:882519",
+"rosa-do-cerrado": "webambiente",
 "pau-santo-de-flor-rosa": "inat:882519"
 },
 "16880": {
 "bacuri": "rnc",
+"bacuri-amarelo": "webambiente",
+"bacuri-grande": "webambiente",
+"bacuriba": "webambiente",
+"bacuriuba": "webambiente",
+"landirana": "webambiente",
+"bulandim": "webambiente",
+"ibacopari": "webambiente",
+"ibacori": "webambiente",
+"pacori": "webambiente",
+"pacoru": "webambiente",
+"pacuri": "webambiente",
+"pacuriúva": "webambiente",
+"pacuru": "webambiente",
 "bacuri-açu": "inat:563909",
 "bakuri": "inat:563909",
-"bacurizeiro": "inat:563909",
-"bacuri-grande": "inat:563909",
-"landirana": "inat:563909"
+"bacurizeiro": "inat:563909"
 },
 "16895": {
 "capitão-mussambê": "rnc"
 },
+"16896": {
+"macruá": "webambiente"
+},
 "16898": {
 "capitão-do-seco": "rnc",
+"orelha-de-cachorro": "webambiente",
 "cachaporra-do-gentio": "inat:810586"
 },
 "16900": {
@@ -7568,10 +8210,12 @@
 "podoio": "flora",
 "pão-ferro": "flora",
 "arariba-do-campo": "flora",
-"pau-ferro": "inat:886756",
-"para-tudo": "inat:886756",
-"aceitona-brava": "inat:886756",
-"araruta-do-campo": "inat:886756"
+"araruta-do-campo": "webambiente",
+"galinha-choca": "webambiente",
+"cabelo-de-nego": "webambiente",
+"aceitona-brava": "webambiente",
+"pau-ferro": "webambiente",
+"para-tudo": "inat:886756"
 },
 "16938": {
 "calunga": "flora",
@@ -7618,9 +8262,12 @@
 "17242": {
 "rincospora": "rnc"
 },
+"17277": {
+"manguito": "webambiente"
+},
 "17279": {
 "sambaibinha": "rnc",
-"lixeirinha": "inat:902203"
+"lixeirinha": "webambiente"
 },
 "17314": {
 "caqui-do-cerrado": "rnc",
@@ -7650,24 +8297,50 @@
 "tamanqueiro": "rnc",
 "amor-seco": "rnc",
 "tapiá-iricurana": "rnc",
-"maria-mole": "inat:340558",
-"araribá": "inat:340558",
+"araribá": "webambiente",
+"drago": "webambiente",
+"folha-larga": "webambiente",
+"pau-d'água": "webambiente",
+"sangue-de-drago": "webambiente",
+"urucurana": "webambiente",
+"caixeta": "webambiente",
+"caixeta-preta": "webambiente",
+"licurana": "webambiente",
+"maria-mole": "webambiente",
+"pau-de-bolo": "webambiente",
+"pombeiro": "webambiente",
+"tapiá-de-folhas-redondas": "webambiente",
+"maragonçalo": "webambiente",
 "bugé": "inat:340558",
 "tapiá-guaçu": "inat:340558",
-"tapiá-mirim": "inat:340558",
-"caixeta": "inat:340558"
+"tapiá-mirim": "inat:340558"
 },
 "17458": {
 "tapiá-tamanqueiro": "rnc",
+"caixeta-branca": "webambiente",
+"canela-samambaia": "webambiente",
+"malacaxeta": "webambiente",
+"tamanqueira": "webambiente",
+"tapiazeiro": "webambiente",
+"tapiá-guaçu-branco": "webambiente",
+"algodoeiro": "webambiente",
+"cebolão": "webambiente",
+"taneiro": "webambiente",
+"tapiá-açu": "webambiente",
+"ará-de-espinho": "webambiente",
+"aricurana": "webambiente",
+"canela-raposa": "webambiente",
+"sangue-de-drago": "webambiente",
+"tapiá-vermelho": "webambiente",
+"jangada": "webambiente",
+"sete-cascas": "webambiente",
+"supiarana-igapó": "webambiente",
+"tapi": "webambiente",
+"tanho": "webambiente",
 "tanaeiro": "inat:706954",
-"tapiá-guaçu-branco": "inat:706954",
-"tapiá-vermelho": "inat:706954",
-"jangada": "inat:706954",
 "pau-jangada": "inat:706954",
-"algodoeiro": "inat:706954",
 "tapiaeiro": "inat:706954",
 "boleira": "inat:706954",
-"canela-raposa": "inat:706954",
 "pau-do-tanho": "inat:706954"
 },
 "17463": {
@@ -7687,7 +8360,10 @@
 },
 "17494": {
 "faveleira": "rnc",
-"favela": "inat:871547"
+"faveleiro": "webambiente",
+"favela": "webambiente",
+"mandioca-brava": "webambiente",
+"queimadeira": "webambiente"
 },
 "17495": {
 "cansanção": "flora",
@@ -7719,7 +8395,8 @@
 "alecrim-de-vaqueiro": "inat:1542206"
 },
 "17519": {
-"marmeleiro": "rnc"
+"marmeleiro": "rnc",
+"marmeleiro-preto": "webambiente"
 },
 "17532": {
 "caxeta-mole": "rnc"
@@ -7733,11 +8410,11 @@
 },
 "17546": {
 "sangra-dágua": "rnc",
-"sangra-d'água": "inat:601675",
+"sangra-d'água": "webambiente",
+"sangue-de-drago": "webambiente",
 "lucurana": "inat:601675",
 "licurana": "inat:601675",
 "sangue-da-água": "inat:601675",
-"sangue-de-drago": "inat:601675",
 "capixingui": "inat:601675",
 "tapexingui": "inat:601675",
 "tapixingui": "inat:601675"
@@ -7795,11 +8472,12 @@
 },
 "17614": {
 "bonifácio": "rnc",
+"carambola-da-mata": "webambiente",
+"vaquinha": "webambiente",
+"marmeleiro-do-campo": "webambiente",
+"marmelinho-do-campo": "webambiente",
+"milho-torrado": "webambiente",
 "pinga-orvalho": "inat:548555",
-"vaquinha": "inat:548555",
-"marmeleiro-do-campo": "inat:548555",
-"marmelinho-do-campo": "inat:548555",
-"milho-torrado": "inat:548555",
 "cascudo": "inat:548555",
 "cascudinho": "inat:548555",
 "pingo-de-orvalho": "inat:548555"
@@ -7825,18 +8503,18 @@
 "17629": {
 "pau-tamanco": "rnc",
 "sete-cascos": "rnc",
-"tobocuva": "inat:926650",
-"seca-ligeiro": "inat:926650",
-"laranjeira-do-cerrado": "inat:926650",
-"tamanqueiro": "inat:926650",
-"pau-de-tamanco": "inat:926650"
+"tobocuva": "webambiente",
+"seca-ligeiro": "webambiente",
+"laranjeira-do-cerrado": "webambiente",
+"tamanqueiro": "webambiente",
+"pau-de-tamanco": "webambiente"
 },
 "17630": {
 "tobocuva": "rnc",
+"café-bravo": "webambiente",
 "guajuru": "inat:926653",
 "cafezinho-de-pasto": "inat:926653",
 "café-de-pasto": "inat:926653",
-"café-bravo": "inat:926653",
 "comida-de-papagaio": "inat:926653",
 "tabocuva": "inat:926653"
 },
@@ -7857,7 +8535,8 @@
 "leiteirinha": "rnc",
 "leiteiro": "rnc",
 "murupitá-de-folha-graúda": "rnc",
-"pau-de-leite": "inat:120167",
+"visgueiro": "webambiente",
+"pau-de-leite": "webambiente",
 "leiteiro-de-folha-graúda": "inat:120167",
 "mata-olho": "inat:120167",
 "pela-cavalo": "inat:120167",
@@ -7868,15 +8547,16 @@
 "tapuru": "inat:120167"
 },
 "17671": {
-"leiteirinho": "inat:704880",
+"leiteiro-da-folha-fina": "webambiente",
+"leiteiro": "webambiente",
+"leiteiro-branco": "webambiente",
+"tajuvinha": "webambiente",
+"branquinho": "webambiente",
+"leiteirinho": "webambiente",
+"pau-leiteiro": "webambiente",
+"capixava": "webambiente",
+"ibirá-cambi": "webambiente",
 "leiteiro-de-folha-fina": "inat:704880",
-"leiteiro": "inat:704880",
-"leiteiro-branco": "inat:704880",
-"tajuvinha": "inat:704880",
-"branquinho": "inat:704880",
-"pau-leiteiro": "inat:704880",
-"capixava": "inat:704880",
-"ibirá-cambi": "inat:704880",
 "leiteira": "inat:704880"
 },
 "17685": {
@@ -7914,6 +8594,8 @@
 },
 "17817": {
 "axuá-torrado": "rnc",
+"achuá-da-mata": "webambiente",
+"uchirana": "webambiente",
 "achuá": "inat:479413",
 "uachuá": "inat:479413",
 "ichuá": "inat:479413",
@@ -7938,6 +8620,7 @@
 "louro-do-morro": "inat:189249"
 },
 "17942": {
+"louro-preto-abacate": "webambiente",
 "louro-canela": "inat:1228505"
 },
 "17946": {
@@ -7951,8 +8634,8 @@
 },
 "17965": {
 "matamatá-preto": "rnc",
+"matamatá-branco": "webambiente",
 "matamatá": "inat:1312291",
-"matamatá-branco": "inat:1312291",
 "marão-vermelho": "inat:1312291"
 },
 "17966": {
@@ -7970,10 +8653,17 @@
 "18071": {
 "angico": "rnc",
 "angico-bravo": "rnc",
-"angico-branco-liso": "inat:430643",
-"angico-vermelho": "inat:430643",
-"angico-branco": "inat:430643",
-"cambuí-angico": "inat:430643"
+"angico-branco": "webambiente",
+"angico-branco-liso": "webambiente",
+"curupaí": "webambiente",
+"curupaíba": "webambiente",
+"angico-coco": "webambiente",
+"angico-escuro": "webambiente",
+"angico-liso": "webambiente",
+"angico-vermelho": "webambiente",
+"cambuí-angico": "webambiente",
+"angico-preto": "webambiente",
+"angico-roxo": "webambiente"
 },
 "18086": {
 "andira-de-morcego": "rnc",
@@ -8008,6 +8698,7 @@
 },
 "18187": {
 "caliandra-do-cerrado": "rnc",
+"caliandra": "webambiente",
 "flor-do-cerrado": "inat:461331"
 },
 "18210": {
@@ -8034,15 +8725,16 @@
 },
 "18257": {
 "araribá-robusto": "rnc",
-"araribá-amarelo": "inat:1424976",
-"araribá-rosa": "inat:1424976",
+"araribá-rosa": "webambiente",
+"arariba": "webambiente",
+"araribá-amarelo": "webambiente",
+"araraúva": "webambiente",
+"iriribá": "webambiente",
 "araribá-rajado": "inat:1424976",
 "araribá-vermelho": "inat:1424976",
 "araruva": "inat:1424976",
-"araraúva": "inat:1424976",
 "lei-nova": "inat:1424976",
 "potumuju": "inat:1424976",
-"iriribá": "inat:1424976",
 "mutumunju": "inat:1424976",
 "potumuju-amarelo": "inat:1424976",
 "purumuiú": "inat:1424976",
@@ -8099,8 +8791,10 @@
 },
 "18596": {
 "mari-striata": "rnc",
+"marizeira": "webambiente",
+"mari-bravo": "webambiente",
+"umari-bravo": "webambiente",
 "umarizeira": "inat:327721",
-"marizeira": "inat:327721",
 "mari": "inat:327721",
 "árvore-que-chora": "inat:327721"
 },
@@ -8170,7 +8864,14 @@
 "18769": {
 "espinho-de-maricá": "flora",
 "espinheira-de-maricá": "rnc",
-"espinheiro": "inat:138796",
+"espinheiro": "webambiente",
+"alagadiço": "webambiente",
+"amorosa": "webambiente",
+"angiquinho": "webambiente",
+"arranha-gato": "webambiente",
+"espinheira": "webambiente",
+"espinheira-de-cerca": "webambiente",
+"maricazeiro": "webambiente",
 "espinheiro-de-maricá": "inat:138796",
 "espinheiro-de-cerca": "inat:138796"
 },
@@ -8199,7 +8900,7 @@
 },
 "18874": {
 "jurema-calumbi": "rnc",
-"calumbi": "inat:287688",
+"calumbi": "webambiente",
 "calumbi-preto": "inat:287688"
 },
 "18890": {
@@ -8232,7 +8933,8 @@
 "coração-de-negro": "inat:1200655"
 },
 "18992": {
-"algarobeira-de-espinho": "rnc"
+"algarobeira-de-espinho": "rnc",
+"algarobo": "webambiente"
 },
 "19003": {
 "pau-sangue": "inat:1255896"
@@ -8269,12 +8971,13 @@
 },
 "19133": {
 "barbatimão-verdadeiro": "rnc",
+"charãozinho-roxo": "webambiente",
 "faveiro": "inat:601680",
-"enche-cangalha": "inat:601680",
-"charãozinho-roxo": "inat:601680"
+"enche-cangalha": "inat:601680"
 },
 "19178": {
 "gombeira-pacova": "rnc",
+"banha-de-galinha": "webambiente",
 "pacová-de-macaco": "inat:569843",
 "jacarandá-banana": "inat:569843",
 "jacarandá-de-sangue": "inat:569843",
@@ -8321,10 +9024,10 @@
 "19419": {
 "murici-coriácea": "rnc",
 "murici-pitanga": "rnc",
-"murici": "inat:154528",
-"murici-do-campo": "inat:154528",
-"murici-da-praia": "inat:154528",
-"muruci": "inat:154528",
+"murici-do-campo": "webambiente",
+"murici-da-praia": "webambiente",
+"murici": "webambiente",
+"muruci": "webambiente",
 "murichi": "inat:154528",
 "marajoara": "inat:154528",
 "murici-de-folha-grossa": "inat:154528",
@@ -8350,6 +9053,7 @@
 "kie-eviareu": "flora",
 "murici-orelha-de-veado": "flora",
 "murici-de-chapada": "rnc",
+"murici-de-tabuleiro": "webambiente",
 "murici-do-tabuleiro": "inat:515464",
 "murici-rasteiro": "inat:515464",
 "orelha-de-veado": "inat:515464",
@@ -8402,7 +9106,12 @@
 "jambo-da-mata": "rnc"
 },
 "19660": {
-"jacatirão-ferrugem": "rnc"
+"jacatirão-ferrugem": "rnc",
+"pixirica": "webambiente"
+},
+"19669": {
+"tinteiro": "webambiente",
+"papa-terra": "webambiente"
 },
 "19671": {
 "carvãozinho-vermelho": "inat:1132021"
@@ -8422,16 +9131,18 @@
 "puçá-amarelo": "inat:865953"
 },
 "19708": {
-"puçá": "inat:563893",
-"mandapuçá": "inat:563893",
-"manapuçá": "inat:563893",
-"puçá-preta": "inat:563893",
-"jabuticaba-do-campo": "inat:563893",
-"jabuticaba-do-cerrado": "inat:563893",
-"munduru": "inat:563893",
-"moroso-cigano": "inat:563893"
+"puçá": "webambiente",
+"manapuçá": "webambiente",
+"puçá-preta": "webambiente",
+"jabuticaba-do-campo": "webambiente",
+"jabuticaba-do-cerrado": "webambiente",
+"munduru": "webambiente",
+"moroso-cigano": "webambiente",
+"mandapuçá": "inat:563893"
 },
 "19737": {
+"andirobinha": "webambiente",
+"andiroba-branca": "webambiente",
 "andiroba-saruba": "inat:425018",
 "iandirova": "inat:425018",
 "iandiroba": "inat:425018",
@@ -8454,9 +9165,9 @@
 "garrote": "inat:1232538"
 },
 "19772": {
-"maminha-cadela": "inat:481786",
+"maminha-cadela": "webambiente",
+"algodãozinho": "webambiente",
 "quirí": "inat:481786",
-"algodãozinho": "inat:481786",
 "apenima": "inat:481786",
 "myrá-pinima": "inat:481786",
 "apinima": "inat:481786",
@@ -8466,12 +9177,12 @@
 "19773": {
 "amapá-vermelho": "rnc",
 "amaparana": "rnc",
+"falso-pau-brasil": "webambiente",
 "conduru": "inat:874644",
 "canduru": "inat:874644",
 "conduru-de-sangue": "inat:874644",
 "conduru-vermelho": "inat:874644",
 "pau-vermelho": "inat:874644",
-"falso-pau-brasil": "inat:874644",
 "muirapiranga": "inat:874644",
 "muirapiranga-preta": "inat:874644",
 "uanta": "inat:874644",
@@ -8507,19 +9218,29 @@
 },
 "19793": {
 "ucuúba-de-sangue": "rnc",
-"ucuúba-vermelha": "inat:182225",
-"ucuúba-do-cerrado": "inat:182225"
+"bicuíba": "webambiente",
+"ucuúba-do-cerrado": "webambiente",
+"ucuúba-vermelha": "webambiente",
+"pindaíba-roxa": "webambiente",
+"árvore-de-sebo": "webambiente",
+"café-do-mato": "webambiente",
+"pau-de-sebo": "webambiente",
+"pindaibão": "webambiente",
+"sebosa": "webambiente",
+"vermelhão": "webambiente"
 },
 "19795": {
 "ucuúba-cheirosa": "rnc",
+"ucuúba-branca": "webambiente",
+"ucuúba-da-várzea": "webambiente",
+"bicuíba": "webambiente",
+"bicuíba-branca": "webambiente",
+"árvore-de-sebo": "webambiente",
 "uncuúba-da-várzea": "inat:415558",
 "uncuúba-branca": "inat:415558",
 "ucuúba-verdadeira": "inat:415558",
 "ucuúba-amarela": "inat:415558",
-"ucuúba-branca": "inat:415558",
 "andiroba": "inat:415558",
-"árvore-de-sebo": "inat:415558",
-"bicuíba": "inat:415558",
 "nós-moscada": "inat:415558"
 },
 "19797": {
@@ -8571,11 +9292,14 @@
 "pau-mole": "inat:959594",
 "joão-dormindo": "inat:959594"
 },
+"19908": {
+"maria-mole": "webambiente"
+},
 "19909": {
 "caparrosa-branca": "rnc"
 },
 "19920": {
-"folha-de-castanha": "inat:705518"
+"folha-de-castanha": "webambiente"
 },
 "19921": {
 "bati-bravo": "inat:885118"
@@ -8588,6 +9312,7 @@
 "batiputá": "inat:1545735"
 },
 "19928": {
+"curte-seco": "webambiente",
 "bati": "inat:628857"
 },
 "19941": {
@@ -8595,17 +9320,20 @@
 },
 "19958": {
 "acariquara-roxa": "rnc",
-"acari": "inat:185878",
-"arariúba": "inat:185878",
+"acari": "webambiente",
+"arariúba": "webambiente",
+"acaximba": "webambiente",
 "acapú": "inat:185878"
 },
 "19966": {
 "pau-d'alho-do-cerrado": "flora",
 "tinge-cuia": "rnc",
-"pau-marfim": "inat:183241",
-"quinze-cuia": "inat:183241",
-"tatu": "inat:183241",
-"amora-do-mato": "inat:183241"
+"quinze-cuia": "webambiente",
+"marfim-verde": "webambiente",
+"pau-marfim": "webambiente",
+"amoreira": "webambiente",
+"amora-do-mato": "webambiente",
+"tatu": "inat:183241"
 },
 "19977": {
 "bananinha": "inat:547961"
@@ -8628,13 +9356,17 @@
 "maracujá-doce": "rnc"
 },
 "20327": {
-"cambaúva": "rnc"
+"cambaúva": "rnc",
+"bambuzinho": "webambiente"
 },
 "20354": {
 "capim-pavão": "inat:62918"
 },
 "20368": {
 "milhã": "flora"
+},
+"20408": {
+"grama-do-cerrado": "webambiente"
 },
 "20493": {
 "capim-rabo-de-burro": "inat:168596",
@@ -8647,12 +9379,14 @@
 },
 "20526": {
 "pinheiro-bravo-de-campos-de-jordão": "rnc",
+"pinheirinho-bravo": "webambiente",
+"pinheirinho": "webambiente",
+"pinheiro-brabo": "webambiente",
+"pinho-bravo": "webambiente",
+"pinheiro-do-mato": "webambiente",
 "pinheiro-bravo": "inat:135630",
 "atambuaçu": "inat:135630",
-"pinho-bravo": "inat:135630",
-"pinheiro-do-mato": "inat:135630",
 "pinho-brabo": "inat:135630",
-"pinheirinho": "inat:135630",
 "atambu-açu": "inat:135630"
 },
 "20527": {
@@ -8669,6 +9403,10 @@
 },
 "20606": {
 "novateiro-preto": "rnc",
+"novateiro": "webambiente",
+"pau-de-novato": "webambiente",
+"novato": "webambiente",
+"louvateiro": "webambiente",
 "coaçu": "inat:357457"
 },
 "20612": {
@@ -8725,19 +9463,25 @@
 },
 "20666": {
 "saguaraji-amarelo": "rnc",
+"tarumaí": "webambiente",
+"cabrito": "webambiente",
+"azeitona": "webambiente",
+"pau-brasil": "webambiente",
+"cabriteiro": "webambiente",
+"bosta-de-cabrito": "webambiente",
 "saguaragi-amarelo": "inat:181250",
-"tarumaí": "inat:181250",
-"saguaraji": "inat:181250",
-"cabrito": "inat:181250",
-"azeitona": "inat:181250",
-"pau-brasil": "inat:181250"
+"saguaraji": "inat:181250"
 },
 "20682": {
 "marmelada-de-bezerro": "rnc",
-"marmelada-de-cavalo": "inat:316789",
-"puruí": "inat:316789",
-"puruizinho": "inat:316789",
-"goiaba-preta": "inat:316789",
+"marmelada": "webambiente",
+"marmelada-olho-de-boi": "webambiente",
+"marmela-de-bola": "webambiente",
+"puruí": "webambiente",
+"puruizinho": "webambiente",
+"marmelada-de-cavalo": "webambiente",
+"marmelada-de-cachorro": "webambiente",
+"goiaba-preta": "webambiente",
 "marmelo-de-cachorro": "inat:316789"
 },
 "20694": {
@@ -8768,14 +9512,14 @@
 },
 "20721": {
 "marmelada-do-campo": "rnc",
+"marmelada": "webambiente",
+"marmelada-preta": "webambiente",
+"marmelo-do-campo": "webambiente",
 "purunã": "inat:563868",
 "marmelada-verdadeira": "inat:563868",
 "marmeladinha-verdadeira": "inat:563868",
-"marmelada-preta": "inat:563868",
-"marmelo-do-campo": "inat:563868",
 "canela-de-veado": "inat:563868",
 "marmelinho-do-campo": "inat:563868",
-"marmelada": "inat:563868",
 "marmelada-olho-de-boi": "inat:563868",
 "marmelada-de-bola": "inat:563868",
 "bola": "inat:563868"
@@ -8816,10 +9560,24 @@
 },
 "20873": {
 "vacunzeiro": "rnc",
+"fruta-de-faraó": "webambiente",
+"chau-chau": "webambiente",
+"olho-de-pombo": "webambiente",
+"quebra-queixo": "webambiente",
+"fruta-de-pavó": "webambiente",
+"vela-branca": "webambiente",
+"leiteira": "webambiente",
+"pau-pombo": "webambiente",
+"três-folhas": "webambiente",
+"balãozinho": "webambiente",
+"visgueiro": "webambiente",
+"cuncum": "webambiente",
+"amarelinho": "webambiente",
+"beira-campo": "webambiente",
+"fruta-de-pavão": "webambiente",
 "chala-chala": "inat:460752",
 "fruta-de-pombo": "inat:460752",
 "murta-branca": "inat:460752",
-"fruta-de-pavó": "inat:460752",
 "cumichá-branco": "inat:460752"
 },
 "20875": {
@@ -8859,6 +9617,7 @@
 },
 "20894": {
 "camboatã-magro": "rnc",
+"covatã": "webambiente",
 "pau-magro": "inat:1510242",
 "caboatã": "inat:1510242"
 },
@@ -8874,15 +9633,19 @@
 },
 "20902": {
 "maria-pobre": "rnc",
+"farinha-seca": "webambiente",
+"mamona-pobre": "webambiente",
+"maria-mole": "webambiente",
+"puta-pobre": "webambiente",
+"pau-pobre": "webambiente",
 "mulher-pobre": "inat:787912",
-"arruda-da-mata": "inat:787912",
-"farinha-seca": "inat:787912",
-"mamona-pobre": "inat:787912",
-"maria-mole": "inat:787912",
-"pau-pobre": "inat:787912"
+"arruda-da-mata": "inat:787912"
 },
 "20904": {
 "vassoura-vermelha": "rnc",
+"vassourão": "webambiente",
+"vassoura-ferro": "webambiente",
+"vassourinha-vermelha": "webambiente",
 "mangue-ratinho": "inat:122711",
 "vassourão-vermelho": "inat:122711",
 "faxina-vermelha": "inat:122711",
@@ -8891,14 +9654,18 @@
 },
 "20906": {
 "tingui-do-cerrado": "rnc",
-"tingui-de-bola": "inat:860740",
-"timbó": "inat:860740",
+"tingui-capeta": "webambiente",
+"tingui-de-lavar": "webambiente",
+"timbó": "webambiente",
+"tangui": "webambiente",
+"timbopeba": "webambiente",
+"timbó-de-árvore": "webambiente",
+"tingui-de-árvore": "webambiente",
+"tingui-de-bola": "webambiente",
+"lombrigueiro": "webambiente",
 "tigui-do-cerrado": "inat:860740",
 "cuitê": "inat:860740",
-"tingui-capeta": "inat:860740",
-"timbopeba": "inat:860740",
-"tingui-de-cola": "inat:860740",
-"tangui": "inat:860740"
+"tingui-de-cola": "inat:860740"
 },
 "20908": {
 "camboatã-zeca-tatu": "inat:1046567",
@@ -8906,11 +9673,12 @@
 },
 "20909": {
 "pitomba-rosa": "rnc",
+"pau-de-espeto": "webambiente",
+"cuvantã": "webambiente",
+"tou-aou": "webambiente",
 "pitombuçu": "inat:708757",
 "pitomba-brava": "inat:708757",
-"caboatá-branco": "inat:708757",
-"cuvantã": "inat:708757",
-"tou-aou": "inat:708757"
+"caboatá-branco": "inat:708757"
 },
 "20911": {
 "mataíba-nogueira": "rnc"
@@ -8929,16 +9697,19 @@
 },
 "20934": {
 "saboneteiro": "rnc",
+"sabão-de-soldado": "webambiente",
+"pau-de-sabão": "webambiente",
+"sabão-de-macaco": "webambiente",
+"fruta-de-sabão": "webambiente",
+"sabonete": "webambiente",
+"jequitiguaçu": "webambiente",
+"saltamartin": "webambiente",
+"guiti": "webambiente",
+"jequiri": "webambiente",
+"cassita": "webambiente",
+"cassiteira": "webambiente",
 "sabonete-de-ovelha": "inat:952228",
-"sabão-de-soldado": "inat:952228",
-"pau-de-sabão": "inat:952228",
-"sabão-de-macaco": "inat:952228",
-"fruta-de-sabão": "inat:952228",
-"sabonete": "inat:952228",
-"jequitiguaçu": "inat:952228",
-"salta-martim": "inat:952228",
-"guiti": "inat:952228",
-"jequiri": "inat:952228"
+"salta-martim": "inat:952228"
 },
 "20949": {
 "cinco-folhas": "inat:560902"
@@ -8951,7 +9722,7 @@
 "pitomba-do-bosque": "inat:1645896"
 },
 "20984": {
-"olho-de-boi": "inat:563925"
+"olho-de-boi": "webambiente"
 },
 "21004": {
 "ameixa-do-nordeste": "inat:190543"
@@ -8972,15 +9743,17 @@
 },
 "21020": {
 "abiurana-guacá": "rnc",
-"curriola": "inat:563914",
-"leiteiro-preto": "inat:563914",
-"abiu": "inat:563914",
-"abiu-carriola": "inat:563914",
-"massaranduba-vermelha": "inat:563914",
-"ibacoixa": "inat:563914",
-"guajara": "inat:563914",
-"mandapuca": "inat:563914",
-"grão-de-galo": "inat:563914"
+"curriola": "webambiente",
+"leiteiro-preto": "webambiente",
+"abiu": "webambiente",
+"abiu-carriola": "webambiente",
+"massaranduba-vermelha": "webambiente",
+"ibacoixa": "webambiente",
+"guajara": "webambiente",
+"mandapuca": "webambiente",
+"grão-de-galo": "webambiente",
+"fruta-de-veado": "webambiente",
+"fruteira": "webambiente"
 },
 "21024": {
 "marmixa-rugosa": "rnc"
@@ -8996,12 +9769,20 @@
 "quixabeira": "flora",
 "sapetiaba": "flora",
 "laranjinha": "flora",
+"laranjeira-brava": "webambiente",
+"laranjinha-preta": "webambiente",
+"leiteiro-preto": "webambiente",
+"guajuviraí": "webambiente",
+"quixaba": "webambiente",
+"brinco-de-suim": "webambiente",
+"quixaba-preta": "webambiente",
+"rompe-gibão": "webambiente",
+"sombra-de-touro": "webambiente",
 "sapotiaba": "inat:273914",
 "coca": "inat:273914",
 "maçaranduba-de-praia": "inat:273914",
 "miri": "inat:273914",
-"sacutiaba": "inat:273914",
-"rompe-gibão": "inat:273914"
+"sacutiaba": "inat:273914"
 },
 "21127": {
 "japcanga": "rnc"
@@ -9073,15 +9854,23 @@
 "gervão-de-folha-verônica": "inat:126569"
 },
 "21574": {
-"pé-de-jabuti-cachimbo": "rnc"
+"pé-de-jabuti-cachimbo": "rnc",
+"vergalho-de-jaboti": "webambiente"
 },
 "21582": {
 "colher-de-vaqueiro": "rnc",
-"gonçalo-alves": "inat:701984",
-"moliana": "inat:701984",
-"pau-de-arara": "inat:701984",
-"pau-de-colher-de-vaqueiro": "inat:701984",
-"bate-caixa": "inat:701984"
+"chapéu-de-couro": "webambiente",
+"gonçalo-alves": "webambiente",
+"moliana": "webambiente",
+"pau-de-arara": "webambiente",
+"pau-de-colher-de-vaqueiro": "webambiente",
+"bate-caixa": "webambiente"
+},
+"21611": {
+"sempre-viva": "webambiente"
+},
+"21636": {
+"sempre-viva": "webambiente"
 },
 "21673": {
 "chambá": "rnc",
@@ -9091,7 +9880,11 @@
 "trevo-cumaru": "rnc"
 },
 "21758": {
-"jacaiacá": "rnc"
+"jacaiacá": "rnc",
+"cedro-taperibá": "webambiente",
+"cedro-caiacaia": "webambiente",
+"cedrói": "webambiente",
+"cedrorana": "webambiente"
 },
 "21763": {
 "cajá-de-tartaruga": "rnc"
@@ -9101,12 +9894,13 @@
 },
 "21888": {
 "peroba-do-cerrado": "rnc",
-"guatambu-do-cerrado": "inat:601703",
-"guatambu": "inat:601703",
-"peroba-cetim": "inat:601703",
-"pereira": "inat:601703",
-"pau-pereira": "inat:601703",
-"muirajuçara": "inat:601703"
+"peroba-mico": "webambiente",
+"guatambu-do-cerrado": "webambiente",
+"guatambu": "webambiente",
+"peroba-cetim": "webambiente",
+"pereira": "webambiente",
+"pau-pereira": "webambiente",
+"muirajuçara": "webambiente"
 },
 "21902": {
 "sorva-grande": "rnc",
@@ -9120,9 +9914,10 @@
 },
 "21903": {
 "sorva-miúda": "rnc",
-"sorvinha": "inat:894525",
-"sorva-pequena": "inat:894525",
-"cumã": "inat:894525"
+"sorvinha": "webambiente",
+"sorva-pequena": "webambiente",
+"cumã": "webambiente",
+"soruvina": "webambiente"
 },
 "21909": {
 "pau-pereira-amarelo": "rnc"
@@ -9175,11 +9970,11 @@
 "22106": {
 "pupunha-brava": "flora",
 "pupunha-do-mato": "flora",
-"pupunheira": "inat:85315",
+"pupunheira": "webambiente",
+"pirajá-pupunha": "webambiente",
+"pupunha-marajá": "webambiente",
 "pirajá": "inat:85315",
-"pupunha-marajá": "inat:85315",
-"palmito-da-amazônia": "inat:85315",
-"pirajá-pupunha": "inat:85315"
+"palmito-da-amazônia": "inat:85315"
 },
 "22113": {
 "mombaca": "flora",
@@ -9195,6 +9990,7 @@
 "palmeira-rabo-de-peixe": "rnc"
 },
 "22139": {
+"açaí-solteiro": "webambiente",
 "açaí-do-amazonas": "inat:365243"
 },
 "22149": {
@@ -9251,10 +10047,10 @@
 "louro-amarelo": "inat:209896"
 },
 "22300": {
+"cabaceira": "webambiente",
+"cabaceira-do-pantanal": "webambiente",
+"cabeceira": "webambiente",
 "tapiá": "inat:277704",
-"cabaceira": "inat:277704",
-"cabeceira": "inat:277704",
-"cabaceira-do-pantanal": "inat:277704",
 "pau-d'álho": "inat:277704",
 "boloteira": "inat:277704",
 "basparí-da-bahia": "inat:277704"
@@ -9270,7 +10066,7 @@
 },
 "22408": {
 "pequiarana-da-terra-firme": "rnc",
-"piquiarana": "inat:563364"
+"piquiarana": "webambiente"
 },
 "22473": {
 "apuí": "flora"
@@ -9308,28 +10104,32 @@
 "dima-branca": "inat:1019370"
 },
 "22704": {
-"árvore-da-borracha": "inat:53940",
-"seringa": "inat:53940",
-"seringa-verdadeira": "inat:53940",
-"cau-chu": "inat:53940",
-"seringueira-preta": "inat:53940",
-"seringueira-branca": "inat:53940",
-"seringueira-rosada": "inat:53940"
+"seringa": "webambiente",
+"árvore-da-borracha": "webambiente",
+"seringueira-preta": "webambiente",
+"seringueira-branca": "webambiente",
+"seringa-verdadeira": "webambiente",
+"seringueira-rosada": "webambiente",
+"cau-chu": "inat:53940"
 },
 "22708": {
 "seringueira": "rnc"
 },
 "22710": {
 "açacu": "rnc",
-"assacuzeiro": "inat:163862",
-"ussacu": "inat:163862"
+"assacuzeiro": "webambiente",
+"ussacu": "webambiente"
+},
+"22716": {
+"mamoninha-miúda": "webambiente"
 },
 "22717": {
-"mamoninha-do-mato": "inat:604592",
-"canudo-de-cachimbo": "inat:604592",
-"mamoneira-do-mato": "inat:604592",
-"mamona-do-mato": "inat:604592",
-"raiz-de-tiú": "inat:604592"
+"canudo-de-cachimbo": "webambiente",
+"mamoneira-do-mato": "webambiente",
+"mamona-do-mato": "webambiente",
+"raiz-de-tiú": "webambiente",
+"mamoninha": "webambiente",
+"mamoninha-do-mato": "webambiente"
 },
 "22722": {
 "leiteiro": "inat:981953",
@@ -9342,29 +10142,44 @@
 "camaru-de-cheiro": "inat:189203"
 },
 "22781": {
-"cumaru": "inat:189204",
-"imburana-de-cheiro": "inat:189204",
-"cumaru-do-ceará": "inat:189204",
-"cumaré": "inat:189204",
-"cumaru-das-caatingas": "inat:189204",
-"imburana": "inat:189204",
-"cerejeira-rajada": "inat:189204"
+"cumaru": "webambiente",
+"angelim": "webambiente",
+"baru": "webambiente",
+"cabocla": "webambiente",
+"cerejeira-rajada": "webambiente",
+"cumaré": "webambiente",
+"cumaru-das-caatingas": "webambiente",
+"cumaru-do-ceará": "webambiente",
+"cumbaru": "webambiente",
+"cumbaru-das-caatingas": "webambiente",
+"imburana": "webambiente",
+"imburana-brava": "webambiente",
+"imburana-cheirosa": "webambiente",
+"imburana-de-cheiro": "webambiente",
+"louro-ingá": "webambiente"
 },
 "22783": {
 "angico-do-morro": "rnc",
 "anjico-do-cerrado": "rnc",
+"angico-preto": "webambiente",
+"angico": "webambiente",
+"angico-do-campo": "webambiente",
+"angico-prego": "webambiente",
+"angico-pururuca": "webambiente",
+"angico-vermelho": "webambiente",
+"barbatimão": "webambiente",
+"monjoleiro": "webambiente",
 "angico-branco": "inat:63700",
 "paricá-de-curtume": "inat:63700",
 "paricá": "inat:63700",
-"paricá-de-terra-firme": "inat:63700",
-"angico": "inat:63700",
-"angico-vermelho": "inat:63700"
+"paricá-de-terra-firme": "inat:63700"
 },
 "22787": {
 "andira-da-várzea": "rnc",
+"morcegueira": "webambiente",
+"uxi-de-morcego": "webambiente",
 "moça": "inat:158336",
 "morcegueiro": "inat:158336",
-"morcegueira": "inat:158336",
 "morcego": "inat:158336",
 "sucupira-da-várzea": "inat:158336",
 "avineira": "inat:158336",
@@ -9395,9 +10210,15 @@
 "angelim-de-morcego": "rnc"
 },
 "22796": {
+"amarelinho": "webambiente",
+"garapiapanha": "webambiente",
+"grapiapunha-branca": "webambiente",
+"guarapeapunha": "webambiente",
+"jataí-amarelo": "webambiente",
+"jutaí": "webambiente",
+"pau-mulato": "webambiente",
+"gema-de-ovo": "webambiente",
 "jitaí": "inat:747134",
-"amarelinho": "inat:747134",
-"jutaí": "inat:747134",
 "jataí": "inat:747134",
 "garapa-amarela": "inat:747134",
 "barapibo": "inat:747134",
@@ -9416,20 +10237,26 @@
 },
 "22835": {
 "sapupira-da-mata": "rnc",
-"cutiúba": "inat:1406542",
-"macanaíba": "inat:1406542",
+"sucupira-amarela": "webambiente",
+"cutiúba": "webambiente",
+"macanaíba": "webambiente",
+"sapupira": "webambiente",
+"sebepira": "webambiente",
+"sebipira": "webambiente",
+"sicupira": "webambiente",
+"sucupira": "webambiente",
+"sucupira-da-mata": "webambiente",
+"sucupira-pele-de-sapo": "webambiente",
+"sucupira-de-terra-firme": "webambiente",
+"sucupira-preta": "webambiente",
+"sucupira-parda": "webambiente",
+"sucupira-vermelha": "webambiente",
+"paricarana": "webambiente",
+"sapupira-do-campo": "webambiente",
 "matanaíba": "inat:1406542",
-"sapupira": "inat:1406542",
-"sebepira": "inat:1406542",
 "sepipira": "inat:1406542",
-"sicupira": "inat:1406542",
-"sucupira": "inat:1406542",
-"sucupira-amarela": "inat:1406542",
-"sucupira-da-mata": "inat:1406542",
 "sucupira-da-terra-firme": "inat:1406542",
-"sucupira-marreta": "inat:1406542",
-"sucupira-pele-de-sapo": "inat:1406542",
-"sucupira-vermelha": "inat:1406542"
+"sucupira-marreta": "inat:1406542"
 },
 "22855": {
 "feijão-bravo": "inat:159807",
@@ -9461,13 +10288,13 @@
 },
 "22896": {
 "copaíba-do-cerrado": "rnc",
-"óleo-de-copaíba": "inat:139358",
-"copaíba-vermelha": "inat:139358",
+"copaíba-vermelha": "webambiente",
+"copaúba": "webambiente",
+"oleiro": "webambiente",
+"óleo-de-copaíba": "webambiente",
 "bálsamo": "inat:139358",
-"oleiro": "inat:139358",
 "copaíba-da-várzea": "inat:139358",
 "copaibeira-de-minas": "inat:139358",
-"copaúba": "inat:139358",
 "cupiúva": "inat:139358",
 "óleo-vermelho": "inat:139358",
 "pau-de-óleo": "inat:139358",
@@ -9488,6 +10315,7 @@
 },
 "22915": {
 "caviúna-preta": "rnc",
+"jacarandá-negro": "webambiente",
 "jacarandá-da-baía": "inat:191300",
 "jacarandá-preto": "inat:191300",
 "caviúna": "inat:191300",
@@ -9530,18 +10358,20 @@
 },
 "22954": {
 "cumaru-verdadeiro": "rnc",
+"cumaru-amarelo": "webambiente",
+"cumaru-da-folha-grande": "webambiente",
+"cumaruzeiro": "webambiente",
+"cumaru-de-cheiro": "webambiente",
+"cumaru-do-amazonas": "webambiente",
 "cumarurana": "inat:479410",
-"cumaru-amarelo": "inat:479410",
 "cumaru-de-folha-grande": "inat:479410",
 "muimapagé": "inat:479410",
 "champagne": "inat:479410",
-"cumaru-do-amazonas": "inat:479410",
-"cumaruzeiro": "inat:479410",
-"cumbaru": "inat:479410",
-"cumaru-de-cheiro": "inat:479410"
+"cumbaru": "inat:479410"
 },
 "22967": {
 "mulungu-sanaduva": "rnc",
+"mulungu": "webambiente",
 "eritrina-da-baixa": "inat:119672",
 "açucarana": "inat:119672",
 "açacurana": "inat:119672",
@@ -9567,23 +10397,47 @@
 },
 "22969": {
 "mulungu-suinã": "rnc",
-"suinã": "inat:548337"
+"suinã": "webambiente"
 },
 "22970": {
 "paricá-do-igapó": "rnc"
 },
 "22972": {
 "jatobá-da-mata": "rnc",
-"jataí": "inat:139075",
-"jataí-amarelo": "inat:139075",
-"jataí-peba": "inat:139075",
-"jataí-vermelho": "inat:139075",
-"jitaí": "inat:139075",
-"farinheira": "inat:139075",
-"jataíba": "inat:139075",
-"burandã": "inat:139075",
-"imbiúva": "inat:139075",
-"jatobá-miúdo": "inat:139075",
+"árvore-copal": "webambiente",
+"castanheiro-de-bugre": "webambiente",
+"jati": "webambiente",
+"óleo-de-jataí": "webambiente",
+"burandá": "webambiente",
+"farinheira": "webambiente",
+"imbiúva": "webambiente",
+"jataí": "webambiente",
+"jataí-açu": "webambiente",
+"jataí-amarelo": "webambiente",
+"jataí-ibá": "webambiente",
+"jataí-peba": "webambiente",
+"jataí-roxo": "webambiente",
+"jataí-vermelho": "webambiente",
+"jataíba": "webambiente",
+"jataicica": "webambiente",
+"jatobá-amarelo": "webambiente",
+"jatobá-de-anta": "webambiente",
+"jatobá-da-caatinga": "webambiente",
+"jatobá-do-sertão": "webambiente",
+"jatobazinho": "webambiente",
+"quebra-falcão": "webambiente",
+"jatobá-de-porco": "webambiente",
+"jatobá-de-vaqueiro": "webambiente",
+"jatobá-mirim": "webambiente",
+"jatobá-miúdo": "webambiente",
+"jatobá-roxo": "webambiente",
+"jitaí": "webambiente",
+"jutaí": "webambiente",
+"jutaí-açu": "webambiente",
+"jutaí-de-envira": "webambiente",
+"jutaí-mirim": "webambiente",
+"jutaí-pororoca": "webambiente",
+"jutaúba": "webambiente",
 "jatobá-da-catinga": "inat:139075"
 },
 "22973": {
@@ -9595,7 +10449,8 @@
 "jatobá-da-várzea": "rnc"
 },
 "22976": {
-"jatobá-pequeno": "rnc"
+"jatobá-pequeno": "rnc",
+"jutaí-mirim": "webambiente"
 },
 "22978": {
 "angelim-nítida": "rnc"
@@ -9606,10 +10461,16 @@
 "anil": "inat:164064",
 "anil-verdadeiro": "inat:164064"
 },
+"22982": {
+"ingá-vermelho": "webambiente",
+"ingá-chichica": "webambiente",
+"ingazeira": "webambiente"
+},
 "22985": {
 "ingá-piloso": "rnc"
 },
 "22990": {
+"ingá-chinelo": "webambiente",
 "coração-de-negro": "inat:138451",
 "ingá-costela": "inat:138451",
 "ingá-ferradura": "inat:138451",
@@ -9618,7 +10479,7 @@
 },
 "22997": {
 "ingá-chinelo": "rnc",
-"ingá-chinela": "inat:563889",
+"ingá-chinela": "webambiente",
 "ingá-facão": "inat:563889",
 "ingá-branco": "inat:563889",
 "ingá-chato": "inat:563889",
@@ -9631,17 +10492,24 @@
 "ingá": "inat:709589"
 },
 "23000": {
-"ingá-cipó": "inat:209926",
-"ingá-de-macaco": "inat:209926",
-"angá": "inat:209926",
+"ingá-cipó": "webambiente",
+"ingá-de-macaco": "webambiente",
+"angá": "webambiente",
 "ingá-macaco": "inat:209926"
 },
 "23007": {
 "ingá-de-macaco": "rnc",
+"ingá-de-quatro-folhas": "webambiente",
 "ingazinho": "inat:202489"
+},
+"23010": {
+"ingá-peba": "webambiente"
 },
 "23012": {
 "ingá-de-café": "rnc",
+"ingá-branco": "webambiente",
+"ingá-chichica": "webambiente",
+"ingá-de-macaco": "webambiente",
 "ingá-dedo": "inat:138982"
 },
 "23014": {
@@ -9650,6 +10518,9 @@
 "ingá-canela": "flora",
 "inga-preta": "flora",
 "ingá-azeda": "flora"
+},
+"23018": {
+"ingá-folha-grande": "webambiente"
 },
 "23029": {
 "ingá-cipó": "rnc"
@@ -9660,11 +10531,17 @@
 },
 "23039": {
 "ingá-banana": "flora",
-"ingá": "rnc"
+"ingá": "rnc",
+"ingá-do-brejo": "webambiente",
+"ingá-de-quatro-quinas": "webambiente",
+"ingazeiro": "webambiente",
+"angá": "webambiente"
 },
 "23052": {
 "embira-de-sapo-miúdo": "rnc",
-"falso-timbó": "inat:1403502",
+"rabo-de-bugiu": "webambiente",
+"mal-casado": "webambiente",
+"falso-timbó": "webambiente",
 "guaianã": "inat:1403502",
 "ingá-bravo": "inat:1403502",
 "embira-de-carrapato": "inat:1403502",
@@ -9675,12 +10552,16 @@
 "23059": {
 "pau-sangue": "flora",
 "bico-de-pato-borrachudo": "rnc",
+"barreiro": "webambiente",
+"bico-de-pato": "webambiente",
+"sete-casacas": "webambiente",
+"pau-de-angu": "webambiente",
+"jacarandá-rosa": "webambiente",
+"espinheira": "webambiente",
+"barreirinho": "webambiente",
 "espinho-de-judeu": "inat:1271929",
-"barreiro": "inat:1271929",
-"barreirinho": "inat:1271929",
 "sete-pacotes": "inat:1271929",
 "sete-capotes": "inat:1271929",
-"sete-casacas": "inat:1271929",
 "piquiá-pedra": "inat:1271929",
 "espinheiro": "inat:1271929",
 "aperta-cu": "inat:1271929",
@@ -9718,6 +10599,7 @@
 },
 "23108": {
 "visgueiro-benguê": "rnc",
+"fava-arara-tucupi": "webambiente",
 "faveira-benguê": "inat:564468",
 "benguê": "inat:564468",
 "arara-tucupi": "inat:564468",
@@ -9728,6 +10610,7 @@
 },
 "23109": {
 "visgueiro-esponja": "rnc",
+"japacanim": "webambiente",
 "faveira-grande": "inat:1243636",
 "faveira": "inat:1243636",
 "faveira-pé-de-arara": "inat:1243636",
@@ -9737,15 +10620,25 @@
 "arapari-branco": "inat:1243636",
 "paricá": "inat:1243636",
 "coré": "inat:1243636",
-"japacanim": "inat:1243636",
 "arara-tucupi": "inat:1243636",
 "arara-tucupé": "inat:1243636"
 },
 "23111": {
 "visgueiro-bolota": "rnc",
+"fava-de-bolota": "webambiente",
+"angelim-saia": "webambiente",
+"angelim-saião": "webambiente",
+"angico-vermelho": "webambiente",
+"visgueiro": "webambiente",
+"faveira-bolota": "webambiente",
+"arara-tucupi": "webambiente",
+"esponja": "webambiente",
+"joerana": "webambiente",
+"juerana-prego": "webambiente",
+"juerana-verdadeira": "webambiente",
+"jueirana-vermelha": "webambiente",
+"urucuba": "webambiente",
 "argelim-saia": "inat:85032",
-"visgueiro": "inat:85032",
-"fava-de-bolota": "inat:85032",
 "andirá": "inat:85032",
 "angelim": "inat:85032",
 "arara-petiú": "inat:85032",
@@ -9770,15 +10663,15 @@
 "23124": {
 "pau-sangue": "flora",
 "canzileiro": "rnc",
-"uruvalheira": "inat:138697",
-"amendoim-do-campo": "inat:138697",
-"faveiro": "inat:138697",
-"jacarandá-bana": "inat:138697",
-"jacarandá-branco": "inat:138697",
-"amendoim-bravo": "inat:138697",
-"jacarandá-tã": "inat:138697",
-"jacarandazinho": "inat:138697",
-"secupiruna": "inat:138697"
+"amendoim-do-campo": "webambiente",
+"faveiro": "webambiente",
+"jacarandá-bana": "webambiente",
+"jacarandá-branco": "webambiente",
+"amendoim-bravo": "webambiente",
+"jacarandá-tã": "webambiente",
+"jacarandazinho": "webambiente",
+"secupiruna": "webambiente",
+"uruvalheira": "webambiente"
 },
 "23129": {
 "coco-d'óleo": "flora"
@@ -9808,6 +10701,10 @@
 "bandarra": "flora",
 "pinho-cuiabano": "flora",
 "paricá-grande": "flora",
+"bacuruvu": "webambiente",
+"paricá-grande-da-mata": "webambiente",
+"guapuruvu-da-amazônia": "webambiente",
+"faveira-branca": "webambiente",
 "guapurubu": "inat:52443",
 "ficheira": "inat:52443",
 "breu": "inat:52443",
@@ -9826,10 +10723,12 @@
 },
 "23157": {
 "pau-cigarra": "flora",
-"caquera": "inat:168846",
-"aleluia": "inat:168846",
+"aleluia-amarela": "webambiente",
+"pau-cigarro": "webambiente",
+"caquera": "webambiente",
+"aleluia": "webambiente",
+"canafístila": "webambiente",
 "canafístula": "inat:168846",
-"aleluia-amarela": "inat:168846",
 "piúna": "inat:168846",
 "aleluia-da-serra-do-mar": "inat:168846",
 "amarelinha": "inat:168846",
@@ -9883,6 +10782,7 @@
 },
 "23177": {
 "barbatimão-branco": "rnc",
+"fava-barbatimão": "webambiente",
 "tambor": "inat:84471",
 "falso-barbatimão": "inat:84471",
 "jubarbatimão": "inat:84471",
@@ -9895,6 +10795,11 @@
 "fruto-de-urubu": "flora",
 "feijão-gigante": "rnc",
 "gombeira-rajada": "rnc"
+},
+"23184": {
+"justa-conta": "webambiente",
+"sangue-de-bugre": "webambiente",
+"osso-de-burro": "webambiente"
 },
 "23187": {
 "laranjinha": "rnc",
@@ -9929,8 +10834,8 @@
 },
 "23295": {
 "uxi-verdadeiro": "rnc",
-"uxi-amarelo": "inat:320007",
-"uxi-liso": "inat:320007",
+"uxi-amarelo": "webambiente",
+"uxi-liso": "webambiente",
 "uxi-pucu": "inat:320007"
 },
 "23299": {
@@ -9942,12 +10847,15 @@
 },
 "23314": {
 "umari-roxo": "rnc",
-"umari": "inat:563911",
+"umari": "webambiente",
 "mari": "inat:563911"
 },
 "23320": {
 "tamanqueiro": "rnc",
 "fruta-de-papagaio": "rnc",
+"minura": "webambiente",
+"papagaio": "webambiente",
+"pau-de-tamanco": "webambiente",
 "gaioleira": "inat:824739"
 },
 "23347": {
@@ -9955,9 +10863,10 @@
 },
 "23376": {
 "itaúba-verdadeiro": "rnc",
-"itaúba-amarela": "inat:880494",
-"itaúba-preta": "inat:880494",
-"itaúba-abacate": "inat:880494"
+"itaúba-amarela": "webambiente",
+"itaúba-preta": "webambiente",
+"itaúba-abacate": "webambiente",
+"lorê": "webambiente"
 },
 "23404": {
 "louro-sedinha": "inat:565976",
@@ -9972,12 +10881,17 @@
 },
 "23424": {
 "castanheira-da-amazônia": "rnc",
-"castanheira-do-pará": "inat:145603",
-"castanha": "inat:145603",
-"castanha-verdadeira": "inat:145603",
-"castanheiro": "inat:145603",
-"amendoeira-da-américa": "inat:145603",
-"castanha-mansa": "inat:145603"
+"castanha": "webambiente",
+"castanha-verdadeira": "webambiente",
+"castanheiro": "webambiente",
+"amendoeira-da-américa": "webambiente",
+"castanha-mansa": "webambiente",
+"castanha-do-maranhão": "webambiente",
+"castanheira-do-pará": "webambiente",
+"castanheira-rosa": "webambiente",
+"castanheiro-do-pará": "webambiente",
+"noz-do-brasil": "webambiente",
+"tucari": "webambiente"
 },
 "23427": {
 "jequitibá-do-brejo": "rnc",
@@ -9992,9 +10906,14 @@
 },
 "23480": {
 "rosedá-nacional": "rnc",
-"pau-de-rosas": "inat:475172",
-"nó-de-porco": "inat:475172",
-"pau-rosa": "inat:475172",
+"itaubarana-da-capoeira": "webambiente",
+"pau-rosa": "webambiente",
+"pau-de-rosas": "webambiente",
+"roxinha": "webambiente",
+"resedá-brasileiro": "webambiente",
+"capitão-do-mato": "webambiente",
+"nó-de-porco": "webambiente",
+"aricá": "webambiente",
 "quebra-facão": "inat:475172",
 "resedá-nacional": "inat:475172"
 },
@@ -10029,14 +10948,18 @@
 },
 "23548": {
 "sumaúma-barriguda": "rnc",
-"mafumeira": "inat:62809",
-"sumaúma-da-várzea": "inat:62809",
+"mafumeira": "webambiente",
+"algodoeiro": "webambiente",
+"sumaúma-verdadeira": "webambiente",
+"sumaúma-da-várzea": "webambiente",
 "sumaumeira": "inat:62809",
 "árvore-da-seda": "inat:62809",
 "árvore-de-lã": "inat:62809",
 "árvore-da-lã": "inat:62809",
-"paina-lisa": "inat:62809",
-"sumaúma-verdadeira": "inat:62809"
+"paina-lisa": "inat:62809"
+},
+"23558": {
+"beró": "webambiente"
 },
 "23574": {
 "sapoteiro": "inat:327803"
@@ -10048,16 +10971,16 @@
 "topa": "inat:62810"
 },
 "23585": {
+"monguba": "webambiente",
+"cacau-falso": "webambiente",
 "castanhola": "inat:154852",
 "manguba": "inat:154852",
-"monguba": "inat:154852",
 "cacau-selvagem": "inat:154852",
 "embiratanha": "inat:154852",
 "castanheiro-da-guiana": "inat:154852",
 "carolina": "inat:154852",
 "castanheira-d'água": "inat:154852",
 "castanheira-da-água": "inat:154852",
-"cacau-falso": "inat:154852",
 "castanheiro-do-maranhão": "inat:154852",
 "sapote-grande": "inat:154852"
 },
@@ -10078,6 +11001,7 @@
 "sapotilho": "inat:1408493"
 },
 "23596": {
+"mamorana": "webambiente",
 "embirité": "inat:548560",
 "emberité": "inat:548560",
 "mangabeira": "inat:548560"
@@ -10085,6 +11009,8 @@
 "23606": {
 "embira-de-gato": "rnc",
 "imbira-quiabo": "rnc",
+"castanha-de-piriquito": "webambiente",
+"chichá": "webambiente",
 "embira-quiabo": "inat:1408492",
 "axixá": "inat:1408492",
 "xixá": "inat:1408492",
@@ -10104,10 +11030,10 @@
 "axixá": "rnc",
 "bóia": "rnc",
 "xixá": "rnc",
-"mandovi": "inat:210054",
-"manduvi": "inat:210054",
-"manduvizeiro": "inat:210054",
-"amendoim-de-bugre": "inat:210054"
+"mandovi": "webambiente",
+"manduvi": "webambiente",
+"manduvizeiro": "webambiente",
+"amendoim-de-bugre": "webambiente"
 },
 "23618": {
 "cacaueiro": "inat:64340",
@@ -10146,6 +11072,9 @@
 "23750": {
 "buxixu-orelha-de-burro": "flora"
 },
+"23763": {
+"muirauba": "webambiente"
+},
 "23765": {
 "camutim": "rnc",
 "puçá-amarelo": "rnc",
@@ -10154,11 +11083,11 @@
 "charachuela": "inat:1248931"
 },
 "23803": {
+"mogno-brasileiro": "webambiente",
+"araputanga": "webambiente",
 "mogno-da-amazônia": "inat:169442",
 "aguano": "inat:169442",
-"araputanga": "inat:169442",
-"cedro-i": "inat:169442",
-"mogno-brasileiro": "inat:169442"
+"cedro-i": "inat:169442"
 },
 "23821": {
 "quina-verdadeira": "rnc"
@@ -10225,7 +11154,10 @@
 },
 "24011": {
 "cambuí-velozi": "rnc",
-"ubaia": "inat:563882",
+"araçá-da-mata": "webambiente",
+"goiabarana": "webambiente",
+"fruta-de-jaboti": "webambiente",
+"ubaia": "webambiente",
 "araçarana": "inat:563882"
 },
 "24027": {
@@ -10265,7 +11197,8 @@
 "cariru": "rnc"
 },
 "24382": {
-"marmelada-grande": "rnc"
+"marmelada-grande": "rnc",
+"borojó": "webambiente"
 },
 "24394": {
 "pau-mulato-da-várzea": "rnc",
@@ -10286,6 +11219,9 @@
 },
 "24698": {
 "camboatã-do-morro": "inat:281225"
+},
+"24702": {
+"simateca": "webambiente"
 },
 "24730": {
 "guaraná-bravo": "flora"
@@ -10328,7 +11264,8 @@
 "massaranduba": "flora",
 "maparajuba": "flora",
 "maparajuba-verdadeira": "flora",
-"maçaranduba-da-marinha": "rnc"
+"maçaranduba-da-marinha": "rnc",
+"maçaranduba": "webambiente"
 },
 "24799": {
 "jara": "flora",
@@ -10359,6 +11296,7 @@
 },
 "24955": {
 "imbaúba-da-mata": "rnc",
+"embaúba-torém": "webambiente",
 "imbaúba": "inat:560309",
 "taurá": "inat:560309",
 "imbaúba-vermelha": "inat:560309",
@@ -10413,7 +11351,8 @@
 "xique-xique-verde-de-espinho-dourado": "inat:442106"
 },
 "25363": {
-"saputá-do-cerrado": "rnc"
+"saputá-do-cerrado": "rnc",
+"bacupari-do-cerrado": "webambiente"
 },
 "25364": {
 "bacuparizão": "rnc",
@@ -10437,8 +11376,8 @@
 "orvalhinha": "rnc"
 },
 "25443": {
-"criúva-do-campo": "inat:916871",
-"criúva": "inat:916871"
+"criúva": "webambiente",
+"criúva-do-campo": "webambiente"
 },
 "25454": {
 "cocão-tortuoso": "rnc"
@@ -10473,6 +11412,9 @@
 "branquilho-glanduloso": "rnc",
 "guanxuma-de-chifre": "inat:275446"
 },
+"25550": {
+"branquilho": "webambiente"
+},
 "25586": {
 "capian": "rnc",
 "caopiá": "inat:83760"
@@ -10493,12 +11435,13 @@
 },
 "25739": {
 "paineira-do-campo": "rnc",
-"imbiru": "inat:785585",
-"binguinha": "inat:785585",
-"bingueiro": "inat:785585",
-"embiruçu": "inat:785585",
-"embira": "inat:785585",
-"embira-de-folhas-lisas": "inat:785585"
+"paineira": "webambiente",
+"imbiru": "webambiente",
+"binguinha": "webambiente",
+"bingueiro": "webambiente",
+"embira": "webambiente",
+"embira-de-folhas-lisas": "webambiente",
+"embiruçu": "inat:785585"
 },
 "25740": {
 "munguba-da-praia": "inat:83476",
@@ -10582,11 +11525,12 @@
 "quina-do-pará": "inat:933272"
 },
 "26127": {
-"pindaubuna": "inat:902687",
-"benjoeiro": "inat:902687",
-"limoeiro-do-mato": "inat:902687",
-"pindaíba": "inat:902687",
-"pindauvuna": "inat:902687"
+"laranjinha-do-campo": "webambiente",
+"benjoeiro": "webambiente",
+"limoeiro-do-mato": "webambiente",
+"pindaíba": "webambiente",
+"pindauvuna": "webambiente",
+"pindaubuna": "webambiente"
 },
 "26307": {
 "chapéu-de-couro": "rnc"
@@ -10602,6 +11546,9 @@
 "roxinho": "inat:803516",
 "roxinho-de-flor-miúda": "inat:803516",
 "gonçalo-alves-roxo": "inat:803516"
+},
+"26377": {
+"molhe": "webambiente"
 },
 "26425": {
 "piteirão": "inat:326751"
@@ -10659,6 +11606,9 @@
 "jarrinha-barbada": "flora",
 "jarrinha-negra": "flora",
 "jarrinha": "inat:960071"
+},
+"26814": {
+"margarida-do-campo": "webambiente"
 },
 "26850": {
 "cambará-de-bicho": "inat:859233"
@@ -10741,6 +11691,8 @@
 },
 "27545": {
 "algodão": "rnc",
+"algodãozinho-do-cerrado": "webambiente",
+"algodãozinho": "webambiente",
 "algodão-do-cerrado": "inat:430862"
 },
 "27557": {
@@ -10751,8 +11703,8 @@
 },
 "27559": {
 "paineira-do-cerrado": "rnc",
-"embiruçu": "inat:743433",
-"embiruçu-peludo": "inat:743433"
+"embiruçu": "webambiente",
+"embiruçu-peludo": "webambiente"
 },
 "27570": {
 "virote": "rnc"
@@ -10782,7 +11734,8 @@
 "breu-de-folha-grande": "rnc"
 },
 "27770": {
-"pé-de-vaca": "rnc"
+"pé-de-vaca": "rnc",
+"pata-de-vaca": "webambiente"
 },
 "27794": {
 "pata-de-vaca": "rnc"
@@ -10802,14 +11755,17 @@
 },
 "28161": {
 "pau-amendoim": "rnc",
-"viraró": "inat:442819",
-"pau-de-fava": "inat:442819",
-"óleo-branco": "inat:442819",
-"carne-de-vaca": "inat:442819",
-"bálsamo": "inat:442819",
-"bassourinha": "inat:442819",
-"vassourinha": "inat:442819",
-"sucupira": "inat:442819"
+"viraró": "webambiente",
+"pau-de-fava": "webambiente",
+"óleo-branco": "webambiente",
+"carne-de-vaca": "webambiente",
+"bálsamo": "webambiente",
+"bassourinha": "webambiente",
+"sucupira": "webambiente",
+"bálsamo-do-pantanal": "webambiente",
+"bálsamo-bravo": "webambiente",
+"passarinho": "webambiente",
+"vassourinha": "inat:442819"
 },
 "28186": {
 "sena": "rnc"
@@ -10817,13 +11773,14 @@
 "28201": {
 "fedegoso": "flora",
 "sena-fedegosão": "rnc",
+"fedegosão": "webambiente",
+"pau-fava": "webambiente",
+"aleluia": "webambiente",
+"cabo-verde": "webambiente",
+"mamangá": "webambiente",
+"ibixuna": "webambiente",
+"tararaçú": "webambiente",
 "fedegoso-do-rio": "inat:138576",
-"pau-fava": "inat:138576",
-"aleluia": "inat:138576",
-"cabo-verde": "inat:138576",
-"mamangá": "inat:138576",
-"ibixuna": "inat:138576",
-"tararaçú": "inat:138576",
 "mata-pasto": "inat:138576"
 },
 "28223": {
@@ -10842,6 +11799,8 @@
 "jarataca": "inat:915846"
 },
 "28265": {
+"mamãozinho": "webambiente",
+"mamão-de-veado": "webambiente",
 "jaracatiá-do-pantanal": "inat:841309",
 "mamão-da-caatinga": "inat:841309"
 },
@@ -10851,9 +11810,13 @@
 },
 "28291": {
 "fruto-de-ema": "rnc",
+"parinari": "webambiente",
 "caratinguá": "inat:563901",
 "oiti-de-guará": "inat:563901",
 "oiti-de-ema": "inat:563901"
+},
+"28326": {
+"pau-santo": "webambiente"
 },
 "28328": {
 "pau-de-são-josé": "rnc",
@@ -10878,6 +11841,9 @@
 "29129": {
 "cocão-pimentinha": "rnc"
 },
+"29187": {
+"quebra-faca": "webambiente"
+},
 "29288": {
 "maniçoba": "inat:778816"
 },
@@ -10886,7 +11852,11 @@
 },
 "29439": {
 "andira-de-folha-larga": "rnc",
-"angelim-amargoso": "inat:1039935",
+"angelim-lombriga": "webambiente",
+"garacuí": "webambiente",
+"angelim": "webambiente",
+"angelim-amargoso": "webambiente",
+"pau-de-morcego": "webambiente",
 "angelim-do-campo": "inat:1039935",
 "angelim-pedra": "inat:1039935",
 "angelim-de-morcego": "inat:1039935"
@@ -10894,7 +11864,9 @@
 "29442": {
 "andira-araroba": "rnc",
 "andira-pinima": "rnc",
-"angelim-doce": "inat:83030",
+"argilim": "webambiente",
+"angelim-doce": "webambiente",
+"angelim": "webambiente",
 "angelim-de-caroço": "inat:83030",
 "angelim-rosa": "inat:83030",
 "angelim-do-mato": "inat:83030",
@@ -10927,24 +11899,31 @@
 },
 "29489": {
 "sapupira-preta": "rnc",
-"sucupira-preta": "inat:552662",
-"sucupira-mirim": "inat:552662",
+"sucupira-preta": "webambiente",
+"sucupira-do-campo": "webambiente",
+"sepifirme": "webambiente",
+"paricarana": "webambiente",
+"sucupira": "webambiente",
+"sucupira-mirim": "webambiente",
+"sucupira-verdadeira": "webambiente",
+"sucupira-amarela": "webambiente",
+"sucupira-branca": "webambiente",
+"sucupira-parda": "webambiente",
+"sucupira-roxa": "webambiente",
+"sucupiruçu-branco": "webambiente",
+"sucupira-do-cerrado": "webambiente",
+"macanaíba": "webambiente",
+"macanaíba-parda": "webambiente",
+"macanaíba-pele-de-sapo": "webambiente",
 "sucupira-preto": "inat:552662",
-"sucupira-do-cerrado": "inat:552662",
 "sucupira-açu": "inat:552662",
 "cutiúba": "inat:552662",
 "cutiubeira": "inat:552662",
 "supupira-do-campo": "inat:552662",
-"sucupira-do-campo": "inat:552662",
-"sucupira-branca": "inat:552662",
 "sucupira-do-mato": "inat:552662",
-"sepifirme": "inat:552662",
-"sucupira-amarela": "inat:552662",
 "sucupira-de-praia": "inat:552662",
 "sebepira": "inat:552662",
-"paricarana": "inat:552662",
-"acari-açu": "inat:552662",
-"sucupira": "inat:552662"
+"acari-açu": "inat:552662"
 },
 "29511": {
 "putumujú": "rnc",
@@ -10957,12 +11936,12 @@
 },
 "29512": {
 "araribá-piloso": "rnc",
-"araribá": "inat:524366",
+"araribá": "webambiente",
+"araruva": "webambiente",
+"araribá-vermelho": "webambiente",
 "aribá": "inat:524366",
-"araruva": "inat:524366",
 "ararauba": "inat:524366",
 "carijó": "inat:524366",
-"araribá-vermelho": "inat:524366",
 "candeia": "inat:524366",
 "araribá-rosa": "inat:524366",
 "iriribá-rosa": "inat:524366",
@@ -11005,14 +11984,21 @@
 },
 "29628": {
 "baru": "rnc",
-"cumbaru": "inat:153017",
-"cumaru": "inat:153017",
-"barujo": "inat:153017",
-"coco-feijão": "inat:153017",
-"cumarurana": "inat:153017",
-"emburena-brava": "inat:153017",
-"feijão-coco": "inat:153017",
-"pau-cumaru": "inat:153017"
+"baruzeiro": "webambiente",
+"barujo": "webambiente",
+"bauí": "webambiente",
+"bugreiro": "webambiente",
+"chuva-de-ouro": "webambiente",
+"guaiçara": "webambiente",
+"emburena-brava": "webambiente",
+"fava-de-cumaru": "webambiente",
+"sucupira-branca": "webambiente",
+"cumbaru": "webambiente",
+"cumaru": "webambiente",
+"coco-feijão": "webambiente",
+"cumarurana": "webambiente",
+"feijão-coco": "webambiente",
+"pau-cumaru": "webambiente"
 },
 "29674": {
 "mulungu-crista-de-galo": "rnc",
@@ -11028,23 +12014,39 @@
 },
 "29676": {
 "mulungu-da-serra": "rnc",
-"corticeira-da-serra": "inat:479632",
+"corticeira-da-serra": "webambiente",
+"bico-de-pato": "webambiente",
+"ceibo": "webambiente",
+"corticeira": "webambiente",
+"suinã": "webambiente",
 "mulungu": "inat:479632",
 "canivete": "inat:479632",
-"ceibo": "inat:479632",
 "sanandu": "inat:479632",
 "sananduí": "inat:479632",
 "sapatinho-de-judeu": "inat:479632",
-"suinã": "inat:479632",
-"corticeira": "inat:479632",
 "corticeira-do-mato": "inat:479632",
 "sinhanduva": "inat:479632",
 "sinandu": "inat:479632"
 },
 "29677": {
-"eritrina-candelabro": "inat:427620"
+"canivete": "webambiente",
+"mulungu": "webambiente",
+"mulungu-da-várzea": "webambiente",
+"mulungu-do-pequeno": "webambiente",
+"facãozinho": "webambiente",
+"eritrina": "webambiente",
+"bico-de-papagaio": "webambiente",
+"candelabro-vermelho": "webambiente",
+"corticeira": "webambiente",
+"eritrina-candelabro": "webambiente",
+"suinã-reticulata": "webambiente"
 },
 "29679": {
+"bucaré": "webambiente",
+"mulungu-da-flor-vermelha": "webambiente",
+"mulungu-da-flor-amarela": "webambiente",
+"muchoco": "webambiente",
+"mulungá": "webambiente",
 "mulungu-do-sertão": "inat:327720",
 "suinã": "inat:327720",
 "canivete": "inat:327720",
@@ -11056,15 +12058,18 @@
 },
 "29737": {
 "embira-de-sapo-ingá": "rnc",
+"falso-ingá": "webambiente",
+"ingá-bravo": "webambiente",
+"ingazeiro": "webambiente",
+"cabelouro-da-caatinga": "webambiente",
+"ingá-im": "webambiente",
+"ingá-pena-de-buchas": "webambiente",
+"ingareira-braba": "webambiente",
+"imburana": "webambiente",
+"pau-carrapato": "webambiente",
 "ingapiá": "inat:209940",
 "ingazeira": "inat:209940",
-"cabelouro-da-caatinga": "inat:209940",
-"ingá-im": "inat:209940",
-"ingá-pena-de-buchas": "inat:209940",
-"ingareira-brava": "inat:209940",
-"imburana": "inat:209940",
-"pau-carrapato": "inat:209940",
-"ingá-bravo": "inat:209940"
+"ingareira-brava": "inat:209940"
 },
 "29740": {
 "guaiçara-mocó": "rnc",
@@ -11080,9 +12085,11 @@
 },
 "29759": {
 "bico-de-pato-do-campo": "rnc",
-"bico-de-pato": "inat:976098",
-"guaximbé": "inat:976098",
-"jacarandá-tã": "inat:976098"
+"carvão-branco": "webambiente",
+"jacarandá-bico-de-papagaio": "webambiente",
+"bico-de-pato": "webambiente",
+"guaximbé": "webambiente",
+"jacarandá-tã": "webambiente"
 },
 "29764": {
 "bico-de-pato-branco": "rnc",
@@ -11110,7 +12117,10 @@
 },
 "29774": {
 "bico-de-pato-duro": "rnc",
-"bico-de-pato": "inat:557624",
+"bico-de-pato": "webambiente",
+"rabugio-amarelo": "webambiente",
+"guampa-de-bode": "webambiente",
+"jacarandá-com-espinho": "webambiente",
 "guaximbé": "inat:557624",
 "guaxumbé": "inat:557624",
 "jacarandá-ferro": "inat:557624",
@@ -11119,15 +12129,18 @@
 },
 "29776": {
 "bico-de-pato-cascudo": "rnc",
-"jacarandá-tã-do-campo": "inat:765062",
-"jacarandá": "inat:765062",
-"jacarandá-do-campo": "inat:765062",
-"jacarandá-do-cerrado": "inat:765062",
-"jacarandá-da-bahia": "inat:765062",
-"jacarandá-cascudo": "inat:765062"
+"jacarandá": "webambiente",
+"jacarandá-do-campo": "webambiente",
+"jacarandá-do-cerrado": "webambiente",
+"jacarandá-da-bahia": "webambiente",
+"jacarandá-cascudo": "webambiente",
+"jacarandá-tã-do-campo": "inat:765062"
 },
 "29778": {
 "bico-de-pato-cateretê": "rnc",
+"canela-do-brejo": "webambiente",
+"farinha-seca": "webambiente",
+"pau-de-malho": "webambiente",
 "cateretê": "inat:1079006"
 },
 "29779": {
@@ -11139,6 +12152,9 @@
 },
 "29781": {
 "bico-de-pato-sapuva": "rnc",
+"monjolinho": "webambiente",
+"joão-pelado": "webambiente",
+"canela-brejo": "webambiente",
 "sapuvinha": "inat:1235231",
 "sapuvuçu": "inat:1235231",
 "pau-de-malho": "inat:1235231",
@@ -11148,8 +12164,8 @@
 },
 "29784": {
 "bico-de-pato-paulista": "rnc",
-"jacarandá-paulista": "inat:439886",
-"jacarandá-do-mato": "inat:439886",
+"jacarandá-paulista": "webambiente",
+"jacarandá-do-mato": "webambiente",
 "jacarandá-tã-do-mato": "inat:439886"
 },
 "29787": {
@@ -11166,27 +12182,34 @@
 },
 "29797": {
 "bálsamo-da-américa": "rnc",
+"óleo-de-bálsamo": "webambiente",
+"pau-de-incenso": "webambiente",
+"caboreíba-vermelha": "webambiente",
+"caboriba": "webambiente",
+"pau-de-bálsamo": "webambiente",
+"pau-vermelho": "webambiente",
+"puá": "webambiente",
+"bálsamo-caboriba": "webambiente",
+"óleo-cabreúva": "webambiente",
+"sangue-de-gato": "webambiente",
+"quina-quina": "webambiente",
 "brejuí": "inat:280702",
-"pau-de-incenso": "inat:280702",
-"caboreíba-vermelha": "inat:280702",
-"caboriba": "inat:280702",
-"pau-de-bálsamo": "inat:280702",
-"pau-vermelho": "inat:280702",
-"puá": "inat:280702",
-"bálsamo-caboriba": "inat:280702",
-"óleo-cabreúva": "inat:280702",
-"sangue-de-gato": "inat:280702",
-"quina-quina": "inat:280702",
 "cabraíba": "inat:280702"
 },
 "29802": {
 "tento-vermelho": "rnc",
-"olho-de-cabra": "inat:939215",
-"olho-de-boi": "inat:939215",
-"pau-ripa": "inat:939215",
-"pau-de-santo-inácio": "inat:939215",
-"angelim-ripa": "inat:939215",
-"coronha": "inat:939215"
+"coronheira": "webambiente",
+"tento": "webambiente",
+"tento-macanaíba": "webambiente",
+"olho-de-cabra": "webambiente",
+"pau-ripa": "webambiente",
+"tento-grande": "webambiente",
+"pau-santo-inácio": "webambiente",
+"arvoeiro": "webambiente",
+"olho-de-boi": "webambiente",
+"angelim-ripa": "webambiente",
+"coronha": "webambiente",
+"pau-de-santo-inácio": "inat:939215"
 },
 "29808": {
 "bocetinha": "flora",
@@ -11217,11 +12240,11 @@
 "jacarandá-pitanga": "flora",
 "sacambú": "flora",
 "macacaúba-sacambu": "rnc",
-"jacarandá-do-litoral": "inat:461655",
-"rabugem": "inat:461655",
-"jacarandá-rosa": "inat:461655",
-"jacarandá": "inat:461655",
-"jacarandá-vermelho": "inat:461655"
+"jacarandá-do-litoral": "webambiente",
+"jacarandá-vermelho": "webambiente",
+"rabugem": "webambiente",
+"jacarandá-rosa": "webambiente",
+"jacarandá": "webambiente"
 },
 "29821": {
 "lapacho-coração": "rnc",
@@ -11232,6 +12255,7 @@
 },
 "29842": {
 "sucupira-lisa": "rnc",
+"sucupira-branca-da-flor-roxa": "webambiente",
 "sucupira": "inat:552658",
 "sucupira-branca": "inat:552658",
 "fava-de-sucupira": "inat:552658",
@@ -11239,7 +12263,8 @@
 "faveiro-azul": "inat:552658"
 },
 "29843": {
-"sucupira-branca": "rnc"
+"sucupira-branca": "rnc",
+"sucupira-branca-da-flor-rosa": "webambiente"
 },
 "29860": {
 "estilosantes": "rnc"
@@ -11300,11 +12325,12 @@
 },
 "29902": {
 "angelim-amargoso-do-cerrado": "rnc",
-"angelim-do-cerrado": "inat:1078217",
-"angelim": "inat:1078217"
+"angelim": "webambiente",
+"angelim-do-cerrado": "inat:1078217"
 },
 "29904": {
-"angelim-amargoso-miúdo": "rnc"
+"angelim-amargoso-miúdo": "rnc",
+"angelim-amargoso": "webambiente"
 },
 "29915": {
 "mocitaíba-orelha-de-onça": "rnc",
@@ -11325,7 +12351,8 @@
 },
 "29954": {
 "guaçatunga-grande": "rnc",
-"pururuca": "inat:563865",
+"guaçantuba-grande": "webambiente",
+"pururuca": "webambiente",
 "cafezeiro": "inat:563865"
 },
 "30022": {
@@ -11337,8 +12364,8 @@
 "canela-tapinhoã": "inat:185857"
 },
 "30205": {
+"canela": "webambiente",
 "canela-branca": "inat:884001",
-"canela": "inat:884001",
 "louro-branco-do-paraná": "inat:884001",
 "canelinha-da-serra": "inat:884001",
 "louro-branco": "inat:884001",
@@ -11347,7 +12374,7 @@
 },
 "30223": {
 "jequitibá-vermelho": "rnc",
-"jequitibá": "inat:461877"
+"jequitibá": "webambiente"
 },
 "30435": {
 "murici-de-folha-branca": "inat:1067844",
@@ -11355,7 +12382,7 @@
 },
 "30436": {
 "murici-de-ema": "rnc",
-"murici-do-campo": "inat:823495"
+"murici-do-campo": "webambiente"
 },
 "30440": {
 "murici-verde": "inat:1005150"
@@ -11370,7 +12397,8 @@
 "vassourinha": "inat:507084"
 },
 "30713": {
-"jacatirão-pixirica": "rnc"
+"jacatirão-pixirica": "rnc",
+"pixirica": "webambiente"
 },
 "30721": {
 "jacatirão-pohliana": "rnc"
@@ -11400,6 +12428,9 @@
 "chico-pires": "rnc",
 "angico-rajado": "inat:1401856"
 },
+"31104": {
+"mimosa": "webambiente"
+},
 "31139": {
 "arranha-gato": "flora"
 },
@@ -11414,31 +12445,48 @@
 },
 "31381": {
 "angico-vermelho": "rnc",
-"angico": "inat:563297",
+"gurucaia": "webambiente",
+"angico-verdadeiro": "webambiente",
+"angico": "webambiente",
+"angico-cambi": "webambiente",
+"corocaia": "webambiente",
+"frango-assado": "webambiente",
+"gorucaia": "webambiente",
+"gurocaia": "webambiente",
+"monjoleiro": "webambiente",
+"angico-amarelo": "webambiente",
+"angico-branco": "webambiente",
+"angico-preto": "webambiente",
+"angico-rosa": "webambiente",
+"angico-roxo": "webambiente",
+"angico-sujo": "webambiente",
+"angico-do-banhado": "webambiente",
+"angico-dos-montes": "webambiente",
 "angico-da-mata": "inat:563297",
-"angico-verdadeiro": "inat:563297",
-"angico-amarelo": "inat:563297",
 "angico-cedro": "inat:563297",
-"angico-rosa": "inat:563297",
 "angico-de-curtume": "inat:563297",
-"angico-dos-montes": "inat:563297",
 "angico-de-banhado": "inat:563297",
-"angico-sujo": "inat:563297",
 "guarucaia": "inat:563297",
-"angico-branco": "inat:563297",
 "brincos-de-saguim": "inat:563297",
 "brincos-de-sauí": "inat:563297",
 "paricá": "inat:563297"
 },
 "31387": {
 "angico-jacaré": "rnc",
-"pau-jacaré": "inat:556961",
-"jacaré": "inat:556961",
-"angico-branco": "inat:556961",
-"monjoleiro": "inat:556961",
-"monjolo": "inat:556961",
-"icarapé": "inat:556961",
-"casco-de-jacaré": "inat:556961"
+"pau-jacaré": "webambiente",
+"pau-de-toicinho": "webambiente",
+"angico": "webambiente",
+"angico-branco": "webambiente",
+"camboeteiro": "webambiente",
+"camoeteiro": "webambiente",
+"serreiro": "webambiente",
+"caniveteiro": "webambiente",
+"monjolo": "webambiente",
+"casco-de-jacaré": "webambiente",
+"icarapé": "webambiente",
+"jacaré": "webambiente",
+"jacarezeiro": "webambiente",
+"monjoleiro": "webambiente"
 },
 "31440": {
 "cincho": "rnc",
@@ -11509,12 +12557,19 @@
 "canela-de-veado": "inat:867954"
 },
 "31722": {
-"folha-de-serra": "inat:991821"
+"folha-de-serra": "webambiente"
 },
 "31739": {
 "pau-de-sal": "rnc",
 "pau-vidro": "inat:184898",
 "osso-de-burro": "inat:184898"
+},
+"32228": {
+"capim-limão": "webambiente"
+},
+"32315": {
+"praieiro": "webambiente",
+"capim-guaçu": "webambiente"
 },
 "32349": {
 "capim-andaime": "inat:279594",
@@ -11556,7 +12611,7 @@
 },
 "32547": {
 "pau-mulato-branco": "rnc",
-"castelo": "inat:551032",
+"castelo": "webambiente",
 "pau-branco": "inat:551032",
 "morotibi": "inat:551032",
 "ibirá-moroti": "inat:551032"
@@ -11578,16 +12633,24 @@
 },
 "32717": {
 "camboatã-de-folha-grande": "rnc",
-"camboatá-vermelho": "inat:900681",
-"camboatá": "inat:900681",
-"cuvantã": "inat:900681",
+"assa-leitão": "webambiente",
+"camboatá": "webambiente",
+"cragoatã": "webambiente",
+"gragoatá": "webambiente",
+"pau-de-cantil": "webambiente",
+"cambratá": "webambiente",
+"cuvatã": "webambiente",
+"miguel-pintado": "webambiente",
+"arco-de-peneira": "webambiente",
+"camboatá-vermelho": "webambiente",
+"camboatá-branco": "webambiente",
+"covatã": "webambiente",
+"arco-de-pipa": "webambiente",
+"cuvantã": "webambiente",
+"pau-de-espeto": "webambiente",
 "cubantã": "inat:900681",
 "gragoantã": "inat:900681",
 "guavatã": "inat:900681",
-"miguel-pintado": "inat:900681",
-"arco-de-pipa": "inat:900681",
-"arco-de-peneira": "inat:900681",
-"pau-de-cantil": "inat:900681",
 "jaguá-ratai": "inat:900681"
 },
 "32718": {
@@ -11601,7 +12664,15 @@
 },
 "32720": {
 "mataíba-branco": "rnc",
-"cragoatã-branco": "inat:939163"
+"cangoatã-branco": "webambiente",
+"cambuatá-branco": "webambiente",
+"caqui-do-mato": "webambiente",
+"cragoatã-branco": "webambiente",
+"marinheirinho": "webambiente",
+"pau-crioulo": "webambiente",
+"covantã": "webambiente",
+"pingaleiro": "webambiente",
+"pau-pomba": "webambiente"
 },
 "32872": {
 "embira-branca": "inat:1400952"
@@ -11609,12 +12680,35 @@
 "32906": {
 "benjoeiro-acuminato": "rnc"
 },
+"32981": {
+"rouba-tempo": "webambiente",
+"taleira": "webambiente",
+"esporão-de-galo": "webambiente",
+"limãozinho": "webambiente",
+"quineira": "webambiente",
+"espinheiro": "webambiente",
+"grupeiro": "webambiente",
+"gurupiá": "webambiente",
+"cruzeirinho": "webambiente",
+"grão-de-galo": "webambiente",
+"cipó-espinho": "webambiente",
+"coatindiba": "webambiente",
+"corindiba": "webambiente",
+"juá-mirim": "webambiente",
+"juvevê": "webambiente"
+},
+"33090": {
+"canela-de-ema": "webambiente"
+},
 "33324": {
-"camará": "inat:603439"
+"camará": "webambiente"
 },
 "33326": {
 "canela-murici": "flora",
 "canela-santa": "flora"
+},
+"33386": {
+"sempre-viva": "webambiente"
 },
 "33412": {
 "chapéu-de-couro": "rnc"
@@ -11650,7 +12744,7 @@
 },
 "33625": {
 "peroba-quebracho-branco": "rnc",
-"quina": "inat:424095",
+"quina": "webambiente",
 "cacha-cacha": "inat:424095",
 "quebracho": "inat:424095",
 "quebracho-blanco": "inat:424095"
@@ -11667,6 +12761,10 @@
 },
 "33711": {
 "velame-miúdo": "flora"
+},
+"33719": {
+"velame": "webambiente",
+"babado": "webambiente"
 },
 "33745": {
 "tuá-açú": "inat:1420940"
@@ -11744,7 +12842,12 @@
 "marajá-fino": "flora"
 },
 "34031": {
+"butiá": "webambiente",
 "butiá-yataí": "inat:364987"
+},
+"34032": {
+"carandeiro": "webambiente",
+"carandaí": "webambiente"
 },
 "34035": {
 "palma": "rnc",
@@ -11805,6 +12908,7 @@
 },
 "34613": {
 "pequiarana-da-várzea": "rnc",
+"piquiarana-da-várzea": "webambiente",
 "pequiarana": "inat:563863",
 "pequiarana-do-igapó": "inat:563863",
 "pequiá": "inat:563863",
@@ -11833,6 +12937,9 @@
 },
 "34952": {
 "junco-espadana": "inat:160659"
+},
+"35044": {
+"cabelo-de-porco": "webambiente"
 },
 "35085": {
 "buínho-cabisbaixo": "inat:60257"
@@ -11912,6 +13019,7 @@
 },
 "36210": {
 "murupitá-chorão": "rnc",
+"toropi": "webambiente",
 "leiteiro-chorão": "inat:484057",
 "leiteira": "inat:484057",
 "mutuqueira": "inat:484057",
@@ -11964,7 +13072,7 @@
 "jequitibá-do-amazonas": "rnc"
 },
 "36628": {
-"seru": "inat:912515",
+"seru": "webambiente",
 "ripeiro-cheru": "inat:912515",
 "castanha-da-serra": "inat:912515",
 "tauari": "inat:912515"
@@ -11976,7 +13084,8 @@
 "mamatá-vermelho": "flora"
 },
 "36644": {
-"tauari-escuro": "rnc"
+"tauari-escuro": "rnc",
+"tauari": "webambiente"
 },
 "36645": {
 "tauari-duro": "rnc"
@@ -12098,6 +13207,9 @@
 "38418": {
 "baunilha": "rnc"
 },
+"38453": {
+"puruí": "webambiente"
+},
 "38473": {
 "urucurana-vermelha": "rnc",
 "licurana": "inat:275140",
@@ -12128,6 +13240,10 @@
 },
 "38548": {
 "quebra-pedra": "inat:431778"
+},
+"38563": {
+"sarandi": "webambiente",
+"sarandi-vermelho": "webambiente"
 },
 "38571": {
 "arrebenta-pedras": "inat:166757",
@@ -12240,7 +13356,8 @@
 "cipó-ambé": "rnc"
 },
 "43242": {
-"mandioqueira-amarela": "rnc"
+"mandioqueira-amarela": "rnc",
+"caxeta": "webambiente"
 },
 "43260": {
 "mandiocão": "rnc",
@@ -12255,15 +13372,15 @@
 "bagussu": "rnc",
 "mandioqueira": "rnc",
 "sambacuim": "rnc",
-"mandioqueiro": "inat:277571",
-"pau-mandioca": "inat:277571",
-"caixeta": "inat:277571",
-"marupá": "inat:277571",
-"marupaúba": "inat:277571",
-"pau-caixeta": "inat:277571",
-"parapará": "inat:277571",
-"mucutuba": "inat:277571",
-"mandiocaim": "inat:277571",
+"mandioqueiro": "webambiente",
+"pau-mandioca": "webambiente",
+"caixeta": "webambiente",
+"marupá": "webambiente",
+"marupaúba": "webambiente",
+"pau-caixeta": "webambiente",
+"parapará": "webambiente",
+"mucutuba": "webambiente",
+"mandiocaim": "webambiente",
 "matataúba": "inat:277571"
 },
 "43285": {
@@ -12349,10 +13466,18 @@
 "sangue-de-drago": "inat:1304535"
 },
 "55510": {
-"branquilho-bravo": "rnc"
+"branquilho-bravo": "rnc",
+"leiteiro": "webambiente",
+"leiteiro-branco": "webambiente",
+"pau-de-leite": "webambiente",
+"tajuvinha": "webambiente",
+"leiterinho": "webambiente"
 },
 "55524": {
-"sarandi": "inat:1071054"
+"sarandi": "webambiente"
+},
+"55525": {
+"branquilho": "webambiente"
 },
 "55569": {
 "seringueira-mirim": "rnc"
@@ -12391,7 +13516,7 @@
 "goiabeira-do-campo": "flora",
 "goiabeira-serrana": "flora",
 "goiabeira-da-serra": "flora",
-"goiaba-serrana": "inat:1341071",
+"goiaba-serrana": "webambiente",
 "goiaba-silvestre": "inat:1341071",
 "goiaba-crioula": "inat:1341071",
 "goiaba-da-serra": "inat:1341071",
@@ -12492,24 +13617,27 @@
 "umari-amarelo": "rnc"
 },
 "78444": {
-"pau-rosa-itaúba": "inat:1186212"
+"pau-rosa-mulatinho": "webambiente",
+"pau-rosa-itaúba": "webambiente",
+"pau-rosa-embaúba": "webambiente"
 },
 "78503": {
 "macucu-de-paca": "rnc",
-"macucu": "inat:881539",
+"macucu": "webambiente",
 "macucu-do-baixio": "inat:881539"
 },
 "78636": {
 "mangiribá": "rnc",
-"pau-preto": "inat:888620",
-"cássia-rodoviária": "inat:888620",
-"inharé": "inat:888620"
+"pau-preto": "webambiente",
+"cássia-rodoviária": "webambiente",
+"inharé": "webambiente"
 },
 "78639": {
 "erva-de-coração": "inat:139355"
 },
 "78652": {
 "copaíba-clara": "rnc",
+"pau-de-óleo": "webambiente",
 "pau-óleo": "inat:1467044"
 },
 "78656": {
@@ -12538,7 +13666,8 @@
 },
 "78699": {
 "jacaré-copahiba": "flora",
-"espadeira-jacaré": "rnc"
+"espadeira-jacaré": "rnc",
+"copaíba-jacaré": "webambiente"
 },
 "78708": {
 "jutaí": "flora"
@@ -12579,11 +13708,12 @@
 "78823": {
 "carvoeiro": "rnc",
 "carvoeiro-borão": "rnc",
+"pau-bosta": "webambiente",
+"fede-fede": "webambiente",
+"borão": "webambiente",
 "craveiro": "inat:1270814",
 "sucupira": "inat:1270814",
 "sucupira-preta": "inat:1270814",
-"pau-bosta": "inat:1270814",
-"fede-fede": "inat:1270814",
 "pau-fede": "inat:1270814",
 "gonçalo-de-campo": "inat:1270814"
 },
@@ -12593,14 +13723,14 @@
 "umari-bravo": "inat:1255906"
 },
 "78854": {
-"angelim-pedra": "inat:575025",
-"angelim-vermelho": "inat:575025",
+"angelim-vermelho": "webambiente",
+"angelim-falso": "webambiente",
+"faveira-dura": "webambiente",
+"faveira": "webambiente",
+"angelim": "webambiente",
+"angelim-pedra": "webambiente",
 "angelim-pedra-verdadeiro": "inat:575025",
-"angelim-falso": "inat:575025",
-"faveira-dura": "inat:575025",
 "faveira-ferro": "inat:575025",
-"faveira": "inat:575025",
-"angelim": "inat:575025",
 "faveiro-do-grande": "inat:575025"
 },
 "78901": {
@@ -12639,8 +13769,9 @@
 "andira-vermelha": "rnc"
 },
 "79037": {
+"violete": "webambiente",
+"jacarandá-cega-machado": "webambiente",
 "violeta-do-nordeste": "inat:1404535",
-"violete": "inat:1404535",
 "javarandá-violeta": "inat:1404535",
 "jarandá-cega-machado": "inat:1404535",
 "jacarandá-cabiúna": "inat:1404535",
@@ -12670,7 +13801,14 @@
 "mingu": "inat:746926"
 },
 "79080": {
-"angelim-da-mata": "rnc"
+"angelim-da-mata": "rnc",
+"angelim-rajado-da-mata": "webambiente",
+"fava-folha-fina": "webambiente",
+"angelim-comum": "webambiente",
+"angelim-amarelo": "webambiente",
+"angelim-do-pará": "webambiente",
+"angelim-rosa": "webambiente",
+"mirarema": "webambiente"
 },
 "79083": {
 "angelim-macho": "rnc"
@@ -12698,8 +13836,25 @@
 "angelim-amargoso-amarelo": "rnc",
 "angelim-aracuí": "inat:1579079"
 },
+"79154": {
+"amargoso": "webambiente",
+"angelim": "webambiente",
+"angelim-amarelo": "webambiente",
+"angelim-amargoso": "webambiente",
+"angelim-mandioqueiro": "webambiente",
+"fava-amarela": "webambiente",
+"fava-amargosa": "webambiente",
+"faveira-amargosa": "webambiente",
+"faveira-amarela": "webambiente",
+"faveira-bolacha": "webambiente",
+"sapupira-amarela": "webambiente"
+},
 "79375": {
 "amapá-roxo": "rnc"
+},
+"79807": {
+"quaruba-verdadeira": "webambiente",
+"quaruba-cedro": "webambiente"
 },
 "79831": {
 "camarão-coral": "flora",
@@ -12719,6 +13874,19 @@
 "cajuaçu": "rnc",
 "caju-da-mata": "inat:1234368",
 "cajuí-da-mata": "inat:1234368"
+},
+"80251": {
+"cabo-de-machado": "webambiente",
+"canela-de-velho": "webambiente",
+"carapanaúba-amarela": "webambiente",
+"pau-pereira": "webambiente",
+"pau-quina": "webambiente",
+"peroba": "webambiente",
+"peroba-de-gomo": "webambiente",
+"peroba-de-rego": "webambiente",
+"quina": "webambiente",
+"quina-quina": "webambiente",
+"quina-de-rego": "webambiente"
 },
 "80264": {
 "acariquara-branca": "inat:575023"
@@ -12786,6 +13954,10 @@
 "81692": {
 "sipopirã": "flora"
 },
+"81973": {
+"cuiarana-amarela": "webambiente",
+"tanimbuca": "webambiente"
+},
 "81997": {
 "raparigeira": "flora",
 "marassacaca": "flora",
@@ -12825,10 +13997,11 @@
 },
 "82659": {
 "unha-de-vaca-mororó": "rnc",
-"mororó": "inat:861309",
-"mororó-do-sertão": "inat:861309",
-"pata-de-vaca": "inat:861309",
-"unha-de-vaca": "inat:861309"
+"mororó": "webambiente",
+"mororó-verdadeiro": "webambiente",
+"pata-de-vaca": "webambiente",
+"unha-de-vaca": "webambiente",
+"mororó-do-sertão": "inat:861309"
 },
 "82664": {
 "mororó-da-folha-inteira": "inat:1130577"
@@ -12836,11 +14009,14 @@
 "82666": {
 "pata-de-vaca": "rnc",
 "unha-de-vaca-de-espinho": "rnc",
+"unha-de-boi-do-mato": "webambiente",
+"espinho-agulha": "webambiente",
+"unha-de-boi": "webambiente",
+"unha-de-vaca": "webambiente",
+"pata-de-boi": "webambiente",
+"pata-de-vaca-branca": "webambiente",
 "casco-de-vaca": "inat:139568",
-"mororó": "inat:139568",
-"pata-de-boi": "inat:139568",
-"unha-de-boi": "inat:139568",
-"unha-de-vaca": "inat:139568"
+"mororó": "inat:139568"
 },
 "82672": {
 "unha-de-vaca-do-campo": "rnc",
@@ -12852,7 +14028,11 @@
 "unha-de-vaca": "inat:1364849"
 },
 "82684": {
-"unha-de-vaca-roxa": "rnc"
+"unha-de-vaca-roxa": "rnc",
+"pé-de-boi": "webambiente",
+"pata-de-vaca": "webambiente",
+"pé-de-vaca": "webambiente",
+"unha-de-vaca": "webambiente"
 },
 "82699": {
 "sol-da-montanha": "rnc",
@@ -12865,22 +14045,31 @@
 "caliandra-rosa": "rnc",
 "esponjinha": "rnc",
 "esponja": "rnc",
+"quebra-foice": "webambiente",
 "manduruvá": "inat:400277",
-"topete-de-cardeal": "inat:400277",
-"quebra-foice": "inat:400277"
+"topete-de-cardeal": "inat:400277"
 },
 "82745": {
 "feijão-de-porco": "rnc"
 },
 "82785": {
-"chuva-de-ouro": "inat:139523",
+"canafístula": "webambiente",
+"chuva-de-ouro": "webambiente",
 "tapira-coiana": "inat:139523",
-"canafístula": "inat:139523",
 "canafrista": "inat:139523"
 },
 "82791": {
-"geneúba": "inat:160171",
-"canafístula": "inat:160171"
+"canafístula": "webambiente",
+"acácia": "webambiente",
+"acácia-nacional": "webambiente",
+"canafístula-grande": "webambiente",
+"jeneúna": "webambiente",
+"marimari": "webambiente",
+"marimari-grande": "webambiente",
+"marimari-preto": "webambiente",
+"marimari-sarro": "webambiente",
+"marimariana": "webambiente",
+"geneúba": "inat:160171"
 },
 "82870": {
 "canela-de-velho": "inat:1263180",
@@ -12888,7 +14077,8 @@
 "fava-do-campo": "inat:1263180"
 },
 "82871": {
-"araribá-rajado": "rnc"
+"araribá-rajado": "rnc",
+"pau-rainha": "webambiente"
 },
 "82874": {
 "fava-de-vaca": "inat:290304"
@@ -12938,7 +14128,8 @@
 },
 "82966": {
 "copaíba-mirim": "flora",
-"copaíba": "rnc"
+"copaíba": "rnc",
+"guaranazinho": "webambiente"
 },
 "82968": {
 "podoizinho": "flora",
@@ -12947,6 +14138,9 @@
 "82976": {
 "copaíba-preta": "rnc",
 "pau-óleo": "inat:965572"
+},
+"82995": {
+"rim-de-paca": "webambiente"
 },
 "82998": {
 "jutairana": "inat:1177154",
@@ -12985,14 +14179,16 @@
 },
 "83086": {
 "faveiro-do-cerrado": "rnc",
-"faveira": "inat:243726",
+"fava-de-anta": "webambiente",
+"faveira-do-campo": "webambiente",
+"faveira": "webambiente",
+"farinha": "webambiente",
+"barbatimão-de-folha-miúda": "webambiente",
+"barbatimão-falso": "webambiente",
+"canafístula": "webambiente",
 "barbatimão": "inat:243726",
 "fava-danta": "inat:243726",
 "falso-barbatimão": "inat:243726",
-"farinha": "inat:243726",
-"barbatimão-de-folha-miúda": "inat:243726",
-"barbatimão-falso": "inat:243726",
-"canafístula": "inat:243726",
 "faveiro": "inat:243726"
 },
 "83119": {
@@ -13012,40 +14208,60 @@
 "birro": "flora",
 "pau-de-birro": "flora",
 "carvão-vermelho-verdadeiro": "rnc",
+"balsemim": "webambiente",
 "balsaminho": "inat:804954",
 "balsamim": "inat:804954"
 },
 "83154": {
 "tamboril-da-mata": "rnc",
-"ximbuva": "inat:52446",
-"timbaúva": "inat:52446",
-"tamboril": "inat:52446",
+"tamboril": "webambiente",
+"timburi": "webambiente",
+"timbaúva": "webambiente",
+"orelha-de-negro": "webambiente",
+"tambori": "webambiente",
+"pau-de-sabão": "webambiente",
+"timbaíba": "webambiente",
+"orelha-de-preto": "webambiente",
+"ximbó": "webambiente",
+"ximbuva": "webambiente",
+"ximbuveira": "webambiente",
+"araribá": "webambiente",
+"árvore-das-patacas": "webambiente",
+"cambanambi": "webambiente",
+"chimbó": "webambiente",
+"chimbuva": "webambiente",
+"flor-de-algodão": "webambiente",
+"morango": "webambiente",
+"orelha-de-macaco": "webambiente",
+"orelha-de-onça": "webambiente",
+"tamboi": "webambiente",
+"tambuvi": "webambiente",
+"timbouba": "webambiente",
+"timbuva": "webambiente",
+"pacará": "webambiente",
+"timboril": "webambiente",
+"ximbiuva": "webambiente",
+"timbaúva-branca": "webambiente",
+"timbaúva-preta": "webambiente",
 "timbaúba": "inat:52446",
-"timburi": "inat:52446",
-"orelha-de-macaco": "inat:52446",
-"tambori": "inat:52446",
-"pau-de-sabão": "inat:52446",
-"timbaíba": "inat:52446",
 "timboúva": "inat:52446",
 "timbó": "inat:52446",
 "tambaré": "inat:52446",
-"ximbó": "inat:52446",
 "tamburé": "inat:52446",
-"pacará": "inat:52446",
 "vinhático-flor-de-algodão": "inat:52446"
 },
 "83156": {
 "tamboril-do-cerrado": "rnc",
+"timburi-do-cerrado": "webambiente",
+"vinhático-do-campo": "webambiente",
+"favela-branca": "webambiente",
+"angico-vermelho-do-campo": "webambiente",
+"brincos-de-saguim": "webambiente",
+"sene": "webambiente",
 "tamboril-do-campo": "inat:986153",
 "orelha-de-onça": "inat:986153",
-"vinhático-do-campo": "inat:986153",
 "rosquinha": "inat:986153",
-"angico-de-minas": "inat:986153",
-"timburi-do-cerrado": "inat:986153",
-"favela-branca": "inat:986153",
-"angico-vermelho-do-campo": "inat:986153",
-"brincos-de-saguim": "inat:986153",
-"sene": "inat:986153"
+"angico-de-minas": "inat:986153"
 },
 "83158": {
 "tamboril-timba-úva": "rnc",
@@ -13065,14 +14281,20 @@
 },
 "83203": {
 "jatobá": "rnc",
-"jatobá-miúdo": "inat:1019451",
-"jataí": "inat:1019451",
+"jatobá-miúdo": "webambiente",
+"jataí": "webambiente",
 "jatobá-da-mata": "inat:1019451",
 "jutaí": "inat:1019451"
 },
 "83206": {
 "jatobá-do-cerrado": "flora",
 "jatobá": "flora",
+"jatobá-capão": "webambiente",
+"jatobá-da-casca-fina": "webambiente",
+"jatobeiro": "webambiente",
+"jatobá-do-campo": "webambiente",
+"jatobá-de-vaqueiro": "webambiente",
+"jatobaí": "webambiente",
 "jutaí": "inat:563887",
 "jatobá-capo": "inat:563887",
 "jatobá-de-casca-fina": "inat:563887",
@@ -13091,8 +14313,11 @@
 "83215": {
 "mata-zombando": "flora"
 },
+"83256": {
+"ingá-nítida": "webambiente"
+},
 "83263": {
-"ingá-carneiro": "inat:464440"
+"ingá-carneiro": "webambiente"
 },
 "83275": {
 "ingá-de-veludo": "rnc"
@@ -13101,6 +14326,7 @@
 "chapada-elegante": "rnc",
 "chapadinha": "rnc",
 "chapadinha-amendoim": "rnc",
+"genciana": "webambiente",
 "amendoim-falso": "inat:1534039",
 "sucupira-branco": "inat:1534039"
 },
@@ -13113,6 +14339,9 @@
 },
 "83314": {
 "jacaranda-de-espinho": "inat:138389"
+},
+"83330": {
+"arapari": "webambiente"
 },
 "83357": {
 "arapari": "flora",
@@ -13178,6 +14407,7 @@
 },
 "83493": {
 "cabreúva-parda": "rnc",
+"cabreúna": "webambiente",
 "óleo-pardo": "inat:441038",
 "cabriúna": "inat:441038",
 "cabreúva-amarela": "inat:441038",
@@ -13212,6 +14442,7 @@
 },
 "83548": {
 "visgueiro-de-boi": "rnc",
+"faveirão": "webambiente",
 "visgueiro": "inat:861295",
 "faveira-de-bolota": "inat:861295",
 "sabiú": "inat:861295",
@@ -13227,12 +14458,15 @@
 },
 "83557": {
 "pau-roxo-da-várzea": "rnc",
-"pau-roxo": "inat:1514983",
+"guarubu-roxo": "webambiente",
+"pau-roxo": "webambiente",
+"jatobá-pitomba": "webambiente",
+"jatobá-d'anta": "webambiente",
+"coração-negro": "webambiente",
+"guarabu": "webambiente",
+"roxinho": "webambiente",
+"bararu": "webambiente",
 "jatobá-pitombo": "inat:1514983",
-"jatobá-d'anta": "inat:1514983",
-"coração-negro": "inat:1514983",
-"guarabu": "inat:1514983",
-"roxinho": "inat:1514983",
 "barabu": "inat:1514983"
 },
 "83565": {
@@ -13240,10 +14474,12 @@
 },
 "83567": {
 "canafístula-branca": "rnc",
+"acácia-amarela": "webambiente",
+"faveiro": "webambiente",
+"tamboril-bravo": "webambiente",
+"ibirá-puitá": "webambiente",
 "ibirapitá": "inat:290016",
-"sobrasil": "inat:290016",
-"tamboril-bravo": "inat:290016",
-"ibirá-puitá": "inat:290016"
+"sobrasil": "inat:290016"
 },
 "83571": {
 "pracaxi": "rnc",
@@ -13253,6 +14489,8 @@
 "paroá-caxi": "inat:125930"
 },
 "83589": {
+"angicão": "webambiente",
+"monjolo": "webambiente",
 "cobi": "inat:1405988",
 "angico": "inat:1405988",
 "canela-amarela": "inat:1405988"
@@ -13266,16 +14504,17 @@
 "83636": {
 "vinhático-da-mata": "rnc",
 "vinhático-do-campo": "rnc",
-"pau-amarelo": "inat:878392",
-"amarelo": "inat:878392",
-"acende-candeia": "inat:878392",
-"candeia": "inat:878392",
-"vinhático-testa-de-boi": "inat:878392",
-"pau-de-candeia": "inat:878392",
-"oiteira": "inat:878392",
-"vinhático-castanho": "inat:878392",
-"amarelinho": "inat:878392",
-"vinhático-branco": "inat:878392",
+"vinhático-do-cerrado": "webambiente",
+"amarelinho": "webambiente",
+"vinhático-testa-de-boi": "webambiente",
+"candeia": "webambiente",
+"pau-de-candeia": "webambiente",
+"oiteira": "webambiente",
+"vinhático-castanho": "webambiente",
+"pau-amarelo": "webambiente",
+"amarelo": "webambiente",
+"acende-candeia": "webambiente",
+"vinhático-branco": "webambiente",
 "vinhático-rajado": "inat:878392",
 "vinhático-amarelo": "inat:878392"
 },
@@ -13293,12 +14532,15 @@
 "mangerioba-grande": "rnc",
 "mata-pasto": "rnc",
 "dartrial-e-candalebro": "rnc",
+"mata-pasto-grande": "webambiente",
+"fedegoso": "webambiente",
+"manjerioba-grande": "webambiente",
+"fedegosão": "webambiente",
 "fedegoso-gigante": "inat:81515",
 "mata-pasto-do-brejo": "inat:81515",
 "manjerioba-do-pará": "inat:81515",
 "dartrial": "inat:81515",
-"candelabro": "inat:81515",
-"manjerioba-grande": "inat:81515"
+"candelabro": "inat:81515"
 },
 "83716": {
 "fedegoso": "rnc"
@@ -13314,10 +14556,14 @@
 "barbatimão": "inat:802656"
 },
 "83743": {
-"barbatimão-de-folha-miúda": "rnc"
+"barbatimão-de-folha-miúda": "rnc",
+"barbatimão": "webambiente"
 },
 "83756": {
 "panacoco": "flora"
+},
+"83801": {
+"pitaica": "webambiente"
 },
 "83830": {
 "tachi-vermelho": "inat:1271082"
@@ -13331,6 +14577,12 @@
 "angelim-amargoso-bolacha": "rnc"
 },
 "83868": {
+"acapu-preto": "webambiente",
+"ritangueira": "webambiente",
+"angelim-da-folha-grande": "webambiente",
+"angelim": "webambiente",
+"pitangeira": "webambiente",
+"teça-brasileira": "webambiente",
 "angelim-de-folha-grande": "inat:444777"
 },
 "83889": {
@@ -13339,6 +14591,12 @@
 "83891": {
 "ingarana": "inat:1115575",
 "ingaruna": "inat:1115575"
+},
+"84062": {
+"cupiúba-rosa": "webambiente",
+"cachaceiro": "webambiente",
+"penigueiro": "webambiente",
+"peroba-do-norte": "webambiente"
 },
 "84232": {
 "pau-rosa-de-ferro": "rnc"
@@ -13357,25 +14615,32 @@
 "ocotea-vermelho": "rnc"
 },
 "84726": {
+"murici-branco": "webambiente",
+"muruci": "webambiente",
 "murici-vermelho": "inat:1142222"
 },
 "84742": {
 "murucizinho": "rnc"
 },
 "85042": {
+"xixá": "webambiente",
+"chichá": "webambiente",
+"mendubi-guaçu": "webambiente",
+"mandovi": "webambiente",
+"amendoim-de-cutia": "webambiente",
+"amendoim-de-macaco": "webambiente",
+"arachachá": "webambiente",
+"arichichá": "webambiente",
+"castanha-de-macaco": "webambiente",
+"castanheiro-do-mato": "webambiente",
+"chichá-do-mato": "webambiente",
+"pau-rei": "webambiente",
 "chicá-do-cerrado": "inat:118964",
 "manduvi": "inat:118964",
 "castanha-do-mato": "inat:118964",
-"chichá": "inat:118964",
-"pau-rei": "inat:118964",
 "sapucaia": "inat:118964",
-"castanha-de-macaco": "inat:118964",
-"mendubi-guaçu": "inat:118964",
-"arachachá": "inat:118964",
 "chechá-do-norte": "inat:118964",
-"chichá-do-norte": "inat:118964",
-"castanheiro-do-mato": "inat:118964",
-"amendoim-de-macaco": "inat:118964"
+"chichá-do-norte": "inat:118964"
 },
 "85043": {
 "cacau-do-peru": "rnc",
@@ -13394,11 +14659,17 @@
 "85720": {
 "amapá-mururê": "rnc"
 },
+"85794": {
+"caimbé": "webambiente"
+},
 "85823": {
 "punã-grande": "rnc"
 },
 "85853": {
 "ucuúba-de-folha-peluda": "rnc"
+},
+"85876": {
+"ucuuba-da-terra-firme": "webambiente"
 },
 "86210": {
 "luísinha-de-flores-grandes": "inat:77840"
@@ -13431,6 +14702,9 @@
 "87629": {
 "laranja-fedorenta": "flora"
 },
+"87661": {
+"pau-jacaré": "webambiente"
+},
 "87677": {
 "capança": "flora",
 "capansa": "flora",
@@ -13458,10 +14732,15 @@
 },
 "88376": {
 "pau-terra-mandioqueira": "rnc",
-"mandioqueira": "inat:1442118",
+"mandioqueira": "webambiente",
 "mandioqueira-áspera": "inat:1442118",
 "mandioqueira-escamosa": "inat:1442118",
 "mandioqueira-vermelha": "inat:1442118"
+},
+"88408": {
+"quaruba-rosa": "webambiente",
+"guaruba": "webambiente",
+"guaruba-cedro": "webambiente"
 },
 "90641": {
 "avenca-de-cacho": "inat:138200"
@@ -13623,6 +14902,7 @@
 "100912": {
 "carvoeiro-ferro": "rnc",
 "taxi-caingá": "rnc",
+"angá": "webambiente",
 "ingaó": "inat:1271073",
 "angá-ferro": "inat:1271073",
 "ingarana": "inat:1271073",
@@ -13630,7 +14910,7 @@
 },
 "100914": {
 "carvoeiro-do-cerrado": "rnc",
-"taxi-branco": "inat:138412"
+"taxi-branco": "webambiente"
 },
 "100920": {
 "caliandra-vermelha": "rnc",
@@ -13657,6 +14937,7 @@
 "100978": {
 "bracatinga-argentina": "rnc",
 "bracatinga-comum": "rnc",
+"alecrim-da-beira-do-rio": "webambiente",
 "bracatinga": "inat:804178",
 "abracaatinga": "inat:804178",
 "bracatinho": "inat:804178",
@@ -13707,9 +14988,9 @@
 "101103": {
 "chapadinha": "rnc",
 "perobinha-do-campo": "rnc",
-"chapada": "inat:802654",
-"pau-paratudo": "inat:802654",
-"unha-d'anta": "inat:802654"
+"chapada": "webambiente",
+"pau-paratudo": "webambiente",
+"unha-d'anta": "webambiente"
 },
 "101105": {
 "sucupira-da-beira-d'água": "inat:1436600"
@@ -13933,6 +15214,9 @@
 "ruélia": "rnc",
 "ruelia-azul": "rnc"
 },
+"103961": {
+"para-tudo": "webambiente"
+},
 "103981": {
 "viraró-pele-de-velho": "rnc",
 "pele-de-velho": "inat:909468"
@@ -13961,6 +15245,9 @@
 },
 "104622": {
 "yacon-gaúcho": "inat:880906"
+},
+"104623": {
+"capororoca": "webambiente"
 },
 "104769": {
 "canelinha": "inat:910345",
@@ -14055,6 +15342,10 @@
 "alcaparra-do-mato": "rnc",
 "icó": "inat:348394"
 },
+"105687": {
+"mangaba-brava": "webambiente",
+"pau-verde": "webambiente"
+},
 "106265": {
 "para-tudo-do-campo": "inat:461902",
 "perpétua": "inat:461902",
@@ -14080,7 +15371,10 @@
 "106814": {
 "tachi-preto": "flora",
 "taxi": "rnc",
-"taxi-preto-de-folha-grande": "rnc"
+"taxi-preto-de-folha-grande": "rnc",
+"taxi-preto": "webambiente",
+"pau-de-formiga": "webambiente",
+"taxi-preto-da-folha-grande": "webambiente"
 },
 "106833": {
 "carvoeiro-ponga": "rnc"
@@ -14128,7 +15422,10 @@
 },
 "108673": {
 "farinheira": "rnc",
-"canela-de-cotia": "inat:183730"
+"canela-de-cotia": "webambiente"
+},
+"108710": {
+"cabelo-de-porco": "webambiente"
 },
 "108826": {
 "macela": "rnc"
@@ -14151,6 +15448,10 @@
 },
 "109828": {
 "pau-ferro-leiostachya": "rnc",
+"jucazeiro": "webambiente",
+"muirá-itá": "webambiente",
+"muirá-obi": "webambiente",
+"pau-de-jucá": "webambiente",
 "pau-ferro-do-sertão": "inat:870085",
 "ibirá-obi": "inat:870085",
 "imirá-itá": "inat:870085"
@@ -14179,6 +15480,7 @@
 "curtiça": "flora",
 "curtição": "flora",
 "embira-branca": "rnc",
+"araticum-pecanina": "webambiente",
 "araticuí": "inat:541576",
 "mutamba": "inat:541576",
 "araticum-de-guaratinguetá": "inat:541576",
@@ -14195,13 +15497,16 @@
 "cortiça-do-mato": "rnc",
 "cortiça-lisa": "rnc",
 "ariticum-liso": "rnc",
+"araticunzinho-da-beira-do-rio": "webambiente",
+"araticum": "webambiente",
+"cortiça": "webambiente",
+"quaresma": "webambiente",
+"cortiça-de-comer": "webambiente",
 "araticum-mirim": "inat:1006950",
 "ariticum": "inat:1006950",
-"araticum": "inat:1006950",
 "araticum-da-praia": "inat:1006950",
 "araticunzinho": "inat:1006950",
 "embira": "inat:1006950",
-"cortiça": "inat:1006950",
 "pijericu": "inat:1006950",
 "pinha-do-mato": "inat:1006950",
 "aticu-mirim": "inat:1006950",
@@ -14220,11 +15525,11 @@
 },
 "110252": {
 "beribá": "rnc",
+"fruta-do-conde": "webambiente",
 "ariticum": "inat:332442",
 "fruta-da-condessa": "inat:332442",
 "araticum-grande": "inat:332442",
 "araticum-pitaia": "inat:332442",
-"fruta-do-conde": "inat:332442",
 "jaca-de-pobre": "inat:332442"
 },
 "110253": {
@@ -14245,13 +15550,17 @@
 "110263": {
 "araticum-pequeno": "rnc",
 "cortiça-amarela": "rnc",
+"araticum-do-morro": "webambiente",
+"embira": "webambiente",
+"quaresma-miúda": "webambiente",
+"araticum-avadio": "webambiente",
+"fruto-da-china": "webambiente",
+"quaresma": "webambiente",
 "araticum-do-mato": "inat:1044481",
-"embira": "inat:1044481",
 "embira-de-araticum": "inat:1044481",
 "araticum-cagão-macho": "inat:1044481",
 "mutamba": "inat:1044481",
 "mutambinha": "inat:1044481",
-"araticum-do-morro": "inat:1044481",
 "pasmada-do-mato": "inat:1044481",
 "araticum-apô": "inat:1044481",
 "araticum-da-mata": "inat:1044481",
@@ -14273,9 +15582,10 @@
 },
 "110276": {
 "embira-amarela": "rnc",
-"imbirinha": "inat:450981",
-"imbireira": "inat:450981",
-"imbira-amarela": "inat:450981"
+"imbira": "webambiente",
+"imbireira": "webambiente",
+"imbira-amarela": "webambiente",
+"imbirinha": "inat:450981"
 },
 "110304": {
 "pindaíba-amarela": "rnc"
@@ -14300,10 +15610,10 @@
 "pinha-brava": "inat:1228515"
 },
 "110319": {
+"corticeira": "webambiente",
+"perovana": "webambiente",
 "araticum-do-mato": "inat:1139125",
 "pindaíva": "inat:1139125",
-"corticeira": "inat:1139125",
-"perovana": "inat:1139125",
 "cortiça": "inat:1139125",
 "pinda-ubuna": "inat:1139125"
 },
@@ -14401,8 +15711,15 @@
 "envirataia-sarassará": "inat:1401156"
 },
 "110557": {
-"pindaíba-do-cerrado": "inat:555893",
-"pachinhos": "inat:555893",
+"pimentinha": "webambiente",
+"pimenta-de-bugre": "webambiente",
+"envira-preta": "webambiente",
+"pachinhos": "webambiente",
+"pimenta": "webambiente",
+"pimenta-de-gentio": "webambiente",
+"pimenta-de-negro": "webambiente",
+"pindaíva": "webambiente",
+"pindaíba-do-cerrado": "webambiente",
 "esfola-bainha": "inat:555893"
 },
 "110560": {
@@ -14606,7 +15923,7 @@
 "ipê-mamona": "inat:733298"
 },
 "114074": {
-"capitari": "inat:910460",
+"capitari": "webambiente",
 "capitary": "inat:910460",
 "pau-d'arco-roxo": "inat:910460",
 "pau-d'arco-de-flor-roxa": "inat:910460",
@@ -14627,9 +15944,9 @@
 "ipe-tabaco": "flora",
 "pau-mulato": "flora",
 "ipê-dourado": "rnc",
-"pau-d'arco-amarelo": "inat:468336",
-"ipê-amarelo-cascudo": "inat:468336",
-"ipê-amarelo-paulista": "inat:468336",
+"ipê-amarelo-cascudo": "webambiente",
+"ipê-amarelo-paulista": "webambiente",
+"pau-d'arco-amarelo": "webambiente",
 "pau-d'arco-bico-de-saracura": "inat:468336"
 },
 "114085": {
@@ -14638,14 +15955,14 @@
 "pau-d'arco-roxo": "flora",
 "ipê-piúva-do-pantanal": "rnc",
 "ipê-roxo-de-sete-folhas": "rnc",
-"ipê-rosa": "inat:808333",
-"ipê": "inat:808333",
-"ipê-preto": "inat:808333",
-"piúva": "inat:808333",
-"peúva": "inat:808333",
-"piúva-do-pantanal": "inat:808333",
-"piúva-do-campo": "inat:808333",
-"piúva-roxa": "inat:808333"
+"ipê": "webambiente",
+"ipê-preto": "webambiente",
+"ipê-rosa": "webambiente",
+"piúva": "webambiente",
+"piúva-do-pantanal": "webambiente",
+"piúva-do-campo": "webambiente",
+"piúva-roxa": "webambiente",
+"peúva": "webambiente"
 },
 "114086": {
 "ipe-preto": "flora",
@@ -14653,13 +15970,19 @@
 "ipe-roxo": "flora",
 "ipê-pau-d-arco": "rnc",
 "ipê-roxo-de-bola": "rnc",
-"pau-d'arco-roxo": "inat:281274",
+"ipê-roxo-de-bolo": "webambiente",
+"pau-d'arco-roxo": "webambiente",
+"pau-cachorro": "webambiente",
+"ipê-de-minas": "webambiente",
+"ipê-roxo-grande": "webambiente",
+"piúna": "webambiente",
+"piúna-roxa": "webambiente",
+"piúva-da-mata": "webambiente",
+"piúva-da-folha-larga": "webambiente",
+"piúva-roxa": "webambiente",
+"piúva-preta": "webambiente",
 "ipê-una": "inat:281274",
-"pau-cachorro": "inat:281274",
-"ipê-de-minas": "inat:281274",
-"ipê-roxo-do-grande": "inat:281274",
-"piúna": "inat:281274",
-"piúna-roxa": "inat:281274"
+"ipê-roxo-do-grande": "inat:281274"
 },
 "114090": {
 "pau-d'arco": "flora"
@@ -14668,7 +15991,14 @@
 "ipê-amarelo-cascudo": "rnc",
 "ipê-tarumã": "rnc",
 "ipê-amarelo-do-cerrado": "rnc",
-"ipê-do-cerrado": "inat:551431",
+"ipê-do-cerrado": "webambiente",
+"piúva-cascuda": "webambiente",
+"piúva-cabeluda": "webambiente",
+"ipê-amarelo": "webambiente",
+"ipê-cascudo": "webambiente",
+"ipê-do-campo": "webambiente",
+"ipê-pardo": "webambiente",
+"tarumã": "webambiente",
 "pau-d'arco-amarelo-do-cerrado": "inat:551431"
 },
 "114096": {
@@ -14693,9 +16023,10 @@
 },
 "114109": {
 "caroba-brasiliana": "rnc",
-"boca-de-sapo": "inat:910596",
-"jacarandá-boca-de-sapo": "inat:910596",
-"castelo-de-cavalo": "inat:910596",
+"carobão": "webambiente",
+"boca-de-sapo": "webambiente",
+"jacarandá-boca-de-sapo": "webambiente",
+"castelo-de-cavalo": "webambiente",
 "patuá-de-romeiro": "inat:910596"
 },
 "114113": {
@@ -14703,18 +16034,22 @@
 },
 "114117": {
 "caroba-pará-pará": "rnc",
-"parapará": "inat:153268",
-"caroba-do-mato": "inat:153268",
-"caraúba": "inat:153268",
+"parapará": "webambiente",
+"caroba": "webambiente",
+"caroba-manacá": "webambiente",
+"caroba-do-mato": "webambiente",
+"marupá-falso": "webambiente",
+"caraúba": "webambiente",
 "carobussu": "inat:153268",
 "marupá": "inat:153268",
-"simaruba-falsa": "inat:153268",
-"caroba": "inat:153268"
+"simaruba-falsa": "inat:153268"
 },
 "114124": {
 "carobão": "rnc",
+"bolacheira": "webambiente",
+"carobinha": "webambiente",
+"jacarandá": "webambiente",
 "jacarandá-de-minas": "inat:426940",
-"jacarandá": "inat:426940",
 "caiuá": "inat:426940",
 "jacarandá-branco": "inat:426940",
 "caroba-branca": "inat:426940",
@@ -14757,7 +16092,8 @@
 "pau-de-colher": "inat:783900"
 },
 "114196": {
-"carobinha": "rnc"
+"carobinha": "rnc",
+"carobinha-do-campo": "webambiente"
 },
 "114203": {
 "peroba-de-campos": "inat:1063368",
@@ -14781,11 +16117,25 @@
 },
 "114257": {
 "craibeira": "rnc",
+"ipê-caraíba": "webambiente",
+"caraíba-do-cerrado": "webambiente",
+"carobeira": "webambiente",
+"claraíba": "webambiente",
+"crabeira": "webambiente",
+"caraúba": "webambiente",
+"ipê-do-cerrado": "webambiente",
+"carnaúba": "webambiente",
+"piúva-amarela": "webambiente",
+"pratudinho": "webambiente",
+"para-tudo-do-campo": "webambiente",
+"craíba": "webambiente",
+"ipê-do-campo": "webambiente",
+"pau-d'arco-do-campo": "webambiente",
+"ipê-amarelo-do-cerrado": "webambiente",
 "para-tudo": "inat:169520",
 "caraibeira": "inat:169520",
 "caroba-do-campo": "inat:169520",
-"cinco-em-rama": "inat:169520",
-"ipê-amarelo-do-cerrado": "inat:169520"
+"cinco-em-rama": "inat:169520"
 },
 "114267": {
 "ipê-caxeta": "rnc",
@@ -14821,14 +16171,18 @@
 "ipê-roxo": "inat:918857"
 },
 "114338": {
+"piuxinga": "webambiente",
+"piruxinga": "webambiente",
+"pertinga": "webambiente",
+"piúva-branca": "webambiente",
+"pau-d'arco": "webambiente",
+"ipê-do-cerrado": "webambiente",
 "ipê-peroba": "inat:344856",
 "peroba": "inat:344856",
 "ipê-rosa": "inat:344856",
 "pau-d'arco-branco": "inat:344856",
-"pau-d'arco": "inat:344856",
 "pau-d'arco-peroba": "inat:344856",
 "ipê-preto": "inat:344856",
-"piuxinga": "inat:344856",
 "tadumo": "inat:344856",
 "itaipoca": "inat:344856",
 "taipoca": "inat:344856"
@@ -14847,8 +16201,9 @@
 },
 "114468": {
 "bolsa-de-pastor": "rnc",
-"ipê-felpudo": "inat:444965",
-"ipê-tabaco": "inat:444965",
+"pau-jangada": "webambiente",
+"ipê-felpudo": "webambiente",
+"ipê-tabaco": "webambiente",
 "bucho-de-carneiro": "inat:444965",
 "bucho-de-boi": "inat:444965",
 "camaruçu": "inat:444965",
@@ -14870,22 +16225,25 @@
 },
 "114576": {
 "acácia-esponjinha": "rnc",
+"acácia": "webambiente",
+"aromatica": "webambiente",
+"espinheiro": "webambiente",
+"esponjinha": "webambiente",
+"esponja": "webambiente",
+"vinhático-de-espinho": "webambiente",
+"corona-cristi": "webambiente",
 "acácia-de-dioscórides": "inat:79472",
 "coronha": "inat:79472",
 "aromita": "inat:79472",
-"espinheiro": "inat:79472",
 "esponginha": "inat:79472",
-"esponja": "inat:79472",
-"arapiraca": "inat:79472",
-"vinhático-de-espinho": "inat:79472",
-"corona-cristi": "inat:79472"
+"arapiraca": "inat:79472"
 },
 "114719": {
 "sumaúma-amarela": "rnc",
 "mata-pau-de-espinho": "rnc"
 },
 "114891": {
-"picão-vermelho": "inat:159246"
+"picão-vermelho": "webambiente"
 },
 "115104": {
 "paineira-rubi-da-caatinga": "rnc",
@@ -14894,10 +16252,10 @@
 "115185": {
 "aroeira-verdadeira": "rnc",
 "aroeira-verdadeiro": "rnc",
-"arindeúva": "inat:803529",
-"aroeira-do-campo": "inat:803529",
-"aroeira-da-serra": "inat:803529",
-"arendiúva": "inat:803529"
+"aroeira-do-campo": "webambiente",
+"aroeira-da-serra": "webambiente",
+"arindeúva": "webambiente",
+"arendiúva": "webambiente"
 },
 "115205": {
 "timbó-de-jacaré": "flora"
@@ -14967,6 +16325,16 @@
 "116377": {
 "catião-melado": "inat:790303"
 },
+"116437": {
+"marmeleiro-brabo": "webambiente",
+"pessegueiro-brabo": "webambiente",
+"alma-da-serra": "webambiente",
+"coração-de-bugre": "webambiente",
+"pessegueiro-do-mato": "webambiente",
+"viraru": "webambiente",
+"coração-de-negro": "webambiente",
+"pessegueiro-bravo": "webambiente"
+},
 "116522": {
 "amora-preto-vermelha": "inat:563923"
 },
@@ -15013,10 +16381,11 @@
 },
 "117066": {
 "araticum-de-boia": "rnc",
-"marôlo": "inat:563848",
-"araticum-liso": "inat:563848",
+"marolo": "webambiente",
+"araticum-liso": "webambiente",
+"araticum-do-campo": "webambiente",
+"cabeça-de-negro": "webambiente",
 "araticum-dos-lisos": "inat:563848",
-"araticum-do-campo": "inat:563848",
 "araticum-dos-grandes": "inat:563848",
 "marolo-liso": "inat:563848",
 "ariticum-catí": "inat:563848",
@@ -15028,11 +16397,11 @@
 },
 "117069": {
 "araticum-cagão": "rnc",
-"cortição": "inat:563846",
-"araticum-de-paca": "inat:563846",
-"quaresma": "inat:563846",
+"coração-de-boi": "webambiente",
+"quaresma": "webambiente",
+"araticum-de-paca": "webambiente",
+"cortição": "webambiente",
 "corticeira": "inat:563846",
-"coração-de-boi": "inat:563846",
 "corticeiro": "inat:563846",
 "araticum-pacarí": "inat:563846",
 "araticum-quaresma": "inat:563846"
@@ -15054,12 +16423,14 @@
 },
 "117092": {
 "araticum-do-grande": "rnc",
+"marolo": "webambiente",
+"araticum-cortiça": "webambiente",
+"araticum-de-boia": "webambiente",
+"araticum-dos-grandes": "webambiente",
+"araticum-do-campo": "webambiente",
+"araticum-do-mato": "webambiente",
 "araticum-do-cerrado": "inat:786003",
-"marôlo": "inat:786003",
 "araticum-de-cortiça": "inat:786003",
-"araticum-de-boia": "inat:786003",
-"araticum-dos-grandes": "inat:786003",
-"araticum-do-campo": "inat:786003",
 "araticum-tuba": "inat:786003",
 "araticum-bruto": "inat:786003",
 "cortição": "inat:786003"
@@ -15214,6 +16585,7 @@
 "ipe-do-campo": "flora",
 "ipe-ovo-de-macuco": "flora",
 "pao-d'arco-amarelo": "flora",
+"pau-d'arco-amarelo": "webambiente",
 "pau-d'arco-amarelo-da-mata": "inat:479408",
 "ipê-amarelo-da-mata": "inat:479408",
 "pau-d'arco": "inat:479408",
@@ -15222,8 +16594,7 @@
 "ipê-pardo": "inat:479408",
 "ipê-do-cerrado": "inat:479408",
 "opa": "inat:479408",
-"ipê-opa": "inat:479408",
-"pau-d'arco-amarelo": "inat:479408"
+"ipê-opa": "inat:479408"
 },
 "117471": {
 "cascudo": "flora",
@@ -15258,11 +16629,12 @@
 "butiá-da-praia": "inat:365006"
 },
 "120993": {
+"butiá": "webambiente",
 "butiá-da-praia": "inat:364998",
 "butiá-roxo": "inat:364998"
 },
 "121303": {
-"espinilho": "inat:810560"
+"espinilho": "webambiente"
 },
 "121670": {
 "corrupixá": "rnc",
@@ -15341,6 +16713,9 @@
 "125888": {
 "marmeleiro-prateado": "inat:1393519"
 },
+"126124": {
+"margarida": "webambiente"
+},
 "126126": {
 "margarida": "rnc"
 },
@@ -15385,7 +16760,7 @@
 "127463": {
 "pau-branco-do-sertão": "rnc",
 "pau-branco-preto": "rnc",
-"pau-branco": "inat:557731",
+"pau-branco": "webambiente",
 "louro-branco": "inat:557731"
 },
 "127834": {
@@ -15434,6 +16809,9 @@
 "pinheirinho": "inat:82400",
 "musgo-do-mato": "inat:82400"
 },
+"128712": {
+"inhanduvá": "webambiente"
+},
 "128743": {
 "branquilho-sardinheira": "rnc",
 "sarandi": "inat:1403507"
@@ -15466,7 +16844,8 @@
 "capim-do-banhado": "flora"
 },
 "129223": {
-"capim-azul": "flora"
+"capim-azul": "flora",
+"capim-ciano": "webambiente"
 },
 "129315": {
 "margarida-do-banhado": "inat:424094"
@@ -15509,7 +16888,7 @@
 "cambará-branco": "rnc",
 "candeia": "rnc",
 "cambará-pérola": "rnc",
-"cambará": "inat:852081"
+"cambará": "webambiente"
 },
 "130873": {
 "cambará-pulchra": "rnc"
@@ -15558,8 +16937,8 @@
 },
 "134213": {
 "embirinha-de-sapo": "rnc",
+"rabo-de-macaco": "webambiente",
 "piaca": "inat:867132",
-"rabo-de-macaco": "inat:867132",
 "angelim-bravo": "inat:867132",
 "embira-de-sapo": "inat:867132",
 "maracanã": "inat:867132",
@@ -15610,6 +16989,9 @@
 },
 "135357": {
 "alho-bravo": "inat:125462"
+},
+"135457": {
+"garupá": "webambiente"
 },
 "135515": {
 "pitomba-do-mato": "rnc"
@@ -15828,7 +17210,7 @@
 "samambaia-de-terriço": "inat:1475592"
 },
 "596810": {
-"pente-de-macaco": "inat:465973"
+"pente-de-macaco": "webambiente"
 },
 "596934": {
 "carobrano": "flora",
@@ -15987,6 +17369,11 @@
 "603375": {
 "quaresmeirinha": "inat:1150790"
 },
+"603381": {
+"quaresma": "webambiente",
+"quaresmeira": "webambiente",
+"flor-de-quaresma": "webambiente"
+},
 "603474": {
 "uvaia-do-sambaqui": "rnc"
 },
@@ -16087,10 +17474,11 @@
 "abricó-da-mata": "rnc",
 "caqui-de-boi": "rnc",
 "caquizeiro-bravo": "rnc",
-"caqui-do-cerrado": "inat:1005152",
-"fruta-de-boi": "inat:1005152",
-"fruta-de-jacu-fêmea": "inat:1005152",
-"bacupari-bravo": "inat:1005152",
+"caquizeiro-do-mato": "webambiente",
+"fruta-de-boi": "webambiente",
+"fruta-de-jacu-fêmea": "webambiente",
+"caqui-do-cerrado": "webambiente",
+"bacupari-bravo": "webambiente",
 "mucuíba": "inat:1005152"
 },
 "604357": {
@@ -16126,7 +17514,8 @@
 "guatambu-de-espinho": "inat:1076186"
 },
 "604505": {
-"maiteno-negro": "rnc"
+"maiteno-negro": "rnc",
+"coração-de-bugre": "webambiente"
 },
 "604526": {
 "chapéu-de-anta": "rnc"
@@ -16201,6 +17590,10 @@
 "inharê-bravo": "inat:1488306"
 },
 "604679": {
+"bom-homem": "webambiente",
+"bonome": "webambiente",
+"cabelo-de-negro": "webambiente",
+"casca-grossa": "webambiente",
 "vonomeiro": "inat:779167",
 "pau-de-arara": "inat:779167"
 },
@@ -16247,6 +17640,9 @@
 },
 "605408": {
 "caraipé-de-folha-miúda": "rnc",
+"oiti": "webambiente",
+"oiticeira": "webambiente",
+"oiticiqueira": "webambiente",
 "oiticica-verdadeira": "inat:1007830",
 "milho-cozido-de-folha-miúda": "inat:1007830"
 },
@@ -16282,6 +17678,7 @@
 "cafezinho-de-jacu": "inat:1137250"
 },
 "605752": {
+"catingueira": "webambiente",
 "catingueira-das-folhas-miúdas": "inat:1351712",
 "catingueira-miúda": "inat:1351712"
 },
@@ -16298,13 +17695,14 @@
 "606076": {
 "catingueira": "flora",
 "pau-ferro-catingueiro": "rnc",
+"catinga-de-porco": "webambiente",
+"catingueira-das-folhas-largas": "webambiente",
+"mussitaíba": "webambiente",
+"pau-de-porco": "webambiente",
+"pau-de-rato": "webambiente",
 "catingueira-de-folha-larga": "inat:929772",
-"catinga-de-porco": "inat:929772",
 "pau-amarante": "inat:929772",
-"mucitaíba": "inat:929772",
-"pau-de-porco": "inat:929772",
-"pau-de-rato": "inat:929772",
-"mussitaíba": "inat:929772"
+"mucitaíba": "inat:929772"
 },
 "606297": {
 "sapota-branca": "inat:1436535"
@@ -16318,6 +17716,8 @@
 "lava-cabelo": "flora",
 "bugreiro-da-várzea": "flora",
 "timboúva-da-várzea": "rnc",
+"pau-de-sebo": "webambiente",
+"pau-de-bugre": "webambiente",
 "pau-sabão": "inat:1607548"
 },
 "606415": {
@@ -16498,6 +17898,7 @@
 "fukadi": "flora"
 },
 "611636": {
+"cuiarana-de-caroço": "webambiente",
 "cuiarana": "inat:1048744",
 "timbira": "inat:1048744"
 },
@@ -16727,6 +18128,9 @@
 "618773": {
 "abacaxi-do-mato": "flora"
 },
+"619207": {
+"sucará": "webambiente"
+},
 "619389": {
 "paineira-morena-da-praia": "inat:1550090"
 },
@@ -16755,17 +18159,21 @@
 "joá-preto": "inat:1518988"
 },
 "622196": {
-"juazeiro-do-sertão": "inat:1256771",
-"joá": "inat:1256771",
-"juá": "inat:1256771",
-"juá-espinho": "inat:1256771",
-"juá-fruta": "inat:1256771",
-"laranjeira-de-vaqueiro": "inat:1256771"
+"joá": "webambiente",
+"juá": "webambiente",
+"juá-bravo": "webambiente",
+"juá-de-boi": "webambiente",
+"juá-espinho": "webambiente",
+"juá-fruta": "webambiente",
+"juá-mirim": "webambiente",
+"laranjeira-de-vaqueiro": "webambiente",
+"loquiá": "webambiente",
+"juazeiro-do-sertão": "inat:1256771"
 },
 "622197": {
 "jujuba": "flora",
 "joazeiro-olho-de-boi": "rnc",
-"olho-de-boi": "inat:1127919"
+"olho-de-boi": "webambiente"
 },
 "622203": {
 "joazeiro": "flora",
@@ -16798,7 +18206,13 @@
 "pau-santo": "inat:1062905"
 },
 "623838": {
-"olho-de-cabra-azul": "rnc"
+"olho-de-cabra-azul": "rnc",
+"timbuva": "webambiente"
+},
+"623840": {
+"saboeiro": "webambiente",
+"ingá-chumbinho": "webambiente",
+"tento": "webambiente"
 },
 "623847": {
 "olho-de-pombo": "rnc",
@@ -16807,11 +18221,22 @@
 "barbatenom": "inat:1454988",
 "barbatimão-de-tabuleiro": "inat:1454988"
 },
+"623848": {
+"tento": "webambiente"
+},
 "623850": {
 "olho-de-pomba": "rnc"
 },
+"623858": {
+"tento": "webambiente"
+},
 "623862": {
-"contas-de-nossa-senhora": "rnc"
+"contas-de-nossa-senhora": "rnc",
+"angelim-falso": "webambiente",
+"ingarana": "webambiente",
+"pau-bicho": "webambiente",
+"saboeiro": "webambiente",
+"tento-azul": "webambiente"
 },
 "623888": {
 "barbatimão": "flora",
@@ -16851,7 +18276,11 @@
 "angico-cabelo": "inat:1681621"
 },
 "623913": {
-"angico-de-folha-fina": "rnc"
+"angico-de-folha-fina": "rnc",
+"fava-folha-fina": "webambiente",
+"faveira-folha-fina": "webambiente",
+"alho": "webambiente",
+"caferana-açu": "webambiente"
 },
 "623914": {
 "angico": "rnc",
@@ -16896,17 +18325,21 @@
 "624627": {
 "orelinha": "flora",
 "tamboril-orelha-de-macaco": "rnc",
+"sucupira-amarela": "webambiente",
+"paricarana": "webambiente",
+"timbaúba": "webambiente",
+"timborana": "webambiente",
+"fava-orelha-de-macaco": "webambiente",
+"fava-bolota": "webambiente",
+"fava-uingue": "webambiente",
+"favela": "webambiente",
 "faveca": "inat:1551393",
 "tamboril": "inat:1551393",
-"sucupira-amarela": "inat:1551393",
 "timburi": "inat:1551393",
 "faveira-orelha-de-macaco": "inat:1551393",
 "timbaúva": "inat:1551393",
-"timborana": "inat:1551393",
 "timbó-da-mata": "inat:1551393",
-"favela": "inat:1551393",
-"cambuí-sucupira": "inat:1551393",
-"fava-uingue": "inat:1551393"
+"cambuí-sucupira": "inat:1551393"
 },
 "624960": {
 "gelol-da-praia": "inat:1557395"
@@ -16917,6 +18350,9 @@
 "630683": {
 "jueirana-branca": "flora",
 "albízia-jaguarana": "rnc",
+"jaguarana": "webambiente",
+"ingarana": "webambiente",
+"escorrega-macaco": "webambiente",
 "juerana-branca": "inat:1482923",
 "jaquarana": "inat:1482923",
 "esponjeira": "inat:1482923",
@@ -17029,7 +18465,8 @@
 "marmeleiro-quebra-faca": "inat:1485383"
 },
 "635652": {
-"chuveirinho": "rnc"
+"chuveirinho": "rnc",
+"sombreiro": "webambiente"
 },
 "636886": {
 "plinia-da-ilha": "rnc"
@@ -17084,13 +18521,26 @@
 },
 "639665": {
 "albízia-policéfala": "rnc",
-"angico-branco": "inat:1577868",
+"monjolo-alho": "webambiente",
+"angico": "webambiente",
+"angico-branco": "webambiente",
+"farinha-seca": "webambiente",
+"camunzé": "webambiente",
 "albízia": "inat:1577868",
 "bassourinha": "inat:1577868"
 },
 "639669": {
 "albízia-branco": "rnc",
-"albízia-farinha-seca": "rnc"
+"albízia-farinha-seca": "rnc",
+"angico-branco": "webambiente",
+"farinha-seca": "webambiente",
+"mulateira": "webambiente",
+"frango-assado": "webambiente",
+"canela-de-corvo": "webambiente",
+"coxa-de-frango": "webambiente",
+"farinha-seca-de-mico": "webambiente",
+"manga-do-mato": "webambiente",
+"pé-de-frango": "webambiente"
 },
 "639671": {
 "albízia-biguazeiro": "rnc",
