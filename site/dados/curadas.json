@@ -124,7 +124,7 @@
   "calcada_largura_min": 3.0,
   "fauna": 6,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -317,7 +317,7 @@
   "calcada_largura_min": null,
   "fauna": 6,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -694,6 +694,72 @@
   "cresce_rapido": true
  },
  {
+  "id": 21020,
+  "slug": "curriola",
+  "popular": "curriola",
+  "cientifico": "Pouteria ramiflora",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157271468/medium.jpeg",
+   "autor": "(c) Issao Shinobe, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/157271468"
+  },
+  "estados": [
+   "MG",
+   "SP",
+   "MA",
+   "CE",
+   "MS",
+   "MT",
+   "DF",
+   "TO",
+   "PA",
+   "PI",
+   "RJ",
+   "BA",
+   "RO",
+   "PE",
+   "GO"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 6,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 15041,
   "slug": "embauba",
   "popular": "embaúba",
@@ -827,6 +893,65 @@
   "cresce_rapido": false
  },
  {
+  "id": 14518,
+  "slug": "guapeva",
+  "popular": "guapeva",
+  "cientifico": "Pouteria torta",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212534312/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/212534312"
+  },
+  "estados": [
+   "MG",
+   "SP",
+   "MS",
+   "TO",
+   "MT",
+   "GO",
+   "PI",
+   "MA",
+   "DF",
+   "BA"
+  ],
+  "biomas": [
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 6,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 15742,
   "slug": "gueroba",
   "popular": "gueroba",
@@ -885,7 +1010,7 @@
   "calcada_largura_min": null,
   "fauna": 6,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -1018,6 +1143,71 @@
   "fauna": 6,
   "ameacada": null,
   "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
+  "id": 83263,
+  "slug": "inga-ferradura",
+  "popular": "ingá-ferradura",
+  "cientifico": "Inga sessilis",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363977650/medium.jpeg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/363977650"
+  },
+  "estados": [
+   "RS",
+   "SP",
+   "SC",
+   "RJ",
+   "MG",
+   "PR",
+   "BA",
+   "ES",
+   "PA"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 6,
+  "ameacada": null,
+  "endemica": true,
   "espinhos": false,
   "cresce_rapido": true
  },
@@ -1607,6 +1797,63 @@
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 20721,
+  "slug": "marmelada-de-cachorro",
+  "popular": "marmelada-de-cachorro",
+  "cientifico": "Cordiera sessilis",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778165227/medium.jpg",
+   "autor": "(c) Suzana Ehlin Martins, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/778165227"
+  },
+  "estados": [
+   "TO",
+   "SP",
+   "GO",
+   "MG",
+   "MT",
+   "MS",
+   "BA",
+   "MA",
+   "PA",
+   "PI",
+   "DF"
+  ],
+  "biomas": [
+   "Caatinga",
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 8.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 3.0,
+  "fauna": 6,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
  },
  {
   "id": 8845,
@@ -2817,6 +3064,61 @@
   "cresce_rapido": false
  },
  {
+  "id": 6593,
+  "slug": "almecegueira",
+  "popular": "almecegueira",
+  "cientifico": "Protium heptaphyllum",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597999477/medium.jpg",
+   "autor": "(c) Gabriel Jovêncio Ribeiro, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/597999477"
+  },
+  "estados": [
+   "RN",
+   "AC"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 25.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 24622,
   "slug": "amor-dobrado",
   "popular": "amor-dobrado",
@@ -3266,6 +3568,70 @@
   "fauna": 5,
   "ameacada": null,
   "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 6851,
+  "slug": "bacupari-miudo",
+  "popular": "bacupari-miúdo",
+  "cientifico": "Garcinia brasiliensis",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242246058/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/242246058"
+  },
+  "estados": [
+   "GO",
+   "AC",
+   "SC",
+   "BA",
+   "RJ",
+   "SE",
+   "RO",
+   "MS",
+   "TO",
+   "SP",
+   "PA",
+   "MT",
+   "AM",
+   "ES"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": 18.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": true,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -4040,6 +4406,79 @@
   "cresce_rapido": true
  },
  {
+  "id": 32717,
+  "slug": "camboata-vermelho",
+  "popular": "camboatá-vermelho",
+  "cientifico": "Cupania vernalis",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513899896/medium.jpg",
+   "autor": "(c) Marcelo Venturi, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/513899896"
+  },
+  "estados": [
+   "GO",
+   "RO",
+   "SE",
+   "MT",
+   "PR",
+   "RJ",
+   "BA",
+   "ES",
+   "SC",
+   "TO",
+   "PA",
+   "SP",
+   "DF",
+   "MG",
+   "MS",
+   "AM",
+   "RS"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 25.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 14367,
   "slug": "cambroe",
   "popular": "cambroé",
@@ -4323,6 +4762,72 @@
   "cresce_rapido": true
  },
  {
+  "id": 9988,
+  "slug": "canjerana",
+  "popular": "canjerana",
+  "cientifico": "Cabralea canjerana",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483548402/medium.jpeg",
+   "autor": "(c) Marcelo Venturi, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/483548402"
+  },
+  "estados": [
+   "BA",
+   "AL",
+   "SC",
+   "DF",
+   "MT",
+   "RS",
+   "AC",
+   "ES",
+   "GO",
+   "MG",
+   "RJ",
+   "SP",
+   "PR"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pets"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 19420,
   "slug": "canjiqueira",
   "popular": "canjiqueira",
@@ -4458,6 +4963,69 @@
   ],
   "calcada_fio_ok": false,
   "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
+  "id": 10228,
+  "slug": "capororoquinha",
+  "popular": "capororoquinha",
+  "cientifico": "Myrsine coriacea",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513893104/medium.jpg",
+   "autor": "(c) Marcelo Venturi, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/513893104"
+  },
+  "estados": [
+   "PE",
+   "MG",
+   "SC",
+   "PR",
+   "DF",
+   "MT",
+   "RJ",
+   "SP",
+   "ES",
+   "MS",
+   "RS",
+   "GO",
+   "BA"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
   "fauna": 5,
   "ameacada": null,
   "endemica": false,
@@ -6004,6 +6572,63 @@
    11,
    12
   ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 6334,
+  "slug": "gravata-de-rede",
+  "popular": "gravatá-de-rede",
+  "cientifico": "Pseudananas sagenarius",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631473934/medium.jpg",
+   "autor": "(c) Parque Nacional da Serra do Cipó, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/631473934"
+  },
+  "estados": [
+   "MT",
+   "CE",
+   "DF",
+   "ES",
+   "MG",
+   "AL",
+   "SE",
+   "PR",
+   "MS",
+   "BA",
+   "SC",
+   "GO",
+   "SP",
+   "RJ",
+   "PE"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": 2.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": null,
   "calcada_fio_ok": false,
   "calcada_largura_min": null,
   "fauna": 5,
@@ -8389,7 +9014,7 @@
   "calcada_largura_min": null,
   "fauna": 5,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -8658,7 +9283,7 @@
   "calcada_largura_min": null,
   "fauna": 5,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -8733,7 +9358,7 @@
   "calcada_largura_min": null,
   "fauna": 5,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -9330,6 +9955,153 @@
   "cresce_rapido": false
  },
  {
+  "id": 31387,
+  "slug": "pau-jacare",
+  "popular": "pau-jacaré",
+  "cientifico": "Piptadenia gonoacantha",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208146528/medium.jpeg",
+   "autor": "(c) JG, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/208146528"
+  },
+  "estados": [
+   "PR",
+   "MG",
+   "AL",
+   "MT",
+   "SE",
+   "SP",
+   "GO",
+   "AC",
+   "SC",
+   "PB",
+   "RO",
+   "TO",
+   "DF",
+   "AM",
+   "MS",
+   "RN",
+   "CE",
+   "PE",
+   "RS",
+   "BA",
+   "RJ",
+   "PA",
+   "ES"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 15288,
+  "slug": "pau-terra-grande",
+  "popular": "pau-terra-grande",
+  "cientifico": "Qualea grandiflora",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338780658/medium.jpg",
+   "autor": "(c) Mario Barroso, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/338780658"
+  },
+  "estados": [
+   "RJ",
+   "RO",
+   "SP",
+   "MT",
+   "PA",
+   "PI",
+   "AM",
+   "MA",
+   "MS",
+   "DF",
+   "SC",
+   "AC",
+   "GO",
+   "MG",
+   "CE",
+   "PR",
+   "ES",
+   "TO",
+   "BA"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 12.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 15293,
   "slug": "pau-terra-liso",
   "popular": "pau-terra-liso",
@@ -9774,7 +10546,7 @@
   "calcada_largura_min": null,
   "fauna": 5,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -10629,7 +11401,7 @@
   "calcada_largura_min": 5.0,
   "fauna": 5,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -11054,6 +11826,56 @@
   "cresce_rapido": false
  },
  {
+  "id": 23295,
+  "slug": "uxi",
+  "popular": "uxi",
+  "cientifico": "Endopleura uchi",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209850828/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/209850828"
+  },
+  "estados": [
+   "RO",
+   "PA",
+   "TO",
+   "AC",
+   "AP",
+   "AM"
+  ],
+  "biomas": [
+   "Amazônia"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": true,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 5,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 617411,
   "slug": "xique-xique",
   "popular": "xique-xique",
@@ -11395,6 +12217,126 @@
   "ameacada": null,
   "endemica": false,
   "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 23124,
+  "slug": "amendoim-do-campo",
+  "popular": "amendoim-do-campo",
+  "cientifico": "Platypodium elegans",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329339040/medium.jpg",
+   "autor": "(c) Denis Zabin, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/329339040"
+  },
+  "estados": [
+   "ES",
+   "MS",
+   "PI",
+   "CE",
+   "BA",
+   "RR",
+   "MA",
+   "AC",
+   "MT",
+   "MG",
+   "SC",
+   "PR",
+   "SE",
+   "RJ",
+   "SP",
+   "DF",
+   "GO",
+   "RO",
+   "PA",
+   "TO"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 12.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 22783,
+  "slug": "angico-do-cerrado",
+  "popular": "angico-do-cerrado",
+  "cientifico": "Anadenanthera peregrina",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41503412/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/41503412"
+  },
+  "estados": [],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 25.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
   "cresce_rapido": false
  },
  {
@@ -11833,7 +12775,7 @@
   "calcada_largura_min": null,
   "fauna": 4,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -12377,6 +13319,65 @@
   "cresce_rapido": false
  },
  {
+  "id": 114113,
+  "slug": "caroba-miuda",
+  "popular": "caroba-miúda",
+  "cientifico": "Jacaranda caroba",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350045800/medium.jpg",
+   "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/350045800"
+  },
+  "estados": [
+   "MG",
+   "DF",
+   "SP",
+   "BA",
+   "RJ",
+   "GO"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 3.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 85042,
   "slug": "chicha",
   "popular": "chichá",
@@ -12436,9 +13437,75 @@
   "calcada_largura_min": 5.0,
   "fauna": 4,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
+ },
+ {
+  "id": 16511,
+  "slug": "claraiba",
+  "popular": "claraíba",
+  "cientifico": "Cordia glabrata",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734497146/medium.jpg",
+   "autor": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/734497146"
+  },
+  "estados": [
+   "AL",
+   "RN",
+   "ES",
+   "MG",
+   "PE",
+   "SE",
+   "PB",
+   "DF",
+   "TO",
+   "MA",
+   "CE",
+   "BA",
+   "GO",
+   "PA",
+   "PI",
+   "MT",
+   "MS",
+   "SP"
+  ],
+  "biomas": [
+   "Caatinga",
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
  },
  {
   "id": 4861,
@@ -12945,6 +14012,60 @@
   "cresce_rapido": false
  },
  {
+  "id": 9195,
+  "slug": "embirucu-da-mata",
+  "popular": "embiruçu-da-mata",
+  "cientifico": "Pseudobombax grandiflorum",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208515921/medium.jpeg",
+   "autor": "(c) Cristiane Colodel, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/208515921"
+  },
+  "estados": [
+   "SE",
+   "SP",
+   "AL",
+   "MG",
+   "SC",
+   "ES",
+   "RJ",
+   "BA"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 25.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 605053,
   "slug": "espinheira-santa",
   "popular": "espinheira-santa",
@@ -12997,6 +14118,212 @@
   "endemica": false,
   "espinhos": true,
   "cresce_rapido": false
+ },
+ {
+  "id": 639669,
+  "slug": "farinha-seca",
+  "popular": "farinha-seca",
+  "cientifico": "Pseudalbizzia niopoides",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682717222/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/682717222"
+  },
+  "estados": [
+   "AC",
+   "PA",
+   "SP",
+   "MS",
+   "SC",
+   "GO",
+   "MG",
+   "RO",
+   "MA",
+   "PI",
+   "CE",
+   "PR",
+   "MT",
+   "TO",
+   "DF",
+   "RS",
+   "RJ",
+   "BA"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 22.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 83086,
+  "slug": "faveiro-do-cerrado",
+  "popular": "faveiro-do-cerrado",
+  "cientifico": "Dimorphandra mollis",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45865803/medium.jpeg",
+   "autor": "(c) Douglas, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/45865803"
+  },
+  "estados": [
+   "RO",
+   "CE",
+   "MS",
+   "PI",
+   "PA",
+   "TO",
+   "MA",
+   "MT",
+   "SP",
+   "GO",
+   "BA",
+   "MG",
+   "DF"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 10772,
+  "slug": "goiaba-brava",
+  "popular": "goiaba-brava",
+  "cientifico": "Myrcia tomentosa",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470101660/medium.jpeg",
+   "autor": "(c) vitordematos12, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/470101660"
+  },
+  "estados": [
+   "PA",
+   "GO",
+   "MG",
+   "RO",
+   "RJ",
+   "PR",
+   "ES",
+   "RN",
+   "AL",
+   "MA",
+   "PI",
+   "TO",
+   "BA",
+   "MT",
+   "AM",
+   "AP",
+   "PE",
+   "PB",
+   "CE",
+   "SP",
+   "RR",
+   "SE",
+   "DF",
+   "MS"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 12.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
  },
  {
   "id": 4384,
@@ -13462,6 +14789,71 @@
   "cresce_rapido": false
  },
  {
+  "id": 114468,
+  "slug": "ipe-felpudo",
+  "popular": "ipê-felpudo",
+  "cientifico": "Zeyheria tuberculosa",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479411455/medium.jpeg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/479411455"
+  },
+  "estados": [
+   "RN",
+   "BA",
+   "RJ",
+   "PE",
+   "AL",
+   "MA",
+   "PI",
+   "MG",
+   "PB",
+   "ES",
+   "SP",
+   "CE",
+   "SE"
+  ],
+  "biomas": [
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 23.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 114085,
   "slug": "ipe-roxo",
   "popular": "ipê-roxo",
@@ -13838,6 +15230,69 @@
   "cresce_rapido": false
  },
  {
+  "id": 17279,
+  "slug": "lixeirinha",
+  "popular": "lixeirinha",
+  "cientifico": "Davilla elliptica",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272667911/medium.jpeg",
+   "autor": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/272667911"
+  },
+  "estados": [
+   "MT",
+   "GO",
+   "PA",
+   "PI",
+   "MA",
+   "BA",
+   "MG",
+   "SP",
+   "TO",
+   "DF"
+  ],
+  "biomas": [
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 2.5,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 14805,
   "slug": "lobeira",
   "popular": "lobeira",
@@ -14161,6 +15616,85 @@
   "endemica": true,
   "espinhos": true,
   "cresce_rapido": false
+ },
+ {
+  "id": 43266,
+  "slug": "mandiocao",
+  "popular": "mandiocão",
+  "cientifico": "Didymopanax morototoni",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278924243/medium.jpeg",
+   "autor": "(c) Lucas Kaminski, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/278924243"
+  },
+  "estados": [
+   "TO",
+   "SE",
+   "ES",
+   "MS",
+   "PR",
+   "MT",
+   "AM",
+   "PA",
+   "GO",
+   "SP",
+   "SC",
+   "AP",
+   "RJ",
+   "AL",
+   "RR",
+   "AC",
+   "BA",
+   "RO",
+   "CE",
+   "PE",
+   "MA",
+   "MG",
+   "PB",
+   "DF"
+  ],
+  "biomas": [
+   "Amazônia"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pets"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
  },
  {
   "id": 15558,
@@ -14646,7 +16180,7 @@
   "calcada_largura_min": null,
   "fauna": 4,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -14848,6 +16382,62 @@
   "cresce_rapido": true
  },
  {
+  "id": 22969,
+  "slug": "mulungu-suina",
+  "popular": "mulungu-suinã",
+  "cientifico": "Erythrina verna",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740706335/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/740706335"
+  },
+  "estados": [
+   "ES",
+   "RJ",
+   "SP",
+   "MG",
+   "AC"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 25.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
   "id": 19434,
   "slug": "muricizao",
   "popular": "muricizão",
@@ -15032,6 +16622,63 @@
   "cresce_rapido": false
  },
  {
+  "id": 25739,
+  "slug": "paineira-do-campo",
+  "popular": "paineira-do-campo",
+  "cientifico": "Eriotheca gracilipes",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723642720/medium.jpg",
+   "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/723642720"
+  },
+  "estados": [
+   "MG",
+   "DF",
+   "MT",
+   "RO",
+   "SP",
+   "GO",
+   "BA",
+   "MS"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 17.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 27559,
   "slug": "paineira-do-cerrado",
   "popular": "paineira-do-cerrado",
@@ -15080,6 +16727,57 @@
   "ameacada": null,
   "endemica": false,
   "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 1623,
+  "slug": "parodia-haselbergii",
+  "popular": "Parodia haselbergii",
+  "cientifico": "Parodia haselbergii",
+  "tipo": "cacto_suculenta",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62241305/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/62241305"
+  },
+  "estados": [
+   "RS",
+   "SC"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 0.1,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
   "cresce_rapido": false
  },
  {
@@ -15217,6 +16915,62 @@
   "cresce_rapido": false
  },
  {
+  "id": 23583,
+  "slug": "pau-de-balsa",
+  "popular": "pau-de-balsa",
+  "cientifico": "Ochroma pyramidale",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255261003/medium.jpeg",
+   "autor": "(c) Antonio Nonato, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/255261003"
+  },
+  "estados": [
+   "PA",
+   "BA",
+   "AM",
+   "ES",
+   "RJ",
+   "DF",
+   "MG",
+   "SP",
+   "AC"
+  ],
+  "biomas": [
+   "Amazônia"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 24.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 4408,
   "slug": "pau-pombo",
   "popular": "pau-pombo",
@@ -15294,6 +17048,66 @@
   "fauna": 4,
   "ameacada": null,
   "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 8795,
+  "slug": "pinha-do-brejo",
+  "popular": "pinha-do-brejo",
+  "cientifico": "Magnolia ovata",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590785318/medium.jpg",
+   "autor": "(c) Jonatan Castro Hernández, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/590785318"
+  },
+  "estados": [
+   "MT",
+   "BA",
+   "MS",
+   "TO",
+   "RJ",
+   "DF",
+   "SC",
+   "MG",
+   "ES",
+   "PR",
+   "RS",
+   "SP",
+   "GO"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": true,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -15409,6 +17223,62 @@
    4,
    5,
    6
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
+  "id": 9074,
+  "slug": "rosquinha",
+  "popular": "rosquinha",
+  "cientifico": "Helicteres sacarolha",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90524155/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/90524155"
+  },
+  "estados": [
+   "MG",
+   "MS",
+   "MT",
+   "BA",
+   "GO",
+   "TO",
+   "DF",
+   "SP"
+  ],
+  "biomas": [
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 2.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   12
   ],
   "calcada_fio_ok": false,
   "calcada_largura_min": null,
@@ -15646,6 +17516,69 @@
   "cresce_rapido": false
  },
  {
+  "id": 29842,
+  "slug": "sucupira-branca",
+  "popular": "sucupira-branca",
+  "cientifico": "Pterodon emarginatus",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135326070/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/135326070"
+  },
+  "estados": [
+   "PI",
+   "MA",
+   "RO",
+   "SP",
+   "MT",
+   "MS",
+   "TO",
+   "MG",
+   "DF",
+   "GO",
+   "BA",
+   "CE"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 16.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 23548,
   "slug": "sumauma",
   "popular": "sumaúma",
@@ -15702,6 +17635,78 @@
   "ameacada": null,
   "endemica": false,
   "espinhos": true,
+  "cresce_rapido": true
+ },
+ {
+  "id": 17458,
+  "slug": "tapia",
+  "popular": "tapiá",
+  "cientifico": "Alchornea triplinervia",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/medium.jpg",
+   "autor": "(c) Marcelo Venturi, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/606704755"
+  },
+  "estados": [
+   "SC",
+   "ES",
+   "RR",
+   "AM",
+   "MG",
+   "RO",
+   "MS",
+   "MT",
+   "GO",
+   "RJ",
+   "PR",
+   "BA",
+   "AC",
+   "RS",
+   "SP",
+   "PE"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
   "cresce_rapido": true
  },
  {
@@ -15947,6 +17952,137 @@
   "cresce_rapido": true
  },
  {
+  "id": 14057,
+  "slug": "veludo-branco",
+  "popular": "veludo-branco",
+  "cientifico": "Guettarda viburnoides",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627401468/medium.jpg",
+   "autor": "(c) Suzana Ehlin Martins, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/627401468"
+  },
+  "estados": [
+   "GO",
+   "PE",
+   "PA",
+   "TO",
+   "MT",
+   "PI",
+   "RJ",
+   "RN",
+   "AP",
+   "PR",
+   "MG",
+   "AL",
+   "ES",
+   "CE",
+   "DF",
+   "BA",
+   "MS",
+   "RS",
+   "PB",
+   "SE",
+   "MA",
+   "SP"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 12.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": false,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": true,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 6468,
+  "slug": "vriesea-friburgensis",
+  "popular": "Vriesea friburgensis",
+  "cientifico": "Vriesea friburgensis",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610518605/medium.jpg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/610518605"
+  },
+  "estados": [
+   "BA",
+   "RS",
+   "MG",
+   "SP",
+   "PR",
+   "ES",
+   "SC",
+   "PE",
+   "RJ"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": null,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 4,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 15737,
   "slug": "acuma",
   "popular": "acumã",
@@ -16004,7 +18140,7 @@
   "calcada_largura_min": null,
   "fauna": 3,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -16369,6 +18505,64 @@
   "endemica": true,
   "espinhos": false,
   "cresce_rapido": false
+ },
+ {
+  "id": 117069,
+  "slug": "araticum-cagao",
+  "popular": "araticum-cagão",
+  "cientifico": "Annona cacans",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251860678/medium.jpeg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/251860678"
+  },
+  "estados": [
+   "PE",
+   "ES",
+   "MG",
+   "RJ",
+   "AL",
+   "PR",
+   "BA",
+   "RS",
+   "SP",
+   "SC",
+   "MS"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": false,
+  "aves": true,
+  "beija_flor": false,
+  "outras_aves": true,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 3,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
  },
  {
   "id": 110263,
@@ -17938,7 +20132,7 @@
   "beija_flor": false,
   "outras_aves": false,
   "borboletas": true,
-  "pets_sem_relatos": true,
+  "pets_sem_relatos": false,
   "cuidado": [],
   "flor": [
    1,
@@ -17954,6 +20148,83 @@
   "calcada_largura_min": null,
   "fauna": 3,
   "ameacada": "EN",
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 9992,
+  "slug": "cedro-cheiroso",
+  "popular": "cedro-cheiroso",
+  "cientifico": "Cedrela odorata",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31628062/medium.jpeg",
+   "autor": "(c) Tereso Hernández Morales, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/31628062"
+  },
+  "estados": [
+   "PE",
+   "AL",
+   "SE",
+   "RJ",
+   "DF",
+   "SP",
+   "PB",
+   "AC",
+   "PA",
+   "RO",
+   "MG",
+   "BA",
+   "SC",
+   "AP",
+   "MS",
+   "ES",
+   "MT",
+   "GO",
+   "PR",
+   "CE",
+   "AM",
+   "MA"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 35.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 3,
+  "ameacada": "VU",
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
@@ -18162,6 +20433,63 @@
   "cresce_rapido": false
  },
  {
+  "id": 10823,
+  "slug": "craveiro",
+  "popular": "craveiro",
+  "cientifico": "Pimenta pseudocaryophyllus",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656585420/medium.jpg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/656585420"
+  },
+  "estados": [
+   "MS",
+   "DF",
+   "BA",
+   "ES",
+   "SC",
+   "RJ",
+   "PR",
+   "MG",
+   "SP",
+   "RS",
+   "GO"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 10.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": true,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 3,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 22954,
   "slug": "cumaru-verdadeiro",
   "popular": "cumaru-verdadeiro",
@@ -18330,6 +20658,87 @@
   "ameacada": null,
   "endemica": false,
   "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 83449,
+  "slug": "dormideira",
+  "popular": "dormideira",
+  "cientifico": "Mimosa pudica",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484566583/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/484566583"
+  },
+  "estados": [
+   "RJ",
+   "SE",
+   "CE",
+   "PR",
+   "SP",
+   "SC",
+   "AC",
+   "RO",
+   "AP",
+   "PB",
+   "MT",
+   "GO",
+   "AM",
+   "MS",
+   "PI",
+   "MA",
+   "RS",
+   "AL",
+   "BA",
+   "TO",
+   "PE",
+   "MG",
+   "ES",
+   "PA",
+   "RR"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 0.5,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 3,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
   "cresce_rapido": false
  },
  {
@@ -18575,7 +20984,7 @@
   "calcada_largura_min": null,
   "fauna": 3,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -20530,6 +22939,59 @@
   "cresce_rapido": false
  },
  {
+  "id": 30436,
+  "slug": "murici-de-ema",
+  "popular": "murici-de-ema",
+  "cientifico": "Byrsonima basiloba",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349007822/medium.jpeg",
+   "autor": "(c) João Arthur Rabello, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/349007822"
+  },
+  "estados": [
+   "BA",
+   "DF",
+   "GO",
+   "MG",
+   "TO",
+   "SP",
+   "MS"
+  ],
+  "biomas": [
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 10.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 3.0,
+  "fauna": 3,
+  "ameacada": null,
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 110709,
   "slug": "pacova",
   "popular": "pacová",
@@ -20739,6 +23201,62 @@
   ],
   "calcada_fio_ok": false,
   "calcada_largura_min": null,
+  "fauna": 3,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 4530,
+  "slug": "peroba-rosa",
+  "popular": "peroba-rosa",
+  "cientifico": "Aspidosperma polyneuron",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35762637/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/35762637"
+  },
+  "estados": [
+   "ES",
+   "BA",
+   "RJ",
+   "RN",
+   "MS",
+   "PR",
+   "MG",
+   "GO",
+   "SP"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
   "fauna": 3,
   "ameacada": null,
   "endemica": false,
@@ -21098,7 +23616,7 @@
   "calcada_largura_min": null,
   "fauna": 3,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -21556,7 +24074,7 @@
   "calcada_largura_min": null,
   "fauna": 3,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -21853,6 +24371,62 @@
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 14056,
+  "slug": "veludinho",
+  "popular": "veludinho",
+  "cientifico": "Guettarda uruguensis",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334864626/medium.jpeg",
+   "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/334864626"
+  },
+  "estados": [
+   "SC",
+   "BA",
+   "RS",
+   "MS",
+   "SP",
+   "MG",
+   "PR"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 7.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 3,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
  },
  {
   "id": 17964,
@@ -22316,6 +24890,116 @@
   "cresce_rapido": false
  },
  {
+  "id": 29512,
+  "slug": "arariba",
+  "popular": "araribá",
+  "cientifico": "Centrolobium tomentosum",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355062966/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/355062966"
+  },
+  "estados": [
+   "BA",
+   "DF",
+   "SP",
+   "ES",
+   "RJ",
+   "MG",
+   "MT",
+   "GO",
+   "PR"
+  ],
+  "biomas": [
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 22.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": true,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 4397,
+  "slug": "aroeira-cinzenta",
+  "popular": "aroeira-cinzenta",
+  "cientifico": "Schinus lentiscifolia",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586819851/medium.jpg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/586819851"
+  },
+  "estados": [
+   "RS",
+   "SC",
+   "PR"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 8.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas",
+   "pets"
+  ],
+  "flor": [
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 22967,
   "slug": "assacurana",
   "popular": "assacurana",
@@ -22369,6 +25053,69 @@
   "endemica": false,
   "espinhos": true,
   "cresce_rapido": true
+ },
+ {
+  "id": 9095,
+  "slug": "acoita-cavalo-graudo",
+  "popular": "açoita-cavalo-graúdo",
+  "cientifico": "Luehea grandiflora",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317781530/medium.jpeg",
+   "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/317781530"
+  },
+  "estados": [
+   "ES",
+   "GO",
+   "PI",
+   "MG",
+   "PR",
+   "BA",
+   "PA",
+   "MT",
+   "MS",
+   "TO",
+   "SC",
+   "RJ",
+   "MA",
+   "CE",
+   "DF",
+   "SP"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   5,
+   6,
+   7
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
  },
  {
   "id": 8097,
@@ -22471,7 +25218,7 @@
   "calcada_largura_min": null,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
  },
@@ -22806,6 +25553,59 @@
   "cresce_rapido": false
  },
  {
+  "id": 100978,
+  "slug": "bracatinga",
+  "popular": "bracatinga",
+  "cientifico": "Mimosa scabrella",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316927372/medium.jpeg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/316927372"
+  },
+  "estados": [
+   "RJ",
+   "SC",
+   "SP",
+   "RS",
+   "MG",
+   "PR"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 18.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 6368,
   "slug": "bromelia-cabecinha",
   "popular": "bromélia-cabecinha",
@@ -23079,6 +25879,59 @@
   "endemica": true,
   "espinhos": false,
   "cresce_rapido": false
+ },
+ {
+  "id": 114267,
+  "slug": "caixeta",
+  "popular": "caixeta",
+  "cientifico": "Tabebuia cassinoides",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588363951/medium.jpg",
+   "autor": "(c) Ana Carolina Carmona, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/588363951"
+  },
+  "estados": [
+   "ES",
+   "MG",
+   "RJ",
+   "SP"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 12.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": "VU",
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": true
  },
  {
   "id": 23631,
@@ -23606,6 +26459,72 @@
   "cresce_rapido": false
  },
  {
+  "id": 114215,
+  "slug": "caroba-branca",
+  "popular": "caroba-branca",
+  "cientifico": "Sparattosperma leucanthum",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604167795/medium.jpg",
+   "autor": "(c) Gabriel Jovêncio Ribeiro, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/604167795"
+  },
+  "estados": [
+   "AC",
+   "DF",
+   "RO",
+   "MT",
+   "RJ",
+   "BA",
+   "MG",
+   "CE",
+   "ES",
+   "GO",
+   "AM",
+   "TO",
+   "PE",
+   "SP",
+   "MS",
+   "PA"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 16.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 114174,
   "slug": "carobinha",
   "popular": "carobinha",
@@ -23650,7 +26569,7 @@
   "calcada_largura_min": 3.0,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
  },
@@ -23882,9 +26801,60 @@
   "calcada_largura_min": 3.0,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 605752,
+  "slug": "catingueira-rasteira",
+  "popular": "catingueira-rasteira",
+  "cientifico": "Cenostigma microphyllum",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416306608/medium.jpeg",
+   "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/416306608"
+  },
+  "estados": [
+   "PE",
+   "PI",
+   "BA"
+  ],
+  "biomas": [
+   "Caatinga"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 3.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
  },
  {
   "id": 11338,
@@ -23931,7 +26901,7 @@
   "calcada_largura_min": null,
   "fauna": 2,
   "ameacada": "VU",
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -24493,6 +27463,59 @@
   "cresce_rapido": false
  },
  {
+  "id": 108426,
+  "slug": "cruzeiro",
+  "popular": "cruzeiro",
+  "cientifico": "Colletia paradoxa",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184708493/medium.jpeg",
+   "autor": "(c) Sergio Olalde, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/184708493"
+  },
+  "estados": [
+   "SC",
+   "RS",
+   "PR"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 4.0,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": "EN",
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
   "id": 29808,
   "slug": "cunha-da-flor-vermelha",
   "popular": "cunhã-da-flor-vermelha",
@@ -24553,7 +27576,7 @@
   "calcada_largura_min": null,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -24764,6 +27787,61 @@
   "fauna": 2,
   "ameacada": null,
   "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
+  "id": 15040,
+  "slug": "embauba-prateada",
+  "popular": "embaúba-prateada",
+  "cientifico": "Cecropia hololeuca",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127425712/medium.jpeg",
+   "autor": "(c) Diogo Luiz, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/127425712"
+  },
+  "estados": [
+   "BA",
+   "MG",
+   "SP",
+   "ES",
+   "RJ"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 14.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": true,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": true,
   "espinhos": false,
   "cresce_rapido": true
  },
@@ -25630,6 +28708,72 @@
   "cresce_rapido": false
  },
  {
+  "id": 603381,
+  "slug": "flor-de-quaresma",
+  "popular": "flor-de-quaresma",
+  "cientifico": "Chaetogastra gracilis",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172599098/medium.jpeg",
+   "autor": "(c) Edson Luis Fabro Gasperin, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/172599098"
+  },
+  "estados": [
+   "RJ",
+   "MG",
+   "MT",
+   "PR",
+   "RS",
+   "DF",
+   "MS",
+   "GO",
+   "SC",
+   "SP"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 1.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 16765,
   "slug": "fruta-de-ema",
   "popular": "fruta-de-ema",
@@ -25685,6 +28829,82 @@
   "calcada_largura_min": 3.0,
   "fauna": 2,
   "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 22796,
+  "slug": "garapa",
+  "popular": "garapa",
+  "cientifico": "Apuleia leiocarpa",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255156924/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/255156924"
+  },
+  "estados": [
+   "SP",
+   "MA",
+   "DF",
+   "RR",
+   "PB",
+   "PR",
+   "PI",
+   "CE",
+   "TO",
+   "PA",
+   "SE",
+   "RN",
+   "MS",
+   "AL",
+   "GO",
+   "AM",
+   "SC",
+   "RJ",
+   "BA",
+   "RO",
+   "MT",
+   "ES",
+   "RS",
+   "MG",
+   "AC",
+   "PE"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 35.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": "VU",
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
@@ -26123,6 +29343,58 @@
   "cresce_rapido": false
  },
  {
+  "id": 114069,
+  "slug": "ipe-amarelo-da-serra",
+  "popular": "ipê-amarelo-da-serra",
+  "cientifico": "Handroanthus albus",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248472519/medium.jpg",
+   "autor": "(c) André Ambrozio, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/248472519"
+  },
+  "estados": [
+   "RS",
+   "RJ",
+   "PR",
+   "MG",
+   "SP",
+   "SC"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 114098,
   "slug": "ipe-amarelo-do-brejo",
   "popular": "ipê-amarelo-do-brejo",
@@ -26316,6 +29588,68 @@
   "ameacada": null,
   "endemica": false,
   "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 22914,
+  "slug": "jacaranda-do-cerrado",
+  "popular": "jacarandá-do-cerrado",
+  "cientifico": "Dalbergia miscolobium",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295302320/medium.jpeg",
+   "autor": "(c) João Arthur Rabello, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/295302320"
+  },
+  "estados": [
+   "CE",
+   "MA",
+   "TO",
+   "BA",
+   "PR",
+   "MT",
+   "SP",
+   "RO",
+   "DF",
+   "MS",
+   "PI",
+   "MG",
+   "GO"
+  ],
+  "biomas": [
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 16.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
   "cresce_rapido": false
  },
  {
@@ -26854,6 +30188,63 @@
   "cresce_rapido": true
  },
  {
+  "id": 26428,
+  "slug": "lingua-de-tucano",
+  "popular": "língua-de-tucano",
+  "cientifico": "Eryngium pristis",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585839168/medium.jpg",
+   "autor": "(c) André Nogueira Thomas, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/585839168"
+  },
+  "estados": [
+   "SC",
+   "SP",
+   "MS",
+   "MT",
+   "RS",
+   "TO",
+   "PR",
+   "MG",
+   "GO"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 0.5,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
   "id": 33917,
   "slug": "lirio-da-paz",
   "popular": "lírio-da-paz",
@@ -27232,6 +30623,59 @@
   "cresce_rapido": true
  },
  {
+  "id": 6832,
+  "slug": "mangue-formiga",
+  "popular": "mangue-formiga",
+  "cientifico": "Clusia criuva",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140964069/medium.jpeg",
+   "autor": "(c) Victor Farjalla Pontes, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/140964069"
+  },
+  "estados": [],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 10.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas",
+   "pets"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 20255,
   "slug": "maracuja-melao",
   "popular": "maracujá-melão",
@@ -27468,7 +30912,7 @@
   "calcada_largura_min": null,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -27739,6 +31183,56 @@
   "calcada_largura_min": null,
   "fauna": 2,
   "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 29802,
+  "slug": "olho-de-cabra",
+  "popular": "olho-de-cabra",
+  "cientifico": "Ormosia arborea",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593803977/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/593803977"
+  },
+  "estados": [],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas",
+   "pets"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
   "endemica": true,
   "espinhos": false,
   "cresce_rapido": false
@@ -27924,7 +31418,7 @@
   "calcada_largura_min": null,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -28654,6 +32148,82 @@
   "cresce_rapido": false
  },
  {
+  "id": 26058,
+  "slug": "pessegueiro-bravo",
+  "popular": "pessegueiro-bravo",
+  "cientifico": "Prunus myrtifolia",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279208869/medium.jpg",
+   "autor": "(c) João Vitor Oliveira de Souza, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/279208869"
+  },
+  "estados": [
+   "RS",
+   "RO",
+   "AM",
+   "AC",
+   "SP",
+   "PR",
+   "MG",
+   "BA",
+   "CE",
+   "MS",
+   "PA",
+   "ES",
+   "SC",
+   "AP",
+   "GO",
+   "MT",
+   "PE",
+   "RJ",
+   "DF"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pets"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 14612,
   "slug": "petunia-da-praia",
   "popular": "petúnia-da-praia",
@@ -28895,7 +32465,7 @@
   "calcada_largura_min": 5.0,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -29510,6 +33080,60 @@
   "cresce_rapido": true
  },
  {
+  "id": 106848,
+  "slug": "sanquesia",
+  "popular": "sanquésia",
+  "cientifico": "Sanchezia oblonga",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608958555/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/608958555"
+  },
+  "estados": [
+   "AM"
+  ],
+  "biomas": [
+   "Amazônia"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 3.0,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": false,
+  "aves": true,
+  "beija_flor": true,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 38563,
   "slug": "sarandi",
   "popular": "sarandi",
@@ -29919,6 +33543,74 @@
   "cresce_rapido": false
  },
  {
+  "id": 82785,
+  "slug": "sao-joao-preto",
+  "popular": "são-joão-preto",
+  "cientifico": "Cassia ferruginea",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103260429/medium.jpg",
+   "autor": "(c) Reinaldo de Oliveira Elias, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/103260429"
+  },
+  "estados": [
+   "PR",
+   "BA",
+   "TO",
+   "RS",
+   "PI",
+   "MA",
+   "RO",
+   "PB",
+   "AL",
+   "ES",
+   "MT",
+   "PE",
+   "DF",
+   "SE",
+   "RJ",
+   "MG",
+   "SP",
+   "CE",
+   "PA",
+   "GO"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 83156,
   "slug": "tamboril-do-cerrado",
   "popular": "tamboril-do-cerrado",
@@ -29974,7 +33666,72 @@
   "calcada_largura_min": 3.0,
   "fauna": 2,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 20906,
+  "slug": "tingui",
+  "popular": "tingui",
+  "cientifico": "Magonia pubescens",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637617536/medium.jpg",
+   "autor": "(c) André Ribeiro Cardoso, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/637617536"
+  },
+  "estados": [
+   "RO",
+   "CE",
+   "GO",
+   "BA",
+   "PI",
+   "DF",
+   "TO",
+   "MS",
+   "MG",
+   "MT",
+   "MA",
+   "SP"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -30243,6 +34000,137 @@
   "cresce_rapido": false
  },
  {
+  "id": 83636,
+  "slug": "vinhatico",
+  "popular": "vinhático",
+  "cientifico": "Plathymenia reticulata",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245469872/medium.jpeg",
+   "autor": "(c) Augusto Guerrante, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/245469872"
+  },
+  "estados": [
+   "PA",
+   "MG",
+   "PI",
+   "BA",
+   "DF",
+   "RJ",
+   "GO",
+   "MS",
+   "SP",
+   "TO",
+   "MA",
+   "MT",
+   "ES",
+   "CE",
+   "PR"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 20.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 23111,
+  "slug": "visgueiro",
+  "popular": "visgueiro",
+  "cientifico": "Parkia pendula",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505654400/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/505654400"
+  },
+  "estados": [
+   "PB",
+   "MA",
+   "TO",
+   "AL",
+   "RO",
+   "CE",
+   "PE",
+   "AC",
+   "BA",
+   "RR",
+   "AM",
+   "SE",
+   "PA",
+   "PI",
+   "AP",
+   "ES",
+   "MT"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": true,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 2,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 24053,
   "slug": "vitoria-regia",
   "popular": "vitória-régia",
@@ -30463,6 +34351,54 @@
   "cresce_rapido": false
  },
  {
+  "id": 36397,
+  "slug": "alho-macho",
+  "popular": "alho-macho",
+  "cientifico": "Sisyrinchium platense",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155475479/medium.jpg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/155475479"
+  },
+  "estados": [
+   "RS",
+   "SC",
+   "GO",
+   "PR"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": null,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 1,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 4510,
   "slug": "allamanda-schottii",
   "popular": "Allamanda schottii",
@@ -30512,7 +34448,7 @@
   "calcada_largura_min": null,
   "fauna": 1,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": true,
   "cresce_rapido": false
  },
@@ -31508,7 +35444,7 @@
   "calcada_largura_min": null,
   "fauna": 1,
   "ameacada": "VU",
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -31891,6 +35827,58 @@
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
+ },
+ {
+  "id": 5742,
+  "slug": "espinho-de-sao-joao",
+  "popular": "espinho-de-são-joão",
+  "cientifico": "Berberis laurina",
+  "tipo": "arbusto",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483341288/medium.jpeg",
+   "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/483341288"
+  },
+  "estados": [
+   "PR",
+   "MG",
+   "SC",
+   "RJ",
+   "SP",
+   "RS"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 3.0,
+  "vaso_ou_chao": "ambos",
+  "frutifera": true,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 1,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": true
  },
  {
   "id": 15184,
@@ -32344,7 +36332,7 @@
   "calcada_largura_min": 3.0,
   "fauna": 1,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -32518,6 +36506,59 @@
   "ameacada": null,
   "endemica": true,
   "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 10804,
+  "slug": "murtilho",
+  "popular": "murtilho",
+  "cientifico": "Myrrhinium atropurpureum",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324551620/medium.jpeg",
+   "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/324551620"
+  },
+  "estados": [
+   "SC",
+   "ES",
+   "RS",
+   "PR",
+   "SP",
+   "RJ"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 10.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 1,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
   "cresce_rapido": false
  },
  {
@@ -32796,6 +36837,67 @@
   "endemica": true,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 343,
+  "slug": "pau-marfim",
+  "popular": "pau-marfim",
+  "cientifico": "Balfourodendron riedelianum",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107726152/medium.jpeg",
+   "autor": "(c) E. Goossen, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/107726152"
+  },
+  "estados": [
+   "MS",
+   "RS",
+   "SP",
+   "PR",
+   "SC",
+   "MG",
+   "RJ",
+   "ES"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 30.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": true,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 1,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
  },
  {
   "id": 15551,
@@ -33090,6 +37192,63 @@
   "cresce_rapido": false
  },
  {
+  "id": 10466,
+  "slug": "pessego-do-mato",
+  "popular": "pêssego-do-mato",
+  "cientifico": "Eugenia myrcianthes",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/medium.jpg",
+   "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/351880879"
+  },
+  "estados": [
+   "GO",
+   "MG",
+   "SC",
+   "DF",
+   "MS",
+   "PR",
+   "SP",
+   "RS",
+   "BA"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 15.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": 5.0,
+  "fauna": 1,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 22740,
   "slug": "sacha-inchi",
   "popular": "sacha-inchi",
@@ -33132,6 +37291,51 @@
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 14401,
+  "slug": "sombra-de-touro",
+  "popular": "sombra-de-touro",
+  "cientifico": "Acanthosyris spinescens",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774400425/medium.jpg",
+   "autor": "(c) Pablo G. Fernández-Santiago, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/774400425"
+  },
+  "estados": [
+   "PR",
+   "RS"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 10.0,
+  "vaso_ou_chao": null,
+  "frutifera": true,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 1,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
  },
  {
   "id": 15563,
@@ -34316,6 +38520,62 @@
   "cresce_rapido": true
  },
  {
+  "id": 12444,
+  "slug": "azedinha-de-flor-vermelha",
+  "popular": "azedinha-de-flor-vermelha",
+  "cientifico": "Oxalis articulata",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424561540/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/424561540"
+  },
+  "estados": [
+   "SC",
+   "PR",
+   "RS"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 0.3,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas",
+   "pets"
+  ],
+  "flor": [
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 7003,
   "slug": "azulzinha",
   "popular": "azulzinha",
@@ -35022,6 +39282,52 @@
    3,
    4,
    5
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": true,
+  "cresce_rapido": false
+ },
+ {
+  "id": 34088,
+  "slug": "buriti-palito",
+  "popular": "buriti-palito",
+  "cientifico": "Trithrinax brasiliensis",
+  "tipo": "palmeira",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413985939/medium.jpeg",
+   "autor": "no rights reserved",
+   "licenca": "cc0",
+   "origem": "https://www.inaturalist.org/photos/413985939"
+  },
+  "estados": [
+   "RS"
+  ],
+  "biomas": [
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 6.5,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   9,
+   10,
+   11
   ],
   "calcada_fio_ok": false,
   "calcada_largura_min": null,
@@ -36089,6 +40395,61 @@
   "cresce_rapido": false
  },
  {
+  "id": 122277,
+  "slug": "chita",
+  "popular": "chita",
+  "cientifico": "Gomesa uniflora",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656599492/medium.jpg",
+   "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/656599492"
+  },
+  "estados": [
+   "BA",
+   "MG",
+   "SC",
+   "SP",
+   "PR",
+   "ES",
+   "RS",
+   "RJ"
+  ],
+  "biomas": [
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": 0.3,
+  "vaso_ou_chao": "vaso",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   8,
+   9,
+   10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 819,
   "slug": "chupa-ferro",
   "popular": "chupa-ferro",
@@ -36149,6 +40510,59 @@
   "cresce_rapido": false
  },
  {
+  "id": 7506,
+  "slug": "chuveirinho",
+  "popular": "chuveirinho",
+  "cientifico": "Actinocephalus bongardii",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41220227/medium.jpg",
+   "autor": "(c) william_hoyer, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/41220227"
+  },
+  "estados": [
+   "PI",
+   "BA",
+   "MA",
+   "GO",
+   "TO",
+   "MG",
+   "SP",
+   "DF"
+  ],
+  "biomas": [
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 2.0,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   5,
+   6,
+   7
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 113523,
   "slug": "cipo-alho",
   "popular": "cipó-alho",
@@ -36188,6 +40602,71 @@
    8,
    9,
    10,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 113373,
+  "slug": "cipo-neve",
+  "popular": "cipó-neve",
+  "cientifico": "Fridericia florida",
+  "tipo": "trepadeira",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259401758/medium.jpg",
+   "autor": "(c) B. Phalan, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/259401758"
+  },
+  "estados": [
+   "MS",
+   "RR",
+   "MG",
+   "AP",
+   "PR",
+   "TO",
+   "AC",
+   "DF",
+   "ES",
+   "AM",
+   "MT",
+   "MA",
+   "SP",
+   "BA",
+   "PI",
+   "PA",
+   "RO",
+   "GO"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": null,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   7,
    11
   ],
   "calcada_fio_ok": false,
@@ -36556,6 +41035,79 @@
   "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 13886,
+  "slug": "erva-de-corococho",
+  "popular": "erva-de-corocochó",
+  "cientifico": "Coccocypselum lanceolatum",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368565278/medium.jpeg",
+   "autor": "(c) Bruno Siqueira, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/368565278"
+  },
+  "estados": [
+   "DF",
+   "GO",
+   "PR",
+   "TO",
+   "BA",
+   "MT",
+   "CE",
+   "PE",
+   "SP",
+   "RJ",
+   "PI",
+   "ES",
+   "MG",
+   "AL",
+   "SC",
+   "RS",
+   "MS"
+  ],
+  "biomas": [
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": null,
+  "vaso_ou_chao": "ambos",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
  },
  {
   "id": 12686,
@@ -37231,7 +41783,7 @@
   "calcada_largura_min": null,
   "fauna": 0,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -37602,6 +42154,60 @@
   "cresce_rapido": true
  },
  {
+  "id": 33503,
+  "slug": "hippeastrum-morelianum",
+  "popular": "Hippeastrum morelianum",
+  "cientifico": "Hippeastrum morelianum",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246769252/medium.jpeg",
+   "autor": "(c) Ronald Péret, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/246769252"
+  },
+  "estados": [
+   "SP",
+   "ES",
+   "MG",
+   "RJ"
+  ],
+  "biomas": [
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": null,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas",
+   "pets"
+  ],
+  "flor": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": "VU",
+  "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 15710,
   "slug": "jacitara",
   "popular": "jacitara",
@@ -37907,6 +42513,106 @@
   "cresce_rapido": false
  },
  {
+  "id": 23607,
+  "slug": "manduvi",
+  "popular": "manduvi",
+  "cientifico": "Sterculia apetala",
+  "tipo": "arvore",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458787213/medium.jpeg",
+   "autor": "(c) Anthony Batista, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/458787213"
+  },
+  "estados": [
+   "GO",
+   "PA",
+   "AC",
+   "AM"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Cerrado"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 25.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pessoas"
+  ],
+  "flor": [
+   7,
+   8
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
+  "id": 129315,
+  "slug": "margarida-do-banhado",
+  "popular": "margarida-do-banhado",
+  "cientifico": "Senecio bonariensis",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38541391/medium.jpg",
+   "autor": "(c) Edson Luis Fabro Gasperin, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/38541391"
+  },
+  "estados": [
+   "PR",
+   "RS",
+   "RJ",
+   "SC"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 2.0,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pets"
+  ],
+  "flor": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
   "id": 8049,
   "slug": "marupazinho",
   "popular": "marupazinho",
@@ -38153,7 +42859,7 @@
   "calcada_largura_min": null,
   "fauna": 0,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -38563,7 +43269,7 @@
   "calcada_largura_min": null,
   "fauna": 0,
   "ameacada": null,
-  "endemica": true,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": true
  },
@@ -38785,6 +43491,78 @@
   "cresce_rapido": true
  },
  {
+  "id": 32349,
+  "slug": "rabo-de-lobo",
+  "popular": "rabo-de-lobo",
+  "cientifico": "Schizachyrium microstachyum",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243977502/medium.jpeg",
+   "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/243977502"
+  },
+  "estados": [
+   "RJ",
+   "ES",
+   "MT",
+   "MA",
+   "BA",
+   "AM",
+   "MG",
+   "SC",
+   "RS",
+   "TO",
+   "PR",
+   "DF",
+   "MS",
+   "PA",
+   "SP",
+   "PE",
+   "GO"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": 1.5,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": true
+ },
+ {
   "id": 31789,
   "slug": "rainha-do-cerrado",
   "popular": "rainha-do-cerrado",
@@ -38882,6 +43660,55 @@
   "fauna": 0,
   "ameacada": "VU",
   "endemica": true,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 115593,
+  "slug": "salvinia",
+  "popular": "salvínia",
+  "cientifico": "Salvinia biloba",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330052112/medium.jpeg",
+   "autor": "(c) Pablo Bombín, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/330052112"
+  },
+  "estados": [
+   "MS",
+   "RJ",
+   "ES",
+   "SC",
+   "MG",
+   "RS",
+   "MT",
+   "PR"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa",
+   "Pantanal"
+  ],
+  "luz": [
+   "sol_pleno"
+  ],
+  "porte_m": null,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": null,
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
   "espinhos": false,
   "cresce_rapido": false
  },
@@ -39330,6 +44157,128 @@
   "endemica": true,
   "espinhos": false,
   "cresce_rapido": true
+ },
+ {
+  "id": 126860,
+  "slug": "trapoerabarana",
+  "popular": "trapoerabarana",
+  "cientifico": "Tradescantia zanonia",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273302465/medium.jpeg",
+   "autor": "(c) Patrícia Mees, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/273302465"
+  },
+  "estados": [
+   "AC",
+   "PE",
+   "MG",
+   "SE",
+   "SC",
+   "BA",
+   "PR",
+   "AM",
+   "AL",
+   "PB",
+   "RN",
+   "ES",
+   "SP",
+   "CE",
+   "RJ",
+   "MS",
+   "RS"
+  ],
+  "biomas": [
+   "Amazônia",
+   "Caatinga",
+   "Cerrado",
+   "Mata Atlântica"
+  ],
+  "luz": [
+   "meia_sombra"
+  ],
+  "porte_m": 0.6,
+  "vaso_ou_chao": "chao",
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": false,
+  "cuidado": [
+   "pets"
+  ],
+  "flor": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
+ },
+ {
+  "id": 36816,
+  "slug": "talia-purpura",
+  "popular": "tália-púrpura",
+  "cientifico": "Thalia multiflora",
+  "tipo": "erva",
+  "foto": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174591560/medium.jpeg",
+   "autor": "(c) Rafael Tosi, some rights reserved (CC BY)",
+   "licenca": "cc-by",
+   "origem": "https://www.inaturalist.org/photos/174591560"
+  },
+  "estados": [
+   "RS"
+  ],
+  "biomas": [
+   "Mata Atlântica",
+   "Pampa"
+  ],
+  "luz": [
+   "sol_pleno",
+   "meia_sombra"
+  ],
+  "porte_m": 1.5,
+  "vaso_ou_chao": null,
+  "frutifera": null,
+  "abelhas": false,
+  "aves": false,
+  "beija_flor": false,
+  "outras_aves": false,
+  "borboletas": false,
+  "pets_sem_relatos": true,
+  "cuidado": [],
+  "flor": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "calcada_fio_ok": false,
+  "calcada_largura_min": null,
+  "fauna": 0,
+  "ameacada": null,
+  "endemica": false,
+  "espinhos": false,
+  "cresce_rapido": false
  },
  {
   "id": 24620,

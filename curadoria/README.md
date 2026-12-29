@@ -6,6 +6,7 @@ Cada ficha em `fichas/` é um JSON validado por `nativas/ficha.py`. **As regras 
 1. Uma pessoa ou agente pesquisa com `prompts/pesquisa.md` e escreve `fichas/<slug>.json`.
 2. Outra, que não viu a pesquisa, revisa com `prompts/revisao.md`.
 3. `python scripts/validar_fichas.py` tem de dar `ok`.
+4. `python scripts/guardar_fontes.py --ids …` guarda a cópia das fontes novas, e `python scripts/conferir_endemismo.py` confere no Kew quem "só existe no Brasil".
 
 **Completar ou corrigir fichas, em lote**
 1. Pesquisa: `prompts/pesquisa.md` (ou `prompts/manuais.md`, para manual de cidade) gera `completar/<lote>.json`.

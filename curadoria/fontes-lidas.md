@@ -8,6 +8,7 @@ Situação em 29/12/2026. **Ler uma fonte para fazer uma ficha não esgota a fon
 | Flora e Funga do Brasil | O catálogo todo: nomes, sinônimos, estados, biomas |
 | Lista nacional de ameaçadas (Portaria 1.783/2026) | Todas as espécies, em `pesquisa/ameacadas.csv` |
 | Registro Nacional de Cultivares | Todos os nomes populares de nativas |
+| World Checklist of Vascular Plants, do Kew | Só a distribuição das plantas com ficha que a Flora dá como só do Brasil, em `pesquisa/endemismo.json`. O resto do catálogo não foi conferido: as páginas de espécie sem ficha seguem a Flora |
 | WebAmbiente, da Embrapa | As 784 espécies: nomes em `pesquisa/nomes-webambiente.json`; sombra, crescimento, porte, flor, fruto e polinização em `pesquisa/webambiente.json` |
 
 ## O que está só indexado
@@ -28,7 +29,9 @@ Os documentos que mais têm planta sem ficha, em ordem:
 - **Banco HOSTS** e os outros sites que recusam acesso (REGRAS.md, 13).
 
 ## A fila das próximas fichas
-`pesquisa/fila-fichas.csv` traz toda espécie sem ficha citada em documento de cultivo, com a coluna `motivo`: pronta para pesquisar, ou o que falta (foto, luz, altura). "Pronta" quer dizer que há onde procurar, não que a ficha vai fechar.
+`pesquisa/fila-fichas.csv` traz toda espécie sem ficha citada em documento de cultivo, com a coluna `motivo`: pronta para pesquisar, ou o que falta (foto, luz, altura). "Pronta" quer dizer que há onde procurar, não que a ficha vai fechar. Todas já tiveram a foto procurada no iNaturalist em 29/12/2026: "sem foto livre" só muda se alguém publicar uma.
+
+As já escolhidas em todas as fontes estão em `selecao9/especies.yaml`, com o motivo das que não entraram. Ficha que existe mas não aparece no site tem o que falta em `revisao_notas`.
 
 ## Para continuar
 1. Fonte nova: guarde a cópia (`scripts/guardar_fontes.py`), passe o texto para `<id>.txt` com as páginas marcadas e rode `scripts/indice_fontes.py`.

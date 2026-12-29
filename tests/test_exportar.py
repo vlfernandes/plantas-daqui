@@ -11,6 +11,7 @@ from nativas.ficha import Alerta, Campo, Ficha, Variedade, carregar_fontes, pass
 from nativas.flora import Especie
 from tests.conftest import FIX
 
+RAIZ = Path(__file__).resolve().parent.parent
 FONTES = carregar_fontes(FIX / "fontes.yaml")
 ESPECIE = Especie(id=10560, nome="Eugenia uniflora", nome_cientifico="Eugenia uniflora L.", familia="Myrtaceae",
                   grupo="Angiospermas", formas_vida=("Arbusto",), estados=("SP", "RJ"),
@@ -160,6 +161,19 @@ def test_endemica_do_catalogo():
 def test_endemica_contestada_fica_sem_o_selo():
     f = _boa().model_copy(update={"nome": "Jacaranda micrantha"})
     assert resumo_planta(f, replace(ESPECIE, endemica=True), "x", {})["endemica"] is False
+
+
+def test_todo_selo_so_existe_no_brasil_foi_conferido_no_kew():
+    especies = json.loads((RAIZ / "curadoria" / "pesquisa" / "endemismo.json").read_text(encoding="utf-8"))["especies"]
+    com_selo = [p["cientifico"] for p in json.loads((RAIZ / "site" / "dados" / "curadas.json").read_text(encoding="utf-8")) if p["endemica"]]
+    sem_conferir = [n for n in com_selo if especies.get(n) != []]
+    assert not sem_conferir, f"rode scripts/conferir_endemismo.py e exporte de novo: {sem_conferir[:10]}"
+
+
+def test_nome_da_flora_igual_ao_principal_sem_acento_nao_se_repete():
+    f = _boa().model_copy(update={"nome_popular_principal": "jerivá", "nomes_populares": None})
+    e = replace(ESPECIE, nomes_populares=("jeriva", "mapatí", "mapati", "coco-baboso"))
+    assert planta_completa(f, e, "x", {"t1": 0, "t2": 1})["nomes"] == ["jerivá", "mapatí", "coco-baboso"]
 
 
 def test_ameacada_vem_da_portaria_e_nao_do_alerta():

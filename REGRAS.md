@@ -24,7 +24,7 @@ Quem lê o site é leigo. Um dado errado quebra uma calçada, adoece um cachorro
 ## 2. Confiança e divergência
 
 - `confirmado`: duas ou mais fontes independentes. `uma_fonte`: uma. `sem_dados`: nenhuma; valor e citações vazios.
-- Contam como **uma** fonte: capítulos do mesmo livro, trabalhos do mesmo grupo repetindo o dado, manuais que copiam a lista de outro (Itatiba e Goiânia) e compilações que repetem Lorenzi.
+- Contam como **uma** fonte: capítulos do mesmo livro, trabalhos do mesmo grupo repetindo o dado, manuais que copiam a lista de outro (Itatiba e Goiânia; Embu das Artes e Jundiaí) e compilações que repetem Lorenzi.
 - Fontes que discordam: fica o valor mais cauteloso, e `revisao_notas` diz `DIVERGENTE: campo — o que cada fonte diz`. Manual de outra região não derruba sozinho o que vale na região da planta.
 - Valor já retirado não volta pela mesma fonte. Leia `revisao_notas` antes de propor.
 - **Procurado e não achado:** o campo `sem_dados` ganha `procurado_em`, o dia da busca, e a lacuna fica fechada. Só volta a ser procurada quando há motivo: fonte nova que trata da espécie, site que estava fora e voltou, documento com edição nova ou alguém que mande uma fonte. Campo vazio sem essa data é lacuna aberta; `scripts/validar_fichas.py --lacunas` lista todas.
@@ -146,6 +146,8 @@ Uma foto conferida e, por `tipo`:
 - `cacto_suculenta`, `erva`: `luz`
 
 Rega sem fonte não segura a ficha de nenhum tipo: ela aparece como sem dados. Sem o mínimo, a planta fica só no catálogo. Só entram espécies nativas segundo a Flora; se a origem for posta em dúvida por fonte séria, a ficha espera.
+
+"Só existe no Brasil", no selo ou no texto, só quando a Flora e o Kew concordam (`scripts/conferir_endemismo.py`).
 
 Ninguém aprova o próprio trabalho: quem pesquisa não revisa.
 

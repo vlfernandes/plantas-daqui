@@ -33,12 +33,11 @@ def valor_fauna(ficha: Ficha) -> int:
 # Categorias da portaria que são "ameaçada de extinção" (extinta, quase ameaçada etc. não são)
 CATEGORIAS_AMEACADA = frozenset({"VU", "EN", "CR"})
 
-# A Flora dá como endêmicas do Brasil, mas há registro fora dele: ficam sem o selo "só existe no Brasil".
-ENDEMISMO_CONTESTADO = frozenset({
-    "Alstroemeria psittacina",  # Assis 2012: Argentina, Uruguai e Paraguai
-    "Heliconia farinosa",  # iNaturalist, grau de pesquisa: Misiones, Argentina
-    "Jacaranda micrantha",  # iNaturalist, grau de pesquisa: Misiones, Argentina
-})
+# A Flora diz que só existem no Brasil, mas o Kew as dá também fora dele, ou não as tem: ficam sem o selo.
+# Quem preenche é scripts/conferir_endemismo.py.
+_ENDEMISMO = Path(__file__).resolve().parent.parent / "curadoria" / "pesquisa" / "endemismo.json"
+ENDEMISMO_CONTESTADO = frozenset(
+    nome for nome, fora in json.loads(_ENDEMISMO.read_text(encoding="utf-8"))["especies"].items() if fora != [])
 
 
 def tem_espinhos(ficha: Ficha) -> bool:
@@ -117,6 +116,12 @@ def _campo(campo, fontes_idx: dict[str, int], slug: str) -> dict:
     return {"valor": d["valor"], "confianca": d["confianca"], "citacoes": _citacoes(campo.citacoes, fontes_idx, slug)}
 
 
+def _sem_repetir(nomes: list[str], principal: str) -> list[str]:
+    """Um nome só por grafia: "jeriva" e "jerivá" são o mesmo, e vale a do nome principal ou a primeira."""
+    vistos = {normalizar(principal): principal}
+    return list(dict.fromkeys(vistos.setdefault(normalizar(n), n) for n in nomes))
+
+
 def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
                     ameacadas: dict[str, str] | None = None) -> dict:
     campos = {n: _campo(c, fontes_idx, slug) for n, c in ficha.campos().items() if n != "alertas"}
@@ -134,7 +139,8 @@ def planta_completa(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int]
         extras["nomes_citacoes"] = [{"nome": n.nome, "citacoes": _citacoes(n.citacoes, fontes_idx, slug)} for n in outros]
     return {
         **resumo_planta(ficha, especie, slug, fontes_idx, ameacadas),
-        "nomes": [*especie.nomes_populares, *(n.nome for n in outros)], "resumo": ficha.resumo,
+        "nomes": _sem_repetir([*especie.nomes_populares, *(n.nome for n in outros)], ficha.nome_popular_principal),
+        "resumo": ficha.resumo,
         "fotos": [f.model_dump() for f in ficha.fotos],
         "campos": campos, "alertas": alertas, **extras,
     }
