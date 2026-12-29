@@ -3,7 +3,7 @@
   "nome": "Gomphrena arborescens",
   "nome_popular_principal": "para-tudo",
   "tipo": "erva",
-  "resumo": "Planta baixa dos campos e cerrados do Brasil, com folhas peludas e grandes flores redondas, vermelhas ou alaranjadas, que chamam a atenção na época das chuvas. Cresce devagar, vive muitos anos e fica bonita em jardins inspirados no Cerrado. Vale plantar muda ou semente de viveiro, porque ela é muito colhida na natureza.",
+  "resumo": "Planta baixa dos campos e cerrados do Brasil, com folhas peludas e grandes flores redondas, vermelhas ou alaranjadas, que chamam a atenção na época das chuvas. Cresce devagar, vive muitos anos e fica bonita em jardins inspirados no Cerrado. É muito colhida na natureza para arranjos secos.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28939692/medium.jpg",
@@ -58,12 +58,6 @@
       "autor": "(c) Suzana Ehlin Martins, some rights reserved (CC BY-SA)",
       "licenca": "cc-by-sa",
       "origem": "https://www.inaturalist.org/photos/461932416"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28939689/medium.jpg",
-      "autor": "(c) Ronald Péret, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/28939689"
     }
   ],
   "luz": {
@@ -73,7 +67,11 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 808, tabela de atributos: sombra: não (a ficha da p. 54 diz tolerância parcial; ver revisao_notas)"
+        "local": "p. 808, tabela de atributos: tolerância à sombra: não (a ficha da p. 54 diz parcial)"
+      },
+      {
+        "fonte_id": "gbif-etiquetas-gomphrena-arborescens",
+        "local": "a pleno sol, heliófila ou heliófita (de sol): VIC 37292 (V. C. Dalvi, MG), HCF 4143 (A. L. M. S. P. Ferreira, DF), IBGE 56073 (R. C. Mendonça, GO), IBGE 57689 (M. L. Fonseca, DF), HB 11779 (J. Fontella, GO), RB00039229 (G. Martinelli, MG), RB00039317 (D. Sucre, MT); é o habitat, não recomendação de cultivo"
       }
     ],
     "confianca": "uma_fonte"
@@ -187,7 +185,7 @@
     "citacoes": [
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
-        "local": "p. 54, calendário de coleta de sementes: fevereiro a abril (a tabela da p. 808 vai até maio; ver revisao_notas)"
+        "local": "p. 54, calendário de coleta de sementes: fevereiro, março e abril; p. 808, tabela de atributos: fevereiro a maio (fevereiro, março, abril e maio)"
       }
     ],
     "confianca": "uma_fonte"
@@ -232,7 +230,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Compre só muda ou semente de viveiro e nunca arranque plantas do mato. As flores são muito colhidas na natureza para arranjos secos, e as raízes são usadas como remédio popular."
+        "texto": "As flores são muito colhidas na natureza para arranjos secos, e as raízes são usadas como remédio popular."
       }
     ],
     "citacoes": [
@@ -243,15 +241,15 @@
     ],
     "confianca": "uma_fonte"
   },
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Conferi na fonte todas as citações: Guia da Embrapa p. 54 (também em imagem) e p. 808; Fank-de-Carvalho & Graciano-Ribeiro 2005 p. 377; Flora de São Paulo p. 23 (PDF p. 13). MUDANÇAS: (1) pets: sem_relatos → sem_dados. Nas listas da ASPCA (cães e gatos) e na página do Manual MSD não aparecem a espécie, os sinônimos nem o gênero Gomphrena; mas uma planta do mesmo gênero, Gomphrena celosioides, é ligada a intoxicação de cavalos na Austrália (rirdc-plants-poisonous-horses-2006, p. 86: incoordenação, tremores, casos fatais; só cavalos afetados), e a regra da revisão não aceita sem_relatos só pela ausência nas listas. Não achei relato de toxicidade para G. arborescens. A ASPCA traz como não tóxica 'Celosia globosa (Globe Amarantha, Perpetua)', que não é esta espécie. (2) luz: tirei meia_sombra. (3) frutificacao_meses: tirei maio. DIVERGENTE: luz — o guia da Embrapa diz tolerância à sombra 'parcial' na p. 54 e 'não' na tabela da p. 808; ficou só sol_pleno, o mais conservador para planta de campo aberto. DIVERGENTE: frutificacao_meses — no mesmo guia, o calendário da p. 54 marca fevereiro a abril e a tabela da p. 808 diz fevereiro a maio; ficaram os meses comuns. São meses de coleta de sementes. DIVERGENTE: porte_m — 0,5 m é o limite do guia de plantio; a Flora de São Paulo dá até 0,6 m na natureza. rega: nova busca sem fonte confiável para esta espécie (só para G. globosa e outras); segue sem_dados e por isso a ficha não fica curada. tipo: a Flora do Brasil diz subarbusto; o guia diz 'erva, subarbusto' (p. 54) e 'erva' (p. 808); mantido erva. nome: 'para-tudo' é o do guia da Embrapa; a Flora do Brasil traz paratudo e paratudo-do-campo; não repete o nome principal de outra ficha, mas 'paratudo' também é nome de Tabebuia aurea e outras plantas. vaso_ou_chao: o guia só trata de plantio em campo; nenhuma fonte fala de vaso. alertas: a fonte liga a coleta intensa aos arranjos secos; das raízes só registra o uso medicinal; a recomendação de comprar muda ou semente de viveiro é conselho do site. Não consta de ameacadas.csv (outras espécies de Gomphrena constam). Nenhuma fonte consultada a cita como invasora. fotos: as três abertas e conferidas, mostram a planta viva; observações 18885429 e 69586721 com grau de pesquisa na API do iNaturalist, licença CC BY.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Conferi na fonte todas as citações: Guia da Embrapa p. 54 (também em imagem) e p. 808; Fank-de-Carvalho & Graciano-Ribeiro 2005 p. 377; Flora de São Paulo p. 23 (PDF p. 13). MUDANÇAS: (1) pets: sem_relatos → sem_dados. Nas listas da ASPCA (cães e gatos) e na página do Manual MSD não aparecem a espécie, os sinônimos nem o gênero Gomphrena; mas uma planta do mesmo gênero, Gomphrena celosioides, é ligada a intoxicação de cavalos na Austrália (rirdc-plants-poisonous-horses-2006, p. 86: incoordenação, tremores, casos fatais; só cavalos afetados), e a regra da revisão não aceita sem_relatos só pela ausência nas listas. Não achei relato de toxicidade para G. arborescens. A ASPCA traz como não tóxica 'Celosia globosa (Globe Amarantha, Perpetua)', que não é esta espécie. (2) luz: tirei meia_sombra. (3) frutificacao_meses: tirei maio. DIVERGENTE: luz — o guia da Embrapa diz tolerância à sombra 'parcial' na p. 54 e 'não' na tabela da p. 808; ficou só sol_pleno, o mais conservador para planta de campo aberto. DIVERGENTE: frutificacao_meses — no mesmo guia, o calendário da p. 54 marca fevereiro a abril e a tabela da p. 808 diz fevereiro a maio; ficaram os meses comuns. São meses de coleta de sementes. DIVERGENTE: porte_m — 0,5 m é o limite do guia de plantio; a Flora de São Paulo dá até 0,6 m na natureza. rega: nova busca sem fonte confiável para esta espécie (só para G. globosa e outras); segue sem_dados e por isso a ficha não fica curada. tipo: a Flora do Brasil diz subarbusto; o guia diz 'erva, subarbusto' (p. 54) e 'erva' (p. 808); mantido erva. nome: 'para-tudo' é o do guia da Embrapa; a Flora do Brasil traz paratudo e paratudo-do-campo; não repete o nome principal de outra ficha, mas 'paratudo' também é nome de Tabebuia aurea e outras plantas. vaso_ou_chao: o guia só trata de plantio em campo; nenhuma fonte fala de vaso. alertas: a fonte liga a coleta intensa aos arranjos secos; das raízes só registra o uso medicinal; a recomendação de comprar muda ou semente de viveiro é conselho do site. Não consta de ameacadas.csv (outras espécies de Gomphrena constam). Nenhuma fonte consultada a cita como invasora. fotos: as três abertas e conferidas, mostram a planta viva; observações 18885429 e 69586721 com grau de pesquisa na API do iNaturalist, licença CC BY. | Revisão independente antes da estreia (28/12/2026): todos os campos conferidos na fonte. MUDOU: luz ganhou sete etiquetas de coletores diferentes, todas de sol; o alerta e o resumo perderam o conselho de comprar muda ou semente de viveiro, que a fonte não dá; página do nome corrigida; saiu a foto 28939689, com marca-d'água de direitos reservados que contradiz a licença e a mesma cena da primeira. frutificacao_meses vai de fevereiro a maio, a soma do calendário e da tabela do mesmo guia (a nota de 23/12 que falava em tirar maio não vale mais). porte_m segue 0,5, do guia de plantio.",
   "nomes_populares": [
     {
       "nome": "para-tudo",
       "citacoes": [
         {
           "fonte_id": "embrapa-recomposicao-cerrado-2023",
-          "local": "p. 64 do PDF: nome popular da espécie"
+          "local": "p. 54, Identificação: nome popular da espécie"
         }
       ]
     }

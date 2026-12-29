@@ -72,8 +72,8 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "embrapa-pantanal-guia-pastagens-nativas-2020",
-        "local": "p. 191 (capim-carona): resposta à sombra = diminuição (a planta diminui com o sombreamento); fitofisionomia = campo limpo, campo sujo, campo cerrado, cerrado"
+        "fonte_id": "gbif-etiquetas-elionurus-muticus",
+        "local": "heliófila ou heliófita (de sol): HCF 9951 (M. Parolin, PR), IBGE 75371 (M. Aparecida da Silva, DF), IBGE 55539 (M. L. Fonseca, DF), FURB 73624 (R. C. Mendonça, DF), IBGE 49074 (F. C. A. Oliveira, GO); é o habitat, não recomendação de cultivo"
       }
     ],
     "confianca": "uma_fonte"
@@ -85,18 +85,18 @@
     "procurado_em": "2026-12-28"
   },
   "porte_m": {
-    "valor": 0.7,
+    "valor": 0.75,
     "citacoes": [
-      {
-        "fonte_id": "embrapa-pampa-gramineas",
-        "local": "p. 101 do PDF (p. 100 impressa), ficha capim-limão: 50 a 70 cm de altura"
-      },
       {
         "fonte_id": "ufrgs-floracampestre-elionurus-muticus",
         "local": "seção Sobre essa espécie: touceiras de 30 a 75 cm"
+      },
+      {
+        "fonte_id": "embrapa-pampa-gramineas",
+        "local": "p. 101 do PDF (p. 100 impressa), ficha capim-limão: 50 a 70 cm de altura"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": null,
@@ -254,8 +254,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "revisão independente (23/12/2026). NOME: trocado de 'capim-limão' para 'capim-carona'. As fontes usam os dois para Elionurus muticus: 'capim-limão' (Embrapa gramíneas do Pampa, UFRGS Flora Campestre, Coelho 2020) e 'capim-carona' (Embrapa Pantanal 2012 e 2020, Füller 2010, Coelho 2020); mas 'capim-limão' é também nome corrente do exótico Cymbopogon citratus (Embrapa Agroindústria Tropical 2011), o do chá, tóxico para cães e gatos na ASPCA. 'capim-limão-do-campo' (slug) não foi achado em nenhuma fonte. CONFIRMADO na fonte: rega (Embrapa Pantanal, dois trabalhos do mesmo grupo = uma_fonte), porte_m, solo, propagacao, tipo. LUZ: mantida como uma_fonte, mas é dado indireto (diminui com a sombra; vive em campo aberto); nenhuma fonte lida diz 'sol pleno' em cultivo. A página do SANBI/PlantZAfrica (pza.sanbi.org/node/12537) recusou o acesso (403); resultados de busca indicam que recomenda sol pleno e solo bem drenado, mas não foi citada por não ter sido lida. PETS: rebaixado de sem_relatos para sem_dados. Elionurus/Elyonurus ausente das listas da ASPCA e do MSD (conferidas em 23/12/2026), mas Füller 2014 (doi 10.5650/jos.ess13234) relata o óleo essencial da espécie, rico em citral, como altamente citotóxico para Artemia salina, e o compara ao de Cymbopogon citratus; não há dado em cães ou gatos. DIVERGENTE: floracao_meses — Embrapa Pampa: outubro e novembro; Füller 2010: primavera; UFRGS Flora Campestre: primavera e verão; Coelho 2020: janeiro a março, em casa de vegetação e após corte. Mantida a faixa outubro–março (primavera e verão). ALERTAS: texto ajustado ao novo nome e fonte trocada por uma que chama Cymbopogon citratus de capim-limão. NÃO LIDA: dissertação da UFRGS sobre propagação vegetativa (lume 10183/14311, erro 502). Frutificação: a fonte só diz 'pico da estação chuvosa', sem meses. FOTOS: as 5 vistas, mostram a planta viva; observações 415084741, 216050140, 138951956 e 162299299 com grau de pesquisa (1ª e 5ª da África do Sul, as outras da Argentina). Ausente de ameacadas.csv.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes falam de resistência à seca no pasto nativo, não de rega em cultivo; a página da SANBI recusou o acesso (403). Deixa de ser curada.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "revisão independente (23/12/2026). NOME: trocado de 'capim-limão' para 'capim-carona'. As fontes usam os dois para Elionurus muticus: 'capim-limão' (Embrapa gramíneas do Pampa, UFRGS Flora Campestre, Coelho 2020) e 'capim-carona' (Embrapa Pantanal 2012 e 2020, Füller 2010, Coelho 2020); mas 'capim-limão' é também nome corrente do exótico Cymbopogon citratus (Embrapa Agroindústria Tropical 2011), o do chá, tóxico para cães e gatos na ASPCA. 'capim-limão-do-campo' (slug) não foi achado em nenhuma fonte. CONFIRMADO na fonte: rega (Embrapa Pantanal, dois trabalhos do mesmo grupo = uma_fonte), porte_m, solo, propagacao, tipo. LUZ: mantida como uma_fonte, mas é dado indireto (diminui com a sombra; vive em campo aberto); nenhuma fonte lida diz 'sol pleno' em cultivo. A página do SANBI/PlantZAfrica (pza.sanbi.org/node/12537) recusou o acesso (403); resultados de busca indicam que recomenda sol pleno e solo bem drenado, mas não foi citada por não ter sido lida. PETS: rebaixado de sem_relatos para sem_dados. Elionurus/Elyonurus ausente das listas da ASPCA e do MSD (conferidas em 23/12/2026), mas Füller 2014 (doi 10.5650/jos.ess13234) relata o óleo essencial da espécie, rico em citral, como altamente citotóxico para Artemia salina, e o compara ao de Cymbopogon citratus; não há dado em cães ou gatos. DIVERGENTE: floracao_meses — Embrapa Pampa: outubro e novembro; Füller 2010: primavera; UFRGS Flora Campestre: primavera e verão; Coelho 2020: janeiro a março, em casa de vegetação e após corte. Mantida a faixa outubro–março (primavera e verão). ALERTAS: texto ajustado ao novo nome e fonte trocada por uma que chama Cymbopogon citratus de capim-limão. NÃO LIDA: dissertação da UFRGS sobre propagação vegetativa (lume 10183/14311, erro 502). Frutificação: a fonte só diz 'pico da estação chuvosa', sem meses. FOTOS: as 5 vistas, mostram a planta viva; observações 415084741, 216050140, 138951956 e 162299299 com grau de pesquisa (1ª e 5ª da África do Sul, as outras da Argentina). Ausente de ameacadas.csv.\nAuditoria de risco (23/12/2026): rega pouca → sem_dados: as fontes falam de resistência à seca no pasto nativo, não de rega em cultivo; a página da SANBI recusou o acesso (403). Deixa de ser curada. | Revisão independente antes da estreia (28/12/2026): todos os campos conferidos na fonte. MUDOU: luz segue sol_pleno, mas agora com cinco etiquetas de coletores diferentes no lugar do guia da Embrapa Pantanal, que só diz que a planta diminui na sombra (dado de pasto). DIVERGENTE: luz — ECT 2691 (M. M. Marchi, RS) anota 'moita na sombra' e US 2642601 (H. Irwin, GO), sombra parcial de arbustos; a maioria diz planta de sol. MUDOU: porte_m de 0,7 para 0,75, a maior altura dita para a espécie. O alerta fala de outra planta (Cymbopogon citratus), por isso não marca a quem esta faz mal. As dez fotos têm grau de pesquisa e licença conferida.",
   "nomes_populares": [
     {
       "nome": "capim-limão",

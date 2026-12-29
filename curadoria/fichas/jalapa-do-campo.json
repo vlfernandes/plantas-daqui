@@ -3,14 +3,8 @@
   "nome": "Mandevilla illustris",
   "nome_popular_principal": "jalapa-do-campo",
   "tipo": "erva",
-  "resumo": "Planta baixa dos campos do Cerrado, com flores grandes cor-de-rosa forte e centro amarelo, que nasce de uma raiz grossa enterrada. No inverno seco a parte de cima morre e ela volta a brotar com as primeiras chuvas, florindo no fim da primavera. É bonita para jardins de plantas do Cerrado. Está sendo arrancada da natureza por causa do uso medicinal.",
+  "resumo": "Planta baixa dos campos do Cerrado, com flores grandes cor-de-rosa forte e centro amarelo, que nasce de uma raiz grossa enterrada. No inverno seco a parte de cima morre e ela volta a brotar com as primeiras chuvas, florindo na primavera e no verão. É bonita para jardins de plantas do Cerrado. Está sendo arrancada da natureza por causa do uso medicinal.",
   "fotos": [
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111752173/medium.jpg",
-      "autor": "(c) João Medeiros, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/111752173"
-    },
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767642216/medium.jpg",
       "autor": "(c) Wallace Carneiro Almeida, some rights reserved (CC BY)",
@@ -60,12 +54,8 @@
     ],
     "citacoes": [
       {
-        "fonte_id": "rb-01609847-mandevilla-illustris",
-        "local": "etiqueta de coleta (observações): heliófila (planta de sol), cerrado com afloramentos rochosos (habitat; não é recomendação de cultivo)"
-      },
-      {
-        "fonte_id": "ibge-36697-mandevilla-illustris",
-        "local": "etiqueta de coleta (observações): subarbusto heliófito (planta de sol), Cerrado (habitat; não é recomendação de cultivo)"
+        "fonte_id": "gbif-etiquetas-mandevilla-illustris",
+        "local": "heliófila ou heliófita (de sol) ou a pleno sol: RB01609847 (G. Martinelli, GO), IBGE 36697 (M. L. Fonseca, GO), RB00047179 (R. Marquete, GO), RB00045543 (N. Marquete, MG), HCF 43680 (P. C. O. Cunha, DF), IBGE 85769 (M. A. A. Uchôa, DF), IBGE 55110 (R. C. Mendonça, DF), UB 12278 (J. A. Ratter, DF); é o habitat, não recomendação de cultivo"
       }
     ],
     "confianca": "uma_fonte"
@@ -140,6 +130,9 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
+      10,
       11,
       12
     ],
@@ -147,6 +140,10 @@
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "p. 1016 impressa (PDF p. 1017), 'Aspectos ecológicos...': floresce em novembro e dezembro (cita Maroni et al., 2006)"
+      },
+      {
+        "fonte_id": "flora-sp-v4-apocynaceae",
+        "local": "p. 64 (PDF p. 30), 9.7 Mandevilla illustris: com flores de outubro a fevereiro (outubro, novembro, dezembro, janeiro e fevereiro; São Paulo)"
       }
     ],
     "confianca": "uma_fonte"
@@ -165,14 +162,9 @@
     "confianca": "uma_fonte"
   },
   "frutifera": {
-    "valor": false,
-    "citacoes": [
-      {
-        "fonte_id": "plantas-futuro-centro-oeste",
-        "local": "p. 1015 impressa (PDF p. 1016), 'Características botânicas': fruto formado por dois folículos lineares (secos) com sementes plumosas; 'Partes usadas': só ornamental e medicinal, sem uso alimentar"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "pets": {
     "valor": null,
@@ -208,7 +200,10 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não coma nenhuma parte da planta: ela tem muito látex (leite) branco, e a raiz é um purgante forte."
+        "texto": "A raiz é um purgante forte, e a planta tem muito látex (leite) branco.",
+        "para": [
+          "pessoas"
+        ]
       }
     ],
     "citacoes": [
@@ -221,7 +216,7 @@
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO no PPF Centro-Oeste (cap. 5, Appezzato-da-Glória; marcadores '=== página 1016–1019 ===' = p. 1015–1018 impressas): porte_m 0,8 (subarbusto até 80 cm, altura na natureza — não há fonte de cultivo; o próprio PPF diz que não há relatos de cultivo), propagacao semente+estaquia, floração 11–12 e frutificação 1–2 (Maroni et al. 2006), frutifera=false (fruto = dois folículos secos com sementes plumosas; partes usadas só ornamental/medicinal), alerta de látex/purgativo, nome popular (PPF: 'Jalapa, jalapa-do-campo'), tipo erva (Flora do Brasil: só Subarbusto; ramos aéreos herbáceos que secam todo inverno — hemicriptófita — por isso mantido erva). MUDADO: (1) pets sem_relatos → sem_dados. Conferi as listas completas (HTML inteiro baixado hoje) da ASPCA (cães e gatos) e da tabela do Manual MSD Veterinário: Mandevilla, Dipladenia e Echites não aparecem em nenhuma, tóxica ou não tóxica. Mas a própria espécie é descrita pelo PPF (p. 1016 impressa, cita Almeida et al. 1998) como 'purgativo drástico', com látex abundante, um sinônimo é Echites venenosus, e a família tem várias tóxicas nas duas listas (Nerium, Thevetia, Adenium, Allamanda, Catharanthus). Ausência nas listas não é relato de segurança; pelo espírito da regra de gênero, valor mais conservador. DIVERGENTE: pets — ASPCA e MSD: gênero ausente; PPF: planta purgativa drástica (efeito em pessoas, sem dado para cães/gatos). Buscas na web só acharam blogs/lojas sobre Mandevilla (não usados). (2) fotos: removidas 111752171 e 111752172 ('Swallowtail Garden Seeds') — não são fotos, são gravuras do séc. XIX rotuladas 'Dipladenia nobilis', com flores brancas/rosa-claro de centro vermelho, diferente da espécie (PPF: rosa intenso com centro amarelo); enganariam o leigo. Ficam 3 fotos de campo (nome do catálogo, sem sinônimo), todas mostrando a planta, cc-by. (3) resumo: 'florindo no começo do verão' → 'no fim da primavera' (floração nov–dez). NÃO CURADA: luz e rega continuam sem fonte (PPF só dá habitat: campos e cerrado típico; nada deduzido). Nada achado em outras fontes da biblioteca (só outras Mandevilla: M. coccinea, M. velame, M. tenuifolia). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (lá constam só M. crassinoda, M. rubra, M. semirii); o PPF (p. 1018 impressa) relata risco por coleta indiscriminada (Souza et al. 2009), sem categoria oficial → sem alerta 'ameacada'. Invasora: nenhum registro encontrado. Sem fontes novas (nenhum arquivo em fontes.d).\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): etiquetas de herbário de equipes diferentes. DIVERGENTE: luz — UFG 51525 (Goiás, 2024) diz subumbrófila e R. M. Harley 26375 (Bahia, 1988) a achou à sombra de mata seca; a grande maioria das etiquetas diz planta de sol. Continua NÃO curada: falta rega, sem fonte. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo. | Completar (28/12/2026): abelhas. | Completar (28/12/2026): raiz_tipo, raiz_texto.",
+  "revisao_notas": "Revisão independente (21/12/2026). CONFIRMADO no PPF Centro-Oeste (cap. 5, Appezzato-da-Glória; marcadores '=== página 1016–1019 ===' = p. 1015–1018 impressas): porte_m 0,8 (subarbusto até 80 cm, altura na natureza — não há fonte de cultivo; o próprio PPF diz que não há relatos de cultivo), propagacao semente+estaquia, floração 11–12 e frutificação 1–2 (Maroni et al. 2006), frutifera=false (fruto = dois folículos secos com sementes plumosas; partes usadas só ornamental/medicinal), alerta de látex/purgativo, nome popular (PPF: 'Jalapa, jalapa-do-campo'), tipo erva (Flora do Brasil: só Subarbusto; ramos aéreos herbáceos que secam todo inverno — hemicriptófita — por isso mantido erva). MUDADO: (1) pets sem_relatos → sem_dados. Conferi as listas completas (HTML inteiro baixado hoje) da ASPCA (cães e gatos) e da tabela do Manual MSD Veterinário: Mandevilla, Dipladenia e Echites não aparecem em nenhuma, tóxica ou não tóxica. Mas a própria espécie é descrita pelo PPF (p. 1016 impressa, cita Almeida et al. 1998) como 'purgativo drástico', com látex abundante, um sinônimo é Echites venenosus, e a família tem várias tóxicas nas duas listas (Nerium, Thevetia, Adenium, Allamanda, Catharanthus). Ausência nas listas não é relato de segurança; pelo espírito da regra de gênero, valor mais conservador. DIVERGENTE: pets — ASPCA e MSD: gênero ausente; PPF: planta purgativa drástica (efeito em pessoas, sem dado para cães/gatos). Buscas na web só acharam blogs/lojas sobre Mandevilla (não usados). (2) fotos: removidas 111752171 e 111752172 ('Swallowtail Garden Seeds') — não são fotos, são gravuras do séc. XIX rotuladas 'Dipladenia nobilis', com flores brancas/rosa-claro de centro vermelho, diferente da espécie (PPF: rosa intenso com centro amarelo); enganariam o leigo. Ficam 3 fotos de campo (nome do catálogo, sem sinônimo), todas mostrando a planta, cc-by. (3) resumo: 'florindo no começo do verão' → 'no fim da primavera' (floração nov–dez). NÃO CURADA: luz e rega continuam sem fonte (PPF só dá habitat: campos e cerrado típico; nada deduzido). Nada achado em outras fontes da biblioteca (só outras Mandevilla: M. coccinea, M. velame, M. tenuifolia). Ameaçada: não consta em ameacadas.csv nem na Portaria MMA 1.783/2026 (lá constam só M. crassinoda, M. rubra, M. semirii); o PPF (p. 1018 impressa) relata risco por coleta indiscriminada (Souza et al. 2009), sem categoria oficial → sem alerta 'ameacada'. Invasora: nenhum registro encontrado. Sem fontes novas (nenhum arquivo em fontes.d).\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): etiquetas de herbário de equipes diferentes. DIVERGENTE: luz — UFG 51525 (Goiás, 2024) diz subumbrófila e R. M. Harley 26375 (Bahia, 1988) a achou à sombra de mata seca; a grande maioria das etiquetas diz planta de sol. Continua NÃO curada: falta rega, sem fonte. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo. | Completar (28/12/2026): abelhas. | Completar (28/12/2026): raiz_tipo, raiz_texto. | Revisão independente antes da estreia (28/12/2026): todos os campos conferidos na fonte, inclusive a abelha Centris nitens na base de dados. MUDOU: luz segue sol_pleno, com oito etiquetas de coletores diferentes (contra: UFG 51525 e SPF 62176, já anotadas como DIVERGENTE); floracao_meses somou a Flora de São Paulo (outubro a fevereiro) e o resumo acompanhou; frutifera de falso para sem_dados, porque nenhuma fonte diz que o fruto não se come, era dedução; alerta sem o 'não coma nenhuma parte', que a fonte não diz, e marcado como risco para pessoas; nome principal ganhou citação; saiu a foto 111752173, que não é de observação do iNaturalist (veio do Wikimedia Commons).",
   "raiz_tipo": {
     "valor": [
       "tuberosa"
@@ -253,5 +248,16 @@
     "citacoes": [],
     "confianca": "sem_dados",
     "procurado_em": "2026-12-28"
-  }
+  },
+  "nomes_populares": [
+    {
+      "nome": "jalapa-do-campo",
+      "citacoes": [
+        {
+          "fonte_id": "plantas-futuro-centro-oeste",
+          "local": "p. 1015 impressa (PDF p. 1016), Nomes populares"
+        }
+      ]
+    }
+  ]
 }

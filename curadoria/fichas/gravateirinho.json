@@ -12,18 +12,6 @@
       "origem": "https://www.inaturalist.org/photos/594712570"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117052682/medium.jpeg",
-      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/117052682"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117052655/medium.jpeg",
-      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/117052655"
-    },
-    {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571847070/medium.jpg",
       "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
       "licenca": "cc-by",
@@ -40,12 +28,6 @@
       "autor": "(c) Paulo C. O. Cunha, some rights reserved (CC BY)",
       "licenca": "cc-by",
       "origem": "https://www.inaturalist.org/photos/633832966"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117052629/medium.jpeg",
-      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/117052629"
     },
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571847114/medium.jpg",
@@ -168,14 +150,20 @@
   },
   "frutificacao_meses": {
     "valor": [
-      12,
       1,
-      2
+      2,
+      6,
+      7,
+      12
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
-        "local": "p. 67 impressa (PDF p. 65), verbete Dyckia leptostachya: fruto dez-fev (Pantanal, MS)"
+        "local": "p. 67 impressa (PDF p. 65), verbete Dyckia leptostachya: fruto dez-fev (dezembro, janeiro e fevereiro; Pantanal, MS)"
+      },
+      {
+        "fonte_id": "finati-2018-dyckia-leptostachya",
+        "local": "p. 28–29 e 33 do PDF, Fenologia reprodutiva: frutos do fim de junho ao começo de julho e do fim de dezembro ao começo de janeiro (Corumbá, MS)"
       }
     ],
     "confianca": "uma_fonte"
@@ -234,7 +222,7 @@
     "valor": [
       {
         "tipo": "espinhos",
-        "texto": "Use luvas ao mexer e plante longe de passagens: as folhas têm espinhos curvos na borda."
+        "texto": "As folhas têm espinhos finos e curvos na borda."
       }
     ],
     "citacoes": [
@@ -246,8 +234,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "revisão 22/12/2026: conferidos na fonte Plantas do Pantanal p. 67 (PDF p. 65: nome 'gravateirinho', 0,3 m, escapo 1,0–1,5 m, flor out-dez, fruto dez-fev, pleno sol, divisão da base, solos arenosos pouco ou não alagáveis, tolera fogo), Finati 2018 (PDF p. 23 nome 'gravateirinho'; p. 28–29 fenologia; p. 32–33 e 37 visitantes: borboletas, Phoebis neocypris, beija-flores e formigas, nenhuma abelha) e Smith & Downs 1974/NYBG (espinhos curvos de 3–4,5 mm). pets: listas ASPCA de cães e de gatos e tabela MSD abertas e conferidas — nenhuma Bromeliaceae entre as tóxicas (ASPCA só lista bromélias como não tóxicas); mantido sem_relatos, só detalhado o 'local'. Fotos: as 5 são cc-by de observações 'research grade' de Dyckia leptostachya no iNaturalist; duas (571847114, 571847149) mostram a haste no meio do capim, mantidas. Sem alterações de valor. Notas: (1) rega sem fonte específica para a espécie (só guias gerais do gênero e sites não confiáveis) — ficha sem 'rega', logo não curada. (2) porte_m 0,3 m = altura da roseta na natureza (Pott & Pott); nenhuma fonte de cultivo; florida chega a 1,0–1,5 m (Pott & Pott; Smith & Downs 5–15 dm). (3) floração: Pott & Pott out-dez; Finati observou floração quase o ano todo (exceto setembro), picos em junho e dezembro, e frutos a partir de fim de junho/julho e fim de dezembro/janeiro; mantidos os meses comuns às duas fontes. (4) tipo: Flora do Brasil dá Erva e Suculenta; mantido 'erva'. (5) Não consta em ameacadas.csv; nenhuma fonte a aponta como invasora. (6) 'gravateirinho' é o nome usado por Pott & Pott e Finati e não é nome principal de outra ficha.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "revisão 22/12/2026: conferidos na fonte Plantas do Pantanal p. 67 (PDF p. 65: nome 'gravateirinho', 0,3 m, escapo 1,0–1,5 m, flor out-dez, fruto dez-fev, pleno sol, divisão da base, solos arenosos pouco ou não alagáveis, tolera fogo), Finati 2018 (PDF p. 23 nome 'gravateirinho'; p. 28–29 fenologia; p. 32–33 e 37 visitantes: borboletas, Phoebis neocypris, beija-flores e formigas, nenhuma abelha) e Smith & Downs 1974/NYBG (espinhos curvos de 3–4,5 mm). pets: listas ASPCA de cães e de gatos e tabela MSD abertas e conferidas — nenhuma Bromeliaceae entre as tóxicas (ASPCA só lista bromélias como não tóxicas); mantido sem_relatos, só detalhado o 'local'. Fotos: as 5 são cc-by de observações 'research grade' de Dyckia leptostachya no iNaturalist; duas (571847114, 571847149) mostram a haste no meio do capim, mantidas. Sem alterações de valor. Notas: (1) rega sem fonte específica para a espécie (só guias gerais do gênero e sites não confiáveis) — ficha sem 'rega', logo não curada. (2) porte_m 0,3 m = altura da roseta na natureza (Pott & Pott); nenhuma fonte de cultivo; florida chega a 1,0–1,5 m (Pott & Pott; Smith & Downs 5–15 dm). (3) floração: Pott & Pott out-dez; Finati observou floração quase o ano todo (exceto setembro), picos em junho e dezembro, e frutos a partir de fim de junho/julho e fim de dezembro/janeiro; mantidos os meses comuns às duas fontes. (4) tipo: Flora do Brasil dá Erva e Suculenta; mantido 'erva'. (5) Não consta em ameacadas.csv; nenhuma fonte a aponta como invasora. (6) 'gravateirinho' é o nome usado por Pott & Pott e Finati e não é nome principal de outra ficha. | Revisão independente antes da estreia (28/12/2026): todos os campos conferidos na fonte. MUDOU: frutificacao_meses ganhou junho e julho, de Finati 2018; o alerta perdeu os conselhos de usar luvas e de onde plantar, que a fonte não dá; saíram as fotos 117052682, 117052655 e 117052629, de duas observações com haste e flores cobertas de pelos cor de ferrugem, o que não bate com Smith & Downs (haste quase sem pelos) e parece outra Dyckia. Pets: ausente da ASPCA e do MSD, listas baixadas de novo; busca por intoxicação com o gênero não achou nada.",
   "nomes_populares": [
     {
       "nome": "gravateirinho",

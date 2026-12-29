@@ -85,18 +85,18 @@
     "procurado_em": "2026-12-28"
   },
   "porte_m": {
-    "valor": 3.5,
+    "valor": 5.0,
     "citacoes": [
       {
-        "fonte_id": "castro-2011-heliconias-brasileiras",
-        "local": "p. 9 (PDF p. 5), item 1.5.1 H. farinosa: 1,0 a 3,5 m de altura"
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 772, Características botânicas: altura de até cinco metros (cita Castro, 1995)"
       },
       {
-        "fonte_id": "simao-scatena-2003-heliconia-velloziana",
-        "local": "Resultados, descrição da planta (como H. velloziana): 2,20 a 3,50 m de altura"
+        "fonte_id": "castro-2011-heliconias-brasileiras",
+        "local": "p. 11 (PDF p. 7), item 1.5.5 H. velloziana (sinônimo): até 5,0 m de altura"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "suporte": {
     "valor": null,
@@ -177,6 +177,11 @@
       1,
       2,
       3,
+      5,
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12
@@ -184,14 +189,18 @@
     "citacoes": [
       {
         "fonte_id": "plantas-futuro-sul",
-        "local": "p. 772, Características botânicas: floresce de outubro a março"
+        "local": "p. 772, Características botânicas: floresce de outubro a março (outubro, novembro, dezembro, janeiro, fevereiro e março)"
+      },
+      {
+        "fonte_id": "castro-2011-heliconias-brasileiras",
+        "local": "p. 10 (PDF p. 6), H. farinosa: julho a novembro (julho, agosto, setembro, outubro e novembro); p. 11 (PDF p. 7), H. velloziana (sinônimo): maio a outubro (maio, junho, julho, agosto, setembro e outubro)"
       },
       {
         "fonte_id": "souza-2009-heliconia-velloziana",
-        "local": "p. 46 (PDF p. 56), Padrões de floração (como H. velloziana): pico de outubro a janeiro em Mogi das Cruzes e Bertioga, SP"
+        "local": "p. 45–46 (PDF p. 55–56), Padrões de floração (como H. velloziana): floração contínua, com breves pausas, e pico de outubro a janeiro em Mogi das Cruzes e Bertioga, SP"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
@@ -268,7 +277,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Reserve espaço: a planta forma touceiras densas que brotam do rizoma (caule subterrâneo)."
+        "texto": "Forma touceiras densas, com brotos que saem do rizoma (caule que cresce debaixo da terra)."
       },
       {
         "tipo": "outro",
@@ -304,8 +313,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Conferidos no texto: Plantas para o Futuro Sul p. 772–775, Castro et al. 2011 p. 9–11, Souza 2009 (PDF da UNESP), Simão & Scatena 2003 (SciELO) e Manual Cidade Amiga da Fauna (PDF p. 96). Nenhum valor nem confiança mudou. Ajustes: resumo explica o que são brácteas e fala em flores (e não néctar) que atraem beija-flores; locais de citação de rega, aves e alertas detalhados (o texto do Plantas para o Futuro é 'agregados intensos', não 'densos'). TAXONOMIA: a Flora do Brasil trata H. velloziana como sinônimo de H. farinosa; Castro et al. 2011 separam as duas (H. velloziana maior, com mais brácteas e flores). Dados publicados como H. velloziana estão marcados no local da citação. pets: listas completas da ASPCA (cães e gatos, tóxicas e não tóxicas) e tabela do MSD (pt) baixadas de novo em 23/12/2026 e buscadas por Heliconia, farinosa, velloziana, Bihai, lobster claw e parrot: nada; Strelitzia, listada como tóxica na ASPCA, é de outra família (Strelitziaceae). Mantido sem_relatos. rega: vem do ambiente natural; nenhuma fonte dá instrução de rega em cultivo. Souza 2009 (p. 13–14) também descreve solo encharcado, mas cita a mesma Flora Ilustrada Catarinense de 1985 usada pelo Plantas para o Futuro, por isso segue uma_fonte. luz: Souza 2009 (p. 13) diz que ocorre sobretudo em locais sombreados, mas também em bordas e locais abertos; sol pleno não incluído. crescimento: medido em hastes de populações silvestres, não em cultivo. vaso_ou_chao: a fonte fala em jardins, não compara com vaso. aves: só Thalurania glaucopis aparece em duas fontes. DIVERGENTE: porte_m — nenhuma fonte dá altura em cultivo; 3,5 m é o máximo de Castro et al. 2011 para H. farinosa e de Simão & Scatena 2003; Plantas para o Futuro Sul (p. 772) e Castro et al. 2011 (H. velloziana, p. 11) dão até 5 m; Souza 2009 cita até 4,5 m (p. 14) e mediu média de 2,66 m nas hastes reprodutivas (p. 63). DIVERGENTE: floracao_meses — usados os meses comuns a Plantas para o Futuro Sul (out–mar) e Souza 2009 (pico out–jan, floração quase contínua); Castro et al. 2011 dão jul–nov (H. farinosa) e mai–out (H. velloziana). Nome: 'bananeirinha-do-mato' está no Plantas para o Futuro Sul p. 772 (o Manual Cidade Amiga da Fauna traz 'bananeirinha') e não é nome principal de outra ficha; 'caeté' já é o de Thalia geniculata. Outros nomes nas fontes: caité, caité-banana, helicônia, caetê e bico-de-papagaio (este também usado para Euphorbia pulcherrima). O arquivo continua caete-farinosa.json. tipo erva = Flora do Brasil. Não consta em ameacadas.csv; endêmica do Brasil segundo a Flora do Brasil (há observação no iNaturalist em Misiones, Argentina); busca rápida não achou registro de invasão. Fotos: as 5 vistas a olho, todas mostram a planta; no iNaturalist são de 3 observações de Heliconia farinosa com grau de pesquisa (Guaraní, Misiones, Argentina; Parque Trianon e Guarapiranga, São Paulo) e as licenças conferem (cc-by, cc0, cc-by-sa).\nAuditoria de risco (23/12/2026): rega muita → sem_dados: a fonte só descreve o ambiente natural (várzeas, solos úmidos) e nenhuma fala de rega da espécie. luz mantida: Castro et al. 2011 dizem que é planta de locais levemente sombreados. pets mantido: busca por espécie e gênero só achou sites comerciais dizendo que Heliconia é tóxica, sem fonte. Deixa de ser curada.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "Revisão independente (23/12/2026). Conferidos no texto: Plantas para o Futuro Sul p. 772–775, Castro et al. 2011 p. 9–11, Souza 2009 (PDF da UNESP), Simão & Scatena 2003 (SciELO) e Manual Cidade Amiga da Fauna (PDF p. 96). Nenhum valor nem confiança mudou. Ajustes: resumo explica o que são brácteas e fala em flores (e não néctar) que atraem beija-flores; locais de citação de rega, aves e alertas detalhados (o texto do Plantas para o Futuro é 'agregados intensos', não 'densos'). TAXONOMIA: a Flora do Brasil trata H. velloziana como sinônimo de H. farinosa; Castro et al. 2011 separam as duas (H. velloziana maior, com mais brácteas e flores). Dados publicados como H. velloziana estão marcados no local da citação. pets: listas completas da ASPCA (cães e gatos, tóxicas e não tóxicas) e tabela do MSD (pt) baixadas de novo em 23/12/2026 e buscadas por Heliconia, farinosa, velloziana, Bihai, lobster claw e parrot: nada; Strelitzia, listada como tóxica na ASPCA, é de outra família (Strelitziaceae). Mantido sem_relatos. rega: vem do ambiente natural; nenhuma fonte dá instrução de rega em cultivo. Souza 2009 (p. 13–14) também descreve solo encharcado, mas cita a mesma Flora Ilustrada Catarinense de 1985 usada pelo Plantas para o Futuro, por isso segue uma_fonte. luz: Souza 2009 (p. 13) diz que ocorre sobretudo em locais sombreados, mas também em bordas e locais abertos; sol pleno não incluído. crescimento: medido em hastes de populações silvestres, não em cultivo. vaso_ou_chao: a fonte fala em jardins, não compara com vaso. aves: só Thalurania glaucopis aparece em duas fontes. DIVERGENTE: porte_m — nenhuma fonte dá altura em cultivo; 3,5 m é o máximo de Castro et al. 2011 para H. farinosa e de Simão & Scatena 2003; Plantas para o Futuro Sul (p. 772) e Castro et al. 2011 (H. velloziana, p. 11) dão até 5 m; Souza 2009 cita até 4,5 m (p. 14) e mediu média de 2,66 m nas hastes reprodutivas (p. 63). DIVERGENTE: floracao_meses — usados os meses comuns a Plantas para o Futuro Sul (out–mar) e Souza 2009 (pico out–jan, floração quase contínua); Castro et al. 2011 dão jul–nov (H. farinosa) e mai–out (H. velloziana). Nome: 'bananeirinha-do-mato' está no Plantas para o Futuro Sul p. 772 (o Manual Cidade Amiga da Fauna traz 'bananeirinha') e não é nome principal de outra ficha; 'caeté' já é o de Thalia geniculata. Outros nomes nas fontes: caité, caité-banana, helicônia, caetê e bico-de-papagaio (este também usado para Euphorbia pulcherrima). O arquivo continua caete-farinosa.json. tipo erva = Flora do Brasil. Não consta em ameacadas.csv; endêmica do Brasil segundo a Flora do Brasil (há observação no iNaturalist em Misiones, Argentina); busca rápida não achou registro de invasão. Fotos: as 5 vistas a olho, todas mostram a planta; no iNaturalist são de 3 observações de Heliconia farinosa com grau de pesquisa (Guaraní, Misiones, Argentina; Parque Trianon e Guarapiranga, São Paulo) e as licenças conferem (cc-by, cc0, cc-by-sa).\nAuditoria de risco (23/12/2026): rega muita → sem_dados: a fonte só descreve o ambiente natural (várzeas, solos úmidos) e nenhuma fala de rega da espécie. luz mantida: Castro et al. 2011 dizem que é planta de locais levemente sombreados. pets mantido: busca por espécie e gênero só achou sites comerciais dizendo que Heliconia é tóxica, sem fonte. Deixa de ser curada. | Revisão independente antes da estreia (28/12/2026): conferidos na fonte luz, porte, crescimento, solo, propagação, floração, frutificação, fauna, pets, alertas e a variedade Rio. MUDOU: porte_m de 3,5 para 5,0, a maior altura dita para a espécie; floracao_meses passou a somar os meses das três fontes; o alerta perdeu o conselho de reservar espaço, que a fonte não dá. DIVERGENTE: porte_m — Castro et al. 2011 dão 1,0 a 3,5 m para H. farinosa e até 5,0 m para H. velloziana, que a Flora trata como a mesma espécie; Simão e Scatena, 2,2 a 3,5 m; Souza 2009, até 4,5 m; Plantas para o Futuro – Sul, até 5 m. DIVERGENTE: floracao_meses — outubro a março, julho a novembro, maio a outubro ou contínua, conforme a fonte. Pets: ausente das listas da ASPCA e do MSD, baixadas inteiras de novo; busca por relato de intoxicação só achou sites comerciais sem fonte.",
   "nomes_populares": [
     {
       "nome": "caeté",
