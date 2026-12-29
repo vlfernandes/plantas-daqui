@@ -56,6 +56,13 @@ def versao_flora(db: Path, eml: Path) -> dict:
             "url": meta.get("flora_fonte")}
 
 
+def versao_kew(endemismo: Path) -> dict:
+    """Dia e versão da tabela do Kew usada por scripts/conferir_endemismo.py. A licença CC BY pede o crédito."""
+    d = json.loads(Path(endemismo).read_text(encoding="utf-8"))
+    versao = datetime.date.fromisoformat(d["versao"]).strftime("%d/%m/%Y")
+    return {"data": d["lida_em"], "detalhe": f"versão de {versao}, licença CC BY 3.0", "url": "https://sftp.kew.org/pub/data-repositories/WCVP/"}
+
+
 def data_malhas(pasta: Path) -> str | None:
     """Data do download mais antiga entre as malhas registradas em baixado_em.json."""
     arq = Path(pasta) / "baixado_em.json"

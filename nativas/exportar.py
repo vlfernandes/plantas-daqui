@@ -33,11 +33,10 @@ def valor_fauna(ficha: Ficha) -> int:
 # Categorias da portaria que são "ameaçada de extinção" (extinta, quase ameaçada etc. não são)
 CATEGORIAS_AMEACADA = frozenset({"VU", "EN", "CR"})
 
-# A Flora diz que só existem no Brasil, mas o Kew as dá também fora dele, ou não as tem: ficam sem o selo.
-# Quem preenche é scripts/conferir_endemismo.py.
+# Só existem no Brasil para a Flora e também para o Kew; quem preenche é scripts/conferir_endemismo.py.
 _ENDEMISMO = Path(__file__).resolve().parent.parent / "curadoria" / "pesquisa" / "endemismo.json"
-ENDEMISMO_CONTESTADO = frozenset(
-    nome for nome, fora in json.loads(_ENDEMISMO.read_text(encoding="utf-8"))["especies"].items() if fora != [])
+SO_NO_BRASIL = frozenset(
+    nome for nome, fora in json.loads(_ENDEMISMO.read_text(encoding="utf-8"))["especies"].items() if fora == [])
 
 
 def tem_espinhos(ficha: Ficha) -> bool:
@@ -97,7 +96,7 @@ def resumo_planta(ficha: Ficha, especie, slug: str, fontes_idx: dict[str, int],
         "calcada_fio_ok": fio_ok, "calcada_largura_min": largura_min,
         "fauna": valor_fauna(ficha),
         "ameacada": categoria if categoria in CATEGORIAS_AMEACADA else None,
-        "endemica": especie.endemica and ficha.nome not in ENDEMISMO_CONTESTADO, "espinhos": tem_espinhos(ficha),
+        "endemica": especie.endemica and ficha.nome in SO_NO_BRASIL, "espinhos": tem_espinhos(ficha),
         "cresce_rapido": ficha.crescimento.tem_valor and ficha.crescimento.valor == "rapido",
     }
 
@@ -316,7 +315,7 @@ def especies_catalogo(db: Path, curadas_por_id: dict[int, str], ameacadas: dict[
         resultado.append({
             "id": i, "slug": slug_cientifico(nome, usados, i), "cientifico": nome, "familia": familia,
             "populares": json.loads(populares), "biomas": json.loads(biomas), "estados": json.loads(estados),
-            "endemica": bool(endemica), "ameacada": ameacadas.get(nome), "url_flora": url,
+            "endemica": bool(endemica) and nome in SO_NO_BRASIL, "ameacada": ameacadas.get(nome), "url_flora": url,
             "curada": curadas_por_id.get(i), "foto": fotos.get(str(i)),
         })
         if coletados and (fontes := fontes_da_especie(coletados, i)):

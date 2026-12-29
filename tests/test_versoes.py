@@ -125,3 +125,10 @@ def test_data_fotos_sem_metadado_usa_a_data_do_arquivo_com_aviso(tmp_path, capsy
     assert "AVISO" in capsys.readouterr().err
     arq.unlink()
     assert data_fotos(tmp_path) is None
+
+
+def test_versao_do_kew_leva_o_dia_a_versao_e_a_licenca(tmp_path):
+    from nativas.versoes import versao_kew
+    (tmp_path / "e.json").write_text('{"versao": "2026-06-04", "lida_em": "2026-12-29", "especies": {}}', encoding="utf-8")
+    v = versao_kew(tmp_path / "e.json")
+    assert v["data"] == "2026-12-29" and v["detalhe"] == "versão de 04/06/2026, licença CC BY 3.0"

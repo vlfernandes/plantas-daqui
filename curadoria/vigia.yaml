@@ -13,6 +13,11 @@ fontes:
     metodo: ipt
     nota: Base do catálogo. O arquivo DwC-A (archive.do) não é baixado só para conferir; vale a versão do EML.
 
+  - id: kew-wcvp
+    nome: World Checklist of Vascular Plants, Kew (DwC-A)
+    url: https://sftp.kew.org/pub/data-repositories/WCVP/wcvp_dwca.zip
+    metodo: cabecalhos
+    nota: Diz quais plantas só existem no Brasil; mudou, rodar scripts/conferir_endemismo.py --forcar e exportar o site. Nenhuma ficha cita.
   - id: ibge-malhas-municipios
     nome: IBGE, API de malhas (metadados dos municípios)
     url: https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR/metadados?intrarregiao=municipio

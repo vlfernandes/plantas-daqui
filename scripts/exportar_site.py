@@ -139,7 +139,7 @@ def gerar_versoes(raiz: Path, catalogo: Path, raw: Path, curadoria: Path, saida:
     """site/dados/versoes.json: de quando é cada base. Lê o que está em data/ (fora do git) na hora da exportação."""
     from nativas.ficha import carregar_fontes
     from nativas.versoes import (data_biomas, data_fotos, data_malhas, data_primeira_aparicao,
-                                 data_ultimo_commit, montar_versoes, sem_data, versao_flora)
+                                 data_ultimo_commit, montar_versoes, sem_data, versao_flora, versao_kew)
 
     flora = versao_flora(catalogo, raw / "flora" / "eml.xml")
     fontes = carregar_fontes(curadoria / "fontes.yaml")
@@ -150,6 +150,8 @@ def gerar_versoes(raiz: Path, catalogo: Path, raw: Path, curadoria: Path, saida:
 
     entradas = [
         {"id": "flora", "nome": "Flora e Funga do Brasil (lista de espécies)", "tipo": "baixada", **flora},
+        {"id": "kew", "nome": "World Checklist of Vascular Plants, do Kew: plantas que só existem no Brasil",
+         "tipo": "baixada", **versao_kew(curadoria / "pesquisa" / "endemismo.json")},
         {"id": "biomas", "nome": "Mapa de biomas do IBGE (1:250.000)", "tipo": "edicao",
          "data": data_biomas(raw / "biomas_250mil"), "url": URL_IBGE_BIOMAS},
         {"id": "malhas", "nome": "Malhas de estados e municípios do IBGE", "tipo": "baixada",

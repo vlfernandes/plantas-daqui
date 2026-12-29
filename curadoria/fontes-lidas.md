@@ -8,7 +8,7 @@ Situação em 29/12/2026. **Ler uma fonte para fazer uma ficha não esgota a fon
 | Flora e Funga do Brasil | O catálogo todo: nomes, sinônimos, estados, biomas |
 | Lista nacional de ameaçadas (Portaria 1.783/2026) | Todas as espécies, em `pesquisa/ameacadas.csv` |
 | Registro Nacional de Cultivares | Todos os nomes populares de nativas |
-| World Checklist of Vascular Plants, do Kew | Só a distribuição das plantas com ficha que a Flora dá como só do Brasil, em `pesquisa/endemismo.json`. O resto do catálogo não foi conferido: as páginas de espécie sem ficha seguem a Flora |
+| World Checklist of Vascular Plants, do Kew | Inteira, versão de 04/06/2026, lida em 29/12/2026, só para saber quem "só existe no Brasil": as 20.316 que a Flora dá como endêmicas foram conferidas, em `pesquisa/endemismo.json`. O resto da tabela (onde cada planta cresce no mundo, forma de vida) não foi usado |
 | WebAmbiente, da Embrapa | As 784 espécies: nomes em `pesquisa/nomes-webambiente.json`; sombra, crescimento, porte, flor, fruto e polinização em `pesquisa/webambiente.json` |
 
 ## O que está só indexado

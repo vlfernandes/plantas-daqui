@@ -6,7 +6,7 @@ Cada ficha em `fichas/` é um JSON validado por `nativas/ficha.py`. **As regras 
 1. Uma pessoa ou agente pesquisa com `prompts/pesquisa.md` e escreve `fichas/<slug>.json`.
 2. Outra, que não viu a pesquisa, revisa com `prompts/revisao.md`.
 3. `python scripts/validar_fichas.py` tem de dar `ok`.
-4. `python scripts/guardar_fontes.py --ids …` guarda a cópia das fontes novas, e `python scripts/conferir_endemismo.py` confere no Kew quem "só existe no Brasil".
+4. `python scripts/guardar_fontes.py --ids …` guarda a cópia das fontes novas.
 
 **Completar ou corrigir fichas, em lote**
 1. Pesquisa: `prompts/pesquisa.md` (ou `prompts/manuais.md`, para manual de cidade) gera `completar/<lote>.json`.
@@ -28,7 +28,7 @@ Pesquisar de novo gasta muitos tokens; descobrir que uma fonte mudou não gasta 
 
 Ciclo:
 1. A Action `vigia.yml` roda toda segunda, de manhã e, se algo mudou, **abre uma issue** com as fontes alteradas e as fichas que as citam (lidas das citações em `fichas/*.json`). Ela não faz commit nem push, e não abre outra issue enquanto houver uma aberta com o rótulo `vigia`. Localmente: `python scripts/vigiar_fontes.py`.
-2. Ler a issue e olhar a fonte: mudou de verdade ou só de página? Se mudou, pedir a curadoria **só das fichas afetadas** (como um lote, acima). Fonte sem ficha afetada (IBGE, Flora): regerar `python scripts/construir_catalogo.py` / `scripts/exportar_site.py`. Se a mudança for nas malhas do IBGE (estados e municípios do mapa): apagar `data/raw/malhas/*.geojson` e rodar `python scripts/exportar_site.py --so-malhas`, que baixa de novo o que falta, grava a data em `data/raw/malhas/baixado_em.json` e regera `site/dados/malhas/`; depois `--so-versoes` para a data nova aparecer no Sobre.
+2. Ler a issue e olhar a fonte: mudou de verdade ou só de página? Se mudou, pedir a curadoria **só das fichas afetadas** (como um lote, acima). Fonte sem ficha afetada (IBGE, Flora): regerar `python scripts/construir_catalogo.py` / `scripts/exportar_site.py`. Mudou a Flora ou a tabela do Kew: entre os dois, `python scripts/conferir_endemismo.py --forcar`, que confere quem "só existe no Brasil". Se a mudança for nas malhas do IBGE (estados e municípios do mapa): apagar `data/raw/malhas/*.geojson` e rodar `python scripts/exportar_site.py --so-malhas`, que baixa de novo o que falta, grava a data em `data/raw/malhas/baixado_em.json` e regera `site/dados/malhas/`; depois `--so-versoes` para a data nova aparecer no Sobre.
 3. Exportar o site (`python scripts/exportar_site.py`) e juntar as fichas corrigidas.
 4. `python scripts/vigiar_fontes.py --gravar` e commitar `vigia-estado.json`, para a próxima semana comparar com o novo estado. Sem isso a issue se repete.
 Fonte nova para vigiar: acrescentar em `vigia.yaml` (`fonte:` quando o id citado nas fichas for outro) e rodar com `--gravar`.

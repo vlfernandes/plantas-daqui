@@ -153,21 +153,26 @@ def test_pets_listada_como_nao_toxica_passa_no_filtro():
     assert resumo_planta(_com(pets=_uma("nao_toxica")), ESPECIE, "x", {})["pets_sem_relatos"] is True
 
 
-def test_endemica_do_catalogo():
-    assert resumo_planta(_boa(), ESPECIE, "x", {})["endemica"] is False
-    assert resumo_planta(_boa(), replace(ESPECIE, endemica=True), "x", {})["endemica"] is True
+def test_so_existe_no_brasil_quando_a_flora_e_o_kew_concordam():
+    # no Kew: Abarema acreana cresce também na Colômbia, Abarema diamantina só no Brasil; Eugenia uniflora não foi conferida
+    for nome, flora, esperado in (("Abarema diamantina", True, True), ("Abarema diamantina", False, False),
+                                  ("Abarema acreana", True, False), ("Eugenia uniflora", True, False)):
+        f = _boa().model_copy(update={"nome": nome})
+        assert resumo_planta(f, replace(ESPECIE, endemica=flora), "x", {})["endemica"] is esperado, nome
 
 
-def test_endemica_contestada_fica_sem_o_selo():
-    f = _boa().model_copy(update={"nome": "Jacaranda micrantha"})
-    assert resumo_planta(f, replace(ESPECIE, endemica=True), "x", {})["endemica"] is False
+def test_pagina_sem_ficha_segue_a_mesma_conferencia_do_kew(tmp_path):
+    db = _db(tmp_path, [replace(_esp(i, nome), endemica=True) for i, nome in ((1, "Abarema acreana"), (2, "Abarema diamantina"))])
+    assert [e["endemica"] for e in especies_catalogo(db, {}, {})] == [False, True]
 
 
-def test_todo_selo_so_existe_no_brasil_foi_conferido_no_kew():
+def test_todo_so_existe_no_brasil_do_site_foi_conferido_no_kew():
     especies = json.loads((RAIZ / "curadoria" / "pesquisa" / "endemismo.json").read_text(encoding="utf-8"))["especies"]
-    com_selo = [p["cientifico"] for p in json.loads((RAIZ / "site" / "dados" / "curadas.json").read_text(encoding="utf-8")) if p["endemica"]]
+    dados = RAIZ / "site" / "dados"
+    com_selo = [e["cientifico"] for arq in (dados / "curadas.json", *sorted((dados / "catalogo").glob("[0-9]*.json")))
+                for e in json.loads(arq.read_text(encoding="utf-8")) if e["endemica"]]
     sem_conferir = [n for n in com_selo if especies.get(n) != []]
-    assert not sem_conferir, f"rode scripts/conferir_endemismo.py e exporte de novo: {sem_conferir[:10]}"
+    assert com_selo and not sem_conferir, f"rode scripts/conferir_endemismo.py e exporte de novo: {sem_conferir[:10]}"
 
 
 def test_nome_da_flora_igual_ao_principal_sem_acento_nao_se_repete():
