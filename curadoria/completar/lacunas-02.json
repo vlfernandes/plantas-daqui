@@ -1,0 +1,824 @@
+{
+ "propostas": [
+  {
+   "slug": "iris-da-praia",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "flora-sp-iridaceae",
+     "local": "p. 134 (PDF p. 8), Neomarica candida: frutos em setembro, outubro, novembro, dezembro, janeiro, fevereiro, março e abril"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "coletada com frutos de setembro a abril",
+   "nota": "Etiquetas do GBIF sozinhas não bastam (só agosto e novembro têm dois coletores).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "sagitaria",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "santos-2026-alismataceae-parana",
+     "local": "PDF p. 58-59, material com flor e fruto: janeiro (Ferreira 179, Ziller 1215), março (Santos 07, Witt, Hatschbach 41114, Schwirkowski 2698), abril (Santos 08, Lange 6149, Hatschbach 29399), maio (Savarais 523, Engels 6862, Svolenski 105, Siqueira 1562), junho (Cervi 8281), outubro (Hatschbach 40260, Caxambú 5703), novembro (Oliveira 144) e dezembro (Ziller 1127, Hatschbach 51707, Valduga 208, Moro 801); o texto dá primavera, verão e outono"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-sagittaria-montevidensis",
+     "local": "etiquetas com fruto: junho (Pereira 254, PMSP 13109; Pott 9422, UFMS 53715; Rambo, IAP 41810), setembro (Rodrigues 27, UEM 18576; Tanaka, UNICAMP 115194), outubro (Ungaretti 767, MCN 5424) e novembro (Schwirkowski 2048, FURB 52152); reforçam janeiro, março, abril, maio e dezembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "fenologia: primavera, verão e outono; material com flores e frutos",
+   "nota": "DÚVIDA: fevereiro fica fora só por ter um coletor (Ferreira 315, UFSC 49992), embora a dissertação fale em verão. Agosto tem dois, mas um escreve \"fruto cápsula\", que não é o fruto desta planta; julho tem um. Fontes brasileiras, no lugar da argentina recusada antes.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "maracuja-poranga",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "esashika-2018-fenologia-passiflora",
+     "local": "p. 5, Figura 3, barras de fruto de dois acessos de P. coccinea em Planaltina (DF), 2015 e 2016: janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro; p. 3, texto"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "frutos em vários meses do ano, até na entressafra do maracujá-azedo",
+   "nota": "DIVERGENTE: a mesma página cita Faleiro 2011, com colheita de agosto a outubro no Centro-Oeste. Um acesso (MJ-08-05) deu fruto quase sem parar; o outro (MJ-08-01), em maio, junho e de agosto a novembro. É coleção cultivada no DF, não a Amazônia. Janeiro a abril, julho e dezembro vêm de um acesso só.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "filodendro-cordato",
+   "campo": "frutificacao_meses",
+   "valor": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-philodendron-hederaceum",
+     "local": "etiquetas com fruto: março (Couto 8677, UFES 66538; Calazans 591, RB01172284), abril (Lopes 299, VALE 16308; Nadruz 1616, RB00474184), maio (Martinelli 1907, RB00474167; Magno 302, UFES 62529) e setembro (Engels 3262, UFMT 1106; Mota 11771, IMA 62364); BA, ES, MT e AL"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "frutos verdes, passados ou maduros anotados nas etiquetas",
+   "nota": "DÚVIDA: são só dois coletores por mês e setembro está isolado; março a maio formam época. Em julho e agosto há fruto de um coletor só (Popovkin, BA). A etiqueta Nunes 48 ficou de fora: o mesmo número aparece em janeiro e em maio. Pontes 2010, recusada antes, não foi usada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "caapeba",
+   "campo": "borboletas",
+   "valor": [
+    "Heraclides thoas (caixão-de-defunto; a lagarta come a planta)",
+    "Heraclides hectorides (a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sjc-borboletas-plantas-hospedeiras",
+     "local": "PDF p. 2: Heraclides hectorides e Heraclides thoas brasiliensis, com Piper umbellata (pariparoba) entre as plantas hospedeiras"
+    },
+    {
+     "fonte_id": "carrion-ufsc-borboletas-corrego-grande",
+     "local": "PDF p. 26, plantas hospedeiras de Heraclides thoas: Piper umbellatum [Brasil, Cuba]"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Piper umbellata, pariparoba, entre as hospedeiras das duas Heraclides",
+   "nota": "A recusa anterior foi só pelo HOSTS; estas duas listas foram abertas hoje. H. thoas tem as duas fontes; H. hectorides, só a primeira. A lista da UFSC é compilada e pode ter bebido do HOSTS; a de São José dos Campos não diz de onde tirou.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "capororoca",
+   "campo": "borboletas",
+   "valor": [
+    "Phrygionis polita (mariposa; a lagarta come a planta)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "barros-2007-geometridae-rapanea-umbellata",
+     "local": "resumo: 14 espécies de Geometridae em Rapanea umbellata (sinônimo) em São Carlos (SP); Phrygionis polita foi 48,9% do total; lagartas criadas com a planta"
+    },
+    {
+     "fonte_id": "rodrigues-2023-palyadini-myrsine-umbellata",
+     "local": "resumo: 496 lagartas de Geometridae em Myrsine umbellata no Cerrado de São Carlos (SP); Phrygionis polita foi a mais abundante"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "lagartas de Phrygionis polita, as mais comuns na planta",
+   "nota": "É mariposa, não borboleta, como já há em mais de 20 fichas (murta, tamanqueiro). As duas dissertações são da mesma universidade e do mesmo orientador, por isso uma_fonte. Lidos só os resumos.",
+   "revisao": "corrigida",
+   "motivo": "O site da UFSCar não foi aberto. Os dois resumos estão na BDTD, a biblioteca nacional de teses, que abre sem recusa: a fonte passa a apontar para lá. O resumo diz que a lagarta foi criada com a planta, não com as folhas."
+  },
+  {
+   "slug": "guamirim-branco",
+   "campo": "abelhas",
+   "valor": [
+    "Apis mellifera (abelha-europeia/africanizada)",
+    "Trigona spinipes (irapuá)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pires-souza-2011-myrcia-guianensis",
+     "local": "p. 329 (PDF p. 6), biologia floral: as duas abelhas são as visitantes principais das flores de Myrcia guianensis e M. laruotteana, em mata ciliar do rio Paraná"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "visitantes principais: Apis mellifera e Trigona spinipes",
+   "nota": "A fonte dá as mesmas visitantes para as duas espécies estudadas, sem separar números. É outra fonte que não a tese de Proença, recusada antes.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jeriva",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "selectree-ufei",
+     "local": "https://selectree.calpoly.edu/tree-detail/1361, ficha de Syagrus romanzoffiana, Site Conditions, Water Use Rating: Medium (guia de árvores da Califórnia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Use Rating: Medium",
+   "nota": "Guia de árvores urbanas da Califórnia, clima seco; é a água que a árvore plantada pede. O mesmo campo já serviu para a corticeira-do-banhado.",
+   "revisao": "corrigida",
+   "motivo": "Conferido. Faltava dizer o lugar. A nota vale: o glossário do SelecTree usa as classes do WUCOLS, que são a água que a planta plantada pede, não resistência à seca."
+  },
+  {
+   "slug": "aroeira-pimenteira",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-schinus-terebinthifolia",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Moderate Water",
+   "nota": "DIVERGENTE: o NParks (Singapura) dá água moderada; o SelecTree (Califórnia, https://selectree.calpoly.edu/tree-detail/1323) dá baixa. La Gomera (Canárias) manda regar 3 a 4 vezes por semana no verão, e o Arizona, espaçado. Ficou média.",
+   "revisao": "corrigida",
+   "motivo": "O SelecTree diz mesmo Low, mas o NParks, que agora abre, diz \"Moderate Water\" para a espécie. Fontes que discordam: fica o mais cauteloso, \"media\", como nas outras fichas com esse conflito."
+  },
+  {
+   "slug": "guapuruvu",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-schizolobium-parahyba",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Moderate Water",
+   "nota": "DIVERGENTE: o NParks (Singapura) dá água moderada; o SelecTree (Califórnia, https://selectree.calpoly.edu/tree-detail/1821) dá alta. Ficou média: é a mais cautelosa, e Singapura, quente e úmida, parece mais com a mata daqui.",
+   "revisao": "corrigida",
+   "motivo": "O SelecTree diz mesmo High, mas o NParks, que agora abre, diz \"Moderate Water\" para a espécie. Fontes que discordam: fica o mais cauteloso, \"media\", como nas outras fichas com esse conflito."
+  },
+  {
+   "slug": "cassia-do-nordeste",
+   "campo": "rega",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-senna-spectabilis",
+     "local": "Plant Care and Propagation, Water Preference: Moderate Water (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Moderate Water",
+   "nota": "DIVERGENTE: o NParks (Singapura) dá água moderada; o SelecTree (Califórnia, https://selectree.calpoly.edu/tree-detail/268) dá baixa. Ficou média, como nas outras fichas com esse conflito.",
+   "revisao": "corrigida",
+   "motivo": "O SelecTree diz mesmo Low, mas o NParks, que agora abre, diz \"Moderate Water\" para a espécie. Fontes que discordam: fica o mais cauteloso, \"media\", como nas outras fichas com esse conflito."
+  },
+  {
+   "slug": "cacaueiro",
+   "campo": "crescimento",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "selectree-ufei",
+     "local": "https://selectree.calpoly.edu/tree-detail/1710, ficha de Theobroma cacao, Maximum Growth Rate: ~24 in/year (uns 60 cm por ano); o glossário do site chama esse ritmo de moderado (guia de árvores da Califórnia)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Maximum Growth Rate: ~24 in/year",
+   "nota": "É o ritmo máximo da espécie. Combina com o 1,5 m em 2 anos de Lorenzi, citado na página recusada antes.",
+   "revisao": "corrigida",
+   "motivo": "Conferido. O glossário do próprio SelecTree chama 24 polegadas por ano de \"Moderate\": a classe é da fonte, não emprestada de outra tabela."
+  },
+  {
+   "slug": "calabura",
+   "campo": "crescimento",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "selectree-ufei",
+     "local": "https://selectree.calpoly.edu/tree-detail/2271, ficha de Muntingia calabura, texto da espécie: árvore de crescimento rápido (guia de árvores da Califórnia)"
+    },
+    {
+     "fonte_id": "figueiredo-2008-muntingia-calabura",
+     "local": "Conclusions: árvore de crescimento rápido, que vai bem em solo pobre (São Carlos, SP)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "fast-growing tree",
+   "nota": "DIVERGENTE: o NParks (Singapura) diz moderado; Figueiredo 2008 (São Carlos, SP) e o SelecTree (Califórnia) dizem rápido. Ficou rápido: a fonte brasileira diz isso, e uma de fora não a derruba sozinha.",
+   "revisao": "corrigida",
+   "motivo": "Morton sai: o robots.txt da Purdue proíbe a pasta /newcrop/. Entra Figueiredo 2008, brasileira, que já está na ficha. Fica uma_fonte: só o SelecTree é novo, e o NParks discorda. Manual de outra região não derruba sozinho."
+  },
+  {
+   "slug": "araca",
+   "campo": "borboletas",
+   "valor": [
+    "Idalus agastus (mariposa; a lagarta come as folhas)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "abib-2025-idalus-agastus-myrtaceae",
+     "local": "p. 1-2: lagartas recolhidas em mudas de Psidium cattleyanum num viveiro de fruteiras em Pelotas (RS), setembro e outubro de 2023; comem a folha inteira"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "lagartas de Idalus agastus comeram folhas e brotos das mudas",
+   "nota": "É mariposa, como na capororoca. O relato é de mudas em viveiro.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amor-dobrado",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores, segundo livro sobre os trópicos; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-hpwra-warszewiczia-coccinea",
+     "local": "PDF p. 9, questão 605 (cita Fogden e Fogden 2018, livro sobre flores dos trópicos): as flores atraem beija-flores pequenos e borboletas; p. 13, resumo: polinizada por borboletas e beija-flores (avaliação feita no Havaí)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "pollinated by butterflies and hummingbirds",
+   "nota": "Avaliação feita no Havaí, com base num livro sobre flores dos trópicos. Nenhuma espécie de borboleta é citada.",
+   "revisao": "corrigida",
+   "motivo": "A fonte diz isso da espécie, mas a frase vem de um livro sobre os trópicos, numa avaliação feita no Havaí. A regra pede o lugar dito."
+  },
+  {
+   "slug": "petunia-branca",
+   "campo": "borboletas",
+   "valor": [
+    "mariposas-esfinge (família Sphingidae; polinizam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "li-2023-petunia-axillaris-exserta",
+     "local": "introdução: P. axillaris é polinizada por mariposas-esfinge (cita Galliot 2006 e Venail 2010)"
+    },
+    {
+     "fonte_id": "binaghi-2023-petunia-axillaris-exserta",
+     "local": "introdução: P. axillaris é polinizada por mariposas-esfinge"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "P. axillaris is pollinated by hawkmoths",
+   "nota": "É mariposa, não borboleta; fumo-de-jardim já tem este mesmo tipo de valor. São artigos de genética que dizem quem poliniza, não contagem de visitantes. Os dois artigos são do mesmo grupo e valem como uma fonte. Venail 2010, recusado antes por não abrir, continua fechado; estes dois são de acesso livre.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "heliconia-papagaio",
+   "campos": [
+    "crescimento"
+   ],
+   "onde": "UF/IFAS FP249 diz rápido, mas para o gênero Heliconia; a ficha da espécie na Universidade Americana de Beirute não abre mais; NC State não tem a planta; biblioteca"
+  },
+  {
+   "slug": "seringueira",
+   "campos": [
+    "pets"
+   ],
+   "onde": "Feedipedia, relida em 28/12/2026: a semente crua solta cianeto; morte descrita só em gansos, e bois e porcos comem o farelo tratado. ASPCA e MSD não listam. Nada sobre cão ou gato"
+  },
+  {
+   "slug": "alecrim-de-campinas",
+   "campos": [
+    "pets"
+   ],
+   "onde": "busca nova e três estudos da USP: casos naturais só em bovinos; coelhos e cobaias só em laboratório. ASPCA e MSD não listam. Nada sobre cão ou gato"
+  },
+  {
+   "slug": "jatoba",
+   "campos": [
+    "rega",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "rega: SelecTree não tem a espécie, WUCOLS e NParks recusam o acesso. pets: nenhum caso em animal; segue o relato da vagem e da resina em pessoas. borboletas: Embrapa, São José dos Campos, UFSC, UFRN e Europe PMC sem a espécie; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "jatoba-miudo",
+   "campos": [
+    "pets"
+   ],
+   "onde": "nenhum caso em animal; vale a mesma prova do gênero (vagem e resina do jatobá)"
+  },
+  {
+   "slug": "pacari",
+   "campos": [
+    "poda"
+   ],
+   "onde": "a lista de São José dos Campos cita a árvore sem falar de poda; os manuais de Curitiba e Jaú não abriram (404); Embrapa só trata de madeira; biblioteca"
+  },
+  {
+   "slug": "erva-cidreira-de-arbusto",
+   "campos": [
+    "crescimento"
+   ],
+   "onde": "Embrapa, UFC, Unicamp, IF Baiano, UnB e NC State não dizem a velocidade; Useful Tropical Plants (lento) já foi recusada"
+  },
+  {
+   "slug": "ludwigia-sedioides",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "etiquetas do GBIF recontadas: um coletor por mês; floras do Ceará e de Curucutu não tratam a espécie; Pott e Pott 2000 não dá os meses"
+  },
+  {
+   "slug": "acoita-cavalo",
+   "campos": [
+    "poda"
+   ],
+   "onde": "as listas de João Pessoa e São José dos Campos citam a árvore sem falar da poda dela; o manual de Curitiba não abriu (404); Embrapa só trata de madeira; biblioteca"
+  },
+  {
+   "slug": "mucuna",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "nenhum estudo de fenologia; a vagem seca fica na planta e as etiquetas dão o ano todo"
+  },
+  {
+   "slug": "mandioca",
+   "campos": [
+    "floracao_meses",
+    "frutificacao_meses"
+   ],
+   "onde": "varia com a variedade e a idade da planta; etiquetas dão o ano todo; nenhum estudo com mais de um plantio"
+  },
+  {
+   "slug": "buriti",
+   "campos": [
+    "vaso_ou_chao"
+   ],
+   "onde": "SelecTree só fala de terra encharcada e controle de erosão; Plantas para o Futuro só diz que serve ao paisagismo; nenhuma fala de vaso, quintal ou canteiro"
+  },
+  {
+   "slug": "chupa-ferro",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "São José dos Campos e UFSC listam outras Rutaceae, não esta; Museu Goeldi 2014 trata de outra planta; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "guamirim-de-folha-fina",
+   "campos": [
+    "frutifera"
+   ],
+   "onde": "nenhuma fonte nova diz que se come o fruto desta espécie; a única era relato indireto, já recusada"
+  },
+  {
+   "slug": "camboim",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "busca por lagartas em Myrtaceae: nenhuma em Myrciaria tenella; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "iris-da-praia",
+   "campos": [
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Flora de São Paulo, etiquetas, GloBI e estudos de Neomarica (só N. northiana, com abelhas); nenhuma diz se o fruto se come ou não"
+  },
+  {
+   "slug": "falsa-iris-graciosa",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Flora de São Paulo (PDF p. 9) diz que o fruto maduro ainda não foi coletado; etiquetas com um coletor por mês; UF/IFAS e NC State tratam do gênero ou da planta trocada (branca e azul)"
+  },
+  {
+   "slug": "jurema-dagua",
+   "campos": [
+    "porte_m"
+   ],
+   "onde": "NC State não tem; nenhuma fonte nova dá altura em cultivo; ela cresce deitada sobre a água"
+  },
+  {
+   "slug": "batata-d-agua",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "estudos dão besouros como polinizadores (Cyclocephala, Prance 1980); abelha só em outra ninfeia; Europe PMC sem resultado"
+  },
+  {
+   "slug": "alfavaca-anis",
+   "campos": [
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "borboletas: Schoeninger 2012 contou 24 Lepidoptera nas flores, sem separar borboleta de mariposa. aves: nenhum registro. frutifera: ninguém diz que o fruto se come nem que não se come"
+  },
+  {
+   "slug": "bacabinha",
+   "campos": [
+    "rega"
+   ],
+   "onde": "SelecTree e NC State não têm a palmeira; as fontes da ficha falam de terra úmida, não de quanto regar"
+  },
+  {
+   "slug": "trevo-roxo",
+   "campos": [
+    "poda"
+   ],
+   "onde": "NC State (Cooperative Extension) só fala de diminuir a rega no descanso; RHS diz que não precisa"
+  },
+  {
+   "slug": "camarao-vermelho",
+   "campos": [
+    "floracao_meses"
+   ],
+   "onde": "etiquetas já recusadas; nenhum estudo de fenologia achado"
+  },
+  {
+   "slug": "grama-batatais",
+   "campos": [
+    "poda"
+   ],
+   "onde": "NC State e gramados: só altura de corte"
+  },
+  {
+   "slug": "maracuja-azedo",
+   "campos": [
+    "porte_m"
+   ],
+   "onde": "NC State não tem; Embrapa dá a altura do arame, não a da planta"
+  },
+  {
+   "slug": "guarana",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "dissertação do INPA (Oliveira 2018, já registrada), Tabela 3 e Apêndice C: 32 espécies de borboleta no guaranazal e no mato em volta, sem dizer em qual flor; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "rosa-madeira",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "estudo de Minas Gerais é de outra Pereskia (P. aculeata); NC State fala do gênero; loja não conta; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "sacharosa",
+   "campos": [
+    "luz",
+    "rega",
+    "crescimento",
+    "vaso_ou_chao",
+    "solo"
+   ],
+   "onde": "NC State fala do gênero; RHS, SelecTree, Leuenberger 1986 e Embrapa Pantanal não dão cultivo; PFAF já recusada por misturar com P. bleo"
+  },
+  {
+   "slug": "flor-de-sao-miguel",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "estudo da Flórida (2023) só dá Euglossa dilemma, que não vive no Brasil, e por uma foto; estudo da Martinica (2026) não abriu; etiqueta da Costa Rica sem conferir"
+  },
+  {
+   "slug": "ginseng-brasileiro",
+   "campos": [
+    "rega",
+    "vaso_ou_chao"
+   ],
+   "onde": "as fontes seguem sendo de lavoura e de experimento em vaso; nada para casa"
+  },
+  {
+   "slug": "samambaia-azul",
+   "campos": [
+    "poda"
+   ],
+   "onde": "NC State (página da espécie) só diz pouca manutenção; a do cultivar já foi recusada"
+  },
+  {
+   "slug": "caapeba",
+   "campos": [
+    "frutifera"
+   ],
+   "onde": "o catálogo da UFSCar só dá a semente como tempero; o dono decidiu em 24/12/2026 que a ficha não diz que a planta se come"
+  },
+  {
+   "slug": "quaresmeira",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "Flora de São Paulo só dá flor em março; CEMIG 2011 dá estações, não meses; Unicamp recusou o acesso; a cápsula seca fica na planta e as etiquetas dão o ano todo"
+  },
+  {
+   "slug": "jabuticabeira",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "Embrapa 2025 achou Idalus agastus em Myrciaria cauliflora, que é outra jabuticabeira; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "aguape-de-flor-azul",
+   "campos": [
+    "frutifera"
+   ],
+   "onde": "só há fonte para plantas da América do Norte, e só da semente; já recusada"
+  },
+  {
+   "slug": "aguape-de-flor-azul",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "não falta mais: o lote embrapa-02 já pôs janeiro a novembro (pontederiaceae-pantanal-2001, p. 19); reli a página e dá o mesmo valor"
+  },
+  {
+   "slug": "amor-crescido",
+   "campos": [
+    "frutificacao_meses"
+   ],
+   "onde": "jardim da Embrapa em Belém não viu fruto de 2010 a 2013; etiquetas só em maio, todas de Alagoas"
+  },
+  {
+   "slug": "abieiro",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "estudo do Equador (2025) só chega ao gênero; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "araca-guineense",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "busca por lagartas em Myrtaceae: nenhuma em Psidium guineense; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "pau-amargoso",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "nenhum estudo de lagarta ou de visitante; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "espeta-nariz",
+   "campos": [
+    "vaso_ou_chao",
+    "frutificacao_meses",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Plantas para o Futuro Centro-Oeste (p. 1055-1056) não dá nada disso; etiquetas com fruto em 11 meses, muitas \"fruto velho\" ou \"seco\": o capítulo seco fica na haste e não marca época; GloBI sem registro"
+  },
+  {
+   "slug": "casca-branca",
+   "campos": [
+    "solo"
+   ],
+   "onde": "Flora de São Paulo e etiquetas dão só o lugar onde vive (cerrado, cerradão, mata de galeria); nenhuma fonte de cultivo"
+  },
+  {
+   "slug": "petunia-mexicana",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "Flórida (2023): Euglossa dilemma, que não vive no Brasil; Bangcoc (2018): não diz quais abelhas foram a esta flor; Martinica (2026) não abriu"
+  },
+  {
+   "slug": "salseiro",
+   "campos": [
+    "poda"
+   ],
+   "onde": "manuais do Chile, México, Equador e Espanha não falam da poda desta espécie; biblioteca"
+  },
+  {
+   "slug": "bordao-de-velho",
+   "campos": [
+    "aves"
+   ],
+   "onde": "Embrapa, Europe PMC e GloBI: só o registro solto já recusado"
+  },
+  {
+   "slug": "pau-cigarra",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "São José dos Campos lista outras Senna; estudo de Leucidia recusou o acesso; Europe PMC sem resultado; só o HOSTS (não consultado) e listas que o copiam"
+  },
+  {
+   "slug": "cassia-do-nordeste",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "São José dos Campos lista outras Senna; a UFSC só a dá fora do Brasil (já recusada); Europe PMC sem resultado"
+  },
+  {
+   "slug": "beldroega-da-praia",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "a FNPS (Flórida) só cita a borboleta miami blue, já recusada por não viver no Brasil"
+  },
+  {
+   "slug": "rainha-do-abismo",
+   "campos": [
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "RHS diz que não precisa de poda e não dá a velocidade; flora do Paraná dá flor, não fruto; uma etiqueta com fruto; beija-flor aparece só como tipo de polinização suposto, sem ninguém ter visto"
+  },
+  {
+   "slug": "cubiu",
+   "campos": [
+    "poda"
+   ],
+   "onde": "NC State não tem; as fontes seguem sendo manuais de lavoura"
+  },
+  {
+   "slug": "taperebazeiro",
+   "campos": [
+    "crescimento"
+   ],
+   "onde": "SelecTree e NC State não têm a espécie; as fontes já pesadas se contradizem (moderado e lento)"
+  },
+  {
+   "slug": "grama-santo-agostinho",
+   "campos": [
+    "porte_m",
+    "poda",
+    "aves"
+   ],
+   "onde": "NC State não dá altura; poda só como corte de gramado; GloBI só dá aves da Austrália e de Galápagos"
+  },
+  {
+   "slug": "estevia",
+   "campos": [
+    "poda",
+    "floracao_meses"
+   ],
+   "onde": "NC State só fala de tirar botões de flor; estudos dão o tamanho do dia (cerca de 13 h), não os meses"
+  },
+  {
+   "slug": "aricuriroba",
+   "campos": [
+    "poda"
+   ],
+   "onde": "UF/IFAS não tem página da espécie; a de poda de palmeiras é geral"
+  },
+  {
+   "slug": "cariru",
+   "campos": [
+    "aves"
+   ],
+   "onde": "busca em português, Europe PMC e GloBI: nenhuma ave comendo a semente ou o fruto"
+  },
+  {
+   "slug": "merindiba",
+   "campos": [
+    "pets"
+   ],
+   "onde": "relatos só em gado (Kalunga) e teste em ratas; ASPCA e MSD não listam; nada sobre cão ou gato"
+  },
+  {
+   "slug": "cacaueiro",
+   "campos": [
+    "floracao_meses"
+   ],
+   "onde": "CEPLAC BT 215 (p. 8 a 10) dá só a tendência: sobe na primavera, pico no fim do ano, cai até o inverno; BT 218 já recusado; etiquetas são quase todas de plantas cultivadas e de coleção de clones"
+  },
+  {
+   "slug": "baririco-verdadeiro",
+   "campos": [
+    "luz",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "luz: as etiquetas seguem divididas entre sol e sombra; NParks recusa o acesso; UNF e guias da Flórida mostram outra planta com este nome; Lovo 2021 só trata da formação da flor"
+  },
+  {
+   "slug": "ameixa-brava",
+   "campos": [
+    "poda"
+   ],
+   "onde": "NC State e SelecTree não têm a espécie; biblioteca; ICRAF e Guam já pesados"
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "maracuja-poranga",
+   "campo": "floracao_meses",
+   "problema": "faltam março, abril, maio e junho: em Planaltina (DF) a espécie deu flor em todos os meses de 2015 e 2016; a ficha só tem os meses da Amazônia Central",
+   "fonte": "esashika-2018-fenologia-passiflora",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "esashika-2018-fenologia-passiflora",
+     "local": "p. 3, texto (flores em todos os meses do ano), e p. 5, Figura 3, dois acessos de P. coccinea em Planaltina (DF): janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro"
+    },
+    {
+     "fonte_id": "fischer-leal-2006-passiflora-coccinea",
+     "local": "Material and Methods, Study site and species: floresce de julho a fevereiro na Amazônia Central"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "alecrim-de-campinas",
+   "campo": "pets",
+   "problema": "a ficha está sem_dados porque Palmas não cita cães ou gatos, mas a regra aceita \"animais em geral\": a p. 67 define as plantas tóxicas como as que fazem mal a pessoas ou a animais domésticos, manda identificá-las no Quadro 11 e põe esta espécie nele",
+   "fonte": "palmas-plano-arborizacao",
+   "valor": "toxica",
+   "citacoes": [
+    {
+     "fonte_id": "palmas-plano-arborizacao",
+     "local": "p. 67, texto e Quadro 11 (como Holocalyx glaziovii, sinônimo): entre as plantas tóxicas, as que fazem mal a pessoas ou a animais domésticos; toda a planta tem princípios tóxicos; não cita cães nem gatos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  }
+ ]
+}

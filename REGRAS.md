@@ -120,7 +120,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 - **Meses:** a união do que as fontes brasileiras dão, com todos os meses escritos na citação.
 - **Meses por etiqueta de herbário:** dois coletores ou mais no mês e pelo menos um quarto das etiquetas do mês mais forte. A mesma equipe no mesmo dia vale uma. Campo em branco e "sem flor" não contam; abra uma amostra. Dois meses soltos ou um plantio só ficam de fora. Se der o ano todo, confira de novo.
 - `frutifera`: a fonte diz que **gente come o fruto**. Existir fruto não basta, e falso exige fonte. O texto diz qual parte e como; se só se come cozido ou maduro, ou outra parte faz mal, há alerta.
-- **Bichos:** nome científico, e se a ave come o fruto ou visita a flor. "Insetos" e "songbirds" não entram; borboletas sem espécie dita entram assim. Ninho e bicho só de passagem não contam. Uma etiqueta sozinha não basta. Bicho visto em outro país entra com o lugar dito.
+- **Bichos:** nome científico, e se a ave come o fruto ou visita a flor. "Insetos" e "songbirds" não entram; borboletas sem espécie dita entram assim. Ninho e bicho só de passagem não contam. Uma etiqueta sozinha não basta. Bicho visto em outro país entra com o lugar dito, se ele também vive no Brasil (registro no GBIF).
 
 ## 8. Nomes e variedades
 
@@ -194,6 +194,7 @@ Padrão tirado de versões que o dono escolheu às cegas, em textos reais do sit
 ## 14. Casos já decididos
 
 - Opuntia: `pets` fica `sem_dados`, com DIVERGENTE.
+- Solanum: a ASPCA põe o gênero inteiro entre os tóxicos, mas ele tem comestíveis, como o tomate. Sem prova na espécie, `pets` fica `sem_dados`, com alerta para cães e gatos.
 - Aráceas: seguir as fichas de Philodendron, Anthurium e Monstera.
 - *Justicia brandegeeana*, o camarão-vermelho do México, fica fora: não é nativa. A ficha `camarao-vermelho` é de outra espécie, nativa.
 - Lagarta Lonomia: vive em muitas árvores; o alerta está só na corticeira-do-banhado.

@@ -155,6 +155,10 @@
     "valor": [
       1,
       2,
+      3,
+      4,
+      5,
+      6,
       7,
       8,
       9,
@@ -164,6 +168,10 @@
     ],
     "citacoes": [
       {
+        "fonte_id": "esashika-2018-fenologia-passiflora",
+        "local": "p. 3, texto (flores em todos os meses do ano), e p. 5, Figura 3, dois acessos de P. coccinea em Planaltina (DF): janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro"
+      },
+      {
         "fonte_id": "fischer-leal-2006-passiflora-coccinea",
         "local": "Material and Methods, Study site and species: floresce de julho a fevereiro na Amazônia Central"
       }
@@ -171,10 +179,27 @@
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "esashika-2018-fenologia-passiflora",
+        "local": "p. 5, Figura 3, barras de fruto de dois acessos de P. coccinea em Planaltina (DF), 2015 e 2016: janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro; p. 3, texto"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -354,8 +379,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (24/12/2026). MUDOU: (1) suporte true → sem_dados (a ficha fica incompleta): NParks só diz que sobe com gavinhas e o guia da RHS é do gênero. Achada uma tabela do South Florida Water Management District (Waterwise vines, p. 75) que diz 'Requires strong support' para P. coccinea, mas a foto dela mostra folhas de três pontas, que não são desta espécie; não usada; (2) luz e crescimento ganharam a circular 860 da Universidade da Flórida, que descreve a planta certa (folha simples, com pelos por baixo). A mesma circular diz que o fruto é de qualidade inferior. Conferido: nome (Flora e Storti 2002), beija-flor, abelha e borboleta, vistos em estudo de campo, não em etiqueta. Fotos: as 7 têm grau de pesquisa e licença conferidos pelo GBIF; folha inteira e brácteas grandes separam de P. vitifolia. Da extração: Nome principal: o da Flora do Brasil (maracujá-poranga), também em Storti 2002. pets sem_dados: ASPCA e Manual MSD Veterinário não listam Passiflora; as provas em animais são de outras espécies do gênero, e o alerta fala do cianeto. Não achei fonte que diga em que parte de P. coccinea está o cianeto nem sobre o fruto verde dela; por isso o alerta fala de outros maracujás (P. foetida e P. suberosa). floracao_meses: Storti estudou flores em agosto e setembro em Manaus, de acordo com Fischer & Leal. abelhas: Trigona cf. spinipes também coleta pólen, com identificação incerta, deixada de fora; Amazilia sp. idem nas aves. porte_m sem_dados: nenhuma altura em cultivo achada. Invasão: a avaliação da Universidade da Flórida (2015) deu risco baixo; sem alerta. Luz: rótulos do Brasil a dão como heliófita (HCF 41082; HCF 14593; UPCB 25094), não usados como citação. FOTOS: a espécie se confunde com P. vitifolia (folha de três pontas) e com híbridos; as 7 foram vistas em tamanho médio e têm folha inteira, serrilhada, e brácteas vermelhas grandes; são da Guiana Francesa e do Suriname, em ambiente silvestre. A única livre do Brasil (Serra do Navio, AP) mostra a flor de longe, sem folha clara, e ficou de fora. RNC: 'CP MJ-08-01' é código de coleção e não entrou. solo, propagacao, vaso_ou_chao, poda, calcada, sob_fiacao e frutificacao_meses: sem fonte. Não consta em ameacadas.csv. | Completar (28/12/2026): suporte, solo, propagacao.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (24/12/2026). MUDOU: (1) suporte true → sem_dados (a ficha fica incompleta): NParks só diz que sobe com gavinhas e o guia da RHS é do gênero. Achada uma tabela do South Florida Water Management District (Waterwise vines, p. 75) que diz 'Requires strong support' para P. coccinea, mas a foto dela mostra folhas de três pontas, que não são desta espécie; não usada; (2) luz e crescimento ganharam a circular 860 da Universidade da Flórida, que descreve a planta certa (folha simples, com pelos por baixo). A mesma circular diz que o fruto é de qualidade inferior. Conferido: nome (Flora e Storti 2002), beija-flor, abelha e borboleta, vistos em estudo de campo, não em etiqueta. Fotos: as 7 têm grau de pesquisa e licença conferidos pelo GBIF; folha inteira e brácteas grandes separam de P. vitifolia. Da extração: Nome principal: o da Flora do Brasil (maracujá-poranga), também em Storti 2002. pets sem_dados: ASPCA e Manual MSD Veterinário não listam Passiflora; as provas em animais são de outras espécies do gênero, e o alerta fala do cianeto. Não achei fonte que diga em que parte de P. coccinea está o cianeto nem sobre o fruto verde dela; por isso o alerta fala de outros maracujás (P. foetida e P. suberosa). floracao_meses: Storti estudou flores em agosto e setembro em Manaus, de acordo com Fischer & Leal. abelhas: Trigona cf. spinipes também coleta pólen, com identificação incerta, deixada de fora; Amazilia sp. idem nas aves. porte_m sem_dados: nenhuma altura em cultivo achada. Invasão: a avaliação da Universidade da Flórida (2015) deu risco baixo; sem alerta. Luz: rótulos do Brasil a dão como heliófita (HCF 41082; HCF 14593; UPCB 25094), não usados como citação. FOTOS: a espécie se confunde com P. vitifolia (folha de três pontas) e com híbridos; as 7 foram vistas em tamanho médio e têm folha inteira, serrilhada, e brácteas vermelhas grandes; são da Guiana Francesa e do Suriname, em ambiente silvestre. A única livre do Brasil (Serra do Navio, AP) mostra a flor de longe, sem folha clara, e ficou de fora. RNC: 'CP MJ-08-01' é código de coleção e não entrou. solo, propagacao, vaso_ou_chao, poda, calcada, sob_fiacao e frutificacao_meses: sem fonte. Não consta em ameacadas.csv. | Completar (28/12/2026): suporte, solo, propagacao. | Completar (29/12/2026): frutificacao_meses, floracao_meses (corrigido). | DIVERGENTE: frutificacao_meses — a mesma página cita Faleiro 2011, com colheita de agosto a outubro no Centro-Oeste. Um acesso (MJ-08-05) deu fruto quase sem parar; o outro (MJ-08-01), em maio, junho e de agosto a novembro. É coleção cultivada no DF, não a Amazônia. Janeiro a abril, julho e dezembro vêm de um acesso só.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

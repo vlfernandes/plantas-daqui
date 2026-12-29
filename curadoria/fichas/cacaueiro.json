@@ -104,10 +104,14 @@
     "confianca": "uma_fonte"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "medio",
+    "citacoes": [
+      {
+        "fonte_id": "selectree-ufei",
+        "local": "https://selectree.calpoly.edu/tree-detail/1710, ficha de Theobroma cacao, Maximum Growth Rate: ~24 in/year (uns 60 cm por ano); o glossário do site chama esse ritmo de moderado (guia de árvores da Califórnia)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "raiz": {
     "valor": "precisa_de_espaco",
@@ -211,7 +215,7 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "frutificacao_meses": {
     "valor": [
@@ -463,8 +467,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão 20/12/2026. Confirmado nas fontes (PDFs abertos): luz (Cartilha CEPLAC p. 5 e 22–24 do PDF; Silva & Carvalho 1986 p. 444–445), porte_m 3 m (Cartilha p. 5: 2,5–3 m em cultivo), solo (p. 17), poda leve (p. 37–41: poda de formação e manutenção, retirando ramos sombreados/improdutivos; 'leve' é a leitura mais próxima, a fonte não usa a palavra), propagacao (BT 202 p. 10 e 24 do PDF; Cartilha p. 19–22), frutificação o ano todo (Cartilha p. 73, calendário do Pará), frutifera (Cartilha p. 12; Shanley p. 228). Fotos conferidas: todas mostram a planta. Mudanças: pets passou a confirmado com a HPWRA (Plant Pono, 2018), que diz explicitamente 'tóxica para cães e gatos' para T. cacao; alerta reescrito para não afirmar o que a fonte não diz (frutos caídos) e ganhou a 2ª fonte (confirmado); resumo reescrito ('agridoce' trocado por 'doce', como na Cartilha p. 12: polpa rica em açúcares). Floração ficou sem_dados (a Cartilha p. 73 só diz que a floração ocorre 120–150 dias antes da colheita; não dá meses). calcada sem_dados: espécie ausente de calcada-especies.csv e dos manuais da biblioteca. Não consta em ameacadas.csv. Invasora: HPWRA dá risco baixo (escore −2); naturalizada em Porto Rico e citada em listas de daninhas, mas sem impacto comprovado fora da área nativa — sem alerta de invasora. DIVERGENTE: porte_m — Cartilha CEPLAC p. 5 do PDF: 2,5–3 m em cultivo (até 5 m em planta de semente; até 20 m na mata); Shanley p. 228: árvore de 10 a 12 m (sem dizer se é em cultivo); HPWRA p. 7 (citando Lim 2012): geralmente 4–8 m, raramente 20 m; nenhum manual de arborização urbana cita a espécie; mantido 3 m (fonte de cultivo). | Completar (28/12/2026): rega, rega_quando, vaso_ou_chao, sob_fiacao, borboletas. | Completar (28/12/2026): raiz (corrigido), raiz_tipo, raiz_texto (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão 20/12/2026. Confirmado nas fontes (PDFs abertos): luz (Cartilha CEPLAC p. 5 e 22–24 do PDF; Silva & Carvalho 1986 p. 444–445), porte_m 3 m (Cartilha p. 5: 2,5–3 m em cultivo), solo (p. 17), poda leve (p. 37–41: poda de formação e manutenção, retirando ramos sombreados/improdutivos; 'leve' é a leitura mais próxima, a fonte não usa a palavra), propagacao (BT 202 p. 10 e 24 do PDF; Cartilha p. 19–22), frutificação o ano todo (Cartilha p. 73, calendário do Pará), frutifera (Cartilha p. 12; Shanley p. 228). Fotos conferidas: todas mostram a planta. Mudanças: pets passou a confirmado com a HPWRA (Plant Pono, 2018), que diz explicitamente 'tóxica para cães e gatos' para T. cacao; alerta reescrito para não afirmar o que a fonte não diz (frutos caídos) e ganhou a 2ª fonte (confirmado); resumo reescrito ('agridoce' trocado por 'doce', como na Cartilha p. 12: polpa rica em açúcares). Floração ficou sem_dados (a Cartilha p. 73 só diz que a floração ocorre 120–150 dias antes da colheita; não dá meses). calcada sem_dados: espécie ausente de calcada-especies.csv e dos manuais da biblioteca. Não consta em ameacadas.csv. Invasora: HPWRA dá risco baixo (escore −2); naturalizada em Porto Rico e citada em listas de daninhas, mas sem impacto comprovado fora da área nativa — sem alerta de invasora. DIVERGENTE: porte_m — Cartilha CEPLAC p. 5 do PDF: 2,5–3 m em cultivo (até 5 m em planta de semente; até 20 m na mata); Shanley p. 228: árvore de 10 a 12 m (sem dizer se é em cultivo); HPWRA p. 7 (citando Lim 2012): geralmente 4–8 m, raramente 20 m; nenhum manual de arborização urbana cita a espécie; mantido 3 m (fonte de cultivo). | Completar (28/12/2026): rega, rega_quando, vaso_ou_chao, sob_fiacao, borboletas. | Completar (28/12/2026): raiz (corrigido), raiz_tipo, raiz_texto (corrigido). | Completar (29/12/2026): crescimento.",
   "nomes_populares": [
     {
       "nome": "cacaueiro",

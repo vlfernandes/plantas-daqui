@@ -6,13 +6,17 @@ Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lot
 - Em revisão quando o limite de uso chegou (28/12/2026): incompletas-09; publicadas-24, 25 e 27. Pesquisa pronta, falta revisar: publicadas-28 e 31. Proposta sem `revisao` no JSON ainda não foi revista.
 - Em pesquisa nesse momento: publicadas-01 a 04, 06, 16 a 19, 29, 30, 32 a 34 e 39. Sem `<lote>.json` ou sem todas as plantas do lote, a pesquisa parou no meio.
 - A começar: publicadas-07 a 15 (árvores e palmeiras)
-- A fazer depois dos lotes: repetir o que dependia da Embrapa (domínio fora do ar em 28/12/2026): Pott & Pott para os aguapés; Documentos 177 (rega da espinheira-santa); incompletas-01 e publicadas-05, 20 e 35 inteiros.
 - No fim: exportar o site, medir fotos das fichas novas, testes completos.
 - Conferido: cipo-cruz passa a 7,6 m (Waterwise, maior altura em cultivo). Facheiro: busca refeita em 28/12, sem relato de toxicidade do fruto desta espécie; segue frutífera.
 - Antes de publicar ficha que estava fora do site: preencher `para` nos alertas de toxicidade (lista em c05f3f4 em diante).
 - Lemos et al. 2007 (Embrapa): Thracides phidon em helicônias (pendente, papagaio, bananeira-do-mato).
 - `para`: conferido nas 15 fichas novas desta rodada. Nas que já estavam no ar, a falta de `para` foi decisão da publicação delas (aviso só de gado, de madeira serrada etc.). Preencher quando ficarem completas: amarilis, anturio-gracile, anturio-selvagem, batata-de-teiu, begonia-azedinha, camapu, caju-rasteiro, carqueja, dipladenia, gravateiro, imbe-veruga, jalapa-do-campo, maranta-cinza, pacova, philodendron-brandtianum, philodendron-mayoi, salva-do-marajo, taioba, banana-do-mato, cacau-jacare.
-- Reabrir na Embrapa: CT178 (lagartas em butiás; Opsiphanes invirae na carnaúba), docs 1138178 e 1138180 (lagartas de palmeiras, jerivá), 1144463 (polinização do maracujá-azedo), 500 Perguntas Abacaxi, 1171684 (sete-cascas), Doc. 243 (arborização no semiárido, imburana-de-cambão).
 - Banco HOSTS (data.nhm.ac.uk) recusa robôs: 17 fichas perderam as borboletas que vinham só de lá. Para voltar, é preciso alguém baixar a planilha pelo navegador, no site do museu.
 - Lagarta Lonomia: vive em muitas árvores, nativas e de fora; sem alerta só na corticeira-do-banhado. Dois artigos ligam as duas (nota em publicadas-07).
 - 28/12/2026, 13h40: os 48 lotes aplicados. 701 dados novos e 198 corrigidos em 458 fichas; 592 fichas completas. Site exportado, montado e testado, à espera da liberação para publicar. Falta só repetir o que depende da Embrapa.
+- 29/12/2026: embrapa-01 e 02, raiz-11 a 13 e lacunas-01 e 02 aplicados. Fichas novas: cabreúva-vermelha e cabreúva-parda. As 46 ervas e cactos que só esperavam a rega foram conferidas; cabeça-de-frade, banana-do-mato e jericó seguem fora por falta de luz com fonte. Nenhum campo vazio está sem busca.
+- Pistas que justificam reabrir campo já procurado:
+  - WebAmbiente (Embrapa) traz luz, porte e uso de muitas nativas, mas a ficha só abre enviando a busca do site: depende do sim do dono. Tucumã e paxiúba esperam por isso e por altura em cultivo.
+  - Guia Arbopasto (Embrapa 2012) avalia raiz à mostra em árvores adultas; falta usar em babaçu, cedro, jacarandá-de-espinho, jenipapeiro, peroba-do-cerrado e tucumã, só para `raiz_texto`.
+  - Lista de semeadura direta de 2020 (Infoteca, doc 1127494): propagação do aldrago.
+  - flora.ipe.org.br tem campo de raiz por espécie; fora do ar em 28/12/2026.

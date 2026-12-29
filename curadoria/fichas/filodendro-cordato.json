@@ -212,10 +212,19 @@
     "procurado_em": "2026-12-28"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": [
+      3,
+      4,
+      5,
+      9
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "gbif-etiquetas-philodendron-hederaceum",
+        "local": "etiquetas com fruto: março (Couto 8677, UFES 66538; Calazans 591, RB01172284), abril (Lopes 299, VALE 16308; Nadruz 1616, RB00474184), maio (Martinelli 1907, RB00474167; Magno 302, UFES 62529) e setembro (Engels 3262, UFMT 1106; Mota 11771, IMA 62364); BA, ES, MT e AL"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": false,
@@ -369,8 +378,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão independente em 22/12/2026. CONFIRMADO nas fontes web (NCSU, UF/IFAS, ASPCA, NParks, EPPO): luz (NCSU: luz média, tolera pouca luz, categorias sombra profunda/meia-sombra; UF: luz difusa a sombra), rega média, porte 1,8 m (limite superior da faixa de cultivo do NCSU, 4 in–6 ft; a descrição cita até 13 ft ≈ 4 m na natureza), crescimento rápido, solo, estaquia, frutífera false (NCSU: frutos entre as partes venenosas), pets tóxica (ASPCA: tóxica para cães, gatos e cavalos; NCSU; UF), alerta de oxalato, as 6 cultivares do NCSU e o nome 'filodendro' (EPPO, português). Tipo trepadeira bate com a Flora (liana/volúvel/trepadeira); Amazônia e Mata Atlântica conforme o catálogo. SUPORTE: mantido false — UF e NParks descrevem cultivo pendente em vaso suspenso sem apoio; tutor é opcional. MUDOU: acrescentado alerta invasora_fora_da_area — a avaliação HPWRA (plantpono-hpwra-philodendron-hederaceum, 2023) dá alto risco e registra naturalização no Havaí, com propagação por pedaços de caule; POWO/NCSU também a listam como introduzida em Bangladesh e Seychelles. Não consta em ameacadas.csv. Fotos conferidas: as 5 mostram a planta (folhas, espatas e infrutescência). NParks é a página das cultivares variegadas da var. hederaceum. msd-vet-plantas não foi necessário (toxica já tem 3 fontes). | Completar (28/12/2026): rega_quando. | Completar (28/12/2026): raiz_tipo.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "revisão independente em 22/12/2026. CONFIRMADO nas fontes web (NCSU, UF/IFAS, ASPCA, NParks, EPPO): luz (NCSU: luz média, tolera pouca luz, categorias sombra profunda/meia-sombra; UF: luz difusa a sombra), rega média, porte 1,8 m (limite superior da faixa de cultivo do NCSU, 4 in–6 ft; a descrição cita até 13 ft ≈ 4 m na natureza), crescimento rápido, solo, estaquia, frutífera false (NCSU: frutos entre as partes venenosas), pets tóxica (ASPCA: tóxica para cães, gatos e cavalos; NCSU; UF), alerta de oxalato, as 6 cultivares do NCSU e o nome 'filodendro' (EPPO, português). Tipo trepadeira bate com a Flora (liana/volúvel/trepadeira); Amazônia e Mata Atlântica conforme o catálogo. SUPORTE: mantido false — UF e NParks descrevem cultivo pendente em vaso suspenso sem apoio; tutor é opcional. MUDOU: acrescentado alerta invasora_fora_da_area — a avaliação HPWRA (plantpono-hpwra-philodendron-hederaceum, 2023) dá alto risco e registra naturalização no Havaí, com propagação por pedaços de caule; POWO/NCSU também a listam como introduzida em Bangladesh e Seychelles. Não consta em ameacadas.csv. Fotos conferidas: as 5 mostram a planta (folhas, espatas e infrutescência). NParks é a página das cultivares variegadas da var. hederaceum. msd-vet-plantas não foi necessário (toxica já tem 3 fontes). | Completar (28/12/2026): rega_quando. | Completar (28/12/2026): raiz_tipo. | Completar (29/12/2026): frutificacao_meses.",
   "nomes_populares": [
     {
       "nome": "filodendro-cordato",
