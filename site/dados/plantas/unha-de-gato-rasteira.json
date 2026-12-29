@@ -38,7 +38,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
@@ -50,11 +50,11 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 1,
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "esperaí",
   "unha-de-gato",
@@ -92,11 +92,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2411,
+     "fonte": 2415,
      "local": "p. 21 e 39-40 do PDF: heliófita; indicada para plantio com outras culturas a campo aberto"
     },
     {
-     "fonte": 2569,
+     "fonte": 2574,
      "local": "p. 62: não tolera sombra total; pede cerca de 25% de sombra lateral"
     }
    ]
@@ -121,19 +121,24 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2279,
+     "fonte": 2283,
      "local": "p. 1100 do PDF: cultivar com tutor de 2 m"
     },
     {
-     "fonte": 2569,
+     "fonte": 2574,
      "local": "p. 62: árvores recomendadas como tutores"
     }
    ]
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Uncaria guianensis (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Rápido (entre 30 e 100 cm/ano)"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -165,11 +170,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2279,
+     "fonte": 2283,
      "local": "p. 1100 do PDF: covas a 3x3 m ou 4x3 m"
     },
     {
-     "fonte": 2411,
+     "fonte": 2415,
      "local": "p. 39 do PDF: plantio a campo aberto"
     }
    ]
@@ -182,7 +187,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2411,
+     "fonte": 2415,
      "local": "p. 20-21 do PDF: solos úmidos, mesmo mal drenados ou degradados"
     }
    ]
@@ -200,11 +205,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2279,
+     "fonte": 2283,
      "local": "p. 1100 do PDF"
     },
     {
-     "fonte": 2411,
+     "fonte": 2415,
      "local": "p. 27 e 35 do PDF"
     }
    ]
@@ -220,11 +225,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2428,
+     "fonte": 2432,
      "local": "p. 70, texto e Tabela 2: no Acre, floresce de maio a julho"
     },
     {
-     "fonte": 1171,
+     "fonte": 1172,
      "local": "etiquetas do Brasil, equipes com flor por mês: mar 15, abr 14, mai 25, jun 5, jul 10 (março a julho); nos outros meses, 4 ou menos"
     }
    ]
@@ -239,11 +244,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2428,
+     "fonte": 2432,
      "local": "p. 70, texto e Tabela 2: no Acre, frutifica em julho e agosto; sementes de agosto a outubro"
     },
     {
-     "fonte": 1171,
+     "fonte": 1172,
      "local": "etiquetas do Brasil com fruto dito maduro, aberto ou soltando semente: julho (Bronholi, Nave), setembro (Marimon) e outubro (Oliveira e Zanin, Passarelli), em Mato Grosso"
     }
    ]
@@ -269,9 +274,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Uncaria guianensis (busca pelo nome), Polinização: Mariposas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -288,7 +300,7 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2279,
+    "fonte": 2283,
     "local": "p. 1096 e 1099 do PDF: espinho em gancho em cada axila; U. guianensis é menos estudada"
    },
    {
@@ -302,7 +314,7 @@
    "nome": "garra-de-gavião",
    "citacoes": [
     {
-     "fonte": 2279,
+     "fonte": 2283,
      "local": "p. 1096 do PDF"
     }
    ]
@@ -311,7 +323,7 @@
    "nome": "unha-de-cigana",
    "citacoes": [
     {
-     "fonte": 2279,
+     "fonte": 2283,
      "local": "p. 1096 do PDF"
     }
    ]
@@ -320,7 +332,7 @@
    "nome": "unha-de-gato-rasteira",
    "citacoes": [
     {
-     "fonte": 2842,
+     "fonte": 2847,
      "local": "p. 143 do PDF: nome popular da espécie"
     }
    ]

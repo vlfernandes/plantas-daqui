@@ -30,7 +30,7 @@
  "porte_m": 3.0,
  "vaso_ou_chao": "chao",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -49,7 +49,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -130,11 +130,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2335,
+     "fonte": 2339,
      "local": "p. 26 (Arbustivas: sarandi vermelho, ideal para sol e ambientes úmidos)"
     },
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 22 (Sarandi-vermelho: arbusto heliófito)"
     }
    ]
@@ -154,11 +154,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 22 (de 1 a 3 metros de altura)"
     },
     {
-     "fonte": 3301,
+     "fonte": 3306,
      "local": "p. 504 (arbusto de 2 a 3 m de altura; resumo p. 503: até 3 m)"
     }
    ]
@@ -173,7 +173,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3344,
+     "fonte": 3349,
      "local": "Introdução (S. schottiana e P. sellowianus consideradas de crescimento rápido, cit. Reitz 1988)"
     }
    ]
@@ -208,7 +208,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2335,
+     "fonte": 2339,
      "local": "p. 9, tabela de espaçamento: arbusto para maciços, 100 cm entre mudas"
     }
    ]
@@ -220,7 +220,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2335,
+     "fonte": 2339,
      "local": "p. 26 (ideal para sol e ambientes úmidos)"
     }
    ]
@@ -238,11 +238,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 22 (forma de propagação: via semente e por estaquia)"
     },
     {
-     "fonte": 3303,
+     "fonte": 3308,
      "local": "resumo (pegamento de 78% das estacas em margem de arroio)"
     }
    ]
@@ -261,7 +261,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 22 (floresce de maio a dezembro, cit. Flora e Funga do Brasil 2022)"
     }
    ]
@@ -273,7 +273,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 22 (frutifica em junho, cit. Flora e Funga do Brasil 2022)"
     }
    ]
@@ -289,9 +289,16 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Phyllanthus sellowianus (busca pelo nome), Polinização: abelhas e outros insetos"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -314,7 +321,7 @@
    "nome": "sarandi-vermelho",
    "citacoes": [
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 22"
     }
    ]
@@ -323,7 +330,7 @@
    "nome": "sarandi-branco",
    "citacoes": [
     {
-     "fonte": 3358,
+     "fonte": 3363,
      "local": "p. 26 (título citado nas referências)"
     }
    ]
@@ -332,7 +339,7 @@
    "nome": "sarandi",
    "citacoes": [
     {
-     "fonte": 2335,
+     "fonte": 2339,
      "local": "p. 9 do PDF: nome popular da espécie"
     }
    ]

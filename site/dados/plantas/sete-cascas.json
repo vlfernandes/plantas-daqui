@@ -29,7 +29,7 @@
  "porte_m": 10.0,
  "vaso_ou_chao": null,
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
@@ -42,7 +42,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
- "fauna": 0,
+ "fauna": 2,
  "ameacada": "EN",
  "endemica": true,
  "espinhos": false,
@@ -136,9 +136,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "lento",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Handroanthus spongiosus (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ]
   },
   "calcada": {
    "valor": "apta",
@@ -149,7 +154,7 @@
      "local": "p. 95 impressa (PDF p. 9), Tabela 1: Handroanthus spongiosus (grafado shongiosus), local de plantio: calçadas"
     },
     {
-     "fonte": 1705,
+     "fonte": 1706,
      "local": "PDF p. 407 (PE), tabela: adequada para calçadas e espaços abertos; raiz apropriada para calçada"
     }
    ]
@@ -186,11 +191,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 928,
+     "fonte": 929,
      "local": "p. 2, Resultados e Conclusão: ocorre em solos argilosos, francos e arenosos, com preferência pelos de textura arenosa"
     },
     {
-     "fonte": 2880,
+     "fonte": 2885,
      "local": "p. 2, Introdução: ocorre principalmente em solos arenosos"
     }
    ]
@@ -207,7 +212,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2880,
+     "fonte": 2885,
      "local": "p. 1-3, Resumo e Material e Métodos: mudas produzidas a partir de sementes de frutos maduros (coletados em novembro, Pernambuco), em viveiro com 50% de sombreamento por 180 dias"
     }
    ]
@@ -255,9 +260,16 @@
    "citacoes": []
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Handroanthus spongiosus (busca pelo nome), Polinização: Abelhas"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -280,7 +292,7 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1710,
+    "fonte": 1711,
     "local": "Anexo, nº 715: Bignoniaceae, Handroanthus spongiosus, EN"
    },
    {
@@ -294,7 +306,7 @@
    "nome": "ipê-cascudo",
    "citacoes": [
     {
-     "fonte": 1611,
+     "fonte": 1612,
      "local": "registro nº 45482"
     }
    ]

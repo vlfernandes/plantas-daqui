@@ -54,7 +54,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -69,7 +69,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 2,
+ "fauna": 3,
  "ameacada": "EN",
  "endemica": false,
  "espinhos": false,
@@ -140,11 +140,11 @@
      "local": "p. 392 (impressa 390), Características Silviculturais: parcialmente de sombra quando jovem, de sol quando adulta"
     },
     {
-     "fonte": 2280,
+     "fonte": 2284,
      "local": "p. 445: planta heliófita ou semi-heliófita"
     },
     {
-     "fonte": 793,
+     "fonte": 794,
      "local": "p. 710, Plantio: tolerância à sombra: sim"
     }
    ]
@@ -164,11 +164,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2957,
+     "fonte": 2962,
      "local": "Anexo I (espécies indicadas para arborização de calçada), Potenciais, Porte Gigante, PDF p. 72 (impressa 74): altura 20-35 m; Anexo II (área interna), Grande Porte, PDF p. 98-99 (impressas 100-101): Cedrela fissilis, 20-35 m (linhas conferidas nas páginas renderizadas)"
     },
     {
-     "fonte": 1558,
+     "fonte": 1559,
      "local": "PDF p. 7, lista 'Árvores para áreas livres': cedro, 8-35 m"
     }
    ]
@@ -188,7 +188,7 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1558,
+     "fonte": 1559,
      "local": "PDF p. 7, lista 'Árvores para áreas livres': cedro, grande (8-35 m); não consta das listas de calçada; PDF p. 4: calçada sem fiação só recebe espécies de até 12 m"
     },
     {
@@ -206,7 +206,7 @@
      "local": "PDF p. 4: coluna de fiação nas calçadas: sem"
     },
     {
-     "fonte": 1560,
+     "fonte": 1561,
      "local": "PDF p. 71: Cedrela fissilis na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
     }
    ]
@@ -235,7 +235,7 @@
      "local": "PDF p. 394, Paisagístico: parques e grandes jardins"
     },
     {
-     "fonte": 2280,
+     "fonte": 2284,
      "local": "PDF p. 445: parques e jardins"
     }
    ]
@@ -254,15 +254,15 @@
      "local": "p. 390 (impressa 388), Solos: profundos e úmidos, mas bem drenados, textura argilosa a areno-argilosa"
     },
     {
-     "fonte": 2280,
+     "fonte": 2284,
      "local": "p. 445: solos argilosos, úmidos e profundos"
     },
     {
-     "fonte": 2957,
+     "fonte": 2962,
      "local": "Anexo II (área interna), Grande Porte, PDF p. 98-99 (impressas 100-101): Cedrela fissilis, condição de umidade: solos úmidos e profundos"
     },
     {
-     "fonte": 793,
+     "fonte": 794,
      "local": "p. 710, Solo: bem-drenado fértil"
     }
    ]
@@ -289,11 +289,11 @@
      "local": "p. 391 (impressa 389), Propagação vegetativa: estacas enraízam com relativa facilidade"
     },
     {
-     "fonte": 2280,
+     "fonte": 2284,
      "local": "p. 446, Propagação: semeadura em canteiros ou direta"
     },
     {
-     "fonte": 793,
+     "fonte": 794,
      "local": "p. 710, Forma de plantio: por mudas, semeadura direta, propagação vegetativa"
     }
    ]
@@ -316,7 +316,7 @@
      "local": "p. 388 (impressa 386), Floração: agosto a setembro em GO; agosto a dezembro em MG; setembro a novembro no RS; setembro a dezembro em SC; setembro a janeiro no PR e em SP; outubro a fevereiro na BA; janeiro no PA; janeiro a março no ES"
     },
     {
-     "fonte": 2280,
+     "fonte": 2284,
      "local": "p. 444: floresce em setembro e outubro (Região Sul)"
     }
    ]
@@ -341,11 +341,11 @@
      "local": "p. 388 (impressa 386), Frutificação: abril a agosto no RS; maio a julho em MG; junho a julho no ES; junho a setembro em SP; julho a agosto no PR e em SC; agosto a setembro no RJ; novembro a fevereiro em GO"
     },
     {
-     "fonte": 2280,
+     "fonte": 2284,
      "local": "p. 444: frutos amadurecem de junho a agosto (Região Sul)"
     },
     {
-     "fonte": 2970,
+     "fonte": 2975,
      "local": "ficha Cedro, Frutos: junho/agosto (São Paulo)"
     }
    ]
@@ -364,7 +364,7 @@
      "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 23/12/2026: gênero Cedrela ausente"
     },
     {
-     "fonte": 1798,
+     "fonte": 1799,
      "local": "tabelas de plantas tóxicas, consultadas em 23/12/2026: gênero Cedrela ausente"
     }
    ]
@@ -387,9 +387,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Cedrela fissilis (busca pelo nome), Polinização: Mariposas, abelhas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -410,7 +417,7 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1710,
+    "fonte": 1711,
     "local": "Anexo: Cedrela fissilis, EN"
    },
    {
@@ -418,11 +425,11 @@
     "local": "p. 392 (impressa 390): plantio puro a pleno sol desaconselhado pelo ataque da broca-do-cedro (Hypsipyla grandella)"
    },
    {
-    "fonte": 2280,
+    "fonte": 2284,
     "local": "p. 445-446: nunca plantar em agrupamentos homogêneos, por causa da broca; p. 444: 20 a 25 m de altura"
    },
    {
-    "fonte": 2957,
+    "fonte": 2962,
     "local": "Anexo I, PDF p. 72 (impressa 74): Porte Gigante, 20-35 m"
    },
    {

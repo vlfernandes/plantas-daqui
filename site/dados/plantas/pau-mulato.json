@@ -26,11 +26,11 @@
  "porte_m": 30.0,
  "vaso_ou_chao": "chao",
  "frutifera": null,
- "abelhas": false,
+ "abelhas": true,
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -42,7 +42,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
- "fauna": 0,
+ "fauna": 3,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -95,7 +95,7 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1: cultivar sob sol pleno"
     },
     {
@@ -109,7 +109,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1-2: solo irrigado regularmente; irrigar nos primeiros anos"
     }
    ]
@@ -119,7 +119,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1: cultivar em solo irrigado regularmente, não resiste à estiagem prolongada; p. 2: irrigar nos primeiros anos"
     }
    ]
@@ -129,15 +129,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2957,
+     "fonte": 2962,
      "local": "p. 72 (Anexo I) e p. 106 do PDF: 20 a 30 m"
     },
     {
-     "fonte": 2963,
+     "fonte": 2968,
      "local": "ficha de Calycophyllum spruceanum: 20 a 30 m"
     },
     {
-     "fonte": 3227,
+     "fonte": 3232,
      "local": "até 30 m"
     }
    ]
@@ -162,11 +162,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2809,
+     "fonte": 2814,
      "local": "PDF p. 126, Tabela 23, nº 51: recomendada para plantio em calçadas, tipologias T1 a T4"
     },
     {
-     "fonte": 2564,
+     "fonte": 2569,
      "local": "PDF p. 53, Anexo II, grande porte: pau-mulato em passeios de vias públicas, sem fiação, largura de 3,0 a 4,0 m; altura de 20 a 30 m"
     }
    ]
@@ -176,7 +176,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2564,
+     "fonte": 2569,
      "local": "PDF p. 53, Anexo II, grande porte: 'Pau-mulato (Calycophyllum spruceanum)', 20 a 30 m; coluna de fiação: 'Sem' marcada, 'Com' vazia"
     }
    ]
@@ -186,7 +186,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2957,
+     "fonte": 2962,
      "local": "Anexo I, Potenciais, Porte Gigante, PDF p. 72-73 (impressas 74-75), observações do pau-mulato: \"sapobembas; intolerante a seca\""
     }
    ]
@@ -196,7 +196,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2957,
+     "fonte": 2962,
      "local": "Anexo I, Potenciais, Porte Gigante, PDF p. 72-73 (impressas 74-75), observações do pau-mulato: \"sapobembas; intolerante a seca\""
     }
    ]
@@ -208,7 +208,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2957,
+     "fonte": 2962,
      "local": "Anexo I, PDF p. 72-73 (impressas 74-75), observações do pau-mulato: sapobembas"
     }
    ]
@@ -218,7 +218,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1-2: plantio em covas amplas; uso em alamedas, bosques e parques"
     }
    ]
@@ -233,7 +233,7 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1: solo fértil, profundo e rico em húmus"
     },
     {
@@ -259,7 +259,7 @@
      "local": "p. 5 do PDF: mudas por semente e por estaca"
     },
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1-2: sementes frescas"
     }
    ]
@@ -279,7 +279,7 @@
      "local": "p. 4 do PDF: março a maio, no Acre"
     },
     {
-     "fonte": 2963,
+     "fonte": 2968,
      "local": "ficha de Calycophyllum spruceanum: junho e julho"
     }
    ]
@@ -301,7 +301,7 @@
      "local": "p. 4 do PDF: maio a setembro, no Acre"
     },
     {
-     "fonte": 2963,
+     "fonte": 2968,
      "local": "ficha de Calycophyllum spruceanum: outubro e novembro"
     }
    ]
@@ -320,15 +320,22 @@
      "local": "listas completas 'Plants Toxic/Non-Toxic to Dogs' e 'to Cats', consultadas em 23/12/2026: Calycophyllum spruceanum e o gênero Calycophyllum ausentes"
     },
     {
-     "fonte": 1798,
+     "fonte": 1799,
      "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', consultada em 23/12/2026: Calycophyllum spruceanum e o gênero Calycophyllum ausentes"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Calycophyllum spruceanum (busca pelo nome), Polinização: abelhas, mariposas"
+    }
+   ]
   },
   "aves": {
    "valor": null,
@@ -336,9 +343,16 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 3506,
+     "local": "ficha de Calycophyllum spruceanum (busca pelo nome), Polinização: abelhas, mariposas"
+    }
+   ]
   }
  },
  "alertas": {
@@ -355,11 +369,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 2957,
+    "fonte": 2962,
     "local": "p. 106 do PDF: 20 a 30 m"
    },
    {
-    "fonte": 2333,
+    "fonte": 2337,
     "local": "p. 1: não resiste à estiagem prolongada nem ao frio intenso"
    }
   ]
@@ -369,7 +383,7 @@
    "nome": "mateiro",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1, Outros nomes"
     }
    ]
@@ -378,7 +392,7 @@
    "nome": "mateiro-da-várzea",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2337,
      "local": "p. 1, Outros nomes"
     }
    ]
