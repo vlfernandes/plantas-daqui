@@ -54,7 +54,7 @@
  "porte_m": 6.0,
  "vaso_ou_chao": "chao",
  "frutifera": true,
- "abelhas": false,
+ "abelhas": true,
  "aves": true,
  "beija_flor": false,
  "outras_aves": true,
@@ -68,7 +68,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 3.0,
- "fauna": 3,
+ "fauna": 5,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
@@ -122,31 +122,31 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2510,
      "local": "etiqueta de coleta: arbusto de cerca de 1 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 2331,
+     "fonte": 2507,
      "local": "etiqueta de coleta: arbusto de 0,5 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1180,
+     "fonte": 1260,
      "local": "etiqueta de coleta: arbusto de cerca de 1 m, heliófito (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 1233,
+     "fonte": 1322,
      "local": "etiqueta de coleta: árvore de cerca de 7 m, heliófila (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 2318,
+     "fonte": 2492,
      "local": "etiqueta de coleta: arbusto de 1,5 m, heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 3250,
+     "fonte": 3482,
      "local": "etiqueta de coleta: arvoreta de 3,5 m, semi-ciófila, isto é, de meia-sombra (habitat; não é recomendação de cultivo)"
     },
     {
-     "fonte": 342,
+     "fonte": 365,
      "local": "etiqueta de coleta: semi-ciófito, isto é, de meia-sombra (habitat; não é recomendação de cultivo)"
     }
    ]
@@ -166,11 +166,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2564,
      "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 45: altura de 3 a 6 m"
     },
     {
-     "fonte": 2593,
+     "fonte": 2775,
      "local": "PDF p. 93: altura de 6 a 12 m"
     }
    ]
@@ -190,11 +190,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2564,
      "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 45: Guamirim, passeio de 1,5 a 2,0 m"
     },
     {
-     "fonte": 2593,
+     "fonte": 2775,
      "local": "PDF p. 93: Cambuí, indicada para ruas, praças, jardins e orla"
     }
    ]
@@ -204,7 +204,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2564,
      "local": "Anexo II, Tabela 1 (pequeno porte), PDF p. 45: Guamirim, com e sem fiação"
     }
    ]
@@ -229,11 +229,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2564,
      "local": "Anexo II, Tabela 1, PDF p. 45: plantio em passeio"
     },
     {
-     "fonte": 2593,
+     "fonte": 2775,
      "local": "PDF p. 93: ruas, praças, jardins e orla"
     }
    ]
@@ -262,7 +262,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2564,
      "local": "Anexo II, Tabela 1, PDF p. 45: outubro a dezembro (Recife)"
     }
    ]
@@ -277,7 +277,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 276,
+     "fonte": 297,
      "local": "PDF p. 3, tabela das espécies: Myrcia guianensis, parte comestível fruto, ao natural ou processado"
     }
    ]
@@ -287,19 +287,27 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 108,
+     "fonte": 117,
      "local": "listas de cães e gatos baixadas em 20/12/2026: Myrcia ausente"
     },
     {
-     "fonte": 1668,
+     "fonte": 1798,
      "local": "tabela consultada em 20/12/2026: Myrcia ausente"
     }
    ]
   },
   "abelhas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Apis mellifera (abelha-europeia/africanizada)",
+    "Trigona spinipes (irapuá)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2272,
+     "local": "p. 329 (PDF p. 6), biologia floral: as duas abelhas são as visitantes principais das flores de Myrcia guianensis e M. laruotteana, em mata ciliar do rio Paraná"
+    }
+   ]
   },
   "aves": {
    "valor": [
@@ -310,15 +318,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2593,
+     "fonte": 2775,
      "local": "PDF p. 93: os frutos atraem a avifauna"
     },
     {
-     "fonte": 2694,
+     "fonte": 2890,
      "local": "Tabela 2, coluna Myrcia guianensis: Elaenia spp. (2 registros) e Tangara cayana (1)"
     },
     {
-     "fonte": 2203,
+     "fonte": 2365,
      "local": "PDF p. 102: frutos de Myrcia torta (sinônimo) comidos por Neothraupis fasciata"
     }
    ]
@@ -339,7 +347,7 @@
    "nome": "mapirunga",
    "citacoes": [
     {
-     "fonte": 1437,
+     "fonte": 1539,
      "local": "resumo: popularmente conhecida como mapirunga, litoral do Ceará"
     }
    ]
@@ -348,7 +356,7 @@
    "nome": "pedra-ume-caá",
    "citacoes": [
     {
-     "fonte": 276,
+     "fonte": 297,
      "local": "PDF p. 3, tabela das espécies"
     }
    ]

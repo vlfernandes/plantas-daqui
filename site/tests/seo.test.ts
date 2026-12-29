@@ -32,7 +32,7 @@ describe('endereços', () => {
 describe('descrição da ficha', () => {
   it('nome popular, científico, bioma e o que ela oferece', () => {
     expect(descricaoFicha(acai)).toBe(
-      'Açaizeiro (Euterpe oleracea), palmeira nativa da Amazônia e do Cerrado. Até 20 m, sol pleno. Dá fruto comestível e atrai abelhas e aves.',
+      'Açaizeiro (Euterpe oleracea), palmeira nativa da Amazônia e do Cerrado. Até 20 m, sol pleno. Dá fruto comestível e atrai abelhas, aves e borboletas.',
     );
   });
   it('tóxica vem antes do resto', () => {

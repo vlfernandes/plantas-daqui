@@ -28,7 +28,7 @@
  "aves": false,
  "beija_flor": false,
  "outras_aves": false,
- "borboletas": false,
+ "borboletas": true,
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
@@ -38,7 +38,7 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 4,
  "ameacada": "EN",
  "endemica": true,
  "espinhos": true,
@@ -93,11 +93,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 168, Características silviculturais: essencialmente heliófila; pode ser plantada a pleno sol"
     },
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 158, Perspectivas: pede certa sombra no começo; depois pode ser cultivada a pleno sol"
     }
    ]
@@ -117,7 +117,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2750,
+     "fonte": 2957,
      "local": "PDF p. 114 (impressa 116), Anexo II, espécies para áreas internas, Palmeiras: Butia eriospatha, 4 a 5 m"
     }
    ]
@@ -132,7 +132,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 168, Crescimento e produção: crescimento lento"
     }
    ]
@@ -167,11 +167,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 157: usada na ornamentação de jardins e no paisagismo urbano"
     },
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 168: cultivada em pomares domésticos na região Sul"
     }
    ]
@@ -185,11 +185,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 167-168, Solos: ocorre em afloramentos rochosos e solos rasos, de fertilidade baixa a alta"
     },
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 158: tolera diversos tipos de solo"
     }
    ]
@@ -206,11 +206,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 168, Produção de mudas: emergência cerca de 6 meses após a semeadura"
     },
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 158, Propagação: exclusivamente por sementes"
     }
    ]
@@ -224,11 +224,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 166: novembro a dezembro em SC; novembro a janeiro no PR"
     },
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 851, tabela: novembro a dezembro"
     }
    ]
@@ -246,11 +246,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 166: frutos maduros em janeiro e fevereiro em SC; março a maio no PR"
     },
     {
-     "fonte": 2750,
+     "fonte": 2957,
      "local": "PDF p. 115 (impressa 117), Anexo II: frutificação de novembro a janeiro, em São Paulo"
     }
    ]
@@ -260,11 +260,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 168: frutos comestíveis"
     },
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 157: polpa usada em sucos, licores, geleias, sorvetes e doces"
     }
    ]
@@ -274,11 +274,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 108,
+     "fonte": 117,
      "local": "listas completas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 23/12/2026: gênero Butia ausente"
     },
     {
-     "fonte": 1668,
+     "fonte": 1798,
      "local": "tabelas de plantas tóxicas, consultadas em 23/12/2026: gênero Butia ausente; as 'palmeiras' citadas são cicadáceas"
     }
    ]
@@ -290,11 +290,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 551,
+     "fonte": 587,
      "local": "p. 166, Biologia Reprodutiva: polinização essencialmente por abelhas; p. 168, Apícola: grande potencial melífero"
     },
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 851, Anexo 1, espécies melíferas da região Sul: Butia eriospatha"
     }
    ]
@@ -305,9 +305,20 @@
    "citacoes": []
   },
   "borboletas": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "Opsiphanes invirae (a lagarta come as folhas)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 641,
+     "local": "PDF p. 3, Plantas hospedeiras: O. invirae ataca Butia eriospatha"
+    },
+    {
+     "fonte": 766,
+     "local": "PDF p. 3: lagarta na folhagem de Butia eriospatha"
+    }
+   ]
   }
  },
  "alertas": {
@@ -324,15 +335,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1585,
+    "fonte": 1710,
     "local": "Anexo, nº 314, Arecaceae: Butia eriospatha, EN (curadoria/pesquisa/ameacadas.csv)"
    },
    {
-    "fonte": 551,
+    "fonte": 587,
     "local": "p. 166: pecíolo armado de espinhos nas margens"
    },
    {
-    "fonte": 2123,
+    "fonte": 2280,
     "local": "p. 156: pecíolos com dentes ou espinhos de 15 a 21 mm"
    }
   ]
@@ -342,7 +353,7 @@
    "nome": "macumá",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 156, Nomes populares"
     }
    ]
@@ -351,7 +362,7 @@
    "nome": "butiá-vinagre",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 156, Nomes populares"
     }
    ]
@@ -360,7 +371,7 @@
    "nome": "butiá-serrano",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 110, Quadro 2"
     }
    ]
@@ -369,7 +380,7 @@
    "nome": "butiazeiro-serrano",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 110, Quadro 2"
     }
    ]
@@ -378,7 +389,7 @@
    "nome": "butiá-vermelho",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 110, Quadro 2"
     }
    ]
@@ -387,7 +398,7 @@
    "nome": "butiá-peludo",
    "citacoes": [
     {
-     "fonte": 2123,
+     "fonte": 2280,
      "local": "p. 110, Quadro 2"
     }
    ]

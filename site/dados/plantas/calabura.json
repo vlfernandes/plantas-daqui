@@ -52,7 +52,7 @@
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "tamauã",
   "curumim",
@@ -111,7 +111,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1896,
+     "fonte": 2033,
      "local": "Light Preference: Full Sun (cultivo em Singapura)"
     }
    ]
@@ -121,7 +121,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1896,
+     "fonte": 2033,
      "local": "Water Preference: Moderate Water; o texto diz que aguenta seca (cultivo em Singapura)"
     }
    ]
@@ -136,11 +136,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2599,
+     "fonte": 2784,
      "local": "p. 43, Apêndice I: médio porte; p. 17, Figura 8: médio porte vai de 8 a 12 m (usado o limite superior)"
     },
     {
-     "fonte": 1500,
+     "fonte": 1612,
      "local": "PDF p. 3, item 63: altura de 5 a 10 m"
     }
    ]
@@ -151,20 +151,29 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2837,
+     "local": "https://selectree.calpoly.edu/tree-detail/2271, ficha de Muntingia calabura, texto da espécie: árvore de crescimento rápido (guia de árvores da Califórnia)"
+    },
+    {
+     "fonte": 939,
+     "local": "Conclusions: árvore de crescimento rápido, que vai bem em solo pobre (São Carlos, SP)"
+    }
+   ]
   },
   "calcada": {
    "valor": "apta",
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1500,
+     "fonte": 1612,
      "local": "PDF p. 3, item 63: indicação 2 e 3, canteiro e calçada (legenda na p. 1)"
     },
     {
-     "fonte": 2599,
+     "fonte": 2784,
      "local": "p. 43, Apêndice I: médio porte, indicada para praça, parque e calçada (PÇ, PQ e CD); p. 17: médio porte em passeios de 2,60 a 3,60 m"
     }
    ]
@@ -174,7 +183,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 375,
+     "fonte": 401,
      "local": "PDF p. 7, Quadro 2: 'Muntingia calabura, Calabura', 'Sem' na coluna F/C (fiação nas calçadas); alturas entre 7 e 12 m"
     }
    ]
@@ -184,7 +193,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 298,
+     "fonte": 320,
      "local": "PDF p. 50 (p. 91), RAÍZ: rasas, pouco desenvolvidas, mas extensas; Sitios donde plantar: marcada para calçada (Banqueta)"
     }
    ]
@@ -194,7 +203,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 298,
+     "fonte": 320,
      "local": "PDF p. 50 (p. 91), RAÍZ: rasas, pouco desenvolvidas, mas extensas; Sitios donde plantar: marcada para calçada (Banqueta)"
     }
    ]
@@ -206,7 +215,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 298,
+     "fonte": 320,
      "local": "PDF p. 50 (p. 91), RAÍZ: rasas, pouco desenvolvidas, mas extensas; Sitios donde plantar: marcada para calçada (Banqueta)"
     }
    ]
@@ -216,11 +225,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1500,
+     "fonte": 1612,
      "local": "PDF p. 3, item 63: plantio em canteiro e calçada"
     },
     {
-     "fonte": 2599,
+     "fonte": 2784,
      "local": "p. 43, Apêndice I: plantio em praça, parque e calçada"
     }
    ]
@@ -232,7 +241,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 852,
+     "fonte": 906,
      "local": "Quadro Ecology, Soil drainage, Optimal: well (dry spells)"
     }
    ]
@@ -242,7 +251,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2989,
+     "fonte": 3205,
      "local": "Texto principal: galhos fracos; recomenda podar com frequência os ramos compridos"
     }
    ]
@@ -254,11 +263,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1896,
+     "fonte": 2033,
      "local": "Propagation Method: Seed (Singapura)"
     },
     {
-     "fonte": 883,
+     "fonte": 939,
      "local": "p. 993 (resumo): germinação rápida e com taxa alta"
     }
    ]
@@ -281,11 +290,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1500,
+     "fonte": 1612,
      "local": "PDF p. 3, item 63: flor o ano todo (AT)"
     },
     {
-     "fonte": 883,
+     "fonte": 939,
      "local": "p. 995-996, Resultados: flores o ano inteiro (São Carlos, SP, plantas cultivadas)"
     }
    ]
@@ -308,11 +317,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1500,
+     "fonte": 1612,
      "local": "PDF p. 3, item 63: fruto o ano todo (AT)"
     },
     {
-     "fonte": 883,
+     "fonte": 939,
      "local": "p. 995-996, Resultados: frutos o ano inteiro (São Carlos, SP, plantas cultivadas)"
     }
    ]
@@ -322,11 +331,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1896,
+     "fonte": 2033,
      "local": "Edible Plant Parts: Edible Fruits; fruto doce, também em geleia e tortas (Singapura)"
     },
     {
-     "fonte": 2153,
+     "fonte": 2312,
      "local": "texto: cultivada pelo fruto comestível (Havaí)"
     }
    ]
@@ -336,11 +345,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 108,
+     "fonte": 117,
      "local": "listas de plantas para cães e para gatos, conferidas em 24/12/2026: Muntingia ausente"
     },
     {
-     "fonte": 1668,
+     "fonte": 1798,
      "local": "página conferida em 24/12/2026: Muntingia ausente"
     }
    ]
@@ -355,7 +364,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 883,
+     "fonte": 939,
      "local": "p. 996, Table 2: visitantes das flores em São Carlos (SP); a mais frequente foi Trigona spinipes"
     }
    ]
@@ -371,7 +380,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 883,
+     "fonte": 939,
      "local": "p. 996, Table 3: 14 espécies de aves comendo os frutos em São Carlos (SP); lista parcial"
     }
    ]
@@ -396,15 +405,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2108,
+    "fonte": 2259,
     "local": "tabela de presença: introduzida e invasora em várias ilhas, como Anatahan (Marianas do Norte) e a Polinésia Francesa; Propagation: sementes levadas por aves e morcegos, mudas formam moitas"
    },
    {
-    "fonte": 883,
+    "fonte": 939,
     "local": "p. 993 (resumo) e Conclusões: pode se tornar invasora no Sudeste do Brasil"
    },
    {
-    "fonte": 2989,
+    "fonte": 3205,
     "local": "Texto principal: galhos fracos e quebradiços"
    }
   ]
@@ -414,7 +423,7 @@
    "nome": "curumim",
    "citacoes": [
     {
-     "fonte": 2599,
+     "fonte": 2784,
      "local": "p. 43, Apêndice I: \"Calabura ou Curumim\""
     }
    ]
@@ -423,7 +432,7 @@
    "nome": "calabura",
    "citacoes": [
     {
-     "fonte": 1500,
+     "fonte": 1612,
      "local": "p. 3 do PDF: nome popular da espécie"
     }
    ]
