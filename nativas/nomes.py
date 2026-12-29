@@ -32,12 +32,18 @@ def e_ofensivo(nome: str, padrao: re.Pattern) -> bool:
     return bool(padrao.search(re.sub(r"[^a-z0-9]+", " ", normalizar(nome))))
 
 
+def _grafia(nome: str) -> str:
+    """O nome sem os erros de digitação da Flora: grafia trocada e hífen repetido ("pau---rosa")."""
+    nome = re.sub(r"\s*[-–—][-–—\s]*", "-", nome)
+    return GRAFIAS.get(nome, nome)
+
+
 def arrumar_nomes(especies: list[Especie], padrao: re.Pattern) -> tuple[list[Especie], dict[int, list[str]]]:
-    """Corrige as grafias quebradas e tira os nomes ofensivos da lista mostrada; estes voltam no segundo valor,
-    só para a busca."""
+    """Corrige as grafias quebradas e os hífens repetidos e tira os nomes ofensivos da lista mostrada; estes
+    voltam no segundo valor, só para a busca."""
     saida, so_busca = [], {}
     for e in especies:
-        nomes = tuple(dict.fromkeys(GRAFIAS.get(n, n) for n in e.nomes_populares if not e_ofensivo(n, padrao)))
+        nomes = tuple(dict.fromkeys(_grafia(n) for n in e.nomes_populares if not e_ofensivo(n, padrao)))
         if fora := [n for n in e.nomes_populares if e_ofensivo(n, padrao)]:
             so_busca[e.id] = fora
         saida.append(e if nomes == e.nomes_populares else replace(e, nomes_populares=nomes))

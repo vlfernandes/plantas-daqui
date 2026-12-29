@@ -77,6 +77,15 @@ def test_arrumar_nomes_tira_da_lista_mas_guarda_para_a_busca():
     assert f.nomes_populares == ("pitanga", "olho-de-boi") and busca == {10560: ["pau-de-bugre"]}
 
 
+def test_arrumar_nomes_junta_os_hifens_repetidos_da_flora():
+    from dataclasses import replace
+    padrao, _ = carregar_ofensivos(CURADORIA / "nomes-ofensivos.json")
+    e = replace(next(x for x in load_native_species(FIX / "flora") if x.id == 10560),
+                nomes_populares=("sangue---de---boi", "jurubeba---de-–-cupim", "maracujá- de-morcego", "pau-rosa", "pau---rosa"))
+    [f], _ = arrumar_nomes([e], padrao)
+    assert f.nomes_populares == ("sangue-de-boi", "jurubeba-de-cupim", "maracujá-de-morcego", "pau-rosa")
+
+
 def test_importar_nomes_aplica_a_revisao_e_nao_duplica():
     from scripts.importar_nomes import acrescentar, aplicar_revisao
     itens = [{"nome": "a-b", "obs": "x", "citacoes": [1]}, {"nome": "ruim", "citacoes": [1]}, {"nome": "erado", "citacoes": [1]}]
