@@ -12,6 +12,8 @@ Cada ficha em `fichas/` é um JSON validado por `nativas/ficha.py`. **As regras 
 2. Revisão independente: `prompts/revisao.md` marca cada proposta.
 3. `python scripts/aplicar_completar.py <lote>` aplica só o que foi aprovado ou corrigido. O andamento fica em `completar/andamento.md`. O que o lote procurou e não achou ganha a data da busca na ficha.
 
+**Até onde cada fonte foi lida e a fila das próximas fichas:** [fontes-lidas.md](fontes-lidas.md).
+
 **O que ainda falta procurar:** `python scripts/validar_fichas.py --lacunas`. Campo vazio com data de busca não entra nessa lista; quando ele reabre está em [REGRAS.md](../REGRAS.md), parte 2.
 
 Outros trabalhos: `prompts/selecao.md` (escolher espécies), `prompts/nomes.md` (nomes e variedades), `prompts/mudas.md` (programas de mudas).

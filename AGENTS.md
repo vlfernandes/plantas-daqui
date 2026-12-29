@@ -9,6 +9,7 @@ Este projeto é feito com IA. Leia isto antes de qualquer mudança. Site: https:
 | Regras de conteúdo: fontes, pets, calçada, raiz, cultivo, nomes, fotos, texto | [REGRAS.md](REGRAS.md) |
 | Dados das plantas | `curadoria/fichas/*.json` |
 | Fontes | `curadoria/fontes.yaml` e `curadoria/fontes.d/` |
+| Até onde cada fonte foi lida e a fila das próximas fichas | [curadoria/fontes-lidas.md](curadoria/fontes-lidas.md) |
 | Formato da ficha e regra da calçada em código | `nativas/ficha.py` |
 | Como pesquisar, revisar e aplicar um lote | [curadoria/README.md](curadoria/README.md) e `curadoria/prompts/` |
 | Escrever ou revisar qualquer texto do site | [.claude/skills/textos/SKILL.md](.claude/skills/textos/SKILL.md) |
