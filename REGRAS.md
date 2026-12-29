@@ -117,7 +117,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 
 ## 7. Flor, fruto e bichos
 
-- **Meses:** a união do que as fontes brasileiras dão, com todos os meses escritos na citação. As tabelas da Coletânea do MMA de 2026 só entram somadas a outra fonte, nunca sozinhas.
+- **Meses:** a união do que as fontes brasileiras dão, com todos os meses escritos na citação. As tabelas da Coletânea do MMA de 2026 são só apoio: entram somadas a outra fonte, ou quando a flor da mesma linha bate com outra fonte.
 - **Meses por etiqueta de herbário:** dois coletores ou mais no mês e pelo menos um quarto das etiquetas do mês mais forte. A mesma equipe no mesmo dia vale uma. Campo em branco e "sem flor" não contam; abra uma amostra. Dois meses soltos ou um plantio só ficam de fora. Se der o ano todo, confira de novo.
 - `frutifera`: a fonte diz que **gente come o fruto**. Existir fruto não basta, e falso exige fonte. O texto diz qual parte e como; se só se come cozido ou maduro, ou outra parte faz mal, há alerta.
 - **Bichos:** nome científico, e se a ave come o fruto ou visita a flor. "Insetos" e "songbirds" não entram; borboletas sem espécie dita entram assim. Ninho e bicho só de passagem não contam. Uma etiqueta sozinha não basta. Bicho visto em outro país entra com o lugar dito, se ele também vive no Brasil (registro no GBIF).
