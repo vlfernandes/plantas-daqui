@@ -70,6 +70,7 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 
 - Alguns manuais (São Paulo, Cemig) aceitam árvore grande sob o fio com poda de condução feita por técnico desde a muda. O site explica isso, mas não recomenda a leigos.
 - `calcada`: `apta` só quando um manual ou lista indica a espécie **para calçada ou rua**. Praça, parque, canteiro central e área interna não bastam. `nao_recomendada` quando a fonte desaconselha.
+- As tabelas da Coletânea do MMA de 2026 não indicam calçada sozinhas: chegam a indicar árvore de 30 m. Só com elas a favor, `sem_dados`; se desaconselham, valem.
 - São Paulo: o Anexo II é só a lista de áreas internas, não desaconselha a calçada (a não ser pelos espinhos, na p. 65 do PDF); o grupo "potencial" são espécies a testar e não sustenta `apta`. Joinville: o Anexo I indica para calçada; o "potencial" do Anexo II só diz que a espécie é pouco usada.
 - Uma cidade contra e duas ou mais a favor, sem copiar lista uma da outra: `apta`, com alerta. Fora disso, cidades que discordam dão `nao_recomendada`.
 - `apta` pode conviver com raiz `agressiva`, sempre com o alerta da raiz.
