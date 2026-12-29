@@ -37,3 +37,12 @@ def test_so_baixa_o_documento_se_o_robots_deixar_e_se_for_pdf():
     assert g.pegar_documento(_cliente('', b'%PDF-1.4 texto'), META, url, fim) == b'%PDF-1.4 texto'
     assert g.pegar_documento(_cliente('User-agent: *\nDisallow: /article/download', b'%PDF-1.4'), META, url, fim) is None
     assert g.pegar_documento(_cliente('', b'<html>entre com a senha</html>'), META, url, fim) is None
+
+
+def test_pagina_de_bloqueio_ou_vazia_nao_e_copia():
+    script = '<script>' + 'x' * 5000 + '</script>'
+    assert g.so_casca(f'<html>{script}<body>Redirecting</body></html>')
+    assert g.so_casca(f'<html>{script}<body>Cookies must be enabled. Enable cookies for pubmed.ncbi.nlm.nih.gov and reload this page to continue, please.</body></html>')
+    assert g.so_casca(f'<html>{script}<body>{"Checking your browser before accessing the site. " * 5}</body></html>')
+    assert not g.so_casca('<html><body>Oxalis articulata is a weed species, especially in gardens. ' + 'Leaves with three leaflets. ' * 6 + '</body></html>')
+    assert not g.so_casca('<html><body>' + 'texto do artigo ' * 100 + ' captcha</body></html>')

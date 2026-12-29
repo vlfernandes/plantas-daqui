@@ -3,7 +3,7 @@
   "nome": "Ficus luschnathiana",
   "nome_popular_principal": "figueira-mata-pau",
   "tipo": "arvore",
-  "resumo": "Árvore grande, de copa aberta, que pode ficar mais larga do que alta. Costuma nascer em cima de outra árvore: as raízes descem até o chão, engrossam e formam o tronco. As flores ficam escondidas dentro dos figos e são polinizadas por vespas minúsculas. Os figos alimentam muitas aves, como sabiás, jacus, tucanos e araçaris, além de morcegos e peixes. É planta para sítios, parques e outros lugares amplos.",
+  "resumo": "Árvore grande, de copa aberta, que pode ficar mais larga do que alta. Costuma nascer em cima de outra árvore: as raízes descem até o chão, engrossam, formam o tronco e podem matar a árvore de baixo. As flores ficam escondidas dentro dos figos e são polinizadas por vespas minúsculas. Os figos se comem ao natural e alimentam muitas aves, como sabiás, jacus, tucanos e araçaris, além de morcegos e peixes. É planta para sítios, parques e outros lugares amplos.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685034746/medium.jpg",
@@ -22,12 +22,6 @@
       "autor": "(c) Cris Agra, some rights reserved (CC BY)",
       "licenca": "cc-by",
       "origem": "https://www.inaturalist.org/photos/492508798"
-    },
-    {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326783119/medium.jpeg",
-      "autor": "(c) Cajá-manga, some rights reserved (CC BY)",
-      "licenca": "cc-by",
-      "origem": "https://www.inaturalist.org/photos/326783119"
     },
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587164499/medium.jpg",
@@ -112,7 +106,7 @@
     "citacoes": [
       {
         "fonte_id": "limeira-cartilha-arborizacao",
-        "local": "PDF p. 10: está na lista de árvores para áreas livres, fora das listas de calçada"
+        "local": "PDF p. 10: está na lista de árvores para áreas livres, fora das listas de calçada; PDF p. 4: na calçada sem fiação, até 12 m"
       },
       {
         "fonte_id": "mma-coletanea-arborizacao-sul-2026",
@@ -134,7 +128,7 @@
     "procurado_em": "2026-12-29"
   },
   "raiz_texto": {
-    "valor": "Costuma começar a vida em cima de outra árvore. As raízes descem em volta dela, chegam ao chão e formam o tronco.",
+    "valor": "Costuma começar a vida em cima de outra árvore. As raízes descem em volta dela, chegam ao chão e formam o tronco. Um guia da CPFL diz que as figueiras em geral têm raízes agressivas, que estragam calçadas, canos e construções. Não achamos medida só desta espécie.",
     "citacoes": [
       {
         "fonte_id": "gcaba-arbopedia-higueron-parque-lezama",
@@ -143,6 +137,10 @@
       {
         "fonte_id": "embrapa-plantas-do-pantanal-1994",
         "local": "PDF p. 208: inicia como epífita (sobre outra planta)"
+      },
+      {
+        "fonte_id": "cpfl-guia-arborizacao",
+        "local": "PDF p. 8: gênero Ficus, raízes agressivas, com estragos em calçadas, tubulações e estruturas (vale para o gênero)"
       }
     ],
     "confianca": "confirmado"
@@ -254,10 +252,22 @@
     "confianca": "confirmado"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "gomes-2020-arvores-alimentacao-serra-dos-tapes",
+        "local": "PDF p. 3, Tabela 1 (figueira-de-folha-larga): figos comidos ao natural por 2 dos 4 agricultores"
+      },
+      {
+        "fonte_id": "brack-2020-frutas-nativas-rs",
+        "local": "Tabela S1, PDF p. 10 (figueira-branca): uso ao natural"
+      },
+      {
+        "fonte_id": "gcaba-arbopedia-higueron-parque-lezama",
+        "local": "verbete: figos comestíveis"
+      }
+    ],
+    "confianca": "confirmado"
   },
   "pets": {
     "valor": null,
@@ -331,6 +341,10 @@
         "texto": "Fique de olho se ela nascer em cima de outra árvore: as raízes podem apertar e matar a árvore de baixo."
       },
       {
+        "tipo": "outro",
+        "texto": "As figueiras em geral têm raízes agressivas, que estragam calçadas, canos e construções. Esta também pode nascer em rachaduras de muro e de telhado."
+      },
+      {
         "tipo": "alergia",
         "texto": "Evite contato com o leite branco (látex) dos galhos e das folhas. Nas figueiras em geral, ele pode irritar a pele de pessoas e de bichos.",
         "para": [
@@ -347,6 +361,14 @@
       {
         "fonte_id": "msd-vet-plantas",
         "local": "linha Ficus spp.: todas as espécies têm seiva leitosa, ligada a dermatite de contato em animais e pessoas (vale para o gênero)"
+      },
+      {
+        "fonte_id": "gcaba-ficus-luschnathiana-2016",
+        "local": "as raízes envolvem e estrangulam a árvore hospedeira; pode crescer em rachaduras de muros ou tetos"
+      },
+      {
+        "fonte_id": "cpfl-guia-arborizacao",
+        "local": "PDF p. 8: raízes agressivas do gênero Ficus"
       }
     ],
     "confianca": "uma_fonte"
@@ -437,6 +459,10 @@
         {
           "fonte_id": "webambiente-especies",
           "local": "nomes populares"
+        },
+        {
+          "fonte_id": "gomes-2020-arvores-alimentacao-serra-dos-tapes",
+          "local": "PDF p. 3, Tabela 1"
         }
       ]
     },
@@ -448,9 +474,18 @@
           "local": "registro nº 24083"
         }
       ]
+    },
+    {
+      "nome": "figueira-branca",
+      "citacoes": [
+        {
+          "fonte_id": "brack-2020-frutas-nativas-rs",
+          "local": "Tabela S1, PDF p. 10"
+        }
+      ]
     }
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "extração inicial — aguardando revisão. Nome principal: figueira-mata-pau está na tabela do RS (MMA Sul) e em Suzano; é nome dado também a outras figueiras e à Coussapoa microcarpa. O RNC escreve 'Figueira-assasina'; corrigida a grafia. luz: só a compilação do WebAmbiente. DIVERGENTE: calcada — Suzano (PDF p. 3 e 9, Tabela F.1) a põe em calçada com canteiro de 160 cm x 120 cm. DIVERGENTE: porte_m — 12 a 26 m no Guia de Mudas e em Limeira (números iguais, talvez da mesma origem; por isso uma_fonte); 10 a 25 m, até 30, no RS (MMA Sul); 6 a 15 m no Pantanal; perto de 16 m a de Buenos Aires. raiz: não achei fonte que conte dano em piso, muro ou cano, nem que diga que não há; sem_dados. floracao: a figueira dá flor dentro do figo, e só duas fontes dão os meses. frutificacao: agosto e junho sem fonte. frutifera: a Arbopedia de Buenos Aires diz que os figos se comem, e o WebAmbiente marca uso 'Alimentício', mas nenhuma fonte brasileira confirma para a espécie; deixei sem_dados. abelhas: a polinização é de vespas (Pegoscapus, conjunto ATLANTIC-FLOWER-INVERTEBRATE). aves: Montaldo 2005 (Argentina) é teste com aves presas e não entrou. pets: a ASPCA e o MSD listam Ficus benjamina e o gênero, não esta espécie; sem_dados, com alerta sobre o látex do gênero. Mamíferos no ATLANTIC-FRUGIVORY: morcegos Artibeus, Platyrrhinus e Sturnira. Procurado e não achado: rega, sob_fiacao, raiz, poda, borboletas."
+  "revisao_notas": "Revisão independente (29/12/2026): todas as citações conferidas, as aves uma a uma. O estrago da raiz em calçada, cano e construção não estava dito: entrou em raiz_texto e num alerta, com a CPFL, que fala do gênero. raiz fica sem_dados, porque fonte só do gênero não decide. O resumo agora diz que ela pode matar a árvore de baixo. frutifera: sem_dados → verdadeiro, com dois trabalhos do RS. Saiu uma foto (iNaturalist 326783119): só mostra figos grandes e de cabo comprido, diferentes dos das outras fotos. porte_m fica em 26 m; o 30 da tabela do RS vem solto, depois de '10-25', sem explicação. Nome principal: figueira-mata-pau está na tabela do RS (MMA Sul) e em Suzano; é nome dado também a outras figueiras e à Coussapoa microcarpa. O RNC escreve 'Figueira-assasina'; corrigida a grafia. luz: só a compilação do WebAmbiente. DIVERGENTE: calcada — Suzano (PDF p. 3 e 9, Tabela F.1) a põe em calçada com canteiro de 160 cm x 120 cm. DIVERGENTE: porte_m — 12 a 26 m no Guia de Mudas e em Limeira (números iguais, talvez da mesma origem; por isso uma_fonte); 10 a 25 m, até 30, no RS (MMA Sul); 6 a 15 m no Pantanal; perto de 16 m a de Buenos Aires. raiz: não há fonte que conte dano desta espécie em piso, muro ou cano, nem que diga que não há. floracao: a figueira dá flor dentro do figo, e só duas fontes dão os meses. frutificacao: agosto e junho sem fonte. frutifera: a página de Buenos Aires de 2016 diz também que os figos são sedativos; não achei outra fonte que diga isso. abelhas: a polinização é de vespas (Pegoscapus, conjunto ATLANTIC-FLOWER-INVERTEBRATE). aves: Montaldo 2005 (Argentina) é teste com aves presas e não entrou. pets: a ASPCA e o MSD listam Ficus benjamina e o gênero, não esta espécie; sem_dados, com alerta sobre o látex do gênero. Mamíferos no ATLANTIC-FRUGIVORY: morcegos Artibeus, Platyrrhinus e Sturnira. Procurado e não achado: rega, sob_fiacao, raiz, poda, borboletas."
 }

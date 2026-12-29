@@ -3,7 +3,7 @@
   "nome": "Diospyros inconstans",
   "nome_popular_principal": "marmelinho",
   "tipo": "arvore",
-  "resumo": "Árvore pequena, do mesmo gênero do caqui, que mantém as folhas o ano todo. Elas são lustrosas e, quando o sol bate, dão à copa um tom acinzentado. As flores são miúdas e esverdeadas e abrem na primavera. Os frutos são bagas redondas, muito procuradas por aves como a jacupemba. Cresce rápido e serve para jardins, praças e calçadas sem fiação.",
+  "resumo": "Árvore pequena, do mesmo gênero do caqui, que mantém as folhas o ano todo. Elas são lustrosas e, quando o sol bate, dão à copa um tom acinzentado. As flores são miúdas e esverdeadas e abrem na primavera. Os frutos são bagas redondas, que se comem ao natural e são muito procuradas por aves como a jacupemba. Cresce rápido e serve para jardins, praças e calçadas sem fiação.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629612056/medium.jpg",
@@ -251,14 +251,18 @@
     "confianca": "confirmado"
   },
   "frutifera": {
-    "valor": false,
+    "valor": true,
     "citacoes": [
       {
-        "fonte_id": "esalq-dplant-fruta-de-jacu-macho",
-        "local": "verbete Fruta-de-jacu-macho: fruto não comestível"
+        "fonte_id": "gomes-2020-arvores-alimentacao-serra-dos-tapes",
+        "local": "PDF p. 3, Tabela 1 (maria-preta): frutos comidos ao natural por 2 dos 4 agricultores"
+      },
+      {
+        "fonte_id": "brack-2020-frutas-nativas-rs",
+        "local": "Tabela S1, PDF p. 7: fruto usado ao natural"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "pets": {
     "valor": null,
@@ -294,7 +298,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Há plantas macho e plantas fêmea: só as fêmeas dão frutos para as aves."
+        "texto": "Há plantas macho e plantas fêmea, e só as fêmeas dão frutos."
       }
     ],
     "citacoes": [
@@ -441,9 +445,18 @@
           "local": "registro nº 23775"
         }
       ]
+    },
+    {
+      "nome": "caquizinho-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "brack-2020-frutas-nativas-rs",
+          "local": "Tabela S1, PDF p. 7"
+        }
+      ]
     }
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "extração inicial — aguardando revisão. Nome principal: marmelinho está na Flora, no Goeldi, em Suzano, em Macedo 2014 e em Sanches 2025. Maria-preta, usado em Lajeado, Aracaju, no MMA e no WebAmbiente, já é o principal de outra ficha. Marmelinho também é nome de outras plantas (Maprounea guianensis, por exemplo). DIVERGENTE: porte_m — 6 a 10 m em Aracaju; 6 a 9 m em Lajeado, Goeldi, Limeira, FZB e Macedo 2014; 6 a 9 m, até 12, na tabela do RS e 8 m na de SC (MMA Sul, p. 380 e 352); até 15 m em Sanches 2025, sem dizer se é na mata. DIVERGENTE: frutifera — o D-Plant diz que o fruto não é comestível; o WebAmbiente marca uso 'Alimentício'. frutificacao: a tabela do RS (MMA Sul, p. 380) também dá setembro a maio. crescimento só no WebAmbiente. sob_fiacao: Limeira põe a planta só na lista sem fiação. solo: é o solo onde ela vive. abelhas: as fontes falam só em insetos. aves: Lajeado, FZB e Macedo 2014 falam em avifauna, sem as espécies. resumo: folhas perenes e tom acinzentado em Lajeado (PDF p. 6) e Macedo 2014 (p. 111). pets: Diospyros ausente das listas da ASPCA e do MSD (29/12/2026), mas o gênero tem relatos de bolas de fibra no estômago de cavalos que comeram caqui e substâncias irritantes (naftoquinonas); por isso sem_dados. Procurado e não achado: rega, raiz, poda, abelhas, borboletas."
+  "revisao_notas": "Revisão independente (29/12/2026): todas as citações conferidas e fotos vistas. frutifera: falso → verdadeiro, porque dois trabalhos independentes do RS dizem que gente come o fruto ao natural. porte_m fica em 10 m, de um plano de cidade; o 12 da tabela do RS vem solto, depois de '6-9', sem explicação. Nome principal: marmelinho está na Flora, no Goeldi, em Suzano, em Macedo 2014 e em Sanches 2025. Maria-preta, usado em Lajeado, Aracaju, no MMA e no WebAmbiente, já é o principal de outra ficha. Marmelinho também é nome de outras plantas (Maprounea guianensis, por exemplo). DIVERGENTE: porte_m — 6 a 10 m em Aracaju; 6 a 9 m em Lajeado, Goeldi, Limeira, FZB e Macedo 2014; 6 a 9 m, até 12, na tabela do RS e 8 m na de SC (MMA Sul, p. 380 e 352); até 15 m em Sanches 2025, sem dizer se é na mata. DIVERGENTE: frutifera — o D-Plant diz que o fruto não é comestível; o WebAmbiente marca uso 'Alimentício', e um estudo de 2016 (Bagattoli e outros, só o resumo) a põe entre sete frutos comestíveis do Sul. Valem mais as duas fontes que contam o uso. frutificacao: a tabela do RS (MMA Sul, p. 380) também dá setembro a maio. crescimento só no WebAmbiente. sob_fiacao: Limeira põe a planta só na lista sem fiação. solo: é o solo onde ela vive. abelhas: as fontes falam só em insetos. aves: Lajeado, FZB e Macedo 2014 falam em avifauna, sem as espécies. resumo: folhas perenes e tom acinzentado em Lajeado (PDF p. 6) e Macedo 2014 (p. 111). pets: Diospyros ausente das listas da ASPCA e do MSD (29/12/2026), mas o gênero tem relatos de bolas de fibra no estômago de cavalos que comeram caqui e substâncias irritantes (naftoquinonas); por isso sem_dados. Procurado e não achado: rega, raiz, poda, abelhas, borboletas."
 }

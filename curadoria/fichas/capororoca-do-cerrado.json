@@ -139,10 +139,14 @@
     "confianca": "uma_fonte"
   },
   "raiz": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "bogota-arbolado-urbano-2010",
+        "local": "PDF p. 195, Raíz: superficial, em árvore"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "raiz_texto": {
     "valor": "Um manual de Bogotá, na Colômbia, diz que as raízes ficam perto da superfície, têm poucas ramificações e não são invasivas.",
@@ -340,13 +344,23 @@
     "procurado_em": "2026-12-29"
   },
   "borboletas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": [
+      "Elbella luteizona (a lagarta come as folhas)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ramos-2013-elbella-luteizona",
+        "local": "PDF p. 12, resumo: 239 das 262 lagartas estavam em Myrsine guianensis (DF)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "alertas": {
     "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Na calçada, só onde ela for larga e sem rede elétrica ou telefônica. As raízes ficam perto da superfície."
+      },
       {
         "tipo": "frutos_sujam",
         "texto": "A polpa dos frutos maduros solta uma tinta cor de vinho que mancha a mão."
@@ -360,6 +374,18 @@
       {
         "fonte_id": "embrapa-arboreas-v5",
         "local": "PDF p. 193, Colheita e beneficiamento (tinta vermelho-vinho); p. 190, Sistema sexual: em geral dioica, com frutos esparsos em algumas plantas de flor masculina"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v5",
+        "local": "PDF p. 194, Paisagístico: calçadas largas, sem rede elétrica ou telefônica"
+      },
+      {
+        "fonte_id": "bogota-arbolado-urbano-2010",
+        "local": "PDF p. 195, Raíz: superficial"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 436, tabela de Roraima: só espaço aberto (EA), raiz não apropriada (NA)"
       }
     ],
     "confianca": "uma_fonte"
@@ -527,5 +553,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "extração inicial — aguardando revisão. Nome principal: capororoca é da ficha de Myrsine umbellata e capororoquinha da de M. coriacea; capororoca-do-cerrado é o título da Embrapa v5 e está na tabela de São Paulo (MMA Sudeste, p. 424) e no WebAmbiente. DIVERGENTE: porte_m — média de 15 m em SP; 4 a 10 m, podendo chegar a 25, no Guia de Mudas; 5 a 10 m em Bogotá; 4 a 8 m no Goeldi e na tabela do MS (MMA Centro-Oeste, p. 433); 12 m no ES, 6 m em SC, 4 a 20 m em RR; 2 a 5 m na Embrapa Cerrado; as maiores com 25 m (Embrapa v5). Ficou a maior altura dita como média. DIVERGENTE: crescimento — lento na Embrapa v5 (p. 194), com poucos dados; rápido no WebAmbiente. DIVERGENTE: calcada — a tabela de Roraima (MMA Norte, p. 436) só aceita espaço aberto e dá a raiz como não apropriada; as de SP, ES e SC só calçada. A Embrapa pede calçada larga, e o Goeldi e o capítulo do Centro-Oeste falam em rua estreita. O MMA Norte (p. 391) repete o Goeldi. raiz: Bogotá diz superficial e não invasiva, mas só fala em arborização urbana em geral, sem calçada; por isso raiz ficou sem_dados (dúvida para a revisão). A raiz fasciculada da Embrapa v5 (p. 194) é de muda e não entrou. frutificacao: no DF a produção não é anual (Embrapa v5, p. 190). floracao: fevereiro só aparece nas tabelas do MMA. poda: Bogotá só diz que resiste. aves: as fontes falam em aves, sem dizer as espécies; o conjunto ATLANTIC-FRUGIVORY não tem esta planta. pets: busca própria em 29/12/2026 sem relato de intoxicação na espécie nem no gênero. Procurado e não achado: rega, poda, borboletas, aves com nome."
+  "revisao_notas": "Revisão independente (29/12/2026): todas as citações conferidas. raiz: sem_dados → precisa_de_espaco, porque raiz superficial em árvore decide pela regra. Entrou o alerta da calçada larga, com a tabela de Roraima, que é contra. borboletas: sem_dados → Elbella luteizona, da dissertação da UnB (2013), que a pesquisa não tinha usado. calcada fica apta: uma tabela contra e duas fontes a favor (Embrapa v5 e Goeldi). Nome principal: capororoca é da ficha de Myrsine umbellata e capororoquinha da de M. coriacea; capororoca-do-cerrado é o título da Embrapa v5 e está na tabela de São Paulo (MMA Sudeste, p. 424) e no WebAmbiente. DIVERGENTE: porte_m — média de 15 m em SP; 4 a 10 m, podendo chegar a 25, no Guia de Mudas; 5 a 10 m em Bogotá; 4 a 8 m no Goeldi e na tabela do MS (MMA Centro-Oeste, p. 433); 12 m no ES, 6 m em SC, 4 a 20 m em RR; 2 a 5 m na Embrapa Cerrado; as maiores com 25 m (Embrapa v5). Ficou a maior altura dita como média. DIVERGENTE: crescimento — lento na Embrapa v5 (p. 194), com poucos dados; rápido no WebAmbiente. DIVERGENTE: calcada — a tabela de Roraima (MMA Norte, p. 436) só aceita espaço aberto e dá a raiz como não apropriada; as de SP, ES e SC só calçada. A Embrapa pede calçada larga, e o Goeldi e o capítulo do Centro-Oeste falam em rua estreita. O MMA Norte (p. 391) repete o Goeldi. DIVERGENTE: raiz — a mesma ficha de Bogotá diz que as raízes secundárias não são invasivas; ela não fala de calçada nem de construção, e por isso não dá comportada. A raiz fasciculada da Embrapa v5 (p. 194) é de muda e não entrou. frutificacao: no DF a produção não é anual (Embrapa v5, p. 190). floracao: fevereiro só aparece nas tabelas do MMA. poda: Bogotá só diz que resiste. aves: as fontes falam em aves, sem dizer as espécies; o conjunto ATLANTIC-FRUGIVORY não tem esta planta. pets: busca própria em 29/12/2026 sem relato de intoxicação na espécie nem no gênero. Procurado e não achado: rega, poda, aves com nome."
 }

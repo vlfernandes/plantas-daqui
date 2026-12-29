@@ -1,9 +1,9 @@
 {
   "especie_id": 7685,
   "nome": "Erythroxylum argentinum",
-  "nome_popular_principal": "fruta-de-pomba",
+  "nome_popular_principal": "Erythroxylum argentinum",
   "tipo": "arvore",
-  "resumo": "Árvore pequena do Sul e de São Paulo, também chamada de cocão, de copa arredondada e densa. A casca solta placas e deixa à mostra uma parte avermelhada. As flores são miúdas e claras e começam a abrir no inverno, quando há pouco alimento para as abelhas. Os frutos são pequenos, muitos e bem vermelhos, comidos por aves como o sabiá-poca e a jacupemba. Fica bem em parques, jardins e ruas, longe de pasto de ovelhas.",
+  "resumo": "Árvore pequena do Sul e de São Paulo, conhecida como cocão ou fruta-de-pomba, de copa arredondada e densa. A casca solta placas e deixa à mostra uma parte avermelhada. As flores são miúdas e claras e começam a abrir no inverno, quando há pouco alimento para as abelhas. Os frutos são pequenos, muitos e bem vermelhos, comidos por aves como o sabiá-poca e a jacupemba, mas venenosos para ovelhas. Fica bem em parques, jardins e ruas.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347789240/medium.jpeg",
@@ -292,10 +292,14 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não plante em pasto de ovelhas: os frutos caídos são tóxicos para elas e já causaram mortes no Sul do Brasil."
+        "texto": "Os frutos são tóxicos para ovelhas e já causaram mortes no Sul do Brasil."
       }
     ],
     "citacoes": [
+      {
+        "fonte_id": "barros-2004-erythroxylum-argentinum-ovinos",
+        "local": "resumo: verão de 2003/2004, 173 ovelhas, 31,8% adoeceram e 8,1% morreram; os frutos dados a 2 ovelhas repetiram a doença"
+      },
       {
         "fonte_id": "borelli-2009-erythroxylum-deciduum-ovinos",
         "local": "PDF p. 13 (mortes de ovinos pelos frutos de Erythroxylum argentinum no Sul), 17 (intoxicação no RS, no verão) e 18 (doses de 10 e 15 g/kg deram os sinais da doença); cita Barros e outros, 2004"
@@ -304,19 +308,6 @@
     "confianca": "uma_fonte"
   },
   "nomes_populares": [
-    {
-      "nome": "fruta-de-pomba",
-      "citacoes": [
-        {
-          "fonte_id": "flora-brasil",
-          "local": "nomes populares"
-        },
-        {
-          "fonte_id": "suzano-diretrizes-compensacao",
-          "local": "PDF p. 5, Tabela C.1"
-        }
-      ]
-    },
     {
       "nome": "cocão",
       "citacoes": [
@@ -335,6 +326,23 @@
         {
           "fonte_id": "embrapa-pampa-ornamentais",
           "local": "PDF p. 139"
+        }
+      ]
+    },
+    {
+      "nome": "fruta-de-pomba",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "suzano-diretrizes-compensacao",
+          "local": "PDF p. 5, Tabela C.1"
+        },
+        {
+          "fonte_id": "ufu-niemeyer-2018-paisagismo",
+          "local": "PDF p. 108, tabela de árvores"
         }
       ]
     },
@@ -377,5 +385,5 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "extração inicial — aguardando revisão. Nome principal em dúvida: cocão é o nome mais dado a esta planta (Embrapa, Plantas para o Futuro Sul, MMA, Suzano), mas já é da ficha de Erythroxylum deciduum. Fruta-de-pomba está na Flora e em Suzano; várias fontes também o dão a E. deciduum, e a ficha guacatonga o traz entre os outros nomes. Se não servir, a saída é o nome científico. DIVERGENTE: luz — a Embrapa aceita meia-sombra; o WebAmbiente diz que não tolera sombra. DIVERGENTE: floracao — junho a setembro em três fontes, setembro a dezembro no livro do Pampa. porte_m: 5 a 8 m no RS e 8 m em SC (MMA Sul). Os dois livros da Embrapa Clima Temperado (cortinas vegetais 2017 e Pampa) contam como uma fonte só. calcada: só Suzano a põe em lista de calçada; as tabelas de SC e RS (MMA Sul) apoiam. crescimento só no WebAmbiente. pets: Erythroxylum ausente das listas da ASPCA e do MSD (29/12/2026), mas os frutos intoxicam ovelhas; por isso sem_dados, com alerta. Não li o artigo original de Barros e outros (2004), só a citação em Borelli 2009. aves: a Embrapa fala em muitas espécies de pássaros, sem os nomes. Procurado e não achado: rega, sob_fiacao, raiz, solo, poda, frutifera, borboletas."
+  "revisao_notas": "Revisão independente (29/12/2026): todas as citações conferidas e fotos vistas. NOME e endereço: fruta-de-pomba → Erythroxylum argentinum. Cocão, o nome mais dado a esta planta, já é da ficha de E. deciduum. Fruta-de-pomba é mais ligado a E. deciduum (IFS, Itapeva, MMA Centro-Oeste e Sudeste, além da Flora) do que a esta (Suzano e UFU, além da Flora), e ainda nomeia Allophylus, Casearia e Styrax. Pela parte 8 das regras, fica o científico. alertas: lido o resumo do artigo original (Barros e outros, 2004), que confirma as mortes. Saiu o conselho de não plantar em pasto, que nenhuma fonte dá, como na ficha cocão. pets: sem_dados, porque os casos são só em ovelhas; por isso o alerta não marca cão e gato. DIVERGENTE: luz — a Embrapa aceita meia-sombra; o WebAmbiente diz que não tolera sombra. DIVERGENTE: floracao — junho a setembro em três fontes, setembro a dezembro no livro do Pampa. porte_m: 5 a 8 m no RS e 8 m em SC (MMA Sul); 4 a 8 m na UFU. Os dois livros da Embrapa Clima Temperado (cortinas vegetais 2017 e Pampa) contam como uma fonte só. calcada: só Suzano a põe em lista de calçada; as tabelas de SC e RS (MMA Sul) apoiam. crescimento só no WebAmbiente. pets: Erythroxylum ausente das listas da ASPCA e do MSD (29/12/2026), mas os frutos intoxicam ovelhas; por isso sem_dados, com alerta. aves: a Embrapa fala em muitas espécies de pássaros, sem os nomes. Procurado e não achado: rega, sob_fiacao, raiz, solo, poda, frutifera, borboletas."
 }

@@ -23,7 +23,10 @@ INDICE = RAIZ / 'curadoria' / 'acervo.json'
 AGENTE = 'plantasdaqui-acervo/1.0'
 MAXIMO = 200 * 2**20
 VAZIA = 2000  # página menor que isto é só a casca (o texto vem por script): não é cópia
+SEM_TEXTO = 'página sem o texto (bloqueio ou depende de script)'
 ENTRADA = 15000  # letras: artigo inteiro na página passa disso; menos, com um PDF ao lado, é só o resumo
+BLOQUEIO = re.compile(r'just a moment|checking your browser|enable (javascript|cookies)|cookies (must be|are) |captcha|'
+                      r'access denied|acesso negado|validando sua requisi|run this app', re.I)
 TIPOS = {b'%PDF': 'pdf', b'PK\x03\x04': 'zip'}
 trava = threading.Lock()
 
@@ -77,6 +80,13 @@ def documento_da_entrada(pagina: str, url: str) -> str | None:
     return None
 
 
+def so_casca(pagina: str) -> bool:
+    """Página de bloqueio, de encaminhamento ou que só aparece com script: não tem o texto da fonte."""
+    texto = html.unescape(re.sub(r'(?s)<(script|style|noscript)\b.*?</\1>|<[^>]+>', ' ', pagina))
+    texto = re.sub(r'\s+', ' ', texto).strip()
+    return len(texto) < 110 or (len(texto) < 600 and bool(BLOQUEIO.search(pagina)))
+
+
 def pegar_documento(cliente: httpx.Client, pagina: str, url: str, fim: float) -> bytes | None:
     """O PDF por trás da página de entrada, se o robots.txt do site dele deixar. None: fica a página."""
     if not (alvo := documento_da_entrada(pagina, url)):
@@ -125,8 +135,8 @@ def do_site(host: str, fontes: list, urls: dict, indice: dict, pasta: Path, fim:
                 tipo = next((t for m, t in TIPOS.items() if dados.startswith(m)), 'html')
                 if tipo == 'html' and (doc := pegar_documento(c, dados.decode('utf-8', 'ignore'), urls[f.id], fim)):
                     dados, tipo = doc, 'pdf'
-                if tipo == 'html' and len(dados) < VAZIA:
-                    falhou(f.id, 'página sem texto (depende de script)')
+                if tipo == 'html' and (len(dados) < VAZIA or so_casca(dados.decode('utf-8', 'ignore'))):
+                    falhou(f.id, SEM_TEXTO)
                     continue
                 registrar(indice, pasta, f.id, dados, dt.date.today().isoformat(), tipo)
                 seguidas = 0
@@ -161,6 +171,10 @@ def main() -> int:
             dados = p.read_bytes()
             indice[p.parent.name] = {'guardada_em': p.name[:10], 'sha256': hashlib.sha256(dados).hexdigest(),
                                      'bytes': len(dados), 'arquivo': f'{p.parent.name}/{p.name}'}
+    for i, x in indice.items():  # cópia antiga que era só a página de bloqueio
+        arq = pasta / x.get('arquivo', '')
+        if arq.suffix == '.html' and x['bytes'] < 200_000 and arq.exists() and so_casca(arq.read_text('utf-8', 'ignore')):
+            indice[i] = {'tentada_em': x['guardada_em'], 'sem_copia': SEM_TEXTO}
     if a.biblioteca:
         for p in sorted(a.biblioteca.glob('*.pdf')):
             if p.stem in registro and p.stem not in indice:

@@ -1,9 +1,9 @@
 {
   "especie_id": 110243,
   "nome": "Annona emarginata",
-  "nome_popular_principal": "ariticum-mirim",
+  "nome_popular_principal": "araticum-mirim",
   "tipo": "arvore",
-  "resumo": "Árvore de copa densa e larga, do mesmo gênero da fruta-do-conde, que perde parte das folhas uma vez por ano. É comum em capoeiras e beiras de mata, do Sul ao Pantanal. As flores são amareladas e discretas. O fruto tem até 5 centímetros e polpa doce e um pouco ácida, que se come ao natural. Cresce devagar, pede sol e aguenta frio.",
+  "resumo": "Árvore de copa densa e larga, do mesmo gênero da fruta-do-conde, que perde parte das folhas uma vez por ano. É comum em capoeiras e beiras de mata, do Sul ao Pantanal. As flores são amareladas e discretas. O fruto tem até 5 centímetros e polpa doce e um pouco ácida, que se come ao natural. Cresce devagar, gosta de sol e, quando nova, sofre com geada e com falta de água.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579033437/medium.jpg",
@@ -81,11 +81,11 @@
     "procurado_em": "2026-12-29"
   },
   "porte_m": {
-    "valor": 14.0,
+    "valor": 20.0,
     "citacoes": [
       {
-        "fonte_id": "mma-coletanea-arborizacao-sul-2026",
-        "local": "PDF p. 377, tabela do Rio Grande do Sul: altura de 7 a 14 m"
+        "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+        "local": "PDF p. 22 (como Annona neosalicifolia): árvores de 10 a 20 m"
       }
     ],
     "confianca": "uma_fonte"
@@ -101,6 +101,10 @@
       {
         "fonte_id": "embrapa-arboreas-v5",
         "local": "PDF p. 121, Crescimento e Produção (como Annona rugulosa): crescimento lento"
+      },
+      {
+        "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+        "local": "PDF p. 22 (como Annona neosalicifolia): crescimento lento"
       }
     ],
     "confianca": "uma_fonte"
@@ -276,6 +280,14 @@
       {
         "fonte_id": "fzb-rs-tabela-aplicacao-arvores",
         "local": "p. 4, Araticum (Rollinia rugulosa): alimento humano"
+      },
+      {
+        "fonte_id": "brack-2020-frutas-nativas-rs",
+        "local": "Tabela S1, PDF p. 2 (araticum-mirim): fruto usado ao natural"
+      },
+      {
+        "fonte_id": "gomes-2020-arvores-alimentacao-serra-dos-tapes",
+        "local": "PDF p. 3, Tabela 1 (como Annona rugulosa): frutos comidos ao natural por agricultores"
       }
     ],
     "confianca": "confirmado"
@@ -314,7 +326,7 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Coma só a polpa. As sementes do gênero concentram substâncias tóxicas (acetogeninas), já encontradas nesta planta, e o extrato das sementes de um araticum parente fez mal ao fígado de camundongos.",
+        "texto": "Coma só a polpa. As sementes das plantas deste gênero têm substâncias tóxicas (acetogeninas), que também já foram achadas nesta planta. O extrato das sementes de um araticum parente fez mal ao fígado de camundongos.",
         "para": [
           "pessoas"
         ]
@@ -340,11 +352,32 @@
       {
         "fonte_id": "embrapa-arboreas-v5",
         "local": "PDF p. 121, Hábito: às vezes brota na base, com aspecto de vários troncos"
+      },
+      {
+        "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+        "local": "PDF p. 22 (como Annona neosalicifolia): solta brotos nas raízes"
       }
     ],
     "confianca": "uma_fonte"
   },
   "nomes_populares": [
+    {
+      "nome": "araticum-mirim",
+      "citacoes": [
+        {
+          "fonte_id": "almeida-2009-unb-enxertia-araticum",
+          "local": "PDF p. 19 (como Rollinia emarginata)"
+        },
+        {
+          "fonte_id": "baron-2018-atemoia-porta-enxertos",
+          "local": "resumo e PDF p. 2: Annona emarginata, variedade mirim"
+        },
+        {
+          "fonte_id": "brack-2020-frutas-nativas-rs",
+          "local": "Tabela S1, PDF p. 2"
+        }
+      ]
+    },
     {
       "nome": "ariticum-mirim",
       "citacoes": [
@@ -390,7 +423,7 @@
       "citacoes": [
         {
           "fonte_id": "embrapa-arboreas-v5",
-          "local": "PDF p. 117, nomes vulgares (como Annona rugulosa)"
+          "local": "PDF p. 117, título do capítulo e nomes vulgares (como Annona rugulosa)"
         }
       ]
     },
@@ -534,15 +567,6 @@
       ]
     },
     {
-      "nome": "araticum-mirim",
-      "citacoes": [
-        {
-          "fonte_id": "almeida-2009-unb-enxertia-araticum",
-          "local": "PDF p. 19 (como Rollinia emarginata)"
-        }
-      ]
-    },
-    {
       "nome": "araticunzinho",
       "citacoes": [
         {
@@ -595,9 +619,27 @@
           "local": "registro nº 25398"
         }
       ]
+    },
+    {
+      "nome": "quaresmeira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+          "local": "PDF p. 22 (como Annona neosalicifolia)"
+        }
+      ]
+    },
+    {
+      "nome": "fruta-da-quaresma",
+      "citacoes": [
+        {
+          "fonte_id": "gomes-2020-arvores-alimentacao-serra-dos-tapes",
+          "local": "PDF p. 3, Tabela 1 (como Annona rugulosa)"
+        }
+      ]
     }
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "extração inicial — aguardando revisão. As fontes usam Annona rugulosa, A. neosalicifolia, Rollinia emarginata e R. rugulosa, todas sinônimos de Annona emarginata na Flora. Não entrou nada de A. sylvatica (araticum-do-mato). Nome principal: araticum, araticum-do-mato e ariticum já são de outras fichas; ariticum-mirim está na Embrapa v5 (PR) e em Curitiba, e araticum-mirim em Almeida 2009. Os nomes ariticum-do-mato e ariticum também são dados a A. sylvatica. DIVERGENTE: calcada — Suzano (PDF p. 3 e 6, Tabela E.1, como A. neosalicifolia) a põe em calçada com canteiro de 160 cm x 120 cm; a tabela do RS (MMA Sul, p. 377) aceita calçada e espaço aberto, com raiz apropriada; Santa Catarina (p. 348) só espaço aberto, com raiz não apropriada; a Embrapa v5 pede restrição por causa dos frutos; Plantas do Pantanal (p. 34) a acha apropriada para arborização urbana. DIVERGENTE: porte_m — 7 a 14 m (RS), 7 m (SC), 5 a 10 m (FZB), 2,5 a 9 m (Pantanal); as maiores com perto de 15 m e às vezes só 4 m (Embrapa v5, p. 118). DIVERGENTE: polinização — abelhas e pequenos insetos na Embrapa, besouros no WebAmbiente. Vulnerável só na lista do RS (Decreto 52.109/2014, p. 5), não na nacional: sem alerta de ameaçada. solo: é o solo onde ela vive. aves: a FZB e Plantas do Pantanal falam em aves, sem as espécies; o ATLANTIC-FRUGIVORY só traz o cachorro-do-mato (Cerdocyon thous). pets: Annona ausente das listas da ASPCA e do MSD (29/12/2026), mas o gênero tem acetogeninas; por isso sem_dados, como nas outras fichas de Annona. Procurado e não achado: rega, sob_fiacao, raiz, borboletas, aves com nome."
+  "revisao_notas": "Revisão independente (29/12/2026): todas as citações conferidas. NOME e endereço: ariticum-mirim → araticum-mirim, a grafia que mais fontes dão a esta espécie (Almeida 2009, Baron 2018 e Brack 2020, contra Embrapa v5 e Curitiba); ariticum-mirim ficou nos outros nomes. porte_m: 14 → 20 m, pelo Documento 525 da Embrapa, no lugar da tabela do MMA. crescimento: confirmado pelo mesmo documento. resumo: saiu 'aguenta frio', porque o Documento 525 diz que a planta nova sofre com geada e seca. DIVERGENTE: frio — a Embrapa v5 (p. 120) diz que tolera baixas temperaturas. DIVERGENTE: luz — o Documento 525 diz que a planta nova prefere meia-sombra. DIVERGENTE: crescimento — a Apremavi e o Documento 183 da Embrapa dizem rápido, com as mesmas palavras. As fontes usam Annona rugulosa, A. neosalicifolia, Rollinia emarginata e R. rugulosa, todas sinônimos de Annona emarginata na Flora. Não entrou nada de A. sylvatica (araticum-do-mato). Nome principal: araticum, araticum-do-mato e ariticum já são de outras fichas; a Embrapa v5 usa ariticum-de-porco como título. Os nomes ariticum-do-mato e ariticum também são dados a A. sylvatica. DIVERGENTE: calcada — Suzano (PDF p. 3 e 6, Tabela E.1, como A. neosalicifolia) a põe em calçada com canteiro de 160 cm x 120 cm; a tabela do RS (MMA Sul, p. 377) aceita calçada e espaço aberto, com raiz apropriada; Santa Catarina (p. 348) só espaço aberto, com raiz não apropriada; a Embrapa v5 pede restrição por causa dos frutos; Plantas do Pantanal (p. 34) a acha apropriada para arborização urbana. DIVERGENTE: porte_m — 10 a 20 m no Documento 525; 7 a 14 m (RS), 7 m (SC), 5 a 10 m (FZB), 2,5 a 9 m (Pantanal), até 12 m (Apremavi); as maiores com perto de 15 m e às vezes só 4 m (Embrapa v5, p. 118). DIVERGENTE: polinização — abelhas e pequenos insetos na Embrapa, besouros no WebAmbiente. Vulnerável só na lista do RS (Decreto 52.109/2014, p. 5), não na nacional: sem alerta de ameaçada. solo: é o solo onde ela vive. aves: a FZB e Plantas do Pantanal falam em aves, sem as espécies; o ATLANTIC-FRUGIVORY só traz o cachorro-do-mato (Cerdocyon thous). pets: Annona ausente das listas da ASPCA e do MSD (29/12/2026), mas o gênero tem acetogeninas; por isso sem_dados, como nas outras fichas de Annona. Procurado e não achado: rega, sob_fiacao, raiz, borboletas, aves com nome."
 }
