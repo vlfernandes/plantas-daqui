@@ -43,7 +43,7 @@
  "ameacada": null,
  "endemica": false,
  "espinhos": true,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "espinilho"
  ],
@@ -115,11 +115,15 @@
    "valor": [
     "sol_pleno"
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2776,
+     "fonte": 2868,
      "local": "Position (Full sun)"
+    },
+    {
+     "fonte": 744,
+     "local": "PDF p. 42, Vachellia caven: prefere lugar ensolarado"
     }
    ]
   },
@@ -138,11 +142,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 755,
+     "fonte": 786,
      "local": "p. 85 (PDF p. 86), Hábito e altura da planta adulta (árvore de 4 m a 7 m)"
     },
     {
-     "fonte": 2776,
+     "fonte": 2868,
      "local": "Size, Max Height (4–8 m)"
     }
    ]
@@ -153,9 +157,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 744,
+     "local": "PDF p. 42, Vachellia caven: crescimento rápido"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -187,7 +196,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2776,
+     "fonte": 2868,
      "local": "How to Grow, Cultivation: em estufa, em vaso com substrato; ao ar livre, no solo, em lugar quente e abrigado"
     }
    ]
@@ -200,7 +209,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2776,
+     "fonte": 2868,
      "local": "Soil Types (Loam, Sand) e Moisture (Moist but well-drained, Well-drained)"
     }
    ]
@@ -218,11 +227,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 755,
+     "fonte": 786,
      "local": "p. 85 (PDF p. 86), Quebra de dormência (escarificação mecânica com lixa), Semeadura (direto em recipiente individual), germinação 97%"
     },
     {
-     "fonte": 2776,
+     "fonte": 2868,
      "local": "How to Grow, Propagation (sementes pré-embebidas; estacas semilenhosas)"
     }
    ]
@@ -237,7 +246,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas da Região Sul): Vachellia caven, recomendada para RS, floração jul–out"
     }
    ]
@@ -251,7 +260,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1203,
+     "fonte": 1250,
      "local": "fruto em etiquetas de 4 ou mais coletores em outubro, novembro e dezembro (RS e MS), quase sempre ainda verde"
     }
    ]
@@ -273,7 +282,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 859, Cap. 5 Melíferas, Anexo 1 (espécies melíferas usadas por Apis mellifera na Região Sul; critérios nas p. 842-844): Vachellia caven listada"
     }
    ]
@@ -290,7 +299,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1094,
+     "fonte": 1133,
      "local": "p. 31, Ejemplos de mariposas y su planta nutricia: Vachellia caven — Riodina lysippoides"
     }
    ]
@@ -306,11 +315,11 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 755,
+    "fonte": 786,
     "local": "p. 85 (PDF p. 86), Dicas para identificação da muda (espinhos em forma de agulha, sempre pareados)"
    },
    {
-    "fonte": 3328,
+    "fonte": 3448,
     "local": "texto da página (árvore de pequeno porte com tronco espinhoso; produtores se incomodam com os espinhos)"
    }
   ]
@@ -320,7 +329,7 @@
    "nome": "espinilho",
    "citacoes": [
     {
-     "fonte": 755,
+     "fonte": 786,
      "local": "p. 87 do PDF: nome popular da espécie"
     }
    ]

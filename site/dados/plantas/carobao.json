@@ -26,7 +26,7 @@
   "sol_pleno"
  ],
  "porte_m": 25.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": false,
@@ -36,6 +36,9 @@
  "pets_sem_relatos": false,
  "cuidado": [],
  "flor": [
+  1,
+  8,
+  9,
   10,
   11,
   12
@@ -117,11 +120,15 @@
    "valor": [
     "sol_pleno"
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 356 impressa (PDF p. 358), Características Silviculturais: heliófila; só tolera sombra fraca quando jovem"
+    },
+    {
+     "fonte": 80,
+     "local": "PDF p. 158, Caroba (Jacaranda micrantha), Guia de Espécies: plantio em área aberta"
     }
    ]
   },
@@ -140,7 +147,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3030,
+     "fonte": 3136,
      "local": "ficha técnica Carobão (Jacaranda micrantha): altura 10-25 m"
     }
    ]
@@ -160,19 +167,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2801,
+     "fonte": 2893,
      "local": "Anexo VII, Tabela 1 (espécies para plantio em calçadas de logradouros públicos), Porte Médio (acima de 5 a 10 m), PDF p. 10: Jacaranda micrantha (nome vulgar carobinha) (tabela em imagem, conferida na página renderizada)"
     },
     {
-     "fonte": 1508,
+     "fonte": 1568,
      "local": "Anexo I (PDF p. 2), item 53: calçada de até 3 m, sem rede elétrica aérea"
     },
     {
-     "fonte": 1517,
+     "fonte": 1577,
      "local": "p. 23 e 56: Anexo 01, espécies adequadas para calçadas: porte médio a grande, permitida: sim"
     },
     {
-     "fonte": 323,
+     "fonte": 337,
      "local": "PDF p. 90: Anexo II, lista de espécies: aplicação em passeio público (PP)"
     }
    ]
@@ -182,11 +189,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 332,
+     "fonte": 346,
      "local": "p. 14, Tabela 4 (Espécies de grande porte): Caroba/Jacaranda micrantha, para avenidas e praças sem rede elétrica"
     },
     {
-     "fonte": 1508,
+     "fonte": 1568,
      "local": "Anexo I (PDF p. 2), item 53: indicada só na coluna sem rede elétrica aérea"
     }
    ]
@@ -207,9 +214,18 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 2893,
+     "local": "PDF p. 10, Anexo VII, Tabela 1: plantio em calçadas"
+    },
+    {
+     "fonte": 1577,
+     "local": "p. 23 e 56, Anexo 01: plantio em calçadas"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -220,7 +236,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355 impressa (PDF p. 357), Solos"
     }
    ]
@@ -237,35 +253,43 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355-356 impressas (PDF p. 357-358), Sementes e Produção de Mudas: sem dormência, germinação de até 84%"
     },
     {
-     "fonte": 755,
+     "fonte": 786,
      "local": "p. 43 impressa (PDF p. 44), Jacaranda micrantha: semeadura em sementeira ou recipiente, emergência em 15 a 20 dias"
     }
    ]
   },
   "floracao_meses": {
    "valor": [
+    1,
+    8,
+    9,
     10,
     11,
     12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
-     "local": "p. 354 impressa (PDF p. 356), Floração: outubro a dezembro no RS e em SC; novembro no RJ; novembro a dezembro em MG"
+     "fonte": 3136,
+     "local": "ficha técnica Carobão (Jacaranda micrantha): floração outubro/dezembro (São Paulo, SP)"
     },
     {
-     "fonte": 3030,
-     "local": "ficha técnica Carobão (Jacaranda micrantha): floração outubro/dezembro (São Paulo, SP)"
+     "fonte": 618,
+     "local": "p. 354 (PDF p. 356), Floração: agosto em SP; outubro a dezembro no RS e em SC; novembro no RJ; novembro e dezembro em MG; janeiro no PR"
+    },
+    {
+     "fonte": 2893,
+     "local": "PDF p. 10, Anexo VII, Tabela 1: agosto e setembro (Rio de Janeiro)"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
+    5,
     6,
     7,
     8,
@@ -275,12 +299,20 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 354 impressa (PDF p. 356), Frutificação: junho a setembro no RS e em SC; setembro em MG; outubro em SP"
     },
     {
-     "fonte": 3030,
+     "fonte": 3136,
      "local": "ficha técnica Carobão (Jacaranda micrantha): frutos julho/setembro (São Paulo, SP)"
+    },
+    {
+     "fonte": 80,
+     "local": "PDF p. 158, Caroba (Jacaranda micrantha), coleta de sementes: maio, junho, julho, agosto e setembro"
+    },
+    {
+     "fonte": 79,
+     "local": "PDF p. 21, Caroba (Jacaranda micrantha), coleta de sementes: maio a setembro"
     }
    ]
   },
@@ -301,11 +333,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 354 impressa (PDF p. 356), Vetor de polinização: principalmente as abelhas"
     },
     {
-     "fonte": 2623,
+     "fonte": 2714,
      "local": "resumo, p. 1: árvore apícola (mesma instituição, Embrapa Florestas)"
     }
    ]
@@ -331,11 +363,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 3030,
+    "fonte": 3136,
     "local": "ficha técnica Carobão (Jacaranda micrantha): altura 10-25 m"
    },
    {
-    "fonte": 332,
+    "fonte": 346,
     "local": "p. 14, Tabela 4 (grande porte): Jacaranda micrantha, para avenidas e praças sem rede elétrica; p. 17, Tabela 6: porte grande, plantio somente em praças"
    }
   ]
@@ -345,7 +377,7 @@
    "nome": "caixeta",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -354,7 +386,7 @@
    "nome": "caroba-branca",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -363,11 +395,11 @@
    "nome": "caroba-rosa",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     },
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 24235"
     }
    ]
@@ -376,7 +408,7 @@
    "nome": "caroba-roxa",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -385,7 +417,7 @@
    "nome": "paraparaí",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -394,7 +426,7 @@
    "nome": "carobeira",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -403,7 +435,7 @@
    "nome": "carova",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -412,7 +444,7 @@
    "nome": "jacarandá-branco",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -421,7 +453,7 @@
    "nome": "jacarandá-caroba",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 355"
     }
    ]
@@ -430,7 +462,7 @@
    "nome": "carobão",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 20 do PDF: nome popular da espécie"
     }
    ]

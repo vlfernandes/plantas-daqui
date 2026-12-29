@@ -79,10 +79,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": "medio",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+        "local": "PDF p. 27, Cordia americana: crescimento médio"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": "apta",
@@ -356,8 +360,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente 23/12/2026: calcada: apta mantida — o IPÊ indica a espécie, pelo nome, para vias públicas sem fiação, e a Embrapa cita passeios; São Paulo (potencial) e CPFL (praças) não contradizem, só não servem de apoio. O alerta de largura diz que a regra é por porte. Foto 58498609 trocada: a observação não tem grau de pesquisa; entrou a árvore inteira (Peabiru, PR). Demais campos conferidos na Embrapa, no IPÊ, em São Paulo e no Guia de Mudas, sem mudança. | Notas da extração: A Embrapa trata a espécie como Patagonula americana, sinônimo na Flora. luz: a Embrapa (p. 484) diz semi-heliófila, tolera sombra baixa a média quando jovem; o IPÊ diz exigente em luz, heliófila; por isso meia_sombra só tem uma fonte. calcada: apta pelo IPÊ (vias públicas sem fiação); a Embrapa fala em arborização e passeios. O manual de São Paulo a põe só entre as \"potenciais\" (PDF p. 34) e a CPFL (PDF p. 21) entre as de praças e parques: não usados como apoio. DIVERGENTE: sob_fiacao — o IPÊ indica só sem fiação; São Paulo aceita árvore grande sob rede com poda de condução. DIVERGENTE: porte_m — SP e Guia de Mudas dão 10 a 25 m; CPFL, 20 m em média; IPÊ, até 35 m; Embrapa v1, comum de 10 a 15 m e até 30 m. crescimento: sem_dados porque as fontes dizem \"lento a moderado\", sem escolher um. DIVERGENTE: solo — o IPÊ diz que suporta enchente rápida; a Embrapa manda evitar solo encharcado. pets: sem_dados, mesmo critério das outras Cordia do site (o Botanical Dermatology Database, lido em auditoria anterior, diz que a família pode ter alcaloides tóxicos para o fígado; hoje o site não abriu); ausente das listas ASPCA e MSD baixadas em 23/12/2026. Não consta em ameacadas.csv. Variedades: nada na biblioteca nem no RNC (só a espécie).\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor. | Completar (28/12/2026): raiz, raiz_texto, alerta_novo. | DIVERGENTE: raiz — os capítulos do Paraná (com caso contado) e de Santa Catarina dizem que a raiz não serve para calçada; a tabela do Rio Grande do Sul, no mesmo volume (PDF p. 379), dá a raiz como apropriada e aceita a calçada.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente 23/12/2026: calcada: apta mantida — o IPÊ indica a espécie, pelo nome, para vias públicas sem fiação, e a Embrapa cita passeios; São Paulo (potencial) e CPFL (praças) não contradizem, só não servem de apoio. O alerta de largura diz que a regra é por porte. Foto 58498609 trocada: a observação não tem grau de pesquisa; entrou a árvore inteira (Peabiru, PR). Demais campos conferidos na Embrapa, no IPÊ, em São Paulo e no Guia de Mudas, sem mudança. | Notas da extração: A Embrapa trata a espécie como Patagonula americana, sinônimo na Flora. luz: a Embrapa (p. 484) diz semi-heliófila, tolera sombra baixa a média quando jovem; o IPÊ diz exigente em luz, heliófila; por isso meia_sombra só tem uma fonte. calcada: apta pelo IPÊ (vias públicas sem fiação); a Embrapa fala em arborização e passeios. O manual de São Paulo a põe só entre as \"potenciais\" (PDF p. 34) e a CPFL (PDF p. 21) entre as de praças e parques: não usados como apoio. DIVERGENTE: sob_fiacao — o IPÊ indica só sem fiação; São Paulo aceita árvore grande sob rede com poda de condução. DIVERGENTE: porte_m — SP e Guia de Mudas dão 10 a 25 m; CPFL, 20 m em média; IPÊ, até 35 m; Embrapa v1, comum de 10 a 15 m e até 30 m. crescimento: sem_dados porque as fontes dizem \"lento a moderado\", sem escolher um. DIVERGENTE: solo — o IPÊ diz que suporta enchente rápida; a Embrapa manda evitar solo encharcado. pets: sem_dados, mesmo critério das outras Cordia do site (o Botanical Dermatology Database, lido em auditoria anterior, diz que a família pode ter alcaloides tóxicos para o fígado; hoje o site não abriu); ausente das listas ASPCA e MSD baixadas em 23/12/2026. Não consta em ameacadas.csv. Variedades: nada na biblioteca nem no RNC (só a espécie).\nÁrvores de rua (23/12/2026): fontes novas de arborização urbana somadas a calcada e sob_fiacao, sem mudar o valor. | Completar (28/12/2026): raiz, raiz_texto, alerta_novo. | DIVERGENTE: raiz — os capítulos do Paraná (com caso contado) e de Santa Catarina dizem que a raiz não serve para calçada; a tabela do Rio Grande do Sul, no mesmo volume (PDF p. 379), dá a raiz como apropriada e aceita a calçada. | Completar (29/12/2026): crescimento. | DIVERGENTE: crescimento — a Embrapa v. 1 e o IPÊ dizem de lento a moderado; o Documentos 525 diz médio no texto e de médio a rápido na tabela do Anexo B.",
   "raiz": {
     "valor": "precisa_de_espaco",
     "citacoes": [

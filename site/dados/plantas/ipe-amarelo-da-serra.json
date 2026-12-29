@@ -28,8 +28,8 @@
  "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
- "aves": false,
- "beija_flor": false,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
  "borboletas": false,
  "pets_sem_relatos": false,
@@ -44,13 +44,13 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
- "fauna": 2,
+ "fauna": 4,
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
  "cresce_rapido": false,
  "nomes": [
-  "aipe",
+  "aipé",
   "ipe",
   "ipe-amarelo",
   "ipe-branco",
@@ -127,11 +127,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 548 (impressa 546), Características Silviculturais: heliófila (de sol)"
     },
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "PDF p. 220 (impressa 224): Handroanthus alba, heliófila (de sol)"
     }
    ]
@@ -142,24 +142,29 @@
    "citacoes": []
   },
   "rega_quando": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Regue antes de a terra secar por completo.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 998,
+     "local": "PDF p. 2, Ipê-amarelo-da-serra (Handroanthus albus), Dicas para o cultivo: não deixar o solo secar por completo"
+    }
+   ]
   },
   "porte_m": {
    "valor": 30.0,
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "PDF p. 74 (impressa 76), Porte Gigante: Handroanthus albus, ipê amarelo da serra, 20-30 m"
     },
     {
-     "fonte": 3556,
+     "fonte": 3684,
      "local": "p. 3: Handroanthus albus, ipê amarelo da serra, 20-30 m"
     },
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "PDF p. 220 (impressa 224): Handroanthus alba, 20-30 m"
     }
    ]
@@ -174,7 +179,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 548 (impressa 546), Crescimento e Produção: lento"
     }
    ]
@@ -184,15 +189,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 492,
+     "fonte": 511,
      "local": "PDF p. 143 (impressa 141), Quadro 6, espécies indicadas para plantio viário: ipê-amarelo graúdo, Handroanthus albus, grande porte"
     },
     {
-     "fonte": 1517,
+     "fonte": 1577,
      "local": "p. 23 e 60, Anexo 01, espécies para calçadas: Tabebuia alba, médio a grande, permitida: sim"
     },
     {
-     "fonte": 835,
+     "fonte": 866,
      "local": "p. 18-21, nativas de médio a grande porte indicadas para calçadas sem fiação, praças e jardins: Tabebuia alba"
     }
    ]
@@ -202,7 +207,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 835,
+     "fonte": 866,
      "local": "p. 18-21, nativas de médio a grande porte indicadas para calçadas sem fiação, praças e jardins: Tabebuia alba"
     }
    ]
@@ -217,11 +222,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 492,
+     "fonte": 511,
      "local": "PDF p. 117 (impressa 115), Tabela 28: ipê-amarelo graúdo, 398 levantados, 43 com dano"
     },
     {
-     "fonte": 1591,
+     "fonte": 1653,
      "local": "PDF p. 14: Tabebuia alba, cerca de 90% das árvores sem problemas com raízes"
     }
    ]
@@ -236,11 +241,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 549 (impressa 547), Paisagístico: praças, estradas, fazendas e arborização urbana"
     },
     {
-     "fonte": 492,
+     "fonte": 511,
      "local": "PDF p. 143 (impressa 141), Quadro 6, espécies indicadas para plantio viário: ipê-amarelo graúdo, Handroanthus albus, grande porte"
     }
    ]
@@ -254,7 +259,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 547 (impressa 545), Solos: em experimentos, cresce melhor em solo fértil, bem drenado e argiloso"
     }
    ]
@@ -264,7 +269,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 548 (impressa 546), Características Silviculturais: não perde os galhos sozinha; precisa de podas de condução e dos galhos"
     }
    ]
@@ -277,7 +282,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 548 (impressa 546), Produção de Mudas: semeadura; brota da touça após corte"
     }
    ]
@@ -294,15 +299,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 546 (impressa 544), Floração: junho a setembro (MG), julho a outubro (PR), agosto a outubro (SP), agosto a novembro (SC), agosto e setembro (RJ), novembro (RS)"
     },
     {
-     "fonte": 1750,
+     "fonte": 1817,
      "local": "PDF p. 351, linha de Handroanthus albus: floração julho a setembro, frutificação outubro e novembro"
     },
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "PDF p. 220 (impressa 224): floração julho a setembro"
     }
    ]
@@ -321,15 +326,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 546 (impressa 544), Frutificação: outubro a dezembro (PR), outubro a março (MG), novembro e dezembro (RS), maio e junho (RJ)"
     },
     {
-     "fonte": 1750,
+     "fonte": 1817,
      "local": "PDF p. 351, linha de Handroanthus albus: floração julho a setembro, frutificação outubro e novembro"
     },
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "PDF p. 220 (impressa 224): frutos maduros em outubro e novembro"
     }
    ]
@@ -351,15 +356,22 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 546 (impressa 544), Vetor de polinização: provavelmente a mamangava Bombus morio; p. 549 (impressa 547): flores melíferas"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "beija-flores (visitam a flor; espécies não identificadas na fonte)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 998,
+     "local": "PDF p. 2, Ipê-amarelo-da-serra (Handroanthus albus): as flores atraem pássaros, principalmente beija-flores"
+    }
+   ]
   },
   "borboletas": {
    "valor": null,
@@ -381,15 +393,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 3017,
+    "fonte": 3123,
     "local": "PDF p. 74 (impressa 76), Porte Gigante: Handroanthus albus, ipê amarelo da serra, 20-30 m"
    },
    {
-    "fonte": 3556,
+    "fonte": 3684,
     "local": "p. 3: Handroanthus albus, ipê amarelo da serra, 20-30 m"
    },
    {
-    "fonte": 595,
+    "fonte": 618,
     "local": "p. 548 (impressa 546), Características Silviculturais: sofre com geadas tardias na fase inicial"
    }
   ]
@@ -399,11 +411,11 @@
    "nome": "ipê-amarelo-da-serra",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "PDF p. 74 (impressa 76), Porte Gigante: Handroanthus albus, ipê amarelo da serra"
     },
     {
-     "fonte": 3556,
+     "fonte": 3684,
      "local": "p. 3: Handroanthus albus, ipê amarelo da serra"
     }
    ]
@@ -412,7 +424,7 @@
    "nome": "ipê-dourado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 545 (impressa 543), Nomes vulgares no Brasil"
     }
    ]
@@ -421,7 +433,7 @@
    "nome": "ipê-ouro",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 545 (impressa 543), Nomes vulgares no Brasil"
     }
    ]
@@ -430,7 +442,7 @@
    "nome": "ipê-tabaco",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 545 (impressa 543), Nomes vulgares no Brasil"
     }
    ]
@@ -439,7 +451,7 @@
    "nome": "ipê-amarelo-de-folha-branca",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 545 (impressa 543), Nomes vulgares no Brasil"
     }
    ]
@@ -448,7 +460,7 @@
    "nome": "taipoca",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 545 (impressa 543), Nomes vulgares no Brasil"
     }
    ]
@@ -457,7 +469,7 @@
    "nome": "ipezeiro",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 545 (impressa 543), Nomes vulgares no Brasil"
     }
    ]

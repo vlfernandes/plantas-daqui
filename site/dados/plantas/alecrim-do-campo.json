@@ -41,7 +41,9 @@
  "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
- "cuidado": [],
+ "cuidado": [
+  "pets"
+ ],
  "flor": [
   1,
   2,
@@ -136,7 +138,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 104 (ficha Baccharis dracunculifolia, Plantio): tolerância à sombra 'Não' — na legenda (PDF p. 834), 'Não' = pioneira típica"
     }
    ]
@@ -156,11 +158,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 104 (ficha, Plantio): altura quando adulta 1 m a 3 m"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 556 (Baccharis dracunculifolia, Características botânicas): arbusto de 2 a 3 metros de altura"
     }
    ]
@@ -175,11 +177,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 104 (ficha, Plantio): velocidade relativa de crescimento 'Rápido'"
     },
     {
-     "fonte": 2899,
+     "fonte": 3000,
      "local": "cap. 2 (Sousa e Bastos), pp. 18–20 impressas (PDF pp. 19–21): mudas plantadas no campo tiveram crescimento rápido (cultivo em Campinas, SP)"
     }
    ]
@@ -222,7 +224,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 104 (ficha, Plantio): solo ou substrato 'bem-drenado pouco fértil'"
     }
    ]
@@ -232,7 +234,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2899,
+     "fonte": 3000,
      "local": "cap. 2 (Sousa e Bastos), p. 23 impressa (PDF p. 24): no corte da planta cultivada, recomenda-se não fazer poda radical e deixar uma parte com folhas para a planta se recuperar"
     }
    ]
@@ -244,19 +246,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 104 (ficha, Plantio): forma de plantio recomendada semeadura direta; germinação 50% a 80%"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 558 (Outros usos): sugere semeadura direta ou hidrossemeadura; aquênios dão melhores resultados que métodos vegetativos"
     },
     {
-     "fonte": 3108,
+     "fonte": 3223,
      "local": "Resumo e Conclusão: estacas enraízam muito pouco (0,47% sem auxina; 7,61% com AIB); sementes germinam a 25 °C ou 20–30 °C"
     },
     {
-     "fonte": 2899,
+     "fonte": 3000,
      "local": "cap. 1 (Sforcin), p. 10 impressa (PDF p. 11): espécie reproduzida por sementes"
     }
    ]
@@ -275,11 +277,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 178,
+     "fonte": 188,
      "local": "p. 730, item 3.5 'Phenological phases': floração de dezembro a maio nas duas populações estudadas (Betim e Belo Horizonte, MG)"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 558: floresce de outubro até maio (Região Sul; cita Barroso & Bueno, 2002)"
     }
    ]
@@ -297,7 +299,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "PDF p. 811, tabela de atributos, coluna Coleta (de sementes): jan.–jul. (região central do Cerrado, legenda PDF p. 834)"
     }
    ]
@@ -321,19 +323,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "pp. 558–559: intensa floração muito atrativa para abelhas nativas e domesticadas; no estudo de Ferracini (1996) sobre polinização, Apis mellifera e as abelhas solitárias Augochoropsis [sic] cupreola e Paroxystoglossa jocasta"
     },
     {
-     "fonte": 2899,
+     "fonte": 3000,
      "local": "cap. 1 (Sforcin), pp. 10–11 impressas (PDF pp. 11–12): Apis mellifera coleta resina dos brotos para fazer a própolis verde"
     },
     {
-     "fonte": 178,
+     "fonte": 188,
      "local": "Resumo e Tabela 1 (p. 730): Apis mellifera coletando resina de agosto a abril; abelhas e vespas entre os visitantes"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 104 (ficha, Identificação): polinização por abelhas; uso melífero"
     }
    ]
@@ -350,31 +352,48 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3019,
+     "fonte": 3125,
      "local": "apêndice 'Lista das espécies vegetais atrativas à fauna', Arbustos, PDF p. 96: Baccharis dracunculifolia (alecrim-do-campo, vassourinha) — borboletas"
     }
    ]
   }
  },
  "alertas": {
-  "valor": null,
-  "confianca": "sem_dados",
-  "citacoes": []
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "Outra planta do mesmo gênero, o mio-mio (Baccharis coridifolia), envenena bois e ovelhas no Sul do Brasil. Desta espécie não achamos estudo.",
+    "para": [
+     "pets"
+    ]
+   }
+  ],
+  "confianca": "confirmado",
+  "citacoes": [
+   {
+    "fonte": 161,
+    "local": "Resumo: 35 de 212 ovelhas morreram em Caxias do Sul (RS) depois de entrar em pasto com mio-mio; Introdução: envenenamento frequente em bovinos (outra espécie do gênero)"
+   },
+   {
+    "fonte": 160,
+    "local": "Resumo: dois surtos em bovinos no Sul do Brasil, com quase todos os doentes mortos (outra espécie do gênero)"
+   }
+  ]
  },
  "nomes_citacoes": [
   {
    "nome": "vassourinha",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 556"
     },
     {
-     "fonte": 3019,
+     "fonte": 3125,
      "local": "p. 96"
     },
     {
-     "fonte": 178,
+     "fonte": 188,
      "local": "p. 2"
     }
    ]
@@ -383,7 +402,7 @@
    "nome": "alecrim-vassoura",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 556"
     }
    ]
@@ -392,7 +411,7 @@
    "nome": "alecrim-de-vassoura",
    "citacoes": [
     {
-     "fonte": 178,
+     "fonte": 188,
      "local": "p. 2"
     }
    ]
@@ -401,7 +420,7 @@
    "nome": "vassoura",
    "citacoes": [
     {
-     "fonte": 3283,
+     "fonte": 3401,
      "local": "título da ficha"
     }
    ]

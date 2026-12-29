@@ -61,6 +61,8 @@
   1,
   2,
   3,
+  6,
+  7,
   8,
   9,
   10,
@@ -136,15 +138,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 392 (impressa 390), Características Silviculturais: parcialmente de sombra quando jovem, de sol quando adulta"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 445: planta heliófita ou semi-heliófita"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 710, Plantio: tolerância à sombra: sim"
     }
    ]
@@ -164,11 +166,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "Anexo I (espécies indicadas para arborização de calçada), Potenciais, Porte Gigante, PDF p. 72 (impressa 74): altura 20-35 m; Anexo II (área interna), Grande Porte, PDF p. 98-99 (impressas 100-101): Cedrela fissilis, 20-35 m (linhas conferidas nas páginas renderizadas)"
     },
     {
-     "fonte": 1595,
+     "fonte": 1657,
      "local": "PDF p. 7, lista 'Árvores para áreas livres': cedro, 8-35 m"
     }
    ]
@@ -188,11 +190,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1595,
+     "fonte": 1657,
      "local": "PDF p. 7, lista 'Árvores para áreas livres': cedro, grande (8-35 m); não consta das listas de calçada; PDF p. 4: calçada sem fiação só recebe espécies de até 12 m"
     },
     {
-     "fonte": 463,
+     "fonte": 482,
      "local": "PDF p. 20, 'Espécies indicadas para plantio em praças e parques': Cedrela fissilis, altura média de 20 m"
     }
    ]
@@ -202,40 +204,77 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 414,
+     "fonte": 431,
      "local": "PDF p. 4: coluna de fiação nas calçadas: sem"
     },
     {
-     "fonte": 1597,
+     "fonte": 1659,
      "local": "PDF p. 71: Cedrela fissilis na lista de grande porte (mais de 8 m); PDF p. 44: sob fiação não isolada, só pequeno e raramente médio porte"
     }
    ]
   },
   "raiz": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "precisa_de_espaco",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 254,
+     "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
+    {
+     "fonte": 618,
+     "local": "PDF p. 388 (impressa 386), Tronco: sem sapopemas ou, quando há, pouco desenvolvidas"
+    }
+   ]
   },
   "raiz_texto": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Às vezes forma pequenas sapopemas (raízes em forma de tábua) na base do tronco. Um guia da Bolívia fala em até 60 cm de altura. Em pastos do Acre e de Rondônia, a Embrapa viu poucas raízes à mostra debaixo da copa das árvores adultas.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 388 (impressa 386), Tronco: sem sapopemas ou, quando há, pouco desenvolvidas"
+    },
+    {
+     "fonte": 254,
+     "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
+    {
+     "fonte": 117,
+     "local": "PDF p. 169, Cedro-rosa (Cedrela fissilis): presença de raízes superficiais sob a copa baixa; p. 108, Tabela 6"
+    },
+    {
+     "fonte": 117,
+     "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
+    }
+   ]
   },
   "raiz_tipo": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": [
+    "tabular"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 254,
+     "local": "PDF p. 52 (impressa 46), Características dendrológicas: pequenas sapopemas, de até 60 cm de altura"
+    },
+    {
+     "fonte": 618,
+     "local": "PDF p. 388 (impressa 386), Tronco: sem sapopemas ou, quando há, pouco desenvolvidas"
+    }
+   ]
   },
   "vaso_ou_chao": {
    "valor": "chao",
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "PDF p. 394, Paisagístico: parques e grandes jardins"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "PDF p. 445: parques e jardins"
     }
    ]
@@ -250,19 +289,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 390 (impressa 388), Solos: profundos e úmidos, mas bem drenados, textura argilosa a areno-argilosa"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 445: solos argilosos, úmidos e profundos"
     },
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "Anexo II (área interna), Grande Porte, PDF p. 98-99 (impressas 100-101): Cedrela fissilis, condição de umidade: solos úmidos e profundos"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 710, Solo: bem-drenado fértil"
     }
    ]
@@ -272,7 +311,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 392 (impressa 390): necessita de poda de condução e dos galhos, periódica e frequente; podas corretivas anuais nos 3 primeiros anos se atacado pela broca"
     }
    ]
@@ -285,15 +324,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 391 (impressa 389), Propagação vegetativa: estacas enraízam com relativa facilidade"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 446, Propagação: semeadura em canteiros ou direta"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 710, Forma de plantio: por mudas, semeadura direta, propagação vegetativa"
     }
    ]
@@ -303,6 +342,8 @@
     1,
     2,
     3,
+    6,
+    7,
     8,
     9,
     10,
@@ -312,12 +353,16 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 388 (impressa 386), Floração: agosto a setembro em GO; agosto a dezembro em MG; setembro a novembro no RS; setembro a dezembro em SC; setembro a janeiro no PR e em SP; outubro a fevereiro na BA; janeiro no PA; janeiro a março no ES"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 444: floresce em setembro e outubro (Região Sul)"
+    },
+    {
+     "fonte": 117,
+     "local": "PDF p. 171, Fenologia: no Acre e em Rondônia, flor de junho a outubro"
     }
    ]
   },
@@ -337,15 +382,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 388 (impressa 386), Frutificação: abril a agosto no RS; maio a julho em MG; junho a julho no ES; junho a setembro em SP; julho a agosto no PR e em SC; agosto a setembro no RJ; novembro a fevereiro em GO"
     },
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 444: frutos amadurecem de junho a agosto (Região Sul)"
     },
     {
-     "fonte": 3030,
+     "fonte": 3136,
      "local": "ficha Cedro, Frutos: junho/agosto (São Paulo)"
     }
    ]
@@ -367,7 +412,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 138,
+     "fonte": 145,
      "local": "registro de Cedrela fissilis na base de dados (Mata Atlântica): Centris analis"
     }
    ]
@@ -384,7 +429,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "ficha de Cedrela fissilis (busca pelo nome), Polinização: Mariposas, abelhas"
     }
    ]
@@ -408,23 +453,23 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1752,
+    "fonte": 1819,
     "local": "Anexo: Cedrela fissilis, EN"
    },
    {
-    "fonte": 595,
+    "fonte": 618,
     "local": "p. 392 (impressa 390): plantio puro a pleno sol desaconselhado pelo ataque da broca-do-cedro (Hypsipyla grandella)"
    },
    {
-    "fonte": 2333,
+    "fonte": 2421,
     "local": "p. 445-446: nunca plantar em agrupamentos homogêneos, por causa da broca; p. 444: 20 a 25 m de altura"
    },
    {
-    "fonte": 3017,
+    "fonte": 3123,
     "local": "Anexo I, PDF p. 72 (impressa 74): Porte Gigante, 20-35 m"
    },
    {
-    "fonte": 463,
+    "fonte": 482,
     "local": "PDF p. 20: indicada para praças e parques"
    }
   ]
@@ -434,7 +479,7 @@
    "nome": "acaiacá",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -443,7 +488,7 @@
    "nome": "acaiacatinga",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -452,7 +497,7 @@
    "nome": "acajá-catinga",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -461,7 +506,7 @@
    "nome": "acaju",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -470,7 +515,7 @@
    "nome": "capiúva",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -479,7 +524,7 @@
    "nome": "cedrinho",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -488,7 +533,7 @@
    "nome": "cedro-branco-batata",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -497,7 +542,7 @@
    "nome": "cedro-fofo",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -506,7 +551,7 @@
    "nome": "cedro-rosado",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -515,7 +560,7 @@
    "nome": "cedro-de-carangola",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -524,7 +569,7 @@
    "nome": "cedro-do-rio",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -533,7 +578,7 @@
    "nome": "cedro-diamantina",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -542,7 +587,7 @@
    "nome": "cedro-roxo",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -551,7 +596,7 @@
    "nome": "cedro-verdadeiro",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -560,7 +605,7 @@
    "nome": "cedro-da-bahia",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -569,7 +614,7 @@
    "nome": "cedro-do-campo",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -578,7 +623,7 @@
    "nome": "iacaiacá",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 387 (impressa 385), Nomes vulgares no Brasil"
     }
    ]
@@ -587,7 +632,7 @@
    "nome": "cedro",
    "citacoes": [
     {
-     "fonte": 595,
+     "fonte": 618,
      "local": "p. 20 do PDF: nome popular da espécie"
     }
    ]

@@ -190,6 +190,7 @@
       1,
       2,
       3,
+      4,
       7,
       8,
       9,
@@ -205,9 +206,13 @@
       {
         "fonte_id": "fabricante-2009-fenologia-feijao-bravo",
         "local": "p. 135-136 (Cariri paraibano, 3 anos): flores a partir de outubro/novembro nos dois primeiros anos e de julho a março no 3º ano, com picos entre novembro e março"
+      },
+      {
+        "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+        "local": "p. 144, Tabela 4: flor em março e abril (Rio Grande do Norte; dado de campo ou de livro)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
@@ -215,7 +220,9 @@
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
     ],
     "citacoes": [
       {
@@ -225,6 +232,10 @@
       {
         "fonte_id": "fabricante-2009-fenologia-feijao-bravo",
         "local": "p. 137-138 (Cariri paraibano): maduros sobretudo de janeiro a maio; melhor época de coleta em março e abril"
+      },
+      {
+        "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+        "local": "p. 144, Tabela 4: fruto de maio a julho (Rio Grande do Norte; dado de campo ou de livro)"
       }
     ],
     "confianca": "uma_fonte"
@@ -331,8 +342,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (23/12/2026). Conferidos na fonte: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao, frutificacao, pets, abelhas, aves, borboletas e alertas. MUDOU: calcada de apta para sem_dados — nenhuma fonte fala em calçada/passeio para esta espécie: Macedo 2014 só diz 'todos os espaços livres urbanos' (a ligação com passeios vinha da definição geral do autor), PFF (impressa p. 702) diz ruas e praças, e a Tabela 12 de Fortaleza é lista geral de plantio na cidade. alertas: incluído o de cortes (PFF, PDF p. 679); campo em uma_fonte porque esse alerta só tem uma fonte (o dos galhos tem duas). pets: citações corrigidas (a família Capparaceae aparece na ASPCA, só com Cleome, como não tóxica). pets: a espécie, os gêneros Cynophalla, Capparis e Morisonia e o sinônimo Capparis flexuosa não aparecem como tóxicos em nenhuma das duas listas; na PFF, feno de até 60% da dieta foi usado em ovinos, sem relato de intoxicação. A base etnobotânica do USDA (Dr. Duke), segundo a extração, registra 'vesicant' (irritante de pele) na Venezuela, citando Pittier 1926; não reconferido, não virou alerta. DIVERGENTE: porte_m — Fortaleza 2020: pequeno porte, até 5 m (usado); Macedo 2014 (RN): até 4 m; PFF: 3 a 6 m; Fabricante 2009: média de cerca de 5 m na natureza; IRC (Flórida): 3 a 6 m ou mais; Flora de São Paulo: até 9 m na natureza. DIVERGENTE: crescimento — PFF: lento na Caatinga; IRC: moderado na Flórida. DIVERGENTE: floracao_meses/frutificacao_meses — Macedo 2014 (RN): flores em março-abril e frutos de maio a julho; Flora de São Paulo: flores e frutos de abril a dezembro; Fabricante registrou flores desde julho e até março em alguns anos; meses usados = os apoiados por PFF e Fabricante (Nordeste semiárido). luz: sol_pleno tem 2 fontes; meia_sombra na planta adulta só na PFF, por isso uma_fonte. solo: cada item vem de uma fonte só. aves: beija-flores só na PFF; consumo do fruto em Fabricante e IRC. borboletas: dados da Flórida; relação não conferida no Brasil. poda sem_dados: os cortes citados na PFF são para forragem, não poda de jardim. sob_fiacao sem_dados: nenhuma fonte fala da espécie sob rede (Fortaleza só dá regra geral por porte). frutifera sem_dados: nenhuma fonte consultada diz se o fruto é ou não comestível por pessoas. propagacao: estaquia possível, mas enraíza pouco (PFF); não incluída. Sementes recalcitrantes: semear logo. Fortaleza 2020: o link oficial não entregou o PDF em 23/12/2026; conferido em cópia do mesmo manual baixada antes. Fotos: as 5 abertas e coerentes com a espécie (flor de estames longos; fruto vermelho com sementes brancas); licenças conferidas no iNaturalist. Nome: 'feijão-bravo' é o nome usado em todas as fontes brasileiras citadas; também vale para Cynophalla hastata, muito parecida, que não tem ficha. Não consta em ameacadas.csv; em busca rápida, nenhum registro de espécie invasora. Várias fontes citam como Capparis flexuosa (sinônimo).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a base etnobotânica do USDA (phytochem.nal.usda.gov/ethnobotanical-plant-capparis-flexuosa) registra a espécie, com o nome Capparis flexuosa, como vesicante (causa bolhas), citando Pittier 1926; Pott & Pott 1994, no verbete Capparis retusa, dizem que há espécies tóxicas em Capparis. rega: retirada a citação de Plantas para o Futuro Nordeste, que só fala de resistência à seca; o valor fica com o IRC, que dispensa rega depois de estabelecida (confirmado → uma_fonte). | Completar (28/12/2026): abelhas (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (23/12/2026). Conferidos na fonte: luz, rega, porte_m, crescimento, vaso_ou_chao, solo, propagacao, floracao, frutificacao, pets, abelhas, aves, borboletas e alertas. MUDOU: calcada de apta para sem_dados — nenhuma fonte fala em calçada/passeio para esta espécie: Macedo 2014 só diz 'todos os espaços livres urbanos' (a ligação com passeios vinha da definição geral do autor), PFF (impressa p. 702) diz ruas e praças, e a Tabela 12 de Fortaleza é lista geral de plantio na cidade. alertas: incluído o de cortes (PFF, PDF p. 679); campo em uma_fonte porque esse alerta só tem uma fonte (o dos galhos tem duas). pets: citações corrigidas (a família Capparaceae aparece na ASPCA, só com Cleome, como não tóxica). pets: a espécie, os gêneros Cynophalla, Capparis e Morisonia e o sinônimo Capparis flexuosa não aparecem como tóxicos em nenhuma das duas listas; na PFF, feno de até 60% da dieta foi usado em ovinos, sem relato de intoxicação. A base etnobotânica do USDA (Dr. Duke), segundo a extração, registra 'vesicant' (irritante de pele) na Venezuela, citando Pittier 1926; não reconferido, não virou alerta. DIVERGENTE: porte_m — Fortaleza 2020: pequeno porte, até 5 m (usado); Macedo 2014 (RN): até 4 m; PFF: 3 a 6 m; Fabricante 2009: média de cerca de 5 m na natureza; IRC (Flórida): 3 a 6 m ou mais; Flora de São Paulo: até 9 m na natureza. DIVERGENTE: crescimento — PFF: lento na Caatinga; IRC: moderado na Flórida. DIVERGENTE: floracao_meses/frutificacao_meses — Macedo 2014 (RN): flores em março-abril e frutos de maio a julho; Flora de São Paulo: flores e frutos de abril a dezembro; Fabricante registrou flores desde julho e até março em alguns anos; meses usados = os apoiados por PFF e Fabricante (Nordeste semiárido). luz: sol_pleno tem 2 fontes; meia_sombra na planta adulta só na PFF, por isso uma_fonte. solo: cada item vem de uma fonte só. aves: beija-flores só na PFF; consumo do fruto em Fabricante e IRC. borboletas: dados da Flórida; relação não conferida no Brasil. poda sem_dados: os cortes citados na PFF são para forragem, não poda de jardim. sob_fiacao sem_dados: nenhuma fonte fala da espécie sob rede (Fortaleza só dá regra geral por porte). frutifera sem_dados: nenhuma fonte consultada diz se o fruto é ou não comestível por pessoas. propagacao: estaquia possível, mas enraíza pouco (PFF); não incluída. Sementes recalcitrantes: semear logo. Fortaleza 2020: o link oficial não entregou o PDF em 23/12/2026; conferido em cópia do mesmo manual baixada antes. Fotos: as 5 abertas e coerentes com a espécie (flor de estames longos; fruto vermelho com sementes brancas); licenças conferidas no iNaturalist. Nome: 'feijão-bravo' é o nome usado em todas as fontes brasileiras citadas; também vale para Cynophalla hastata, muito parecida, que não tem ficha. Não consta em ameacadas.csv; em busca rápida, nenhum registro de espécie invasora. Várias fontes citam como Capparis flexuosa (sinônimo).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: a base etnobotânica do USDA (phytochem.nal.usda.gov/ethnobotanical-plant-capparis-flexuosa) registra a espécie, com o nome Capparis flexuosa, como vesicante (causa bolhas), citando Pittier 1926; Pott & Pott 1994, no verbete Capparis retusa, dizem que há espécies tóxicas em Capparis. rega: retirada a citação de Plantas para o Futuro Nordeste, que só fala de resistência à seca; o valor fica com o IRC, que dispensa rega depois de estabelecida (confirmado → uma_fonte). | Completar (28/12/2026): abelhas (corrigido). | Completar (29/12/2026): floracao_meses (corrigido), frutificacao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "feijão-brabo",

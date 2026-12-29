@@ -45,11 +45,11 @@
   "sol_pleno"
  ],
  "porte_m": 4.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": true,
  "abelhas": false,
  "aves": true,
- "beija_flor": false,
+ "beija_flor": true,
  "outras_aves": true,
  "borboletas": true,
  "pets_sem_relatos": false,
@@ -58,6 +58,7 @@
   1,
   2,
   3,
+  9,
   10,
   11,
   12
@@ -117,7 +118,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390: 'Tolerância à sombra: Não'"
     }
    ]
@@ -137,7 +138,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390: altura quando adulta de 1,5 m a 4 m"
     }
    ]
@@ -152,7 +153,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390: velocidade relativa de crescimento lenta"
     }
    ]
@@ -183,9 +184,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2377,
+     "local": "p. 76 (PDF p. 4): para jardins e vias públicas pouco espaçosas; plantas cultivadas na reserva do IBGE (DF)"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -195,7 +201,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390, Solo ou substrato: bem-drenado fértil"
     }
    ]
@@ -209,11 +215,15 @@
    "valor": [
     "semente"
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390: plantio por mudas ou semeadura direta; no viveiro, a semente vai direto no recipiente"
+    },
+    {
+     "fonte": 2377,
+     "local": "p. 76 (PDF p. 4): sementes com certa facilidade para germinar"
     }
    ]
   },
@@ -222,6 +232,7 @@
     1,
     2,
     3,
+    9,
     10,
     11,
     12
@@ -229,8 +240,12 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1201,
+     "fonte": 1248,
      "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 135, fev 101, mar 85, abr 48, mai 21, jun 11, jul 18, ago 11, set 47, out 215, nov 256, dez 152)"
+    },
+    {
+     "fonte": 2377,
+     "local": "p. 76 (PDF p. 4): flor de setembro a novembro (DF)"
     }
    ]
   },
@@ -249,11 +264,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1201,
+     "fonte": 1248,
      "local": "etiquetas do Brasil que citam fruto, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 94, fev 113, mar 196, abr 143, mai 103, jun 71, jul 67, ago 39, set 30, out 30, nov 77, dez 57)"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 822, tabela: coleta de sementes em março e abril"
     }
    ]
@@ -263,11 +278,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1846,
+     "fonte": 1918,
      "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce, com potencial para geleias, conservas, licores e xaropes"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390, Usos: alimentício, medicinal"
     }
    ]
@@ -284,13 +299,18 @@
   },
   "aves": {
    "valor": [
-    "Cyanocorax cyanomelas (gralha-do-pantanal)"
+    "Cyanocorax cyanomelas (gralha-do-pantanal)",
+    "Trochilidae (beija-flores)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 139,
+     "fonte": 146,
      "local": "registro de Tocoyena formosa: Cyanocorax cyanomelas come o fruto (M. A. Pizo, não publicado)"
+    },
+    {
+     "fonte": 2377,
+     "local": "p. 76 (PDF p. 4): flores muito visitadas por beija-flores"
     }
    ]
   },
@@ -303,11 +323,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 359,
+     "fonte": 374,
      "local": "resumo: três mariposas polinizam a planta no interior de São Paulo: Agrius cingulata, Manduca rustica e Manduca paphus"
     },
     {
-     "fonte": 1659,
+     "fonte": 1727,
      "local": "PDF p. 27, Agrius cingulata, Plantas polinizadas: Tocoyena formosa"
     }
    ]
@@ -323,11 +343,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 802,
+    "fonte": 833,
     "local": "p. 255 impressa (marcador 253 do texto), Utilização: fruto de aspecto atrativo, cor laranja, com péssimo sabor"
    },
    {
-    "fonte": 1846,
+    "fonte": 1918,
     "local": "Jenipapo-de-cavalo (Tocoyena formosa), entre os frutos comestíveis: polpa do fruto maduro muito doce"
    }
   ]
@@ -337,7 +357,7 @@
    "nome": "jenipapo-de-cavalo",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390, Identificação"
     }
    ]
@@ -346,11 +366,11 @@
    "nome": "olho-de-boi",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390, Identificação"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "p. 255 impressa"
     }
    ]
@@ -359,11 +379,11 @@
    "nome": "marmelada-preta",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 390, Identificação"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "p. 255 impressa"
     }
    ]
@@ -372,7 +392,7 @@
    "nome": "jenipapo-bravo",
    "citacoes": [
     {
-     "fonte": 1201,
+     "fonte": 1248,
      "local": "etiquetas UFPB 64487 e IBGE 73158: nome popular"
     }
    ]

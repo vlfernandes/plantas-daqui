@@ -32,7 +32,7 @@
   "meia_sombra"
  ],
  "porte_m": 8.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": true,
  "abelhas": true,
  "aves": true,
@@ -105,15 +105,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2287,
+     "fonte": 2372,
      "local": "p. 7, tabela: heliófita/esciófita"
     },
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "Tolerância a sombra: tolera em todo o ciclo"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Plantio: tolerância à sombra, sim"
     }
    ]
@@ -133,11 +133,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Altura quando adulta: 2 m a 8 m"
     },
     {
-     "fonte": 3599,
+     "fonte": 3730,
      "local": "p. 9: arbustos ou arvoretas de 1,5 a 8 m, como Alibertia sessilis"
     }
    ]
@@ -152,7 +152,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Velocidade relativa de crescimento: moderado"
     }
    ]
@@ -162,7 +162,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1411,
+     "fonte": 1470,
      "local": "p. 44-45, Árvores nativas de pequeno porte, para calçadas estreitas e canteiros: Marmelada-de-bola, Alibertia sessilis"
     }
    ]
@@ -188,9 +188,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 1537,
+     "local": "p. 207: semente enterrada rasa no solo, a pleno sol; indicada para plantar ao redor de estradas"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -199,11 +204,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Solo ou substrato: bem drenado, fértil"
     },
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF, Solos: fertilidade alta"
     }
    ]
@@ -220,11 +225,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Plantio: mudas ou semeadura direta"
     },
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF, Modo de plantio: semear a lanço"
     }
    ]
@@ -239,19 +244,19 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF: floração de agosto a setembro"
     },
     {
-     "fonte": 3599,
+     "fonte": 3730,
      "local": "p. 9: coletada com flores em agosto e setembro (SP)"
     },
     {
-     "fonte": 3078,
+     "fonte": 3191,
      "local": "p. 26 do PDF, tabela: julho a setembro (Itirapina, SP)"
     },
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "Floração: Cerrado, agosto e setembro; Pantanal, agosto a outubro"
     }
    ]
@@ -268,23 +273,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF: frutificação de novembro a dezembro"
     },
     {
-     "fonte": 3599,
+     "fonte": 3730,
      "local": "p. 9: frutos entre outubro e janeiro (SP)"
     },
     {
-     "fonte": 3078,
+     "fonte": 3191,
      "local": "p. 26 do PDF, tabela: setembro e outubro"
     },
     {
-     "fonte": 1846,
+     "fonte": 1918,
      "local": "Marmelada: o fruto amadurece entre novembro e janeiro"
     },
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "Frutificação: Cerrado, novembro e dezembro; Pantanal, agosto a janeiro"
     }
    ]
@@ -294,15 +299,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2860,
+     "fonte": 2958,
      "local": "PDF p. 47, tabela: fruto consumido ao natural (Piauí)"
     },
     {
-     "fonte": 805,
+     "fonte": 836,
      "local": "PDF p. 4, lista: marmelada-preta, Alibertia sessilis, fruto"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Usos: alimentício"
     }
    ]
@@ -312,11 +317,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 119,
+     "fonte": 126,
      "local": "lista de cães e gatos: espécie e gênero (Cordiera, Alibertia) ausentes"
     },
     {
-     "fonte": 1841,
+     "fonte": 1913,
      "local": "tabela de plantas tóxicas: espécie e gênero ausentes"
     }
    ]
@@ -328,15 +333,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Polinização: abelhas, mariposas"
     },
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF: polinização por abelhas e mariposas"
     },
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "Polinização: abelhas, mariposas"
     }
    ]
@@ -348,7 +353,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF, Dispersão: por aves, morcegos e primatas"
     }
    ]
@@ -360,11 +365,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Polinização: abelhas, mariposas"
     },
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF: polinização por abelhas e mariposas"
     }
    ]
@@ -380,11 +385,11 @@
    "nome": "marmelada",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Identificação"
     },
     {
-     "fonte": 2825,
+     "fonte": 2920,
      "local": "p. 38 do PDF"
     }
    ]
@@ -393,11 +398,11 @@
    "nome": "marmelada-preta",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 762, Identificação"
     },
     {
-     "fonte": 2287,
+     "fonte": 2372,
      "local": "p. 7"
     }
    ]
@@ -406,7 +411,7 @@
    "nome": "marmelada-do-campo",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 23402, Alibertia sessilis"
     }
    ]
@@ -415,7 +420,7 @@
    "nome": "marmelo-do-campo",
    "citacoes": [
     {
-     "fonte": 2287,
+     "fonte": 2372,
      "local": "p. 7"
     }
    ]
@@ -424,11 +429,11 @@
    "nome": "marmelinho-do-campo",
    "citacoes": [
     {
-     "fonte": 2287,
+     "fonte": 2372,
      "local": "p. 7"
     },
     {
-     "fonte": 1478,
+     "fonte": 1539,
      "local": "p. 29, Tabela 5"
     }
    ]
@@ -437,11 +442,11 @@
    "nome": "marmelada-de-bola",
    "citacoes": [
     {
-     "fonte": 2287,
+     "fonte": 2372,
      "local": "p. 7"
     },
     {
-     "fonte": 1411,
+     "fonte": 1470,
      "local": "p. 45"
     }
    ]

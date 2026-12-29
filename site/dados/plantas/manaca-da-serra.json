@@ -32,10 +32,11 @@
  "pets_sem_relatos": true,
  "cuidado": [],
  "flor": [
-  11,
-  12,
   1,
-  2
+  2,
+  3,
+  11,
+  12
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": 5.0,
@@ -124,11 +125,15 @@
    "valor": [
     "sol_pleno"
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1, Informações Ecológicas: espécie pioneira que tolera bem locais ensolarados"
+    },
+    {
+     "fonte": 80,
+     "local": "PDF p. 182, Quaresmeira (como Tibouchina mutabilis), Guia de Espécies: plantio em área aberta"
     }
    ]
   },
@@ -147,11 +152,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "Anexo II (espécies indicadas para arborização de área interna, início na p. 77 do PDF, impressa 79), Médio Porte, p. 90 do PDF (impressa 92), linha Tibouchina mutabilis: altura 7-12 m, diâmetro do caule 20-30 cm; conferido na imagem da página"
     },
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1, Características: árvore com altura entre 7 e 12 m e tronco de 20 a 30 cm"
     }
    ]
@@ -166,7 +171,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1, Informações Ecológicas: 'desenvolvimento moderado'"
     }
    ]
@@ -176,23 +181,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2801,
+     "fonte": 2893,
      "local": "Anexo VII, Tabela 1 'Espécies para plantio em calçadas de logradouros públicos', p. 11 do PDF, Tibouchina mutabilis, manacá-da-serra, no Porte Médio (acima de 5 a 10 m; cabeçalho na p. 10); página só em imagem, conferida por OCR em 20/12/2026"
     },
     {
-     "fonte": 491,
+     "fonte": 510,
      "local": "Anexo 4, p. 6: espécies indicadas para plantio na arborização pública viária, pequeno porte (até 8 m): Manacá-da-serra Pleroma mutabile"
     },
     {
-     "fonte": 492,
+     "fonte": 511,
      "local": "Quadro 6 (lista de espécies indicadas para plantio viário), p. 144 do PDF (impressa 142), item 23: Pleroma mutabile, nativa do Brasil (exótica da FOM), porte pequeno, copa cônica; conferido na imagem da página"
     },
     {
-     "fonte": 332,
+     "fonte": 346,
      "local": "p. 14 e 17: médio porte, para passeio de 2,0 m ou mais, sem fiação"
     },
     {
-     "fonte": 480,
+     "fonte": 499,
      "local": "p. 64: Tabela 6, espécies para calçadas de 1,90 a 3,0 m"
     }
    ]
@@ -202,11 +207,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 332,
+     "fonte": 346,
      "local": "p. 14 e 17: médio porte, indicado só sem fiação"
     },
     {
-     "fonte": 3069,
+     "fonte": 3178,
      "local": "p. 6, 10 e 11: médio porte, para calçada larga e sem fiação elétrica"
     }
    ]
@@ -216,11 +221,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 414,
+     "fonte": 431,
      "local": "PDF p. 3: raízes pouco agressivas; indicada para rua sob fiação"
     },
     {
-     "fonte": 3411,
+     "fonte": 3534,
      "local": "texto da bióloga Nicole Witt: raízes não agressivas; serve para espaços urbanos"
     }
    ]
@@ -237,11 +242,15 @@
   },
   "vaso_ou_chao": {
    "valor": "chao",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3411,
-     "local": "Penúltimos parágrafos: plantar no jardim ou em espaços públicos (texto de bióloga, professora da Uninter)"
+     "fonte": 1657,
+     "local": "PDF p. 12, 'Árvores de calçadas sem fiação' (como Tibouchina mutabilis, manacá-da-serra)"
+    },
+    {
+     "fonte": 511,
+     "local": "PDF p. 144, Quadro 6, item 23: espécie indicada para plantio nas ruas"
     }
    ]
   },
@@ -262,48 +271,58 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2959,
+     "fonte": 3061,
      "local": "Resumo e Resultados: sementes germinam sob luz entre 10 e 40 °C, melhor a 25-30 °C; não germinam no escuro"
     }
    ]
   },
   "floracao_meses": {
    "valor": [
-    11,
-    12,
     1,
-    2
+    2,
+    3,
+    11,
+    12
    ],
-   "confianca": "confirmado",
+   "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "Anexo II (área interna), Médio Porte, p. 91 do PDF (impressa 93), coluna Flores/Época: nov-fev (São Paulo; 9ª linha, conferida na imagem da página)"
     },
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1, Floração: entre novembro e fevereiro (Poá, SP)"
     },
     {
-     "fonte": 2801,
+     "fonte": 2893,
      "local": "Anexo VII, Tabela 1, p. 11 do PDF, coluna Floração: Nov/Fev (Rio de Janeiro; OCR da página-imagem)"
+    },
+    {
+     "fonte": 3490,
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte (como Tibouchina mutabilis, sinônimo): flor em fevereiro e março"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
     2,
-    3
+    3,
+    4
    ],
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3022,
+     "fonte": 3128,
      "local": "ficha Manacá-da-serra: frutificação fevereiro/março (São Paulo)"
     },
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1, Frutificação: frutos amadurecem em fevereiro e março (Poá, SP)"
+    },
+    {
+     "fonte": 80,
+     "local": "PDF p. 182, Quaresmeira (como Tibouchina mutabilis), coleta de sementes: fevereiro, março e abril"
     }
    ]
   },
@@ -312,7 +331,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1, Características (fruto é cápsula de até 1 cm que se abre e solta as sementes) e Alimentação: 'não é encontrado registro de uso para este fim'"
     }
    ]
@@ -322,11 +341,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 119,
+     "fonte": 126,
      "local": "listas de plantas tóxicas para cães (dogs-plant-list) e para gatos (cats-plant-list), seções tóxicas completas (de Adam-and-Eve a Yucca), consultadas em 20/12/2026: Tibouchina/Pleroma/glory bush/princess flower e família Melastomataceae ausentes"
     },
     {
-     "fonte": 1841,
+     "fonte": 1913,
      "local": "tabela de plantas domésticas e ornamentais tóxicas para animais (de Abrus precatorius a Zamia pumila), consultada em 20/12/2026: Tibouchina/Pleroma e família Melastomataceae ausentes"
     }
    ]
@@ -338,7 +357,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3019,
+     "fonte": 3125,
      "local": "Apêndice 'Lista das espécies vegetais atrativas à fauna', p. 188-189 (PDF p. 96): Pleroma mutabile, manacá-da-serra — abelhas; também citada como exemplo de flor atrativa a abelhas em 'Flores e frutos atrativos à fauna silvestre', p. 72-73 (PDF p. 38)"
     }
    ]
@@ -365,7 +384,7 @@
    "nota": "Cultivar registrada no Brasil; o registro também traz o nome manacá-da-serra-anão.",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]
@@ -376,11 +395,11 @@
    "nome": "cuipeúna",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     },
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]
@@ -389,11 +408,11 @@
    "nome": "jacatirão",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     },
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]
@@ -402,7 +421,7 @@
    "nome": "flor-de-maio",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     }
    ]
@@ -411,7 +430,7 @@
    "nome": "flor-de-quaresma",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     }
    ]
@@ -420,7 +439,7 @@
    "nome": "jacatirão-de-capote",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     }
    ]
@@ -429,11 +448,11 @@
    "nome": "pau-de-flor",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     },
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]
@@ -442,7 +461,7 @@
    "nome": "jaguatirão",
    "citacoes": [
     {
-     "fonte": 2387,
+     "fonte": 2478,
      "local": "p. 1"
     }
    ]
@@ -451,7 +470,7 @@
    "nome": "nataleiro",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]
@@ -460,7 +479,7 @@
    "nome": "quaresmeira",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]
@@ -469,7 +488,7 @@
    "nome": "manacá-da-serra-anão",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 14118"
     }
    ]

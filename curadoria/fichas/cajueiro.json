@@ -257,7 +257,8 @@
       7,
       8,
       9,
-      10
+      10,
+      11
     ],
     "citacoes": [
       {
@@ -267,17 +268,22 @@
       {
         "fonte_id": "plantas-futuro-centro-oeste",
         "local": "p. 145 (PDF p. 146), floresce entre junho e outubro (ecótipo do Cerrado, Centro-Oeste)"
+      },
+      {
+        "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+        "local": "p. 143, Tabela 4: flor de junho a novembro (Rio Grande do Norte; dado de campo ou de livro)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
+      1,
+      2,
       9,
       10,
       11,
-      12,
-      1
+      12
     ],
     "citacoes": [
       {
@@ -295,9 +301,13 @@
       {
         "fonte_id": "embrapa-pantanal-calendario-sementes-2018",
         "local": "p. 5 (janeiro) e p. 27 (dezembro), listas de frutos maduros no Pantanal"
+      },
+      {
+        "fonte_id": "arboretum-pomares-mata-atlantica",
+        "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/caju): fruto de novembro a fevereiro (Teixeira de Freitas, BA)"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -565,8 +575,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente 20/12/2026. Conferidos na fonte e mantidos: luz, rega, crescimento, solo, poda, propagação, floração, frutificação, frutífera, pets, abelhas, aves, fotos (5, todas mostram o cajueiro; licenças cc-by/cc-by-sa do iNaturalist). pets sem_relatos confirmado nas duas listas (ASPCA cães 985 e gatos 983 itens; MSD): Anacardium ausente; da família só Toxicodendron. Alterados: porte_m 10→15 (Embrapa Sistema de Produção do Caju: cajueiro-comum mais comum entre 8 e 15 m, até 20 m; cartilha de João Pessoa: porte grande, >10 m) — valor mais conservador; calcada sem_dados→nao_recomendada (cartilha de arborização de João Pessoa: porte grande só em parques, praças, quintais e canteiros centrais); vaso_ou_chao: retirada a citação do CT1 (espaçamento de pomar comercial não fala de jardim), acrescentada a cartilha de João Pessoa; alertas: acrescentado frutos_sujam (UF/IFAS p. 3); resumo ajustado (cajueiro-comum grande × anão pequeno); locais de citação corrigidos em solo (CT1) e propagação (UERN cita mergulhia, não alporquia; alporquia fica só pela UF/IFAS). DIVERGENTE: porte_m — Embrapa Recomposição do Cerrado p. 60 e Camargo 2008 dizem 5–10 m; UF/IFAS 6–10,7 m; UERN p. 41 diz 3–6 m; Embrapa SP Caju 8–15 m (até 20 m) e João Pessoa >10 m; ficou 15 (conservador para calçada/fiação). Invasora: não consta como invasora; naturalizada em ilhas do Índico e na Jamaica, avaliada como baixo risco no Havaí (plantpono-hpwra-anacardium-occidentale). Ameaçada: não consta em ameacadas.csv (Portaria MMA). Observação: a infoteca da Embrapa estava fora do ar (503) na revisão; os PDFs da Embrapa foram conferidos em cópias baixadas das mesmas URLs no mesmo dia. | Mantenedor (21/12/2026): pets rebaixado para sem_dados, alinhado ao cajuzinho-do-cerrado (gênero Anacardium; castanha crua cáustica) — ausência nas listas ASPCA/MSD não basta.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/217472125, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Auditoria de risco (23/12/2026): alerta de frutos: saiu o conselho sobre calçada, garagem e carro, que a fonte citada não dá (o campo calcada já diz que não é recomendada). O resto foi mantido. sob_fiacao: Os dois conferem e concordam. | Completar (28/12/2026): aves (corrigido). | Completar (28/12/2026): calcada (corrigido). DIVERGENTE: calcada — João Pessoa (pelo porte) e Itabaiana (pelos frutos) só a querem em praças e áreas grandes; Limeira (PDF p. 12) a lista para calçada sem fiação; Salvador (PDF p. 91) indica praças e jardins, e rua só com podas. Fica o mais cauteloso. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto. | DIVERGENTE: raiz_tipo — a Coletânea do MMA (Norte) diz profundo; não decide sozinha. O PROSEA mede raiz principal de até 3 m.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente 20/12/2026. Conferidos na fonte e mantidos: luz, rega, crescimento, solo, poda, propagação, floração, frutificação, frutífera, pets, abelhas, aves, fotos (5, todas mostram o cajueiro; licenças cc-by/cc-by-sa do iNaturalist). pets sem_relatos confirmado nas duas listas (ASPCA cães 985 e gatos 983 itens; MSD): Anacardium ausente; da família só Toxicodendron. Alterados: porte_m 10→15 (Embrapa Sistema de Produção do Caju: cajueiro-comum mais comum entre 8 e 15 m, até 20 m; cartilha de João Pessoa: porte grande, >10 m) — valor mais conservador; calcada sem_dados→nao_recomendada (cartilha de arborização de João Pessoa: porte grande só em parques, praças, quintais e canteiros centrais); vaso_ou_chao: retirada a citação do CT1 (espaçamento de pomar comercial não fala de jardim), acrescentada a cartilha de João Pessoa; alertas: acrescentado frutos_sujam (UF/IFAS p. 3); resumo ajustado (cajueiro-comum grande × anão pequeno); locais de citação corrigidos em solo (CT1) e propagação (UERN cita mergulhia, não alporquia; alporquia fica só pela UF/IFAS). DIVERGENTE: porte_m — Embrapa Recomposição do Cerrado p. 60 e Camargo 2008 dizem 5–10 m; UF/IFAS 6–10,7 m; UERN p. 41 diz 3–6 m; Embrapa SP Caju 8–15 m (até 20 m) e João Pessoa >10 m; ficou 15 (conservador para calçada/fiação). Invasora: não consta como invasora; naturalizada em ilhas do Índico e na Jamaica, avaliada como baixo risco no Havaí (plantpono-hpwra-anacardium-occidentale). Ameaçada: não consta em ameacadas.csv (Portaria MMA). Observação: a infoteca da Embrapa estava fora do ar (503) na revisão; os PDFs da Embrapa foram conferidos em cópias baixadas das mesmas URLs no mesmo dia. | Mantenedor (21/12/2026): pets rebaixado para sem_dados, alinhado ao cajuzinho-do-cerrado (gênero Anacardium; castanha crua cáustica) — ausência nas listas ASPCA/MSD não basta.\nFoto principal trocada (22/12/2026): https://www.inaturalist.org/photos/217472125, primeira foto de uma observação do iNaturalist no Brasil com grau de pesquisa, entre as mais votadas; escolhida a olho entre a foto anterior e até 3 candidatas (scripts/candidatas_fotos.py) por mostrar melhor a planta. | Auditoria de risco (23/12/2026): alerta de frutos: saiu o conselho sobre calçada, garagem e carro, que a fonte citada não dá (o campo calcada já diz que não é recomendada). O resto foi mantido. sob_fiacao: Os dois conferem e concordam. | Completar (28/12/2026): aves (corrigido). | Completar (28/12/2026): calcada (corrigido). DIVERGENTE: calcada — João Pessoa (pelo porte) e Itabaiana (pelos frutos) só a querem em praças e áreas grandes; Limeira (PDF p. 12) a lista para calçada sem fiação; Salvador (PDF p. 91) indica praças e jardins, e rua só com podas. Fica o mais cauteloso. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto. | DIVERGENTE: raiz_tipo — a Coletânea do MMA (Norte) diz profundo; não decide sozinha. O PROSEA mede raiz principal de até 3 m. | Completar (29/12/2026): floracao_meses (corrigido), frutificacao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "caju-da-praia",

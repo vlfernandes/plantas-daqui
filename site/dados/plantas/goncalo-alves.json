@@ -37,7 +37,7 @@
   "sol_pleno"
  ],
  "porte_m": 12.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -111,11 +111,15 @@
    "valor": [
     "sol_pleno"
    ],
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 238, Características Silviculturais: espécie heliófila (planta de sol), recomendada para plantio misto a pleno sol"
+    },
+    {
+     "fonte": 755,
+     "local": "p. 20, Tabela 2, exigência luminosa: sol"
     }
    ]
   },
@@ -134,15 +138,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "PDF p. 70 e 92: porte médio, 8 a 12 m"
     },
     {
-     "fonte": 1595,
+     "fonte": 1657,
      "local": "PDF p. 12: porte médio, 8 a 12 m"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 432: 8 a 12 m quando adulta"
     }
    ]
@@ -157,11 +161,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 238, Crescimento e Produção: rápido, cerca de 3 m aos 2 anos"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28, Cultivo: crescimento rápido"
     }
    ]
@@ -171,11 +175,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1595,
+     "fonte": 1657,
      "local": "PDF p. 12: lista 'Árvores de calçadas sem fiação'"
     },
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 239, Paisagístico: excelente para arborização de ruas e praças"
     }
    ]
@@ -185,11 +189,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1595,
+     "fonte": 1657,
      "local": "PDF p. 12: só na lista de calçadas sem fiação"
     },
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "Tabela 02, PDF p. 25 (impressa 27): sob rede convencional ou compacta não isolada, só porte G ou P; Tabela 05 (médio porte, potenciais), PDF p. 30 (impressa 32): Astronium fraxinifolium"
     }
    ]
@@ -199,7 +203,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 234, Descrição — Tronco: às vezes com sapopemas na base"
     }
    ]
@@ -216,15 +220,20 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "PDF p. 234, Tronco: às vezes com sapopemas na base"
     }
    ]
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 655,
+     "local": "PDF p. 79 (impressa 68), pode ser usada na arborização, pelo porte médio e pela beleza da copa"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -234,11 +243,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 237, Solos: bem drenados, férteis e profundos, arenosos ou argilosos"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 432: bem drenado e fértil"
     }
    ]
@@ -255,11 +264,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 238, Produção de Mudas"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 432: por mudas ou semeadura direta"
     }
    ]
@@ -276,11 +285,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 234, Floração: mai–jun no PA; jun em GO; jun–out no DF; jul–ago no PI; jul–set em MS e MG; ago–set no CE"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28 (Pantanal): julho a setembro, sem folhas"
     }
    ]
@@ -297,11 +306,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 234, Frutificação: jul–nov em MT; set no PI; set–out em GO e PA; set–nov no DF e em MS; fev em MG"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28 (Pantanal): sementes em outubro"
     }
    ]
@@ -324,11 +333,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 234, Vetor de polinização: Apis mellifera e Trigona spinipes; p. 239: muito melífera"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28: muito apícola, néctar e pólen (sem citar espécies)"
     }
    ]
@@ -341,11 +350,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28: papagaios e periquitos comem o fruto verde"
     },
     {
-     "fonte": 87,
+     "fonte": 93,
      "local": "PDF p. 3: gonçaleiro (Astronium fraxinifolium) entre as plantas preferidas da arara-canindé na alimentação (Três Lagoas-MS)"
     }
    ]
@@ -377,19 +386,19 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 601,
+    "fonte": 624,
     "local": "p. 239, Medicinal: óleo dos frutos e das cascas cáustico e irritante; Paisagístico: perda das folhas durante o inverno"
    },
    {
-    "fonte": 802,
+    "fonte": 833,
     "local": "PDF p. 28: fruto cáustico, com óleo"
    },
    {
-    "fonte": 1595,
+    "fonte": 1657,
     "local": "PDF p. 12: só na lista de calçadas sem fiação"
    },
    {
-    "fonte": 481,
+    "fonte": 500,
     "local": "PDF p. 4, item V: praças, canteiros centrais com mais de 3 m e áreas verdes"
    }
   ]
@@ -399,7 +408,7 @@
    "nome": "aroeira-do-campo",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: MG e RJ"
     }
    ]
@@ -408,11 +417,11 @@
    "nome": "gonçaleiro",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: MT e MG"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28"
     }
    ]
@@ -421,11 +430,11 @@
    "nome": "gonçalo",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: GO, MS e MG"
     },
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28"
     }
    ]
@@ -434,7 +443,7 @@
    "nome": "gonçalave",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: CE e PI"
     }
    ]
@@ -443,7 +452,7 @@
    "nome": "aroeira",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: GO, MG, PA e PB"
     }
    ]
@@ -452,11 +461,11 @@
    "nome": "aroeira-mole",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: PI"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 432"
     }
    ]
@@ -465,7 +474,7 @@
    "nome": "aroeira-brava",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: MA ('arueira-brava')"
     }
    ]
@@ -474,7 +483,7 @@
    "nome": "aroeira-da-mata",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: MA ('arueira-da-mata')"
     }
    ]
@@ -483,7 +492,7 @@
    "nome": "garapeiro",
    "citacoes": [
     {
-     "fonte": 601,
+     "fonte": 624,
      "local": "p. 233: MS"
     }
    ]
@@ -492,7 +501,7 @@
    "nome": "guaritá",
    "citacoes": [
     {
-     "fonte": 802,
+     "fonte": 833,
      "local": "PDF p. 28"
     }
    ]

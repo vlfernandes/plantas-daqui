@@ -104,11 +104,15 @@
     "confianca": "confirmado"
   },
   "rega": {
-    "valor": "media",
+    "valor": "muita",
     "citacoes": [
       {
         "fonte_id": "nparks-euterpe-edulis",
         "local": "Plant Care: Water Preference, Moderate Water; Cultivation: gosta de solo úmido e bem drenado"
+      },
+      {
+        "fonte_id": "tnc-cedagro-especies-es-2022",
+        "local": "PDF p. 23, Palmeira-juçara (Euterpe edulis), Exigência nutricional e hídrica: alta exigência de água"
       }
     ],
     "confianca": "uma_fonte"
@@ -231,6 +235,7 @@
   },
   "frutificacao_meses": {
     "valor": [
+      1,
       4,
       5,
       6,
@@ -238,12 +243,21 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v1",
         "local": "p. 702 (PDF p. 704), Frutificação: abril a novembro em SC e RS; maio a outubro no PR; maio a novembro em SP"
+      },
+      {
+        "fonte_id": "apremavi-jardim-das-florestas-2007",
+        "local": "PDF p. 177, Palmiteiro (Euterpe edulis), coleta de sementes: outubro, novembro, dezembro e janeiro"
+      },
+      {
+        "fonte_id": "apremavi-guia-de-especies",
+        "local": "PDF p. 67, Palmito-juçara (Euterpe edulis): coleta de sementes de outubro a janeiro; colheita de frutos de abril a agosto"
       }
     ],
     "confianca": "uma_fonte"
@@ -362,8 +376,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (20/12/2026). Conferidas nas fontes, para E. edulis: luz, solo, propagação, floração, frutificação, frutífera, aves (ATLANTIC-FRUGIVORY reconsultado: 350 registros de aves, 43 espécies — bate), abelhas, alertas (Portaria MMA 1.783/2026 nº 321 VU; Embrapa; Doc. 372) e pets (ASPCA cães e gatos e MSD conferidas: nenhuma Arecaceae/Euterpe como tóxica; as 'palms' tóxicas são cicadáceas, Cordyline e Schefflera). Fotos conferidas: todas mostram a juçara. Mudanças: porte_m 10 → 15 m (valor mais conservador; ver DIVERGENTE); luz ganhou 2 fontes (tolerância à sombra) → confirmado; crescimento sem_dados → lento (guia Embrapa Cerrado); corrigida a página da Tabela 2 de Dorneles (p. 52, não 51). calcada segue sem_dados: Curitiba (Anexo R, produção de mudas) e EDP (palmeiras para áreas verdes) citam a espécie, mas não para calçada. Não é invasora fora da área natural (busca rápida: a literatura trata dela como ameaçada por palmeiras exóticas e pelo açaí amazônico/híbridos). DIVERGENTE: porte_m — Embrapa Arbóreas e Guia de mudas: 5–10 m, até 20 m adulta; Doc. 372: 5–12 m; Plantas para o Futuro Sul: média 15 m; guia Cerrado: 5–15 m; mantido 15. DIVERGENTE: luz — Embrapa Arbóreas: esciófila, plantio a pleno sol inviável e muda até 3 anos não aguenta sol direto; Plantas para o Futuro Sul: adultas a céu aberto em quintais recebem muito sol e produzem mais cachos; mantido só meia_sombra. DIVERGENTE: solo — Embrapa Arbóreas: drenagem boa a regular, não vai bem em argiloso encharcado (embora mais densa onde há água superficial); guia Cerrado: 'maldrenado fértil'; mantido o texto da Embrapa Arbóreas. Obs.: vaso_ou_chao 'chao' sustentado só indiretamente (cultivo em quintais, jardins e bordas de mata).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: uma avaliação toxicológica da polpa de Euterpe edulis (2013, resumo em agris.fao.org, registro 65dedf70b766d82b18fea467) teve resultado positivo de mutação em bactéria e de dano a cromossomos em células do sangue de mamífero. Não há relato de intoxicação de pessoas ou animais, e a polpa é alimento tradicional; por isso não virou alerta.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Campo Bom a aceita em passeio público; Cuiabá e Belo Horizonte vetam palmeiras em geral nas calçadas, e Campo Grande não as recomenda nas vias. calcada segue sem_dados. | Completar (28/12/2026): rega, rega_quando, vaso_ou_chao (corrigido), luz (corrigido). | Completar (28/12/2026): calcada, sob_fiacao. DIVERGENTE: Campo Bom a aceita em passeio; Cuiabá e BH vetam palmeiras em geral e Campo Grande não as recomenda. Fica o mais cauteloso. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto.\nDIVERGENTE: crescimento — o WebAmbiente (Embrapa) diz \"Rápido (entre 30 e 100 cm/ano)\"; fica lento, das fontes já citadas.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (20/12/2026). Conferidas nas fontes, para E. edulis: luz, solo, propagação, floração, frutificação, frutífera, aves (ATLANTIC-FRUGIVORY reconsultado: 350 registros de aves, 43 espécies — bate), abelhas, alertas (Portaria MMA 1.783/2026 nº 321 VU; Embrapa; Doc. 372) e pets (ASPCA cães e gatos e MSD conferidas: nenhuma Arecaceae/Euterpe como tóxica; as 'palms' tóxicas são cicadáceas, Cordyline e Schefflera). Fotos conferidas: todas mostram a juçara. Mudanças: porte_m 10 → 15 m (valor mais conservador; ver DIVERGENTE); luz ganhou 2 fontes (tolerância à sombra) → confirmado; crescimento sem_dados → lento (guia Embrapa Cerrado); corrigida a página da Tabela 2 de Dorneles (p. 52, não 51). calcada segue sem_dados: Curitiba (Anexo R, produção de mudas) e EDP (palmeiras para áreas verdes) citam a espécie, mas não para calçada. Não é invasora fora da área natural (busca rápida: a literatura trata dela como ameaçada por palmeiras exóticas e pelo açaí amazônico/híbridos). DIVERGENTE: porte_m — Embrapa Arbóreas e Guia de mudas: 5–10 m, até 20 m adulta; Doc. 372: 5–12 m; Plantas para o Futuro Sul: média 15 m; guia Cerrado: 5–15 m; mantido 15. DIVERGENTE: luz — Embrapa Arbóreas: esciófila, plantio a pleno sol inviável e muda até 3 anos não aguenta sol direto; Plantas para o Futuro Sul: adultas a céu aberto em quintais recebem muito sol e produzem mais cachos; mantido só meia_sombra. DIVERGENTE: solo — Embrapa Arbóreas: drenagem boa a regular, não vai bem em argiloso encharcado (embora mais densa onde há água superficial); guia Cerrado: 'maldrenado fértil'; mantido o texto da Embrapa Arbóreas. Obs.: vaso_ou_chao 'chao' sustentado só indiretamente (cultivo em quintais, jardins e bordas de mata).\nAuditoria de risco (23/12/2026): pets sem_relatos → sem_dados: uma avaliação toxicológica da polpa de Euterpe edulis (2013, resumo em agris.fao.org, registro 65dedf70b766d82b18fea467) teve resultado positivo de mutação em bactéria e de dano a cromossomos em células do sangue de mamífero. Não há relato de intoxicação de pessoas ou animais, e a polpa é alimento tradicional; por isso não virou alerta.\nÁrvores de rua (23/12/2026): DIVERGENTE: calcada — Campo Bom a aceita em passeio público; Cuiabá e Belo Horizonte vetam palmeiras em geral nas calçadas, e Campo Grande não as recomenda nas vias. calcada segue sem_dados. | Completar (28/12/2026): rega, rega_quando, vaso_ou_chao (corrigido), luz (corrigido). | Completar (28/12/2026): calcada, sob_fiacao. DIVERGENTE: Campo Bom a aceita em passeio; Cuiabá e BH vetam palmeiras em geral e Campo Grande não as recomenda. Fica o mais cauteloso. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto.\nDIVERGENTE: crescimento — o WebAmbiente (Embrapa) diz \"Rápido (entre 30 e 100 cm/ano)\"; fica lento, das fontes já citadas. | Completar (29/12/2026): frutificacao_meses (corrigido), rega (corrigido). | DIVERGENTE: rega — o NParks (Singapura) diz água moderada; o TNC/Cedagro, alta exigência de água. Ficou o mais cauteloso.",
   "nomes_populares": [
     {
       "nome": "açaí-do-sul",

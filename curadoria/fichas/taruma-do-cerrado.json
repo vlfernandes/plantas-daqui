@@ -187,6 +187,9 @@
   },
   "floracao_meses": {
     "valor": [
+      5,
+      6,
+      7,
       9,
       10,
       11,
@@ -196,6 +199,10 @@
       {
         "fonte_id": "embrapa-arboreas-v5",
         "local": "p. 534: setembro no Piauí, outubro a dezembro em Minas Gerais"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 279: maio a julho"
       }
     ],
     "confianca": "uma_fonte"
@@ -241,9 +248,13 @@
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 664, Usos: alimentício (não diz qual parte)"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 279: fruto doce; indicada para formar pomares"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "pets": {
     "valor": null,
@@ -418,8 +429,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (24/12/2026). Fontes, nomes e as 6 fotos conferidos. Mudou: (1) frutifera true → sem_dados: 'alimentício' não diz a parte, e só uma base não institucional (Useful Tropical Plants, citando Lorenzi) diz que o fruto se come; uma etiqueta (UFERSA 2267) também diz, mas etiqueta não basta. (2) pets sem_relatos → sem_dados: no mesmo gênero, o extrato de Vitex agnus-castus mudou o peso dos fetos e as taxas de aborto em ratas (PubMed 35837144, resumo) e há relatos de coceira e manchas na pele em pessoas (PubMed 15783241, resumo). DIVERGENTE: pets — Vitex megapotamica não fez mal a ratos em 90 dias (PubMed 33494633); gênero ausente nas listas ASPCA e MSD. (3) resumo: saiu 'verde o ano todo'. DIVERGENTE: folhas — a Embrapa v. 5 diz que não caem, o manual de São Paulo (PDF p. 90) diz que caem todas ou em parte. (4) Limeira: a lista está só na p. 12. DIVERGENTE: crescimento — Embrapa v. 5 diz lento, Embrapa Cerrado diz moderado; ficou sem_dados. DIVERGENTE: solo — v. 5 (p. 536 e 538) fala em solo fundo e úmido, que aguenta encharcar; Embrapa Cerrado diz bem drenado e fértil; ficou sem_dados. DIVERGENTE: porte — v. 5 diz cerca de 10 m; ficou 12, dos manuais de arborização. DIVERGENTE: frutificação — o ano todo só no Rio; no resto, mais de novembro a abril. Etiquetas também mostram flor em janeiro e fevereiro. CALÇADA: só Limeira a indica; São Paulo a põe entre as 'potenciais' (não conta) e o IFS (PDF p. 82), entre as de praças e parques. | Completar (28/12/2026): frutifera, aves (corrigido). | Completar (28/12/2026): sob_fiacao (corrigido). | Completar (28/12/2026): calcada (corrigido), sob_fiacao (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (24/12/2026). Fontes, nomes e as 6 fotos conferidos. Mudou: (1) frutifera true → sem_dados: 'alimentício' não diz a parte, e só uma base não institucional (Useful Tropical Plants, citando Lorenzi) diz que o fruto se come; uma etiqueta (UFERSA 2267) também diz, mas etiqueta não basta. (2) pets sem_relatos → sem_dados: no mesmo gênero, o extrato de Vitex agnus-castus mudou o peso dos fetos e as taxas de aborto em ratas (PubMed 35837144, resumo) e há relatos de coceira e manchas na pele em pessoas (PubMed 15783241, resumo). DIVERGENTE: pets — Vitex megapotamica não fez mal a ratos em 90 dias (PubMed 33494633); gênero ausente nas listas ASPCA e MSD. (3) resumo: saiu 'verde o ano todo'. DIVERGENTE: folhas — a Embrapa v. 5 diz que não caem, o manual de São Paulo (PDF p. 90) diz que caem todas ou em parte. (4) Limeira: a lista está só na p. 12. DIVERGENTE: crescimento — Embrapa v. 5 diz lento, Embrapa Cerrado diz moderado; ficou sem_dados. DIVERGENTE: solo — v. 5 (p. 536 e 538) fala em solo fundo e úmido, que aguenta encharcar; Embrapa Cerrado diz bem drenado e fértil; ficou sem_dados. DIVERGENTE: porte — v. 5 diz cerca de 10 m; ficou 12, dos manuais de arborização. DIVERGENTE: frutificação — o ano todo só no Rio; no resto, mais de novembro a abril. Etiquetas também mostram flor em janeiro e fevereiro. CALÇADA: só Limeira a indica; São Paulo a põe entre as 'potenciais' (não conta) e o IFS (PDF p. 82), entre as de praças e parques. | Completar (28/12/2026): frutifera, aves (corrigido). | Completar (28/12/2026): sob_fiacao (corrigido). | Completar (28/12/2026): calcada (corrigido), sob_fiacao (corrigido). | Completar (29/12/2026): floracao_meses (corrigido), frutifera (corrigido). | DIVERGENTE: floracao_meses — o ISA 2009 (Xingu e Araguaia) dá maio a julho; as outras fontes, setembro a dezembro. União.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

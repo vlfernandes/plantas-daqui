@@ -32,7 +32,9 @@
  "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
- "cuidado": [],
+ "cuidado": [
+  "pets"
+ ],
  "flor": [
   1,
   2,
@@ -101,11 +103,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545 e 546, Hábitat e Plantio: cresce melhor em pleno sol; plantar em local ensolarado"
     },
     {
-     "fonte": 1104,
+     "fonte": 1143,
      "local": "etiquetas que dizem heliófito ou pleno sol, de coletores diferentes: Venzke (GBIF 2302312989), Filho (GBIF 1077471281), Koch (GBIF 1802944446); é habitat"
     }
    ]
@@ -125,11 +127,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545, Características botânicas: até 1,5 m"
     },
     {
-     "fonte": 792,
+     "fonte": 823,
      "local": "PDF p. 83 (impressa 82): altura média de 1,5 m"
     }
    ]
@@ -174,11 +176,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 546, Plantio: plantio em linhas no terreno, 30 a 40 cm entre plantas"
     },
     {
-     "fonte": 792,
+     "fonte": 823,
      "local": "PDF p. 83 (impressa 82): serve para formar maciços"
     }
    ]
@@ -191,7 +193,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545: tolera bem diferentes solos; p. 546: terreno bem drenado"
     }
    ]
@@ -201,7 +203,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 547, Colheita: corte a 15 a 20 cm do chão, para a planta rebrotar"
     }
    ]
@@ -214,7 +216,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 547 e 548, Propagação: estacas de cerca de 20 cm, que enraízam com dificuldade; por semente é mais demorado"
     }
    ]
@@ -234,15 +236,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 792,
+     "fonte": 823,
      "local": "PDF p. 83 (impressa 82): floresce de julho a outubro (Pampa)"
     },
     {
-     "fonte": 1104,
+     "fonte": 1143,
      "local": "etiquetas com flor: agosto a dezembro (ex.: GBIF 4439758342, 5900297544, 5830176438, 3069215480); janeiro, 3 equipes (ex.: MBM 410599); fevereiro, 6 (ex.: MBM 448470)"
     },
     {
-     "fonte": 490,
+     "fonte": 509,
      "local": "PDF p. 25 e 47: floração maciça em fevereiro; p. 48: entre as plantas mais visitadas por abelhas em março (Curitiba)"
     }
    ]
@@ -275,15 +277,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 2319,
+     "fonte": 2407,
      "local": "Tabela 1, PDF p. 6, com os códigos da Tabela 2, p. 15–16: 79, 91, 93, 104, 106 e 133 (Parque Estadual de Itapuã, RS)"
     },
     {
-     "fonte": 2881,
+     "fonte": 2980,
      "local": "PDF p. 8, espécie 19, Xylocopa bambusae: visita Baccharis articulata"
     },
     {
-     "fonte": 490,
+     "fonte": 509,
      "local": "PDF p. 25: muito visitada por abelhas na floração (Curitiba)"
     }
    ]
@@ -300,7 +302,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1572,
+     "fonte": 1633,
      "local": "Tabela 2, PDF p. 6: 2 visitas de borboletas a Baccharis articulata (Santa Maria, RS)"
     }
    ]
@@ -318,17 +320,32 @@
     "para": [
      "remedio"
     ]
+   },
+   {
+    "tipo": "outro",
+    "texto": "Outra planta do mesmo gênero, o mio-mio (Baccharis coridifolia), envenena bois e ovelhas no Sul do Brasil. Desta espécie não achamos estudo.",
+    "para": [
+     "pets"
+    ]
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 2333,
+    "fonte": 2421,
     "local": "p. 548, Perspectivas: a coleta na natureza leva à mistura de espécies; p. 545 e 550: o nome carqueja vale para mais de uma Baccharis"
    },
    {
-    "fonte": 70,
+    "fonte": 73,
     "local": "PDF p. 70, FT013-00, Advertências: vale para Baccharis trimera, espécie do mesmo gênero; contraindicada na gestação, na lactação e para menores de 18 anos, por falta de dados de segurança"
+   },
+   {
+    "fonte": 161,
+    "local": "Resumo: 35 de 212 ovelhas morreram em Caxias do Sul (RS) depois de entrar em pasto com mio-mio; Introdução: envenenamento frequente em bovinos (outra espécie do gênero)"
+   },
+   {
+    "fonte": 160,
+    "local": "Resumo: dois surtos em bovinos no Sul do Brasil, com quase todos os doentes mortos (outra espécie do gênero)"
    }
   ]
  },
@@ -337,7 +354,7 @@
    "nome": "carqueja-miúda",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545, Nomes populares"
     }
    ]
@@ -346,11 +363,11 @@
    "nome": "carqueja",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545, Nomes populares"
     },
     {
-     "fonte": 1104,
+     "fonte": 1143,
      "local": "etiquetas de vários coletores no RS (ex.: URICER 11564)"
     }
    ]
@@ -359,7 +376,7 @@
    "nome": "carqueja-do-morro",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545, Nomes populares"
     }
    ]
@@ -368,7 +385,7 @@
    "nome": "vassoura",
    "citacoes": [
     {
-     "fonte": 2333,
+     "fonte": 2421,
      "local": "p. 545, Nomes populares"
     }
    ]

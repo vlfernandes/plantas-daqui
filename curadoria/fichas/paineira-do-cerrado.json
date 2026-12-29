@@ -96,10 +96,14 @@
     "procurado_em": "2026-12-28"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 186 (impressa 175), indicada para grandes jardins e praças"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -146,12 +150,17 @@
       5,
       6,
       7,
-      8
+      8,
+      9
     ],
     "citacoes": [
       {
         "fonte_id": "gbif-etiquetas-eriotheca-pubescens",
         "local": "flor em etiquetas de vários coletores de abril a agosto, com mais registros em junho e julho; ex.: UnB 15707 e 194726 (abr.), UnB 137888 (maio), USP 210607 (jul.), UTFPR-CP 12606 (ago.)"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 185 (impressa 174), Floração: junho a setembro"
       }
     ],
     "confianca": "uma_fonte"
@@ -261,8 +270,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 28/12/2026, com as fontes reabertas. Mudou: frutificação de confirmado para uma_fonte (julho só aparece nas etiquetas) e aves de confirmado para uma_fonte (uma fonte fala dos beija-flores, outra das aves que comem as sementes). Floração: só etiquetas de herbário, relidas mês a mês; setembro e outubro têm poucos registros e ficaram fora. Nome: paineira-do-cerrado está no Guia do Cerrado (p. 274) e em Barbosa (2008); a Flora do Brasil só registra colher-de-vaqueiro para esta espécie e dá paineira-do-cerrado a Eriotheca crenulata. Etiquetas citam árvores de até 16 m na natureza. Alertas: nada achado com fonte. Pets: busca por toxicidade da espécie e do gênero não achou relato. Calçada: nenhuma lista achada com a espécie; São Paulo e Limeira listam outra, Eriotheca candolleana. Barbosa (2008) vê uso possível em paisagismo. Fotos: as 5 são do Brasil, com licença e espécie conferidas.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 28/12/2026, com as fontes reabertas. Mudou: frutificação de confirmado para uma_fonte (julho só aparece nas etiquetas) e aves de confirmado para uma_fonte (uma fonte fala dos beija-flores, outra das aves que comem as sementes). Floração: só etiquetas de herbário, relidas mês a mês; setembro e outubro têm poucos registros e ficaram fora. Nome: paineira-do-cerrado está no Guia do Cerrado (p. 274) e em Barbosa (2008); a Flora do Brasil só registra colher-de-vaqueiro para esta espécie e dá paineira-do-cerrado a Eriotheca crenulata. Etiquetas citam árvores de até 16 m na natureza. Alertas: nada achado com fonte. Pets: busca por toxicidade da espécie e do gênero não achou relato. Calçada: nenhuma lista achada com a espécie; São Paulo e Limeira listam outra, Eriotheca candolleana. Barbosa (2008) vê uso possível em paisagismo. Fotos: as 5 são do Brasil, com licença e espécie conferidas. | Completar (29/12/2026): vaso_ou_chao, floracao_meses (corrigido).",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

@@ -30,8 +30,8 @@
  "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
- "aves": false,
- "beija_flor": false,
+ "aves": true,
+ "beija_flor": true,
  "outras_aves": false,
  "borboletas": true,
  "pets_sem_relatos": false,
@@ -46,15 +46,13 @@
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
- "fauna": 3,
+ "fauna": 5,
  "ameacada": "VU",
  "endemica": false,
  "espinhos": false,
  "cresce_rapido": false,
  "nomes": [
   "cumaru",
-  "tonka",
-  "sarrapia",
   "cumaru-ferro",
   "cumaru-roxo",
   "cumbari",
@@ -92,15 +90,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 222: em plantios, vai melhor a pleno sol"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 623: melhor a pleno sol; 70% de sombra prejudica"
     },
     {
-     "fonte": 640,
+     "fonte": 668,
      "local": "p. 3: bom desempenho a pleno sol ou sombreado"
     }
    ]
@@ -120,15 +118,15 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1653,
+     "fonte": 1720,
      "local": "p. 2, item 35: 20 a 35 m"
     },
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "p. 182 do PDF (p. 185 impressa): 20 a 30 m"
     },
     {
-     "fonte": 1642,
+     "fonte": 1709,
      "local": "p. 8: grande porte, 20 a 30 m"
     }
    ]
@@ -143,11 +141,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 222: crescimento lento"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 624: crescimento lento"
     }
    ]
@@ -157,15 +155,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1642,
+     "fonte": 1709,
      "local": "p. 8, Anexo III e observação do quadro: grande porte, só em praças, recuperação de vegetação e canteiros centrais com mais de 3 m de largura"
     },
     {
-     "fonte": 1653,
+     "fonte": 1720,
      "local": "p. 1 (legenda: 1 rotatória, 2 canteiro, 3 calçadas) e p. 2, item 35: indicado para rotatória e canteiro, não para calçada"
     },
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "p. 108, Tabela 19: espécies de grande porte para praças, parques e áreas verdes"
     }
    ]
@@ -177,11 +175,15 @@
   },
   "raiz": {
    "valor": "precisa_de_espaco",
-   "confianca": "uma_fonte",
+   "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "PDF p. 220, Tronco: sapopemas de até 1 m de altura"
+    },
+    {
+     "fonte": 254,
+     "local": "PDF p. 22 (impressa 16), Características dendrológicas: sapopemas mais altas que largas"
     }
    ]
   },
@@ -190,11 +192,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "PDF p. 220, Tronco: sapopemas de até 1 m de altura"
     },
     {
-     "fonte": 2425,
+     "fonte": 2516,
      "local": "Observations: raiz principal vigorosa, só até 1 m de fundo; raízes de sustentação mais fundas; muitas raízes finas na superfície"
     }
    ]
@@ -207,11 +209,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2425,
+     "fonte": 2516,
      "local": "Observations: raiz principal vigorosa, só até 1 m de fundo; raízes de sustentação mais fundas e muitas finas na superfície"
     },
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "PDF p. 220, Tronco: sapopemas de até 1 m de altura"
     }
    ]
@@ -221,11 +223,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1226,
+     "fonte": 1277,
      "local": "p. 108, Tabela 19: praças, parques e áreas verdes"
     },
     {
-     "fonte": 1653,
+     "fonte": 1720,
      "local": "p. 2, item 35: rotatórias e canteiros"
     }
    ]
@@ -237,7 +239,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 222: de arenosos a muito argilosos, bem drenados"
     }
    ]
@@ -254,15 +256,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 222: por sementes"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 622: por sementes"
     },
     {
-     "fonte": 640,
+     "fonte": 668,
      "local": "p. 2-5: germinação de sementes"
     }
    ]
@@ -277,11 +279,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 220: agosto a outubro no Pará, setembro a outubro no Amazonas"
     },
     {
-     "fonte": 1653,
+     "fonte": 1720,
      "local": "p. 2, item 35: setembro a novembro"
     }
    ]
@@ -297,11 +299,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 1653,
+     "fonte": 1720,
      "local": "p. 2, item 35: maio a agosto"
     },
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 220: abril a julho no Pará"
     }
    ]
@@ -329,29 +331,49 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 567,
+     "fonte": 589,
      "local": "PDF p. 5 (p. 118 impressa): visitantes das flores, em Belém (PA)"
     },
     {
-     "fonte": 759,
+     "fonte": 790,
      "local": "PDF p. 2: visitantes das flores, em Belém (PA)"
     }
    ]
   },
   "aves": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
-  },
-  "borboletas": {
    "valor": [
-    "mariposas (visitam as flores; espécies não identificadas na fonte)"
+    "Trochilidae (beija-flores; visitam a flor)"
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 925,
-     "local": "parágrafo sobre o cumaru (Dipteryx odorata), Floresta Nacional do Tapajós, PA"
+     "fonte": 800,
+     "local": "PDF p. 2: beija-flores visitam Dipteryx odorata, na Floresta Nacional do Tapajós, PA"
+    },
+    {
+     "fonte": 589,
+     "local": "PDF p. 5 (p. 118 impressa): visitas esporádicas de beija-flores, em Belém (PA)"
+    }
+   ]
+  },
+  "borboletas": {
+   "valor": [
+    "Heraclides sp. (borboleta; visita a flor)",
+    "Hamadryas sp. (borboleta; visita a flor)",
+    "Philaethria sp. (borboleta; visita a flor)",
+    "Aguna sp. (borboleta; visita a flor)",
+    "Astraptes sp. (borboleta; visita a flor)",
+    "Proteides sp. (borboleta; visita a flor)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 800,
+     "local": "PDF p. 2: visitantes das flores de Dipteryx odorata, na Floresta Nacional do Tapajós, PA (a fonte põe Aguna, Astraptes e Proteides entre as mariposas; os três são borboletas da família Hesperiidae)"
+    },
+    {
+     "fonte": 668,
+     "local": "p. 4: as flores são visitadas por borboletas e mariposas (cita Maués 2007)"
     }
    ]
   }
@@ -373,15 +395,15 @@
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 1752,
+    "fonte": 1819,
     "local": "lista de espécies ameaçadas: Dipteryx odorata, VU"
    },
    {
-    "fonte": 2332,
+    "fonte": 2420,
     "local": "p. 619: a cumarina não deve ser ingerida nem inalada"
    },
    {
-    "fonte": 640,
+    "fonte": 668,
     "local": "p. 3: uso da cumarina não recomendado, pelos possíveis danos; usada em veneno de rato"
    }
   ]
@@ -391,11 +413,11 @@
    "nome": "cumaru-ferro",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 219"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 616"
     }
    ]
@@ -404,11 +426,11 @@
    "nome": "cumaru-roxo",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 219"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 616"
     }
    ]
@@ -417,11 +439,11 @@
    "nome": "cumbari",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 219"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 616"
     }
    ]
@@ -430,11 +452,11 @@
    "nome": "cumari",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 219: nome usado no Maranhão"
     },
     {
-     "fonte": 2332,
+     "fonte": 2420,
      "local": "p. 616"
     }
    ]
@@ -443,11 +465,11 @@
    "nome": "ipê-cumaru",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 219"
     },
     {
-     "fonte": 640,
+     "fonte": 668,
      "local": "p. 2"
     }
    ]
@@ -456,7 +478,7 @@
    "nome": "fava-tonca",
    "citacoes": [
     {
-     "fonte": 640,
+     "fonte": 668,
      "local": "p. 2"
     }
    ]
@@ -465,7 +487,7 @@
    "nome": "fava-de-cumaru",
    "citacoes": [
     {
-     "fonte": 640,
+     "fonte": 668,
      "local": "p. 2"
     }
    ]

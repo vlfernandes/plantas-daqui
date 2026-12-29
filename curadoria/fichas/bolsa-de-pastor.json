@@ -180,12 +180,18 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
       3,
       4,
       5,
       6,
       7,
-      9
+      8,
+      9,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -203,18 +209,28 @@
       {
         "fonte_id": "machado-2012-recursos-florais-beija-flores-cerrado",
         "local": "Fig. 6, p. 35, e Fig. 8, p. 37 (PDF p. 51 e 53): flores em abril-julho em Caldas Novas, GO, e em março-maio e setembro em Uberlândia, MG"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 415 (impressa 404), Floração: o ano todo"
       }
     ],
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
+      1,
+      2,
+      3,
+      4,
       5,
       6,
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
@@ -232,9 +248,13 @@
       {
         "fonte_id": "duarte-2019-bignoniaceae-rppn-uberlandia",
         "local": "p. 41: frutos em outubro; material adicional com fruto em julho (Uberlândia, MG)"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 415 (impressa 404), Frutificação: o ano todo"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": null,
@@ -243,18 +263,10 @@
     "procurado_em": "2026-12-28"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas de plantas para cães (dogs-plant-list) e gatos (cats-plant-list), consultadas em 23/12/2026: espécie, sinônimos, nomes populares e gênero Zeyheria ausentes; nenhuma Bignoniaceae entre as tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "página de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: espécie, sinônimos, nomes populares, gênero Zeyheria e família Bignoniaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
   },
   "abelhas": {
     "valor": [
@@ -304,13 +316,35 @@
     "procurado_em": "2026-12-28"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Não deixe o gado comer esta planta. Ela ataca o fígado e pode matar em 24 horas. Não achamos caso em cães ou gatos.",
+        "para": []
+      },
+      {
+        "tipo": "alergia",
+        "texto": "O pó do fruto moído dá coceira na pele.",
+        "para": [
+          "pessoas"
+        ]
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 416 (impressa 405), Teste (como Zeyheria digitalis): tóxica para o gado; pode matar em 24 horas, por lesão no fígado (cita Ferreira 1972)"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 416 (impressa 405), Uso: o fruto moído solta sílica e provoca coceira na pele; vem daí o nome pó-de-mico"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram reabertas nas páginas indicadas e nenhum valor mudou; só o texto das citações de pets ficou mais completo. NOME: 'bolsa-de-pastor' é usado para esta espécie por Embrapa 2023, UFG/Embrapa 2019, UNESP 2008 e Flora do Brasil; também é nome de Zeyheria tuberculosa (ipê-felpudo, Espécies Arbóreas v1), que é árvore. Outros nomes: mandioquinha-do-campo, mandioquinha-brava, chapéu-de-frade. PETS: na ASPCA as únicas Bignoniaceae (Jacaranda procera e Incarvillea delavayi) estão entre as não tóxicas; no MSD não há nenhuma. Busca na web não achou relato de intoxicação. LUZ: uma fonte só (Embrapa: não tolera sombra), lida como sol pleno. PORTE: nenhum manual urbano da biblioteca cita a espécie; 3 m é a altura adulta do guia da Embrapa e o máximo das descrições na natureza. DIVERGENTE: solo — a Embrapa indica solo pouco fértil, mas em viveiro morreram menos mudas no solo preto comercial (14%) do que no latossolo adubado (57%) (Lima e Silva 2025, p. 24). DIVERGENTE: abelhas — só a Embrapa cita abelhas como polinizadoras, sem espécie; UNESP 2008 e UFU 2012 tratam a planta como polinizada por beija-flores. Mantido com uma fonte. O artigo de Bittencourt e Semir 2004 não pôde ser lido. AVES: visitam as flores, não os frutos; os nomes populares não vêm das fontes; Melanotrochilus fuscus é hoje Florisuga fusca. FLORAÇÃO: meses de maior concordância; a UFU 2012 registra também junho-julho (GO) e setembro (MG). FRUTIFICAÇÃO: união dos meses das fontes, incluindo coleta de sementes. DIVERGENTE: sementes (sem campo na ficha) — Embrapa 2023 diz recalcitrante; UFG/Embrapa 2019 diz ortodoxa, viável por ao menos dois anos. AMEAÇA: nome aceito e sinônimos ausentes de ameacadas.csv; nenhum registro de invasão encontrado nas fontes consultadas. FOTOS: as 5 mostram a espécie (flores, fruto, folhas) e a licença CC BY foi conferida no iNaturalist. | Completar (28/12/2026): abelhas (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 23/12/2026: todas as fontes citadas foram reabertas nas páginas indicadas e nenhum valor mudou; só o texto das citações de pets ficou mais completo. NOME: 'bolsa-de-pastor' é usado para esta espécie por Embrapa 2023, UFG/Embrapa 2019, UNESP 2008 e Flora do Brasil; também é nome de Zeyheria tuberculosa (ipê-felpudo, Espécies Arbóreas v1), que é árvore. Outros nomes: mandioquinha-do-campo, mandioquinha-brava, chapéu-de-frade. PETS: na ASPCA as únicas Bignoniaceae (Jacaranda procera e Incarvillea delavayi) estão entre as não tóxicas; no MSD não há nenhuma. Busca na web não achou relato de intoxicação. LUZ: uma fonte só (Embrapa: não tolera sombra), lida como sol pleno. PORTE: nenhum manual urbano da biblioteca cita a espécie; 3 m é a altura adulta do guia da Embrapa e o máximo das descrições na natureza. DIVERGENTE: solo — a Embrapa indica solo pouco fértil, mas em viveiro morreram menos mudas no solo preto comercial (14%) do que no latossolo adubado (57%) (Lima e Silva 2025, p. 24). DIVERGENTE: abelhas — só a Embrapa cita abelhas como polinizadoras, sem espécie; UNESP 2008 e UFU 2012 tratam a planta como polinizada por beija-flores. Mantido com uma fonte. O artigo de Bittencourt e Semir 2004 não pôde ser lido. AVES: visitam as flores, não os frutos; os nomes populares não vêm das fontes; Melanotrochilus fuscus é hoje Florisuga fusca. FLORAÇÃO: meses de maior concordância; a UFU 2012 registra também junho-julho (GO) e setembro (MG). FRUTIFICAÇÃO: união dos meses das fontes, incluindo coleta de sementes. DIVERGENTE: sementes (sem campo na ficha) — Embrapa 2023 diz recalcitrante; UFG/Embrapa 2019 diz ortodoxa, viável por ao menos dois anos. AMEAÇA: nome aceito e sinônimos ausentes de ameacadas.csv; nenhum registro de invasão encontrado nas fontes consultadas. FOTOS: as 5 mostram a espécie (flores, fruto, folhas) e a licença CC BY foi conferida no iNaturalist. | Completar (28/12/2026): abelhas (corrigido). | Completar (29/12/2026): alerta_novo, alerta_novo, floracao_meses (corrigido), frutificacao_meses (corrigido), pets (retirado). | DIVERGENTE: floracao_meses — o livro do Cerrado (Embrapa 1998) diz o ano todo; as outras fontes, de março a julho e setembro. União. | DIVERGENTE: frutificacao_meses — o livro do Cerrado (Embrapa 1998) diz o ano todo; as outras fontes, de maio a outubro. União.",
   "nomes_populares": [
     {
       "nome": "bolsinha-de-pastor",

@@ -104,10 +104,14 @@
     "procurado_em": "2026-12-28"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 137 e 139: semente direto na terra, a pleno sol; indicada para jardins"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -162,6 +166,7 @@
       1,
       2,
       3,
+      6,
       7,
       8,
       9,
@@ -177,6 +182,10 @@
       {
         "fonte_id": "macambira-jardim-1997-inaja-insetos",
         "local": "p. 88 (PDF p. 3), Resultados: flor em todos os meses do estudo, agosto, setembro, outubro, novembro, dezembro, janeiro e fevereiro, com pico em julho e novembro (Igarapé-Açu, PA)"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 137: junho e julho"
       }
     ],
     "confianca": "uma_fonte"
@@ -319,8 +328,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: luz perdeu a citação da Embrapa, que só fala de mudas em viveiro (seguem duas fontes); solo passou a uma_fonte, porque só \"pobre\" tem duas; entrou o alerta do peso dos cachos e da queda dos frutos. Nenhuma fonte lida fala em queda de folha como perigo. Pets: busca por espécie e gênero sem achado de toxicidade. DIVERGENTE: porte_m — 20 m é o máximo natural; o mais comum é 10 a 12 m (Plantas para o Futuro Norte) e Shanley dá até 14 m; nenhum manual de arborização urbana dá altura. DIVERGENTE: floracao_meses e frutificacao_meses — mudam muito com a região; os meses são a soma de Pará, Acre e Roraima, não uma planta frutificando o ano todo; no Acre a fonte só dá o mês de início. Rega: nenhuma fonte fala em regar; a Embrapa diz pouco exigente em água, o que não é regra de rega. Abelhas: polinizadores prováveis são besouros (Embrapa 2015, PDF p. 260). Aves: nenhuma fonte lida cita espécie. A Embrapa e Shanley usam também Maximiliana maripa, sinônimo. A Embrapa diz que ainda não há plantio racional. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. O ano do trabalho de Antoniassi não foi confirmado. | Completar (28/12/2026): abelhas, aves, floracao_meses (corrigido). | Completar (28/12/2026): raiz_tipo.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 23/12/2026: fontes abertas e 5 fotos olhadas. Mudou: luz perdeu a citação da Embrapa, que só fala de mudas em viveiro (seguem duas fontes); solo passou a uma_fonte, porque só \"pobre\" tem duas; entrou o alerta do peso dos cachos e da queda dos frutos. Nenhuma fonte lida fala em queda de folha como perigo. Pets: busca por espécie e gênero sem achado de toxicidade. DIVERGENTE: porte_m — 20 m é o máximo natural; o mais comum é 10 a 12 m (Plantas para o Futuro Norte) e Shanley dá até 14 m; nenhum manual de arborização urbana dá altura. DIVERGENTE: floracao_meses e frutificacao_meses — mudam muito com a região; os meses são a soma de Pará, Acre e Roraima, não uma planta frutificando o ano todo; no Acre a fonte só dá o mês de início. Rega: nenhuma fonte fala em regar; a Embrapa diz pouco exigente em água, o que não é regra de rega. Abelhas: polinizadores prováveis são besouros (Embrapa 2015, PDF p. 260). Aves: nenhuma fonte lida cita espécie. A Embrapa e Shanley usam também Maximiliana maripa, sinônimo. A Embrapa diz que ainda não há plantio racional. Sem cultivar no RNC. Não consta na lista oficial de ameaçadas. O ano do trabalho de Antoniassi não foi confirmado. | Completar (28/12/2026): abelhas, aves, floracao_meses (corrigido). | Completar (28/12/2026): raiz_tipo. | Completar (29/12/2026): vaso_ou_chao, floracao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "anajaí",

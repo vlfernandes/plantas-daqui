@@ -123,10 +123,18 @@
     "procurado_em": "2026-12-29"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 303 (impressa 292), potencial paisagístico"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 304 (impressa 293), plantio em áreas de preservação"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -214,6 +222,7 @@
     "valor": [
       1,
       2,
+      8,
       9,
       10,
       11,
@@ -247,9 +256,13 @@
       {
         "fonte_id": "embrapa-pantanal-calendario-sementes-2018",
         "local": "p. 5, 7 e 27: fruto maduro em janeiro, fevereiro e dezembro"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 26, Tabela 2, produção de sementes: agosto a novembro"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -500,7 +513,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisão independente (29/12/2026). Mudou: porte_m de 10 para 30 (a coluna da Coletânea MMA é altura média da espécie, não altura na natureza, e entre alturas ditas vale a maior); resumo sem \"árvore pequena\", com as duas alturas; calcada de sem_dados para apta (as tabelas de MT e MS da Coletânea indicam calçadas e tinham ficado de fora); março na floração e setembro na frutificação (TNC); solo para uma_fonte (só o Guia do Cerrado diz pouco fértil); página de Diniz corrigida. Nomes populares: a citação apontava a Flora para nomes que vêm do RNC, do WebAmbiente e de outras fontes; cada um agora cita a sua. DIVERGENTE: porte_m — Guia do Cerrado (p. 396) 2 a 6 m; Plantas do Pantanal (p. 262) 4 a 10 m; Coletânea MMA em GO/DF 8 a 13 m e em MT (p. 409) 18 m; TNC (p. 193) até 15 m. DIVERGENTE: crescimento — lento no Guia do Cerrado e no WebAmbiente; moderado em Plantas do Pantanal. DIVERGENTE: calcada — as tabelas de GO/DF (p. 369) e do Norte (p. 473) só trazem avenidas, praças, parques e quintais; TNC (p. 193) indica para arborização urbana, sem falar em calçada. Kutschenko (p. 33) dá o começo do fruto em junho a agosto, fruto ainda verde, que não entrou nos meses. pets: sem_dados, porque há relato de látex irritante e folhas tidas como venenosas em Pouteria sapota, do mesmo gênero (mesmo critério da ficha abieiro); busca própria na web não achou estudo desta espécie. rega, poda, suporte, vaso_ou_chao, raiz e fiação: procurados e não achados. Fotos: as oito conferidas. | Calçada (29/12/2026): apta → sem_dados. Só a tabela da Coletânea do MMA a indicava (p. 409 (Mato Grosso) e p. 436 (Mato Grosso do Sul): indicada para calçadas e espaços abertos, raiz apropriada), e ela não indica calçada sozinha (REGRAS.md, 4).",
+  "revisao_notas": "Revisão independente (29/12/2026). Mudou: porte_m de 10 para 30 (a coluna da Coletânea MMA é altura média da espécie, não altura na natureza, e entre alturas ditas vale a maior); resumo sem \"árvore pequena\", com as duas alturas; calcada de sem_dados para apta (as tabelas de MT e MS da Coletânea indicam calçadas e tinham ficado de fora); março na floração e setembro na frutificação (TNC); solo para uma_fonte (só o Guia do Cerrado diz pouco fértil); página de Diniz corrigida. Nomes populares: a citação apontava a Flora para nomes que vêm do RNC, do WebAmbiente e de outras fontes; cada um agora cita a sua. DIVERGENTE: porte_m — Guia do Cerrado (p. 396) 2 a 6 m; Plantas do Pantanal (p. 262) 4 a 10 m; Coletânea MMA em GO/DF 8 a 13 m e em MT (p. 409) 18 m; TNC (p. 193) até 15 m. DIVERGENTE: crescimento — lento no Guia do Cerrado e no WebAmbiente; moderado em Plantas do Pantanal. DIVERGENTE: calcada — as tabelas de GO/DF (p. 369) e do Norte (p. 473) só trazem avenidas, praças, parques e quintais; TNC (p. 193) indica para arborização urbana, sem falar em calçada. Kutschenko (p. 33) dá o começo do fruto em junho a agosto, fruto ainda verde, que não entrou nos meses. pets: sem_dados, porque há relato de látex irritante e folhas tidas como venenosas em Pouteria sapota, do mesmo gênero (mesmo critério da ficha abieiro); busca própria na web não achou estudo desta espécie. rega, poda, suporte, vaso_ou_chao, raiz e fiação: procurados e não achados. Fotos: as oito conferidas. | Calçada (29/12/2026): apta → sem_dados. Só a tabela da Coletânea do MMA a indicava (p. 409 (Mato Grosso) e p. 436 (Mato Grosso do Sul): indicada para calçadas e espaços abertos, raiz apropriada), e ela não indica calçada sozinha (REGRAS.md, 4). | Completar (29/12/2026): vaso_ou_chao, frutificacao_meses (corrigido).",
   "raiz": {
     "valor": null,
     "citacoes": [],

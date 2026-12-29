@@ -1,0 +1,1955 @@
+{
+ "propostas": [
+  {
+   "slug": "banana-do-mato",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 120 (impressa 119), tabela 5.4, bromeliáceas: Bromelia antiacantha com \"idem\" na luz, que repete a última linha da p. 119 (sol pleno ou meia-sombra)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Bromelia antiacantha, vermelho-vinho, idem, 0,5",
+   "nota": "Linha conferida na imagem da página. DÚVIDA: o \"idem\" abre a página e remete à linha de Aechmea nudicaulis, a última da página anterior; e o livro dá 0,5 m de altura, contra 2 m na ficha. Sem luz a ficha não vai ao ar; com esta, iria. DIVERGENTE: luz — o livro de paisagismo de Uberlândia diz sol pleno ou meia-sombra; Filippon 2009 diz que ela vai melhor debaixo de árvores e que ao sol fica menor e amarelada.",
+   "revisao": "recusada",
+   "motivo": "O \"idem\" abre a página e depende da linha da página anterior; a mesma linha dá 0,5 m a uma planta de 2 m. Contraria Filippon 2009 e as etiquetas, e o valor já tinha saído em 28/12/2026."
+  },
+  {
+   "slug": "clusia",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 108 (impressa 107), tabela 5.4, árvores de pequeno e médio porte: flor de novembro a janeiro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Clusia fluminensis, branca, nov-jan",
+   "nota": "Bate com \"primavera-verão\", sem meses, dos dois guias de São Paulo citados nas notas da ficha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guamirim-branco",
+   "campo": "frutificacao_meses",
+   "valor": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 146, Tabela 4: fruto de fevereiro a agosto (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Myrcia guianensis, out-dez, fev-ago",
+   "nota": "A floração da mesma linha (outubro a dezembro) é igual à de Recife, já na ficha.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pitanga-preta",
+   "campo": "solo",
+   "valor": [
+    "vários tipos de solo"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/pitanga-una): desenvolve-se bem em vários tipos de solo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Se desenvolve bem em variados tipos de solo",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "vitoria-regia",
+   "campo": "porte_m",
+   "valor": 0.2,
+   "citacoes": [
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 117 (impressa 116), tabela 5.4, plantas aquáticas (como Victoria regia, nome antigo): porte de 0,2 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Victoria regia, amarela, meia sombra, 0,2, set-fev",
+   "nota": "DÚVIDA: é a altura fora da água de uma folha que passa de 1 m de largura; pode confundir o leitor. A mesma linha diz meia-sombra, contra três fontes de sol pleno na ficha: luz não muda.",
+   "revisao": "recusada",
+   "motivo": "0,2 m não é o tamanho de uma planta adulta e enganaria quem lê. A mesma linha erra a luz (meia-sombra)."
+  },
+  {
+   "slug": "aroeira-do-sertao",
+   "campo": "alerta_novo",
+   "valor": {
+    "tipo": "alergia",
+    "texto": "Evite encostar na planta: há registros de alergia na pele e nas mucosas de quem teve contato com ela.",
+    "para": [
+     "pessoas"
+    ]
+   },
+   "citacoes": [
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 97, item 2.4 (como Myracrodruon urundeuva, sinônimo): registros de reações alérgicas na pele e nas mucosas pelo contato com a planta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "há registros de reações alérgicas na pele e mucosas quando em contato com a planta",
+   "nota": "As notas da ficha dizem que não se achou fonte de que esta espécie causa alergia de pele: esta diz. O alerta atual fala só do remédio caseiro; o revisor pode juntar os dois. Macedo não diz de onde tirou o registro.",
+   "revisao": "recusada",
+   "motivo": "O dado confere (Macedo p. 97), mas o mesmo risco já entra pelo docs-04, com o conselho que a fonte da Embrapa dá e com esta citação somada. Os dois juntos repetiriam o alerta. Se o de docs-04 cair, este volta, sem o \"Evite encostar\", que Macedo não diz."
+  }
+ ],
+ "nao_achado": [],
+ "erros_vistos": [
+  {
+   "slug": "abieiro",
+   "campo": "luz",
+   "problema": "Falta a meia-sombra: o Arboretum, que planta a espécie na Bahia, manda plantar a pleno sol ou à meia-sombra. Meia-sombra com uma fonte só, por isso uma_fonte.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 478 impressa (PDF p. 479), Aspectos ecológicos, agronômicos e silviculturais: em ambientes abertos, com mais luz solar, adapta-se com facilidade"
+    },
+    {
+     "fonte_id": "ufl-ifas-hs1050-abiu",
+     "local": "versão HTML conferida em 21/12/2026, seção Planting an Abiu Tree > Site Selection: plantar a pleno sol para melhor crescimento e produção"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/abiu): plantar a pleno sol ou à meia-sombra"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "bacupari-miudo",
+   "campo": "luz",
+   "problema": "Falta o sol pleno: o Arboretum manda plantar a pleno sol, e as fontes atuais só dizem que tolera sombra. Cada valor tem uma fonte de plantio, por isso uma_fonte.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "tabela da p. 815: tolerância à sombra: sim"
+    },
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "Tolerância a sombra: tolera em todo o ciclo"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/bacupari): plantar em área de pleno sol"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "pitombeira",
+   "campo": "luz",
+   "problema": "Falta o sol pleno: as notas da ficha dizem que não se achou fonte que o dissesse para a árvore adulta; o Arboretum diz que pode ser plantada a pleno sol. Sol pleno com uma fonte só, por isso uma_fonte.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 786, ficha Talisia esculenta — Plantio (tolerância à sombra: sim); Tabela de atributos, p. 832 (sombra: sim)"
+    },
+    {
+     "fonte_id": "plantpono-hpwra-talisia-esculenta",
+     "local": "PDF p. 4, Q. 409 (tolerante à sombra em alguma fase da vida: 'presumivelmente sim'; registrada no sub-bosque, 2–5 m, de quintais de São Luís-MA, citando Akinnifesi et al. 2010)"
+    },
+    {
+     "fonte_id": "figueiredo-2024-ufgd-pitombeira",
+     "local": "Resumo, p. 26, e Conclusão, p. 43: mudas sensíveis ao pleno sol, com melhor desempenho sob 30–70% de sombreamento (fase de muda)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/pitomba): pode ser plantada a pleno sol"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "sapucaia",
+   "campo": "luz",
+   "problema": "Falta a meia-sombra: o Arboretum diz que pode ser plantada à meia-sombra ou a pleno sol, e o WebAmbiente (citado nas notas da ficha) diz que tolera sombra. Meia-sombra com uma fonte de plantio só, por isso uma_fonte.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "pdf p. 1359 — deve ser cultivada a pleno sol"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "pdf p. 497, Características Silviculturais — espécie heliófila, não tolera baixas temperaturas"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/sapucaia): pode ser plantada à meia-sombra ou a pleno sol"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "luz",
+   "problema": "Falta o sol pleno: o livro de Uberlândia a lista entre as palmeiras de sol pleno, e o WebAmbiente só diz que tolera sombra. DÚVIDA: o PACSOA, nas notas da ficha, pede lugar quente, abrigado e úmido.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Socratea exorrhiza (busca pelo nome), Plantio, Tolerância a sombra: SIM (Tolerante em todo o ciclo de vida)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 114 (impressa 113), tabela 5.4, palmeiras: sol pleno"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "A tabela de Uberlândia erra a luz de outras plantas (vitória-régia em meia-sombra) e não diz de onde tirou. A paxiúba é de mata úmida, e a única outra fonte de plantio diz que tolera sombra em todo o ciclo."
+  },
+  {
+   "slug": "flor-de-sao-miguel",
+   "campo": "luz",
+   "problema": "Falta a meia-sombra: o livro de Uberlândia a lista para meia-sombra, e as duas fontes da Flórida e da Carolina do Norte, já na ficha, dizem que ela tolera meia-sombra e floresce menos. DÚVIDA: a revisão anterior deixou só sol pleno, para garantir a floração.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sp-arbustivas",
+     "local": "PDF p. 18 (índice do catálogo: pág. 22), ficha Viuvinha-azul (Petrea volubilis): 'Iluminação: Sol direto'"
+    },
+    {
+     "fonte_id": "embrapa-trepadeiras-cerrado",
+     "local": "PDF p. 56, ficha Petrea volubilis L.: 'Ambiente: ocorre em bordas de Mata de Galeria a pleno sol'"
+    },
+    {
+     "fonte_id": "ufl-gardening-solutions-petrea",
+     "local": "página web, seção sobre cultivo: cresce melhor a pleno sol (tolera meia-sombra)"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-petrea-volubilis",
+     "local": "página web, Description/Cultivation Details e Attributes: pleno sol é o melhor; a sombra reduz a floração"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 119 (impressa 118), tabela 5.4, trepadeiras: meia-sombra"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "nota": "DIVERGENTE: luz — São Paulo e Embrapa falam só de sol pleno; Uberlândia, só de meia-sombra; Flórida e Carolina do Norte dizem que o sol é o melhor e que ela tolera meia-sombra, com menos flor."
+  },
+  {
+   "slug": "pitanga-preta",
+   "campo": "luz",
+   "problema": "O valor não muda. A ficha só tinha etiquetas de herbário, que falam da planta na natureza; o Arboretum é fonte de plantio para o sol pleno. A meia-sombra segue só com etiquetas, por isso uma_fonte.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "rb-00338320-eugenia-sulcata",
+     "local": "etiqueta de coleta (observações): arbusto heliófilo (planta de sol) (habitat; não é recomendação de cultivo)"
+    },
+    {
+     "fonte_id": "mbml-26598-eugenia-sulcata",
+     "local": "etiqueta de coleta (observações): arbusto de 3 m no sol, solo arenoso (habitat; não é recomendação de cultivo)"
+    },
+    {
+     "fonte_id": "rb-00411814-eugenia-sulcata",
+     "local": "etiqueta de coleta (observações): arbusto de 3 m, 'semi-heliófilo', isto é, de sol parcial, no canteiro 8C do arboreto"
+    },
+    {
+     "fonte_id": "hcf-16258-eugenia-sulcata",
+     "local": "etiqueta de coleta (observações): árvore de 6 m, semiciófila, isto é, de meia-sombra (habitat; não é recomendação de cultivo)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/pitanga-una): pode ser plantada a pleno sol"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "acuma",
+   "campo": "luz",
+   "problema": "O valor não muda. O sol pleno vinha da Monaco Nature Encyclopedia, que é compilação; o livro de Uberlândia diz o mesmo e é fonte melhor (parte 1 das regras). A meia-sombra segue com uma fonte.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    "sol_pleno",
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 94, Plantio: tolerância à sombra 'parcial'"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 114 (impressa 113), tabela 5.4, palmeiras: sol pleno"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "pitanga-preta",
+   "campo": "frutifera",
+   "problema": "Dado de uma compilação só; o Arboretum diz o mesmo: o fruto se come ao natural ou em suco.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": true,
+   "citacoes": [
+    {
+     "fonte_id": "pitanga-preta-useful-tropical-plants",
+     "local": "seção Edible Uses: fruto comido cru, polpa adocicada e suculenta"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/pitanga-una): fruto consumido ao natural ou em suco"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "aroeira-salsa",
+   "campo": "porte_m",
+   "problema": "Dado de uma fonte só; o livro de Uberlândia dá a mesma altura máxima. DÚVIDA: o manual de São Paulo e o livro podem ter bebido em Lorenzi; as faixas são diferentes (5 a 8 m e 4 a 8 m).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 8,
+   "citacoes": [
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "Anexo II (espécies para área interna), Pequeno Porte, p. 82 impressa (PDF p. 80): aroeira salsa 5–8 m, copa globosa a pendular (usado o limite superior)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte: 4 a 8 m"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": false,
+   "motivo": "O valor não muda, e o livro de Uberlândia, que lista Lorenzi na bibliografia, não conta como segunda fonte independente."
+  },
+  {
+   "slug": "erythroxylum-argentinum",
+   "campo": "porte_m",
+   "problema": "As duas fontes atuais são da Embrapa; o livro de Uberlândia dá a mesma altura máxima.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 8.0,
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-cortinamento-etes-2017",
+     "local": "PDF p. 31: não passa de 8 m"
+    },
+    {
+     "fonte_id": "embrapa-pampa-ornamentais",
+     "local": "PDF p. 139: até 8 m"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 108 (impressa 107), tabela 5.4, árvores de pequeno e médio porte: 4 a 8 m"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": false,
+   "motivo": "O valor não muda, e o livro de Uberlândia, que lista Lorenzi na bibliografia, não conta como segunda fonte independente."
+  },
+  {
+   "slug": "bromelia-tocha",
+   "campo": "porte_m",
+   "problema": "Dado de uma fonte só; o livro de Uberlândia dá a mesma altura.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 0.3,
+   "citacoes": [
+    {
+     "fonte_id": "unf-jardim-botanico-billbergia-pyramidalis",
+     "local": "página da espécie: folhas com cerca de 12 polegadas (0,3 m) de altura"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 120 (impressa 119), tabela 5.4, bromeliáceas (grafada Billbergia piramidalis): 0,3 m"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": false,
+   "motivo": "O valor não muda, e a tabela de Uberlândia, sem fonte declarada e com alturas erradas em outras bromélias, não basta para \"confirmado\"."
+  },
+  {
+   "slug": "butia-da-serra",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia, em tabela de palmeiras para jardim, dá 6 m; a ficha tem 5 m. Regra: entre alturas ditas para a espécie, fica a maior. Na natureza ela chega perto de 7 m (notas da ficha).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 6,
+   "citacoes": [
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "PDF p. 114 (impressa 116), Anexo II, espécies para áreas internas, Palmeiras: Butia eriospatha, 4 a 5 m"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 113 (impressa 112), tabela 5.4, palmeiras: 6 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "O manual de São Paulo dá 4 a 5 m para a planta cultivada e vale mais que a tabela sem fonte de Uberlândia. As alturas maiores já estão nas notas da ficha."
+  },
+  {
+   "slug": "lixeira",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia dá 4 a 6 m; a ficha tem 5 m, o teto da classe de Jundiaí. Regra: entre alturas ditas para a espécie, fica a maior. DÚVIDA: 6 m tira a planta da faixa \"pequena, até 5 m\" do site, em calçada estreita e sob fiação, onde cinco manuais a indicam; e a faixa de 4 a 6 m é a de Lorenzi, que o IPÊ e o viveiro de São Paulo repetem (notas da ficha).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 6,
+   "citacoes": [
+    {
+     "fonte_id": "jundiai-manual-arborizacao",
+     "local": "p. 51, Anexo 01: Aloysia virgata, lixeira, porte pequeno (pequeno = até 5 m de altura, p. 15)"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 286 impressa (PDF p. 284): arbusto a arvoreta de 2-5 m de altura"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 108 (impressa 107), tabela 5.4, árvores de pequeno e médio porte: 4 a 6 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "4 a 6 m e agosto a novembro são os números de Lorenzi, repetidos. Cinco manuais de cidade põem a espécie na faixa de até 5 m, e ela continua nessa faixa de calçada."
+  },
+  {
+   "slug": "sabugueiro-do-brasil",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia dá 6 a 8 m em cultivo; a ficha tem 6 m. Regra: entre alturas ditas para a espécie, fica a maior. A Embrapa (Documentos 428, nas notas da ficha) fala em no máximo 10 m.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 8,
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "cap. Sambucus australis (Dickel, Ritter & Barros), p. 684, 'Características botânicas': árvore de 3 a 6 m de altura"
+    },
+    {
+     "fonte_id": "sosa-2024-sambucus-revisao",
+     "local": "descrição da espécie: arbusto ou arvoreta de cerca de 4 m, até 6 m segundo outras fontes"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte: 6 a 8 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "A ficha tem duas fontes que descrevem a espécie (3 a 6 m; até 6 m). Uma tabela sem fonte não as derruba; os 10 m da Embrapa já estão nas notas."
+  },
+  {
+   "slug": "heliconia-pendente",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia dá 2 m; a ficha tem 1,8 m, medida da Flórida. Regra: entre alturas ditas para a espécie, fica a maior.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 2,
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-fps248-heliconia-rostrata",
+     "local": "p. 2, Description: 'Height: 5 to 6 feet' (≈1,5–1,8 m), em paisagismo na Flórida; p. 1: hastes de 3 a 5 pés"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 111 (impressa 110), tabela 5.4, arbustos ornamentais: 2 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "2 m de uma tabela sem fonte não melhora o 1,8 m de cultivo. Se for mudar, há medida brasileira melhor: 1,5 a 2,6 m em Belém (cardoso-2018-heliconiaceae-belem, p. 8)."
+  },
+  {
+   "slug": "camarao-amarelo",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia dá 2 m; a ficha tem 1 m, de fontes dos Estados Unidos e de Singapura. Regra: entre alturas ditas para a espécie, fica a maior. A Universidade de Wisconsin (notas da ficha) dá 0,9 a 1,8 m em clima quente. DÚVIDA: é o dobro do valor atual, com uma fonte só.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 2,
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-fps452-pachystachys-lutea",
+     "local": "p. 1, Introduction: 36 a 48 polegadas (0,9–1,2 m); p. 2, Description: Height 2 to 3 feet (0,6–0,9 m) — Flórida, cultivo"
+    },
+    {
+     "fonte_id": "nparks-pachystachys-lutea",
+     "local": "Plant Size/Form: arbusto de até 1 m"
+    },
+    {
+     "fonte_id": "flmnh-yellow-shrimp-plant",
+     "local": "subarbusto de até 4 pés (1,2 m)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 112 (impressa 111), tabela 5.4, arbustos ornamentais: 2 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "O catálogo de herbáceas de São Paulo dá 0,8 a 1 m, e a ficha está de acordo. O dobro só aparece na tabela sem fonte de Uberlândia."
+  },
+  {
+   "slug": "bromelia-vaso",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia e a RHS chegam a 0,5 m; a ficha tem 0,3 m, a parte de baixo das faixas que cita. Regra: entre alturas ditas para a espécie, fica a maior. DÚVIDA: pela mesma regra, os 0,9 m da Flórida e da Carolina do Norte, já citados, dariam um valor ainda maior.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 0.9,
+   "citacoes": [
+    {
+     "fonte_id": "ufl-ifas-fps16-aechmea-fasciata",
+     "local": "p. 1, Description: height 1 to 3 feet (0,3–0,9 m)"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-aechmea-fasciata",
+     "local": "seção Attributes: height 1–3 ft (0,3–0,9 m)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "nota": "DIVERGENTE: porte_m — Flórida e Carolina do Norte dão 0,3 a 0,9 m; a RHS, 0,1 a 0,5 m; o livro de Uberlândia, 0,5 m. Ficou a maior altura dita para a espécie.",
+   "motivo": "Corrigido de 0,5 para 0,9: o 0,3 era o piso das duas faixas citadas, e a regra manda ficar com a maior altura."
+  },
+  {
+   "slug": "maranta-pavao",
+   "campo": "porte_m",
+   "problema": "O livro de Uberlândia dá 0,9 m; a ficha tem 0,5 m. Regra: entre alturas ditas para a espécie, fica a maior. A Universidade da Flórida (notas da ficha) dá 0,6 a 1,2 m.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": 0.9,
+   "citacoes": [
+    {
+     "fonte_id": "rhs-calathea-makoyana",
+     "local": "Max Height: 0,1–0,5 m"
+    },
+    {
+     "fonte_id": "ncsu-toolbox-goeppertia-makoyana",
+     "local": "Dimensions: Height 1–2 ft (0,3–0,6 m)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 115 (impressa 114), tabela 5.4, herbáceas ornamentais (como Calathea makoyana, sinônimo): 0,9 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "RHS, NC State, NParks e a revisão botânica dão de 0,3 a 0,6 m. O 0,9 m é de uma tabela sem fonte, e a divergência da Flórida já está nas notas."
+  },
+  {
+   "slug": "pacote",
+   "campo": "porte_m",
+   "problema": "A ficha usa o teto da classe pequena de Fortaleza e Sobral (5 m). Altura dita para a espécie vale mais que a classe: Macedo dá até 15 m, e o guia de paisagismo do Havaí, cerca de 15 m. DÚVIDA: Macedo não diz se a altura é de árvore plantada.",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": 15,
+   "citacoes": [
+    {
+     "fonte_id": "ctahr-l48-cochlospermum-vitifolium",
+     "local": "p. 1: cerca de 50 pés (15 m) de altura no paisagismo do Havaí"
+    },
+    {
+     "fonte_id": "castro-cavalcante-2010-flores-caatinga",
+     "local": "nº 77, Pacotê: árvore de 12 a 15 m de altura"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 104, item 5.2: porte grande, até 15 m"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true,
+   "nota": "DIVERGENTE: porte_m — Fortaleza (p. 120) e Sobral (PDF p. 25) põem a espécie na classe pequena, até 5 m, sem dizer a altura dela; quem descreve a espécie dá 7 a 12 m (Sousa 2010), 12 a 15 m (Castro e Cavalcante 2010) e 15 m (Havaí; Macedo 2014).",
+   "motivo": "Altura dita para a espécie vale mais que o teto da classe. Citações trocadas pelas que dão a altura. O resumo ainda diz \"árvore pequena\" e precisa mudar junto."
+  },
+  {
+   "slug": "mata-pasto",
+   "campo": "porte_m",
+   "problema": "Macedo dá até 5 m; a ficha tem 4 m. Regra: entre alturas ditas para a espécie, fica a maior.",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": 5,
+   "citacoes": [
+    {
+     "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+     "local": "PDF p. 199 (impressa p. 202), tabela descritiva das espécies: Senna alata, matapasto grande, altura até 4 m ('arvoreta de até 4 m de altura'); na matriz de seleção, classificada como de altura pequena (menos de 6 m), Tabela 3, PDF p. 61"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 124, item 15.24: até 5 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "\"Até 5 m\" é só o teto da classe pequena de Macedo. O guia do Goeldi dá até 4 m para a espécie, e altura da espécie vale mais que classe."
+  },
+  {
+   "slug": "urumbeba",
+   "campo": "porte_m",
+   "problema": "Macedo, guia brasileiro de arborização, dá até 10 m; a ficha tem 9 m, de uma revista da África do Sul. Regra: entre alturas ditas para a espécie, fica a maior.",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": 10,
+   "citacoes": [
+    {
+     "fonte_id": "lalla-2022-veld-flora-sinister-succulents",
+     "local": "seção sobre Brasiliopuntia brasiliensis: porte de árvore, até 20 m, mas geralmente com menos de 9 m"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 106, item 7.1: até 10 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "\"Até 10 m\" é só o teto da classe média de Macedo, e a ficha tem altura dita para a espécie."
+  },
+  {
+   "slug": "araca-guineense",
+   "campo": "porte_m",
+   "problema": "Macedo dá 5 a 10 m; a ficha tem 6 m. Regra: entre alturas ditas para a espécie, fica a maior. DÚVIDA: Plantas para o Futuro e o Guia do Cerrado param em 6 m, e ele não diz se a altura é de árvore plantada.",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": 10,
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 270 impressa (p. 271 do PDF), Características botânicas: arbusto ou árvore pequena de até 6 m"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 297 impressa (p. 298 do PDF), cap. Psidium spp.: arbusto ou árvore pequena de até 6 m"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 308, Plantio (altura quando adulta: até 6 m)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 131, item 20.7: 5 a 10 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "\"Até 10 m\" é só o teto da classe média de Macedo (p. 132, e não 131). Todas as fontes que descrevem a espécie dão de 1 a 7 m."
+  },
+  {
+   "slug": "murici",
+   "campo": "porte_m",
+   "problema": "O Arboretum dá cerca de 8 m em área aberta; a ficha tem 6 m. Regra: entre alturas ditas para a espécie, fica a maior. DÚVIDA: Plantas para o Futuro (Norte) diz que a pleno sol ela raramente passa de 6 m.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": 8,
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "p. 222 (pdf p. 223), Características botânicas (em pleno sol raramente passa de 6 m; foto de plantas em cultivo)"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 137 (pdf p. 138), Características botânicas (altura de 2 a 6 m)"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 260, Plantio (altura quando adulta: 3 m a 6 m)"
+    },
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 189 (pdf p. 187), verbete Byrsonima crassifolia (árvore de 3–5 m, Pantanal)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/murici): cerca de 8 m de altura em área aberta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "Quatro fontes ficam perto de 6 m, entre elas Macedo; Plantas para o Futuro (Norte) diz que em pleno sol raramente passa disso."
+  },
+  {
+   "slug": "jenipapeiro",
+   "campo": "porte_m",
+   "problema": "O Arboretum dá até 15 m para árvore plantada em área aberta, e a Embrapa, já citada, comumente 5 a 15 m; a ficha tem 14 m. Regra: entre alturas ditas para a espécie, fica a maior.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": 15,
+   "citacoes": [
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "Anexo II (espécies para área interna), p. 90 (PDF p. 88), Médio Porte (altura 8-14 m)"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 169 (pdf p. 170), Características botânicas (árvore de médio porte, 8 a 14 m)"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 611 (pdf p. 613), Descrição (comumente 5 a 15 m, podendo atingir 30 m)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/jenipapo): até 15 m de altura se plantado em área aberta"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "afelandra",
+   "campo": "floracao_meses",
+   "problema": "Falta dezembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-aphelandra-squarrosa",
+     "local": "equipes com flor (sem contar as que só citam brácteas) por mês: jan 7, fev 7, mar 6, abr 9, mai 3 (quase todas do RJ e de MG). Ex.: jan: UFPR 67200 (Caddah, 2010); fev: JBRJ RB01429363 (C. Baez, 2020); mar: JBRJ RB01225629 (C.E. de Britto Pereira, 1995); abr: UERJ HRJ00015159 (R. Castro, 2026); mai: UFBA 132153 (Pereira, F, 2016)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 116 (impressa 115), tabela 5.4, herbáceas ornamentais: flor de dezembro a maio"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "Dezembro só aparece no livro de Uberlândia, e nenhuma etiqueta de herbário do Brasil tem flor nesse mês."
+  },
+  {
+   "slug": "araca",
+   "campo": "floracao_meses",
+   "problema": "Faltam junho, julho e agosto, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "Região Sul: p. 206 (natural out-nov; em cultivo fim de set-out e dez) e p. 857, Anexo 1 melíferas (nov-dez)"
+    },
+    {
+     "fonte_id": "rio-fpj-norma-plantio-anexos",
+     "local": "Anexo VII, Tabela 1, coluna 'Floração' (Set/Dez), PDF p. 10 — Rio de Janeiro"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte: flor de junho a dezembro"
+    },
+    {
+     "fonte_id": "guizzo-jasper-2005-lajeado",
+     "local": "PDF p. 9, item 26: floresce de junho a dezembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "araticum",
+   "campo": "floracao_meses",
+   "problema": "Faltam janeiro e dezembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ppf-centro-oeste-araticum",
+     "local": "p. 154, Aspectos ecológicos (floração de setembro a novembro, Cerrado/Centro-Oeste)"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 131, Aspectos ecológicos (floresce em outubro–novembro)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 122 (impressa 121), lista 5.5, plantas do cerrado mineiro: flor de setembro a janeiro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "baruzeiro",
+   "campo": "floracao_meses",
+   "problema": "Falta junho, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 208 (pdf p. 209), Cerrado/Centro-Oeste (floração de novembro a fevereiro)"
+    },
+    {
+     "fonte_id": "embrapa-doc116-baru",
+     "local": "p. 16 (pdf p. 15), Fenologia (floração de novembro a fevereiro)"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 200 (pdf p. 202), Floração (nov–dez no DF; out–dez em GO; out–jan em SP; nov–mai em MT e MG)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 122 (impressa 121), lista 5.5, plantas do cerrado mineiro (grafado Dypterix alata): flor de abril a junho"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "Junho só aparece no livro de Uberlândia (abr–jun). A Embrapa dá novembro a fevereiro, e as etiquetas de junho lidas são de fruto ou sem flor."
+  },
+  {
+   "slug": "bom-nome",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam junho, julho e agosto, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "p. 144: março na Bahia, março a maio em Pernambuco"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 928: fevereiro a abril em Pernambuco"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4 (como Maytenus rigida, sinônimo): fruto de junho a agosto (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "cagaiteira",
+   "campo": "floracao_meses",
+   "problema": "Falta junho, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 1120 (pdf p. 1121), Tabela 1, calendário de fenofases, Centro-Oeste (ago–set; jul e out com menor intensidade) e p. 217 (pico em agosto)"
+    },
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "Anexo II, p. 85 (pdf p. 83), época de floração ago–set, São Paulo"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 122 (impressa 121), lista 5.5, plantas do cerrado mineiro: flor de junho a outubro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "Junho só aparece no livro de Uberlândia. A Embrapa dá agosto e setembro, e só 4 equipes colheram flor em junho, contra 100 em setembro."
+  },
+  {
+   "slug": "cajueiro",
+   "campo": "floracao_meses",
+   "problema": "Falta novembro, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-sistema-producao-caju-2016",
+     "local": "PDF p. 28, Floração (Nordeste: junho a setembro, pico em agosto; período de ~100 dias, julho a outubro)"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 145 (PDF p. 146), floresce entre junho e outubro (ecótipo do Cerrado, Centro-Oeste)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 143, Tabela 4: flor de junho a novembro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "cajueiro",
+   "campo": "frutificacao_meses",
+   "problema": "Falta fevereiro, do sul da Bahia (regra da união das fontes brasileiras).",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    1,
+    2,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 808, tabela de atributos (coleta de frutos de setembro a janeiro, Cerrado)"
+    },
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 145 (PDF p. 146), frutos colhidos de setembro a outubro (Centro-Oeste)"
+    },
+    {
+     "fonte_id": "embrapa-sistema-producao-caju-2016",
+     "local": "PDF p. 29, Frutificação (Nordeste: maior concentração em outubro, novembro e dezembro)"
+    },
+    {
+     "fonte_id": "embrapa-pantanal-calendario-sementes-2018",
+     "local": "p. 5 (janeiro) e p. 27 (dezembro), listas de frutos maduros no Pantanal"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/caju): fruto de novembro a fevereiro (Teixeira de Freitas, BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "camboim",
+   "campo": "floracao_meses",
+   "problema": "Faltam novembro e dezembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras). A ficha só tinha maio e agosto, do Maranhão.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    5,
+    8,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "amorim-2022-myrtaceae-maranhao",
+     "local": "tratamento nº 35 Myrciaria tenella, Phenology — floresce em maio e agosto (exemplares de herbário do Maranhão amazônico)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte: flor em novembro e dezembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "cumaru",
+   "campo": "floracao_meses",
+   "problema": "Faltam janeiro e fevereiro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 343 impressa (PDF p. 344): maio a julho no Nordeste; p. 826 impressa (PDF p. 827): maio a julho"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "p. 434 impressa (PDF p. 436), Floração: março a maio em São Paulo; maio a junho em Pernambuco; setembro no Ceará"
+    },
+    {
+     "fonte_id": "sp-viveiros-arvores-a",
+     "local": "ficha técnica 'Amburana': abril a junho (São Paulo)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 122 (impressa 121), lista 5.5, plantas do cerrado mineiro (grafado Amburana ceraensis): flor de janeiro a junho"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "Janeiro e fevereiro só aparecem no livro de Uberlândia. As etiquetas desses meses são poucas (3 e 7 coletas, várias sem flor) contra 69 em abril."
+  },
+  {
+   "slug": "embirucu-da-mata",
+   "campo": "floracao_meses",
+   "problema": "Faltam outubro e novembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras). DÚVIDA: a ficha já avisa que dados de plantas do interior podem ser de Pseudobombax majus, e esta lista é do cerrado mineiro.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 222: abril a julho (MG), abril a agosto (RS e SC), maio a julho (PR), maio a agosto (SP)"
+    },
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Pseudobombax grandiflorum (busca pelo nome), floração: junho a setembro"
+    },
+    {
+     "fonte_id": "joinville-pma-anexos",
+     "local": "p. 6, Anexo III (praças e parques): flores junho a setembro, frutos setembro a outubro, 15-25 m"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 431: 15-25 m, floração junho a setembro, frutificação setembro a outubro"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+     "local": "PDF p. 342, tabela do Espírito Santo: floração junho a agosto, frutificação agosto a novembro"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+     "local": "PDF p. 421: floração abril a setembro, frutificação agosto a outubro"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 123 (impressa 122), lista 5.5, plantas do cerrado mineiro: flor de julho a novembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "A planta do Cerrado de Uberlândia deve ser Pseudobombax majus: a revisão do gênero deixa P. grandiflorum só na restinga (yoshikawa-2019-bombacoideae-serra-do-cipo, p. 8)."
+  },
+  {
+   "slug": "feijao-bravo",
+   "campo": "floracao_meses",
+   "problema": "Falta abril, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 704 (impressa 703): normalmente de setembro a fevereiro (Nordeste semiárido)"
+    },
+    {
+     "fonte_id": "fabricante-2009-fenologia-feijao-bravo",
+     "local": "p. 135-136 (Cariri paraibano, 3 anos): flores a partir de outubro/novembro nos dois primeiros anos e de julho a março no 3º ano, com picos entre novembro e março"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4: flor em março e abril (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "feijao-bravo",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam junho e julho, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 704 (impressa 703), citando Soares 1989: frutos amadurecem em março e abril em Petrolina-PE"
+    },
+    {
+     "fonte_id": "fabricante-2009-fenologia-feijao-bravo",
+     "local": "p. 137-138 (Cariri paraibano): maduros sobretudo de janeiro a maio; melhor época de coleta em março e abril"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4: fruto de maio a julho (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "goiabeira-serrana",
+   "campo": "floracao_meses",
+   "problema": "Falta setembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 113, Morfologia floral e biologia reprodutiva — floresce de outubro a dezembro (varia com clima, altitude e latitude)"
+    },
+    {
+     "fonte_id": "sazima-2007-acca-aves",
+     "local": "p. 308 (Material e Métodos/Resultados: plena florada em 7–10/11/2006, Gramado-RS) e p. 310 (Discussão: floresce de outubro a janeiro, citando Lorenzi 1992)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 108 (impressa 107), tabela 5.4, árvores de pequeno e médio porte: flor de setembro a novembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "grumixama",
+   "campo": "frutificacao_meses",
+   "problema": "Falta outubro, do sul da Bahia (regra da união das fontes brasileiras).",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "esalq-spr31-mirtaceas",
+     "local": "Grumixama, 'Fenologia', p. 30 impressa (PDF p. 31): frutos maduros de novembro a dezembro (SP)"
+    },
+    {
+     "fonte_id": "pesagro-18-mirtaceas-nativas",
+     "local": "Taxonomia, fenologia e propagação, p. 1: produz em novembro e dezembro (Baixadas Litorâneas, RJ)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/grumixama): fruto de outubro a dezembro (Teixeira de Freitas, BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "guacatonga",
+   "campo": "floracao_meses",
+   "problema": "Faltam março e abril, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 579 (Região Sul): floração predomina em julho-outubro (Backes & Irgang 2002)"
+    },
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 118, Floração: maio a dezembro em SP; junho a novembro no PR; setembro a outubro no RS"
+    },
+    {
+     "fonte_id": "embrapa-bp91-apicolas-pantanal",
+     "local": "p. 39, tabela de floração de espécies apícolas do Pantanal: C. sylvestris, chá-de-frade, meses 5 a 10"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 124 (impressa 123), lista 5.5, plantas do cerrado mineiro: flor de março a agosto"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "inga-cipo",
+   "campo": "floracao_meses",
+   "problema": "Faltam julho e agosto, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v5",
+     "local": "p. 300, Floração (set–dez AM; out–dez PE; nov–abr SP; jan–mar RJ; jan–mai AC)"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 854, Cap. 5 Melíferas, Anexo 1 (floração out–jan; PR e SC)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 123 (impressa 122), lista 5.5, plantas do cerrado mineiro: flor de julho a novembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "inga-mirim",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam maio, junho e julho, do sul da Bahia (regra da união das fontes brasileiras).",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-viveiro-cerrado-2016",
+     "local": "p. 83 (PDF p. 85), ficha 51 — época de obtenção de sementes: frutos coletados de agosto a fevereiro, época de frutificação (Cerrado)"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 612, barra 'coleta de sementes' (dez. e jan.); Tabela de atributos p. 819 (coleta dez.–jan.; Cerrado)"
+    },
+    {
+     "fonte_id": "leao-2012-revsbau-inga-mirim",
+     "local": "p. 12, Introdução (frutificação a partir de novembro) e p. 13 (sementes colhidas em janeiro de 2010 no campus da UFAC, Rio Branco)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/inga): fruto de maio a agosto (Teixeira de Freitas, BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "ipe-verde",
+   "campo": "floracao_meses",
+   "problema": "Faltam agosto e setembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras). DÚVIDA: três fontes de São Paulo e do Rio dão só dezembro a março; esta é a única com agosto e setembro.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "tabela de características, Médio Porte, p. 86–87 (impressas 88–89), linha do ipê-verde conferida pela posição no PDF: época de floração dez–mar, flores verdes (São Paulo, SP)"
+    },
+    {
+     "fonte_id": "rio-fpj-norma-plantio-anexos",
+     "local": "Anexo VII, Tabela 1, PDF p. 10: ipe-verde, cor da flor verde, floração Dez/Mar (Rio de Janeiro, RJ)"
+    },
+    {
+     "fonte_id": "esalq-dplant-cybistax",
+     "local": "verbete caroba-de-flor-verde: floresce várias vezes no ano, com mais intensidade de dezembro a março"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 123 (impressa 122), lista 5.5, plantas do cerrado mineiro: flor em agosto e setembro"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-cybistax-antisyphilitica",
+     "local": "etiquetas com flor de setembro a dezembro, vários coletores em cada mês (55, 59, 48 e 22 coletas): set. UFJ HJ 10063 (GO, 2022) e HCF 39707 (PR, 2024); out. SORO 14360 (SP, 2025) e CGMS 80485 (MS, 2021); nov. UEC 213660 (SP, 2023) e RBR 62750 (RJ, 2022); dez. RB01067040 (RJ, 2015) e VIC 32626 (MG, 2009)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota": "DIVERGENTE: floracao_meses — São Paulo, Rio e Esalq dão dezembro a março; Uberlândia, agosto e setembro; nas etiquetas de herbário do Brasil o forte é de setembro a novembro. Ficou a união.",
+   "motivo": "Só agosto e setembro deixariam um buraco bem no pico. Outubro e novembro entram pelas etiquetas de herbário (fonte nova)."
+  },
+  {
+   "slug": "jabuticabeira",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam fevereiro e março, do sul da Bahia (regra da união das fontes brasileiras).",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "p. 200, Fenologia (frutos de outubro a dezembro no Sul e Sudeste; sob cultivo pode haver mais de uma safra por ano)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/jabuticaba): fruto em fevereiro e março (Teixeira de Freitas, BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "janaguba",
+   "campo": "floracao_meses",
+   "problema": "Faltam agosto, setembro e outubro, do Rio Grande do Norte (regra da união das fontes brasileiras). Bate com setembro e outubro no Araripe, nas notas da ficha.",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "moura-2016-ufpe-janaguba-latex",
+     "local": "p. 20, Descrição botânica: do início de novembro ao fim de maio (região não informada; cita Moragas 2006)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 143, Tabela 4: flor de agosto a outubro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "janaguba",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam novembro e dezembro, do Rio Grande do Norte (regra da união das fontes brasileiras). Bate com frutos a partir de novembro no Araripe, nas notas da ficha.",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "moura-2016-ufpe-janaguba-latex",
+     "local": "p. 20, Descrição botânica: de fevereiro a outubro (região não informada; cita Moragas 2006)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 143, Tabela 4: fruto em novembro e dezembro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "manaca-da-serra",
+   "campo": "floracao_meses",
+   "problema": "Falta março, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sp-arborizacao",
+     "local": "Anexo II (área interna), Médio Porte, p. 91 do PDF (impressa 93), coluna Flores/Época: nov-fev (São Paulo; 9ª linha, conferida na imagem da página)"
+    },
+    {
+     "fonte_id": "poa-ficha-manaca-da-serra",
+     "local": "p. 1, Floração: entre novembro e fevereiro (Poá, SP)"
+    },
+    {
+     "fonte_id": "rio-fpj-norma-plantio-anexos",
+     "local": "Anexo VII, Tabela 1, p. 11 do PDF, coluna Floração: Nov/Fev (Rio de Janeiro; OCR da página-imagem)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte (como Tibouchina mutabilis, sinônimo): flor em fevereiro e março"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mandacaru",
+   "campo": "floracao_meses",
+   "problema": "Faltam novembro e dezembro, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "albuquerque-lima-2023-cereus",
+     "local": "Study sites (populações em floração em massa visitadas em abril/2015 e abril/2017, PB/PE) e Results > Floral biology (botões no início de jan., floração de meados de jan. a meados de mar./2021, Marcolino Moura-BA); floração irregular, ligada às primeiras chuvas"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4: flor de novembro a janeiro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mandacaru",
+   "campo": "frutificacao_meses",
+   "problema": "Falta março, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gomes-2014-frugivoria-cereus",
+     "local": "Results (picos de frutificação em junho/2009 e fevereiro/2010, RPPN Fazenda Almas-PB; frutifica na época de mais chuva)"
+    },
+    {
+     "fonte_id": "albuquerque-lima-2023-cereus",
+     "local": "Results > Floral biology (frutos maduros em abril/2021, Marcolino Moura-BA)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4: fruto em março e abril (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mangabeira",
+   "campo": "floracao_meses",
+   "problema": "Faltam agosto e setembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 241 impressa (pdf p. 242): litoral do Nordeste abr–mai e out–dez; Cerrado florada pequena em jun e grande em nov"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 181 impressa (pdf p. 182): litoral do Nordeste abr–mai e out–dez"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 124 (impressa 123), lista 5.5, plantas do cerrado mineiro: flor de agosto a outubro"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 143, Tabela 4: flor de setembro a novembro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mangabeira",
+   "campo": "frutificacao_meses",
+   "problema": "Falta janeiro, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    1,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-centro-oeste",
+     "local": "p. 241 impressa (pdf p. 242): região do Cerrado, uma safra de out a dez"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 181 impressa (pdf p. 182): região do Cerrado, safra entre out e dez"
+    },
+    {
+     "fonte_id": "embrapa-viveiro-cerrado-2016",
+     "local": "p. 74 impressa (pdf p. 76), ficha 42 Mangaba: Cerrado, frutificação de set a nov"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 143, Tabela 4: fruto de novembro a janeiro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mata-pasto",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam abril, maio e junho, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 821, tabela de atributos: coleta de sementes de julho a setembro (Cerrado)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 146, Tabela 4: fruto de abril a junho (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mofumbo",
+   "campo": "floracao_meses",
+   "problema": "Faltam outubro, novembro e dezembro, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 983 impressa (PDF p. 984), cap. Melíferas, 'Floração: março a maio' (Região Nordeste); também Tabela 1, p. 977"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4: flor de outubro a dezembro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mofumbo",
+   "campo": "frutificacao_meses",
+   "problema": "Falta agosto, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 84 do índice (PDF p. 82), Combretum leprosum 'carne-de-vaca': fruto set–mai (região do Pantanal)"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 144, Tabela 4: fruto de agosto a outubro (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "mororo",
+   "campo": "floracao_meses",
+   "problema": "Falta maio, do Rio Grande do Norte (regra da união das fontes brasileiras).",
+   "fonte": "macedo-2014-arboreas-ornamentais-rn",
+   "valor": [
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v4",
+     "local": "p. 378, Floração (outubro a dezembro no Ceará; fevereiro a março em Alagoas)"
+    },
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "p. 834 (pdf p. 835), cap. Medicinais, Aspectos ecológicos (floração curta, de fevereiro a abril, segundo Leite & Machado 2010; região não indicada); p. 490 (pdf p. 491), fase reprodutiva na estação chuvosa"
+    },
+    {
+     "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+     "local": "p. 145, Tabela 4: flor em abril e maio (Rio Grande do Norte; dado de campo ou de livro)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "paratudo-branco",
+   "campo": "floracao_meses",
+   "problema": "Faltam julho e agosto, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "p. 58 (PDF p. 56), Tabebuia insignis: flor set–out (Pantanal)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 123 (impressa 122), lista 5.5, plantas do cerrado mineiro (como Tabebuia dura, sinônimo): flor de julho a setembro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "pau-santo",
+   "campo": "floracao_meses",
+   "problema": "Falta janeiro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "barros-2002-kielmeyera",
+     "local": "Resumo e Resultados, p. 115 (Distrito Federal, Fazenda Água Limpa/UnB): K. coriacea floresce de agosto a dezembro, na seca até o início das chuvas"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 123 (impressa 122), lista 5.5, plantas do cerrado mineiro: flor de novembro a janeiro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "perobinha-do-campo",
+   "campo": "floracao_meses",
+   "problema": "Faltam março, abril e maio, do livro de Uberlândia (MG) (regra da união das fontes brasileiras). DÚVIDA: nenhum mês coincide com os das etiquetas de herbário (outubro a dezembro); pode ser troca de espécie no livro.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "gbif-etiquetas-leptolobium-elegans",
+     "local": "com flor: outubro UFU 82669 e 82177 (MG), UNICAMP 214766 (SP), UFMT 14206 (MT); novembro MBM 430508 (Brotto, PR), UFSCar 9359 (Köhler, SP); dezembro UNESP-RC 76480 (Santos, SP) e 77087 (Moraes, SP). Equipes com flor aberta, por mês: set 8, out 54, nov 104, dez 31; nos outros meses, até 9"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 122 (impressa 121), lista 5.5, plantas do cerrado mineiro (como Acosmium subelegans, sinônimo): flor de março a maio"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "Março a maio não bate com nada: 11 etiquetas com flor nos três meses contra 189 só em novembro. É erro da tabela de Uberlândia."
+  },
+  {
+   "slug": "pitanga-preta",
+   "campo": "frutificacao_meses",
+   "problema": "Faltam setembro e outubro, do sul da Bahia (regra da união das fontes brasileiras).",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "valdemarin-2024-eugenia-rnv",
+     "local": "tratamento 47, Eugenia sulcata, p. 74 (Plazi TreatmentBank), Phenology: frutificação de novembro a dezembro — Reserva Natural Vale, Linhares (ES)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/pitanga-una): fruto de setembro a novembro (Teixeira de Freitas, BA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "tiborna-do-cerrado",
+   "campo": "floracao_meses",
+   "problema": "Faltam maio, junho e setembro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras). As notas da ficha falam de etiquetas com flor em todos os meses.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-plantas-do-pantanal-1994",
+     "local": "PDF p. 40 (p. 42 impressa): flor de outubro a abril (Pantanal)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 124 (impressa 123), lista 5.5, plantas do cerrado mineiro (grafado Himatanthus obovantus): flor de setembro a junho"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "vitoria-regia",
+   "campo": "floracao_meses",
+   "problema": "Faltam janeiro e fevereiro, do livro de Uberlândia (MG) (regra da união das fontes brasileiras).",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 220 (PDF p. 220), Hábito: floresce de abril a dezembro (Pantanal)"
+    },
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 117 (impressa 116), tabela 5.4, plantas aquáticas (como Victoria regia, nome antigo): flor de setembro a fevereiro"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "sabugueiro-do-brasil",
+   "campo": "floracao_meses",
+   "problema": "Os meses atuais são de Buenos Aires, e fonte de fora do Brasil não dá mês. O livro de Uberlândia dá dezembro a fevereiro, que bate com \"floresce no verão\", de Plantas para o Futuro (Sul), nas notas da ficha. DÚVIDA: a Embrapa (Documentos 428) diz outono, e há etiquetas brasileiras com fruto de setembro a dezembro.",
+   "fonte": "ufu-niemeyer-2018-paisagismo",
+   "valor": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "ufu-niemeyer-2018-paisagismo",
+     "local": "PDF p. 109 (impressa 108), tabela 5.4, árvores de pequeno e médio porte: flor de dezembro a fevereiro"
+    },
+    {
+     "fonte_id": "gbif-etiquetas-sambucus-australis",
+     "local": "etiquetas com flor de julho a janeiro, vários coletores em cada mês (16, 22, 43, 45, 26, 18 e 12 coletas): jul. MBM 387419 (PR, 2012); ago. UPCB 69281 (PR, 2010); set. UPCB 89444 (PR, 2016); out. UPCB 97827 (SC, 2019); nov. FURB 62043 (SC, 2018); dez. HRCB 56363 (SP, 2011); jan. MBM 399559 (PR, 2014)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "nota": "DIVERGENTE: floracao_meses — Uberlândia dá dezembro a fevereiro; as etiquetas do Brasil, julho a janeiro, com pico em setembro e outubro; Plantas para o Futuro (Sul) diz verão, e a Embrapa (Documentos 428), outono. Ficou a união das que dão mês.",
+   "motivo": "Só dezembro a fevereiro tiraria o pico. As etiquetas brasileiras, de fonte já registrada, entram no lugar dos meses de Buenos Aires."
+  },
+  {
+   "slug": "taruma-preto",
+   "campo": "solo",
+   "problema": "Falta o que diz o Arboretum, que planta a espécie: ela se adapta a solo arenoso ou argiloso.",
+   "fonte": "arboretum-pomares-mata-atlantica",
+   "valor": [
+    "fundo",
+    "úmido",
+    "aguenta encharcar",
+    "arenoso",
+    "argiloso"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "p. 530 e 532: prefere terras profundas e frescas; associada a terrenos úmidos, suporta inundação; rara em solo bem drenado"
+    },
+    {
+     "fonte_id": "arboretum-pomares-mata-atlantica",
+     "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/taruma): adapta-se a solo arenoso ou argiloso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "Item acrescentado pelo revisor e conferido por outra pessoa."
+  }
+ ]
+}

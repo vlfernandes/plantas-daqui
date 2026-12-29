@@ -79,10 +79,14 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "media",
+    "citacoes": [
+      {
+        "fonte_id": "fjbpc-dicas-de-plantio",
+        "local": "PDF p. 10, Joá-de-árvore (Solanum pseudoquina), Dicas para o cultivo: regas regulares, com o solo levemente úmido"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "porte_m": {
     "valor": 8,
@@ -138,10 +142,14 @@
     "confianca": "uma_fonte"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "fjbpc-dicas-de-plantio",
+        "local": "PDF p. 10, Joá-de-árvore (Solanum pseudoquina), Ecologia: indicada para reflorestar áreas degradadas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -156,10 +164,14 @@
     "confianca": "uma_fonte"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "fjbpc-dicas-de-plantio",
+        "local": "PDF p. 10, Joá-de-árvore (Solanum pseudoquina), Dicas para o cultivo: uma poda por ano basta"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -230,16 +242,22 @@
     "procurado_em": "2026-12-28"
   },
   "abelhas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": [
+      "abelhas (visitam as flores; espécies não identificadas na fonte)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "fjbpc-dicas-de-plantio",
+        "local": "PDF p. 10, Joá-de-árvore (Solanum pseudoquina), Ecologia: as flores atraem abelhas, que coletam pólen e néctar"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "aves": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "borboletas": {
     "valor": null,
@@ -274,8 +292,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (22/12/2026). Conferidos no texto: ficha IPÊ (flora.ipe.org.br/sp/118: heliófita/exigente em luz, crescimento rápido, áreas bem drenadas, semeadura em canteiros, germinação 4-8 dias, floração jun-nov, frutificação jan-dez, recomendada para restauração e arborização urbana; nomes joá, marubá, peroba d'água, quina, quina de são paulo), PMAU Curitiba 2026 p. 141 do PDF (pequeno = até 8 m; lista de plantio viário) e p. 144 (Quadro 6, item 30, Quina, nativa FOM, pequeno, copa globosa), Caderno de Encargos p. 6 (Anexo 4, pequeno porte até 8 m), Melchioretto et al. 2024 (SciELO, texto completo: surtos em Canoinhas e Painel/SC após corte e poda; dose tóxica >20 g/kg; lesões cardíacas) e ATLANTIC-FRUGIVORY (CSV: só mamíferos — morcegos Artibeus, Carollia, Sturnira; bugio, muriqui, gambá, cuíca; nenhuma ave). Nenhum valor alterado; todas as citações conferem. pets: listas completas conferidas em 22/12/2026 — ASPCA cães e gatos (página inteira, inclusive a parte de não tóxicas): S. pseudoquina/S. inaequale ausentes, mas o gênero aparece como tóxico ('Nightshade' e 'Deadly Nightshade', Solanum spp; S. nigrum, S. dulcamara, S. pseudocapsicum); Manual MSD Veterinário: só S. pseudocapsicum (solanocapsina). Como Solanum tem espécies tóxicas listadas e nenhuma fonte fala desta espécie para cães/gatos, fica sem_dados (não sem_relatos); a toxicidade conhecida é para bovinos (alerta). Melchioretto 2024 também diz que a espécie pode infestar beiras de estrada e pastagens (dentro da área natural, SC); não há registro como invasora fora da área natural. Não ameaçada (ausente de ameacadas.csv). nome_popular_principal 'quina-de-são-paulo' é usado pela IPÊ e não é principal de outra ficha; Curitiba usa 'Quina'. calcada apta: Quadro 6 do PMAU é a lista de plantio viário (calçada), com uma fonte (PMAU e Caderno são do mesmo órgão). DIVERGENTE: porte_m — 8 m pelo manual de Curitiba (porte pequeno, até 8 m); IPÊ dá 4-10 m (texto 4-7 m) e Melchioretto 2024 diz cerca de 7 m na natureza; uma das fotos (247056180) mostra árvore bem maior em área urbana. Busca extra na web (IPÊ, SciELO, NYBG/Knapp — monografias Solanaceae Source/NYBG não abriram, 401/403) sem fonte nova para rega, poda, vaso, abelhas (IPÊ só diz 'apícola') ou borboletas; seguem sem_dados. Fotos: as 5 mostram a planta (folha com flores, árvore inteira, inflorescências).\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/479991684, escolhida a olho entre as da ficha.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → true, por Curitiba.\nAlertas, 29/12/2026: entrou o aviso do gênero para cães e gatos, como na jurubeba (REGRAS.md, 14).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (22/12/2026). Conferidos no texto: ficha IPÊ (flora.ipe.org.br/sp/118: heliófita/exigente em luz, crescimento rápido, áreas bem drenadas, semeadura em canteiros, germinação 4-8 dias, floração jun-nov, frutificação jan-dez, recomendada para restauração e arborização urbana; nomes joá, marubá, peroba d'água, quina, quina de são paulo), PMAU Curitiba 2026 p. 141 do PDF (pequeno = até 8 m; lista de plantio viário) e p. 144 (Quadro 6, item 30, Quina, nativa FOM, pequeno, copa globosa), Caderno de Encargos p. 6 (Anexo 4, pequeno porte até 8 m), Melchioretto et al. 2024 (SciELO, texto completo: surtos em Canoinhas e Painel/SC após corte e poda; dose tóxica >20 g/kg; lesões cardíacas) e ATLANTIC-FRUGIVORY (CSV: só mamíferos — morcegos Artibeus, Carollia, Sturnira; bugio, muriqui, gambá, cuíca; nenhuma ave). Nenhum valor alterado; todas as citações conferem. pets: listas completas conferidas em 22/12/2026 — ASPCA cães e gatos (página inteira, inclusive a parte de não tóxicas): S. pseudoquina/S. inaequale ausentes, mas o gênero aparece como tóxico ('Nightshade' e 'Deadly Nightshade', Solanum spp; S. nigrum, S. dulcamara, S. pseudocapsicum); Manual MSD Veterinário: só S. pseudocapsicum (solanocapsina). Como Solanum tem espécies tóxicas listadas e nenhuma fonte fala desta espécie para cães/gatos, fica sem_dados (não sem_relatos); a toxicidade conhecida é para bovinos (alerta). Melchioretto 2024 também diz que a espécie pode infestar beiras de estrada e pastagens (dentro da área natural, SC); não há registro como invasora fora da área natural. Não ameaçada (ausente de ameacadas.csv). nome_popular_principal 'quina-de-são-paulo' é usado pela IPÊ e não é principal de outra ficha; Curitiba usa 'Quina'. calcada apta: Quadro 6 do PMAU é a lista de plantio viário (calçada), com uma fonte (PMAU e Caderno são do mesmo órgão). DIVERGENTE: porte_m — 8 m pelo manual de Curitiba (porte pequeno, até 8 m); IPÊ dá 4-10 m (texto 4-7 m) e Melchioretto 2024 diz cerca de 7 m na natureza; uma das fotos (247056180) mostra árvore bem maior em área urbana. Busca extra na web (IPÊ, SciELO, NYBG/Knapp — monografias Solanaceae Source/NYBG não abriram, 401/403) sem fonte nova para rega, poda, vaso, abelhas (IPÊ só diz 'apícola') ou borboletas; seguem sem_dados. Fotos: as 5 mostram a planta (folha com flores, árvore inteira, inflorescências).\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/479991684, escolhida a olho entre as da ficha.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → true, por Curitiba.\nAlertas, 29/12/2026: entrou o aviso do gênero para cães e gatos, como na jurubeba (REGRAS.md, 14). | Completar (29/12/2026): rega, rega_quando, poda, abelhas, vaso_ou_chao.",
   "nomes_populares": [
     {
       "nome": "quina",
@@ -341,10 +359,14 @@
     }
   ],
   "rega_quando": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "Regue com regularidade, para a terra ficar levemente úmida.",
+    "citacoes": [
+      {
+        "fonte_id": "fjbpc-dicas-de-plantio",
+        "local": "PDF p. 10, Joá-de-árvore (Solanum pseudoquina), Dicas para o cultivo: regas regulares, com o solo levemente úmido"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "raiz": {
     "valor": null,

@@ -58,7 +58,7 @@
  "ameacada": null,
  "endemica": false,
  "espinhos": false,
- "cresce_rapido": false,
+ "cresce_rapido": true,
  "nomes": [
   "samaneiro",
   "barba-de-velho",
@@ -108,7 +108,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 94 do PDF, Características Silviculturais: heliófila, muito exigente em luz; plantio a pleno sol"
     }
    ]
@@ -128,11 +128,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 3017,
+     "fonte": 3123,
      "local": "p. 72 (Anexo I) e p. 110 do PDF: até 18 m"
     },
     {
-     "fonte": 3024,
+     "fonte": 3130,
      "local": "ficha de Samanea tubulosa: 10 a 18 m"
     }
    ]
@@ -143,9 +143,14 @@
    "citacoes": []
   },
   "crescimento": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "rapido",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 117,
+     "local": "PDF p. 157, Bordão-de-velho (Samanea tubulosa): velocidade de crescimento rápida, até 1,64 m de altura por ano; critério nas p. 79-80 e Tabela 11, p. 114"
+    }
+   ]
   },
   "calcada": {
    "valor": null,
@@ -162,15 +167,28 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "PDF p. 94, produção de mudas: abundantes raízes superficiais na espécie"
     }
    ]
   },
   "raiz_texto": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "Tem muitas raízes superficiais. Em pastos do Acre e de Rondônia, a Embrapa achou moderada a quantidade que fica à mostra debaixo da copa das árvores adultas.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 117,
+     "local": "PDF p. 157, Bordão-de-velho (Samanea tubulosa): presença de raízes superficiais sob a copa moderada; p. 108, Tabela 6"
+    },
+    {
+     "fonte": 117,
+     "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
+    },
+    {
+     "fonte": 620,
+     "local": "PDF p. 94: a espécie tem abundantes raízes superficiais"
+    }
+   ]
   },
   "raiz_tipo": {
    "valor": [
@@ -179,7 +197,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "PDF p. 94: a espécie tem abundantes raízes superficiais"
     }
    ]
@@ -198,7 +216,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 94 do PDF, Solos: arenosos e bem drenados; várzeas férteis e com boa água"
     }
    ]
@@ -208,7 +226,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 94 do PDF, Hábito: precisa de poda de condução e dos galhos"
     }
    ]
@@ -220,7 +238,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 94 do PDF, Produção de Mudas: semente com quebra de dormência"
     }
    ]
@@ -239,25 +257,31 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 92 do PDF: agosto a novembro em MS, dezembro a março em PE"
     },
     {
-     "fonte": 3024,
+     "fonte": 3130,
      "local": "ficha de Samanea tubulosa: agosto a novembro"
     }
    ]
   },
   "frutificacao_meses": {
    "valor": [
+    7,
+    8,
     10,
     11
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 3024,
+     "fonte": 3130,
      "local": "ficha de Samanea tubulosa: outubro e novembro"
+    },
+    {
+     "fonte": 117,
+     "local": "PDF p. 159, Fenologia: no Acre e em Rondônia, os frutos caem em julho e agosto"
     }
    ]
   },
@@ -278,7 +302,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 92 do PDF: polinizada por abelhas e pequenos insetos; p. 95: flores melíferas"
     }
    ]
@@ -309,30 +333,26 @@
    },
    {
     "tipo": "outro",
-    "texto": "Tem muitas raízes superficiais."
-   },
-   {
-    "tipo": "outro",
     "texto": "Não tolera frio quando nova."
    }
   ],
   "confianca": "confirmado",
   "citacoes": [
    {
-    "fonte": 453,
+    "fonte": 472,
     "local": "p. 106-108: morte de uma vaca em Rondônia"
    },
    {
-    "fonte": 448,
+    "fonte": 465,
     "local": "p. 317 e 322: produtores do norte do Tocantins associam as vagens a abortos em vacas; toxicidade ainda não comprovada"
    },
    {
-    "fonte": 90,
+    "fonte": 96,
     "local": "p. 342 (Resumo): menos fertilidade em ratos com 5% de vagem na ração; consumo prolongado não recomendado"
    },
    {
-    "fonte": 597,
-    "local": "p. 94 do PDF: raízes superficiais abundantes; não tolera frio na fase jovem; p. 95: vagens comestíveis"
+    "fonte": 620,
+    "local": "p. 94 do PDF: não tolera frio na fase jovem; p. 95: vagens comestíveis"
    }
   ]
  },
@@ -341,7 +361,7 @@
    "nome": "samaneiro",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 91 do PDF"
     }
    ]
@@ -350,7 +370,7 @@
    "nome": "barba-de-velho",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 91 do PDF"
     }
    ]
@@ -359,7 +379,7 @@
    "nome": "pau-de-cangaia",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 91 do PDF"
     }
    ]
@@ -368,7 +388,7 @@
    "nome": "árvore-da-chuva",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 91 do PDF"
     }
    ]
@@ -377,7 +397,7 @@
    "nome": "amendoim-de-veado",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 91 do PDF"
     }
    ]
@@ -386,7 +406,7 @@
    "nome": "bordão-de-velho",
    "citacoes": [
     {
-     "fonte": 597,
+     "fonte": 620,
      "local": "p. 17 do PDF: nome popular da espécie"
     }
    ]

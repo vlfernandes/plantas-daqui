@@ -56,12 +56,21 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno"
+      "sol_pleno",
+      "meia_sombra"
     ],
     "citacoes": [
       {
         "fonte_id": "embrapa-arboreas-v3",
         "local": "p. 445, Características Silviculturais: espécie heliófila (de sol)"
+      },
+      {
+        "fonte_id": "apremavi-jardim-das-florestas-2007",
+        "local": "PDF p. 181, Pessegueiro-brabo (como Prunus sellowii), Guia de Espécies: plantio em área aberta"
+      },
+      {
+        "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+        "local": "PDF p. 56, Prunus myrtifolia: ótima sobrevivência a pleno sol, embora prefira meia-sombra"
       }
     ],
     "confianca": "uma_fonte"
@@ -96,10 +105,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": "medio",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-doc525-noroeste-rs-2022",
+        "local": "PDF p. 56, Prunus myrtifolia: crescimento médio"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": "nao_recomendada",
@@ -118,10 +131,14 @@
     "procurado_em": "2026-12-29"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "apremavi-jardim-das-florestas-2007",
+        "local": "PDF p. 181, Pessegueiro-brabo (como Prunus sellowii), Guia de Espécies: plantio em mata ciliar e área aberta"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -215,10 +232,14 @@
     "confianca": "confirmado"
   },
   "frutifera": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "apremavi-guia-de-especies",
+        "local": "PDF p. 73, Pessegueiro-bravo (Prunus myrtifolia): frutos não adequados ao consumo humano"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "pets": {
     "valor": "toxica",
@@ -339,7 +360,7 @@
   "variedades": null,
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisão independente (29/12/2026). Conferidos nas fontes e mantidos: luz, porte_m, abelhas e fotos (todas vistas). Nome principal na Flora e na Embrapa. Fonte nova Gris 2021 conferida no PDF: título, autores, ano e volume certos. Pets: fica toxica. A regra do 'só gado' não se aplica: os casos na espécie são em vacas, mas a ASPCA dá o gênero Prunus como tóxico para cães, gatos e cavalos, o MSD o põe entre as plantas com cianeto, e é o mesmo veneno que matou as vacas. Mesma decisão da batata-da-praia. Alerta: saiu o conselho sobre galhos podados, que a fonte não dá; ficou o que aconteceu. Calçada: fica nao_recomendada. O REGRAS.md só tira da Coletânea MMA o poder de decidir sozinha na raiz e nos meses; na discordância fica o mais cauteloso, e a tabela do RS marca a espécie como tóxica. DIVERGENTE: calcada — a Coletânea MMA dá a espécie para calçada no Centro-Oeste (p. 433, C e EA) e só para espaços abertos no Rio Grande do Sul (p. 389 do PDF). Jundiaí a permite no plantio sem dizer se é calçada. DIVERGENTE: floracao_meses — varia muito por região: PR junho a outubro, SP setembro a dezembro, RJ fevereiro a junho (Embrapa v3), Sul julho a fevereiro (Plantas para o Futuro), Centro-Oeste dezembro a fevereiro (MMA). O ano todo se sustenta: as etiquetas de herbário do Brasil no GBIF têm flor em todos os meses, com pelo menos 13 dias de coleta em cada um. Frutificação: entrou junho, que Itapeva dá e faltava no valor; as etiquetas com fruto maduro confirmam (8 dias de coleta em junho). De março a maio as etiquetas trazem quase só fruto verde. Solo e propagação estão na p. 444 da Embrapa v3, não na 443. Taxonomia: a Embrapa (p. 446) diz que P. brasiliensis, P. sellowii e P. myrtifolia são difíceis de separar. Aves: 'sabiás e sanhaços', sem espécie. Poda: a Embrapa fala de desrama para aproveitar a madeira, não de jardim. Crescimento: só um plantio experimental (6,5 m aos 4 anos). Não está em ameacadas.csv.",
+  "revisao_notas": "Revisão independente (29/12/2026). Conferidos nas fontes e mantidos: luz, porte_m, abelhas e fotos (todas vistas). Nome principal na Flora e na Embrapa. Fonte nova Gris 2021 conferida no PDF: título, autores, ano e volume certos. Pets: fica toxica. A regra do 'só gado' não se aplica: os casos na espécie são em vacas, mas a ASPCA dá o gênero Prunus como tóxico para cães, gatos e cavalos, o MSD o põe entre as plantas com cianeto, e é o mesmo veneno que matou as vacas. Mesma decisão da batata-da-praia. Alerta: saiu o conselho sobre galhos podados, que a fonte não dá; ficou o que aconteceu. Calçada: fica nao_recomendada. O REGRAS.md só tira da Coletânea MMA o poder de decidir sozinha na raiz e nos meses; na discordância fica o mais cauteloso, e a tabela do RS marca a espécie como tóxica. DIVERGENTE: calcada — a Coletânea MMA dá a espécie para calçada no Centro-Oeste (p. 433, C e EA) e só para espaços abertos no Rio Grande do Sul (p. 389 do PDF). Jundiaí a permite no plantio sem dizer se é calçada. DIVERGENTE: floracao_meses — varia muito por região: PR junho a outubro, SP setembro a dezembro, RJ fevereiro a junho (Embrapa v3), Sul julho a fevereiro (Plantas para o Futuro), Centro-Oeste dezembro a fevereiro (MMA). O ano todo se sustenta: as etiquetas de herbário do Brasil no GBIF têm flor em todos os meses, com pelo menos 13 dias de coleta em cada um. Frutificação: entrou junho, que Itapeva dá e faltava no valor; as etiquetas com fruto maduro confirmam (8 dias de coleta em junho). De março a maio as etiquetas trazem quase só fruto verde. Solo e propagação estão na p. 444 da Embrapa v3, não na 443. Taxonomia: a Embrapa (p. 446) diz que P. brasiliensis, P. sellowii e P. myrtifolia são difíceis de separar. Aves: 'sabiás e sanhaços', sem espécie. Poda: a Embrapa fala de desrama para aproveitar a madeira, não de jardim. Crescimento: só um plantio experimental (6,5 m aos 4 anos). Não está em ameacadas.csv. | Completar (29/12/2026): frutifera, vaso_ou_chao, crescimento, luz (corrigido). | DIVERGENTE: luz — a Embrapa v. 3 e a Apremavi (plantio em área aberta) dizem sol; o Documentos 525 diz que prefere meia-sombra, embora sobreviva muito bem a pleno sol.",
   "raiz": {
     "valor": null,
     "citacoes": [],

@@ -29,7 +29,7 @@
   "sol_pleno"
  ],
  "porte_m": 20.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": true,
  "abelhas": true,
  "aves": true,
@@ -59,8 +59,8 @@
  "nomes": [
   "grão-de-galo",
   "guapeva",
-  "Abiurana",
-  "Cabo-de-machado",
+  "abiurana",
+  "cabo-de-machado",
   "abiu-do-cerrado",
   "abiu-piloso",
   "acá",
@@ -132,11 +132,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 287: espécie heliófila, não tolera baixas temperaturas"
     },
     {
-     "fonte": 2287,
+     "fonte": 2372,
      "local": "p. 16: heliófita"
     }
    ]
@@ -156,11 +156,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1746,
+     "fonte": 1813,
      "local": "p. 409, tabela de Mato Grosso: altura média de 20 m"
     },
     {
-     "fonte": 1749,
+     "fonte": 1816,
      "local": "p. 371 (Minas Gerais): 15 a 20 m; p. 427 (São Paulo): 20 m"
     }
    ]
@@ -175,11 +175,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 287: crescimento muito lento"
     },
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 288: o crescimento lento restringe o uso na arborização"
     }
    ]
@@ -189,11 +189,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1479,
+     "fonte": 1540,
      "local": "p. 28 (impressa 21): Guapeva, Pouteria torta, na lista de espécies não adequadas para o plantio em vias públicas"
     },
     {
-     "fonte": 1749,
+     "fonte": 1816,
      "local": "p. 427, tabela de São Paulo: só espaços abertos, raiz não apropriada para calçada"
     }
    ]
@@ -208,7 +208,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 284: base do tronco reforçada por sapopemas"
     }
    ]
@@ -218,7 +218,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 284: base do tronco reforçada por sapopemas"
     }
    ]
@@ -230,15 +230,20 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 284: sapopemas na base do tronco"
     }
    ]
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 2893,
+     "local": "PDF p. 11, Anexo VII, Tabela 1: plantio em calçadas"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -247,11 +252,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 286: vários tipos de solo; evita os muito úmidos ou mal drenados"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 398: bem drenado, pouco fértil"
     }
    ]
@@ -268,11 +273,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 287, Sementes: semente recalcitrante"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 398, Plantio"
     }
    ]
@@ -292,11 +297,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 284, Floração: abril a junho (PR), outubro e novembro (MG e SP), outubro a dezembro (RJ)"
     },
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "Floração: abril a setembro"
     }
    ]
@@ -313,23 +318,23 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 284, Frutificação: setembro a novembro (PR), dezembro e janeiro (MG e SP)"
     },
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "Frutificação: outubro a fevereiro"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "tabela da p. 832: outubro a janeiro"
     },
     {
-     "fonte": 1478,
+     "fonte": 1539,
      "local": "p. 30, tabela de frutíferas: dezembro e janeiro"
     },
     {
-     "fonte": 794,
+     "fonte": 825,
      "local": "p. 5, 23, 25 e 27: fruto maduro em janeiro, outubro, novembro e dezembro"
     }
    ]
@@ -339,15 +344,15 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 288, Alimentação humana: fruto comestível, de polpa firme e muito saborosa, consumido só in natura; cultivado em pomares caseiros"
     },
     {
-     "fonte": 2329,
+     "fonte": 2417,
      "local": "PDF p. 116, Tabela 1: entre as nativas consumidas como alimento"
     },
     {
-     "fonte": 1478,
+     "fonte": 1539,
      "local": "p. 30: na tabela de frutíferas para pomar"
     }
    ]
@@ -364,11 +369,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 600,
+     "fonte": 623,
      "local": "p. 284: polinização por abelhas e pequenos insetos; p. 288: flores melíferas"
     },
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 398, Polinização: abelhas e mariposas"
     }
    ]
@@ -380,7 +385,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 2477,
+     "fonte": 2569,
      "local": "p. 1: Pouteria torta é fonte principal de alimento, pelas sementes, no Parque Nacional das Emas (GO)"
     }
    ]
@@ -392,7 +397,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 398, Polinização: abelhas e mariposas"
     }
    ]
@@ -408,11 +413,11 @@
   "confianca": "uma_fonte",
   "citacoes": [
    {
-    "fonte": 1479,
+    "fonte": 1540,
     "local": "p. 28 (impressa 21), espécies não adequadas para vias públicas"
    },
    {
-    "fonte": 3556,
+    "fonte": 3684,
     "local": "p. 2, espécies de médio porte para passeio público"
    }
   ]
@@ -422,7 +427,7 @@
    "nome": "abiu-do-cerrado",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -431,7 +436,7 @@
    "nome": "abiu-piloso",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -440,7 +445,7 @@
    "nome": "acá",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -449,7 +454,7 @@
    "nome": "curriola",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -458,7 +463,7 @@
    "nome": "guapeba",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -467,7 +472,7 @@
    "nome": "mocotó-de-ema",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -476,7 +481,7 @@
    "nome": "pêssego-do-mato",
    "citacoes": [
     {
-     "fonte": 3568,
+     "fonte": 3698,
      "local": "nomes populares"
     }
    ]
@@ -485,7 +490,7 @@
    "nome": "abiurana-curriola",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 25321"
     }
    ]
@@ -494,7 +499,7 @@
    "nome": "abiurana-curriola-liso",
    "citacoes": [
     {
-     "fonte": 1652,
+     "fonte": 1719,
      "local": "registro nº 25322"
     }
    ]
@@ -503,7 +508,7 @@
    "nome": "curiola",
    "citacoes": [
     {
-     "fonte": 1746,
+     "fonte": 1813,
      "local": "p. 436"
     }
    ]
@@ -512,7 +517,7 @@
    "nome": "abiu",
    "citacoes": [
     {
-     "fonte": 3556,
+     "fonte": 3684,
      "local": "p. 2"
     }
    ]

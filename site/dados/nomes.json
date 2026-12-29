@@ -837,7 +837,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "guapé",
+    "popular": "rainha-dos-lagos",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394482074/medium.jpeg",
@@ -903,7 +903,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mureré",
+    "popular": "couve-d'água",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27536077/medium.jpg",
@@ -977,6 +977,48 @@
   "slug": "alecrim",
   "nome": "alecrim",
   "especies": [
+   {
+    "id": 5241,
+    "slug": "baccharis-reticularia",
+    "cientifico": "Baccharis reticularia",
+    "familia": "Asteraceae",
+    "biomas": [
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "RJ",
+     "MG",
+     "MS",
+     "ES",
+     "BA",
+     "PR",
+     "GO",
+     "DF",
+     "SP",
+     "SC"
+    ],
+    "curada": "alecrim-da-praia",
+    "formas": [
+     "Arbusto"
+    ],
+    "popular": "alecrim-da-praia",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539504471/medium.jpg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/539504471"
+    },
+    "porte_m": 3.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
    {
     "id": 31005,
     "slug": "holocalyx-balansae",
@@ -1091,48 +1133,6 @@
      "autor": "(c) Pablo G. Fernández-Santiago, some rights reserved (CC BY), uploaded by Pablo G. Fernández-Santiago",
      "licenca": "cc-by",
      "origem": "https://www.inaturalist.org/photos/301685802"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 5241,
-    "slug": "baccharis-reticularia",
-    "cientifico": "Baccharis reticularia",
-    "familia": "Asteraceae",
-    "biomas": [
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "RJ",
-     "MG",
-     "MS",
-     "ES",
-     "BA",
-     "PR",
-     "GO",
-     "DF",
-     "SP",
-     "SC"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto"
-    ],
-    "popular": "alecrim-da-praia",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539504471/medium.jpg",
-     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/539504471"
     },
     "porte_m": null,
     "fontes": [
@@ -2679,7 +2679,7 @@
      "licenca": "cc-by",
      "origem": "https://www.inaturalist.org/photos/117649882"
     },
-    "porte_m": 18.0,
+    "porte_m": 20.0,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -3385,7 +3385,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "goiabinha",
+    "popular": "araçá-do-campo",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275234282/medium.jpeg",
@@ -3440,7 +3440,7 @@
      "licenca": "cc-by-sa",
      "origem": "https://www.inaturalist.org/photos/38097877"
     },
-    "porte_m": 9.0,
+    "porte_m": 10.0,
     "fontes": [
      {
       "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
@@ -4143,6 +4143,61 @@
     ]
    },
    {
+    "id": 110243,
+    "slug": "annona-emarginata",
+    "cientifico": "Annona emarginata",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa",
+     "Pantanal"
+    ],
+    "estados": [
+     "RR",
+     "TO",
+     "RJ",
+     "SC",
+     "CE",
+     "PR",
+     "AC",
+     "DF",
+     "MT",
+     "PI",
+     "MG",
+     "RS",
+     "SE",
+     "PA",
+     "SP",
+     "GO",
+     "MS",
+     "BA",
+     "AM"
+    ],
+    "curada": "araticum-mirim",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "araticum-mirim",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579033437/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/579033437"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
+      "local": "PDF p. 117, nomes vulgares (como Annona rugulosa)"
+     }
+    ]
+   },
+   {
     "id": 110252,
     "slug": "annona-mucosa",
     "cientifico": "Annona mucosa",
@@ -4597,60 +4652,6 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 110243,
-    "slug": "annona-emarginata",
-    "cientifico": "Annona emarginata",
-    "familia": "Annonaceae",
-    "biomas": [
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa",
-     "Pantanal"
-    ],
-    "estados": [
-     "RR",
-     "TO",
-     "RJ",
-     "SC",
-     "CE",
-     "PR",
-     "AC",
-     "DF",
-     "MT",
-     "PI",
-     "MG",
-     "RS",
-     "SE",
-     "PA",
-     "SP",
-     "GO",
-     "MS",
-     "BA",
-     "AM"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "cortiça-do-mato",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314359473/medium.jpeg",
-     "autor": "(c) Pablo H Capovilla, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/314359473"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
      }
     ]
    },
@@ -5325,6 +5326,117 @@
     ]
    },
    {
+    "id": 4385,
+    "slug": "astronium-graveolens",
+    "cientifico": "Astronium graveolens",
+    "familia": "Anacardiaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "PR",
+     "MG",
+     "AC",
+     "DF",
+     "AM",
+     "CE",
+     "AL",
+     "TO",
+     "PI",
+     "PA",
+     "MA",
+     "ES",
+     "PE",
+     "SE",
+     "SP",
+     "RO",
+     "RJ",
+     "MS",
+     "BA",
+     "GO",
+     "MT"
+    ],
+    "curada": "guarita",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "guaritá",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72070540/medium.jpeg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/72070540"
+    },
+    "porte_m": 25.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 4391,
+    "slug": "lithraea-molleoides",
+    "cientifico": "Lithraea molleoides",
+    "familia": "Anacardiaceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa",
+     "Pantanal"
+    ],
+    "estados": [
+     "MT",
+     "SP",
+     "BA",
+     "RS",
+     "AL",
+     "MS",
+     "ES",
+     "DF",
+     "RN",
+     "PR",
+     "RJ",
+     "MG",
+     "PB",
+     "MA",
+     "CE",
+     "SE",
+     "TO",
+     "SC",
+     "PE",
+     "GO",
+     "PI"
+    ],
+    "curada": "aroeira-branca",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "aroeira-branca",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584447326/medium.jpg",
+     "autor": "(c) Lucas Carbone, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/584447326"
+    },
+    "porte_m": 15.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 2",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf",
+      "local": "p. 99, nomes de Minas Gerais e Rio Grande do Sul"
+     }
+    ]
+   },
+   {
     "id": 4384,
     "slug": "astronium-fraxinifolium",
     "cientifico": "Astronium fraxinifolium",
@@ -5370,6 +5482,43 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 4",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/4/Especies-Arboreas-Brasileiras-vol-4red.pdf",
       "local": "p. 233: GO, MG, PA e PB"
+     }
+    ]
+   },
+   {
+    "id": 4390,
+    "slug": "lithraea-brasiliensis",
+    "cientifico": "Lithraea brasiliensis",
+    "familia": "Anacardiaceae",
+    "biomas": [
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "PR",
+     "RS",
+     "SP",
+     "SC",
+     "RJ"
+    ],
+    "curada": "aroeira-brava",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "aroeira-brava",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583376768/medium.jpg",
+     "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/583376768"
+    },
+    "porte_m": 15.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -5537,153 +5686,6 @@
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 4385,
-    "slug": "astronium-graveolens",
-    "cientifico": "Astronium graveolens",
-    "familia": "Anacardiaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "PR",
-     "MG",
-     "AC",
-     "DF",
-     "AM",
-     "CE",
-     "AL",
-     "TO",
-     "PI",
-     "PA",
-     "MA",
-     "ES",
-     "PE",
-     "SE",
-     "SP",
-     "RO",
-     "RJ",
-     "MS",
-     "BA",
-     "GO",
-     "MT"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "aderne",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312943764/medium.jpg",
-     "autor": "(c) Neptalí Ramírez Marcial, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/312943764"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 4391,
-    "slug": "lithraea-molleoides",
-    "cientifico": "Lithraea molleoides",
-    "familia": "Anacardiaceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa",
-     "Pantanal"
-    ],
-    "estados": [
-     "MT",
-     "SP",
-     "BA",
-     "RS",
-     "AL",
-     "MS",
-     "ES",
-     "DF",
-     "RN",
-     "PR",
-     "RJ",
-     "MG",
-     "PB",
-     "MA",
-     "CE",
-     "SE",
-     "TO",
-     "SC",
-     "PE",
-     "GO",
-     "PI"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "aroeira-branca",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102640794/medium.jpeg",
-     "autor": "(c) E. Goossen, some rights reserved (CC BY), uploaded by E. Goossen",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/102640794"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
-     }
-    ]
-   },
-   {
-    "id": 4390,
-    "slug": "lithraea-brasiliensis",
-    "cientifico": "Lithraea brasiliensis",
-    "familia": "Anacardiaceae",
-    "biomas": [
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "PR",
-     "RS",
-     "SP",
-     "SC",
-     "RJ"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "aroeira-brava",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60060929/medium.jpeg",
-     "autor": "(c) Florencia Grattarola, some rights reserved (CC BY), uploaded by Florencia Grattarola",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/60060929"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil (sinônimos e subespécies)",
       "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
@@ -5985,6 +5987,64 @@
   "slug": "arranha-gato",
   "nome": "arranha-gato",
   "especies": [
+   {
+    "id": 101015,
+    "slug": "senegalia-polyphylla",
+    "cientifico": "Senegalia polyphylla",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pantanal"
+    ],
+    "estados": [
+     "MA",
+     "MS",
+     "AM",
+     "TO",
+     "AL",
+     "MT",
+     "PA",
+     "RO",
+     "PB",
+     "RN",
+     "RR",
+     "GO",
+     "PE",
+     "SP",
+     "ES",
+     "BA",
+     "AC",
+     "PR",
+     "DF",
+     "MG",
+     "CE",
+     "RJ"
+    ],
+    "curada": "monjoleiro",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "monjoleiro",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220316415/medium.jpeg",
+     "autor": "(c) Luis Rubio-Yépez, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/220316415"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/3/Especies-Arboreas-Brasileiras-vol-3red.pdf",
+      "local": "p. 377, Nomes vulgares: MG"
+     }
+    ]
+   },
    {
     "id": 18769,
     "slug": "mimosa-bimucronata",
@@ -6402,6 +6462,61 @@
     ]
    },
    {
+    "id": 6854,
+    "slug": "garcinia-macrophylla",
+    "cientifico": "Garcinia macrophylla",
+    "familia": "Clusiaceae",
+    "biomas": [
+     "Amazônia",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "MA",
+     "BA",
+     "PE",
+     "MT",
+     "AP",
+     "PA",
+     "AM",
+     "AC",
+     "SE",
+     "RR",
+     "RJ",
+     "RO"
+    ],
+    "curada": "bacuripari",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "bacuripari",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476603905/medium.jpeg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/476603905"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "WebAmbiente: espécies nativas (uma ficha por espécie, na busca pelo nome científico)",
+      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml",
+      "local": "busca por Garcinia macrophylla"
+     },
+     {
+      "titulo": "Food and fruit-bearing forest species. 3: Examples from Latin America (FAO Forestry Paper 44/3)",
+      "url": "https://www.fao.org/docrep/016/ap368e/ap368e00.pdf",
+      "local": "PDF p. 227"
+     },
+     {
+      "titulo": "Morfologia de frutos e sementes de Garcinia macrophylla Mart. (Clusiaceae) em floresta de várzea do estuário amazônico (resumo)",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1037871/1/CPAFAP2015MorfologiadefrutosesemnetesdeGarcinia.pdf",
+      "local": "resumo"
+     }
+    ]
+   },
+   {
     "id": 15684,
     "slug": "attalea-phalerata",
     "cientifico": "Attalea phalerata",
@@ -6553,50 +6668,6 @@
     ]
    },
    {
-    "id": 6854,
-    "slug": "garcinia-macrophylla",
-    "cientifico": "Garcinia macrophylla",
-    "familia": "Clusiaceae",
-    "biomas": [
-     "Amazônia",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "MA",
-     "BA",
-     "PE",
-     "MT",
-     "AP",
-     "PA",
-     "AM",
-     "AC",
-     "SE",
-     "RR",
-     "RJ",
-     "RO"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "bacuri-caraquento",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476603905/medium.jpeg",
-     "autor": "no rights reserved",
-     "licenca": "cc0",
-     "origem": "https://www.inaturalist.org/photos/476603905"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
-     }
-    ]
-   },
-   {
     "id": 39441,
     "slug": "ecclinusa-guianensis",
     "cientifico": "Ecclinusa guianensis",
@@ -6632,51 +6703,6 @@
   "nome": "banana-de-macaco",
   "especies": [
    {
-    "id": 604637,
-    "slug": "thaumatophyllum-bipinnatifidum",
-    "cientifico": "Thaumatophyllum bipinnatifidum",
-    "familia": "Araceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "RJ",
-     "MT",
-     "TO",
-     "PB",
-     "SC",
-     "PR",
-     "BA",
-     "MG",
-     "RS",
-     "MS",
-     "SP",
-     "DF",
-     "GO"
-    ],
-    "curada": "banana-de-macaco",
-    "formas": [
-     "Erva"
-    ],
-    "popular": "banana-de-macaco",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101068019/medium.jpeg",
-     "autor": "(c) B. Phalan, some rights reserved (CC BY), uploaded by B. Phalan",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/101068019"
-    },
-    "porte_m": 3.0,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 5010,
     "slug": "monstera-adansonii",
     "cientifico": "Monstera adansonii",
@@ -6711,7 +6737,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "costela-de-adão",
+    "popular": "costela-de-eva",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32003447/medium.jpg",
@@ -6820,6 +6846,51 @@
       "titulo": "Registro Nacional de Cultivares (lista de cultivares registradas, consultada em 23/12/2026)",
       "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
       "local": "registro nº 34634"
+     }
+    ]
+   },
+   {
+    "id": 604637,
+    "slug": "thaumatophyllum-bipinnatifidum",
+    "cientifico": "Thaumatophyllum bipinnatifidum",
+    "familia": "Araceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "RJ",
+     "MT",
+     "TO",
+     "PB",
+     "SC",
+     "PR",
+     "BA",
+     "MG",
+     "RS",
+     "MS",
+     "SP",
+     "DF",
+     "GO"
+    ],
+    "curada": "banana-de-macaco",
+    "formas": [
+     "Erva"
+    ],
+    "popular": "guaimbê",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101068019/medium.jpeg",
+     "autor": "(c) B. Phalan, some rights reserved (CC BY), uploaded by B. Phalan",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/101068019"
+    },
+    "porte_m": 3.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -7624,66 +7695,6 @@
   "nome": "caeté",
   "especies": [
    {
-    "id": 9388,
-    "slug": "thalia-geniculata",
-    "cientifico": "Thalia geniculata",
-    "familia": "Marantaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa",
-     "Pantanal"
-    ],
-    "estados": [
-     "MS",
-     "MT",
-     "GO",
-     "RR",
-     "SP",
-     "CE",
-     "SC",
-     "PB",
-     "MG",
-     "MA",
-     "RS",
-     "PR",
-     "PE",
-     "DF",
-     "PI",
-     "RJ",
-     "RN",
-     "BA",
-     "ES",
-     "AC",
-     "AM",
-     "PA",
-     "TO",
-     "RO",
-     "AP"
-    ],
-    "curada": "caete",
-    "formas": [
-     "Erva"
-    ],
-    "popular": "caeté",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490884756/medium.jpeg",
-     "autor": "no rights reserved, uploaded by Gina and Bella The Explorers",
-     "licenca": "cc0",
-     "origem": "https://www.inaturalist.org/photos/490884756"
-    },
-    "porte_m": 3.0,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 110628,
     "slug": "canna-indica",
     "cientifico": "Canna indica",
@@ -7981,7 +7992,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "bananeira-de-jardim",
+    "popular": "helicônia",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529605035/medium.jpg",
@@ -8599,6 +8610,56 @@
     ]
    },
    {
+    "id": 130869,
+    "slug": "moquiniastrum-polymorphum",
+    "cientifico": "Moquiniastrum polymorphum",
+    "familia": "Asteraceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "RJ",
+     "SP",
+     "BA",
+     "ES",
+     "MG",
+     "MS",
+     "GO"
+    ],
+    "curada": "cambara-do-mato",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "cambará-do-mato",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615708682/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/615708682"
+    },
+    "porte_m": 10.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "PDF p. 275 e 277, título do capítulo"
+     },
+     {
+      "titulo": "Manual Técnico de Arborização Urbana",
+      "url": "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/meio_ambiente/MANUALARBORURBrev.pdf",
+      "local": "PDF p. 78"
+     },
+     {
+      "titulo": "WebAmbiente: espécies nativas (uma ficha por espécie, na busca pelo nome científico)",
+      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml",
+      "local": "nomes populares"
+     }
+    ]
+   },
+   {
     "id": 15167,
     "slug": "lantana-montevidensis",
     "cientifico": "Lantana montevidensis",
@@ -8616,7 +8677,7 @@
     "formas": [
      "Subarbusto"
     ],
-    "popular": "camará",
+    "popular": "lantana-rasteira",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104049013/medium.jpg",
@@ -8791,45 +8852,6 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 130869,
-    "slug": "moquiniastrum-polymorphum",
-    "cientifico": "Moquiniastrum polymorphum",
-    "familia": "Asteraceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "RJ",
-     "SP",
-     "BA",
-     "ES",
-     "MG",
-     "MS",
-     "GO"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "camará",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254607653/medium.jpeg",
-     "autor": "(c) André Nogueira Thomas, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/254607653"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
      }
     ]
    },
@@ -9059,7 +9081,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "jabuticabinha",
+    "popular": "cambuí-vermelho",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207705159/medium.jpg",
@@ -9540,7 +9562,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "jabuticabinha",
+    "popular": "cambuí-vermelho",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207705159/medium.jpg",
@@ -9642,7 +9664,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "murta",
+    "popular": "guamirim-murta",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
@@ -10056,7 +10078,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "são-joão-preto",
+    "popular": null,
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103260429/medium.jpg",
@@ -10329,6 +10351,192 @@
   "nome": "canela-preta",
   "especies": [
    {
+    "id": 8450,
+    "slug": "ocotea-catharinensis",
+    "cientifico": "Ocotea catharinensis",
+    "familia": "Lauraceae",
+    "biomas": [
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "RJ",
+     "ES",
+     "PR",
+     "MG",
+     "SC",
+     "SP",
+     "RS"
+    ],
+    "curada": "canela-preta",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "canela-preta",
+    "principal": true,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261921523/medium.jpeg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/261921523"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "PDF p. 311 (impressa 309)"
+     },
+     {
+      "titulo": "Manual de Arborização Urbana e Poda de Itapeva (MAUPI)",
+      "url": "https://sites.usp.br/podalab/wp-content/uploads/sites/1036/2022/01/SP-Itapeva-manual-de-arborizacao-e-poda-revisado2017-Copia.pdf",
+      "local": "p. 28"
+     },
+     {
+      "titulo": "Plano Municipal de Arborização Urbana de Joinville — Anexos I a V (espécies para calçada x local; características das espécies arbóreas para calçada)",
+      "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2022/09/Anexos-I-a-V-Plano-Municipal-de-Arborizacao-PMA.pdf",
+      "local": "PDF p. 8"
+     },
+     {
+      "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Sul",
+      "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+      "local": "p. 20 e 77"
+     }
+    ]
+   },
+   {
+    "id": 8507,
+    "slug": "ocotea-puberula",
+    "cientifico": "Ocotea puberula",
+    "familia": "Lauraceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "SP",
+     "RJ",
+     "PR",
+     "GO",
+     "ES",
+     "AC",
+     "AL",
+     "TO",
+     "MG",
+     "SC",
+     "AP",
+     "BA",
+     "RS",
+     "AM",
+     "PA"
+    ],
+    "curada": "canela-guaica",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "canela-guaicá",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242238544/medium.jpeg",
+     "autor": "(c) Rony Ristow, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/242238544"
+    },
+    "porte_m": 25.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "PDF p. 303 (impressa 301)"
+     }
+    ]
+   },
+   {
+    "id": 8480,
+    "slug": "ocotea-pulchella",
+    "cientifico": "Ocotea pulchella",
+    "familia": "Lauraceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "PR",
+     "SP",
+     "MG",
+     "ES",
+     "RJ",
+     "DF",
+     "RS",
+     "TO",
+     "SC",
+     "GO"
+    ],
+    "curada": "canela-lageana",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "canela-lageana",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474847402/medium.jpeg",
+     "autor": "(c) Marcelo Venturi, some rights reserved (CC BY-SA)",
+     "licenca": "cc-by-sa",
+     "origem": "https://www.inaturalist.org/photos/474847402"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 16510,
+    "slug": "cordia-ecalyculata",
+    "cientifico": "Cordia ecalyculata",
+    "familia": "Cordiaceae",
+    "biomas": [
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "RS",
+     "MG",
+     "PR",
+     "SC",
+     "SP",
+     "RJ",
+     "BA",
+     "ES"
+    ],
+    "curada": "porangaba",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "porangaba",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476008080/medium.jpeg",
+     "autor": "(c) rafa perazzolo, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/476008080"
+    },
+    "porte_m": 16.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/3/Especies-Arboreas-Brasileiras-vol-3red.pdf",
+      "local": "p. 345, Nomes vulgares: SP"
+     }
+    ]
+   },
+   {
     "id": 8479,
     "slug": "ocotea-porosa",
     "cientifico": "Ocotea porosa",
@@ -10361,48 +10569,6 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
       "local": "pdf p. 529"
-     }
-    ]
-   },
-   {
-    "id": 8480,
-    "slug": "ocotea-pulchella",
-    "cientifico": "Ocotea pulchella",
-    "familia": "Lauraceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "PR",
-     "SP",
-     "MG",
-     "ES",
-     "RJ",
-     "DF",
-     "RS",
-     "TO",
-     "SC",
-     "GO"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "inhumirim",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242545565/medium.jpeg",
-     "autor": "(c) JG, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/242545565"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -13213,7 +13379,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "são-joão-preto",
+    "popular": null,
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103260429/medium.jpg",
@@ -13515,7 +13681,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "rat-tail orchid",
+    "popular": "rabo-de-tatu",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481155884/medium.jpg",
@@ -13549,7 +13715,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "angelito",
+    "popular": "bailarina",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170207137/medium.jpeg",
@@ -13585,7 +13751,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "rat-tail orchid",
+    "popular": "rabo-de-tatu",
     "principal": false,
     "foto": null,
     "porte_m": null,
@@ -13633,6 +13799,49 @@
      "origem": "https://www.inaturalist.org/photos/346067623"
     },
     "porte_m": 12.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 15761,
+    "slug": "aristolochia-odoratissima",
+    "cientifico": "Aristolochia odoratissima",
+    "familia": "Aristolochiaceae",
+    "biomas": [
+     "Amazônia",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "MA",
+     "AC",
+     "RO",
+     "AM",
+     "SP",
+     "PR",
+     "PA",
+     "MG",
+     "RJ",
+     "MS",
+     "MT"
+    ],
+    "curada": null,
+    "formas": [
+     "Liana/volúvel/trepadeira"
+    ],
+    "popular": "jarrinha-cheirosa",
+    "principal": true,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63744492/medium.jpg",
+     "autor": "(c) Danna Lizeth Guevara Prieto, some rights reserved (CC BY), uploaded by Danna Lizeth Guevara Prieto",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/63744492"
+    },
+    "porte_m": null,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -13826,49 +14035,6 @@
     ]
    },
    {
-    "id": 15761,
-    "slug": "aristolochia-odoratissima",
-    "cientifico": "Aristolochia odoratissima",
-    "familia": "Aristolochiaceae",
-    "biomas": [
-     "Amazônia",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "MA",
-     "AC",
-     "RO",
-     "AM",
-     "SP",
-     "PR",
-     "PA",
-     "MG",
-     "RJ",
-     "MS",
-     "MT"
-    ],
-    "curada": null,
-    "formas": [
-     "Liana/volúvel/trepadeira"
-    ],
-    "popular": "bejuco",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63744492/medium.jpg",
-     "autor": "(c) Danna Lizeth Guevara Prieto, some rights reserved (CC BY), uploaded by Danna Lizeth Guevara Prieto",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/63744492"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 21561,
     "slug": "cissus-decidua",
     "cientifico": "Cissus decidua",
@@ -13911,6 +14077,66 @@
   "slug": "congonha",
   "nome": "congonha",
   "especies": [
+   {
+    "id": 13799,
+    "slug": "roupala-montana",
+    "cientifico": "Roupala montana",
+    "familia": "Proteaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "DF",
+     "PR",
+     "SC",
+     "PI",
+     "MS",
+     "AL",
+     "AP",
+     "PE",
+     "AC",
+     "MT",
+     "CE",
+     "ES",
+     "RS",
+     "RR",
+     "MG",
+     "RO",
+     "AM",
+     "RJ",
+     "PA",
+     "GO",
+     "TO",
+     "MA",
+     "SE",
+     "SP",
+     "PB",
+     "BA"
+    ],
+    "curada": "carvalho-brasileiro",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "carvalho-brasileiro",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674140243/medium.jpg",
+     "autor": "(c) Suzana Ehlin Martins, some rights reserved (CC BY-SA)",
+     "licenca": "cc-by-sa",
+     "origem": "https://www.inaturalist.org/photos/674140243"
+    },
+    "porte_m": 25.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
    {
     "id": 20852,
     "slug": "rudgea-viburnoides",
@@ -14127,6 +14353,41 @@
     ]
    },
    {
+    "id": 14900,
+    "slug": "symplocos-celastrinea",
+    "cientifico": "Symplocos celastrinea",
+    "familia": "Symplocaceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "ES",
+     "PR",
+     "SP",
+     "BA",
+     "RJ",
+     "GO",
+     "DF",
+     "MG"
+    ],
+    "curada": null,
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "caapoã",
+    "principal": true,
+    "foto": null,
+    "porte_m": null,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 14901,
     "slug": "symplocos-corymboclados",
     "cientifico": "Symplocos corymboclados",
@@ -14203,66 +14464,6 @@
     "popular": null,
     "principal": true,
     "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 13799,
-    "slug": "roupala-montana",
-    "cientifico": "Roupala montana",
-    "familia": "Proteaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "DF",
-     "PR",
-     "SC",
-     "PI",
-     "MS",
-     "AL",
-     "AP",
-     "PE",
-     "AC",
-     "MT",
-     "CE",
-     "ES",
-     "RS",
-     "RR",
-     "MG",
-     "RO",
-     "AM",
-     "RJ",
-     "PA",
-     "GO",
-     "TO",
-     "MA",
-     "SE",
-     "SP",
-     "PB",
-     "BA"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "carne-de-vaca",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299343928/medium.jpeg",
-     "autor": "(c) Joey Santore, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/299343928"
-    },
     "porte_m": null,
     "fontes": [
      {
@@ -14455,7 +14656,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "azavero",
+    "popular": "beira-mato-da-flor-branca",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38369328/medium.jpeg",
@@ -14463,41 +14664,6 @@
      "licenca": "cc-by-sa",
      "origem": "https://www.inaturalist.org/photos/38369328"
     },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 14900,
-    "slug": "symplocos-celastrinea",
-    "cientifico": "Symplocos celastrinea",
-    "familia": "Symplocaceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "ES",
-     "PR",
-     "SP",
-     "BA",
-     "RJ",
-     "GO",
-     "DF",
-     "MG"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "caa-vera",
-    "principal": false,
-    "foto": null,
     "porte_m": null,
     "fontes": [
      {
@@ -14637,6 +14803,61 @@
   "slug": "corticeira",
   "nome": "corticeira",
   "especies": [
+   {
+    "id": 110243,
+    "slug": "annona-emarginata",
+    "cientifico": "Annona emarginata",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa",
+     "Pantanal"
+    ],
+    "estados": [
+     "RR",
+     "TO",
+     "RJ",
+     "SC",
+     "CE",
+     "PR",
+     "AC",
+     "DF",
+     "MT",
+     "PI",
+     "MG",
+     "RS",
+     "SE",
+     "PA",
+     "SP",
+     "GO",
+     "MS",
+     "BA",
+     "AM"
+    ],
+    "curada": "araticum-mirim",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "araticum-mirim",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579033437/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/579033437"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
+      "local": "PDF p. 117, nomes vulgares (como Annona rugulosa)"
+     }
+    ]
+   },
    {
     "id": 117069,
     "slug": "annona-cacans",
@@ -14847,6 +15068,42 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
       "local": "p. 381, Nomes vulgares"
+     }
+    ]
+   },
+   {
+    "id": 110560,
+    "slug": "xylopia-brasiliensis",
+    "cientifico": "Xylopia brasiliensis",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "SC",
+     "PR",
+     "MG",
+     "SP",
+     "RJ"
+    ],
+    "curada": "pindaiba",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "pindaíba",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176290884/medium.jpeg",
+     "autor": "(c) Cajá-manga, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/176290884"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 2",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf",
+      "local": "p. 451, Nomes vulgares"
      }
     ]
    },
@@ -15141,7 +15398,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "craveiro",
+    "popular": "louro-cravo",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656585420/medium.jpg",
@@ -15185,7 +15442,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "bromélia-branca",
+    "popular": null,
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22462171/medium.jpg",
@@ -15199,6 +15456,42 @@
       "titulo": "Exsicata NY 822404, Tillandsia stricta, Araranguá-SC (projeto Tapajós)",
       "url": "https://sweetgum.nybg.org/science/projects/tapajos/specimen-details/?irn=911581",
       "local": "campo \"Common Names\" da exsicata"
+     }
+    ]
+   },
+   {
+    "id": 5867,
+    "slug": "aechmea-recurvata",
+    "cientifico": "Aechmea recurvata",
+    "familia": "Bromeliaceae",
+    "biomas": [
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "SC",
+     "SP",
+     "PR",
+     "RS"
+    ],
+    "curada": "bromelia-recurvata",
+    "formas": [
+     "Erva"
+    ],
+    "popular": null,
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568645570/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/568645570"
+    },
+    "porte_m": 0.3,
+    "fontes": [
+     {
+      "titulo": "Cores e formas no Bioma Pampa: plantas ornamentais nativas",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/747332/1/Cores-e-formas-no-Bioma-Pampa-plantas-ornamentais-nativas.pdf",
+      "local": "p. 117"
      }
     ]
    },
@@ -16019,6 +16312,61 @@
     ]
    },
    {
+    "id": 110243,
+    "slug": "annona-emarginata",
+    "cientifico": "Annona emarginata",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa",
+     "Pantanal"
+    ],
+    "estados": [
+     "RR",
+     "TO",
+     "RJ",
+     "SC",
+     "CE",
+     "PR",
+     "AC",
+     "DF",
+     "MT",
+     "PI",
+     "MG",
+     "RS",
+     "SE",
+     "PA",
+     "SP",
+     "GO",
+     "MS",
+     "BA",
+     "AM"
+    ],
+    "curada": "araticum-mirim",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "araticum-mirim",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579033437/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/579033437"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
+      "local": "PDF p. 117, nomes vulgares (como Annona rugulosa)"
+     }
+    ]
+   },
+   {
     "id": 83567,
     "slug": "peltophorum-dubium",
     "cientifico": "Peltophorum dubium",
@@ -16122,6 +16470,55 @@
     ]
    },
    {
+    "id": 110583,
+    "slug": "xylopia-sericea",
+    "cientifico": "Xylopia sericea",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Amazônia",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "AM",
+     "CE",
+     "RR",
+     "PI",
+     "MT",
+     "GO",
+     "BA",
+     "ES",
+     "PR",
+     "RJ",
+     "PA",
+     "PE",
+     "MG",
+     "MA",
+     "DF",
+     "RO"
+    ],
+    "curada": "pindaiba-vermelha",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "pindaíba-vermelha",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590267382/medium.jpg",
+     "autor": "(c) Tom Field, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/590267382"
+    },
+    "porte_m": 13.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 110263,
     "slug": "annona-sylvatica",
     "cientifico": "Annona sylvatica",
@@ -16199,6 +16596,41 @@
      "autor": "(c) E. Goossen, some rights reserved (CC BY)",
      "licenca": "cc-by",
      "origem": "https://www.inaturalist.org/photos/107726152"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 110560,
+    "slug": "xylopia-brasiliensis",
+    "cientifico": "Xylopia brasiliensis",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "SC",
+     "PR",
+     "MG",
+     "SP",
+     "RJ"
+    ],
+    "curada": "pindaiba",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "pindaíba",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176290884/medium.jpeg",
+     "autor": "(c) Cajá-manga, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/176290884"
     },
     "porte_m": 30.0,
     "fontes": [
@@ -16431,90 +16863,6 @@
     "popular": "taipoca",
     "principal": true,
     "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 110583,
-    "slug": "xylopia-sericea",
-    "cientifico": "Xylopia sericea",
-    "familia": "Annonaceae",
-    "biomas": [
-     "Amazônia",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "AM",
-     "CE",
-     "RR",
-     "PI",
-     "MT",
-     "GO",
-     "BA",
-     "ES",
-     "PR",
-     "RJ",
-     "PA",
-     "PE",
-     "MG",
-     "MA",
-     "DF",
-     "RO"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "pimenteira",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590267382/medium.jpg",
-     "autor": "(c) Tom Field, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/590267382"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 110560,
-    "slug": "xylopia-brasiliensis",
-    "cientifico": "Xylopia brasiliensis",
-    "familia": "Annonaceae",
-    "biomas": [
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "SC",
-     "PR",
-     "MG",
-     "SP",
-     "RJ"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "casca-de-barata",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56159581/medium.jpg",
-     "autor": "(c) Lera Miles, some rights reserved (CC BY), uploaded by Lera Miles",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/56159581"
-    },
     "porte_m": null,
     "fontes": [
      {
@@ -16778,51 +17126,6 @@
   "nome": "faveira",
   "especies": [
    {
-    "id": 83548,
-    "slug": "parkia-platycephala",
-    "cientifico": "Parkia platycephala",
-    "familia": "Fabaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado"
-    ],
-    "estados": [
-     "RN",
-     "PB",
-     "CE",
-     "BA",
-     "PI",
-     "PA",
-     "MA",
-     "MT",
-     "GO",
-     "PE",
-     "DF",
-     "TO"
-    ],
-    "curada": "faveira",
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "faveira",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436933978/medium.jpeg",
-     "autor": "(c) Christoph Moning, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/436933978"
-    },
-    "porte_m": 18.0,
-    "fontes": [
-     {
-      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
-      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
-      "local": "p. 265 do PDF: nome popular da espécie"
-     }
-    ]
-   },
-   {
     "id": 23111,
     "slug": "parkia-pendula",
     "cientifico": "Parkia pendula",
@@ -17018,6 +17321,51 @@
     ]
    },
    {
+    "id": 83548,
+    "slug": "parkia-platycephala",
+    "cientifico": "Parkia platycephala",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado"
+    ],
+    "estados": [
+     "RN",
+     "PB",
+     "CE",
+     "BA",
+     "PI",
+     "PA",
+     "MA",
+     "MT",
+     "GO",
+     "PE",
+     "DF",
+     "TO"
+    ],
+    "curada": "faveira",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "fava-de-bolota",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436933978/medium.jpeg",
+     "autor": "(c) Christoph Moning, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/436933978"
+    },
+    "porte_m": 18.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
+      "local": "p. 265 do PDF: nome popular da espécie"
+     }
+    ]
+   },
+   {
     "id": 29842,
     "slug": "pterodon-emarginatus",
     "cientifico": "Pterodon emarginatus",
@@ -17060,6 +17408,50 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 4",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/4/Especies-Arboreas-Brasileiras-vol-4red.pdf",
       "local": "p. 491, Nomes vulgares por Unidades da Federação"
+     }
+    ]
+   },
+   {
+    "id": 29843,
+    "slug": "pterodon-pubescens",
+    "cientifico": "Pterodon pubescens",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Pantanal"
+    ],
+    "estados": [
+     "GO",
+     "MA",
+     "MT",
+     "SP",
+     "PI",
+     "TO",
+     "MG",
+     "BA",
+     "MS",
+     "DF"
+    ],
+    "curada": "sucupira-branca-da-flor-rosa",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "sucupira-branca-da-flor-rosa",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353011440/medium.jpg",
+     "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/353011440"
+    },
+    "porte_m": 16.0,
+    "fontes": [
+     {
+      "titulo": "Plante as árvores do Xingu e Araguaia, volume II: guia de identificação",
+      "url": "https://acervo.socioambiental.org/sites/default/files/publications/25L00014_1.pdf",
+      "local": "p. 267"
      }
     ]
    },
@@ -17264,6 +17656,33 @@
     ]
    },
    {
+    "id": 79154,
+    "slug": "vatairea-paraensis",
+    "cientifico": "Vatairea paraensis",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia"
+    ],
+    "estados": [
+     "PA",
+     "AM"
+    ],
+    "curada": null,
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "amargoso",
+    "principal": true,
+    "foto": null,
+    "porte_m": null,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 117606,
     "slug": "parkia-barnebyana",
     "cientifico": "Parkia barnebyana",
@@ -17463,33 +17882,6 @@
      "Árvore"
     ],
     "popular": "angelim",
-    "principal": false,
-    "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 79154,
-    "slug": "vatairea-paraensis",
-    "cientifico": "Vatairea paraensis",
-    "familia": "Fabaceae",
-    "biomas": [
-     "Amazônia"
-    ],
-    "estados": [
-     "PA",
-     "AM"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "canelito-negro",
     "principal": false,
     "foto": null,
     "porte_m": null,
@@ -17943,7 +18335,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "guabiroba",
+    "popular": null,
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695850343/medium.jpg",
@@ -17952,6 +18344,51 @@
      "origem": "https://www.inaturalist.org/photos/695850343"
     },
     "porte_m": 10.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 10315,
+    "slug": "campomanesia-guaviroba",
+    "cientifico": "Campomanesia guaviroba",
+    "familia": "Myrtaceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "MS",
+     "DF",
+     "SE",
+     "MG",
+     "SC",
+     "AL",
+     "CE",
+     "BA",
+     "ES",
+     "RJ",
+     "AM",
+     "PR",
+     "SP",
+     "RS"
+    ],
+    "curada": "guabirobao",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "guabirobão",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265243979/medium.jpeg",
+     "autor": "(c) fmunoz, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/265243979"
+    },
+    "porte_m": 18.0,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -17992,7 +18429,7 @@
      "licenca": "cc-by-sa",
      "origem": "https://www.inaturalist.org/photos/38097877"
     },
-    "porte_m": 9.0,
+    "porte_m": 10.0,
     "fontes": [
      {
       "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
@@ -18065,7 +18502,7 @@
     "formas": [
      "Arbusto"
     ],
-    "popular": "gabirobeira",
+    "popular": "guavira",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377390232/medium.jpeg",
@@ -18119,51 +18556,6 @@
      "origem": "https://www.inaturalist.org/photos/106738332"
     },
     "porte_m": 20.0,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 10315,
-    "slug": "campomanesia-guaviroba",
-    "cientifico": "Campomanesia guaviroba",
-    "familia": "Myrtaceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "MS",
-     "DF",
-     "SE",
-     "MG",
-     "SC",
-     "AL",
-     "CE",
-     "BA",
-     "ES",
-     "RJ",
-     "AM",
-     "PR",
-     "SP",
-     "RS"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "guabiroba",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153802892/medium.jpeg",
-     "autor": "(c) William G. Borges, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/153802892"
-    },
-    "porte_m": null,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -18278,61 +18670,6 @@
   "nome": "goiabinha",
   "especies": [
    {
-    "id": 10867,
-    "slug": "psidium-guineense",
-    "cientifico": "Psidium guineense",
-    "familia": "Myrtaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "PE",
-     "BA",
-     "MG",
-     "GO",
-     "RN",
-     "PB",
-     "ES",
-     "MA",
-     "AC",
-     "CE",
-     "SP",
-     "MT",
-     "MS",
-     "PA",
-     "AP",
-     "AL",
-     "SC",
-     "RJ",
-     "AM",
-     "PR",
-     "SE"
-    ],
-    "curada": "araca-guineense",
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "goiabinha",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275234282/medium.jpeg",
-     "autor": "no rights reserved, uploaded by Luis Capeletti",
-     "licenca": "cc0",
-     "origem": "https://www.inaturalist.org/photos/275234282"
-    },
-    "porte_m": 6.0,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 10515,
     "slug": "eugenia-punicifolia",
     "cientifico": "Eugenia punicifolia",
@@ -18394,6 +18731,61 @@
     ]
    },
    {
+    "id": 10867,
+    "slug": "psidium-guineense",
+    "cientifico": "Psidium guineense",
+    "familia": "Myrtaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PE",
+     "BA",
+     "MG",
+     "GO",
+     "RN",
+     "PB",
+     "ES",
+     "MA",
+     "AC",
+     "CE",
+     "SP",
+     "MT",
+     "MS",
+     "PA",
+     "AP",
+     "AL",
+     "SC",
+     "RJ",
+     "AM",
+     "PR",
+     "SE"
+    ],
+    "curada": "araca-guineense",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "araçá-do-campo",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275234282/medium.jpeg",
+     "autor": "no rights reserved, uploaded by Luis Capeletti",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/275234282"
+    },
+    "porte_m": 6.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 10316,
     "slug": "campomanesia-guazumifolia",
     "cientifico": "Campomanesia guazumifolia",
@@ -18426,7 +18818,7 @@
      "licenca": "cc-by-sa",
      "origem": "https://www.inaturalist.org/photos/38097877"
     },
-    "porte_m": 9.0,
+    "porte_m": 10.0,
     "fontes": [
      {
       "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
@@ -19392,7 +19784,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "bromélia-do-brejo",
+    "popular": "bromélia-porto-seguro",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195985640/medium.jpeg",
@@ -19789,8 +20181,8 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "guabiroba",
-    "principal": true,
+    "popular": null,
+    "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695850343/medium.jpg",
      "autor": "(c) Gabriel Fernandes, some rights reserved (CC BY)",
@@ -19798,6 +20190,51 @@
      "origem": "https://www.inaturalist.org/photos/695850343"
     },
     "porte_m": 10.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 10315,
+    "slug": "campomanesia-guaviroba",
+    "cientifico": "Campomanesia guaviroba",
+    "familia": "Myrtaceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "MS",
+     "DF",
+     "SE",
+     "MG",
+     "SC",
+     "AL",
+     "CE",
+     "BA",
+     "ES",
+     "RJ",
+     "AM",
+     "PR",
+     "SP",
+     "RS"
+    ],
+    "curada": "guabirobao",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "guabirobão",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265243979/medium.jpeg",
+     "autor": "(c) fmunoz, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/265243979"
+    },
+    "porte_m": 18.0,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -19835,7 +20272,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "murta",
+    "popular": "guamirim-murta",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
@@ -19885,7 +20322,7 @@
      "licenca": "cc-by-sa",
      "origem": "https://www.inaturalist.org/photos/38097877"
     },
-    "porte_m": 9.0,
+    "porte_m": 10.0,
     "fontes": [
      {
       "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
@@ -19958,7 +20395,7 @@
     "formas": [
      "Arbusto"
     ],
-    "popular": "gabirobeira",
+    "popular": "guavira",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377390232/medium.jpeg",
@@ -20022,51 +20459,6 @@
       "titulo": "Guia de mudas (Embrapa Clima Temperado)",
       "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1157385/1/Guia-de-mudas-Livro-Cpact.pdf",
       "local": "p. 106"
-     }
-    ]
-   },
-   {
-    "id": 10315,
-    "slug": "campomanesia-guaviroba",
-    "cientifico": "Campomanesia guaviroba",
-    "familia": "Myrtaceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "MS",
-     "DF",
-     "SE",
-     "MG",
-     "SC",
-     "AL",
-     "CE",
-     "BA",
-     "ES",
-     "RJ",
-     "AM",
-     "PR",
-     "SP",
-     "RS"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "gabiroba",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153802892/medium.jpeg",
-     "autor": "(c) William G. Borges, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/153802892"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -20349,7 +20741,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "jabuticabinha",
+    "popular": "cambuí-vermelho",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207705159/medium.jpg",
@@ -20401,7 +20793,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "murta",
+    "popular": "guamirim-murta",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
@@ -20420,6 +20812,41 @@
       "titulo": "Guia de plantas do Cerrado para recomposição da vegetação nativa (2ª ed. revista e ampliada)",
       "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1153416/1/Guia-para-recomposicao-do-Cerrado-DIGITAL2023.pdf",
       "local": "p. 294"
+     }
+    ]
+   },
+   {
+    "id": 110560,
+    "slug": "xylopia-brasiliensis",
+    "cientifico": "Xylopia brasiliensis",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "SC",
+     "PR",
+     "MG",
+     "SP",
+     "RJ"
+    ],
+    "curada": "pindaiba",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "pindaíba",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176290884/medium.jpeg",
+     "autor": "(c) Cajá-manga, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/176290884"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -20466,7 +20893,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "Cafezinho-da-mata",
+    "popular": "cafezinho-da-mata",
     "principal": true,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317155187/medium.jpg",
@@ -21072,41 +21499,6 @@
     ]
    },
    {
-    "id": 110560,
-    "slug": "xylopia-brasiliensis",
-    "cientifico": "Xylopia brasiliensis",
-    "familia": "Annonaceae",
-    "biomas": [
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "SC",
-     "PR",
-     "MG",
-     "SP",
-     "RJ"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "casca-de-barata",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56159581/medium.jpg",
-     "autor": "(c) Lera Miles, some rights reserved (CC BY), uploaded by Lera Miles",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/56159581"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 10561,
     "slug": "eugenia-uruguayensis",
     "cientifico": "Eugenia uruguayensis",
@@ -21202,135 +21594,54 @@
   ]
  },
  {
-  "slug": "guembe",
-  "nome": "guembé",
-  "especies": [
-   {
-    "id": 604637,
-    "slug": "thaumatophyllum-bipinnatifidum",
-    "cientifico": "Thaumatophyllum bipinnatifidum",
-    "familia": "Araceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "RJ",
-     "MT",
-     "TO",
-     "PB",
-     "SC",
-     "PR",
-     "BA",
-     "MG",
-     "RS",
-     "MS",
-     "SP",
-     "DF",
-     "GO"
-    ],
-    "curada": "banana-de-macaco",
-    "formas": [
-     "Erva"
-    ],
-    "popular": "banana-de-macaco",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101068019/medium.jpeg",
-     "autor": "(c) B. Phalan, some rights reserved (CC BY), uploaded by B. Phalan",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/101068019"
-    },
-    "porte_m": 3.0,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 604652,
-    "slug": "thaumatophyllum-undulatum",
-    "cientifico": "Thaumatophyllum undulatum",
-    "familia": "Araceae",
-    "biomas": [
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "RS",
-     "RJ",
-     "SP",
-     "DF",
-     "MS",
-     "MG"
-    ],
-    "curada": null,
-    "formas": [
-     "Erva"
-    ],
-    "popular": "guembé espinhoso",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265158372/medium.jpeg",
-     "autor": "(c) Luan Mazzeo, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/265158372"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 5021,
-    "slug": "philodendron-appendiculatum",
-    "cientifico": "Philodendron appendiculatum",
-    "familia": "Araceae",
-    "biomas": [
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "MG",
-     "SC",
-     "ES",
-     "RS",
-     "RJ",
-     "PR",
-     "SP"
-    ],
-    "curada": null,
-    "formas": [
-     "Erva"
-    ],
-    "popular": "tucuá",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360613582/medium.jpeg",
-     "autor": "no rights reserved",
-     "licenca": "cc0",
-     "origem": "https://www.inaturalist.org/photos/360613582"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Registro Nacional de Cultivares, Ministério da Agricultura",
-      "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php"
-     }
-    ]
-   }
-  ]
- },
- {
   "slug": "heliconia",
   "nome": "helicônia",
   "especies": [
+   {
+    "id": 23284,
+    "slug": "heliconia-rostrata",
+    "cientifico": "Heliconia rostrata",
+    "familia": "Heliconiaceae",
+    "biomas": [
+     "Amazônia"
+    ],
+    "estados": [
+     "RO",
+     "AC",
+     "MT",
+     "AM"
+    ],
+    "curada": "heliconia-pendente",
+    "formas": [
+     "Erva"
+    ],
+    "popular": "helicônia",
+    "principal": true,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529605035/medium.jpg",
+     "autor": "(c) Rosario Douglas, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/529605035"
+    },
+    "porte_m": 1.8,
+    "fontes": [
+     {
+      "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Norte",
+      "url": "https://www.gov.br/mma/pt-br/livro-especies-nativas-da-flora-brasileira-de-valor-economico-atual-ou-potencial-2013-plantas-para-o-futuro-2013-regiao-norte.pdf",
+      "local": "p. 1282: Heliconia rostrata, helicônia"
+     },
+     {
+      "titulo": "Bananeira-ornamental – Heliconia rostrata (Jardim da Botânica)",
+      "url": "https://sites.usp.br/jardimdabotanicausprp/bananeira-ornamental-heliconia-rostrata/",
+      "local": "primeiro nome popular da espécie"
+     },
+     {
+      "titulo": "Espécies de borboletas e suas respectivas plantas hospedeiras",
+      "url": "https://web.archive.org/web/20250414174116/https://sjc.sp.gov.br/media/167502/especies_borboletas.pdf",
+      "local": "p. 2: Heliconia rostrata"
+     }
+    ]
+   },
    {
     "id": 7962,
     "slug": "heliconia-psittacorum",
@@ -21733,6 +22044,55 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
       "local": "p. 299"
+     }
+    ]
+   },
+   {
+    "id": 29737,
+    "slug": "lonchocarpus-sericeus",
+    "cientifico": "Lonchocarpus sericeus",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "AL",
+     "AC",
+     "SC",
+     "MA",
+     "PI",
+     "RJ",
+     "AM",
+     "BA",
+     "PB",
+     "PE",
+     "MS",
+     "CE",
+     "PA",
+     "GO",
+     "ES",
+     "TO"
+    ],
+    "curada": "falso-inga",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "falso-ingá",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606866729/medium.jpg",
+     "autor": "(c) Nathan Van Cooten, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/606866729"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -22589,55 +22949,6 @@
     "popular": null,
     "principal": true,
     "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 29737,
-    "slug": "lonchocarpus-sericeus",
-    "cientifico": "Lonchocarpus sericeus",
-    "familia": "Fabaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "AL",
-     "AC",
-     "SC",
-     "MA",
-     "PI",
-     "RJ",
-     "AM",
-     "BA",
-     "PB",
-     "PE",
-     "MS",
-     "CE",
-     "PA",
-     "GO",
-     "ES",
-     "TO"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "priaca",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217162165/medium.jpeg",
-     "autor": "(c) Obed Palagot Echavarria, some rights reserved (CC BY-SA)",
-     "licenca": "cc-by-sa",
-     "origem": "https://www.inaturalist.org/photos/217162165"
-    },
     "porte_m": null,
     "fontes": [
      {
@@ -23821,6 +24132,51 @@
     ]
    },
    {
+    "id": 9688,
+    "slug": "miconia-cinnamomifolia",
+    "cientifico": "Miconia cinnamomifolia",
+    "familia": "Melastomataceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PE",
+     "MG",
+     "SP",
+     "PR",
+     "SC",
+     "BA",
+     "ES",
+     "RJ"
+    ],
+    "curada": "jacatirao-acu",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "jacatirão-açu",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593634421/medium.jpg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/593634421"
+    },
+    "porte_m": 22.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "p. 595, nomes vulgares"
+     },
+     {
+      "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Sul",
+      "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+      "local": "p. 471, nomes populares"
+     }
+    ]
+   },
+   {
     "id": 612277,
     "slug": "pleroma-sellowianum",
     "cientifico": "Pleroma sellowianum",
@@ -23954,45 +24310,6 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 9688,
-    "slug": "miconia-cinnamomifolia",
-    "cientifico": "Miconia cinnamomifolia",
-    "familia": "Melastomataceae",
-    "biomas": [
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "PE",
-     "MG",
-     "SP",
-     "PR",
-     "SC",
-     "BA",
-     "ES",
-     "RJ"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "jacatirão-açu",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6760277/medium.jpeg",
-     "autor": "(c) B. Phalan, some rights reserved (CC BY), uploaded by B. Phalan",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/6760277"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
      }
     ]
    }
@@ -25424,6 +25741,67 @@
   "nome": "jitó",
   "especies": [
    {
+    "id": 9995,
+    "slug": "guarea-guidonia",
+    "cientifico": "Guarea guidonia",
+    "familia": "Meliaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "TO",
+     "SP",
+     "AC",
+     "ES",
+     "PB",
+     "DF",
+     "BA",
+     "SC",
+     "AP",
+     "CE",
+     "PI",
+     "MA",
+     "GO",
+     "MS",
+     "MT",
+     "AL",
+     "PR",
+     "RJ",
+     "RN",
+     "PE",
+     "PA",
+     "RR",
+     "RO",
+     "MG",
+     "RS",
+     "SE",
+     "AM"
+    ],
+    "curada": "marinheiro",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "marinheiro",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346602521/medium.jpg",
+     "autor": "(c) Douglas, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/346602521"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Coletânea Brasileira de Arborização Urbana — Região Norte",
+      "url": "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-norte.pdf",
+      "local": "PDF p. 323, tabela"
+     }
+    ]
+   },
+   {
     "id": 9996,
     "slug": "guarea-kunthiana",
     "cientifico": "Guarea kunthiana",
@@ -25824,7 +26202,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "Jurema",
+    "popular": "jurema",
     "principal": false,
     "foto": null,
     "porte_m": null,
@@ -26153,6 +26531,68 @@
   "slug": "leiteira",
   "nome": "leiteira",
   "especies": [
+   {
+    "id": 17664,
+    "slug": "sapium-glandulosum",
+    "cientifico": "Sapium glandulosum",
+    "familia": "Euphorbiaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PA",
+     "DF",
+     "GO",
+     "PE",
+     "RR",
+     "AL",
+     "SE",
+     "BA",
+     "RN",
+     "MT",
+     "AP",
+     "PB",
+     "MG",
+     "PR",
+     "PI",
+     "RJ",
+     "AC",
+     "MA",
+     "TO",
+     "RO",
+     "CE",
+     "RS",
+     "MS",
+     "SC",
+     "ES",
+     "SP",
+     "AM"
+    ],
+    "curada": "leiteiro",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "leiteiro",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590388518/medium.jpg",
+     "autor": "(c) Lorella, some rights reserved (CC BY-SA)",
+     "licenca": "cc-by-sa",
+     "origem": "https://www.inaturalist.org/photos/590388518"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 4",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/4/Especies-Arboreas-Brasileiras-vol-4red.pdf",
+      "local": "p. 323, nomes de São Paulo"
+     }
+    ]
+   },
    {
     "id": 4517,
     "slug": "asclepias-curassavica",
@@ -26749,7 +27189,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "maracujá-azul",
+    "popular": "maracujá-da-serra",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113150373/medium.jpeg",
@@ -27727,7 +28167,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "granadilla-colorada",
+    "popular": "mulukuya",
     "principal": true,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424687987/medium.jpeg",
@@ -27874,44 +28314,6 @@
   "nome": "maracujá-de-cobra",
   "especies": [
    {
-    "id": 12512,
-    "slug": "passiflora-caerulea",
-    "cientifico": "Passiflora caerulea",
-    "familia": "Passifloraceae",
-    "biomas": [
-     "Caatinga",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "MG",
-     "RJ",
-     "SP",
-     "SC",
-     "RS",
-     "PR"
-    ],
-    "curada": "maracuja-de-cobra",
-    "formas": [
-     "Liana/volúvel/trepadeira"
-    ],
-    "popular": "maracujá-de-cobra",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334929345/medium.jpeg",
-     "autor": "(c) Lorella, some rights reserved (CC BY-SA)",
-     "licenca": "cc-by-sa",
-     "origem": "https://www.inaturalist.org/photos/334929345"
-    },
-    "porte_m": 12.0,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 12529,
     "slug": "passiflora-foetida",
     "cientifico": "Passiflora foetida",
@@ -27957,7 +28359,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "maracujá-de-cheiro",
+    "popular": "maracujá-de-estalo",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4666126/medium.jpeg",
@@ -28004,7 +28406,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "maracujá-azul",
+    "popular": "maracujá-da-serra",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113150373/medium.jpeg",
@@ -28058,6 +28460,44 @@
       "titulo": "Registro Nacional de Cultivares (lista de cultivares registradas, consultada em 23/12/2026)",
       "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
       "local": "registro nº 21714"
+     }
+    ]
+   },
+   {
+    "id": 12512,
+    "slug": "passiflora-caerulea",
+    "cientifico": "Passiflora caerulea",
+    "familia": "Passifloraceae",
+    "biomas": [
+     "Caatinga",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "MG",
+     "RJ",
+     "SP",
+     "SC",
+     "RS",
+     "PR"
+    ],
+    "curada": "maracuja-de-cobra",
+    "formas": [
+     "Liana/volúvel/trepadeira"
+    ],
+    "popular": "maracujá-azul",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334929345/medium.jpeg",
+     "autor": "(c) Lorella, some rights reserved (CC BY-SA)",
+     "licenca": "cc-by-sa",
+     "origem": "https://www.inaturalist.org/photos/334929345"
+    },
+    "porte_m": 12.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -28319,7 +28759,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "maracujá-de-cheiro",
+    "popular": "maracujá-de-estalo",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4666126/medium.jpeg",
@@ -28366,7 +28806,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "maracujá-azul",
+    "popular": "maracujá-da-serra",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113150373/medium.jpeg",
@@ -28595,7 +29035,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "maracujá-de-morcego",
+    "popular": "maracujá-redondinho",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109235697/medium.jpeg",
@@ -29078,7 +29518,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "umbu",
+    "popular": "ceboleiro",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582314634/medium.jpg",
@@ -29116,7 +29556,7 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "filodendro",
+    "popular": "filodendro-cordato",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335616661/medium.jpg",
@@ -29171,6 +29611,44 @@
     ]
    },
    {
+    "id": 14894,
+    "slug": "styrax-leprosus",
+    "cientifico": "Styrax leprosus",
+    "familia": "Styracaceae",
+    "biomas": [
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "RJ",
+     "RS",
+     "PR",
+     "SC",
+     "SP",
+     "MG"
+    ],
+    "curada": "pau-de-remo",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "pau-de-remo",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347786325/medium.jpeg",
+     "autor": "(c) Enrique Salazar, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/347786325"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 3",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/3/Especies-Arboreas-Brasileiras-vol-3red.pdf",
+      "local": "p. 157, Nomes vulgares"
+     }
+    ]
+   },
+   {
     "id": 23167,
     "slug": "senna-reticulata",
     "cientifico": "Senna reticulata",
@@ -29182,20 +29660,20 @@
      "Mata Atlântica"
     ],
     "estados": [],
-    "curada": null,
+    "curada": "matapasto-grande",
     "formas": [
      "Arbusto",
      "Subarbusto"
     ],
-    "popular": "mata-pasto",
-    "principal": true,
+    "popular": "matapasto-grande",
+    "principal": false,
     "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350333874/medium.jpeg",
-     "autor": "(c) Ricard Busquets Reverte, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/350333874"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722730273/medium.jpg",
+     "autor": "(c) KATELL UGUEN, some rights reserved (CC BY-SA)",
+     "licenca": "cc-by-sa",
+     "origem": "https://www.inaturalist.org/photos/722730273"
     },
-    "porte_m": null,
+    "porte_m": 8.0,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -29600,7 +30078,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "azavero",
+    "popular": "beira-mato-da-flor-branca",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38369328/medium.jpeg",
@@ -30006,6 +30484,65 @@
     ]
    },
    {
+    "id": 7437,
+    "slug": "diospyros-inconstans",
+    "cientifico": "Diospyros inconstans",
+    "familia": "Ebenaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PI",
+     "ES",
+     "RO",
+     "PA",
+     "MS",
+     "SP",
+     "RJ",
+     "PB",
+     "BA",
+     "CE",
+     "MG",
+     "AC",
+     "MT",
+     "SC",
+     "TO",
+     "PE",
+     "PR",
+     "RS",
+     "RN"
+    ],
+    "curada": "marmelinho",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "marmelinho",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629612056/medium.jpg",
+     "autor": "(c) Pablo Cauã da Silva Toledo, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/629612056"
+    },
+    "porte_m": 10.0,
+    "fontes": [
+     {
+      "titulo": "Levantamento das espécies arbóreas dos passeios das vias públicas do bairro Americano de Lajeado-RS, com indicação de solução de problemas já existentes",
+      "url": "https://www.anchietano.unisinos.br/publicacoes/botanica/volumes/056/a09.pdf",
+      "local": "PDF p. 6"
+     },
+     {
+      "titulo": "Post-harvest fruit rest and storage of Diospyros inconstans Jacq. seeds (Journal of Seed Science 47)",
+      "url": "https://www.scielo.br/j/jss/a/xwNmrkGmPCJpZYcVLNRd4bf/?lang=en",
+      "local": "Introdução"
+     }
+    ]
+   },
+   {
     "id": 8377,
     "slug": "vitex-megapotamica",
     "cientifico": "Vitex megapotamica",
@@ -30050,6 +30587,52 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 2",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf",
       "local": "p. 527: MG"
+     }
+    ]
+   },
+   {
+    "id": 7124,
+    "slug": "lamanonia-ternata",
+    "cientifico": "Lamanonia ternata",
+    "familia": "Cunoniaceae",
+    "biomas": [
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PR",
+     "BA",
+     "SP",
+     "RS",
+     "DF",
+     "PE",
+     "ES",
+     "MT",
+     "MG",
+     "RJ",
+     "GO",
+     "SC",
+     "MS"
+    ],
+    "curada": "guarapere",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "guaraperê",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379131530/medium.jpeg",
+     "autor": "(c) agujaceratops, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/379131530"
+    },
+    "porte_m": 16.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "PDF p. 509 (impressa 507), Nomes vulgares"
      }
     ]
    },
@@ -30130,7 +30713,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "murta",
+    "popular": "guamirim-murta",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
@@ -30497,59 +31080,6 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 7437,
-    "slug": "diospyros-inconstans",
-    "cientifico": "Diospyros inconstans",
-    "familia": "Ebenaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "PI",
-     "ES",
-     "RO",
-     "PA",
-     "MS",
-     "SP",
-     "RJ",
-     "PB",
-     "BA",
-     "CE",
-     "MG",
-     "AC",
-     "MT",
-     "SC",
-     "TO",
-     "PE",
-     "PR",
-     "RS",
-     "RN"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "marmelinho",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468537264/medium.jpeg",
-     "autor": "(c) Roderick Cameron, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/468537264"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
      }
     ]
    },
@@ -31124,8 +31654,8 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "merindiba",
-    "principal": true,
+    "popular": "tarumarana",
+    "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286337962/medium.jpeg",
      "autor": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
@@ -32693,53 +33223,6 @@
   "nome": "murta",
   "especies": [
    {
-    "id": 10262,
-    "slug": "blepharocalyx-salicifolius",
-    "cientifico": "Blepharocalyx salicifolius",
-    "familia": "Myrtaceae",
-    "biomas": [
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "ES",
-     "BA",
-     "RJ",
-     "MS",
-     "MT",
-     "SP",
-     "RS",
-     "MG",
-     "SC",
-     "DF",
-     "GO",
-     "PR"
-    ],
-    "curada": "murta",
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "murta",
-    "principal": true,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
-     "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/477190191"
-    },
-    "porte_m": 8.0,
-    "fontes": [
-     {
-      "titulo": "Espécies Arbóreas Brasileiras, vol. 2",
-      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf",
-      "local": "p. 18 do PDF: nome popular da espécie"
-     }
-    ]
-   },
-   {
     "id": 10759,
     "slug": "myrcia-splendens",
     "cientifico": "Myrcia splendens",
@@ -32901,7 +33384,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "jabuticabinha",
+    "popular": "cambuí-vermelho",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207705159/medium.jpg",
@@ -32915,6 +33398,53 @@
       "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Nordeste",
       "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao-nordeste21-12-2018.pdf",
       "local": "p. 206"
+     }
+    ]
+   },
+   {
+    "id": 10262,
+    "slug": "blepharocalyx-salicifolius",
+    "cientifico": "Blepharocalyx salicifolius",
+    "familia": "Myrtaceae",
+    "biomas": [
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "ES",
+     "BA",
+     "RJ",
+     "MS",
+     "MT",
+     "SP",
+     "RS",
+     "MG",
+     "SC",
+     "DF",
+     "GO",
+     "PR"
+    ],
+    "curada": "murta",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "guamirim-murta",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
+     "autor": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/477190191"
+    },
+    "porte_m": 8.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 2",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf",
+      "local": "p. 18 do PDF: nome popular da espécie"
      }
     ]
    },
@@ -33257,7 +33787,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "fruta-de-ema",
+    "popular": "oiti-do-sertão",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352895002/medium.jpg",
@@ -33664,6 +34194,60 @@
       "titulo": "Plantas do Pantanal",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/783791/1/PLANTAS-DO-PANTANAL-1994.pdf",
       "local": "p. 255 impressa"
+     }
+    ]
+   },
+   {
+    "id": 7437,
+    "slug": "diospyros-inconstans",
+    "cientifico": "Diospyros inconstans",
+    "familia": "Ebenaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PI",
+     "ES",
+     "RO",
+     "PA",
+     "MS",
+     "SP",
+     "RJ",
+     "PB",
+     "BA",
+     "CE",
+     "MG",
+     "AC",
+     "MT",
+     "SC",
+     "TO",
+     "PE",
+     "PR",
+     "RS",
+     "RN"
+    ],
+    "curada": "marmelinho",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "marmelinho",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629612056/medium.jpg",
+     "autor": "(c) Pablo Cauã da Silva Toledo, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/629612056"
+    },
+    "porte_m": 10.0,
+    "fontes": [
+     {
+      "titulo": "Coletânea Brasileira de Arborização Urbana — Região Centro-Oeste",
+      "url": "https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/coletanea-arborizacao-urbana-centro-oeste.pdf",
+      "local": "PDF p. 393"
      }
     ]
    },
@@ -34315,7 +34899,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": null,
     "principal": true,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639252786/medium.jpg",
@@ -34356,7 +34940,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": "chita-miúda",
     "principal": true,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247397474/medium.jpeg",
@@ -34393,13 +34977,50 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": "chitão",
     "principal": true,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257075457/medium.jpeg",
      "autor": "(c) \nArne and Bent Larsen, Haarby, Denmark, some rights reserved (CC BY-SA)",
      "licenca": "cc-by-sa",
      "origem": "https://www.inaturalist.org/photos/257075457"
+    },
+    "porte_m": null,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 22732,
+    "slug": "pausandra-trianae",
+    "cientifico": "Pausandra trianae",
+    "familia": "Euphorbiaceae",
+    "biomas": [
+     "Amazônia"
+    ],
+    "estados": [
+     "RO",
+     "AM",
+     "RR",
+     "AC",
+     "MT",
+     "PA"
+    ],
+    "curada": null,
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": null,
+    "principal": true,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73958275/medium.jpeg",
+     "autor": "(c) Jens-Christian Svenning, some rights reserved (CC BY), uploaded by Jens-Christian Svenning",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/73958275"
     },
     "porte_m": null,
     "fontes": [
@@ -34469,7 +35090,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": "chita-miúda",
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34501,7 +35122,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": "chita-miúda",
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34534,7 +35155,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": null,
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34565,7 +35186,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": null,
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34592,7 +35213,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": null,
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34619,7 +35240,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": null,
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34645,7 +35266,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "mule-ear orchid",
+    "popular": "chita-miúda",
     "principal": true,
     "foto": null,
     "porte_m": null,
@@ -34693,43 +35314,6 @@
      "autor": "(c) Márcia Martins, some rights reserved (CC BY), uploaded by Márcia Martins",
      "licenca": "cc-by",
      "origem": "https://www.inaturalist.org/photos/111733628"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 22732,
-    "slug": "pausandra-trianae",
-    "cientifico": "Pausandra trianae",
-    "familia": "Euphorbiaceae",
-    "biomas": [
-     "Amazônia"
-    ],
-    "estados": [
-     "RO",
-     "AM",
-     "RR",
-     "AC",
-     "MT",
-     "PA"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "caguingo",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73958275/medium.jpeg",
-     "autor": "(c) Jens-Christian Svenning, some rights reserved (CC BY), uploaded by Jens-Christian Svenning",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/73958275"
     },
     "porte_m": null,
     "fontes": [
@@ -35360,55 +35944,46 @@
   "nome": "pacová",
   "especies": [
    {
-    "id": 110709,
-    "slug": "renealmia-alpinia",
-    "cientifico": "Renealmia alpinia",
-    "familia": "Zingiberaceae",
+    "id": 5046,
+    "slug": "philodendron-martianum",
+    "cientifico": "Philodendron martianum",
+    "familia": "Araceae",
     "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
      "Mata Atlântica"
     ],
     "estados": [
-     "GO",
-     "CE",
-     "PB",
-     "AL",
-     "DF",
-     "AC",
-     "RO",
-     "RJ",
-     "PA",
-     "RR",
-     "ES",
-     "MG",
-     "TO",
-     "AM",
-     "MT",
-     "MA",
-     "PE",
-     "AP",
-     "BA"
+     "SP",
+     "SC",
+     "RJ"
     ],
-    "curada": "pacova",
+    "curada": "babosa-de-arvore",
     "formas": [
      "Erva"
     ],
     "popular": "pacová",
     "principal": true,
     "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213696779/medium.jpeg",
-     "autor": "no rights reserved",
-     "licenca": "cc0",
-     "origem": "https://www.inaturalist.org/photos/213696779"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605496404/medium.jpg",
+     "autor": "(c) William G. Borges, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/605496404"
     },
-    "porte_m": 3.0,
+    "porte_m": 0.6,
     "fontes": [
      {
-      "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Nordeste",
-      "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao-nordeste21-12-2018.pdf",
-      "local": "p. 1194 do PDF: nome popular da espécie"
+      "titulo": "Registro Nacional de Cultivares (lista de cultivares registradas, consultada em 23/12/2026)",
+      "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
+      "local": "registro nº 47008"
+     },
+     {
+      "titulo": "Araceae in the living collection of the Rio de Janeiro Botanical Garden Research Institute (Rodriguésia 77: e00832025)",
+      "url": "https://www.scielo.br/j/rod/a/yysxL3nKYCH7WFq6gKDKLQf/?format=html&lang=en",
+      "local": "espécie 42: \"Vernacular name: pacová\""
+     },
+     {
+      "titulo": "Monaco Nature Encyclopedia — Philodendron martianum",
+      "url": "https://www.monaconatureencyclopedia.com/philodendron-martianum/?lang=en",
+      "local": "Common names, português"
      }
     ]
    },
@@ -35476,6 +36051,59 @@
       "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Nordeste",
       "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao-nordeste21-12-2018.pdf",
       "local": "p. 1111"
+     }
+    ]
+   },
+   {
+    "id": 110709,
+    "slug": "renealmia-alpinia",
+    "cientifico": "Renealmia alpinia",
+    "familia": "Zingiberaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "GO",
+     "CE",
+     "PB",
+     "AL",
+     "DF",
+     "AC",
+     "RO",
+     "RJ",
+     "PA",
+     "RR",
+     "ES",
+     "MG",
+     "TO",
+     "AM",
+     "MT",
+     "MA",
+     "PE",
+     "AP",
+     "BA"
+    ],
+    "curada": "pacova",
+    "formas": [
+     "Erva"
+    ],
+    "popular": null,
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213696779/medium.jpeg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/213696779"
+    },
+    "porte_m": 3.0,
+    "fontes": [
+     {
+      "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Nordeste",
+      "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao-nordeste21-12-2018.pdf",
+      "local": "p. 1194 do PDF: nome popular da espécie"
      }
     ]
    },
@@ -35580,7 +36208,7 @@
     "formas": [
      "Erva"
     ],
-    "popular": "bananeira-de-jardim",
+    "popular": "helicônia",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529605035/medium.jpg",
@@ -35594,40 +36222,6 @@
       "titulo": "Espécies nativas da flora brasileira de valor econômico atual ou potencial — Plantas para o Futuro, Região Norte",
       "url": "https://www.gov.br/mma/pt-br/livro-especies-nativas-da-flora-brasileira-de-valor-economico-atual-ou-potencial-2013-plantas-para-o-futuro-2013-regiao-norte.pdf",
       "local": "p. 1347"
-     }
-    ]
-   },
-   {
-    "id": 5046,
-    "slug": "philodendron-martianum",
-    "cientifico": "Philodendron martianum",
-    "familia": "Araceae",
-    "biomas": [
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "SP",
-     "SC",
-     "RJ"
-    ],
-    "curada": "babosa-de-arvore",
-    "formas": [
-     "Erva"
-    ],
-    "popular": "babosa-de-árvore",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605496404/medium.jpg",
-     "autor": "(c) William G. Borges, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/605496404"
-    },
-    "porte_m": 0.6,
-    "fontes": [
-     {
-      "titulo": "Registro Nacional de Cultivares (lista de cultivares registradas, consultada em 23/12/2026)",
-      "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
-      "local": "registro nº 47008"
      }
     ]
    },
@@ -36750,7 +37344,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "xinhumapu",
+    "popular": "cabeça-de-macaco",
     "principal": false,
     "foto": null,
     "porte_m": null,
@@ -36814,6 +37408,117 @@
     ]
    },
    {
+    "id": 9097,
+    "slug": "luehea-paniculata",
+    "cientifico": "Luehea paniculata",
+    "familia": "Malvaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pantanal"
+    ],
+    "estados": [
+     "PB",
+     "SE",
+     "TO",
+     "ES",
+     "SP",
+     "RJ",
+     "SC",
+     "GO",
+     "MT",
+     "PA",
+     "RS",
+     "MA",
+     "BA",
+     "DF",
+     "PE",
+     "MG",
+     "PR",
+     "PI",
+     "RR",
+     "AL",
+     "AP",
+     "MS",
+     "CE"
+    ],
+    "curada": "acoita-cavalo-amarelo",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "açoita-cavalo-amarelo",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324030587/medium.jpeg",
+     "autor": "(c) biped_cub, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/324030587"
+    },
+    "porte_m": 12.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
+      "local": "p. 65, Nomes vulgares por Unidades da Federação"
+     }
+    ]
+   },
+   {
+    "id": 4535,
+    "slug": "aspidosperma-subincanum",
+    "cientifico": "Aspidosperma subincanum",
+    "familia": "Apocynaceae",
+    "biomas": [
+     "Amazônia",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PA",
+     "MS",
+     "CE",
+     "MT",
+     "RJ",
+     "BA",
+     "SP",
+     "MA",
+     "PI",
+     "PR",
+     "GO",
+     "MG",
+     "ES",
+     "DF",
+     "TO"
+    ],
+    "curada": "guatambu-vermelho",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "guatambu-vermelho",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363922329/medium.jpeg",
+     "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/363922329"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Guia de plantas do Cerrado para recomposição da vegetação nativa (2ª ed. revista e ampliada)",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1153416/1/Guia-para-recomposicao-do-Cerrado-DIGITAL2023.pdf",
+      "local": "p. 468, Identificação"
+     },
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 5",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/2/Especies-Arboreas-Brasileiras-vol-5red.pdf",
+      "local": "p. 465, Nomes vulgares: GO e MG"
+     }
+    ]
+   },
+   {
     "id": 21888,
     "slug": "aspidosperma-macrocarpon",
     "cientifico": "Aspidosperma macrocarpon",
@@ -36837,7 +37542,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "peroba-do-cerrado",
+    "popular": "guatambu-do-cerrado",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427224722/medium.jpeg",
@@ -36845,7 +37550,7 @@
      "licenca": "cc-by",
      "origem": "https://www.inaturalist.org/photos/427224722"
     },
-    "porte_m": 8.0,
+    "porte_m": 18.0,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -36963,53 +37668,6 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 4535,
-    "slug": "aspidosperma-subincanum",
-    "cientifico": "Aspidosperma subincanum",
-    "familia": "Apocynaceae",
-    "biomas": [
-     "Amazônia",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "PA",
-     "MS",
-     "CE",
-     "MT",
-     "RJ",
-     "BA",
-     "SP",
-     "MA",
-     "PI",
-     "PR",
-     "GO",
-     "MG",
-     "ES",
-     "DF",
-     "TO"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "peroba-vermelho",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363922408/medium.jpeg",
-     "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY), uploaded by Thomaz Ricardo Favreto Sinani",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/363922408"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "WebAmbiente, Embrapa",
-      "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml"
      }
     ]
    },
@@ -37188,8 +37846,8 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "pimenta-longa",
-    "principal": true,
+    "popular": "aperta-ruão",
+    "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253175131/medium.jpg",
      "autor": "(c) João Vitor Oliveira de Souza, some rights reserved (CC BY)",
@@ -37303,6 +37961,50 @@
     ]
    },
    {
+    "id": 12782,
+    "slug": "piper-glabratum",
+    "cientifico": "Piper glabratum",
+    "familia": "Piperaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "AL",
+     "MG",
+     "MS",
+     "GO",
+     "PE",
+     "RJ",
+     "RO",
+     "PA",
+     "BA",
+     "SP",
+     "DF",
+     "MT",
+     "PR",
+     "AC",
+     "PB",
+     "ES"
+    ],
+    "curada": null,
+    "formas": [
+     "Arbusto"
+    ],
+    "popular": null,
+    "principal": true,
+    "foto": null,
+    "porte_m": null,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 79521,
     "slug": "piper-krukoffii",
     "cientifico": "Piper krukoffii",
@@ -37352,50 +38054,6 @@
     ],
     "popular": null,
     "principal": true,
-    "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 12782,
-    "slug": "piper-glabratum",
-    "cientifico": "Piper glabratum",
-    "familia": "Piperaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "AL",
-     "MG",
-     "MS",
-     "GO",
-     "PE",
-     "RJ",
-     "RO",
-     "PA",
-     "BA",
-     "SP",
-     "DF",
-     "MT",
-     "PR",
-     "AC",
-     "PB",
-     "ES"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto"
-    ],
-    "popular": "kunixau nixpu",
-    "principal": false,
     "foto": null,
     "porte_m": null,
     "fontes": [
@@ -37481,6 +38139,41 @@
   "nome": "pindaíba",
   "especies": [
    {
+    "id": 110560,
+    "slug": "xylopia-brasiliensis",
+    "cientifico": "Xylopia brasiliensis",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "SC",
+     "PR",
+     "MG",
+     "SP",
+     "RJ"
+    ],
+    "curada": "pindaiba",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "pindaíba",
+    "principal": true,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176290884/medium.jpeg",
+     "autor": "(c) Cajá-manga, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/176290884"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 110557,
     "slug": "xylopia-aromatica",
     "cientifico": "Xylopia aromatica",
@@ -37521,6 +38214,55 @@
      "origem": "https://www.inaturalist.org/photos/586215018"
     },
     "porte_m": 8.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 110583,
+    "slug": "xylopia-sericea",
+    "cientifico": "Xylopia sericea",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Amazônia",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "AM",
+     "CE",
+     "RR",
+     "PI",
+     "MT",
+     "GO",
+     "BA",
+     "ES",
+     "PR",
+     "RJ",
+     "PA",
+     "PE",
+     "MG",
+     "MA",
+     "DF",
+     "RO"
+    ],
+    "curada": "pindaiba-vermelha",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "pindaíba-vermelha",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590267382/medium.jpg",
+     "autor": "(c) Tom Field, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/590267382"
+    },
+    "porte_m": 13.0,
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
@@ -37855,55 +38597,6 @@
     ]
    },
    {
-    "id": 110583,
-    "slug": "xylopia-sericea",
-    "cientifico": "Xylopia sericea",
-    "familia": "Annonaceae",
-    "biomas": [
-     "Amazônia",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "AM",
-     "CE",
-     "RR",
-     "PI",
-     "MT",
-     "GO",
-     "BA",
-     "ES",
-     "PR",
-     "RJ",
-     "PA",
-     "PE",
-     "MG",
-     "MA",
-     "DF",
-     "RO"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "pimenteira",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590267382/medium.jpg",
-     "autor": "(c) Tom Field, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/590267382"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 110241,
     "slug": "annona-dolabripetala",
     "cientifico": "Annona dolabripetala",
@@ -38107,41 +38800,6 @@
      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
      "licenca": "cc-by",
      "origem": "https://www.inaturalist.org/photos/593635823"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 110560,
-    "slug": "xylopia-brasiliensis",
-    "cientifico": "Xylopia brasiliensis",
-    "familia": "Annonaceae",
-    "biomas": [
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "SC",
-     "PR",
-     "MG",
-     "SP",
-     "RJ"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "casca-de-barata",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56159581/medium.jpg",
-     "autor": "(c) Lera Miles, some rights reserved (CC BY), uploaded by Lera Miles",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/56159581"
     },
     "porte_m": null,
     "fontes": [
@@ -38915,6 +39573,61 @@
     ]
    },
    {
+    "id": 110243,
+    "slug": "annona-emarginata",
+    "cientifico": "Annona emarginata",
+    "familia": "Annonaceae",
+    "biomas": [
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pampa",
+     "Pantanal"
+    ],
+    "estados": [
+     "RR",
+     "TO",
+     "RJ",
+     "SC",
+     "CE",
+     "PR",
+     "AC",
+     "DF",
+     "MT",
+     "PI",
+     "MG",
+     "RS",
+     "SE",
+     "PA",
+     "SP",
+     "GO",
+     "MS",
+     "BA",
+     "AM"
+    ],
+    "curada": "araticum-mirim",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "araticum-mirim",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579033437/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/579033437"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Árvores nativas para sistemas agrícolas sustentáveis e para restauração ecológica na região Noroeste do Rio Grande do Sul (Documentos 525)",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1148992/1/CPACT-DOCUMENTOS-525.pdf",
+      "local": "PDF p. 22 (como Annona neosalicifolia)"
+     }
+    ]
+   },
+   {
     "id": 110263,
     "slug": "annona-sylvatica",
     "cientifico": "Annona sylvatica",
@@ -38989,7 +39702,7 @@
     "formas": [
      "Subarbusto"
     ],
-    "popular": "flor-de-quaresma",
+    "popular": "quaresmeira-do-campo",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172599098/medium.jpeg",
@@ -39003,6 +39716,46 @@
       "titulo": "WebAmbiente: espécies nativas (uma ficha por espécie, na busca pelo nome científico)",
       "url": "https://www.webambiente.cnptia.embrapa.br/publico/especies.xhtml",
       "local": "nomes populares"
+     }
+    ]
+   },
+   {
+    "id": 9688,
+    "slug": "miconia-cinnamomifolia",
+    "cientifico": "Miconia cinnamomifolia",
+    "familia": "Melastomataceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PE",
+     "MG",
+     "SP",
+     "PR",
+     "SC",
+     "BA",
+     "ES",
+     "RJ"
+    ],
+    "curada": "jacatirao-acu",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "jacatirão-açu",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593634421/medium.jpg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/593634421"
+    },
+    "porte_m": 22.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "p. 595, nomes vulgares"
      }
     ]
    },
@@ -40134,6 +40887,66 @@
     ]
    },
    {
+    "id": 17629,
+    "slug": "pera-glabrata",
+    "cientifico": "Pera glabrata",
+    "familia": "Peraceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "MA",
+     "AP",
+     "AL",
+     "RN",
+     "PB",
+     "MT",
+     "RJ",
+     "GO",
+     "RS",
+     "TO",
+     "PR",
+     "DF",
+     "BA",
+     "SC",
+     "PE",
+     "PA",
+     "MS",
+     "RR",
+     "AM",
+     "SP",
+     "MG",
+     "CE",
+     "AC",
+     "ES",
+     "RO",
+     "SE"
+    ],
+    "curada": "tabocuva",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "tabocuva",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619945992/medium.jpg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/619945992"
+    },
+    "porte_m": 15.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 8120,
     "slug": "aegiphila-verticillata",
     "cientifico": "Aegiphila verticillata",
@@ -40176,7 +40989,7 @@
      "Árvore",
      "Subarbusto"
     ],
-    "popular": "fruta-de-papagaio-do-cerrado",
+    "popular": "fruta-de-papagaio",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347032722/medium.jpg",
@@ -40431,66 +41244,6 @@
     ]
    },
    {
-    "id": 17629,
-    "slug": "pera-glabrata",
-    "cientifico": "Pera glabrata",
-    "familia": "Peraceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "MA",
-     "AP",
-     "AL",
-     "RN",
-     "PB",
-     "MT",
-     "RJ",
-     "GO",
-     "RS",
-     "TO",
-     "PR",
-     "DF",
-     "BA",
-     "SC",
-     "PE",
-     "PA",
-     "MS",
-     "RR",
-     "AM",
-     "SP",
-     "MG",
-     "CE",
-     "AC",
-     "ES",
-     "RO",
-     "SE"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Árvore"
-    ],
-    "popular": "sapateiro",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248984439/medium.jpeg",
-     "autor": "(c) JG, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/248984439"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 1081,
     "slug": "zanthoxylum-caribaeum",
     "cientifico": "Zanthoxylum caribaeum",
@@ -40719,7 +41472,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "merindiba",
+    "popular": "tarumarana",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286337962/medium.jpeg",
@@ -41109,6 +41862,58 @@
   "slug": "taquari",
   "nome": "taquari",
   "especies": [
+   {
+    "id": 22717,
+    "slug": "mabea-fistulifera",
+    "cientifico": "Mabea fistulifera",
+    "familia": "Euphorbiaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "GO",
+     "RO",
+     "AM",
+     "MS",
+     "AP",
+     "DF",
+     "PI",
+     "ES",
+     "MT",
+     "MA",
+     "TO",
+     "MG",
+     "RJ",
+     "SP",
+     "BA",
+     "AC",
+     "PA"
+    ],
+    "curada": "mamoninha-do-mato",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "mamoninha-do-mato",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476574567/medium.jpeg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/476574567"
+    },
+    "porte_m": 8.0,
+    "fontes": [
+     {
+      "titulo": "Guia de identificação de espécies-chave para a restauração florestal na região de Alto Teles Pires, Mato Grosso",
+      "url": "https://www.nature.org/media/brasil/guia-mt.pdf",
+      "local": "PDF p. 166"
+     }
+    ]
+   },
    {
     "id": 14508,
     "slug": "pouteria-macrophylla",
@@ -42256,7 +43061,7 @@
     "formas": [
      "Árvore"
     ],
-    "popular": "merindiba",
+    "popular": "tarumarana",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286337962/medium.jpeg",
@@ -42460,6 +43265,56 @@
     ]
    },
    {
+    "id": 29737,
+    "slug": "lonchocarpus-sericeus",
+    "cientifico": "Lonchocarpus sericeus",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "AL",
+     "AC",
+     "SC",
+     "MA",
+     "PI",
+     "RJ",
+     "AM",
+     "BA",
+     "PB",
+     "PE",
+     "MS",
+     "CE",
+     "PA",
+     "GO",
+     "ES",
+     "TO"
+    ],
+    "curada": "falso-inga",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "falso-ingá",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606866729/medium.jpg",
+     "autor": "(c) Nathan Van Cooten, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/606866729"
+    },
+    "porte_m": 30.0,
+    "fontes": [
+     {
+      "titulo": "Planilha de espécies para sistemas agroflorestais no Cerrado (anexo de: Sistematização e planejamento de sistemas agroflorestais no bioma Cerrado)",
+      "url": "https://repositorio.ufu.br/bitstream/123456789/30942/2/Planilha%20de%20Esp%C3%A9cies%20para%20Sistemas%20Agroflorestais%20no%20Cerrado.pdf",
+      "local": "p. 11"
+     }
+    ]
+   },
+   {
     "id": 20906,
     "slug": "magonia-pubescens",
     "cientifico": "Magonia pubescens",
@@ -42506,6 +43361,43 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 4",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/4/Especies-Arboreas-Brasileiras-vol-4red.pdf",
       "local": "p. 529, Nomes vulgares por Unidades da Federação"
+     }
+    ]
+   },
+   {
+    "id": 135562,
+    "slug": "dahlstedtia-muehlbergiana",
+    "cientifico": "Dahlstedtia muehlbergiana",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Mata Atlântica",
+     "Pampa"
+    ],
+    "estados": [
+     "MS",
+     "RS",
+     "PR",
+     "SP",
+     "SC",
+     "MG"
+    ],
+    "curada": "rabo-de-bugio",
+    "formas": [
+     "Árvore"
+    ],
+    "popular": "rabo-de-bugio",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350965747/medium.jpeg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/350965747"
+    },
+    "porte_m": 25.0,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
    },
@@ -43033,43 +43925,6 @@
     ]
    },
    {
-    "id": 135562,
-    "slug": "dahlstedtia-muehlbergiana",
-    "cientifico": "Dahlstedtia muehlbergiana",
-    "familia": "Fabaceae",
-    "biomas": [
-     "Mata Atlântica",
-     "Pampa"
-    ],
-    "estados": [
-     "MS",
-     "RS",
-     "PR",
-     "SP",
-     "SC",
-     "MG"
-    ],
-    "curada": null,
-    "formas": [
-     "Árvore"
-    ],
-    "popular": "embira-de-sapo",
-    "principal": false,
-    "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350965762/medium.jpeg",
-     "autor": "no rights reserved, uploaded by ANDRÉS GONZÁLEZ",
-     "licenca": "cc0",
-     "origem": "https://www.inaturalist.org/photos/350965762"
-    },
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
     "id": 20943,
     "slug": "serjania-communis",
     "cientifico": "Serjania communis",
@@ -43441,6 +44296,41 @@
   "nome": "unha-de-gato",
   "especies": [
    {
+    "id": 24620,
+    "slug": "uncaria-tomentosa",
+    "cientifico": "Uncaria tomentosa",
+    "familia": "Rubiaceae",
+    "biomas": [
+     "Amazônia"
+    ],
+    "estados": [
+     "PA",
+     "AM",
+     "AC",
+     "MT",
+     "RO"
+    ],
+    "curada": "unha-de-gato-trepadeira",
+    "formas": [
+     "Liana/volúvel/trepadeira"
+    ],
+    "popular": "unha-de-gato",
+    "principal": true,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348159628/medium.jpeg",
+     "autor": "(c) Guillaume Delaitre, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/348159628"
+    },
+    "porte_m": null,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 113320,
     "slug": "dolichandra-unguis-cati",
     "cientifico": "Dolichandra unguis-cati",
@@ -43486,8 +44376,8 @@
     "formas": [
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "unha-de-gato",
-    "principal": true,
+    "popular": "cipó-unha-de-gato",
+    "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4417643/medium.jpeg",
      "autor": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY), uploaded by Francisco Farriols Sarabia",
@@ -43499,6 +44389,64 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
+    "id": 101015,
+    "slug": "senegalia-polyphylla",
+    "cientifico": "Senegalia polyphylla",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pantanal"
+    ],
+    "estados": [
+     "MA",
+     "MS",
+     "AM",
+     "TO",
+     "AL",
+     "MT",
+     "PA",
+     "RO",
+     "PB",
+     "RN",
+     "RR",
+     "GO",
+     "PE",
+     "SP",
+     "ES",
+     "BA",
+     "AC",
+     "PR",
+     "DF",
+     "MG",
+     "CE",
+     "RJ"
+    ],
+    "curada": "monjoleiro",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "monjoleiro",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220316415/medium.jpeg",
+     "autor": "(c) Luis Rubio-Yépez, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/220316415"
+    },
+    "porte_m": 20.0,
+    "fontes": [
+     {
+      "titulo": "Guia de plantas visitadas por abelhas na Caatinga",
+      "url": "https://www.brasilcidadao.org.br/wp-content/uploads/FBC-Livro_Guia_de_Plantas_reimpressao.pdf",
+      "local": "PDF p. 31"
      }
     ]
    },
@@ -43629,37 +44577,53 @@
     ]
    },
    {
-    "id": 24620,
-    "slug": "uncaria-tomentosa",
-    "cientifico": "Uncaria tomentosa",
-    "familia": "Rubiaceae",
+    "id": 101020,
+    "slug": "senegalia-tenuifolia",
+    "cientifico": "Senegalia tenuifolia",
+    "familia": "Fabaceae",
     "biomas": [
-     "Amazônia"
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica"
     ],
     "estados": [
-     "PA",
+     "PR",
+     "CE",
+     "MG",
+     "PE",
      "AM",
+     "AP",
+     "PB",
+     "MA",
+     "GO",
+     "PA",
      "AC",
-     "MT",
-     "RO"
+     "RR",
+     "ES",
+     "DF",
+     "RO",
+     "SP",
+     "BA"
     ],
-    "curada": "unha-de-gato-trepadeira",
+    "curada": null,
     "formas": [
+     "Arbusto",
      "Liana/volúvel/trepadeira"
     ],
-    "popular": "unha-de-gato-trepadeira",
-    "principal": false,
+    "popular": null,
+    "principal": true,
     "foto": {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348159628/medium.jpeg",
-     "autor": "(c) Guillaume Delaitre, some rights reserved (CC BY)",
-     "licenca": "cc-by",
-     "origem": "https://www.inaturalist.org/photos/348159628"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609016981/medium.jpg",
+     "autor": "no rights reserved",
+     "licenca": "cc0",
+     "origem": "https://www.inaturalist.org/photos/609016981"
     },
     "porte_m": null,
     "fontes": [
      {
-      "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
+      "titulo": "Registro Nacional de Cultivares, Ministério da Agricultura",
+      "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php"
      }
     ]
    },
@@ -43702,52 +44666,6 @@
      {
       "titulo": "Flora e Funga do Brasil",
       "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 101020,
-    "slug": "senegalia-tenuifolia",
-    "cientifico": "Senegalia tenuifolia",
-    "familia": "Fabaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica"
-    ],
-    "estados": [
-     "PR",
-     "CE",
-     "MG",
-     "PE",
-     "AM",
-     "AP",
-     "PB",
-     "MA",
-     "GO",
-     "PA",
-     "AC",
-     "RR",
-     "ES",
-     "DF",
-     "RO",
-     "SP",
-     "BA"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto",
-     "Liana/volúvel/trepadeira"
-    ],
-    "popular": null,
-    "principal": true,
-    "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Registro Nacional de Cultivares, Ministério da Agricultura",
-      "url": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php"
      }
     ]
    },
@@ -43984,6 +44902,59 @@
     ]
    },
    {
+    "id": 83463,
+    "slug": "mimosa-sensitiva",
+    "cientifico": "Mimosa sensitiva",
+    "familia": "Fabaceae",
+    "biomas": [
+     "Amazônia",
+     "Caatinga",
+     "Cerrado",
+     "Mata Atlântica",
+     "Pantanal"
+    ],
+    "estados": [
+     "CE",
+     "ES",
+     "MT",
+     "DF",
+     "AP",
+     "BA",
+     "AL",
+     "PA",
+     "PE",
+     "AC",
+     "RJ",
+     "GO",
+     "MS",
+     "AM",
+     "MA",
+     "MG",
+     "PI",
+     "PB",
+     "RR"
+    ],
+    "curada": null,
+    "formas": [
+     "Arbusto"
+    ],
+    "popular": "malícia",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111788308/medium.jpg",
+     "autor": "(c) João Medeiros, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/111788308"
+    },
+    "porte_m": null,
+    "fontes": [
+     {
+      "titulo": "Flora e Funga do Brasil (sinônimos e subespécies)",
+      "url": "https://floradobrasil.jbrj.gov.br/"
+     }
+    ]
+   },
+   {
     "id": 101011,
     "slug": "senegalia-nitidifolia",
     "cientifico": "Senegalia nitidifolia",
@@ -44050,54 +45021,6 @@
     "fontes": [
      {
       "titulo": "Flora e Funga do Brasil",
-      "url": "https://floradobrasil.jbrj.gov.br/"
-     }
-    ]
-   },
-   {
-    "id": 83463,
-    "slug": "mimosa-sensitiva",
-    "cientifico": "Mimosa sensitiva",
-    "familia": "Fabaceae",
-    "biomas": [
-     "Amazônia",
-     "Caatinga",
-     "Cerrado",
-     "Mata Atlântica",
-     "Pantanal"
-    ],
-    "estados": [
-     "CE",
-     "ES",
-     "MT",
-     "DF",
-     "AP",
-     "BA",
-     "AL",
-     "PA",
-     "PE",
-     "AC",
-     "RJ",
-     "GO",
-     "MS",
-     "AM",
-     "MA",
-     "MG",
-     "PI",
-     "PB",
-     "RR"
-    ],
-    "curada": null,
-    "formas": [
-     "Arbusto"
-    ],
-    "popular": "malícia",
-    "principal": false,
-    "foto": null,
-    "porte_m": null,
-    "fontes": [
-     {
-      "titulo": "Flora e Funga do Brasil (sinônimos e subespécies)",
       "url": "https://floradobrasil.jbrj.gov.br/"
      }
     ]
@@ -44333,8 +45256,8 @@
      "Arbusto",
      "Subarbusto"
     ],
-    "popular": "vassourinha",
-    "principal": true,
+    "popular": null,
+    "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128098918/medium.jpeg",
      "autor": "(c) Victor Farjalla Pontes, some rights reserved (CC BY)",
@@ -44434,7 +45357,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "murta",
+    "popular": "guamirim-murta",
     "principal": false,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190191/medium.jpeg",
@@ -44448,6 +45371,46 @@
       "titulo": "Espécies Arbóreas Brasileiras, vol. 2",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/1/Especies-Arboreas-Brasileiras-vol-2red.pdf",
       "local": "p. 381"
+     }
+    ]
+   },
+   {
+    "id": 9688,
+    "slug": "miconia-cinnamomifolia",
+    "cientifico": "Miconia cinnamomifolia",
+    "familia": "Melastomataceae",
+    "biomas": [
+     "Mata Atlântica"
+    ],
+    "estados": [
+     "PE",
+     "MG",
+     "SP",
+     "PR",
+     "SC",
+     "BA",
+     "ES",
+     "RJ"
+    ],
+    "curada": "jacatirao-acu",
+    "formas": [
+     "Arbusto",
+     "Árvore"
+    ],
+    "popular": "jacatirão-açu",
+    "principal": false,
+    "foto": {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593634421/medium.jpg",
+     "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+     "licenca": "cc-by",
+     "origem": "https://www.inaturalist.org/photos/593634421"
+    },
+    "porte_m": 22.0,
+    "fontes": [
+     {
+      "titulo": "Espécies Arbóreas Brasileiras, vol. 1",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/305634/5/Especies-Arboreas-Brasileiras-vol-1-Livro.pdf",
+      "local": "p. 595, nomes vulgares"
      }
     ]
    },
@@ -44543,7 +45506,7 @@
      "Arbusto",
      "Árvore"
     ],
-    "popular": "Arallan",
+    "popular": null,
     "principal": true,
     "foto": {
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466640748/medium.jpeg",

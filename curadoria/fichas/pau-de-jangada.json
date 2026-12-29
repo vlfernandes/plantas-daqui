@@ -36,6 +36,10 @@
       {
         "fonte_id": "pnud-cr-recarga-2021",
         "local": "PDF p. 29, Requerimientos de luz: requer luz, para germinar, firmar e crescer (categorias na PDF p. 7; critério para o lugar de plantar na PDF p. 5); guia de plantio da Costa Rica"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 20, Tabela 2, exigência luminosa: sol"
       }
     ],
     "confianca": "confirmado"
@@ -136,10 +140,14 @@
     "confianca": "confirmado"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 65 (impressa 54), indicada para arborização de praças e avenidas"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -206,13 +214,16 @@
   },
   "frutificacao_meses": {
     "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
       8,
       9,
       10,
       11,
-      12,
-      1,
-      2
+      12
     ],
     "citacoes": [
       {
@@ -222,6 +233,10 @@
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "tabela p. 823: coleta de sementes em outubro e novembro"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 64 (impressa 53), Frutificação: setembro a maio"
       }
     ],
     "confianca": "uma_fonte"
@@ -373,7 +388,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisão independente em 23/12/2026. CONFIRMADOS na fonte: luz, porte_m, crescimento, solo, poda, propagacao, floracao_meses, frutificacao_meses, pets, abelhas, nomes e o alerta das cerdas. | MUDOU calcada: de sem_dados para apta (Recife e João Pessoa) | MUDOU sob_fiacao: false (Recife) | DIVERGENTE: calcada — Recife a trata como grande e pede 4 m ou mais; João Pessoa a trata como média e aceita acima de 2 m. O alerta segue o mais exigente | DIVERGENTE: luz — v4 (p. 417) diz heliófila; a Embrapa Cerrado diz que tolera sombra. v4 (p. 418) prefere plantio misto, porque a pleno sol ramifica cedo | DIVERGENTE: porte_m — 10 a 15 m no Recife e na Embrapa Cerrado; médio (até 10 m) em João Pessoa; até 20 m em v4 (árvores maiores) | DIVERGENTE: floracao_meses — v4 dá por estado: SP jan-mar, RJ jan-abr, MA mar-mai, PE abr-ago; Recife jan-mar. O campo soma tudo | DIVERGENTE: frutificacao_meses — v4: MT ago-nov, SP set-nov, PE e RJ dez-fev; a Embrapa Cerrado coleta em out-nov. O campo soma tudo | rega: nenhuma fonte fala de regar a espécie | pets: gênero ausente nas listas ASPCA e MSD; nenhum relato de intoxicação achado; Cunha 2013 deu extrato aquoso das folhas por via oral a ratas e camundongos fêmeas (até 2.000 mg/kg) sem mortes nem sinais. É teste de dose única em poucos animais, não em cães ou gatos | nome: 'pente-de-macaco' já é o nome principal de outra ficha (Amphilophium crucigerum) | frutifera: fruto seco, sem fonte de uso como alimento | fotos: ENTROU a árvore inteira (México, grau de pesquisa) | Completar (28/12/2026): sob_fiacao (corrigido). | Completar (28/12/2026): raiz_tipo.\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas. | Completar (29/12/2026): raiz (corrigido), luz (corrigido).",
+  "revisao_notas": "Revisão independente em 23/12/2026. CONFIRMADOS na fonte: luz, porte_m, crescimento, solo, poda, propagacao, floracao_meses, frutificacao_meses, pets, abelhas, nomes e o alerta das cerdas. | MUDOU calcada: de sem_dados para apta (Recife e João Pessoa) | MUDOU sob_fiacao: false (Recife) | DIVERGENTE: calcada — Recife a trata como grande e pede 4 m ou mais; João Pessoa a trata como média e aceita acima de 2 m. O alerta segue o mais exigente | DIVERGENTE: luz — v4 (p. 417) diz heliófila; a Embrapa Cerrado diz que tolera sombra. v4 (p. 418) prefere plantio misto, porque a pleno sol ramifica cedo | DIVERGENTE: porte_m — 10 a 15 m no Recife e na Embrapa Cerrado; médio (até 10 m) em João Pessoa; até 20 m em v4 (árvores maiores) | DIVERGENTE: floracao_meses — v4 dá por estado: SP jan-mar, RJ jan-abr, MA mar-mai, PE abr-ago; Recife jan-mar. O campo soma tudo | DIVERGENTE: frutificacao_meses — v4: MT ago-nov, SP set-nov, PE e RJ dez-fev; a Embrapa Cerrado coleta em out-nov. O campo soma tudo | rega: nenhuma fonte fala de regar a espécie | pets: gênero ausente nas listas ASPCA e MSD; nenhum relato de intoxicação achado; Cunha 2013 deu extrato aquoso das folhas por via oral a ratas e camundongos fêmeas (até 2.000 mg/kg) sem mortes nem sinais. É teste de dose única em poucos animais, não em cães ou gatos | nome: 'pente-de-macaco' já é o nome principal de outra ficha (Amphilophium crucigerum) | frutifera: fruto seco, sem fonte de uso como alimento | fotos: ENTROU a árvore inteira (México, grau de pesquisa) | Completar (28/12/2026): sob_fiacao (corrigido). | Completar (28/12/2026): raiz_tipo.\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas. | Completar (29/12/2026): raiz (corrigido), luz (corrigido). | Completar (29/12/2026): vaso_ou_chao, frutificacao_meses (corrigido), luz (corrigido).",
   "raiz_tipo": {
     "valor": [
       "tabular"

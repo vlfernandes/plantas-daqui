@@ -1,0 +1,568 @@
+{
+ "id": 18256,
+ "slug": "arariba-amarelo",
+ "popular": "araribá-amarelo",
+ "cientifico": "Centrolobium microchaete",
+ "tipo": "arvore",
+ "foto": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517396682/medium.jpg",
+  "autor": "(c) vitordematos12, some rights reserved (CC BY-SA)",
+  "licenca": "cc-by-sa",
+  "origem": "https://www.inaturalist.org/photos/517396682"
+ },
+ "estados": [
+  "PR",
+  "AC",
+  "BA",
+  "ES",
+  "MG",
+  "SC",
+  "SP",
+  "CE",
+  "RJ",
+  "PE"
+ ],
+ "biomas": [
+  "Amazônia",
+  "Mata Atlântica"
+ ],
+ "luz": [
+  "sol_pleno"
+ ],
+ "porte_m": 30.0,
+ "vaso_ou_chao": "chao",
+ "frutifera": null,
+ "abelhas": true,
+ "aves": false,
+ "beija_flor": false,
+ "outras_aves": false,
+ "borboletas": false,
+ "pets_sem_relatos": false,
+ "cuidado": [],
+ "flor": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  11,
+  12
+ ],
+ "calcada_fio_ok": false,
+ "calcada_largura_min": null,
+ "fauna": 2,
+ "ameacada": null,
+ "endemica": false,
+ "espinhos": true,
+ "cresce_rapido": false,
+ "nomes": [
+  "araribá-amarelo",
+  "araribá",
+  "putumuju",
+  "putumuju-amarelo",
+  "putumuju-mirim",
+  "araribá-rosa",
+  "araribá-vermelho",
+  "araraúva",
+  "araruva",
+  "aribá",
+  "aririvá",
+  "carijó",
+  "gororoba",
+  "iriribá",
+  "lei-nova",
+  "pitimuju",
+  "potomuju",
+  "roxinho"
+ ],
+ "resumo": "O araribá-amarelo é uma árvore da Mata Atlântica, que também ocorre no noroeste do Ceará. Tem tronco reto, copa larga e arredondada e folhas grandes, de até 60 centímetros. Dá cachos de flores amarelas, visitadas por abelhas sem ferrão. O fruto tem uma asa comprida, que o vento carrega, e uma parte cheia de espinhos, onde fica a semente. Prefere sol e solo fundo, fértil e bem drenado.",
+ "fotos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517396682/medium.jpg",
+   "autor": "(c) vitordematos12, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/517396682"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517396555/medium.jpg",
+   "autor": "(c) vitordematos12, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/517396555"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517396374/medium.jpg",
+   "autor": "(c) vitordematos12, some rights reserved (CC BY-SA)",
+   "licenca": "cc-by-sa",
+   "origem": "https://www.inaturalist.org/photos/517396374"
+  }
+ ],
+ "campos": {
+  "luz": {
+   "valor": [
+    "sol_pleno"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 134 (impressa 132), Características Silviculturais: heliófila (de sol), tolera sombra quando jovem"
+    }
+   ]
+  },
+  "rega": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "rega_quando": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "porte_m": {
+   "valor": 30.0,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1568,
+     "local": "PDF p. 5, nº 55: 10-30 m"
+    },
+    {
+     "fonte": 1277,
+     "local": "PDF p. 208: 10-30 m"
+    }
+   ]
+  },
+  "suporte": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "crescimento": {
+   "valor": "medio",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 134 (impressa 132), Crescimento e Produção: moderado"
+    }
+   ]
+  },
+  "calcada": {
+   "valor": "nao_recomendada",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1470,
+     "local": "PDF p. 80 e 83, árvores nativas de grande porte, para praças e parques: Putumujú"
+    },
+    {
+     "fonte": 1817,
+     "local": "PDF p. 354 (SC): só espaços abertos (EA), raiz não apropriada para calçada (NA)"
+    }
+   ]
+  },
+  "sob_fiacao": {
+   "valor": false,
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1568,
+     "local": "Anexo I, nº 54, PDF p. 2: só na coluna sem rede elétrica"
+    },
+    {
+     "fonte": 866,
+     "local": "p. 18: na lista para calçadas sem fiação"
+    }
+   ]
+  },
+  "raiz": {
+   "valor": "precisa_de_espaco",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 132 (impressa 130), Tronco: sapopemas pouco desenvolvidas na base"
+    }
+   ]
+  },
+  "raiz_texto": {
+   "valor": "A base do tronco tem sapopemas (raízes em forma de tábua) pequenas.",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 132 (impressa 130), Tronco"
+    }
+   ]
+  },
+  "raiz_tipo": {
+   "valor": [
+    "tabular"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 132 (impressa 130), Tronco"
+    }
+   ]
+  },
+  "vaso_ou_chao": {
+   "valor": "chao",
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 1470,
+     "local": "PDF p. 80 e 83: grande porte, para praças e parques"
+    },
+    {
+     "fonte": 1277,
+     "local": "PDF p. 208: árvore de porte grande, 10-30 m"
+    }
+   ]
+  },
+  "solo": {
+   "valor": [
+    "profundo",
+    "bem drenado",
+    "fértil",
+    "argiloso"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 133 (impressa 131), Solos: em plantios, prefere solo profundo, bem drenado, franco-argiloso a argiloso e muito fértil"
+    }
+   ]
+  },
+  "poda": {
+   "valor": "leve",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 134 (impressa 132), Hábito: só precisa de poda dos galhos nas árvores bifurcadas"
+    }
+   ]
+  },
+  "propagacao": {
+   "valor": [
+    "semente",
+    "estaquia"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 134 (impressa 132), Produção de Mudas: semeadura; Propagação vegetativa: estacas do caule"
+    }
+   ]
+  },
+  "floracao_meses": {
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 132 (impressa 130), Floração: novembro a março (SC), novembro a maio (BA), janeiro a março (PR), fevereiro e março (SP), abril (AL), abril e maio (MG)"
+    },
+    {
+     "fonte": 1568,
+     "local": "PDF p. 5, nº 55: abril e maio"
+    },
+    {
+     "fonte": 1817,
+     "local": "PDF p. 354 (SC), coluna EFl: novembro a março"
+    }
+   ]
+  },
+  "frutificacao_meses": {
+   "valor": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "confianca": "confirmado",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 132 (impressa 130), Frutificação: março (CE), março a junho (SC), março a julho (MG), abril a agosto (PR), abril a outubro (SP)"
+    },
+    {
+     "fonte": 1568,
+     "local": "PDF p. 5, nº 55: setembro e outubro"
+    }
+   ]
+  },
+  "frutifera": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "pets": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "abelhas": {
+   "valor": [
+    "abelhas sem ferrão (Meliponinae)"
+   ],
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 132 (impressa 130), Vetor de polinização: principalmente abelhas sem ferrão (Meliponinae)"
+    }
+   ]
+  },
+  "aves": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  },
+  "borboletas": {
+   "valor": null,
+   "confianca": "sem_dados",
+   "citacoes": []
+  }
+ },
+ "alertas": {
+  "valor": [
+   {
+    "tipo": "outro",
+    "texto": "Depende da cidade: Joinville, Jundiaí e Embu das Artes aceitam esta árvore na calçada. O Instituto Federal de Sergipe só a indica para praças e parques, e um guia nacional de 2026, para espaços abertos em Santa Catarina. Ela pode chegar a 30 metros."
+   },
+   {
+    "tipo": "espinhos",
+    "texto": "O fruto tem espinhos de até 2,5 centímetros."
+   }
+  ],
+  "confianca": "confirmado",
+  "citacoes": [
+   {
+    "fonte": 1568,
+    "local": "Anexo I, nº 54, PDF p. 2: calçada com mais de 3 m, sem rede elétrica; PDF p. 5, nº 55: 10-30 m"
+   },
+   {
+    "fonte": 1577,
+    "local": "p. 23 e 53, Anexo 01: permitida: sim"
+   },
+   {
+    "fonte": 866,
+    "local": "p. 18"
+   },
+   {
+    "fonte": 1470,
+    "local": "PDF p. 80 e 83: para praças e parques"
+   },
+   {
+    "fonte": 1817,
+    "local": "PDF p. 354 (SC): só espaços abertos"
+   },
+   {
+    "fonte": 618,
+    "local": "PDF p. 132 (impressa 130), Fruto: espinhos de 0,8 a 1,5 cm no núcleo e um de 1 a 2,5 cm na asa"
+   }
+  ]
+ },
+ "nomes_citacoes": [
+  {
+   "nome": "araribá-amarelo",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 129-131, título do capítulo"
+    },
+    {
+     "fonte": 866,
+     "local": "p. 18"
+    },
+    {
+     "fonte": 1719,
+     "local": "registro nº 23727"
+    }
+   ]
+  },
+  {
+   "nome": "araribá",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    },
+    {
+     "fonte": 1568,
+     "local": "Anexo I, nº 54, PDF p. 2"
+    },
+    {
+     "fonte": 1277,
+     "local": "PDF p. 208"
+    }
+   ]
+  },
+  {
+   "nome": "putumuju",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    },
+    {
+     "fonte": 1470,
+     "local": "PDF p. 83"
+    }
+   ]
+  },
+  {
+   "nome": "putumuju-amarelo",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "putumuju-mirim",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "araribá-rosa",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "araribá-vermelho",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "araraúva",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "araruva",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "aribá",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "aririvá",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "carijó",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "gororoba",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "iriribá",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "lei-nova",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "pitimuju",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "potomuju",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  },
+  {
+   "nome": "roxinho",
+   "citacoes": [
+    {
+     "fonte": 618,
+     "local": "PDF p. 131 (impressa 129), Nomes vulgares no Brasil"
+    }
+   ]
+  }
+ ]
+}

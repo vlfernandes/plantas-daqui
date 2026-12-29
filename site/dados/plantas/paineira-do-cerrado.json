@@ -25,7 +25,7 @@
   "sol_pleno"
  ],
  "porte_m": 10.0,
- "vaso_ou_chao": null,
+ "vaso_ou_chao": "chao",
  "frutifera": null,
  "abelhas": true,
  "aves": true,
@@ -39,7 +39,8 @@
   5,
   6,
   7,
-  8
+  8,
+  9
  ],
  "calcada_fio_ok": false,
  "calcada_largura_min": null,
@@ -94,11 +95,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: tolerância à sombra: não"
     },
     {
-     "fonte": 1133,
+     "fonte": 1176,
      "local": "JBRJ RB01585058 (G. Martinelli), JBRJ RB00603823 (M.G. Bovini) e IBGE 45381 (R. Marquete): 'heliófila'; é o habitat"
     }
    ]
@@ -118,7 +119,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: altura quando adulta de 6 m a 10 m (usado o limite superior)"
     }
    ]
@@ -133,7 +134,7 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: velocidade relativa de crescimento lento"
     }
    ]
@@ -164,9 +165,14 @@
    "citacoes": []
   },
   "vaso_ou_chao": {
-   "valor": null,
-   "confianca": "sem_dados",
-   "citacoes": []
+   "valor": "chao",
+   "confianca": "uma_fonte",
+   "citacoes": [
+    {
+     "fonte": 655,
+     "local": "PDF p. 186 (impressa 175), indicada para grandes jardins e praças"
+    }
+   ]
   },
   "solo": {
    "valor": [
@@ -176,11 +182,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: bem-drenado pouco fértil"
     },
     {
-     "fonte": 157,
+     "fonte": 166,
      "local": "PDF p. 34: adaptada a terrenos secos e pobres"
     }
    ]
@@ -197,11 +203,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: por mudas ou semeadura direta; germinação acima de 80%"
     },
     {
-     "fonte": 157,
+     "fonte": 166,
      "local": "resumo: 77,5% de germinação em laboratório"
     }
    ]
@@ -212,13 +218,18 @@
     5,
     6,
     7,
-    8
+    8,
+    9
    ],
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 1133,
+     "fonte": 1176,
      "local": "flor em etiquetas de vários coletores de abril a agosto, com mais registros em junho e julho; ex.: UnB 15707 e 194726 (abr.), UnB 137888 (maio), USP 210607 (jul.), UTFPR-CP 12606 (ago.)"
+    },
+    {
+     "fonte": 655,
+     "local": "PDF p. 185 (impressa 174), Floração: junho a setembro"
     }
    ]
   },
@@ -233,11 +244,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 824, tabela de atributos: coleta de sementes de agosto a novembro"
     },
     {
-     "fonte": 1133,
+     "fonte": 1176,
      "local": "fruto em etiquetas de vários coletores de julho a novembro; ex.: UnB 201111 (jul.), IBGE 45381 (set.), UNICAMP 122400 (nov.)"
     }
    ]
@@ -252,11 +263,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 119,
+     "fonte": 126,
      "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 28/12/2026: gênero Eriotheca ausente"
     },
     {
-     "fonte": 1841,
+     "fonte": 1913,
      "local": "tabelas de plantas tóxicas, consultadas em 28/12/2026: gênero Eriotheca ausente"
     }
    ]
@@ -268,11 +279,11 @@
    "confianca": "confirmado",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: polinização por abelhas e beija-flores; uso melífero"
     },
     {
-     "fonte": 157,
+     "fonte": 166,
      "local": "PDF p. 34: árvore melífera"
     }
    ]
@@ -285,11 +296,11 @@
    "confianca": "uma_fonte",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274: polinização por abelhas e beija-flores"
     },
     {
-     "fonte": 157,
+     "fonte": 166,
      "local": "PDF p. 34: atrai aves e outros animais que comem as sementes"
     }
    ]
@@ -310,7 +321,7 @@
    "nome": "embiruçu",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274, Identificação"
     }
    ]
@@ -319,7 +330,7 @@
    "nome": "embiruçu-peludo",
    "citacoes": [
     {
-     "fonte": 809,
+     "fonte": 840,
      "local": "p. 274, Identificação"
     }
    ]

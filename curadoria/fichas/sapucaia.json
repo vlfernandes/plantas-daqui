@@ -38,7 +38,8 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno"
+      "sol_pleno",
+      "meia_sombra"
     ],
     "citacoes": [
       {
@@ -48,9 +49,13 @@
       {
         "fonte_id": "embrapa-arboreas-v2",
         "local": "pdf p. 497, Características Silviculturais — espécie heliófila, não tolera baixas temperaturas"
+      },
+      {
+        "fonte_id": "arboretum-pomares-mata-atlantica",
+        "local": "ficha da espécie (https://www.pomaresdamataatlantica.eco.br/sapucaia): pode ser plantada à meia-sombra ou a pleno sol"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "rega": {
     "valor": "media",
@@ -609,8 +614,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: alerta do chumbo reescrito a partir do artigo original (Carvalho et al., 2012), sem exagero; o artigo cita outro trabalho, de 1998, com teor maior, que não foi aberto. Nome 'sapucaiaçu' com a grafia da fonte. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: porte_m — na mata chega a 50 m (Embrapa v2, COM250); Limeira dá 10-20 m e o guia de Vinhedo, 8-12 m. Pets: ausente das listas ASPCA e MSD, mas a fonte Plantas para o Futuro levanta possível toxicidade das castanhas (chumbo), por isso sem_dados. Floração e frutificação variam muito por região (Embrapa v2, pdf p. 494: flores de janeiro a junho no PA; frutos de dezembro a abril em PE e SP). Embrapa v2 (p. 494) descreve raízes superficiais e grossas, sem falar em dano a piso. O COM250 também dá os nomes jequitibá e pau-d'arco-branco, deixados de fora por serem de outras árvores. Variedades: no RNC só aparecem nomes da espécie e do sinônimo L. paraensis, nenhuma cultivar.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Suzano. | Completar (28/12/2026): vaso_ou_chao. | Completar (28/12/2026): raiz (corrigido), raiz_texto (corrigido). | DIVERGENTE: raiz — a FAO diz que as árvores grandes parecem ter raiz funda. A frase da Embrapa é quase a de Cavalcante: contei como uma fonte. | DIVERGENTE: raiz_texto — profundidade; por isso não há raiz_tipo. Cavalcante nega a sapopema.\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 23/12/2026: campos, nomes e alertas conferidos nas fontes. Mudou: alerta do chumbo reescrito a partir do artigo original (Carvalho et al., 2012), sem exagero; o artigo cita outro trabalho, de 1998, com teor maior, que não foi aberto. Nome 'sapucaiaçu' com a grafia da fonte. Fotos olhadas: as 5 mostram a espécie e têm grau de pesquisa. DIVERGENTE: porte_m — na mata chega a 50 m (Embrapa v2, COM250); Limeira dá 10-20 m e o guia de Vinhedo, 8-12 m. Pets: ausente das listas ASPCA e MSD, mas a fonte Plantas para o Futuro levanta possível toxicidade das castanhas (chumbo), por isso sem_dados. Floração e frutificação variam muito por região (Embrapa v2, pdf p. 494: flores de janeiro a junho no PA; frutos de dezembro a abril em PE e SP). Embrapa v2 (p. 494) descreve raízes superficiais e grossas, sem falar em dano a piso. O COM250 também dá os nomes jequitibá e pau-d'arco-branco, deixados de fora por serem de outras árvores. Variedades: no RNC só aparecem nomes da espécie e do sinônimo L. paraensis, nenhuma cultivar.\nÁrvores de rua (23/12/2026): sob_fiacao: sem_dados → false, por Suzano. | Completar (28/12/2026): vaso_ou_chao. | Completar (28/12/2026): raiz (corrigido), raiz_texto (corrigido). | DIVERGENTE: raiz — a FAO diz que as árvores grandes parecem ter raiz funda. A frase da Embrapa é quase a de Cavalcante: contei como uma fonte. | DIVERGENTE: raiz_texto — profundidade; por isso não há raiz_tipo. Cavalcante nega a sapopema.\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas. | Completar (29/12/2026): luz (corrigido).",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

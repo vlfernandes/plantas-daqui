@@ -154,6 +154,9 @@
   },
   "floracao_meses": {
     "valor": [
+      5,
+      6,
+      7,
       8,
       9,
       10
@@ -162,12 +165,20 @@
       {
         "fonte_id": "gbif-etiquetas-aspidosperma-macrocarpon",
         "local": "etiquetas com flor de agosto a outubro, dezenas de coletores (ex.: GBIF 4949728331, 6573202922, 2273340132)"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 75 (impressa 64), Floração: agosto a outubro, em alguns anos já em maio, junho ou julho"
       }
     ],
     "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
     "valor": [
+      3,
+      4,
+      5,
+      6,
       8,
       9
     ],
@@ -175,6 +186,10 @@
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "tabela de atributos, Apocynaceae: coleta de sementes em agosto e setembro"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 75 (impressa 64), Frutificação: principalmente de março a junho"
       }
     ],
     "confianca": "uma_fonte"
@@ -330,7 +345,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisão independente em 28/12/2026. Conferidos nas fontes: todos os campos com valor, os nomes e as 5 fotos (grau de pesquisa, licença e imagem). Nenhum valor mudou. NOME 'pereira': mantido, porque a planilha da UFU o dá à espécie e a etiqueta do Tocantins diz 'pereira do cerrado'; é base fraca. 'Pau-pereira' só tem a planilha. NOMES: por que 'pereira' cabe aqui — a Flora do Brasil dá a esta espécie só 'pereiro' (já é o principal de Aspidosperma pyrifolium); 'pereira' no catálogo vinha só do iNaturalist, não da Flora como dizia a seleção. Duas fontes brasileiras confirmam: a planilha da UFU (trabalho de Pena 2020) lista pereira e pau-pereira para ela, e uma etiqueta de herbário do Tocantins a chama de pereira do cerrado. O nome não é só dela. A UFU compila listas de outros e pode repetir a mesma origem. Peroba-do-cerrado é o nome no Registro Nacional de Cultivares (n. 23493), mas a Embrapa (p. 78) o dá a A. tomentosum e chama esta de guatambu-do-cerrado. PETS: ASPCA (listas de cães e de gatos) e MSD (tabela de domésticas e ornamentais) abertas em 28/12/2026: gênero ausente nas duas. Nada achado sobre esta espécie, mas um parente do mesmo gênero, o pereiro (A. pyrifolium), causa aborto em cabras; por isso sem_dados, como na ficha dele. PORTE: Embrapa 3 a 8 m; a planilha da UFU diz 3 a 18 m e etiquetas do Acre falam em árvores de 24 a 30 m, na mata. Palmas (p. 89) a põe entre as de porte grande, sem altura. DIVERGENTE: porte_m; usado o guia de plantio. FRUTOS: etiquetas mostram fruto preso à planta quase o ano todo, muitas vezes verde; ficou só a época de coleta de sementes. Meses por etiqueta: consulta ao GBIF em 28/12/2026, sem duplicatas do mesmo coletor no mesmo dia; só mês com 2 coletores ou mais e um quarto do mês mais forte. ABELHAS: a Embrapa a chama de melífera, mas diz que quem poliniza são mariposas; nenhuma abelha nomeada, e só um grupo de coletores as viu na flor: sem_dados. BORBOLETAS: mariposas não entram. CALÇADA: Palmas a indica para parques, praças, jardins e áreas verdes (p. 89 e 93), mas ela não aparece na lista de calçadas: sem_dados. REGA: sem fonte. | Completar (29/12/2026): borboletas. | Completar (29/12/2026): raiz_texto. | Completar (29/12/2026): calcada, sob_fiacao, porte_m (corrigido).",
+  "revisao_notas": "Revisão independente em 28/12/2026. Conferidos nas fontes: todos os campos com valor, os nomes e as 5 fotos (grau de pesquisa, licença e imagem). Nenhum valor mudou. NOME 'pereira': mantido, porque a planilha da UFU o dá à espécie e a etiqueta do Tocantins diz 'pereira do cerrado'; é base fraca. 'Pau-pereira' só tem a planilha. NOMES: por que 'pereira' cabe aqui — a Flora do Brasil dá a esta espécie só 'pereiro' (já é o principal de Aspidosperma pyrifolium); 'pereira' no catálogo vinha só do iNaturalist, não da Flora como dizia a seleção. Duas fontes brasileiras confirmam: a planilha da UFU (trabalho de Pena 2020) lista pereira e pau-pereira para ela, e uma etiqueta de herbário do Tocantins a chama de pereira do cerrado. O nome não é só dela. A UFU compila listas de outros e pode repetir a mesma origem. Peroba-do-cerrado é o nome no Registro Nacional de Cultivares (n. 23493), mas a Embrapa (p. 78) o dá a A. tomentosum e chama esta de guatambu-do-cerrado. PETS: ASPCA (listas de cães e de gatos) e MSD (tabela de domésticas e ornamentais) abertas em 28/12/2026: gênero ausente nas duas. Nada achado sobre esta espécie, mas um parente do mesmo gênero, o pereiro (A. pyrifolium), causa aborto em cabras; por isso sem_dados, como na ficha dele. PORTE: Embrapa 3 a 8 m; a planilha da UFU diz 3 a 18 m e etiquetas do Acre falam em árvores de 24 a 30 m, na mata. Palmas (p. 89) a põe entre as de porte grande, sem altura. DIVERGENTE: porte_m; usado o guia de plantio. FRUTOS: etiquetas mostram fruto preso à planta quase o ano todo, muitas vezes verde; ficou só a época de coleta de sementes. Meses por etiqueta: consulta ao GBIF em 28/12/2026, sem duplicatas do mesmo coletor no mesmo dia; só mês com 2 coletores ou mais e um quarto do mês mais forte. ABELHAS: a Embrapa a chama de melífera, mas diz que quem poliniza são mariposas; nenhuma abelha nomeada, e só um grupo de coletores as viu na flor: sem_dados. BORBOLETAS: mariposas não entram. CALÇADA: Palmas a indica para parques, praças, jardins e áreas verdes (p. 89 e 93), mas ela não aparece na lista de calçadas: sem_dados. REGA: sem fonte. | Completar (29/12/2026): borboletas. | Completar (29/12/2026): raiz_texto. | Completar (29/12/2026): calcada, sob_fiacao, porte_m (corrigido). | Completar (29/12/2026): floracao_meses (corrigido), frutificacao_meses (corrigido).",
   "rega_quando": {
     "valor": null,
     "citacoes": [],
