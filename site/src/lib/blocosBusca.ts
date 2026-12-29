@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { BIOMAS } from './biomas';
 import {
   abrirArquivo, arquivoFamilia, chaveDe, dobrar, MIN_TERMO, normalizar, ordenar, palavras, preparar, semLigacao, slugDe,
-  type ArquivoBusca, type ArquivoCuradas, type LinhaBusca,
+  type ArquivoBusca, type ArquivoCuradas, type ArquivoSinonimos, type LinhaBusca,
 } from './busca';
 import { lerCatalogo } from './catalogo';
 import type { EntradaBusca, PlantaResumo } from './tipos';
@@ -128,7 +128,8 @@ export function publicarBusca(pasta: string = join(process.cwd(), 'dados')): Map
 
   const familias = [...new Set([...curadas, ...catalogo].map((e) => e.f))].sort();
   for (const f of familias) saida.set(arquivoFamilia(f), arquivo(catalogo.filter((e) => e.f === f), () => false));
-  saida.set('busca/curadas', { ...arquivo(curadas), familias, chaves, divididas } satisfies ArquivoCuradas);
+  saida.set('busca/sinonimos', Object.fromEntries(curadas.filter((e) => e.sins.length).map((e) => [e.ci, e.sins])) satisfies ArquivoSinonimos);
+  saida.set('busca/curadas', { ...arquivo(curadas.map((e) => ({ ...e, sins: [] }))), familias, chaves, divididas } satisfies ArquivoCuradas);
   return saida;
 }
 

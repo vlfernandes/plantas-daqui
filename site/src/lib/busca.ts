@@ -1,5 +1,6 @@
 // Busca por nome popular, científico ou família nas ~35 mil espécies, no aparelho. As curadas vêm num
-// arquivo só (dados/busca/curadas.json), com resposta na hora; o resto do catálogo, em blocos pelo começo
+// arquivo só (dados/busca/curadas.json), com resposta na hora, e os nomes científicos antigos delas noutro
+// (dados/busca/sinonimos.json), que vem na primeira busca. O resto do catálogo, em blocos pelo começo
 // de cada palavra dos nomes (dados/busca/<chave>.json) e por família (dados/familia/<nome>.json).
 // Os arquivos saem de lib/blocosBusca.ts, no build.
 
@@ -198,6 +199,8 @@ export type LinhaBusca = [string, string, number, number, string | 0, string[]?,
 export type ArquivoBusca = { f: string[]; e: LinhaBusca[] };
 /** `chaves`: arquivos de bloco que existem; `divididas`: os que só têm os primeiros (há outros mais fundos). */
 export type ArquivoCuradas = ArquivoBusca & { familias: string[]; chaves: string[]; divididas: string[] };
+/** Nome científico → sinônimos. Pelo nome, porque o navegador pode ter guardado arquivos de publicações diferentes. */
+export type ArquivoSinonimos = Record<string, string[]>;
 
 export const slugDe = (ci: string) => normalizar(ci).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -381,7 +384,20 @@ export async function criarBusca(carregar: <T>(caminho: string) => Promise<T>) {
 
   // Palavras das curadas para a correção: as dos nomes mostrados antes das dos sinônimos e variedades.
   const conhecidas = new Set<string>();
-  for (const tipo of [0, 1, 2, 3]) for (const e of curadas) for (const n of e.nomes) if (n.tipo === tipo) for (const p of n.ps) conhecidas.add(p);
+  let juntando: Promise<void> | null = null;
+  /** Põe os sinônimos nas curadas, uma vez; se a rede falhar, a próxima busca tenta de novo. */
+  const juntarSinonimos = () =>
+    (juntando ??= carregar<ArquivoSinonimos>('busca/sinonimos').then(
+      (lista) => {
+        for (const e of curadas)
+          e.nomes = [...e.nomes, ...(lista[e.ci] ?? []).map((n) => aprontar({ n, tipo: 2 }))].sort((a, b) => a.tipo - b.tipo);
+        for (const tipo of [0, 1, 2, 3]) for (const e of curadas) for (const n of e.nomes) if (n.tipo === tipo) for (const p of n.ps) conhecidas.add(p);
+      },
+      (erro) => {
+        juntando = null;
+        throw erro;
+      },
+    ));
   const familias = inicial.familias.map((f) => f.toLowerCase());
 
   const abertos = new Map<string, EspeciePronta[]>();
@@ -420,12 +436,12 @@ export async function criarBusca(carregar: <T>(caminho: string) => Promise<T>) {
   const doBioma = (es: EspeciePronta[], bioma?: number) => (bioma === undefined ? es : es.filter((e) => e.b & (1 << bioma)));
 
   async function tentar(q: Consulta, bioma?: number, familia = familiaDe(q, inicial.familias)): Promise<Resposta> {
-    const [cat, fam] = await Promise.all([doCatalogo(q), familia ? abrir(arquivoFamilia(familia)) : []]);
+    const [cat, fam] = await Promise.all([doCatalogo(q), familia ? abrir(arquivoFamilia(familia)) : [], juntarSinonimos()]);
     const itens = ordenar(q, doBioma([...curadas, ...cat.especies, ...fam], bioma), familia);
     return { itens: marcarMesmoNome(itens), aproximado: null, familia, completa: cat.inteiro, falhou: false };
   }
 
-  /** O termo só nas curadas, sem baixar nada. */
+  /** O termo só nas curadas, sem baixar nada (antes da primeira busca, sem os sinônimos). */
   function imediata(texto: string, bioma?: number): Resposta {
     const q = preparar(texto);
     if (q.junto.length < MIN_TERMO) return VAZIA;
