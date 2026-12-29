@@ -3,7 +3,7 @@
   "nome": "Physalis pubescens",
   "nome_popular_principal": "camapu",
   "tipo": "erva",
-  "resumo": "Erva nativa de quase todo o Brasil, também chamada de camapu ou joá-de-capote. Dá frutinhas douradas e agridoces, escondidas dentro de um balãozinho seco, que servem tanto para comer frescas quanto para doces e geleias. É fácil de cultivar a partir de sementes e produz várias vezes por ano.",
+  "resumo": "Erva nativa de quase todo o Brasil, também chamada de joá-de-capote. Dá frutinhas douradas e agridoces, escondidas dentro de um balãozinho seco. Bem maduras, elas servem tanto para comer frescas quanto para doces e geleias. É fácil de cultivar a partir de sementes e produz várias vezes por ano.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90690302/medium.jpeg",
@@ -68,8 +68,7 @@
   ],
   "luz": {
     "valor": [
-      "sol_pleno",
-      "meia_sombra"
+      "sol_pleno"
     ],
     "citacoes": [
       {
@@ -79,10 +78,6 @@
       {
         "fonte_id": "piva-2016-fisalis-tese",
         "local": "Resumo, p. vi (PDF p. 8): crescimento e produção de P. pubescens avaliados em plantas expostas a pleno sol, com maior produtividade entre as três fisális testadas"
-      },
-      {
-        "fonte_id": "plantas-futuro-nordeste",
-        "local": "p. 238 impressa (PDF p. 239), Hábitat: locais úmidos, como clareiras e bordas de florestas; p. 240 impressa (PDF p. 241): como espontânea, preferência por solos úmidos e sombreados (citando Tanan, 2015)"
       }
     ],
     "confianca": "uma_fonte"
@@ -235,15 +230,20 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Coma só o fruto bem maduro: a planta pode ser tóxica e, no gênero Physalis, folhas, caule, flores e frutos verdes são considerados tóxicos."
+        "texto": "Coma só o fruto bem maduro, quando o balãozinho em volta dele já passou de verde a marrom-dourado. Folhas, caule, flores e frutos verdes são considerados tóxicos no gênero Physalis, o desta planta.",
+        "para": [
+          "pessoas"
+        ]
       },
       {
         "tipo": "outro",
-        "texto": "Solta muitas sementes e nasce sozinha com facilidade. Em hortas e roças, pode virar mato."
+        "texto": "Solta muitas sementes e nasce sozinha com facilidade. Em hortas e roças, pode virar mato.",
+        "para": []
       },
       {
         "tipo": "outro",
-        "texto": "Pode hospedar viroses (doenças causadas por vírus) que passam para outras hortaliças da mesma família, a das solanáceas (família do tomate)."
+        "texto": "Pode hospedar viroses (doenças causadas por vírus) que passam para outras hortaliças da mesma família, a das solanáceas (família do tomate).",
+        "para": []
       }
     ],
     "citacoes": [
@@ -257,7 +257,7 @@
       },
       {
         "fonte_id": "plantas-futuro-sul",
-        "local": "p. 195: forte propensão a se espalhar; p. 196, Situação de conservação: ocorre espontaneamente em áreas antrópicas, tida como erva-daninha em monoculturas; sintomas foliares de mosaico (viroses) são frequentes"
+        "local": "p. 195: colher quando o cálice que envolve o fruto começa a passar do verde ao marrom-dourado; p. 195: forte propensão a se espalhar; p. 196, Situação de conservação: ocorre espontaneamente em áreas antrópicas, tida como erva-daninha em monoculturas; sintomas foliares de mosaico (viroses) são frequentes"
       },
       {
         "fonte_id": "plantas-futuro-nordeste",
@@ -319,8 +319,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-22",
-  "revisao_notas": "REVISÃO 22/12/2026 — conferidas todas as citações nas fontes (Plantas para o Futuro Sul p. 193-196, Nordeste p. 237-242 impressas, Centro-Oeste Tabela 1, Plantas do Pantanal p. 269, tese Piva 2016, página NCSU do gênero). CONFIRMADO: porte_m 1,5 (Sul + Piva), solo (fértil: Sul + Pantanal; bem drenado só Sul), poda leve (Sul; o Nordeste repete Lisbôa et al. 2011, mesma fonte), propagação (semente: Sul + Nordeste; estaquia só Nordeste/Alamino 2011), frutífera, variedades (cultivares nomeadas no capítulo Sul p. 195 a partir de Facciola 1998), fotos (as 5 mostram a planta, CC BY, iNaturalist), tipo erva (Flora do Brasil). MUDANÇAS: (1) pets sem_relatos → sem_dados: Physalis está ausente das listas ASPCA e MSD, mas a página do gênero da NCSU marca todas as partes exceto o fruto maduro como tóxicas (severidade alta, 'problem for horses') e Plantas do Pantanal diz que a espécie 'pode ser tóxica' — pela regra do gênero tóxico, não vale sem_relatos. (2) luz: acrescentada a tese Piva 2016 (produção a pleno sol) para sol_pleno; meia_sombra continua só com o Nordeste; confiança mantida uma_fonte porque as fontes não concordam no conjunto. (3) alerta de toxicidade reescrito para deixar claro que o detalhe das partes tóxicas vem do GÊNERO (NCSU) e que, para a espécie, a fonte só diz 'pode ser tóxica' (Pantanal). (4) alerta de viroses: tirado 'tomate', que a fonte não cita; o Nordeste fala em 'possível hospedeira' de viroses transmissíveis a hortaliças da mesma família. DIVERGENTE: luz — Plantas para o Futuro Sul diz heliófita e Piva cultivou a pleno sol; o Nordeste (citando Tanan 2015) diz que, como espontânea, prefere solos úmidos e sombreados, em clareiras e bordas de mata. DIVERGENTE: porte_m — 1,0–1,5 m (Sul, Piva) contra até 1 m (Nordeste p. 237 impressa) e 25–60 cm (Pantanal); nenhuma fonte de paisagismo/arborização. Sem dados: rega, crescimento, vaso_ou_chao, floração/frutificação em meses (fontes dizem só 'variadas épocas'/'diversos ciclos no ano'), abelhas (só abelhas especialistas norte-americanas do gênero, NCSU), aves (ATLANTIC-FRUGIVORY só traz mamíferos). Não consta em ameacadas.csv; Sul e Nordeste dizem que não há ameaça. Não achei registro de invasora fora da área natural; é tida como planta daninha em lavouras no próprio Brasil (alerta 'outro'). NOME: as fontes usam sobretudo 'fisális'; 'fisális' também é o nome comercial da exótica P. peruviana. Ficha não fica curada: erva exige luz + rega, e rega segue sem fonte.\nFechamento da rodada 3 (23/12/2026): nome_popular_principal 'fisális' → 'camapu' (nome da Flora do Brasil; \"fisális\" é o nome comercial da exótica P. peruviana).\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/233581900, escolhida a olho entre as da ficha.",
+  "revisado_em": "2026-12-28",
+  "revisao_notas": "REVISÃO 22/12/2026 — conferidas todas as citações nas fontes (Plantas para o Futuro Sul p. 193-196, Nordeste p. 237-242 impressas, Centro-Oeste Tabela 1, Plantas do Pantanal p. 269, tese Piva 2016, página NCSU do gênero). CONFIRMADO: porte_m 1,5 (Sul + Piva), solo (fértil: Sul + Pantanal; bem drenado só Sul), poda leve (Sul; o Nordeste repete Lisbôa et al. 2011, mesma fonte), propagação (semente: Sul + Nordeste; estaquia só Nordeste/Alamino 2011), frutífera, variedades (cultivares nomeadas no capítulo Sul p. 195 a partir de Facciola 1998), fotos (as 5 mostram a planta, CC BY, iNaturalist), tipo erva (Flora do Brasil). MUDANÇAS: (1) pets sem_relatos → sem_dados: Physalis está ausente das listas ASPCA e MSD, mas a página do gênero da NCSU marca todas as partes exceto o fruto maduro como tóxicas (severidade alta, 'problem for horses') e Plantas do Pantanal diz que a espécie 'pode ser tóxica' — pela regra do gênero tóxico, não vale sem_relatos. (2) luz: acrescentada a tese Piva 2016 (produção a pleno sol) para sol_pleno; meia_sombra continua só com o Nordeste; confiança mantida uma_fonte porque as fontes não concordam no conjunto. (3) alerta de toxicidade reescrito para deixar claro que o detalhe das partes tóxicas vem do GÊNERO (NCSU) e que, para a espécie, a fonte só diz 'pode ser tóxica' (Pantanal). (4) alerta de viroses: tirado 'tomate', que a fonte não cita; o Nordeste fala em 'possível hospedeira' de viroses transmissíveis a hortaliças da mesma família. DIVERGENTE: luz — Plantas para o Futuro Sul diz heliófita e Piva cultivou a pleno sol; o Nordeste (citando Tanan 2015) diz que, como espontânea, prefere solos úmidos e sombreados, em clareiras e bordas de mata. DIVERGENTE: porte_m — 1,0–1,5 m (Sul, Piva) contra até 1 m (Nordeste p. 237 impressa) e 25–60 cm (Pantanal); nenhuma fonte de paisagismo/arborização. Sem dados: rega, crescimento, vaso_ou_chao, floração/frutificação em meses (fontes dizem só 'variadas épocas'/'diversos ciclos no ano'), abelhas (só abelhas especialistas norte-americanas do gênero, NCSU), aves (ATLANTIC-FRUGIVORY só traz mamíferos). Não consta em ameacadas.csv; Sul e Nordeste dizem que não há ameaça. Não achei registro de invasora fora da área natural; é tida como planta daninha em lavouras no próprio Brasil (alerta 'outro'). NOME: as fontes usam sobretudo 'fisális'; 'fisális' também é o nome comercial da exótica P. peruviana. Ficha não fica curada: erva exige luz + rega, e rega segue sem fonte.\nFechamento da rodada 3 (23/12/2026): nome_popular_principal 'fisális' → 'camapu' (nome da Flora do Brasil; \"fisális\" é o nome comercial da exótica P. peruviana).\nFotos (23/12/2026): principal passou a ser https://www.inaturalist.org/photos/233581900, escolhida a olho entre as da ficha. | Revisão antes de ir ao ar (28/12/2026): MUDOU: (1) alerta do fruto verde diz como saber se está maduro (Plantas para o Futuro Sul, p. 195) e leva `para` pessoas; (2) luz de sol_pleno e meia_sombra para só sol_pleno: a meia-sombra vinha de habitat e de planta espontânea (Plantas para o Futuro Nordeste), e a regra pede fonte de cultivo; ficam a tese de Piva (cultivo a pleno sol) e o Sul (heliófita). DIVERGENTE: o Nordeste diz que, como mato, ela prefere solo úmido e sombreado; (3) resumo: 'também chamada de camapu' repetia o próprio nome, e agora diz que a fruta se come bem madura. Conferidos nas fontes: frutífera, porte, solo, poda, propagação, variedades. pets sem_dados mantido (NCSU: no gênero, só o fruto maduro não é tóxico; problema para cavalos). As 10 fotos vistas: grau de pesquisa e cc-by; a primeira mostra os frutos na planta.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

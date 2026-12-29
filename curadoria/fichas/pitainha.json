@@ -24,12 +24,6 @@
       "origem": "https://www.inaturalist.org/photos/89496993"
     },
     {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78841307/medium.jpg",
-      "autor": "(c) PierreBraun, some rights reserved (CC BY-SA)",
-      "licenca": "cc-by-sa",
-      "origem": "https://www.inaturalist.org/photos/78841307"
-    },
-    {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65277689/medium.jpg",
       "autor": "no rights reserved, uploaded by Arne Holgersson",
       "licenca": "cc0",
@@ -200,18 +194,9 @@
     "confianca": "confirmado"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas 'Toxic and Non-Toxic Plants' para cães (dogs-plant-list) e gatos (cats-plant-list), conferidas em 22/12/2026: Epiphyllum/'orchid cactus' ausente; nenhuma Cactaceae na seção de tóxicas (o único 'cactus' tóxico é Euphorbia tirucalli, Euphorbiaceae); Cactaceae como Schlumbergera, Rhipsalis e Hylocereus aparecem como não tóxicas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas' (37 entradas, de Abrus a Zamia), conferida em 22/12/2026: espécie, gênero Epiphyllum e família Cactaceae ausentes"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -235,20 +220,32 @@
     "valor": [
       {
         "tipo": "outro",
-        "texto": "Não tolera sol direto: em teste, plantas a pleno sol ou com pouca sombra morreram em dois meses."
+        "texto": "O fruto é comestível, mas no Equador também é usado como purgante (para soltar o intestino).",
+        "para": [
+          "pessoas"
+        ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não tolera sol direto: em teste, plantas a pleno sol ou com pouca sombra morreram em dois meses.",
+        "para": []
       }
     ],
     "citacoes": [
       {
         "fonte_id": "chaves-2022-epiphyllum-radiacao",
         "local": "resumo: todos os indivíduos a pleno sol e com 35% de sombreamento morreram em 60 dias"
+      },
+      {
+        "fonte_id": "pitainha-useful-tropical-plants",
+        "local": "seção Medicinal: no Equador, o fruto é comido como purgante (primeiro alerta)"
       }
     ],
     "confianca": "uma_fonte"
   },
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão (22/12/2026). Confirmado nas fontes: luz 'sombra' e o alerta de sol (Chaves et al. 2022, resumo: morte de todas as plantas a pleno sol e a 35% de sombra; 85% de sombra deu mais massa; autores chamam a espécie de ciófita que precisa de sombra); propagacao 'semente' (Simão et al. 2010, PDF Redalyc pp. 115/117: germina de 10 a 40 °C, completa de 15 a 30 °C; Cota-Sánchez & Abreu 2007: 97,5–99% de germinação vivípara e ~40% em placa) — grupos distintos, mantém 'confirmado'; frutificacao_meses [3] (frutos coletados em março em SP; é data de coleta, não estudo fenológico). Pets: abri as listas da ASPCA (cães e gatos) e a tabela do MSD em 22/12/2026 — Epiphyllum e Cactaceae ausentes das tóxicas em todas; várias Cactaceae constam como não tóxicas na ASPCA; o gênero não é de planta tóxica conhecida; 'sem_relatos' mantido. Nome popular: 'pitainha' é o único nome vernáculo da Flora do Brasil (catálogo) e não é nome principal de outra ficha ('pitaia-do-cerrado' é outra); 'rabo-de-arara' não foi achado para esta espécie. tipo cacto_suculenta bate com a Flora (erva/subarbusto/suculenta). Rega, solo, vaso_ou_chao seguem sem_dados: nova busca só achou guias do gênero/híbridos (RHS, epiphyllums.org), não da espécie — por isso a ficha NÃO fica curada (falta rega). Fotos: 5 do iNaturalist, licenças ok; a foto 268446736 é de observação 'research' de E. phyllanthus var. plattsii (Cayman Brac), planta pouco destacada mas visível no hábitat, mantida. Não é ameaçada (ausente de ameacadas.csv); nenhuma fonte a aponta como invasora. Alterações: só refinamento dos 'local' de pets, propagacao e frutificacao; nenhum valor mudou. Sem divergências. | Completar (28/12/2026): floracao_meses, frutifera, solo, propagacao (corrigido). | Completar (28/12/2026): raiz_tipo.",
+  "revisao_notas": "Revisão (22/12/2026). Confirmado nas fontes: luz 'sombra' e o alerta de sol (Chaves et al. 2022, resumo: morte de todas as plantas a pleno sol e a 35% de sombra; 85% de sombra deu mais massa; autores chamam a espécie de ciófita que precisa de sombra); propagacao 'semente' (Simão et al. 2010, PDF Redalyc pp. 115/117: germina de 10 a 40 °C, completa de 15 a 30 °C; Cota-Sánchez & Abreu 2007: 97,5–99% de germinação vivípara e ~40% em placa) — grupos distintos, mantém 'confirmado'; frutificacao_meses [3] (frutos coletados em março em SP; é data de coleta, não estudo fenológico). Pets: abri as listas da ASPCA (cães e gatos) e a tabela do MSD em 22/12/2026 — Epiphyllum e Cactaceae ausentes das tóxicas em todas; várias Cactaceae constam como não tóxicas na ASPCA; o gênero não é de planta tóxica conhecida; 'sem_relatos' mantido. Nome popular: 'pitainha' é o único nome vernáculo da Flora do Brasil (catálogo) e não é nome principal de outra ficha ('pitaia-do-cerrado' é outra); 'rabo-de-arara' não foi achado para esta espécie. tipo cacto_suculenta bate com a Flora (erva/subarbusto/suculenta). Rega, solo, vaso_ou_chao seguem sem_dados: nova busca só achou guias do gênero/híbridos (RHS, epiphyllums.org), não da espécie — por isso a ficha NÃO fica curada (falta rega). Fotos: 5 do iNaturalist, licenças ok; a foto 268446736 é de observação 'research' de E. phyllanthus var. plattsii (Cayman Brac), planta pouco destacada mas visível no hábitat, mantida. Não é ameaçada (ausente de ameacadas.csv); nenhuma fonte a aponta como invasora. Alterações: só refinamento dos 'local' de pets, propagacao e frutificacao; nenhum valor mudou. Sem divergências. | Completar (28/12/2026): floracao_meses, frutifera, solo, propagacao (corrigido). | Completar (28/12/2026): raiz_tipo. | Revisão antes de ir ao ar (28/12/2026): MUDOU: (1) alerta novo sobre o fruto purgante; a fonte já estava na ficha, só no local da citação; (2) pets sem_relatos → sem_dados: efeito purgante em gente impede dizer que não há relato, como já se decidiu em cagaiteira, cássia-rosa, umbu e mari-mari. Epiphyllum segue ausente da ASPCA e do MSD, e a página da Useful Tropical Plants diz não conhecer perigo; (3) saiu a foto 78841307, que veio da Wikimedia, sem observação com grau de pesquisa. Luz conferida (Chaves 2022, ensaio de cultivo com a espécie); fruto comestível conferido em Carneiro 2016, p. 71. As outras 9 fotos vistas, com grau de pesquisa.",
   "raiz_tipo": {
     "valor": [
       "aerea"

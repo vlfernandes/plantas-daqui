@@ -149,18 +149,9 @@
     "procurado_em": "2026-12-28"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas completas 'Plants Toxic to Dogs' (dogs-plant-list) e 'Plants Toxic to Cats' (cats-plant-list), consultadas em 22/12/2026: Aristida e A. jubata ausentes nas duas"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais' (Abrus precatorius a Zamia), consultada em 22/12/2026: Aristida ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
   },
   "abelhas": {
     "valor": null,
@@ -181,12 +172,27 @@
     "procurado_em": "2026-12-28"
   },
   "alertas": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Capins deste gênero têm frutos finos e pontudos, que se prendem na lã das ovelhas, furam a pele e podem ferir os olhos.",
+        "para": []
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "riet-correa-2011-plantas-lesoes-mecanicas",
+        "local": "p. 517-518 (PDF p. 2-3): frutos pontiagudos de Aristida spp. se alojam na lã de ovinos e entram no tecido subcutâneo; Stipa, Aristida e Piptochaetium (flechilhas) causam feridas, conjuntivite, ceratite e cegueira no Rio Grande do Sul e no Uruguai (nível de gênero)"
+      },
+      {
+        "fonte_id": "lee-1980-aristida-latifolia-feathertop",
+        "local": "p. 521 (PDF p. 1): sementes pontudas de Aristida latifolia furam a pele de ovelhas, com irritação forte e abscessos (outra espécie do gênero)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão 22/12/2026: conferidos luz (cartilha POA SMAMUS 2024, p. 24: Aristida jubata / 'barba de bode', ideal para sol — ordem das colunas conferida no PDF), porte_m 0,8 m e floração/frutificação nov–jan (embrapa-pampa-gramineas, p. 77 do PDF: 40–80 cm, 'floresce e frutifica de novembro a janeiro'; texto da p. 76 com 'pouco exigente quanto à água' e solo bem drenado é de Aristida circinalis, não desta espécie, e não foi usado). pets sem_relatos mantido: Aristida ausente das listas ASPCA de cães e de gatos e da tabela MSD, reconferidas em 22/12/2026. Fotos (5, cc0, iNaturalist) conferidas: todas mostram a planta. Alterado só o resumo: a espécie ocorre também no Cerrado e Mata Atlântica (DF, MG, MS, MT, SP, RJ, PR, SC, RS, segundo a Flora do Brasil), não só nos campos do Sul. Não consta em ameacadas.csv; nenhuma fonte de invasão. Busca na web não achou fonte de rega, nem segunda fonte para luz; sem rega a ficha não fica curada. Nomes nas fontes: 'barba de bode' (POA p. 24; sp-cidade-amiga-fauna, legenda p. 48 do PDF), 'capim-barba-de-bode' (embrapa-pampa-ornamentais, p. 34 do PDF; sp-cidade-amiga-fauna, p. 97 do PDF), 'barba-de-bode-baixa' (embrapa-pampa-gramineas, p. 29 e 77 do PDF). | Completar (28/12/2026): propagacao.",
+  "revisao_notas": "revisão 22/12/2026: conferidos luz (cartilha POA SMAMUS 2024, p. 24: Aristida jubata / 'barba de bode', ideal para sol — ordem das colunas conferida no PDF), porte_m 0,8 m e floração/frutificação nov–jan (embrapa-pampa-gramineas, p. 77 do PDF: 40–80 cm, 'floresce e frutifica de novembro a janeiro'; texto da p. 76 com 'pouco exigente quanto à água' e solo bem drenado é de Aristida circinalis, não desta espécie, e não foi usado). pets sem_relatos mantido: Aristida ausente das listas ASPCA de cães e de gatos e da tabela MSD, reconferidas em 22/12/2026. Fotos (5, cc0, iNaturalist) conferidas: todas mostram a planta. Alterado só o resumo: a espécie ocorre também no Cerrado e Mata Atlântica (DF, MG, MS, MT, SP, RJ, PR, SC, RS, segundo a Flora do Brasil), não só nos campos do Sul. Não consta em ameacadas.csv; nenhuma fonte de invasão. Busca na web não achou fonte de rega, nem segunda fonte para luz; sem rega a ficha não fica curada. Nomes nas fontes: 'barba de bode' (POA p. 24; sp-cidade-amiga-fauna, legenda p. 48 do PDF), 'capim-barba-de-bode' (embrapa-pampa-ornamentais, p. 34 do PDF; sp-cidade-amiga-fauna, p. 97 do PDF), 'barba-de-bode-baixa' (embrapa-pampa-gramineas, p. 29 e 77 do PDF). | Completar (28/12/2026): propagacao. | Revisão antes de ir ao ar (28/12/2026): MUDOU: pets sem_relatos → sem_dados e alerta novo. O gênero Aristida continua ausente das listas da ASPCA e do MSD, mas há dano em animal vivo no gênero: frutos pontudos que furam a pele de ovelhas (Riet-Correa et al. 2011, Brasil e Uruguai; Lee et al. 1980, Aristida latifolia, Austrália). Não achei caso com A. jubata nem com cães e gatos; `para` fica vazio porque o dano é em gado e é mecânico, não veneno. A página do governo de Nova Gales do Sul sobre o mesmo assunto recusou acesso (403) e ficou de fora. Luz (cartilha de Porto Alegre, p. 24), porte, meses e resumo (Embrapa Pampa, PDF p. 77) conferidos. As 4 fotos vistas: grau de pesquisa, cc0; a primeira mostra a touceira.",
   "nomes_populares": [
     {
       "nome": "barba-de-bode",
