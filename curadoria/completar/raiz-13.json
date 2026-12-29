@@ -1,0 +1,345 @@
+{
+ "propostas": [
+  {
+   "slug": "pau-pombo",
+   "campo": "raiz",
+   "valor": "precisa_de_espaco",
+   "citacoes": [
+    {
+     "fonte_id": "tapirira-guianensis-embrapa-ct253-2014",
+     "local": "PDF p. 2, Como reconhecer a espécie, e Figura 2 (tronco com sapopema)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "com sapopemas (Figura 2) medindo de 40 cm a 60 cm de altura",
+   "nota": "Decidido só pela sapopema (REGRAS.md, parte 5). A fonte descreve a árvore na mata, com até 30 m, e não fala de calçada. A tabela do MMA 2026 dá raiz \"profundo\", que não decide sozinha. DÚVIDA: a frase vem logo depois de citar Terrazas e Wendt (1995), que não li. REVISÃO: página conferida. A exceção da sapopema pequena não cabe: esta fonte não diz que só aparece em árvore velha nem que a raiz não dá problema.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-pombo",
+   "campo": "raiz_texto",
+   "valor": "Pode ter sapopemas, raízes em forma de tábua na base do tronco, com 40 a 60 cm de altura.",
+   "citacoes": [
+    {
+     "fonte_id": "tapirira-guianensis-embrapa-ct253-2014",
+     "local": "PDF p. 2, Como reconhecer a espécie, e Figura 2 (tronco com sapopema)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "com sapopemas (Figura 2) medindo de 40 cm a 60 cm de altura",
+   "nota": "",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pau-pombo",
+   "campo": "raiz_tipo",
+   "valor": [
+    "tabular"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "tapirira-guianensis-embrapa-ct253-2014",
+     "local": "PDF p. 2, Como reconhecer a espécie, e Figura 2 (tronco com sapopema)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "com sapopemas (Figura 2) medindo de 40 cm a 60 cm de altura",
+   "nota": "\"Profunda\" ficou fora: só a tabela do MMA 2026 diz isso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "pitombeira",
+   "campo": "raiz_tipo",
+   "valor": [
+    "profunda"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "fao-1986-frutiferas-florestais-america-latina",
+     "local": "PDF p. 239, Talisia esculenta: sistema radicular profundo e bem desenvolvido"
+    },
+    {
+     "fonte_id": "frutiferas-boa-vista-embrapa-roraima-1998",
+     "local": "PDF p. 2, Tabela 1, linha Pitomba (Talisia esculenta), coluna Sistema Radicular: profundo"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 368, coluna PSR: profundo"
+    }
+   ],
+   "confianca": "confirmado",
+   "substituir": true,
+   "trecho": "Pitomba (Talisia esculenta) Até 12 7 x 7 a 10 x 10 Profundo Terra firme",
+   "nota": "O valor não muda: entra a segunda fonte e a confiança sobe. DÚVIDA: a tabela da Embrapa dá \"profundo\" para quase todas as frutíferas, até açaí e coco. Se o revisor achar fraca, fica uma_fonte.",
+   "revisao": "recusada",
+   "motivo": "O valor já está na ficha e continua valendo com uma_fonte; a proposta só subia a confiança. A tabela da Embrapa Roraima dá \"profundo\" para 29 das 37 frutíferas, até açaí, buriti e coco, sem descrever a raiz da pitombeira: não serve de segunda fonte."
+  },
+  {
+   "slug": "reseda-nacional",
+   "campo": "raiz_texto",
+   "valor": "Em pastos do Acre e de Rondônia, a Embrapa quase não viu raízes à mostra debaixo da copa das árvores adultas.",
+   "citacoes": [
+    {
+     "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+     "local": "PDF p. 221, Itaubarana-do-campo (Physocalymma scaberrimum): presença de raízes superficiais sob a copa muito baixa; p. 108, Tabela 6"
+    },
+    {
+     "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+     "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Presença de raízes superficiais sob a copa: muito baixa",
+   "nota": "É árvore de pasto, sem piso por perto, e a fonte não fala de calçada nem de dano: por isso não propus raiz. O guia não diz quantas árvores desta espécie foram vistas. REVISÃO: PDF p. 67, 74, 75, 108 e 221 conferidas. \"Muito baixa\" é a menor das cinco faixas, e na mesma tabela há árvores com raiz à mostra alta e muito alta: fala da espécie.",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "bom-nome",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Embrapa (Espécies Arbóreas v. 5) não descreve a raiz. Nada sobre a planta adulta."
+  },
+  {
+   "slug": "guamirim-branco",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só floras e listas, sem descrição da raiz."
+  },
+  {
+   "slug": "cambui",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só floras e listas, sem descrição da raiz."
+  },
+  {
+   "slug": "guamirim-de-folha-fina",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "guabiju",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. O inventário de Augusto Pestana (RS) tem 34 árvores, mas só dá o dano total da cidade. O de Lajeado (RS) não fala da raiz da espécie."
+  },
+  {
+   "slug": "cabeludinha",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nada sobre a raiz da planta adulta."
+  },
+  {
+   "slug": "camboim",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nada sobre a raiz da planta adulta."
+  },
+  {
+   "slug": "canela-de-veado",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum resultado sobre a raiz da espécie."
+  },
+  {
+   "slug": "reseda-nacional",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. O Guia Arbopasto (Embrapa 2012) só diz que quase não há raiz à mostra em pasto (foi para raiz_texto), sem falar de calçada."
+  },
+  {
+   "slug": "catanduva",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "jacaranda-rosa",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Embrapa (Espécies Arbóreas v. 5) não descreve a raiz. A ficha da Flora do IPÊ não abriu."
+  },
+  {
+   "slug": "quaresmeira-do-cerrado",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "quaresmeira-da-serra",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nada além do inventário de Cafeara (0 de 139), que a ficha já tem e é de uma cidade só."
+  },
+  {
+   "slug": "jabuticaba-branca",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nada pelo nome aceito nem pelos sinônimos P. aureana e Myrciaria aureana."
+  },
+  {
+   "slug": "araca",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Lidos GISD, CTAHR, Little e Skolmen e PIER: só broto de raiz. SelecTree dá grau pronto. Estudo de restinga (RBCS 2012) mede a raiz da vegetação toda. A lista da Flórida já foi recusada."
+  },
+  {
+   "slug": "grandiuva-d-anta",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só raiz de estaca (miniestaquia)."
+  },
+  {
+   "slug": "pau-terra-liso",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "casca-branca",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "barauna",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Embrapa (Circular Técnica 222 e Espécies Arbóreas v. 3) descreve só a raiz da muda."
+  },
+  {
+   "slug": "fedegoso-do-mato",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"moderado\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "pau-cigarra",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. SelecTree dá grau pronto. São Miguel do Iguaçu (PR) tem 20 árvores, sem dano por espécie. Raiz pivotante só em muda."
+  },
+  {
+   "slug": "quina-de-sao-paulo",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A ficha da Flora do IPÊ, que tem um campo para a raiz, não abriu."
+  },
+  {
+   "slug": "chicha",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"moderado\", que não decide sozinha. Dissertação da UnB (2004, PDF p. 19) cita xilopódio na espécie com base em Rizzini, mas o artigo de 1965 trata de plantas novas e não achei a espécie nele. A Embrapa (1998) viu o tubérculo só em mudas."
+  },
+  {
+   "slug": "rabo-de-cotia",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só o grau pronto do SelecTree e notícias."
+  },
+  {
+   "slug": "barbatimao",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Um estudo no Pantanal mede a raiz até 0,7 m, sem dizer o efeito. Nenhum texto descreve a forma da raiz adulta."
+  },
+  {
+   "slug": "cobrina",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. O inventário de Floresta (PR) tem uma árvore só. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "leiteiro-jasmim",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Publicações da Embrapa sobre invasoras de pasto (doc. 185 e 247) não descrevem a raiz da espécie."
+  },
+  {
+   "slug": "algodao-do-brejo",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nada além do inventário de João Pessoa (11 de 46), que a ficha já tem e fica perto da média."
+  },
+  {
+   "slug": "pitombeira",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. As fontes só dizem que a raiz é profunda. Nenhuma fala de calçada, muro ou cano."
+  },
+  {
+   "slug": "cacaui",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"moderado\", que não decide sozinha. Monografia de Cuatrecasas (NYBG) e três publicações da Embrapa sobre Theobroma não descrevem a raiz da espécie."
+  },
+  {
+   "slug": "taruma-preto",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Augusto Pestana (RS) tem 11 árvores, sem dano por espécie. Rodrigues (2004) só fala de broto de raiz. Embrapa (Espécies Arbóreas v. 2) não descreve a raiz."
+  },
+  {
+   "slug": "taruma-do-cerrado",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Embrapa Gado de Corte (Documentos 312, 2024, PDF p. 64) dá raiz à mostra \"muito baixa\", mas em árvores de 32 meses e igual para as 13 espécies."
+  },
+  {
+   "slug": "pau-de-tucano",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  },
+  {
+   "slug": "amor-dobrado",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só anatomia microscópica da raiz (PMC12694289)."
+  },
+  {
+   "slug": "pimenta-de-macaco",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Rodada2, biblioteca do projeto, Europe PMC e busca na web pelo nome científico com raiz, sistema radicular e calçada. A tabela do MMA 2026 diz \"profundo\", que não decide sozinha. Nenhum texto descreve a raiz adulta."
+  }
+ ],
+ "erros_vistos": []
+}

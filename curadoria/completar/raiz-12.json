@@ -1,0 +1,582 @@
+{
+  "propostas": [
+    {
+      "slug": "inga-do-brejo",
+      "campo": "raiz",
+      "valor": "precisa_de_espaco",
+      "citacoes": [
+        {
+          "fonte_id": "usda-sm39-inga-vera",
+          "local": "p. 2, \"Rooting Habit\": pouco se sabe; relatos de cafeicultores falam em raiz rasa e muito dividida"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "roots tend to be highly divided and shallow",
+      "nota": "DIVERGENTE: raiz — o USDA descreve raiz rasa (relato de cafeicultores de Porto Rico, e ele mesmo diz que se sabe pouco); as tabelas do MMA para GO/DF (PDF p. 356) e TO (PDF p. 461) dizem \"profundo\", mas não decidem sozinhas. Ficou o mais cauteloso. O lote raiz-02 deixou sem decisão. Pergunta: relato de cafeicultor basta para \"descreve raiz superficial em árvore\"? Se não bastar, recusar este campo e manter só o raiz_texto. A planta de Porto Rico é Inga vera; a do Brasil é a subsp. affinis.",
+      "revisao": "recusada",
+      "motivo": "A própria fonte diz que se sabe pouco sobre a raiz e só repassa relatos de cafeicultores que \"sugerem\" raiz rasa. O lote raiz-02 já tinha lido esta mesma fonte e deixado sem decisão; não há fonte nova. O fato foi para o raiz_texto."
+    },
+    {
+      "slug": "inga-do-brejo",
+      "campo": "raiz_texto",
+      "valor": "Pouco se sabe sobre a raiz. Em Porto Rico, quem planta café conta que ela costuma ser rasa e muito dividida.",
+      "citacoes": [
+        {
+          "fonte_id": "usda-sm39-inga-vera",
+          "local": "p. 2, \"Rooting Habit\" (Porto Rico): pouco se sabe; relatos de cafeicultores sugerem raiz rasa e muito dividida"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "roots tend to be highly divided and shallow",
+      "nota": "Sem raiz_tipo: relato fraco para `superficial`.",
+      "revisao": "corrigida",
+      "motivo": "Faltava dizer que a própria fonte sabe pouco. Saiu a tabela do Ministério: ela dá \"profundo\" em quase todas as árvores e não fala desta em especial."
+    },
+    {
+      "slug": "erva-mate",
+      "campo": "raiz_tipo",
+      "valor": [
+        "pivotante"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "una-jica-2019-guia-yerba-mate",
+          "local": "PDF p. 19 (impressa 17), descrição da planta: raiz pivotante, com raízes secundárias que descem no mesmo sentido (Paraguai)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "La raíz de color marrón es de tipo pivotante",
+      "nota": "Está na descrição da planta, junto de folha e flor, não na parte de mudas.",
+      "revisao": "corrigida",
+      "motivo": "Valor certo, na descrição da planta. Faltava dizer o lugar na citação."
+    },
+    {
+      "slug": "erva-mate",
+      "campo": "raiz_texto",
+      "valor": "Tem uma raiz principal que desce. Cerca de 80% das raízes ficam nos primeiros 45 cm do solo. Por isso, a planta não aguenta terra compactada, pedregosa ou encharcada.",
+      "citacoes": [
+        {
+          "fonte_id": "una-jica-2019-guia-yerba-mate",
+          "local": "PDF p. 19 (impressa 17), descrição da planta: raiz pivotante, com raízes secundárias que descem no mesmo sentido (Paraguai)"
+        },
+        {
+          "fonte_id": "medrado-2000-implantacao-ervais-ct41",
+          "local": "PDF p. 8: não suporta solo compactado, pedregoso ou encharcado, porque cerca de 80% das raízes ficam na camada de cima, até 45 cm"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "cerca de 80% do seu sistema radicular se concentra na camada superior do solo",
+      "nota": "Cada fonte sustenta uma parte. A Embrapa não chama a raiz de superficial, mede lavoura e não fala de piso: não basta para raiz_tipo `superficial` nem para `raiz`.",
+      "revisao": "corrigida",
+      "motivo": "\"Raízes laterais\" não está na fonte, que fala de raízes secundárias que também descem. Entrou o que a Embrapa conclui para quem planta."
+    },
+    {
+      "slug": "cagaiteira",
+      "campo": "raiz_tipo",
+      "valor": [
+        "pivotante"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "silva-2020-eugenia-rebrota-cerrado",
+          "local": "seção \"Belowground systems anatomy\" e Fig. 4: eixo lenhoso com raiz axial grossa na parte de baixo, até 1 m"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "thickened axial root that can reach up to 1 m deep",
+      "nota": "Plantas que rebrotavam em área de Cerrado depois do corte de pinheiros e fogo; não são mudas. Três indivíduos na anatomia. A fonte chama o conjunto de sóbole (caule lenhoso debaixo da terra que solta brotos). Pergunta: cabe também `rizoma`? Não pus: a fonte descreve planta que rebrota, e não achei o mesmo dito de árvore plantada. REVISÃO: conferido no artigo. A raiz é de planta que já estava no lugar e rebrotou, não de muda. `rizoma` fica fora: o artigo descreve um eixo que desce, e o caule que se espalha só aparece na frase que junta as duas espécies.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "cagaiteira",
+      "campo": "raiz_texto",
+      "valor": "No Cerrado, plantas que rebrotaram depois do fogo tinham uma raiz principal grossa, de até 1 m de fundo. Acima dela, ainda debaixo da terra, havia um caule que solta brotos.",
+      "citacoes": [
+        {
+          "fonte_id": "silva-2020-eugenia-rebrota-cerrado",
+          "local": "seção \"Belowground systems anatomy\" e Fig. 4"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "thickened axial root that can reach up to 1 m deep",
+      "nota": "Nada sobre calçada.",
+      "revisao": "corrigida",
+      "motivo": "\"Depois de corte e fogo\" dava a entender que a cagaiteira tinha sido cortada. O corte foi do plantio de pinheiros que havia ali; ela rebrotou depois do fogo."
+    },
+    {
+      "slug": "espinheira-santa",
+      "campo": "raiz_tipo",
+      "valor": [
+        "superficial"
+      ],
+      "citacoes": [
+        {
+          "fonte_id": "radomski-2004-ecologia-espinheira-santa",
+          "local": "PDF p. 6: em plantas na natureza, as raízes se concentram até 20 cm de fundo"
+        },
+        {
+          "fonte_id": "espinheira-santa-emater-embrapa-2009",
+          "local": "PDF p. 19 (impressa 20), consórcio: distância da lavoura para não ferir as raízes superficiais"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "percebe-se uma concentração de raízes com até 20 cm de profundidade no solo",
+      "nota": "M. I. Radomski assina as duas: vale uma fonte só. Responde à dúvida do lote embrapa-02: a Embrapa Documentos 177 só compara com o amendoim-forrageiro, não diz que a dela é funda. Arbusto: raiz rasa não decide `raiz`. O raiz_texto está proposto no embrapa-02; sugiro somar lá \"Na natureza, a maior parte das raízes fica nos primeiros 20 cm do solo\". REVISÃO: as duas páginas conferidas. A Embrapa (Documentos 177, PDF p. 22) só diz que a raiz do amendoim-forrageiro é mais rasa; não contradiz.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "baruzeiro",
+      "campo": "raiz_texto",
+      "valor": "No Pantanal, onde a água do solo fica perto da superfície, a raiz de uma árvore de 9 m desceu só 1 m e foi até 5 m para os lados.",
+      "citacoes": [
+        {
+          "fonte_id": "salis-2014-raizes-pantanal",
+          "local": "Tabela 1, PDF p. 4 (impressa 381), Dipteryx alata: 1 árvore de 9,3 m, raiz a 1,0 m de fundo e lateral de até 5,0 m; desenho na Fig. 2e"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Dipteryx alata Vogel (1), ST 30 9.3 1.0 5.0",
+      "nota": "Uma árvore só, arrancada com trator e medida. A fonte diz que ali o lençol de água limita a fundura. A ficha já traz raiz_tipo `profunda` (ícone de Campo Grande e tabela do MMA). Pergunta: isso conta como fonte que discorda e tira o `profunda`? REVISÃO: conferido na Tabela 1. Não derruba `profunda` da ficha: o próprio estudo atribui a pouca fundura à água do solo.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "boca-de-sapo",
+      "campo": "raiz_texto",
+      "valor": "Em Montes Claros (MG), um estudo de 2014 viu rachadura ou marca de raiz na calçada, em média até uns 4 m do tronco. Ele não diz em quantas árvores.",
+      "citacoes": [
+        {
+          "fonte_id": "veloso-2014-montes-claros",
+          "local": "PDF p. 12 (impressa 129), Tabela 3, coluna TRP: 4,3 ± 4,1 m; definição da medida no método"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Jacaranda brasiliana … TRP (m) 4,3 ± 4,1",
+      "nota": "A Tabela 1 (PDF p. 7, vista na imagem) dá 14 árvores: 1 em calçada de bairro e 13 em praças; a comparação de rachaduras só fala dos bairros. Pode ser uma árvore só. Por isso não propus `raiz`. Pergunta: conta como caso com lugar, ou é melhor recusar até o texto?",
+      "revisao": "recusada",
+      "motivo": "Só uma árvore da espécie estava em calçada de bairro; as outras 13 estavam em praças, onde a rachadura não foi medida. A medida ainda junta rachadura e marca de raiz. É no máximo uma árvore, e a regra não aceita."
+    },
+    {
+      "slug": "carobinha",
+      "campo": "raiz_texto",
+      "valor": "Em ruas de Curitiba, nenhuma das poucas árvores avaliadas tinha raiz à mostra, mesmo em canteiro bem pequeno. Eram árvores baixas, de 4,5 m em média.",
+      "citacoes": [
+        {
+          "fonte_id": "biondi-leal-2009-ruas-curitiba",
+          "local": "PDF p. 13 e Tabelas 1 a 3, PDF p. 15 e 16: 100% sem raiz exposta; altura média de 4,45 m; área livre média de 0,27 m²"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "100% das árvores apresentaram raiz pivotante",
+      "nota": "A Tabela 2 usa \"pivotante\" como o contrário de \"raiz exposta\" (as linhas somam 100%): é o que se vê por cima, não escavação. Por isso não propus raiz_tipo. São de 3 a 5 árvores (as porcentagens indicam 5).",
+      "revisao": "corrigida",
+      "motivo": "Bate com a fonte, mas faltava dizer que as árvores eram baixas, o que muda a leitura."
+    },
+    {
+      "slug": "mangabeira",
+      "campo": "raiz_texto",
+      "valor": "A Embrapa pede água do solo a pelo menos 3 m de fundo, para a raiz poder descer. Planta feita de pedaço de raiz tem raízes finas, em menor volume, e tomba mais do que a que nasceu de semente.",
+      "citacoes": [
+        {
+          "fonte_id": "vieira-neto-2001-mangabeira-ct20",
+          "local": "PDF p. 9 (lençol de água a 3 m ou mais) e p. 10 (planta de pedaço de raiz)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "o sistema radicular poderá se desenvolver em profundidade",
+      "nota": "Não diz que a raiz é funda, só que precisa poder descer: sem raiz_tipo. Um artigo da revista da UFG (PAT, 2005) fala do assunto, mas o robots.txt do site barra; não usei. REVISÃO: as duas páginas conferidas.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "rosa-do-campo",
+      "campo": "raiz_texto",
+      "valor": "Algumas plantas têm debaixo da terra uma parte grossa e lenhosa, o xilopódio. Outras não têm.",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil-2020-calophyllaceae",
+          "local": "p. 104, descrição de Kielmeyera rubriflora, campo Raiz: com ou sem xilopódio"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "Raiz: tipo raiz(es) não xilopódio/xilopódio",
+      "nota": "Varia de planta para planta: por isso não propus raiz_tipo `tuberosa`. REVISÃO: p. 104 conferida na cópia do acervo; o campo varia de espécie para espécie na monografia, não é texto do gênero. Em arbusto sem `raiz`, o site ainda não mostra este texto.",
+      "revisao": "aprovada"
+    },
+    {
+      "slug": "canela-de-velho",
+      "campo": "raiz_texto",
+      "valor": "As raízes são parecidas entre si, sem uma principal no meio.",
+      "citacoes": [
+        {
+          "fonte_id": "rezende-2021-germinacao-miconia-albicans",
+          "local": "PDF p. 65 (impressa 57), citando Monteiro et al. 2006"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "suas raízes são homogêneas e sem um pivô central",
+      "nota": "A dissertação cita Monteiro et al. 2006, que não abriu. \"Homogêneas e sem pivô central\" não diz que são muitas e finas: não basta para raiz_tipo `fasciculada`. Em arbusto sem `raiz`, o site ainda não mostra este texto.",
+      "revisao": "corrigida",
+      "motivo": "A dissertação não diz que a raiz é rasa: isso era dedução. Sem ela, não há discordância a contar; e a tabela do Ministério dá \"profundo\" em quase todas."
+    },
+    {
+      "slug": "brasa-apagada",
+      "campo": "raiz_texto",
+      "valor": "Segundo o Serviço Florestal dos Estados Unidos, as raízes correm para os lados e soltam ramos que descem.",
+      "citacoes": [
+        {
+          "fonte_id": "francis-2004-hibiscus-pernambucensis",
+          "local": "p. 477 (PDF p. 487), capítulo Miconia prasina, General Description: raízes laterais com ramos que descem (Estados Unidos; não diz o lugar)"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "trecho": "lateral root system with sinkers and a moderate amount of fine roots",
+      "nota": "Não cabe em nenhum raiz_tipo da lista. Um TCC da UFPE (2021, PDF p. 78) repete \"profunda\" de um trabalho que não achei: não usei.",
+      "revisao": "corrigida",
+      "motivo": "O livro não diz onde a raiz foi vista: \"em Porto Rico\" era dedução. A quantidade \"média\" de raízes finas não ajuda quem planta."
+    }
+  ],
+  "nao_achado": [
+    {
+      "slug": "trapia",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada."
+    },
+    {
+      "slug": "sangra-dagua",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Embrapa (Espécies Arbóreas, v. 5) não descreve a raiz adulta; três buscas na web, nada."
+    },
+    {
+      "slug": "sambaiba",
+      "campos": [
+        "raiz"
+      ],
+      "onde": "Só medidas de fundura e largura (já no raiz_texto; ver erros_vistos). Nenhuma fonte fala de calçada, muro ou cano."
+    },
+    {
+      "slug": "ipe-verde",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Fora isso, só raiz de muda e textos sobre o gênero Tabebuia."
+    },
+    {
+      "slug": "jacaranda-da-bahia",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Itajubá (MG, 2015): 1 árvore com dano entre 4, amostra pequena demais. Raiz pivotante só em trecho de muda (Embrapa, v. 1)."
+    },
+    {
+      "slug": "tingui-preto",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada sobre raiz. O manual técnico de São Paulo só a lista para calçada, sem falar de raiz."
+    },
+    {
+      "slug": "baruzeiro",
+      "campos": [
+        "raiz"
+      ],
+      "onde": "Embrapa (Circular Técnica 83 e capítulo Baru) só fala de raiz de muda; Campo Grande é ícone, sem medida; Salis et al. 2014 mediu uma árvore, sem falar de piso."
+    },
+    {
+      "slug": "vassoura-vermelha",
+      "campos": [
+        "raiz",
+        "raiz_texto"
+      ],
+      "onde": "Bogotá (2010) diz raiz funda e que não invade, sem falar de calçada; a ficha da Flórida (FPS181) é para canteiro de estacionamento. A ficha do USDA (fs_dovi.pdf) não abriu."
+    },
+    {
+      "slug": "tamboril-do-cerrado",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada da espécie."
+    },
+    {
+      "slug": "cocao",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Alonso e Machado 2007 descrevem Erythroxylum nanum, que a Flora põe como sinônimo: arbustinho de raiz funda. O artigo não abriu e a forma é outra. Pergunta: valeria para o cocão?"
+    },
+    {
+      "slug": "canudo-de-pito",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Bogotá (2010, PDF p. 373) diz raiz grande e profunda, mas de Escallonia floribunda, que lá deve ser outra planta (o lote raiz-06 já a deixou fora). O SelecTree é grau pronto."
+    },
+    {
+      "slug": "pau-de-cutia",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Embrapa (v. 5) só fala de raiz de muda; Lajeado (RS, 2005) recomenda para rua sem falar de raiz."
+    },
+    {
+      "slug": "ameixa-da-mata",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: só estudos de semente e muda."
+    },
+    {
+      "slug": "cagaiteira",
+      "campos": [
+        "raiz"
+      ],
+      "onde": "Embrapa, ESALQ e web: nada sobre calçada, muro ou cano. A forma da raiz está nas propostas."
+    },
+    {
+      "slug": "cerejeira-do-rio-grande",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só imprensa e lojas falam da raiz. Lajeado (RS, 2005) recomenda para paisagismo sem falar de raiz."
+    },
+    {
+      "slug": "uvaia",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Socorro (SP): nenhum dano em 12 árvores, com 0,8 esperado; amostra pequena. O resto é imprensa."
+    },
+    {
+      "slug": "bacupari",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Flora do Brasil 2020 (Clusiaceae, p. 138) diz raiz pivotante, com texto igual nas 7 espécies de Garcinia. Pergunta: vale como raiz_tipo da espécie ou é regra do gênero?"
+    },
+    {
+      "slug": "jeniparana",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "O Jardim Botânico de Nova York só diz que o tronco não tem sapopema; o resto é raiz de muda."
+    },
+    {
+      "slug": "mangabeira",
+      "campos": [
+        "raiz",
+        "raiz_tipo"
+      ],
+      "onde": "Embrapa (Circular Técnica 20 e outra) fala da raiz no cultivo, sem falar de calçada, muro ou cano."
+    },
+    {
+      "slug": "ipe-amarelo-do-brejo",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Lajeado (RS, 2005) recomenda para rua sem falar de raiz; o levantamento de Juquiá não dá o dano por espécie."
+    },
+    {
+      "slug": "janaguba",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. O resto é raiz de muda."
+    },
+    {
+      "slug": "tiborna-do-cerrado",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. O resto é raiz de muda."
+    },
+    {
+      "slug": "jatoba-do-cerrado",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Plantas para o Futuro (Centro-Oeste, p. 253) só fala de raiz de muda."
+    },
+    {
+      "slug": "erva-mate",
+      "campos": [
+        "raiz"
+      ],
+      "onde": "A guia do Paraguai e a Circular Técnica 41 da Embrapa descrevem a raiz, sem falar de calçada, muro ou cano."
+    },
+    {
+      "slug": "inga-feijao",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Colorado (RS) tem 102 árvores na rua e Lajeado (RS), 48, mas nenhum dos dois dá o dano por espécie. O site Ipê Flora não abriu."
+    },
+    {
+      "slug": "inga-do-brejo",
+      "campos": [
+        "raiz_tipo"
+      ],
+      "onde": "As fontes discordam sobre a fundura (ver raiz_texto)."
+    },
+    {
+      "slug": "boca-de-sapo",
+      "campos": [
+        "raiz",
+        "raiz_tipo"
+      ],
+      "onde": "Montes Claros (MG, 2014) mede a rachadura, mas não diz quantas árvores racharam; pode ser uma só. Aracruz diz pivotante para quase toda a lista."
+    },
+    {
+      "slug": "caroba",
+      "campos": [
+        "raiz",
+        "raiz_texto"
+      ],
+      "onde": "Campo Grande é ícone, sem medida; o resto é lista do gênero."
+    },
+    {
+      "slug": "carobao",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Embrapa (v. 1) não descreve a raiz; o trabalho do CONTECC 2024 também não; a lista australiana é do gênero."
+    },
+    {
+      "slug": "carobinha",
+      "campos": [
+        "raiz",
+        "raiz_tipo"
+      ],
+      "onde": "Curitiba (2009) avaliou de 3 a 5 árvores, sem raiz à mostra: amostra pequena. O site Ipê Flora não abriu."
+    },
+    {
+      "slug": "rosa-do-campo",
+      "campos": [
+        "raiz",
+        "raiz_tipo"
+      ],
+      "onde": "A Flora só diz se há xilopódio; nada sobre calçada, muro ou cano."
+    },
+    {
+      "slug": "baga-de-jaboti",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada da espécie."
+    },
+    {
+      "slug": "chapadinha",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada da espécie."
+    },
+    {
+      "slug": "perobinha-do-campo",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Só a tabela da Coletânea do MMA, que não decide sozinha. Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada da espécie."
+    },
+    {
+      "slug": "chupa-ferro",
+      "campos": [
+        "raiz",
+        "raiz_tipo",
+        "raiz_texto"
+      ],
+      "onde": "Acervo local, biblioteca e busca na web pelo nome científico e sinônimos, com raiz, sistema radicular e calçada: nada sobre raiz."
+    },
+    {
+      "slug": "canela-de-velho",
+      "campos": [
+        "raiz",
+        "raiz_tipo"
+      ],
+      "onde": "Dissertação da UFU descreve a raiz sem falar de piso. Os artigos sobre a raiz no Cerrado estão em sites que barram robôs: não usei."
+    },
+    {
+      "slug": "brasa-apagada",
+      "campos": [
+        "raiz",
+        "raiz_tipo"
+      ],
+      "onde": "USDA descreve a raiz sem falar de piso; TCC da UFPE repete \"profunda\" de trabalho que não achei."
+    },
+    {
+      "slug": "espinheira-santa",
+      "campos": [
+        "raiz"
+      ],
+      "onde": "Embrapa e Ibama falam de raiz rasa em arbusto, que não decide; nada sobre calçada, muro ou cano."
+    }
+  ],
+  "erros_vistos": [
+    {
+      "slug": "sambaiba",
+      "campo": "raiz_texto",
+      "problema": "Falta a única medida do Brasil. Ela também é rasa, como a do Suriname. Pergunta: com duas medidas rasas, o raiz_tipo `profunda` deve sair, pela regra das fontes que discordam?",
+      "fonte": "salis-2014-raizes-pantanal",
+      "valor": "Na Venezuela, as raízes de uma árvore de 6 m de altura desceram 6 m e foram até 20 m para os lados. No Suriname, foram 27 m para os lados e só 1,5 m de fundo. No Pantanal, onde a água do solo fica perto da superfície, dez árvores tinham raízes de uns 80 cm de fundo e até 4 m para os lados.",
+      "citacoes": [
+        {
+          "fonte_id": "rsip-tumber-davila-2023",
+          "local": "arquivo hf426-01-rsip.csv, linhas ID 764 (Venezuela: fundo 6 m, raio lateral 20 m, altura 6 m) e ID 2145 (Suriname: fundo 1,5 m, raio lateral 27 m)"
+        },
+        {
+          "fonte_id": "salis-2014-raizes-pantanal",
+          "local": "Tabela 1, PDF p. 4 (impressa 381), Curatella americana: 10 árvores, fundo médio 0,8 ± 0,3 m, laterais de 1,1 a 4,0 m"
+        }
+      ],
+      "confianca": "uma_fonte",
+      "confere": true
+    }
+  ]
+}

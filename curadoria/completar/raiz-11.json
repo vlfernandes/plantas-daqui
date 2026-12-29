@@ -1,0 +1,534 @@
+{
+ "propostas": [
+  {
+   "slug": "chal-chal",
+   "campo": "raiz",
+   "valor": "comportada",
+   "citacoes": [
+    {
+     "fonte_id": "biondi-leal-2010-chal-chal-curitiba",
+     "local": "PDF p. 4 (impressa 161), citando Sanchotene 1989: pela natureza da raiz, entre outros motivos, a espécie é recomendada para calçada e canteiro central"
+    },
+    {
+     "fonte_id": "biondi-leal-cobalchini-2007-chal-chal",
+     "local": "PDF p. 3 (impressa 439): a mesma frase, do mesmo grupo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A natureza do sistema radicial [...] permitem que se recomende o seu plantio em calçadas e canteiros centrais de avenidas",
+   "nota": "DÚVIDA: a fonte usa a raiz como motivo para indicar a calçada, mas não escreve \"não danifica\". Os dois artigos são do mesmo grupo e repetem Sanchotene (1989), que não li: contam como uma fonte. Curitiba 2026 tem 38 árvores e não dá o dano da espécie.",
+   "revisao": "recusada",
+   "motivo": "A regra pede que a fonte diga que a raiz não danifica ou não é agressiva, e isso não está escrito: a frase só usa \"a natureza do sistema radicial\" como um dos motivos para indicar calçada. O resto é dedução. As duas citações são do mesmo grupo e repetem a mesma frase de Sanchotene (1989): uma fonte só. O fato foi para o raiz_texto."
+  },
+  {
+   "slug": "chal-chal",
+   "campo": "raiz_texto",
+   "valor": "As raízes são ramificadas e de força média. Um estudo de Curitiba põe a raiz entre os motivos para indicar esta árvore para calçadas.",
+   "citacoes": [
+    {
+     "fonte_id": "guizzo-jasper-2005-lajeado",
+     "local": "PDF p. 10 (impressa 203), espécie 31, Estrutura: raízes semivigorosas e ramificadas"
+    },
+    {
+     "fonte_id": "biondi-leal-2010-chal-chal-curitiba",
+     "local": "PDF p. 4 (impressa 161), citando Sanchotene 1989: a natureza da raiz, a tolerância à luz e à sombra e o porte permitem recomendar calçadas e canteiros centrais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Raízes semivigorosas e ramificadas",
+   "nota": "\"Semivigorosas\" virou \"de força média\". A tabela do manual de Aracruz diz pivotante para 16 de 18 espécies e não entrou no raiz_tipo.",
+   "revisao": "corrigida",
+   "motivo": "Lajeado recomenda a árvore por causa dos frutos para as aves, e o texto dava a entender que era pela raiz. Entrou o que Curitiba diz da raiz."
+  },
+  {
+   "slug": "pau-branco",
+   "campo": "raiz_texto",
+   "valor": "As fontes não combinam. A Embrapa diz que as raízes vão para os lados. Uma tese da Universidade Federal do Ceará diz o mesmo, mas também fala em raízes longas e fundas, que não levantam a calçada.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-doc96-campanha-2010",
+     "local": "PDF p. 22, Pau Branco, Características da planta: sistema radicular lateral"
+    },
+    {
+     "fonte_id": "girao-2022-ufc-pau-branco",
+     "local": "PDF p. 47: sistema radicular lateral; PDF p. 51: raízes longas e profundas, que evitam o levantamento de calçadas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "raízes longas e profundas, evitando o levantamento e a obstrução de asfaltos, calçadas e redes de saneamento",
+   "nota": "DIVERGENTE: lateral (Embrapa e tese, p. 47) e profunda (tese, p. 51). A frase da p. 51 vem logo depois de citar o manual de Fortaleza e pode ser exigência geral dele, não observação da árvore. Por isso não propus raiz.",
+   "revisao": "corrigida",
+   "motivo": "Conta os dois lados e bate com as fontes; só saiu \"em outra página\", que não diz nada a quem lê. Conferido: o manual de Fortaleza (2020, PDF p. 66) pede raiz funda para qualquer árvore de calçada, e a frase da tese parece vir daí. Por isso não sustenta raiz comportada."
+  },
+  {
+   "slug": "louro-pardo",
+   "campo": "raiz_texto",
+   "valor": "Na árvore adulta, a base do tronco engrossa e pode ficar um pouco em forma de tábua. Em certas condições, raízes rasas soltam brotos, que podem formar um grupo de árvores.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 650, Tronco: base reforçada nas árvores adultas; PDF p. 654: brotações de raízes superficiais, que chegam a formar povoamentos"
+    },
+    {
+     "fonte_id": "plantas-futuro-sul",
+     "local": "PDF p. 453: tronco com base um pouco tabular"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tronco cilíndrico, retilíneo, com base um pouco tabular",
+   "nota": "DÚVIDA: \"base um pouco tabular\" fala do tronco, não da raiz; não propus raiz nem raiz_tipo por ela. A raiz pivotante (Embrapa v. 1, PDF p. 653) está no trecho de mudas. As tabelas do MMA 2026 dizem \"profundo\" e não decidem sozinhas. REVISÃO: \"base um pouco tabular\" descreve o tronco, com \"um pouco\", e não fala em raiz nem em sapopema; a Embrapa (v. 1) só diz base reforçada. Não basta para raiz_tipo tabular nem para raiz.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guacatonga",
+   "campo": "raiz_texto",
+   "valor": "A Embrapa fala em raízes fundas. Em solo de barro, segundo o Serviço Florestal dos Estados Unidos, a planta se firma com raízes compridas para os lados.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-cortinamento-etes-2017",
+     "local": "PDF p. 39: raízes profundas"
+    },
+    {
+     "fonte_id": "francis-2004-hibiscus-pernambucensis",
+     "local": "p. 151 (PDF p. 161), Casearia sylvestris: raízes laterais extensas em solo argiloso"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "On clay soils, the plant relies for absorption and support on extensive lateral roots",
+   "nota": "Trechos lidos pela varredura (rodada2). Não consegui reabrir o livro de Francis: o site do Serviço Florestal dos EUA não respondeu. Nenhuma fonte fala de dano.",
+   "revisao": "corrigida",
+   "motivo": "Saiu a medida do Pantanal: é uma árvore só, de 5 m, em lugar onde a água do solo limita a raiz (Salis et al. 2014, Tabela 1). Francis conferido na cópia do livro baixada antes; o site não respondeu."
+  },
+  {
+   "slug": "cambroe",
+   "campo": "raiz_texto",
+   "valor": "Tem uma raiz principal forte, raízes mais finas para os lados e muitas raízes finas perto da superfície.",
+   "citacoes": [
+    {
+     "fonte_id": "francis-2004-hibiscus-pernambucensis",
+     "local": "p. 149 (PDF p. 159), Casearia decandra"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "supported by a strong taproot, somewhat finer lateral roots, and abundant near-surface fine roots",
+   "nota": "Mesmo trecho do raiz_tipo já aprovado (raiz-04). REVISÃO: trecho conferido na cópia do livro baixada antes (PDF p. 159); o site não respondeu. Raiz fina perto da superfície não é a raiz rasa da regra.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "guanandi",
+   "campo": "raiz_texto",
+   "valor": "Um catálogo de El Salvador diz que a raiz principal desce e que as raízes dos lados são curtas.",
+   "citacoes": [
+    {
+     "fonte_id": "opamss-2020-catalogo-especies",
+     "local": "PDF p. 64, Raíz: pivotante, com laterais curtas (San Salvador, El Salvador)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Raíz: Pivotante con raíces laterales cortas",
+   "nota": "O \"Roots: not a problem\" da Flórida já foi retirado e não foi usado.",
+   "revisao": "corrigida",
+   "motivo": "A parte da base do tronco saiu. As fichas do México e do ICRAF juntam esta árvore com Calophyllum antillanum, das Antilhas, a mesma dúvida que já tirou a fonte da Flórida; e saliência de até 20 cm não muda nada para quem planta."
+  },
+  {
+   "slug": "guanandi",
+   "campo": "raiz_tipo",
+   "valor": [
+    "pivotante"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "opamss-2020-catalogo-especies",
+     "local": "PDF p. 64, Raíz: pivotante, com laterais curtas (San Salvador, El Salvador)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Raíz: Pivotante con raíces laterales cortas",
+   "nota": "Ficha de árvore adulta, para área aberta. A tabela do MMA 2026 (Norte, PDF p. 456) diz \"profundo\", mas não decide sozinha: ficou fora.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo: órgão público, nomeia a espécie, descreve a árvore adulta, e o catálogo varia de planta para planta (há superficiais e profundas). Faltava dizer o lugar na citação."
+  },
+  {
+   "slug": "mororo",
+   "campo": "raiz_texto",
+   "valor": "As raízes vão para os lados e ajudam a segurar a terra contra a erosão.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-doc96-campanha-2010",
+     "local": "PDF p. 22, fim do verbete Mororó, que começa na PDF p. 21: sistema radicular lateral ajuda no controle da erosão"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "O sistema radicular lateral ajuda no controle à erosão",
+   "nota": "As duas fontes são da Embrapa. A varredura não tinha pego este trecho: ele vira a página e fica colado no título do pau-branco. \"Lateral\" não quer dizer rasa.",
+   "revisao": "corrigida",
+   "motivo": "Saiu a frase dos brotos: a Embrapa (v. 4) fala de fazer estacas com brotos de raiz, na parte de propagação, não que a planta se espalhe assim. Fica o que ajuda quem planta."
+  },
+  {
+   "slug": "sucupira-preta",
+   "campo": "raiz_texto",
+   "valor": "Em uma medição no Pantanal, as raízes chegaram a 1 m de fundura.",
+   "citacoes": [
+    {
+     "fonte_id": "rsip-tumber-davila-2023",
+     "local": "arquivo hf426-01-rsip.csv, linha ID 4727: profundidade máxima de 1 m, Nhecolândia, Pantanal (Salis et al. 2014)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "ID 4727: Bowdichia virgilioides Kunth, Dr 1",
+   "nota": "A base não diz a idade da árvore. O raiz_tipo da ficha já diz profunda (Boa Vista). A batata na raiz (Embrapa v. 2, PDF p. 514) está no trecho de mudas.",
+   "revisao": "recusada",
+   "motivo": "A medida é de uma árvore só, nova (3,6 m de altura), em lugar onde a água do solo limita a raiz (Salis et al. 2014, Tabela 1 e p. 381). Daria a ideia errada de que a raiz é rasa e não ajuda quem planta."
+  },
+  {
+   "slug": "embauba",
+   "campo": "raiz_texto",
+   "valor": "Solta raízes-escora, que saem do tronco e o apoiam. No Pantanal, onde a água do solo fica perto da superfície, as raízes de uma árvore de 11 m desceram 1,2 m e foram até 8 m para os lados.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v2",
+     "local": "PDF p. 212, Tronco: raízes-escora"
+    },
+    {
+     "fonte_id": "salis-2014-raizes-pantanal",
+     "local": "Tabela 1, PDF p. 4 (impressa 381), Cecropia pachystachya: 1 árvore de 11,1 m, raiz a 1,2 m de fundo e lateral de até 8,0 m; a água do solo limita a fundura (mesma página)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "apresenta raízes-escora",
+   "nota": "Nenhuma fonte fala de dano a calçada.",
+   "revisao": "corrigida",
+   "motivo": "Só a fundura não ajudava. Aberto o estudo original, que a base RSIP resume: é uma árvore só, a raiz foi longe para os lados, e a água do solo limita a fundura ali."
+  },
+  {
+   "slug": "orelha-de-burro",
+   "campo": "raiz_texto",
+   "valor": "Solta raízes-escora, fora do chão, parecidas com as das árvores de mangue.",
+   "citacoes": [
+    {
+     "fonte_id": "salvador-manual-arborizacao-2018",
+     "local": "p. 100: raízes aéreas do tipo escora, parecidas com as de árvores de mangue"
+    },
+    {
+     "fonte_id": "useful-tropical-plants-clusia-nemorosa",
+     "local": "página da espécie, cita van Roosmalen 1985: raízes-escora"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Árvore ou arbusto com raízes aéreas do tipo escora",
+   "nota": "Mesmo trecho do raiz_tipo já aprovado (raiz-05); não reabri as páginas. Nenhuma fonte fala de dano a calçada.",
+   "revisao": "recusada",
+   "motivo": "Fontes conferidas (Salvador, p. 100, em cópia baixada antes; Useful Tropical Plants, na cópia do acervo). Mas o texto repete o alerta já publicado na ficha: \"Solta raízes aéreas que servem de escora, como as das árvores de mangue.\""
+  },
+  {
+   "slug": "copaiba",
+   "campo": "raiz_texto",
+   "valor": "Depois do corte, rebrota do toco e também das raízes.",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-arboreas-v1",
+     "local": "PDF p. 404, Características Silviculturais: brota da touça e de raízes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Brota da touça após corte, bem como de raízes",
+   "nota": "Broto de raiz não é dano a piso. As outras falas de raiz da mesma ficha são de mudas.",
+   "revisao": "recusada",
+   "motivo": "Bate com a fonte, mas só diz que rebrota depois do corte. Não conta como é a raiz nem ajuda a escolher o lugar."
+  },
+  {
+   "slug": "araticum-do-mato",
+   "campo": "raiz_texto",
+   "valor": "Em uma mata queimada de Campinas (SP), as raízes soltaram brotos, que viraram troncos novos.",
+   "citacoes": [
+    {
+     "fonte_id": "rodrigues-2004-brota-raiz",
+     "local": "Tabela 1, PDF p. 4: Rollinia sylvatica, sinônimo de Annona sylvatica, na lista das que brotaram da raiz depois do fogo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tree species that sprouted from root buds",
+   "nota": "Trecho lido pela varredura (medidas-e-forma.json); não reabri o artigo. Broto de raiz não é dano a piso.",
+   "revisao": "recusada",
+   "motivo": "Bate com a fonte (artigo conferido), mas repete o alerta já publicado: \"Solta brotos pelas raízes a alguma distância da árvore\"."
+  },
+  {
+   "slug": "quina-quina",
+   "campo": "raiz_texto",
+   "valor": "Em uma mata queimada de Campinas (SP), as raízes soltaram brotos, que viraram troncos novos.",
+   "citacoes": [
+    {
+     "fonte_id": "rodrigues-2004-brota-raiz",
+     "local": "Tabela 1, PDF p. 4: Coutarea hexandra, na lista das que brotaram da raiz depois do fogo"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tree species that sprouted from root buds",
+   "nota": "Trecho lido pela varredura (medidas-e-forma.json); não reabri o artigo. Broto de raiz não é dano a piso.",
+   "revisao": "recusada",
+   "motivo": "Bate com a fonte (Tabela 1 conferida), mas só diz que brotou depois de um incêndio, sem distância nem frequência. Não ajuda quem planta."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "tamanqueiro",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Goulart 2012 (Cerne) só descreve a madeira da raiz. Nada sobre forma da raiz ou calçada."
+  },
+  {
+   "slug": "fruta-de-papagaio-do-cerrado",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só a tabela do MMA 2026 (\"profundo\"), que não decide sozinha."
+  },
+  {
+   "slug": "marmelada-de-bezerro",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nada além do raiz_texto que a ficha já tem (FAO 1986). Nenhuma fonte fala de calçada."
+  },
+  {
+   "slug": "lixeira",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie adulta."
+  },
+  {
+   "slug": "angelim-doce",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Flora do Brasil (Andira, p. 14) só diz que não há sapopema; a tabela do MMA 2026 não decide sozinha. Capítulo da Embrapa (v. 4) sem raiz da adulta."
+  },
+  {
+   "slug": "araticum-do-mato",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só broto de raiz depois do fogo (Rodrigues 2004): foi para raiz_texto."
+  },
+  {
+   "slug": "pereiro",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Embrapa Documentos 96 (PDF p. 23) e 243, manuais e trabalhos da Caatinga (UFPB, UFCG, IFPB): sem texto de raiz da espécie."
+  },
+  {
+   "slug": "mororo",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Embrapa Documentos 96 e Espécies Arbóreas v. 4 descrevem a raiz, sem falar de dano ou distância: foi para raiz_texto."
+  },
+  {
+   "slug": "mororo-vermelho",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Trabalhos do Cerrado e da Caatinga e monografia da Flora do Brasil: sem texto de raiz da espécie."
+  },
+  {
+   "slug": "urucum",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só graus de risco prontos (SelecTree: baixo; guia de Hong Kong, PDF p. 183: \"manageable\"), que não decidem sozinhos."
+  },
+  {
+   "slug": "sucupira-preta",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Há profundidade (Boa Vista 1998, RSIP), sem efeito na calçada."
+  },
+  {
+   "slug": "rosa-da-mata",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só o grau baixo do SelecTree. Páginas do NParks, da Universidade de Hong Kong, de Mônaco e do PlantPono sem texto de raiz."
+  },
+  {
+   "slug": "manaca-de-cheiro",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Inventários com poucas árvores: Socorro (SP) 28, nenhuma com dano (2 esperadas); Itajubá (MG) 5, uma com dano."
+  },
+  {
+   "slug": "murici-da-praia",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só a tabela do MMA 2026 (\"profundo\"), que não decide sozinha."
+  },
+  {
+   "slug": "muricizao",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie adulta."
+  },
+  {
+   "slug": "caliandra-cabelo-de-anjo",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie."
+  },
+  {
+   "slug": "balao-chines",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só o grau baixo do SelecTree. A ficha da Flórida (ST109) não indica a faixa entre a calçada e a rua, então não vale."
+  },
+  {
+   "slug": "topete-de-cardeal",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie. A busca na web foi feita junto com outra caliandra."
+  },
+  {
+   "slug": "guanandi",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. O \"Roots: not a problem\" da Flórida já foi retirado e não volta. O levantamento de 2019 em Santos (SP) não separa dano de raiz. As fichas que descrevem a raiz foram para raiz_texto."
+  },
+  {
+   "slug": "guabiroba",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie. A busca na web foi feita junto com as outras Campomanesia."
+  },
+  {
+   "slug": "sete-capotes",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie. A busca na web foi feita junto com as outras Campomanesia."
+  },
+  {
+   "slug": "cambuci",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Lista de Valois (Embrapa, PDF p. 9) põe a espécie sob o título de árvores que não destroem a calçada, mas copia um site de notícias e nada diz da raiz dela. Forte 2021 (USP) só mede raiz fina de plantas de 4 anos."
+  },
+  {
+   "slug": "cambroe",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Francis 2004 descreve a raiz, sem falar de dano: foi para raiz_texto. Capítulo da Embrapa (v. 4) sem raiz da adulta."
+  },
+  {
+   "slug": "guacatunga-grande",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie; os resultados são de outras Casearia."
+  },
+  {
+   "slug": "guacatonga",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Há profundidade e raízes laterais, sem efeito na calçada: foi para raiz_texto."
+  },
+  {
+   "slug": "embauba",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Há raiz-escora e profundidade, sem efeito na calçada: foi para raiz_texto."
+  },
+  {
+   "slug": "catingueira",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. RSIP traz 0,78 m (ID 4613, Pinheiro 2013), mas o resumo do estudo fala do conjunto solo e vegetação, não da espécie: não usei. Trabalhos da Caatinga sem texto de raiz dela."
+  },
+  {
+   "slug": "guajiru",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só o grau baixo do SelecTree. Fichas da Flórida (EP553) e da Virginia Tech não descrevem a raiz."
+  },
+  {
+   "slug": "orelha-de-burro",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Há raiz-escora, sem dano contado: foi para raiz_texto."
+  },
+  {
+   "slug": "sobrasil",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só broto de raiz (Rodrigues 2004), que a ficha já conta."
+  },
+  {
+   "slug": "copaiba",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Embrapa v. 1 só fala de broto de raiz e de mudas. A dissertação de Penna (USP, 2022) a põe entre as mais indicadas para calçada, sem descrever a raiz dela."
+  },
+  {
+   "slug": "pau-branco",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. As fontes não combinam (lateral ou profunda) e a frase sobre calçada parece vir do manual de Fortaleza: foi para raiz_texto."
+  },
+  {
+   "slug": "babosa-branca",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Guia de Pernambuco (Revista de Geografia, UFPE) a indica para ruas estreitas, sem falar da raiz. Os inventários de rua que abri não ligam a espécie a dano de raiz."
+  },
+  {
+   "slug": "louro-pardo",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Base do tronco \"um pouco tabular\" e brotos de raízes rasas em certas condições: foi para raiz_texto. Nenhuma fonte fala de dano ou distância."
+  },
+  {
+   "slug": "fruta-de-ema",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só as tabelas do MMA 2026, que não combinam entre si."
+  },
+  {
+   "slug": "falsa-quina",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Nenhum texto sobre a raiz da espécie."
+  },
+  {
+   "slug": "quina-quina",
+   "campos": [
+    "raiz"
+   ],
+   "onde": "Varredura das bases (rodada2), biblioteca do projeto, resumos do DOAJ e busca na web pelo nome científico com raiz, sistema radicular e calçada. Só broto de raiz depois do fogo (Rodrigues 2004): foi para raiz_texto."
+  }
+ ],
+ "erros_vistos": []
+}
