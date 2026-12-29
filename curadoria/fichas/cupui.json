@@ -52,7 +52,7 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "porte_m": {
     "valor": 12,
@@ -87,13 +87,13 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "vaso_ou_chao": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "solo": {
     "valor": [
@@ -112,7 +112,7 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "propagacao": {
     "valor": [
@@ -131,16 +131,32 @@
     "confianca": "confirmado"
   },
   "floracao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": [
+      10,
+      11
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cupui-cajari-2011",
+        "local": "p. 800 impressa (PDF p. 2): floração em outubro e novembro, citando Lorenzi e outros (2006)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutificacao_meses": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": [
+      2,
+      3,
+      4,
+      10
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "cupui-cajari-2011",
+        "local": "p. 800 impressa (PDF p. 2): frutos amadurecem de fevereiro a abril (fevereiro, março, abril), citando Lorenzi e outros (2006); frutifica em outubro, citando Cunha e Almeida (2002)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "frutifera": {
     "valor": true,
@@ -164,13 +180,13 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "abelhas": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "aves": {
     "valor": [
@@ -188,7 +204,7 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "alertas": {
     "valor": [
@@ -206,8 +222,8 @@
     "confianca": "uma_fonte"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente (23/12/2026). luz: meia_sombra → sem_dados; a única fonte (Lopez-Costa 2020) é ecologia de floresta manejada, não cultivo. Busca nova sem resultado: livro do cupuaçuzeiro da Embrapa (só híbridos e parentesco), Shanley (não detalha o cupuí), GBIF (uma etiqueta peruana, \"bosque alto, con mucha sombra\", descreve o lugar). Com isso a ficha fica incompleta. Conferidos: NYBG (6–12 m, até 20 m; polpa pouco doce; nomes), Nascimento 2012, Braga 2024 e Lopez-Costa (aves e mamíferos). porte_m vem da natureza: não há fonte de cultivo. Fotos: a da folha com inseto foi trocada por outra da mesma observação (163998858), que mostra a muda inteira; na mesma observação as mudas nascem de um fruto da espécie, o que apoia a identificação. Notas da extração, com o que mudou já corrigido: luz: nenhuma etiqueta de herbário com palavra de luz no GBIF (817 registros). DIVERGENTE: porte_m — comum 6–12 m (usado 12), máximo de 20 m na mata. pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados pelo critério do cacauí e do cupuaçuzeiro (gênero do cacau, com teobromina e cafeína). Sem fonte para rega, solo, crescimento, poda, floração e frutificação. Fotos: nenhuma é do Brasil. Não achado: guia de cultivo em pomar. | Completar (28/12/2026): luz, crescimento, solo.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (23/12/2026). luz: meia_sombra → sem_dados; a única fonte (Lopez-Costa 2020) é ecologia de floresta manejada, não cultivo. Busca nova sem resultado: livro do cupuaçuzeiro da Embrapa (só híbridos e parentesco), Shanley (não detalha o cupuí), GBIF (uma etiqueta peruana, \"bosque alto, con mucha sombra\", descreve o lugar). Com isso a ficha fica incompleta. Conferidos: NYBG (6–12 m, até 20 m; polpa pouco doce; nomes), Nascimento 2012, Braga 2024 e Lopez-Costa (aves e mamíferos). porte_m vem da natureza: não há fonte de cultivo. Fotos: a da folha com inseto foi trocada por outra da mesma observação (163998858), que mostra a muda inteira; na mesma observação as mudas nascem de um fruto da espécie, o que apoia a identificação. Notas da extração, com o que mudou já corrigido: luz: nenhuma etiqueta de herbário com palavra de luz no GBIF (817 registros). DIVERGENTE: porte_m — comum 6–12 m (usado 12), máximo de 20 m na mata. pets: ASPCA (listas de cães e gatos) e MSD (pt e en) conferidas em 23/12/2026: gênero ausente. Fica sem_dados pelo critério do cacauí e do cupuaçuzeiro (gênero do cacau, com teobromina e cafeína). Sem fonte para rega, solo, crescimento, poda, floração e frutificação. Fotos: nenhuma é do Brasil. Não achado: guia de cultivo em pomar. | Completar (28/12/2026): luz, crescimento, solo. | Completar (29/12/2026): floracao_meses, frutificacao_meses. | DIVERGENTE: frutificacao_meses — a mesma página traz duas épocas: fruto maduro de fevereiro a abril (Lorenzi e outros, 2006) e frutificação em outubro (Cunha e Almeida, 2002). Ficou a união.",
   "nomes_populares": [
     {
       "nome": "copuí",
@@ -241,18 +257,30 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "sob_fiacao": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "raiz": {
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_texto": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_tipo": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
   }
 }

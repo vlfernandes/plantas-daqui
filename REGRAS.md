@@ -43,7 +43,7 @@ O site **nunca diz que uma planta é segura**. `pets` tem quatro situações:
 - Derruba `sem_relatos`: caso em animal ou pessoa, substância tóxica conhecida na planta, espécie do mesmo gênero em lista oficial de tóxicas, dano em animal vivo. Não derruba sozinho: ensaio em células, em raiz de cebola ou em larva; pó de madeira em marceneiro.
 - Se a ASPCA ou o MSD listam a própria espécie como não tóxica, indício só no gênero não derruba; indício na espécie derruba.
 - A mesma prova sobre um gênero vale para todas as fichas dele.
-- Tóxica só para gado: `sem_dados`, com alerta dizendo isso.
+- Tóxica só para gado: `sem_dados`, com alerta dizendo isso. Se a fonte diz "tóxica para animais" sem dizer quais, vale `toxica`; mas, se os casos conhecidos são só em gado, também fica `sem_dados`, com o alerta.
 - **Pets e alertas combinam:** se um alerta cita risco para cão ou gato, `pets` não pode ser `sem_relatos`.
 - `sem_dados` nunca passa em filtro nenhum.
 

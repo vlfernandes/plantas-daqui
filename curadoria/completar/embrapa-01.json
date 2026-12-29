@@ -1,0 +1,1105 @@
+{
+ "propostas": [
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Handroanthus umbellatus, Outras Informações, Polinização: Abelhas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Polinização: Abelhas",
+   "nota": "A ficha do WebAmbiente não diz as espécies.",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada."
+  },
+  {
+   "slug": "aldrago",
+   "campo": "propagacao",
+   "valor": [
+    "semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "sementes-florestais-doc58-2001",
+     "local": "p. 37, tabela de condições de armazenamento de sementes: Pterocarpus violaceus (grafado viollaceus), aldrago, guarda da semente por até 100 dias"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Sementes de aldrago: sala de laboratório ou câmara fria, em embalagem permeável, por até 100 dias",
+   "nota": "O manual trata de sementes para formar mudas, mas a linha só fala de guardar a semente. A Embrapa costuma juntar esta espécie a P. rohrii; aqui o nome usado é o da ficha.",
+   "revisao": "recusada",
+   "motivo": "A linha da p. 37 só diz como guardar a semente e por quanto tempo; não diz que a muda se faz por semente. Tirar isso dela é dedução, e dedução não é fonte (parte 1)."
+  },
+  {
+   "slug": "cupui",
+   "campo": "floracao_meses",
+   "valor": [
+    10,
+    11
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cupui-cajari-2011",
+     "local": "p. 800 impressa (PDF p. 2): floração em outubro e novembro, citando Lorenzi e outros (2006)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A floração pode ser vista em outubro e novembro",
+   "nota": "Estudo feito no Amapá; os meses vêm de Lorenzi e outros (2006), não de observação própria.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "cupui",
+   "campo": "frutificacao_meses",
+   "valor": [
+    2,
+    3,
+    4,
+    10
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "cupui-cajari-2011",
+     "local": "p. 800 impressa (PDF p. 2): frutos amadurecem de fevereiro a abril (fevereiro, março, abril), citando Lorenzi e outros (2006); frutifica em outubro, citando Cunha e Almeida (2002)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "A maturação dos frutos ocorre de fevereiro a abril",
+   "nota": "DIVERGENTE: frutificacao_meses — a mesma página traz duas épocas: fruto maduro de fevereiro a abril (Lorenzi e outros, 2006) e frutificação em outubro (Cunha e Almeida, 2002). Ficou a união.",
+   "revisao": "corrigida",
+   "motivo": "Entrou outubro: os meses são a união do que as fontes brasileiras dão (parte 7), e a mesma página dá as duas épocas. Deixar outubro de fora era dedução."
+  },
+  {
+   "slug": "faveleira",
+   "campo": "pets",
+   "valor": "toxica",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Cnidoscolus quercifolius, Outras Informações, Uso Econômico: Tóxico para animais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Uso econômico: alimentício, forrageiro, látex, madeireiro, medicinal, melífero, repelente, tóxico para animais",
+   "nota": "A fonte fala de animais em geral, sem dizer quais nem que parte, como na ficha de sangra-dagua. As mortes já citadas na ficha são de cabras. A mesma página também marca a planta como forrageira. Se valer, o alerta do ácido cianídrico pede `pets` em `para`, que hoje só traz pessoas.",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada. Fora dele, só achei casos em cabras (Oliveira e outros, 2008), nada em cães, gatos ou outros animais: pela parte 3 fica sem_dados, com o alerta que a ficha já tem."
+  },
+  {
+   "slug": "faveleira",
+   "campo": "raiz_texto",
+   "valor": "Tem raízes grossas, com partes que guardam reservas na época das chuvas. É com elas que a planta atravessa a seca.",
+   "citacoes": [
+    {
+     "fonte_id": "oleaginosas-nordeste-doc177-2007",
+     "local": "p. 20 (PDF p. 20), Descrição da Planta: raízes tuberculadas, xilopódios, com reservas formadas nas chuvas, que mantêm a planta na seca"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Raízes tuberculadas, xilopódios, com reservas feitas durante as chuvas, para manter a planta na seca",
+   "nota": "A fonte cita Duque (2004). Não fala de dano a piso.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "murere",
+   "campo": "borboletas",
+   "valor": [
+    "borboletas (visitam as flores; espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 191, verbete Limnocharis flava, Utilização: flor visitada por borboleta"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Flor visitada por borboleta",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "estrela-branca",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 209, verbete Nymphoides indica (= N. humboldtiana), Utilização: apícola"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Apícola",
+   "nota": "Mesmo critério já aceito em ludwigia-sedioides.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campo": "floracao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 126, verbete Cyperus giganteus, Hábito: floresce de janeiro a maio"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Floresce de janeiro a maio",
+   "nota": "Vale para o Pantanal. As etiquetas de herbário contadas antes tinham flor em quase todos os meses e não formaram época.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jurema-dagua",
+   "campo": "propagacao",
+   "valor": [
+    "semente",
+    "divisao"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 167, verbete Neptunia plena, Cultivo: por semente ou transplante de pedaços enraizados"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Fácil, por semente ou por transplante de pedaços enraizados",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "alface-dagua",
+   "campo": "solo",
+   "valor": [
+    "água pouco ácida a neutra",
+    "fundo rico em matéria orgânica"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "pott-pott-2000-aquaticas-pantanal",
+     "local": "p. 99, verbete Pistia stratiotes, Cultivo: prefere água de chuva, pouco ácida a neutra, e fundo orgânico"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Prefere água de chuva, pouco ácida a neutra, e fundo orgânico",
+   "nota": "A planta flutua; o valor descreve a água e o fundo, como na ficha de aguape.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "aroeira-do-sertao",
+   "campo": "calcada",
+   "valor": "nao_recomendada",
+   "citacoes": [
+    {
+     "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+     "local": "PDF p. 424 (PI) e 457 (SE), tabelas: só espaços abertos; raiz não apropriada para plantio em calçadas"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 385 (MT), tabela: só espaços abertos; raiz não apropriada para plantio em calçadas"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+     "local": "PDF p. 364 (MG), tabela: só espaços abertos; raiz não apropriada para plantio em calçadas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lista de espécies para plantio nas avenidas e ruas: calçadas",
+   "nota": "DIVERGENTE: calcada — a favor: Petrolina (Oliveira e Alvarez, 2019, p. 95, calçadas), Campo Grande (manual de 2025, p. 22, lista para calçadas) e, na Coletânea do MMA, PB, PE, RN e MS, além de ruas em GO, DF e TO; contra, na mesma Coletânea: PI, SE, MT e MG. A Coletânea é um livro só, por isso uma_fonte.",
+   "revisao": "corrigida",
+   "motivo": "Petrolina indica para calçada, mas quatro estados da Coletânea do MMA de 2026 só a aceitam em espaço aberto e dizem que a raiz não é apropriada para calçada. Com mais de um lugar contra, a parte 4 manda nao_recomendada."
+  },
+  {
+   "slug": "sete-cascas",
+   "campo": "calcada",
+   "valor": "apta",
+   "citacoes": [
+    {
+     "fonte_id": "corredores-petrolina-2019",
+     "local": "p. 95 impressa (PDF p. 9), Tabela 1: Handroanthus spongiosus (grafado shongiosus), local de plantio: calçadas"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-nordeste-2026",
+     "local": "PDF p. 407 (PE), tabela: adequada para calçadas e espaços abertos; raiz apropriada para calçada"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Lista de espécies para plantio nas avenidas e ruas: calçadas",
+   "nota": "A tabela grafa shongiosus; o nome popular (cascudo ou sete-cascas) confirma a espécie.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo; entrou a segunda fonte, independente, e a confiança subiu."
+  },
+  {
+   "slug": "feijao-de-boi",
+   "campo": "calcada",
+   "valor": "apta",
+   "citacoes": [
+    {
+     "fonte_id": "corredores-petrolina-2019",
+     "local": "p. 95 impressa (PDF p. 9), Tabela 1: Capparis hastata (= Cynophalla hastata), local de plantio: calçada estreita"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Lista de espécies para plantio nas avenidas e ruas: calçada estreita",
+   "nota": "A tabela grafa Cappars hastata e chama de feijão-bravo. A fonte fala em calçada estreita; a regra do site segue valendo (1,90 m ou mais).",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "jatoba-miudo",
+   "campo": "calcada",
+   "valor": "apta",
+   "citacoes": [
+    {
+     "fonte_id": "corredores-petrolina-2019",
+     "local": "p. 95 impressa (PDF p. 9), Tabela 1: Hymenaea martiana, local de plantio: calçadas largas e canteiro central"
+    },
+    {
+     "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+     "local": "PDF p. 427 (MS), tabela: adequada para calçadas e espaços abertos; PDF p. 420: só em calçada larga, com mais de 4 a 5 m"
+    }
+   ],
+   "confianca": "confirmado",
+   "trecho": "Lista de espécies para plantio nas avenidas e ruas: calçadas largas e canteiro central",
+   "nota": "DIVERGENTE: calcada — Petrolina e MS a aceitam só em calçada larga; na mesma Coletânea do MMA, CE (PDF p. 328) e PE (p. 412) a dão só para espaços abertos, e GO e DF (p. 356) para avenidas, praças e parques. Nenhum desaconselha a calçada nem aponta problema de raiz.",
+   "revisao": "corrigida",
+   "motivo": "Valor certo: a lista é de local de plantio e separa calçada de canteiro. Entrou a segunda fonte, que também só aceita calçada larga (mais de 4 a 5 m), e a nota diz quem só a dá para espaço aberto."
+  },
+  {
+   "slug": "tucuma",
+   "campo": "luz",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Astrocaryum aculeatum, Plantio, Tolerância a Sombra: NÃO (pioneira típica)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tolerância a sombra: não (pioneira típica)",
+   "nota": "É o que falta para a ficha aparecer. A orientação é de plantio para restauração, a mesma natureza de embrapa-recomposicao-cerrado-2023. O sombreamento de 50% da mesma página é da muda no viveiro e não conta.",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada. Shanley (PDF p. 222) ainda diz que a planta nova aguenta bem a sombra."
+  },
+  {
+   "slug": "tucuma",
+   "campo": "abelhas",
+   "valor": [
+    "abelhas (espécies não identificadas na fonte)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Astrocaryum aculeatum, Outras Informações, Polinização: Abelhas, besouros"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Polinização: abelhas, besouros",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada."
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "luz",
+   "valor": [
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Socratea exorrhiza, Plantio, Tolerância a Sombra: SIM (tolerante em todo o ciclo de vida)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Tolerância a sombra: sim (tolerante em todo o ciclo de vida)",
+   "nota": "É o que falta para a ficha aparecer. Pela regra, tolerar sombra quer dizer aceitar meia-sombra; a fonte não fala de sol pleno.",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada."
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "floracao_meses",
+   "valor": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Socratea exorrhiza, Outras Informações, Período de floração: nov-mar (novembro, dezembro, janeiro, fevereiro, março)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Período de floração: novembro a março",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada."
+  },
+  {
+   "slug": "paxiuba",
+   "campo": "frutificacao_meses",
+   "valor": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha Socratea exorrhiza, Outras Informações, Período de frutificação: jan-jul (janeiro, fevereiro, março, abril, maio, junho, julho)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Período de frutificação: janeiro a julho",
+   "revisao": "recusada",
+   "motivo": "A ficha da espécie no WebAmbiente só abre enviando o formulário de busca do site, o que a parte 13 do REGRAS.md não deixa. No endereço citado aparece só a busca vazia, e a biblioteca não tem a página: fonte que não abre é recusada."
+  }
+ ],
+ "nao_achado": [
+  {
+   "slug": "umbu-caja",
+   "campos": [
+    "luz",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Embrapa: folder de cultivares 2022, Comunicado 294 de 2025 (doc 1178383), CT 153, Documentos 133, docs 580793, 1096489 e 1104684: sol e sombra só da muda; rega só de pomar"
+  },
+  {
+   "slug": "estifia-branca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "poda",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "Busca no domínio da Embrapa e WebAmbiente: nenhum documento sobre a espécie"
+  },
+  {
+   "slug": "ipe-amarelo-do-brejo",
+   "campos": [
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente e buscas na Embrapa; Drumond 2005 (doc 133032) só o lista para ruas estreitas"
+  },
+  {
+   "slug": "paratudo-branco",
+   "campos": [
+    "luz",
+    "rega_quando",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "WebAmbiente não tem a espécie; Documentos 375 (ipês) não a cita; buscas na Embrapa sem dado de cultivo; a página de árvores para pasto do CNPGC está fora do ar"
+  },
+  {
+   "slug": "unha-de-vaca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "WebAmbiente não tem a espécie; na Embrapa só há cultivo de Bauhinia forficata e B. variegata"
+  },
+  {
+   "slug": "embira-de-sapo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "Busca no domínio da Embrapa pelos dois nomes; o WebAmbiente só tem Lonchocarpus cultratus e L. sericeus"
+  },
+  {
+   "slug": "aldrago",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "A Embrapa (Espécies Arbóreas v3 e WebAmbiente) trata a espécie como sinônimo de Pterocarpus rohrii, que a Flora separa; não usado"
+  },
+  {
+   "slug": "barriguda",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "solo",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente; Documentos 243 (só lista para arborização urbana); corredores de Petrolina (doc 1145757): só canteiro central; Plantas ornamentais da Caatinga"
+  },
+  {
+   "slug": "cacau-jacare",
+   "campos": [
+    "luz",
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "poda",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Embrapa: Ducke 1946 (doc 375658), Biologia do gênero Theobroma (doc 405645) e buscas: só habitat, ou o gênero todo como tolerante à sombra; o WebAmbiente não tem a espécie"
+  },
+  {
+   "slug": "cupui",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Embrapa: docs 916564, 405645 e resumo da polinização de Theobroma (doc 1094191), que não chega a citar o cupuí"
+  },
+  {
+   "slug": "umari",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "poda",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente (dispersão por fauna, sem dizer qual) e busca no domínio da Embrapa"
+  },
+  {
+   "slug": "guabiroba-branca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "solo",
+    "poda",
+    "pets",
+    "abelhas",
+    "borboletas",
+    "alertas"
+   ],
+   "onde": "WebAmbiente não tem a espécie; buscas no domínio da Embrapa sem documento sobre ela"
+  },
+  {
+   "slug": "mangue-de-botao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz_tipo",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "Buscas no domínio da Embrapa e WebAmbiente: nenhum documento com dado de cultivo da espécie"
+  },
+  {
+   "slug": "merindiba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente (Buchenavia tomentosa) e busca no domínio da Embrapa"
+  },
+  {
+   "slug": "louro-freijo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "Embrapa: Circular 136, doc 299338, Comunicado 31, WebAmbiente e guia de árvores em pasto do Acre (doc 964750), que só diz não haver indício de fruto tóxico para o gado"
+  },
+  {
+   "slug": "guajuvira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "A Embrapa se contradiz no crescimento: WebAmbiente lento; Circular 97 lento a moderado; Documentos 501 e 502 rápido a pleno sol. Aves: Documentos 463 só fala de ninho, e o fruto é levado pelo vento"
+  },
+  {
+   "slug": "pau-branco",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "crescimento",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Crescimento: WebAmbiente e Circular 153 dizem lento; outras fontes da ficha dizem rápido. Resto: Circular 153, doc 526647 e buscas, sem dado"
+  },
+  {
+   "slug": "babosa-branca",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "pets",
+    "alertas"
+   ],
+   "onde": "Espécies Arbóreas v4, WebAmbiente e busca no domínio da Embrapa"
+  },
+  {
+   "slug": "louro-pardo",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Espécies Arbóreas v1 (raiz pivotante só da muda), Documentos 487 e 502, guia de mudas do RS e WebAmbiente"
+  },
+  {
+   "slug": "xaxim",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "raiz_texto",
+    "vaso_ou_chao",
+    "poda",
+    "propagacao",
+    "floracao_meses",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Embrapa: Documentos 292 e 293 tratam do vaso que substitui o xaxim, não da planta; samambaia não dá flor nem fruto"
+  },
+  {
+   "slug": "sambaiba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "poda",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente, Documentos 95 do Pantanal e busca no domínio da Embrapa"
+  },
+  {
+   "slug": "cocao",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "poda",
+    "frutifera",
+    "pets",
+    "borboletas"
+   ],
+   "onde": "Documentos 487 (fruto tóxico para ovelhas, já no alerta), guia de mudas do RS e WebAmbiente"
+  },
+  {
+   "slug": "faveleira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "raiz",
+    "poda",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente diz alimentício sem dizer a parte; Plantas ornamentais da Caatinga, Boletim 147 e Documentos 177 da Embrapa Algodão (só a semente vira óleo) sem dado"
+  },
+  {
+   "slug": "sangra-dagua",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "raiz",
+    "raiz_texto",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "borboletas"
+   ],
+   "onde": "Espécies Arbóreas v5, capítulo de Plantas para o Futuro (doc 1073515; só a ordem Lepidoptera entre os visitantes da flor), WebAmbiente e busca no domínio da Embrapa"
+  },
+  {
+   "slug": "seringueira",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente, guia de árvores em pasto do Acre (doc 964750) e buscas: rega só de mudas; fruto sem indício de tóxico para o gado, o que não vale para cão e gato"
+  },
+  {
+   "slug": "cumaru",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets"
+   ],
+   "onde": "Amburana cearensis na Embrapa: Comunicado 162 (rega só da muda), nota técnica 09, Documentos 208, plano de manejo (doc 160098) e WebAmbiente"
+  },
+  {
+   "slug": "espinheira-santa",
+   "campos": [
+    "rega",
+    "rega_quando"
+   ],
+   "onde": "Documentos 177 (doc 745303), PDF p. 21-22: rega frequente até dois anos e depois só em seca longa; é manual de produção, caso igual ao já recusado em ginseng-brasileiro"
+  },
+  {
+   "slug": "buriti",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Boa Vista 1998 (doc 688322): só igarapés e praças"
+  },
+  {
+   "slug": "mari-mari",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Boa Vista 1998 (doc 688322): o mari-mari de lá é Cassia spruceana, outra espécie"
+  },
+  {
+   "slug": "sumauma",
+   "campos": [
+    "sob_fiacao"
+   ],
+   "onde": "Boa Vista 1998 (doc 688322): só praças, sem falar de fiação"
+  },
+  {
+   "slug": "imburana-de-cambao",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Documentos 243 lista para arborização urbana, sem calçada nem rua; corredores de Petrolina (doc 1145757): só canteiro central"
+  },
+  {
+   "slug": "carnauba",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Corredores de Petrolina (doc 1145757), p. 95: só canteiro central"
+  },
+  {
+   "slug": "embiratanha",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Corredores de Petrolina (doc 1145757), p. 95: só canteiro central"
+  },
+  {
+   "slug": "juazeiro",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Corredores de Petrolina (doc 1145757), p. 95: só canteiro central"
+  },
+  {
+   "slug": "licuri",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Corredores de Petrolina (doc 1145757), p. 95: só canteiro central"
+  },
+  {
+   "slug": "mulungu",
+   "campos": [
+    "calcada"
+   ],
+   "onde": "Corredores de Petrolina (doc 1145757), p. 95: só canteiro central"
+  },
+  {
+   "slug": "alface-dagua",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 98-99"
+  },
+  {
+   "slug": "batata-d-agua",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 212"
+  },
+  {
+   "slug": "caete",
+   "campos": [
+    "poda",
+    "frutifera"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 202-203"
+  },
+  {
+   "slug": "cana-do-brejo-amarela",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "frutifera"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 112"
+  },
+  {
+   "slug": "chapeu-de-couro",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 82"
+  },
+  {
+   "slug": "erva-do-pantano",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 88"
+  },
+  {
+   "slug": "lagartixa",
+   "campos": [
+    "rega_quando",
+    "raiz_tipo",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "aves"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 189"
+  },
+  {
+   "slug": "ludwigia-sedioides",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 236"
+  },
+  {
+   "slug": "malicia-dagua",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 168: come-se a vagem ainda verde"
+  },
+  {
+   "slug": "sagitaria",
+   "campos": [
+    "rega_quando",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 91: só diz aves aquáticas"
+  },
+  {
+   "slug": "vitoria-regia",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "raiz_tipo",
+    "vaso_ou_chao",
+    "frutificacao_meses",
+    "frutifera",
+    "abelhas",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 220-221"
+  },
+  {
+   "slug": "bacopa",
+   "campos": [
+    "rega_quando",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "aves"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 297: a espécie só aparece na origem do nome"
+  },
+  {
+   "slug": "murere",
+   "campos": [
+    "rega_quando",
+    "raiz_tipo",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "aves"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 191"
+  },
+  {
+   "slug": "estrela-branca",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "crescimento",
+    "vaso_ou_chao",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 209"
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campos": [
+    "rega_quando",
+    "crescimento",
+    "poda",
+    "frutificacao_meses",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 126: aves comem a semente, sem dizer quais"
+  },
+  {
+   "slug": "jurema-dagua",
+   "campos": [
+    "rega_quando",
+    "porte_m",
+    "frutifera",
+    "pets",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "Pott e Pott 2000 (Embrapa), p. 167"
+  },
+  {
+   "slug": "tucuma",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente (Embrapa)"
+  },
+  {
+   "slug": "paxiuba",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "calcada",
+    "sob_fiacao",
+    "vaso_ou_chao",
+    "poda",
+    "frutifera",
+    "pets",
+    "abelhas",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "WebAmbiente (Embrapa): alimentício sem dizer a parte; polinização por besouros; fauna sem dizer qual"
+  }
+ ],
+ "erros_vistos": []
+}
