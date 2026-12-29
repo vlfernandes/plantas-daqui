@@ -1,0 +1,603 @@
+{
+  "especie_id": 110560,
+  "nome": "Xylopia brasiliensis",
+  "nome_popular_principal": "pindaíba",
+  "tipo": "arvore",
+  "resumo": "A pindaíba é uma árvore alta da Mata Atlântica, que pode chegar a 30 metros. A copa tem forma de pirâmide e fica verde o ano todo, com folhas estreitas e perfumadas. A casca é avermelhada e cheirosa. As flores são lilases por dentro, e besouros fazem a polinização. O fruto se abre e mostra sementes pretas, presas a uma parte carnosa que as aves comem. Gosta de sol e de solo arenoso, que não acumula água.",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176290884/medium.jpeg",
+      "autor": "(c) Cajá-manga, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/176290884"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117669333/medium.jpeg",
+      "autor": "(c) Victor Farjalla Pontes, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/117669333"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/677683513/medium.jpg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/677683513"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262294780/medium.jpeg",
+      "autor": "(c) fmunoz, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/262294780"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428806164/medium.jpeg",
+      "autor": "(c) Victor Farjalla Pontes, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/428806164"
+    }
+  ],
+  "luz": {
+    "valor": [
+      "sol_pleno"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 455, Características Silviculturais: heliófila (de sol); recomenda plantio misto a pleno sol"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "porte_m": {
+    "valor": 30.0,
+    "citacoes": [
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 104: 10 a 30 m"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "PDF p. 5, nº 56: 10 a 30 m"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 452: até cerca de 30 m na idade adulta"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "crescimento": {
+    "valor": "lento",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 455, Crescimento e Produção: no campo, o crescimento é lento (cita Lorenzi 1992)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "calcada": {
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 21: nativas de médio a grande porte para calçadas sem fiação, praças e jardins"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 62: Anexo 01, espécies adequadas para calçadas: permitida: sim"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (espécies para calçada x local), nº 55, PDF p. 2: coluna sem rede elétrica"
+      },
+      {
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "p. 7, Tabela F.1, e p. 3: calçada do tipo 5, com canteiro de 160 x 120 cm"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 21: na lista para calçadas sem fiação"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I, nº 55, PDF p. 2: só na coluna sem rede elétrica"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "vaso_ou_chao": {
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 21: calçadas sem fiação, praças e jardins"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I, nº 55, PDF p. 2: plantio em calçada"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "solo": {
+    "valor": [
+      "arenoso",
+      "bem drenado"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 455, Solos: rasos e de rápida drenagem, ou férteis, arenosos e profundos; não ocorre em solo argiloso"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "poda": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "propagacao": {
+    "valor": [
+      "semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 455, Sementes e Produção de Mudas"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "floracao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 452, Floração: agosto e setembro (SP), setembro a março (MG), outubro e novembro (PR), novembro a fevereiro (RS)"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "PDF p. 5, nº 56: novembro a janeiro"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutificacao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 452, Frutificação: setembro a novembro (RS), outubro e novembro (SP), novembro e dezembro (PR), novembro a março (MG)"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 105: setembro a novembro"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "PDF p. 5, nº 56: setembro a novembro"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutifera": {
+    "valor": true,
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 455, Condimento: usados como condimento, os frutos substituem a pimenta-do-reino"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "pets": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "abelhas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "aves": {
+    "valor": [
+      "aves (espécies não identificadas nas fontes)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 452: aves comem a parte carnosa presa às sementes; p. 455: frutos muito procurados por pássaros"
+      },
+      {
+        "fonte_id": "galetti-2011-frutos-saibadela",
+        "local": "p. 11: sementes espalhadas por aves"
+      },
+      {
+        "fonte_id": "figueiredo-2024-arborizacao-fauna-sp",
+        "local": "Grupo 6: Xylopia brasiliensis, frutos para aves (AV) e mamíferos que não voam (MN)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "ameacada",
+        "texto": "Ameaçada de extinção: está na categoria Vulnerável da lista nacional.",
+        "para": []
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na calçada, só se ela for muito larga e sem fios: a árvore pode chegar a 30 metros. Embu das Artes, Jundiaí, Joinville e Suzano aceitam. Um livro do Ministério do Meio Ambiente só a indica para áreas abertas em Santa Catarina.",
+        "para": []
+      },
+      {
+        "tipo": "outro",
+        "texto": "O fruto é usado como tempero, no lugar da pimenta-do-reino. Tem gosto acre (forte e picante) e quase nada de polpa.",
+        "para": []
+      },
+      {
+        "tipo": "outro",
+        "texto": "Não aguenta frio: a árvore não tolera temperatura baixa.",
+        "para": []
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "mma-portaria-1783-2026",
+        "local": "lista nacional de espécies ameaçadas: Xylopia brasiliensis, categoria Vulnerável (VU)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 452: até cerca de 30 m; polpa muito fina; p. 455: não tolera baixas temperaturas; frutos de sabor acre, usados como condimento"
+      },
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 21"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 62, Anexo 01"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I, nº 55, PDF p. 2"
+      },
+      {
+        "fonte_id": "suzano-diretrizes-compensacao",
+        "local": "p. 7, Tabela F.1"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+        "local": "PDF p. 348, tabela de Santa Catarina: só espaços abertos (EA), raiz não apropriada para calçada (NA)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "nomes_populares": [
+    {
+      "nome": "pau-de-mastro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        },
+        {
+          "fonte_id": "jundiai-manual-arborizacao",
+          "local": "p. 62"
+        }
+      ]
+    },
+    {
+      "nome": "pindaubuna",
+      "citacoes": [
+        {
+          "fonte_id": "suzano-diretrizes-compensacao",
+          "local": "p. 7, Tabela F.1"
+        },
+        {
+          "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+          "local": "p. 228"
+        }
+      ]
+    },
+    {
+      "nome": "pindaíba-de-folha-pequena",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 24827"
+        }
+      ]
+    },
+    {
+      "nome": "pindaíba-vermelha",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaúva",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        },
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares, como \"pindauva\""
+        }
+      ]
+    },
+    {
+      "nome": "pindauvuna",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        },
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares, como \"pindauvúna\""
+        }
+      ]
+    },
+    {
+      "nome": "casca-de-barata",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "embira",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "erva-doce",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "guamirim",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pimenta",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaíba-boca-seca",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaíba-da-folha-fina",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaibinha",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaibeira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaúva-vermelha",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pindaíba-do-campo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "cortiça",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "corticeira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-remo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pimenta-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pimenta-de-macaco",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "embira-de-caçador",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v2",
+          "local": "p. 451, Nomes vulgares"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (29/12/2026): citações conferidas uma a uma. CALÇADA: pela regra, três cidades independentes a favor (Embu e Jundiaí contam como uma, mais Joinville e Suzano) e uma contra dão apta com alerta, e o aviso já diz os 30 metros. Joinville a põe na coluna sem rede, em calçada de até 3 m, o que não combina com esse porte; o site só indica árvore grande em calçada de 5 m ou mais. FOTO retirada: 571948305 (Paranhos, MS), de folha larga; a da espécie tem de 0,7 a 2 cm de largura (Carvalho v2, p. 452), e quem fotografou tinha dado antes outro nome. No aviso do fruto saiu 'serve só de tempero', que a fonte não diz, e entrou a polpa fina. No do frio saiu o conselho de onde não plantar. NOME: 'pindaíba' é o título ou o nome dado em Carvalho, Embu, Jundiaí, Joinville, Suzano, São Paulo e IFS; a X. aromatica já está no site como pimenta-de-macaco, e a X. emarginata é mais chamada de pindaíba-preta ou pindaíba-do-brejo. NOME PRINCIPAL: 'pindaíba' é o nome que mais fontes dão à espécie (título em Carvalho v2; Embu, Joinville, Suzano, São Paulo, Flora). O nome também é usado para a Xylopia emarginata e a X. aromatica, mas nenhuma ficha o tem como principal. ENDEMISMO: a Flora diz que só existe no Brasil, mas o Kew dá também o nordeste da Argentina e o Paraguai. O resumo não diz que é só do Brasil. LUZ: Carvalho v2 diz, na p. 454, que a espécie é de clímax e tolera sombra, e na p. 455 que é de sol, para plantio a pleno sol. Ficou o que ele diz do plantio. DIVERGENTE: crescimento — a mesma página (v2, p. 455) diz lento, de Lorenzi, e rápido, de Vilela et al. 1993. Ficou o mais cauteloso. DIVERGENTE: calcada — Embu e Jundiaí (uma fonte), Joinville e Suzano a favor, com o Paraná na Coletânea MMA (PDF p. 322); Santa Catarina na mesma Coletânea (PDF p. 348), só em áreas abertas. Pela regra ficou apta, com alerta. FRUTÍFERA: verdadeiro só como tempero, com uma fonte, seguindo a ficha da pimenta-de-macaco. PETS: gênero ausente das listas da ASPCA e do MSD, mas há sinal de toxicidade em outras Xylopia (óleo do fruto da X. langsdorffiana em camundongos): sem_dados. ABELHAS: a polinização é por besouros (v2, p. 452). AVES: nenhuma fonte dá as espécies. RAIZ: a falta de sapopema não diz se a raiz levanta calçada; ficou só no texto. PODA: não achada. Procurados e não achados: rega, quando regar, dano de raiz a piso e borboletas.",
+  "raiz": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_texto": {
+    "valor": "Um livro da Embrapa diz que o tronco não tem sapopemas (raízes em forma de tábua na base).",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v2",
+        "local": "p. 452, Tronco"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "rega_quando": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  }
+}

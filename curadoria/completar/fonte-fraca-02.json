@@ -12,7 +12,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "não deve ser submetida a poda severa",
-   "nota": "A fonte condena a poda severa, sem falar da leve. O revisor prefere \"evitar\"?"
+   "nota": "A fonte condena a poda severa, sem falar da leve. O revisor prefere \"evitar\"?",
+   "revisao": "aprovada"
   },
   {
    "slug": "puca-preto",
@@ -25,7 +26,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "trecho": "ru, av, pr, pq, qu"
+   "trecho": "ru, av, pr, pq, qu",
+   "revisao": "aprovada"
   },
   {
    "slug": "fedegoso-do-mato",
@@ -38,7 +40,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "trecho": "ru, av, pr, pq"
+   "trecho": "ru, av, pr, pq",
+   "revisao": "aprovada"
   },
   {
    "slug": "cacaui",
@@ -51,7 +54,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "trecho": "av, pr, pq, qu"
+   "trecho": "av, pr, pq, qu",
+   "revisao": "aprovada"
   },
   {
    "slug": "paxiuba",
@@ -64,7 +68,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "trecho": "EA"
+   "trecho": "EA",
+   "revisao": "aprovada"
   },
   {
    "slug": "inga-cipo",
@@ -78,7 +83,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "Inga edulis Mart. Ingá-cipó",
-   "nota": "A tabela marca calçada; aqui ela só sustenta o plantio no chão, não a calçada."
+   "nota": "A tabela marca calçada; aqui ela só sustenta o plantio no chão, não a calçada.",
+   "revisao": "aprovada"
   },
   {
    "slug": "sorva",
@@ -86,12 +92,18 @@
    "valor": "chao",
    "citacoes": [
     {
+     "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+     "local": "PDF p. 317, tabela do Acre, e p. 357, tabela do Amazonas, Couma utilis: espaços abertos"
+    },
+    {
      "fonte_id": "cruz-souza-1992-sorvinha-plantio",
      "local": "p. 2: plantio em área aberta, com 4 m entre as plantas"
     }
    ],
    "confianca": "uma_fonte",
-   "trecho": "com espaçamento de 4 m x 4 m"
+   "trecho": "EA",
+   "revisao": "corrigida",
+   "motivo": "O valor está certo, mas o plantio era de produção. Entrou na frente a tabela do MMA, que indica a espécie para praças e parques do Acre e do Amazonas."
   },
   {
    "slug": "murta",
@@ -109,7 +121,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "C, EA",
-   "nota": "Os dois volumes são da mesma coletânea: contam como uma. Só sustenta o plantio no chão, não a calçada."
+   "nota": "Os dois volumes são da mesma coletânea: contam como uma. Só sustenta o plantio no chão, não a calçada.",
+   "revisao": "aprovada"
   },
   {
    "slug": "aroeira-salsa",
@@ -123,7 +136,8 @@
    ],
    "confianca": "uma_fonte",
    "trecho": "C, EA",
-   "nota": "Só sustenta o plantio no chão, não a calçada."
+   "nota": "Só sustenta o plantio no chão, não a calçada.",
+   "revisao": "aprovada"
   },
   {
    "slug": "buriti-palito",
@@ -136,7 +150,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "trecho": "EA*"
+   "trecho": "EA*",
+   "revisao": "aprovada"
   }
  ],
  "nao_achado": [],
@@ -158,7 +173,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "As duas são da Universidade da Flórida: contam como uma."
+   "nota": "As duas são da Universidade da Flórida: contam como uma.",
+   "confere": true
   },
   {
    "slug": "grama-sao-carlos",
@@ -177,7 +193,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "DIVERGENTE: a Universidade do Havaí (dado do NRCS) diz velocidade média para se estabelecer; o Plant Pono, também do Havaí, diz que se espalha depressa."
+   "nota": "DIVERGENTE: a Universidade do Havaí (dado do NRCS) diz velocidade média para se estabelecer; o Plant Pono, também do Havaí, diz que se espalha depressa.",
+   "confere": true
   },
   {
    "slug": "murta",
@@ -195,7 +212,9 @@
      "local": "p. 294, ficha Blepharocalyx salicifolius, Usos: alimentício"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": false,
+   "motivo": "O valor da ficha fica, com a fonte de hoje, que descreve a polpa e a bebida. O artigo de 2016 usou frutos do Ceará com o dobro do tamanho dos desta espécie, e ele mesmo não põe o Ceará na área dela: pode ser outra planta. O \"alimentício\" da Embrapa já foi recusado antes neste campo."
   },
   {
    "slug": "mandacaru-da-praia",
@@ -208,7 +227,7 @@
    "citacoes": [
     {
      "fonte_id": "gbif-etiquetas-cereus-fernambucensis",
-     "local": "onze coletores escrevem 'heliófila' ou 'heliófilo', como JBRJ RB01109795 (Vasconcelos, RJ), JBRJ RB00872764 (R. S. Fernandes, RJ), JBRJ RB00752000 (Bovini, RJ), UFES 65892 (Couto, ES), MBML 34472 (Fontana, ES) e JBRJ RB00063374 (Giordano, RJ); duas falam de planta na sombra (UNIVASF 22601 e JBRJ RB00063270); é o habitat, não recomendação de cultivo"
+     "local": "dez coletores escrevem 'heliófila' ou 'heliófilo', como JBRJ RB01109795 (Vasconcelos, RJ), JBRJ RB00872764 (R. S. Fernandes, RJ), JBRJ RB00752000 (Bovini, RJ), UFES 65892 (Couto, ES), MBML 34472 (Fontana, ES) e JBRJ RB00063374 (Giordano, RJ); três falam de planta na sombra (UNIVASF 22601, JBRJ RB00063270 e JBRJ RB00515677); é o habitat, não recomendação de cultivo"
     },
     {
      "fonte_id": "mandacaru-da-praia-useful-tropical-plants",
@@ -216,7 +235,9 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "As três etiquetas que a ficha cita entram na fonte única de etiquetas. A Useful Tropical Plants fica por ser a única que fala de cultivo."
+   "nota": "As três etiquetas que a ficha cita entram na fonte única de etiquetas. A Useful Tropical Plants fica por ser a única que fala de cultivo.",
+   "confere": true,
+   "motivo": "O valor está certo; a contagem, não. Refeita nos 932 registros: dez coletores dizem que é de sol e três etiquetas falam de sombra."
   },
   {
    "slug": "sorva",
@@ -235,7 +256,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "A fonte dá a altura por ano, sem usar a palavra. De 0,5 a 1 m por ano é crescimento médio no guia do Museu Goeldi (p. 72)."
+   "nota": "A fonte dá a altura por ano, sem usar a palavra. De 0,5 a 1 m por ano é crescimento médio no guia do Museu Goeldi (p. 72).",
+   "confere": true
   },
   {
    "slug": "priprioca",
@@ -253,7 +275,8 @@
      "local": "p. 1, resumo: plantio em canteiros de 1,2 m de largura, com 20 cm entre as plantas"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true
   },
   {
    "slug": "vassoura-vermelha",
@@ -272,7 +295,9 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O arboreto da Universidade do Arizona fala da planta, não do fruto. Quem diz que não se come é o Plant Pono."
+   "nota": "O arboreto da Universidade do Arizona fala da planta, não do fruto. Quem diz que não se come é o Plant Pono.",
+   "confere": false,
+   "motivo": "A Universidade do Arizona só diz que a planta tem saponina e não fala do fruto. O valor fica com a fonte de hoje, e o campo continua na lista dos que só têm fonte fraca."
   },
   {
    "slug": "ipe-amarelo-do-brejo",
@@ -291,7 +316,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "DIVERGENTE: a Coletânea do MMA diz lento; a Useful Tropical Plants diz moderado, com cerca de 2,5 m em 2 anos."
+   "nota": "DIVERGENTE: a Coletânea do MMA diz lento; a Useful Tropical Plants diz moderado, com cerca de 2,5 m em 2 anos.",
+   "confere": true
   },
   {
    "slug": "heliconia-acuminata",
@@ -303,9 +329,16 @@
     {
      "fonte_id": "plantas-futuro-norte",
      "local": "PDF p. 1350 (impressa 1349), cultivo das helicônias do capítulo: solo fértil, com umidade constante e sem encharcar; água demais favorece fungos nas raízes"
+    },
+    {
+     "fonte_id": "monaco-nature-heliconia-acuminata",
+     "local": "texto de cultivo: solo mantido quase sempre úmido, sem água parada; o excesso causa podridão"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "nota": "O livro brasileiro sustenta a umidade constante sem encharcar; o \"quase sempre\" e o apodrecimento vêm do jardim de Mônaco.",
+   "confere": true,
+   "motivo": "Voltou a citação de Mônaco: só ela diz \"quase sempre úmida\" e que a planta apodrece. O livro fala em umidade constante e fungo na raiz."
   },
   {
    "slug": "heliconia-pendente",
@@ -321,10 +354,16 @@
     {
      "fonte_id": "ufl-ifas-fps248-heliconia-rostrata",
      "local": "p. 3, Use and Management: cresce e floresce melhor em solo fértil e úmido"
+    },
+    {
+     "fonte_id": "monaco-nature-heliconia-rostrata",
+     "local": "texto de cultivo: solo mantido quase sempre úmido, sem água parada; o excesso causa podridão"
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "A Universidade da Flórida só sustenta a terra úmida; o cuidado com a água parada é do livro brasileiro."
+   "nota": "O livro brasileiro sustenta a umidade constante sem encharcar; o \"quase sempre\" e o apodrecimento vêm do jardim de Mônaco. A Universidade da Flórida só sustenta a terra úmida.",
+   "confere": true,
+   "motivo": "Voltou a citação de Mônaco: só ela diz \"quase sempre úmida\" e que a planta apodrece. O livro fala em umidade constante e fungo na raiz."
   },
   {
    "slug": "sororoquinha",
@@ -343,30 +382,29 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "As três espécies têm registro no Brasil no GBIF (consulta em 29/12/2026)."
+   "nota": "As três espécies têm registro no Brasil no GBIF (consulta em 29/12/2026).",
+   "confere": true
   },
   {
    "slug": "inga-cipo",
    "campo": "alertas",
    "problema": "o tipo estava errado: as fontes dizem que escapou do cultivo, não que invade",
-   "fonte": "plantpono-hpwra-inga-edulis, nzpcn-inga-edulis",
+   "fonte": "plantpono-hpwra-inga-edulis",
    "valor": [
     {
      "tipo": "outro",
-     "texto": "Fora da sua área natural pode escapar do cultivo: já se naturalizou na Austrália e na Costa Rica. Na Nova Zelândia, nasceram muitas mudas em volta de uma árvore plantada. No Brasil é nativa."
+     "texto": "Fora da sua área natural pode escapar do cultivo: já se naturalizou na Austrália e na Costa Rica. No Brasil é nativa."
     }
    ],
    "citacoes": [
     {
      "fonte_id": "plantpono-hpwra-inga-edulis",
      "local": "High risk traits: naturalizada fora da área nativa, como na Austrália e na Costa Rica; avaliação 'Evaluate', 31/05/2011; não naturalizada no Havaí"
-    },
-    {
-     "fonte_id": "nzpcn-inga-edulis",
-     "local": "Habitat e Ecology: naturalizada em 2007; muitas mudas em volta de uma árvore grande plantada, em Auckland"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true,
+   "motivo": "O tipo \"outro\" está certo. Saiu a frase da Nova Zelândia: o cadastro oficial de nomes de lá (NZOR, com artigo de 2024) diz que a planta chamada de Inga edulis no país é outra espécie, Inga feuillei."
   },
   {
    "slug": "jacobinia",
@@ -394,7 +432,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O Plant Pono tira o dado do mesmo artigo de 2004: conta como uma fonte."
+   "nota": "O Plant Pono tira o dado do mesmo artigo de 2004: conta como uma fonte.",
+   "confere": true
   },
   {
    "slug": "samambaia-azul",
@@ -418,7 +457,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "As duas fontes citam os mesmos trabalhos sobre a África do Sul e o Havaí: contam como uma."
+   "nota": "As duas fontes citam os mesmos trabalhos sobre a África do Sul e o Havaí: contam como uma.",
+   "confere": true
   },
   {
    "slug": "cipo-alho",
@@ -441,7 +481,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O texto da Embrapa e o do IIAP são quase iguais: contam como uma. A Useful Tropical Plants fica por dar o teto de 3 m."
+   "nota": "O texto da Embrapa e o do IIAP são quase iguais: contam como uma. A Useful Tropical Plants fica por dar o teto de 3 m.",
+   "confere": true
   },
   {
    "slug": "puca-preto",
@@ -474,7 +515,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "Março vem só do WebAmbiente; nas etiquetas, só um coletor tem flor nesse mês. O Slow Food (jul a set) saiu porque não soma nada."
+   "nota": "Março vem só do WebAmbiente; nas etiquetas, só um coletor tem flor nesse mês. O Slow Food (jul a set) saiu porque não soma nada.",
+   "confere": true
   },
   {
    "slug": "camboim",
@@ -488,7 +530,8 @@
      "local": "ficha de Myrciaria tenella (busca pelo nome), Desenvolvimento da muda no campo: lento"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true
   },
   {
    "slug": "camboim",
@@ -510,7 +553,8 @@
      "local": "p. 13, tabela de árvores indicadas para a cidade: Myrciaria tenella"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "camboim",
@@ -526,7 +570,8 @@
      "local": "p. 6, Myrciaria tenella, coluna de solos: úmidos e inundados"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true
   },
   {
    "slug": "maracuja-poranga",
@@ -548,25 +593,21 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O estudo só sustenta a estaquia. A semente continua só na Useful Tropical Plants."
+   "nota": "O estudo só sustenta a estaquia. A semente continua só na Useful Tropical Plants.",
+   "confere": true
   },
   {
    "slug": "cambuca",
    "campo": "luz",
    "problema": "a universidade diz que prefere meia-sombra",
-   "fonte": "uf-ifas-hs1519, fzb-rs-tabela-aplicacao-arvores, plantpono-hpwra-plinia-edulis",
+   "fonte": "fjbpc-dicas-de-plantio, plantpono-hpwra-plinia-edulis",
    "valor": [
-    "sol_pleno",
-    "meia_sombra"
+    "sol_pleno"
    ],
    "citacoes": [
     {
-     "fonte_id": "uf-ifas-hs1519",
-     "local": "p. 1, Climate: prefere meia-sombra e tolera sol pleno (texto sobre o grupo das jabuticabas, que lista Plinia edulis)"
-    },
-    {
-     "fonte_id": "fzb-rs-tabela-aplicacao-arvores",
-     "local": "p. 6, Marlierea edulis (sinônimo): esciófita (de sombra); é o habitat"
+     "fonte_id": "fjbpc-dicas-de-plantio",
+     "local": "PDF p. 4, Cambucá (Plinia edulis): prefere sol pleno e clima chuvoso"
     },
     {
      "fonte_id": "plantpono-hpwra-plinia-edulis",
@@ -574,18 +615,20 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "DIVERGENTE: a Universidade da Flórida diz que prefere meia-sombra e tolera sol pleno; o Plant Pono só fala de sol pleno; a FZB-RS a classifica como planta de sombra. O texto da Flórida é sobre o grupo, com esta espécie na lista: o revisor aceita?"
+   "nota": "DIVERGENTE: o Jardim Botânico de Poços de Caldas e o Plant Pono dizem sol pleno (usado); a FZB-RS, p. 6, a classifica como planta de sombra, mas pelo habitat; no Plant Pono, as mudas ficam na sombra por 2 anos antes do plantio.",
+   "confere": true,
+   "motivo": "O texto da Flórida é sobre a jabuticaba (Plinia cauliflora) e só põe o cambucá numa lista: não vale para esta espécie. O Jardim Botânico de Poços de Caldas fala do cambucá e diz que prefere sol pleno."
   },
   {
    "slug": "cambuca",
    "campo": "poda",
    "problema": "só fonte fraca",
-   "fonte": "uf-ifas-hs1519, plantpono-hpwra-plinia-edulis",
+   "fonte": "fjbpc-dicas-de-plantio, plantpono-hpwra-plinia-edulis",
    "valor": "leve",
    "citacoes": [
     {
-     "fonte_id": "uf-ifas-hs1519",
-     "local": "p. 1, Pruning: nas adultas, poda leve de ramos cruzados, fracos ou mortos; evitar cortar ramos grandes (texto sobre o grupo das jabuticabas, que lista Plinia edulis)"
+     "fonte_id": "fjbpc-dicas-de-plantio",
+     "local": "PDF p. 4, Cambucá (Plinia edulis): só poda de formação da copa e retirada dos galhos que nascem na base do tronco"
     },
     {
      "fonte_id": "plantpono-hpwra-plinia-edulis",
@@ -593,7 +636,9 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O texto da Flórida é sobre o grupo, com esta espécie na lista: o revisor aceita?"
+   "nota": "As duas fontes falam da poda de formação da planta nova.",
+   "confere": true,
+   "motivo": "O valor está certo; o texto da Flórida saiu, porque é sobre a jabuticaba. No lugar entrou o Jardim Botânico de Poços de Caldas, que fala do cambucá."
   },
   {
    "slug": "cutite",
@@ -615,7 +660,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O WebAmbiente sustenta a meia-sombra. O sol pleno continua só na Useful Tropical Plants, que cita Lorenzi."
+   "nota": "O WebAmbiente sustenta a meia-sombra. O sol pleno continua só na Useful Tropical Plants, que cita Lorenzi.",
+   "confere": true
   },
   {
    "slug": "cutite",
@@ -633,7 +679,8 @@
      "local": "ficha de Pouteria macrophylla (busca pelo nome), Desenvolvimento da muda no campo: lento"
     }
    ],
-   "confianca": "uma_fonte"
+   "confianca": "uma_fonte",
+   "confere": true
   },
   {
    "slug": "aroeira-salsa",
@@ -652,7 +699,8 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "O 3º ano e as folhas amarelas vêm só da CSBE."
+   "nota": "O 3º ano e as folhas amarelas vêm só da CSBE.",
+   "confere": true
   },
   {
    "slug": "fedegoso-do-mato",
@@ -671,7 +719,9 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "DIVERGENTE: a Coletânea do MMA diz velocidade alta, mais de 75 cm por ano; a Useful Tropical Plants diz ritmo médio, mas também mais de 2 m em 2 anos."
+   "nota": "DIVERGENTE: a Coletânea do MMA diz velocidade alta, mais de 75 cm por ano; a Useful Tropical Plants diz ritmo médio, mas também mais de 2 m em 2 anos.",
+   "confere": false,
+   "motivo": "Fica médio. As fontes discordam e vale o valor mais cauteloso; o \"alta\" desta mesma tabela já foi retirado em 28/12/2026 e a divergência já está anotada na ficha."
   },
   {
    "slug": "fedegoso-do-mato",
@@ -691,7 +741,8 @@
      "local": "Propagation: semente, semeada logo que madura; germina pouco, em 40 a 60 dias (cita Lorenzi)"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "cipo-de-ouro",
@@ -704,14 +755,16 @@
    "citacoes": [
     {
      "fonte_id": "gbif-etiquetas-stigmaphyllon-ciliatum",
-     "local": "dezessete coletores escrevem 'heliófila' ou 'sol pleno', como PEL 12893 (Scherdien, RS, 'sol pleno'), UFES 67197 (Couto, ES), JBRJ RB01378419 (Pinto, RJ), JBRJ RB00695742 (Barros, SC), JBRJ RB00215742 (Giordano, RJ) e MUFAL 376 (Fontella, AL); uma diz 'esciófila', de sombra (JBRJ RB00514402, ES); é o habitat, não recomendação de cultivo"
+     "local": "dezessete coletores escrevem 'heliófila' ou 'sol pleno', como PEL 12893 (Scherdien, RS, 'sol pleno'), UFES 67197 (Couto, ES), JBRJ RB01378419 (Pinto, RJ), JBRJ RB00695742 (Barros, SC), JBRJ RB00215742 (Giordano, RJ) e MUFAL 376 (Fontella, AL); duas dizem que é de sombra (JBRJ RB00514402, ES, e JBRJ RB00695706, RJ); é o habitat, não recomendação de cultivo"
     },
     {
      "fonte_id": "gardeners-monthly-1887-stigmaphyllon",
      "local": "texto sobre cultivo ao ar livre: pede lugar ensolarado"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true,
+   "motivo": "O valor está certo; faltava contar uma segunda etiqueta de sombra, do Rio de Janeiro."
   },
   {
    "slug": "caete",
@@ -729,18 +782,19 @@
      "local": "Growth and development: reproduz-se por semente e por rizoma; a água espalha sementes e pedaços de rizoma"
     }
    ],
-   "confianca": "confirmado"
+   "confianca": "confirmado",
+   "confere": true
   },
   {
    "slug": "cacaui",
    "campo": "crescimento",
-   "problema": "a fonte melhor diz outra coisa: crescimento moderado, e não lento",
-   "fonte": "mma-coletanea-arborizacao-norte-2026, utp-theobroma-speciosum",
-   "valor": "medio",
+   "problema": "só fonte fraca; a tabela do MMA diz outra coisa",
+   "fonte": "unamad-cacao-silvestre-viveiro-2018, utp-theobroma-speciosum",
+   "valor": "lento",
    "citacoes": [
     {
-     "fonte_id": "mma-coletanea-arborizacao-norte-2026",
-     "local": "PDF p. 466, tabela do Tocantins (legenda na p. 474), Theobroma speciosum: velocidade de crescimento moderada, de 50 a 75 cm por ano"
+     "fonte_id": "unamad-cacao-silvestre-viveiro-2018",
+     "local": "PDF p. 15, citando Lorenzi 1998: no campo o desenvolvimento é lento, com até 1,5 m de altura aos 2 anos"
     },
     {
      "fonte_id": "utp-theobroma-speciosum",
@@ -748,7 +802,9 @@
     }
    ],
    "confianca": "uma_fonte",
-   "nota": "DIVERGENTE: a Coletânea do MMA diz moderada, de 50 a 75 cm por ano; a Useful Tropical Plants diz lento, até 1,5 m em 2 anos, que é a mesma medida. Se o revisor preferir o mais cauteloso, fica lento."
+   "nota": "DIVERGENTE: a tese da UNAMAD e a Useful Tropical Plants, as duas citando Lorenzi, dizem lento, até 1,5 m em 2 anos (usado); a Coletânea do MMA, PDF p. 466, diz moderada, de 50 a 75 cm por ano.",
+   "confere": true,
+   "motivo": "Fica lento. As fontes discordam e vale o valor mais cauteloso; a tese de Madre de Dios, também citando Lorenzi, diz lento, com até 1,5 m em 2 anos."
   },
   {
    "slug": "taioba",
@@ -767,14 +823,17 @@
     }
    ],
    "confianca": "confirmado",
-   "nota": "As duas falam do gênero. A cartilha da UFG fala em risco de morte; a Pet Poison Helpline diz gravidade leve."
+   "nota": "As duas falam do gênero. A cartilha da UFG fala em risco de morte; a Pet Poison Helpline diz gravidade leve.",
+   "confere": true
   }
  ],
  "retirar": [
   {
    "slug": "ipe-amarelo-do-brejo",
    "campo": "rega",
-   "motivo": "A Useful Tropical Plants só diz que o solo deve ser úmido a encharcado. Pelo REGRAS, solo não vale como rega, e nenhuma outra fonte fala de rega."
+   "motivo": "A Useful Tropical Plants só diz que o solo deve ser úmido a encharcado. Pelo REGRAS, solo não vale como rega, e nenhuma outra fonte fala de rega.",
+   "confere": true,
+   "motivo_revisao": "A fonte foi relida e só fala do solo, úmido a encharcado. Isso não vale para rega (parte 6)."
   }
  ],
  "sem_fonte_melhor": [

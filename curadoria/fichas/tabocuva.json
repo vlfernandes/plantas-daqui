@@ -1,0 +1,572 @@
+{
+  "especie_id": 17629,
+  "nome": "Pera glabrata",
+  "nome_popular_principal": "tabocuva",
+  "tipo": "arvore",
+  "resumo": "A tabocuva, também chamada de tamanqueira, é uma árvore da Amazônia, da Caatinga, do Cerrado e da Mata Atlântica. A copa é redonda, fechada e verde o ano todo. As flores são amarelas, pequenas e discretas. O fruto se abre quando amadurece e mostra sementes pretas com uma capa vermelha e oleosa, que muitas aves comem, como o sabiá-barranco e o saí-azul. Gosta de sol, aceita meia-sombra e vai bem em solo fértil e bem drenado.",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619945992/medium.jpg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/619945992"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619946379/medium.jpg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/619946379"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82472325/medium.jpeg",
+      "autor": "(c) Márcia Martins, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/82472325"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259903613/medium.jpeg",
+      "autor": "(c) Lucas Kaminski, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/259903613"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772148375/medium.jpg",
+      "autor": "no rights reserved",
+      "licenca": "cc0",
+      "origem": "https://www.inaturalist.org/photos/772148375"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248984484/medium.jpeg",
+      "autor": "(c) JG, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/248984484"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467654423/medium.jpeg",
+      "autor": "(c) Marcelo Venturi, some rights reserved (CC BY-SA)",
+      "licenca": "cc-by-sa",
+      "origem": "https://www.inaturalist.org/photos/467654423"
+    }
+  ],
+  "luz": {
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, Tolerância à sombra: sim; tabela da p. 827"
+      },
+      {
+        "fonte_id": "pena-2020-especies-saf-cerrado",
+        "local": "PDF p. 15, tabela: heliófita (de sol)"
+      },
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "Tolerância a sombra: tolera em todo o ciclo"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "porte_m": {
+    "valor": 15.0,
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, Altura quando adulta: 2 a 15 m"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "crescimento": {
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742 e tabela da p. 827: velocidade de crescimento rápida"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "calcada": {
+    "valor": "apta",
+    "citacoes": [
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 114: para ruas, em calçadas largas e sem fiação"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I (espécies para calçada x local), nº 31, PDF p. 1: calçada de 2 a 3 m, coluna com rede elétrica, com poda de condução obrigatória (legenda na p. 3)"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 433, tabela de MT: calçada e espaços abertos, raiz apropriada"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 114: calçadas sem fiação"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "vaso_ou_chao": {
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 114: ruas, em calçadas largas"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I, nº 31, PDF p. 1: plantio em calçada"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "solo": {
+    "valor": [
+      "fértil",
+      "bem drenado"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, Solo ou substrato: bem drenado e fértil"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "poda": {
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I, nº 31, PDF p. 1 e legenda da p. 3: poda de condução obrigatória, sob rede elétrica"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "propagacao": {
+    "valor": [
+      "semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, Sementes e Plantio: por mudas"
+      },
+      {
+        "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+        "local": "p. 133: propagação por sementes"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "floracao_meses": {
+    "valor": [
+      1,
+      2,
+      3
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "PDF p. 4, nº 31: janeiro a março"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 89: janeiro a março"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 392, tabela do Rio de Janeiro: janeiro a março"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutificacao_meses": {
+    "valor": [
+      1,
+      2,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "PDF p. 4, nº 31: outubro a janeiro"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 89: outubro a janeiro"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, coleta de sementes: outubro a janeiro"
+      },
+      {
+        "fonte_id": "francisco-2007-pera-glabrata-aves",
+        "local": "p. 629: frutos maduros de novembro a fevereiro, no cerrado de São Paulo"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutifera": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "pets": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "abelhas": {
+    "valor": [
+      "abelhas (espécies não identificadas nas fontes)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, Polinização: abelhas"
+      },
+      {
+        "fonte_id": "figueiredo-2024-arborizacao-fauna-sp",
+        "local": "lista por grupo de visitantes: Pera glabrata (AB), abelhas"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "aves": {
+    "valor": [
+      "Turdus leucomelas (sabiá-barranco)",
+      "Dacnis cayana (saí-azul)",
+      "Colaptes melanochloros (pica-pau-verde-barrado)",
+      "Elaenia spp. (guaracavas)",
+      "Vireo olivaceus (juruviara)",
+      "Tangara sayaca (sanhaço-cinzento)",
+      "Tangara cayana (saíra-amarela)",
+      "Turdus amaurochalinus (sabiá-poca)",
+      "Empidonomus varius (peitica)",
+      "Myiarchus tyrannulus (maria-cavaleira-de-rabo-enferrujado)",
+      "Myiarchus ferox (maria-cavaleira)",
+      "Antilophia galeata (soldadinho)",
+      "Cyanocorax chrysops (gralha-picaça)",
+      "Ramphocelus carbo (pipira-vermelha)",
+      "Zonotrichia capensis (tico-tico; come a capa da semente)",
+      "Coereba flaveola (cambacica; come a capa da semente)",
+      "Nemosia pileata (saíra-de-chapéu-preto; come a capa da semente)",
+      "Cyclarhis gujanensis (pitiguari; come a capa da semente)",
+      "Setophaga pitiayumi (mariquita; come a capa da semente)",
+      "Piranga flava (sanhaço-de-fogo; come a capa da semente)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "francisco-2007-pera-glabrata-aves",
+        "local": "p. 630, Tabela 1: 14 aves que engolem a semente e 6 que comem só a capa; 60 horas de observação no cerrado, em dezembro de 1999 e janeiro de 2000"
+      },
+      {
+        "fonte_id": "macedo-2014-arboreas-ornamentais-rn",
+        "local": "p. 133: frutos procurados por pássaros"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "alergia",
+        "texto": "Cuidado ao mexer nos frutos: eles podem causar alergia.",
+        "para": [
+          "pessoas"
+        ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "A casca da raiz tem uma substância (plumbagina) que irrita a pele e pode formar bolhas. Não achamos caso em pessoa ou em animal com esta árvore.",
+        "para": [
+          "pessoas"
+        ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "Na calçada, só se ela for larga e sem fios: a árvore pode chegar a 15 metros. Itabaiana e Joinville aceitam. Um livro do Ministério do Meio Ambiente só a indica para áreas abertas no Espírito Santo e em São Paulo.",
+        "para": []
+      },
+      {
+        "tipo": "outro",
+        "texto": "A árvore pega pragas e doenças com facilidade.",
+        "para": []
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 742, Coleta e beneficiamento: a manipulação dos frutos pode causar alergia; altura de 2 a 15 m"
+      },
+      {
+        "fonte_id": "bodd-euphorbiaceae",
+        "local": "verbete Pera ferruginea (sinônimo de P. glabrata na Flora): a casca da raiz tem plumbagina, que é vesicante"
+      },
+      {
+        "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+        "local": "PDF p. 114: calçadas largas e sem fiação"
+      },
+      {
+        "fonte_id": "joinville-pma-anexos",
+        "local": "Anexo I, nº 31, PDF p. 1"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 346 (ES) e p. 424 (SP): só espaços abertos (EA), raiz não apropriada para calçada (NA)"
+      },
+      {
+        "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+        "local": "p. 74 e 75, Tabela 8: alta suscetibilidade a pragas e doenças"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "nomes_populares": [
+    {
+      "nome": "tamanqueira",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 742, Identificação"
+        },
+        {
+          "fonte_id": "itabaiana-cartilha-arborizacao-2025",
+          "local": "PDF p. 114"
+        },
+        {
+          "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+          "local": "p. 195"
+        }
+      ]
+    },
+    {
+      "nome": "tobocuva",
+      "citacoes": [
+        {
+          "fonte_id": "sp-arborizacao",
+          "local": "PDF p. 88"
+        },
+        {
+          "fonte_id": "sp-viveiros-arvores-t",
+          "local": "lista de árvores com a letra T"
+        }
+      ]
+    },
+    {
+      "nome": "seca-ligeiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 742, Identificação"
+        },
+        {
+          "fonte_id": "joinville-pma-anexos",
+          "local": "Anexo I, nº 31, PDF p. 1"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 365, tabela de Goiás e DF"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-sapateiro",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "pena-2020-especies-saf-cerrado",
+          "local": "PDF p. 15"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 365, tabela de Goiás e DF"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-tamanco",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 742, Identificação"
+        }
+      ]
+    },
+    {
+      "nome": "pau-tamanco",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 43813"
+        }
+      ]
+    },
+    {
+      "nome": "sapateiro",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "tabacuva",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "cabeluda-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "folha-miúda",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares, como \"folha-miuda\""
+        }
+      ]
+    },
+    {
+      "nome": "sete-casca",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "sete-cascos",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 24569"
+        }
+      ]
+    },
+    {
+      "nome": "sete-casco",
+      "citacoes": [
+        {
+          "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+          "local": "PDF p. 346, tabela do Espírito Santo"
+        }
+      ]
+    },
+    {
+      "nome": "pereira",
+      "citacoes": [
+        {
+          "fonte_id": "goeldi-guia-arvores-ornamentais-2024",
+          "local": "p. 195"
+        }
+      ]
+    },
+    {
+      "nome": "laranjeira-do-cerrado",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "tamanqueiro",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "vassoura",
+      "citacoes": [
+        {
+          "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+          "local": "PDF p. 392, tabela do Rio de Janeiro"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (29/12/2026): citações conferidas uma a uma. PLUMBAGINA: a Flora traz Pera ferruginea como sinônimo de Pera glabrata, então o aviso vale; o texto foi refeito para leigo e diz que não há caso conhecido. FRUTIFICAÇÃO ganhou fevereiro (Francisco 2007, p. 629). LUZ passou a uma_fonte: só Pena fala em sol, e a sombra vem do guia Recomposição e do WebAmbiente. A alergia ao mexer no fruto está em 'Coleta e beneficiamento', não em 'Observações gerais'. NOME: 'tamanqueira' aparece em mais fontes para esta espécie, mas também é nome de Aegiphila, Zanthoxylum rhoifolium, Alchornea e Simarouba, e 'tamanqueiro' já é o principal de uma Aegiphila. Ficou 'tabocuva', e 'tamanqueira' está no resumo e na busca. NOME PRINCIPAL: 'tabocuva' é da Flora, do registro de mudas (nº 24570), do guia Recomposição e da Coletânea MMA (MT e SP). 'Tamanqueira' é muito usado também, mas divide o nome com a Aegiphila. Um nome da Flora e do WebAmbiente ficou fora, por ser ofensivo. NOME CIENTÍFICO: na Flora, Pera ferruginea e Pera obovata são sinônimos. DIVERGENTE: porte_m — 2 a 15 m (Recomposição), 8 a 14 m (São Paulo), 8 a 10 m (Itabaiana e Macedo), 6 a 10 m (Joinville). Ficou a maior. DIVERGENTE: crescimento — rápido no guia Recomposição, lento no WebAmbiente. DIVERGENTE: calcada — Itabaiana e Joinville a favor, com RJ, MT e AP na Coletânea MMA; ES e SP na mesma Coletânea, só em áreas abertas. Pela regra de uma contra e duas a favor, ficou apta, com alerta. DIVERGENTE: sob_fiacao — Joinville aceita sob rede, com poda de condução; Itabaiana só sem fiação. DIVERGENTE: meses — a Coletânea dá flor em julho e agosto e fruto em setembro e outubro em Goiás, e quase o ano todo no ES; não entraram. PETS: gênero ausente das listas da ASPCA e do MSD, mas a casca da raiz tem plumbagina, que irrita: sem_dados. AVES: a fonte chama o sanhaço de Thraupis sayaca, a mariquita de Parula pitiayumi e a juruviara de Vireo olivaceus (hoje Vireo chivi no Brasil). A lista de psitacídeos de São Carlos tem registros de Eupsittula aurea nesta árvore, sem dizer a parte comida; não entrou. FRUTÍFERA: nada. Procurados e não achados: rega, quando regar, dano de raiz a piso e borboletas.",
+  "raiz": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_texto": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_tipo": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "rega_quando": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  }
+}

@@ -65,14 +65,10 @@
     "confianca": "uma_fonte"
   },
   "rega": {
-    "valor": "muita",
-    "citacoes": [
-      {
-        "fonte_id": "ipe-amarelo-do-brejo-useful-tropical-plants",
-        "local": "seção Cultivation Details: exige solo úmido a encharcado"
-      }
-    ],
-    "confianca": "uma_fonte"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
   },
   "porte_m": {
     "valor": 15,
@@ -94,8 +90,12 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": "medio",
+    "valor": "lento",
     "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+        "local": "PDF p. 196 (impressa 164), 8.8.3.5, Handroanthus umbellatus: crescimento lento"
+      },
       {
         "fonte_id": "ipe-amarelo-do-brejo-useful-tropical-plants",
         "local": "seção Cultivation Details: crescimento moderado, cerca de 2,5 m em 2 anos"
@@ -186,10 +186,14 @@
     "confianca": "confirmado"
   },
   "poda": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+        "local": "PDF p. 196 (impressa 164), 8.8.3.5, Handroanthus umbellatus: a copa rala não deve levar poda severa, que descaracteriza a planta"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "propagacao": {
     "valor": [
@@ -319,7 +323,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisada em 24/12/2026: listas de calçada, altura, floração, nome e fotos conferidos nas fontes. Mudou: luz de sol_pleno para sem_dados; floração ganhou novembro; o alerta cita Joinville. A ficha fica incompleta por falta de luz. Nas listas aparece como Tabebuia umbellata, sinônimo. Não confundir com ipe-amarelo (H. chrysotrichus), ipe-amarelo-serratifolius, ipe-amarelo-do-cerrado e ipe-verde; esta última ficha tem ipê-da-várzea entre os nomes, que a Flora também dá a esta espécie. luz: a página do jardim botânico da Universidade do Norte da Flórida (Tabebuia umbellata, sol pleno) saiu: descreve árvore de 12 a 15 pés, muito resistente à seca, nativa do Cone Sul, enquanto esta é de brejo, de 10 a 15 m e só do Brasil; não dá para confirmar que é a mesma espécie. Restam etiquetas de um só coletor, C. Luchiari (RB 00442726, 00443146 e 00442741: heliófita; RB 00442737: semissombreada). A coleta J.P.P. Carauta 202 (RB 01296877), de planta cultivada, diz só \"local ensolarado\", que descreve o lugar e não classifica a planta. O viveiro Casa das Árvores (SC) diz heliófita, mas é loja. DIVERGENTE: porte_m — São Paulo (Anexo II) e Joinville 10–15 m; Curitiba 8–12 m; Rio 5–10 m; Caraguatatuba até 6 m; etiquetas com 14 e 18 m. No Anexo I de São Paulo (p. 66) aparece 4–10 m, mas a linha parece trocada com a vizinha. DIVERGENTE: sob_fiacao — Curitiba só sem fiação; Caraguatatuba (p. 13 e 17) a põe entre as pequenas, admitidas sob fiação; São Paulo admite grande porte com poda de condução; pela regra, false. DIVERGENTE: calcada — Joinville só a lista para praças e parques (PDF p. 6), o que não é proibição; oito listas de calçada a favor. DIVERGENTE: floracao_meses — São Paulo, Joinville e Rio ago–out; Plantas para o Futuro Sul p. 854 set–nov. pets: listas ASPCA (cães e gatos) e tabela do Manual MSD Veterinário conferidas em 24/12/2026: gênero ausente. sem_dados pelo mesmo critério dos outros ipês do site: gênero com lapachol, que matou fetos de ratas (Guerra et al. 2001, https://www.scielo.br/j/rbbio/a/khPDFnDLwBQD5dtQkwLVhQx/). Alergia ao pó da madeira é relatada no gênero, não nesta espécie, e não virou alerta. Plantas para o Futuro Sul p. 854 a lista entre as melíferas, sem citar abelhas; por isso abelhas fica sem_dados. Fotos: 7 de 10 olhadas (ramo sem folhas, flor amarela, casca e árvore inteira), todas do mesmo autor, no litoral de Santa Catarina, com grau de pesquisa e identificação confirmada por outras duas pessoas; o cálice curto e quase sem pelos afasta o ipê-amarelo H. chrysotrichus. | Completar (28/12/2026): luz, rega, crescimento, propagacao. | Completar (28/12/2026): sob_fiacao (corrigido).\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas. | Completar (29/12/2026): abelhas. | Completar (29/12/2026): vaso_ou_chao.",
+  "revisao_notas": "Revisada em 24/12/2026: listas de calçada, altura, floração, nome e fotos conferidos nas fontes. Mudou: luz de sol_pleno para sem_dados; floração ganhou novembro; o alerta cita Joinville. A ficha fica incompleta por falta de luz. Nas listas aparece como Tabebuia umbellata, sinônimo. Não confundir com ipe-amarelo (H. chrysotrichus), ipe-amarelo-serratifolius, ipe-amarelo-do-cerrado e ipe-verde; esta última ficha tem ipê-da-várzea entre os nomes, que a Flora também dá a esta espécie. luz: a página do jardim botânico da Universidade do Norte da Flórida (Tabebuia umbellata, sol pleno) saiu: descreve árvore de 12 a 15 pés, muito resistente à seca, nativa do Cone Sul, enquanto esta é de brejo, de 10 a 15 m e só do Brasil; não dá para confirmar que é a mesma espécie. Restam etiquetas de um só coletor, C. Luchiari (RB 00442726, 00443146 e 00442741: heliófita; RB 00442737: semissombreada). A coleta J.P.P. Carauta 202 (RB 01296877), de planta cultivada, diz só \"local ensolarado\", que descreve o lugar e não classifica a planta. O viveiro Casa das Árvores (SC) diz heliófita, mas é loja. DIVERGENTE: porte_m — São Paulo (Anexo II) e Joinville 10–15 m; Curitiba 8–12 m; Rio 5–10 m; Caraguatatuba até 6 m; etiquetas com 14 e 18 m. No Anexo I de São Paulo (p. 66) aparece 4–10 m, mas a linha parece trocada com a vizinha. DIVERGENTE: sob_fiacao — Curitiba só sem fiação; Caraguatatuba (p. 13 e 17) a põe entre as pequenas, admitidas sob fiação; São Paulo admite grande porte com poda de condução; pela regra, false. DIVERGENTE: calcada — Joinville só a lista para praças e parques (PDF p. 6), o que não é proibição; oito listas de calçada a favor. DIVERGENTE: floracao_meses — São Paulo, Joinville e Rio ago–out; Plantas para o Futuro Sul p. 854 set–nov. pets: listas ASPCA (cães e gatos) e tabela do Manual MSD Veterinário conferidas em 24/12/2026: gênero ausente. sem_dados pelo mesmo critério dos outros ipês do site: gênero com lapachol, que matou fetos de ratas (Guerra et al. 2001, https://www.scielo.br/j/rbbio/a/khPDFnDLwBQD5dtQkwLVhQx/). Alergia ao pó da madeira é relatada no gênero, não nesta espécie, e não virou alerta. Plantas para o Futuro Sul p. 854 a lista entre as melíferas, sem citar abelhas; por isso abelhas fica sem_dados. Fotos: 7 de 10 olhadas (ramo sem folhas, flor amarela, casca e árvore inteira), todas do mesmo autor, no litoral de Santa Catarina, com grau de pesquisa e identificação confirmada por outras duas pessoas; o cálice curto e quase sem pelos afasta o ipê-amarelo H. chrysotrichus. | Completar (28/12/2026): luz, rega, crescimento, propagacao. | Completar (28/12/2026): sob_fiacao (corrigido).\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas. | Completar (29/12/2026): abelhas. | Completar (29/12/2026): vaso_ou_chao. | Completar (29/12/2026): poda, crescimento (corrigido), rega (retirado). | DIVERGENTE: crescimento — a Coletânea do MMA diz lento; a Useful Tropical Plants diz moderado, com cerca de 2,5 m em 2 anos.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

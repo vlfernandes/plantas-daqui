@@ -1,0 +1,604 @@
+{
+  "especie_id": 7124,
+  "nome": "Lamanonia ternata",
+  "nome_popular_principal": "guaraperê",
+  "tipo": "arvore",
+  "resumo": "O guaraperê é uma árvore da Mata Atlântica e do Cerrado, que perde parte das folhas em uma época do ano. Cada folha costuma ter cinco folhinhas, abertas como os dedos da mão, e fica avermelhada na primavera. As flores são pequenas, branco-amareladas, em cachos de até 20 centímetros, e atraem abelhas. O fruto é seco, e o vento leva as sementes, que têm asa. Cresce devagar, aguenta geada e vai bem em parques e praças.",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379131530/medium.jpeg",
+      "autor": "(c) agujaceratops, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/379131530"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690895615/medium.jpg",
+      "autor": "(c) Filipi Miranda Soares, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/690895615"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375863465/medium.jpg",
+      "autor": "(c) Diogo Luiz, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/375863465"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282127410/medium.jpeg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/282127410"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690895648/medium.jpg",
+      "autor": "(c) Filipi Miranda Soares, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/690895648"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379131542/medium.jpeg",
+      "autor": "(c) agujaceratops, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/379131542"
+    }
+  ],
+  "luz": {
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 512 (impressa 510), Características Silviculturais: heliófila (de sol), tolera sombreamento baixo a médio"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 25, Tabela 2, exigência luminosa: sombra parcial"
+      },
+      {
+        "fonte_id": "pena-2020-especies-saf-cerrado",
+        "local": "PDF p. 11, como Lamanonia tomentosa: heliófita (de sol)"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "porte_m": {
+    "valor": 16.0,
+    "citacoes": [
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 88: 10 a 16 m"
+      },
+      {
+        "fonte_id": "pena-2020-especies-saf-cerrado",
+        "local": "PDF p. 11, como Lamanonia tomentosa: 12 a 16 m"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "crescimento": {
+    "valor": "lento",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 512 (impressa 510), Crescimento e Produção: crescimento lento"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "calcada": {
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 415, tabela de São Paulo: só espaços abertos (EA) e raiz não apropriada para calçada (NA)"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+        "local": "PDF p. 352, tabela de Santa Catarina: só espaços abertos (EA) e raiz não apropriada para calçada (NA)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "sob_fiacao": {
+    "valor": false,
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 20: na lista das nativas de médio a grande porte para calçadas sem fiação, praças e jardins"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "vaso_ou_chao": {
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 512 (impressa 510), Paisagístico: para parques, praças e arborização urbana"
+      },
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 20: calçadas sem fiação, praças e jardins"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "solo": {
+    "valor": [
+      "bem drenado",
+      "tolera solo pobre"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 511 (impressa 509), Solos: drenagem boa a regular, textura franca a argilosa"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 89: solos bem drenados"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 25: solos pobres"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "poda": {
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 512 (impressa 510): poda de condução e desrama periódicas"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "propagacao": {
+    "valor": [
+      "semente",
+      "rebrota"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 511 e 512 (impressas 509 e 510): produção de mudas por semente; rebrota da touça"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "floracao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 510 (impressa 508), Floração: agosto a outubro (DF), outubro a fevereiro (PR, RS e SC), novembro e dezembro (SP), março e abril (BA)"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 89: outubro a dezembro"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 854: novembro a fevereiro"
+      },
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "p. 227 (impressa 216): setembro e outubro"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutificacao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 510 (impressa 508), Frutificação: dezembro a março (RS e SC), janeiro e fevereiro (SP), março e abril (PR), maio e junho (DF)"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 25, Tabela 2, produção de sementes: junho a agosto, no Brasil Central"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutifera": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "pets": {
+    "valor": "sem_relatos",
+    "citacoes": [
+      {
+        "fonte_id": "aspca-plantas",
+        "local": "listas completas de plantas para cães e para gatos, consultadas em 29/12/2026: gênero Lamanonia ausente"
+      },
+      {
+        "fonte_id": "msd-vet-plantas",
+        "local": "tabela de plantas domésticas e ornamentais tóxicas, consultada em 29/12/2026: gênero Lamanonia ausente"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "abelhas": {
+    "valor": [
+      "abelhas (espécies não identificadas nas fontes)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v1",
+        "local": "PDF p. 510 (impressa 508), Vetor de polinização: principalmente as abelhas; p. 512, planta melífera"
+      },
+      {
+        "fonte_id": "figueiredo-2024-arborizacao-fauna-sp",
+        "local": "Grupo 1: Lamanonia ternata (AB), abelhas"
+      },
+      {
+        "fonte_id": "plantas-futuro-sul",
+        "local": "p. 854: na tabela de plantas melíferas"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "aves": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Depende da cidade: Embu das Artes e Jundiaí aceitam esta árvore na calçada. Um livro do Ministério do Meio Ambiente não aceita em São Paulo e em Santa Catarina e considera a raiz imprópria para calçada. A árvore chega a 16 metros.",
+        "para": []
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embu-das-artes-manual-arborizacao-2021",
+        "local": "p. 20: nativas de médio a grande porte para calçadas sem fiação"
+      },
+      {
+        "fonte_id": "jundiai-manual-arborizacao",
+        "local": "p. 23 e 56: Anexo 01, espécies adequadas para calçadas: porte médio a grande, permitida: sim"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 415, tabela de São Paulo: EA e NA"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sul-2026",
+        "local": "PDF p. 352, tabela de Santa Catarina: EA e NA"
+      },
+      {
+        "fonte_id": "sp-arborizacao",
+        "local": "PDF p. 88: 10 a 16 m"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "nomes_populares": [
+    {
+      "nome": "guaperê",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        },
+        {
+          "fonte_id": "plantas-futuro-sul",
+          "local": "p. 854"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+          "local": "PDF p. 415, tabela de São Paulo"
+        }
+      ]
+    },
+    {
+      "nome": "guareperê",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "guareperé-canjiquinha",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 24309"
+        }
+      ]
+    },
+    {
+      "nome": "canjiquinha",
+      "citacoes": [
+        {
+          "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+          "local": "PDF p. 415, tabela de São Paulo"
+        }
+      ]
+    },
+    {
+      "nome": "cangalheiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 352, tabela de Goiás e DF"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-cangalha",
+      "citacoes": [
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 352, tabela de Goiás e DF"
+        }
+      ]
+    },
+    {
+      "nome": "cangalha",
+      "citacoes": [
+        {
+          "fonte_id": "sp-arborizacao",
+          "local": "PDF p. 88"
+        }
+      ]
+    },
+    {
+      "nome": "cangalheira",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "cangabicho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "canga-de-bicho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "açoita-cavalo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "cedrilho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "salgueiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "salgueiro-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "três-folhas",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "cajacatinga",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "carne-de-vaca",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "carvalho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "cedro-do-campo",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "maria-preta",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "sacopeba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "sacopema",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "ubatinga",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v1",
+          "local": "PDF p. 509 (impressa 507), Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "guaraporê",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "p. 227 (impressa 216)"
+        }
+      ]
+    },
+    {
+      "nome": "salgueiro-vermelho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "p. 227 (impressa 216)"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (29/12/2026): citações conferidas uma a uma; nada veio da Lamanonia speciosa. RAIZ: a pesquisa deixou de fora um dado da Embrapa (1998, p. 228), no sinônimo Lamanonia tomentosa: em área alagada a espécie forma raízes tabulares e pneumatóforos. Pela regra, raiz tabular em árvore é precisa_de_espaco. No resumo saiu 'na seca', porque a fonte só diz semicaducifólia. No aviso, a altura entrou e saiu o 'porque', que a fonte não diz. PETS: três buscas novas por toxicidade da espécie, do gênero e da família, sem achado; ficou sem_relatos. A casca tem tanino. NOME PRINCIPAL: 'guaraperê' (Embu, Jundiaí, Plantas para o Futuro Sul) e as grafias parecidas 'guaperê' e 'guareperê' são o nome mais dado à espécie. A Flora não dá nome. 'Carne-de-vaca' ficou só em outros nomes, porque é mais usado para a Roupala montana. NOME CIENTÍFICO: Carvalho v1 trata Lamanonia speciosa como sinônimo, mas a Flora a aceita como outra espécie (MG e BA). Por isso ficaram de fora os dados da FZB e da ESALQ, que estão no nome L. speciosa. Lamanonia tomentosa é sinônimo na Flora. DIVERGENTE: porte_m — 3,5 a 15 m, e até 30 m na idade adulta (Carvalho); 10 a 16 m (São Paulo); 12 a 16 m (Pena). DIVERGENTE: calcada — a favor: Embu e Jundiaí (contam como uma fonte) e, na Coletânea MMA, RS (PDF p. 380) e GO/DF (PDF p. 352, ruas). Contra: SP e SC na mesma Coletânea. O Rio (FPJ, Tabela 3) e o Anexo II de São Paulo só a põem em área interna. Sem duas fontes independentes a favor, ficou nao_recomendada. DIVERGENTE: solo — São Paulo e Carvalho falam de solo bem drenado; Carvalho diz também que é mais comum em solo úmido e aguenta alagamento curto. PETS: busca própria por toxicidade de Lamanonia e da espécie, em 29/12/2026, sem achado. AVES: nada; a semente é levada pelo vento. FRUTÍFERA: nada. Tolerou até 11 graus negativos (Carvalho v1). Procurados e não achados: rega, quando regar, caso de raiz que quebrou piso e borboletas.",
+  "raiz": {
+    "valor": "precisa_de_espaco",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "p. 228 (impressa 217), como Lamanonia tomentosa: em áreas mais alagadas, a espécie forma pneumatóforos e raízes tabulares (cita Ratter 1985)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_texto": {
+    "valor": "Em terreno alagado, a árvore forma raízes em forma de tábua na base do tronco e raízes que saem do chão para respirar.",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "p. 228 (impressa 217), como Lamanonia tomentosa: em áreas mais alagadas, a espécie forma pneumatóforos e raízes tabulares (cita Ratter 1985)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": [
+      "tabular",
+      "aerea"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "p. 228 (impressa 217), como Lamanonia tomentosa: em áreas mais alagadas, a espécie forma pneumatóforos e raízes tabulares (cita Ratter 1985)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "rega_quando": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  }
+}

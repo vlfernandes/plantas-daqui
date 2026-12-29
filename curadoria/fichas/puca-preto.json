@@ -114,10 +114,14 @@
     "procurado_em": "2026-12-28"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 467, tabela do Tocantins (legenda na p. 474), Mouriri pusa: ruas, avenidas, praças, parques e quintais"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -156,14 +160,28 @@
   },
   "floracao_meses": {
     "valor": [
+      3,
+      4,
+      5,
+      6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ],
     "citacoes": [
       {
-        "fonte_id": "slow-food-puca",
-        "local": "página do produto (julho a setembro)"
+        "fonte_id": "gbif-etiquetas-mouriri-pusa",
+        "local": "coletores com flor por mês: abr 12, mai 20, jun 22, jul 25, ago 13, set 12, out 10, nov 11. Ex.: abr: JBRJ RB00879730 (Borges, MG, 2012); mai: JBRJ RB01496213 (Fernandez, MS, 2023); jun: UFG 39279 (Teles, GO, 2023); jul: UFBA 114763 (Ogasawara, BA, 2014); ago: UFC 68564 (Sampaio, CE, 2025); set: UFS 35161 (Felix, SE, 2015); out: UEFS 236825 (Fontana, PE, 2016); nov: UFBA 99148 (Guedes, BA, 2010)"
+      },
+      {
+        "fonte_id": "webambiente-especies",
+        "local": "ficha de Mouriri pusa (busca pelo nome), floração no Cerrado: março, abril, maio, junho, julho e agosto"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 467, tabela do Tocantins (legenda na p. 474), Mouriri pusa: floração em julho e agosto"
       }
     ],
     "confianca": "uma_fonte"
@@ -261,8 +279,8 @@
     "confianca": "sem_dados"
   },
   "videos": [],
-  "revisado_em": "2026-12-23",
-  "revisao_notas": "Revisão independente (23/12/2026). Slow Food: a página trata puçá preto e amarelo como uma espécie só. Na monografia de Morley (NYBG), o fruto de Mouriri pusa é vermelho a preto, com 14–19 mm, e o de M. elliptica é amarelado, com 22–37 mm; a medida do Slow Food (2–3 cm, preto ou amarelo) mistura os dois. Dela ficaram a descrição da árvore e da flor (estames longos e nervuras quase invisíveis são de M. pusa) e o que a Embrapa confirma para M. pusa: porte, sol, solo, abelhas e aves. Saíram usos do fruto, feiras do Piauí e meses de fruto. floracao_meses continua só com ela: uma_fonte. DIVERGENTE: um artigo (Acta Sci. Technol. 2023, doi 10.4025/actascitechnol.v45i1.61765) chama amarelo, marrom e preto de variedades de M. pusa; por isso não foram criadas variedades. luz: várias etiquetas do GBIF, de coletores diferentes, dizem heliófila (RB01496213, RB01450605, RB00589684). nomes_populares: saiu coroa-de-frade, que Morley registra para M. elliptica. pets: mantido sem_relatos; a contraprova é só de extrato da folha. As 7 fotos foram olhadas: os estames longos confirmam M. pusa, pois os de M. elliptica têm cerca de 4 mm. Notas da extração, com o que mudou já corrigido: pets: além das listas, busca de toxicidade em 23/12/2026 achou só estudos com extratos concentrados da folha: sem toxicidade aguda em animais com 5 g/kg por via oral (J. Ethnopharmacology, 2006) e resultado mutagênico em teste com bactérias, em laboratório (Food and Chemical Toxicology, 2008); lidos só no resumo da busca, não citados. Nada sobre o fruto.  Sem fonte para rega, poda, calçada e alertas. Fotos: fora as de Campo Formoso (BA), com fruto alaranjado, que podem ser de Mouriri elliptica, e outra do mesmo lugar; nenhuma das escolhidas mostra fruto.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (23/12/2026). Slow Food: a página trata puçá preto e amarelo como uma espécie só. Na monografia de Morley (NYBG), o fruto de Mouriri pusa é vermelho a preto, com 14–19 mm, e o de M. elliptica é amarelado, com 22–37 mm; a medida do Slow Food (2–3 cm, preto ou amarelo) mistura os dois. Dela ficaram a descrição da árvore e da flor (estames longos e nervuras quase invisíveis são de M. pusa) e o que a Embrapa confirma para M. pusa: porte, sol, solo, abelhas e aves. Saíram usos do fruto, feiras do Piauí e meses de fruto. floracao_meses continua só com ela: uma_fonte. DIVERGENTE: um artigo (Acta Sci. Technol. 2023, doi 10.4025/actascitechnol.v45i1.61765) chama amarelo, marrom e preto de variedades de M. pusa; por isso não foram criadas variedades. luz: várias etiquetas do GBIF, de coletores diferentes, dizem heliófila (RB01496213, RB01450605, RB00589684). nomes_populares: saiu coroa-de-frade, que Morley registra para M. elliptica. pets: mantido sem_relatos; a contraprova é só de extrato da folha. As 7 fotos foram olhadas: os estames longos confirmam M. pusa, pois os de M. elliptica têm cerca de 4 mm. Notas da extração, com o que mudou já corrigido: pets: além das listas, busca de toxicidade em 23/12/2026 achou só estudos com extratos concentrados da folha: sem toxicidade aguda em animais com 5 g/kg por via oral (J. Ethnopharmacology, 2006) e resultado mutagênico em teste com bactérias, em laboratório (Food and Chemical Toxicology, 2008); lidos só no resumo da busca, não citados. Nada sobre o fruto.  Sem fonte para rega, poda, calçada e alertas. Fotos: fora as de Campo Formoso (BA), com fruto alaranjado, que podem ser de Mouriri elliptica, e outra do mesmo lugar; nenhuma das escolhidas mostra fruto. | Completar (29/12/2026): vaso_ou_chao, floracao_meses (corrigido).",
   "nomes_populares": [
     {
       "nome": "mondururu",
