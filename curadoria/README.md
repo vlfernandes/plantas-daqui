@@ -10,11 +10,13 @@ Cada ficha em `fichas/` é um JSON validado por `nativas/ficha.py`. **As regras 
 **Completar ou corrigir fichas, em lote**
 1. Pesquisa: `prompts/pesquisa.md` (ou `prompts/manuais.md`, para manual de cidade) gera `completar/<lote>.json`.
 2. Revisão independente: `prompts/revisao.md` marca cada proposta.
-3. `python scripts/aplicar_completar.py <lote>` aplica só o que foi aprovado ou corrigido. O andamento fica em `completar/andamento.md`.
+3. `python scripts/aplicar_completar.py <lote>` aplica só o que foi aprovado ou corrigido. O andamento fica em `completar/andamento.md`. O que o lote procurou e não achou ganha a data da busca na ficha.
+
+**O que ainda falta procurar:** `python scripts/validar_fichas.py --lacunas`. Campo vazio com data de busca não entra nessa lista; quando ele reabre está em [REGRAS.md](../REGRAS.md), parte 2.
 
 Outros trabalhos: `prompts/selecao.md` (escolher espécies), `prompts/nomes.md` (nomes e variedades), `prompts/mudas.md` (programas de mudas).
 
-Depois de qualquer mudança em ficha, exporte e teste como em [docs/publicar.md](../docs/publicar.md). Os documentos não vão para o git: `scripts/guardar_fontes.py` baixa cada fonte para uma pasta privada e anota o dia e a impressão digital em `acervo.json`. Para ler um PDF, `scripts/pdf_para_texto.py`.
+Depois de qualquer mudança em ficha, exporte e teste como em [docs/publicar.md](../docs/publicar.md). Os documentos não vão para o git: `scripts/guardar_fontes.py` baixa cada fonte para uma pasta privada e anota o dia e a impressão digital em `acervo.json`; se a página é só o resumo de um artigo ou tese, guarda o PDF dela. Para ler um PDF, `scripts/pdf_para_texto.py`.
 
 ## Vigia de fontes (atualização barata)
 Pesquisar de novo gasta muitos tokens; descobrir que uma fonte mudou não gasta nenhum. `scripts/vigiar_fontes.py` só faz HTTP (sem modelo de linguagem), lê `vigia.yaml` e compara com `vigia-estado.json` (versionado). Como cada fonte é checada: Flora (versão do recurso no EML do IPT), IBGE (hash do JSON de metadados; ETag/Last-Modified do shapefile de biomas), ASPCA/MSD/Portaria (hash do texto normalizado: sem script, estilo, menu, rodapé, datas e horas; na Portaria, só o texto entre `desde` e `ate`), manuais de calçada em PDF (ETag/Last-Modified; sem eles, hash do arquivo). Fonte que não responde é aviso, não mudança.

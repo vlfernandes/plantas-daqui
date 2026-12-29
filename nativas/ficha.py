@@ -26,14 +26,14 @@ LARGURA_MIN_CALCADA_M = 1.90
 LARGURA_MEDIO_M = 3.0
 LARGURA_GRANDE_M = 5.0
 
-# Campos exigidos para "curada", além de ≥1 foto, por tipo de planta (decisão de 20/12/2026).
+# Campos exigidos para "curada", além de ≥1 foto, por tipo de planta (REGRAS.md, 10).
 OBRIGATORIOS_POR_TIPO: dict[str, tuple[str, ...]] = {
     "arvore": ("luz", "porte_m"),
     "arbusto": ("luz", "porte_m"),
     "palmeira": ("luz", "porte_m"),
     "trepadeira": ("luz", "suporte"),
-    "cacto_suculenta": ("luz", "rega"),
-    "erva": ("luz", "rega"),
+    "cacto_suculenta": ("luz",),
+    "erva": ("luz",),
 }
 
 
@@ -62,10 +62,13 @@ class Campo(BaseModel, Generic[T]):
     valor: T | None = None
     citacoes: list[Citacao] = []
     confianca: Confianca
+    procurado_em: dt.date | None = None  # dia em que se procurou este dado e não se achou (REGRAS.md, 2)
 
     @model_validator(mode="after")
     def _coerente(self):
         fontes = {c.fonte_id for c in self.citacoes}
+        if self.procurado_em and self.confianca != "sem_dados":
+            raise ValueError("procurado_em só vale em campo sem_dados")
         if self.confianca == "sem_dados":
             if self.valor is not None or self.citacoes:
                 raise ValueError("sem_dados exige valor nulo e nenhuma citação")
@@ -107,6 +110,12 @@ class NomePopular(BaseModel):
     nome: str = Field(min_length=2)
     citacoes: list[Citacao] = Field(min_length=1)
 
+
+# Só se pergunta isto destes tipos; em outro tipo, o campo vazio não é lacuna.
+LENHOSAS = ("arvore", "arbusto", "palmeira")
+SO_DO_TIPO = {"suporte": ("trepadeira",), "calcada": LENHOSAS, "sob_fiacao": LENHOSAS, "raiz": LENHOSAS}
+# Complementos: enriquecem a ficha quando a fonte traz, mas a falta deles não é lacuna.
+COMPLEMENTOS = ("rega_quando", "raiz_texto", "raiz_tipo", "alertas")
 
 MAX_FOTOS = 10  # por ficha: a primeira é a principal
 
@@ -206,6 +215,11 @@ class Ficha(BaseModel):
         """Campos sem dados que importam para este tipo (`suporte` só conta em trepadeira)."""
         return sum(not c.tem_valor for n, c in self.campos().items()
                    if not (n == "suporte" and self.tipo != "trepadeira") and n not in ("sob_fiacao", "rega_quando", "raiz", "raiz_texto", "raiz_tipo"))
+
+    def lacunas_abertas(self) -> list[str]:
+        """Campos vazios que cabem neste tipo de planta e que ainda ninguém procurou."""
+        return [n for n, c in self.campos().items() if not c.tem_valor and c.procurado_em is None
+                and n not in COMPLEMENTOS and self.tipo in SO_DO_TIPO.get(n, (self.tipo,))]
 
 
 def carregar_fontes(path: Path) -> dict[str, Fonte]:

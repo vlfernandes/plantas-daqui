@@ -1,15 +1,16 @@
 """Guarda uma cópia de cada fonte numa pasta PRIVADA, fora do repositório (muitas têm direitos autorais).
 
 Uso: PYTHONPATH=. python scripts/guardar_fontes.py [--pasta ../plantas-daqui-acervo] [--ids a b] [--minutos 10] [--de-novo]
+     --entradas: troca pelo PDF as cópias que são só a página de entrada (o resumo) de um artigo ou tese
 
 Só fontes citadas em ficha ou nas regras, uma vez cada; pode parar e continuar. Respeita robots.txt e recusa de
 site, sem tentar outro caminho. A impressão digital (sha256) e o dia vão para curadoria/acervo.json, que é
 versionado: comparando com o arquivo guardado, dá para saber se o documento mudou. Cópia antiga não é apagada.
 Fonte que não deixou guardar fica no mesmo índice, com o motivo (`sem_copia`).
 """
-import argparse, collections, concurrent.futures as cf, datetime as dt, hashlib, json, re, sys, threading, time
+import argparse, collections, concurrent.futures as cf, datetime as dt, hashlib, html, json, re, sys, threading, time
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 
 import httpx
@@ -22,6 +23,7 @@ INDICE = RAIZ / 'curadoria' / 'acervo.json'
 AGENTE = 'plantasdaqui-acervo/1.0'
 MAXIMO = 200 * 2**20
 VAZIA = 2000  # página menor que isto é só a casca (o texto vem por script): não é cópia
+ENTRADA = 15000  # letras: artigo inteiro na página passa disso; menos, com um PDF ao lado, é só o resumo
 TIPOS = {b'%PDF': 'pdf', b'PK\x03\x04': 'zip'}
 trava = threading.Lock()
 
@@ -59,6 +61,40 @@ def baixar(cliente: httpx.Client, url: str, fim: float) -> bytes | None:
     return bytes(dados)
 
 
+def documento_da_entrada(pagina: str, url: str) -> str | None:
+    """O endereço do PDF, se a página for só a entrada (resumo) de um artigo ou tese; senão, None."""
+    texto = re.sub(r'(?s)<(script|style|nav|footer|header)\b.*?</\1>|<[^>]+>', ' ', pagina)
+    if len(re.sub(r'\s+', ' ', texto)) >= ENTRADA:
+        return None
+    for marca in re.findall(r'<meta\b[^>]+>', pagina):
+        if 'citation_pdf_url' in marca and (m := re.search(r'content="([^"]+)"', marca)):
+            return urljoin(url, html.unescape(m[1]))
+    if re.search(r'/handle/|/items/', url):
+        for alvo in re.findall(r'href="([^"]*/bitstreams?/[^"]+)"', pagina):
+            alvo = urljoin(url, html.unescape(alvo))
+            if urlsplit(alvo).netloc == urlsplit(url).netloc and re.search(r'\.pdf(\?|$)|/download$', alvo):
+                return alvo
+    return None
+
+
+def pegar_documento(cliente: httpx.Client, pagina: str, url: str, fim: float) -> bytes | None:
+    """O PDF por trás da página de entrada, se o robots.txt do site dele deixar. None: fica a página."""
+    if not (alvo := documento_da_entrada(pagina, url)):
+        return None
+    try:
+        s = urlsplit(alvo)
+        r = cliente.get(f'{s.scheme}://{s.netloc}/robots.txt')
+        robos = RobotFileParser()
+        robos.parse(r.text.splitlines() if r.status_code == 200 else [])
+        if not robos.can_fetch(AGENTE, alvo):
+            return None
+        time.sleep(1)
+        dados = baixar(cliente, alvo, fim)
+    except (httpx.HTTPError, ValueError):
+        return None
+    return dados if dados and dados.startswith(b'%PDF') else None
+
+
 def do_site(host: str, fontes: list, urls: dict, indice: dict, pasta: Path, fim: float) -> None:
     """Um site por vez, uma página por segundo; duas recusas seguidas e o site fica para outro dia."""
     def falhou(id_: str, motivo: str) -> None:
@@ -87,6 +123,8 @@ def do_site(host: str, fontes: list, urls: dict, indice: dict, pasta: Path, fim:
                 if dados is None:
                     return
                 tipo = next((t for m, t in TIPOS.items() if dados.startswith(m)), 'html')
+                if tipo == 'html' and (doc := pegar_documento(c, dados.decode('utf-8', 'ignore'), urls[f.id], fim)):
+                    dados, tipo = doc, 'pdf'
                 if tipo == 'html' and len(dados) < VAZIA:
                     falhou(f.id, 'página sem texto (depende de script)')
                     continue
@@ -109,6 +147,7 @@ def main() -> int:
     ap.add_argument('--minutos', type=float, default=10)
     ap.add_argument('--de-novo', action='store_true', help='baixa outra vez o que já foi guardado')
     ap.add_argument('--repetir', action='store_true', help='tenta outra vez as que não abriram')
+    ap.add_argument('--entradas', action='store_true', help='baixa o PDF no lugar da cópia que é só a página de entrada')
     ap.add_argument('--biblioteca', type=Path, help='aproveita os PDFs <id>.pdf desta pasta, com a data do arquivo')
     a = ap.parse_args()
     pasta = a.pasta.resolve()
@@ -130,6 +169,15 @@ def main() -> int:
     for arq in (RAIZ / 'curadoria' / 'fichas').glob('*.json'):
         citadas |= {c.fonte_id for c in Ficha.model_validate_json(arq.read_text()).citacoes()}
     por_site = collections.defaultdict(list)
+    def so_entrada(i: str) -> bool:
+        arq = indice.get(i, {}).get('arquivo', '')
+        return arq.endswith('.html') and bool(documento_da_entrada((pasta / arq).read_text('utf-8', 'ignore'), registro[i].url))
+
+    if a.entradas:
+        a.ids, a.de_novo = [i for i in sorted(citadas) if so_entrada(i)], True
+        print(f'{len(a.ids)} cópias são só a página de entrada')
+        if not a.ids:
+            return 0
     querer = [i for i in sorted(a.ids or citadas)
               if i not in indice or a.de_novo or ((a.repetir or a.ids) and 'sem_copia' in indice[i])]
     dois = [i for i in querer if urlsplit(registro[i].url).netloc == 'doi.org']

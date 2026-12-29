@@ -13,6 +13,7 @@ Este projeto é feito com IA. Leia isto antes de qualquer mudança. Site: https:
 | Como pesquisar, revisar e aplicar um lote | [curadoria/README.md](curadoria/README.md) e `curadoria/prompts/` |
 | Escrever ou revisar qualquer texto do site | [.claude/skills/textos/SKILL.md](.claude/skills/textos/SKILL.md) |
 | Testar, publicar e desfazer | [docs/publicar.md](docs/publicar.md) |
+| Visitas (GoatCounter) e buscas (Search Console) | [docs/medir.md](docs/medir.md) |
 | Para quem é o site e o que ele faz | [PRODUCT.md](PRODUCT.md) |
 | Cores, letras e componentes | [DESIGN.md](DESIGN.md) |
 

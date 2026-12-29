@@ -1,15 +1,17 @@
 """Propostas de curadoria/completar/<lote>.json → fichas. Só entra o que o revisor aprovou ou corrigiu.
 "retirar" esvazia um campo, também só com o "confere": true do revisor.
+O que está em "nao_achado", ou foi recusado, e segue vazio na ficha ganha a data de hoje em `procurado_em`.
 Uso: PYTHONPATH=. python scripts/aplicar_completar.py [--conferir] <lote> [<lote> …]
 --conferir só valida o formato e as fontes, sem gravar nada."""
 import datetime as dt, json, re, sys
 from pathlib import Path
 
 import yaml
-from nativas.ficha import Ficha
+from nativas.ficha import Campo, Ficha
 
 RAIZ = Path('curadoria')
 ENTRA = {'aprovada', 'corrigida'}
+CAMPOS = {n for n, i in Ficha.model_fields.items() if isinstance(i.annotation, type) and issubclass(i.annotation, Campo)}
 
 
 def fontes() -> dict[str, str]:
@@ -49,6 +51,29 @@ def retirar(f: dict, campo: str) -> str | None:
         return 'nada para retirar'
     f[campo] = {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
     return None
+
+
+def procurados(d: dict) -> dict[str, list[str]]:
+    """Por ficha, os campos que o lote procurou e que não deram em valor."""
+    r: dict[str, list[str]] = {}
+    for x in d.get('nao_achado', []):
+        r.setdefault(x.get('slug'), []).extend(x.get('campos') or [])
+    for p in d.get('propostas', []):
+        if p.get('revisao') == 'recusada':
+            r.setdefault(p['slug'], []).append(p['campo'])
+    r.pop(None, None)
+    return r
+
+
+def marcar_procurados(f: dict, campos: list[str], dia: str) -> list[str]:
+    """Anota o dia da busca nos campos que seguem vazios; devolve os que mudaram."""
+    mudou = []
+    for c in dict.fromkeys(campos):
+        atual = f.get(c) or {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
+        if c in CAMPOS and atual['confianca'] == 'sem_dados' and (atual.get('procurado_em') or '') < dia:
+            f[c] = {**atual, 'procurado_em': dia}
+            mudou.append(c)
+    return mudou
 
 
 def divergencia(p: dict) -> str | None:
@@ -95,8 +120,9 @@ def main(lotes: list[str], gravar: bool) -> int:
                 erros.append(f"{lote}: {r['slug']}.{r['campo']}: retirada sem revisão")
             if r.get('confere') is not False:
                 por_ficha.setdefault(r['slug'], []).append({**r, 'retirar': True})
-        usadas, prontas = set(), {}
-        for slug, ps in por_ficha.items():
+        usadas, prontas, vazios = set(), {}, procurados(d)
+        for slug in dict.fromkeys([*por_ficha, *vazios]):
+            ps = por_ficha.get(slug, [])
             arq_f = RAIZ / 'fichas' / f'{slug}.json'
             if not arq_f.exists():
                 erros.append(f'{lote}: ficha {slug} não existe')
@@ -113,8 +139,12 @@ def main(lotes: list[str], gravar: bool) -> int:
                 if briga := divergencia(p):
                     brigas.append(briga)
             hoje = dt.date.today()
-            f['revisado_em'] = hoje.isoformat()
-            f['revisao_notas'] = f"{f.get('revisao_notas') or ''} | Completar ({hoje:%d/%m/%Y}): {', '.join(mudou)}." + ''.join(f' | {b}' for b in brigas)
+            anotou = marcar_procurados(f, vazios.get(slug, []), hoje.isoformat())
+            if not mudou and not anotou:
+                continue
+            if mudou:
+                f['revisado_em'] = hoje.isoformat()
+                f['revisao_notas'] = f"{f.get('revisao_notas') or ''} | Completar ({hoje:%d/%m/%Y}): {', '.join(mudou)}." + ''.join(f' | {b}' for b in brigas)
             try:
                 Ficha.model_validate(f)
             except Exception as e:

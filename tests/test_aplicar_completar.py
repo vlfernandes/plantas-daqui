@@ -1,4 +1,4 @@
-from scripts.aplicar_completar import aplicar, divergencia, retirar
+from scripts.aplicar_completar import aplicar, divergencia, marcar_procurados, procurados, retirar
 
 CIT = [{'fonte_id': 'a', 'local': 'p. 1'}]
 VAZIO = {'valor': None, 'citacoes': [], 'confianca': 'sem_dados'}
@@ -40,3 +40,19 @@ def test_divergencia_da_proposta_vai_para_as_notas_da_ficha():
     assert nota('DIVERGENTE: raiz: A contra B') == 'DIVERGENTE: raiz — A contra B'
     assert nota('Conta refeita. DIVERGENTE: A contra B') == 'DIVERGENTE: raiz — A contra B'
     assert nota('sem briga') is None and nota(None) is None
+
+
+def test_o_que_foi_procurado_e_nao_achado_ganha_data_e_fecha_a_lacuna():
+    cheio = {'valor': 'media', 'citacoes': CIT, 'confianca': 'uma_fonte'}
+    f = {'poda': dict(VAZIO), 'rega': dict(cheio), 'raiz': {**VAZIO, 'procurado_em': '2027-02-01'}}
+    assert marcar_procurados(f, ['poda', 'rega', 'raiz', 'foto', 'sob_fiacao'], '2026-12-28') == ['poda', 'sob_fiacao']
+    assert f['poda'] == {**VAZIO, 'procurado_em': '2026-12-28'}
+    assert f['rega'] == cheio  # tem valor: nada a marcar
+    assert f['raiz']['procurado_em'] == '2027-02-01'  # a busca mais nova vale
+    assert 'foto' not in f
+
+
+def test_procurados_do_lote_junta_o_nao_achado_e_o_recusado():
+    d = {'nao_achado': [{'slug': 'ipe', 'campos': ['poda']}, {'campos': [], 'onde': 'documento fora do ar'}],
+         'propostas': [{'slug': 'ipe', 'campo': 'rega', 'revisao': 'recusada'}, {'slug': 'ipe', 'campo': 'luz', 'revisao': 'aprovada'}]}
+    assert procurados(d) == {'ipe': ['poda', 'rega']}

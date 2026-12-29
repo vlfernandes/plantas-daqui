@@ -55,8 +55,8 @@ SEM = Campo(valor=None, confianca="sem_dados")
         ("arbusto", ["luz", "porte_m"], ["rega", "suporte"]),
         ("palmeira", ["luz", "porte_m"], ["rega", "suporte"]),
         ("trepadeira", ["luz", "suporte"], ["rega", "porte_m"]),
-        ("cacto_suculenta", ["luz", "rega"], ["porte_m", "suporte"]),
-        ("erva", ["luz", "rega"], ["porte_m", "suporte"]),
+        ("cacto_suculenta", ["luz"], ["rega", "porte_m", "suporte"]),
+        ("erva", ["luz"], ["rega", "porte_m", "suporte"]),
     ],
 )
 def test_curada_depende_do_tipo(tipo, obrigatorios, opcionais):
@@ -357,3 +357,19 @@ def test_apelidos_de_variedades():
     # variedade que já começa com um popular vale como está
     assert apelidos_de_variedades(["jabuticabeira", "jabuticaba"], ["Jabuticaba paulista", "sabará"]) == [
         "Jabuticaba paulista", "jabuticabeira sabará", "jabuticaba sabará", "sabará"]
+
+
+def test_procurado_em_so_vale_em_campo_sem_dados():
+    assert Campo(confianca="sem_dados", procurado_em="2026-12-28").procurado_em.isoformat() == "2026-12-28"
+    with pytest.raises(ValidationError):
+        Campo(valor="media", confianca="uma_fonte", citacoes=[{"fonte_id": "a", "local": "p. 1"}], procurado_em="2026-12-28")
+
+
+def test_lacuna_aberta_e_a_que_ninguem_procurou_e_que_cabe_no_tipo():
+    f = _ficha("boa.json").model_copy(update={"tipo": "erva", "rega": SEM, "poda": SEM, "calcada": SEM, "raiz": SEM, "suporte": SEM})
+    assert {"rega", "poda"} <= set(f.lacunas_abertas())
+    assert not {"calcada", "raiz", "suporte"} & set(f.lacunas_abertas())  # não se pergunta isso de erva
+    f.rega = Campo(confianca="sem_dados", procurado_em="2026-12-28")
+    assert "rega" not in f.lacunas_abertas()
+    f.tipo = "arvore"
+    assert {"calcada", "raiz"} <= set(f.lacunas_abertas())

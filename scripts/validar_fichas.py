@@ -1,6 +1,6 @@
 """Valida todas as fichas curadas.
 
-Uso: python scripts/validar_fichas.py [--fichas curadoria/fichas] [--fontes curadoria/fontes.yaml]
+Uso: python scripts/validar_fichas.py [--fichas curadoria/fichas] [--fontes curadoria/fontes.yaml] [--lacunas]
 Sai com código 1 se alguma ficha for inválida.
 """
 from __future__ import annotations
@@ -23,6 +23,7 @@ def main() -> int:
     ap.add_argument("--fontes", type=Path, default=RAIZ / "curadoria" / "fontes.yaml")
     ap.add_argument("--catalogo", type=Path, default=RAIZ / "data" / "catalogo.sqlite",
                     help="confere id e nome com o catálogo (pulado se o arquivo não existir)")
+    ap.add_argument("--lacunas", action="store_true", help="lista os campos vazios que ainda ninguém procurou")
     args = ap.parse_args()
     get_especie = None
     if args.catalogo.exists():
@@ -30,7 +31,7 @@ def main() -> int:
 
     fontes = carregar_fontes(args.fontes)
     arquivos = sorted(args.fichas.glob("*.json"))
-    invalidas = curadas = 0
+    invalidas = curadas = abertas = procuradas = 0
     for arq in arquivos:
         try:
             ficha = Ficha.model_validate_json(arq.read_text(encoding="utf-8"))
@@ -53,9 +54,15 @@ def main() -> int:
         curadas += curada
         sem_dados = ficha.contar_sem_dados()
         print(f"{arq.name}: ok · {'curada' if curada else 'NÃO curada'} · {sem_dados} sem_dados")
+        lacunas = ficha.lacunas_abertas()
+        abertas += len(lacunas)
+        procuradas += sum(c.procurado_em is not None for c in ficha.campos().values())
+        if args.lacunas and lacunas:
+            print(f"    a procurar: {', '.join(lacunas)}")
         for aviso in avisos_ficha(ficha, fontes):
             print(f"    aviso: {aviso}")
     print(f"\n{len(arquivos)} fichas · {invalidas} inválidas · {curadas} curadas")
+    print(f"lacunas: {abertas} a procurar · {procuradas} já procuradas, sem fonte")
     return 1 if invalidas else 0
 
 

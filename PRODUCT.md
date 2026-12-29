@@ -44,7 +44,7 @@ Nome: **Plantas Daqui** (decidido em 21/12/2026). O idealizador quer um site bon
 - `curadoria/fichas/*.json`: fichas com citações; `curadoria/fontes.yaml` e `curadoria/fontes.d/`: fontes. O site mostra as contagens.
 - Fotos licenciadas do iNaturalist referenciadas nas fichas (URL, autor, licença).
 - Catálogo SQLite gerado por `scripts/construir_catalogo.py` (Flora e Funga do Brasil, CC-BY 4.0; municípios × biomas do IBGE).
-- Há pessoas usando o site desde dezembro de 2026, mas não há números de uso, depoimentos, parceiros nem imprensa registrados: não inventar.
+- Há pessoas usando o site desde dezembro de 2026, e as visitas são contadas (`docs/medir.md`), mas os números não ficam no repositório. Não há depoimentos, parceiros nem imprensa registrados: não inventar.
 
 ## Product Principles
 

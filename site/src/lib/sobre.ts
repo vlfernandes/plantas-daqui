@@ -24,7 +24,7 @@ export const REGRA_CURADA: Frase[] = [
 export const MINIMOS_POR_TIPO: readonly { tipo: string; minimo: string }[] = [
   { tipo: 'Árvore, arbusto ou palmeira', minimo: 'luz e porte' },
   { tipo: 'Trepadeira', minimo: 'luz e se precisa de suporte' },
-  { tipo: 'Cacto, suculenta ou erva', minimo: 'luz e rega' },
+  { tipo: 'Cacto, suculenta ou erva', minimo: 'luz' },
 ];
 
 export const REGRA_PETS: Frase[] = [
