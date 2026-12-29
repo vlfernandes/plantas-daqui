@@ -1,6 +1,6 @@
 """Fila das próximas fichas: toda espécie citada numa fonte de cultivo, sem ficha, e o que falta para ela.
 
-Junta o índice das fontes (scripts/indice_fontes.py), o WebAmbiente, as fotos já procuradas
+Junta o índice das fontes (scripts/indice_fontes.py), o WebAmbiente, as bases de jardim, as fotos já procuradas
 (scripts/fotos_catalogo.py), o Registro Nacional de Cultivares e as buscas do Google sem ficha.
 Uso: python scripts/fila_fichas.py      Grava curadoria/pesquisa/fila-fichas.csv.
 """
@@ -38,6 +38,10 @@ plantas-futuro-sul santa-maria-rs-cartilhas-arborizacao shanley-frutiferas-amazo
 simposio-flora-nativa-uruguai-2022 sp-arborizacao sp-arbustivas sp-curso-orquideas-2012
 suzano-diretrizes-compensacao tnc-guia-alto-teles-pires-2016 uern-caatinga-mudas ufsc-restinga-ornamentais
 usp-jardins-de-cerrado-2021 xavier-2024-campo-rupestre-jardins
+apremavi-guia-de-especies apremavi-jardim-das-florestas-2007 arboretum-pomares-mata-atlantica
+embrapa-cerrado-especies-uteis-1998 embrapa-doc525-noroeste-rs-2022 embrapa-felfili-2000-matas-de-galeria
+fjbpc-dicas-de-plantio isa-arvores-xingu-araguaia-2009 pnud-cr-recarga-2021 pnud-cr-recarga-pila-2021
+tnc-cedagro-especies-es-2022 ufmg-projeto-plantar-2025 ufu-niemeyer-2018-paisagismo wwf-py-100-arboles-cerrado-2025
 """.split())
 COLUNAS = ["id", "nome", "popular", "forma", "biomas", "fontes", "luz", "altura", "foto", "registro_de_muda",
            "buscas", "motivo"]
@@ -71,6 +75,7 @@ def main() -> int:
     for e in json.loads((PESQUISA / "webambiente.json").read_text(encoding="utf-8"))["especies"].values():
         if e.get("aceito"):
             web.setdefault(e["aceito"], e)
+    jardim = json.loads((PESQUISA / "luz-bases-jardim.json").read_text(encoding="utf-8"))["especies"]
     com_ficha = {json.loads(p.read_text(encoding="utf-8"))["especie_id"] for p in (RAIZ / "curadoria/fichas").glob("*.json")}
     fotos = json.loads((RAW / "fotos_catalogo.json").read_text(encoding="utf-8"))
     procuradas = set(fotos["_feitos"])
@@ -93,14 +98,16 @@ def main() -> int:
             continue
         onde = {k: v for k, v in indice.get(nome, {}).items() if k in CULTIVO}
         w = web.get(nome)
+        paginas = jardim.get(nome, [])
         if not onde and not w:
             continue
         i = e["id"]
         foto = "sim" if e["foto"] or fotos.get(str(i)) else "não" if i in procuradas else "não procurada"
         linha = {"id": i, "nome": nome, "popular": (e["populares"] or [""])[0], "forma": formas.get(i, ""),
-                 "biomas": "/".join(e["biomas"]), "fontes": len(onde) + bool(w),
-                 "luz": sum("l" in v[2] for v in onde.values()) + (bool(w) and w.get("sombra") in ("não tolera (pioneira típica)", "tolera em todo o ciclo")),
-                 "altura": sum("a" in v[2] for v in onde.values()), "foto": foto,
+                 "biomas": "/".join(e["biomas"]), "fontes": len(onde) + bool(w) + len(paginas),
+                 "luz": sum("l" in v[2] for v in onde.values()) + (bool(w) and w.get("sombra") in ("não tolera (pioneira típica)", "tolera em todo o ciclo"))
+                 + sum(bool(p["luz"]) and p["base"] != "tropicalforages" for p in paginas),
+                 "altura": sum("a" in v[2] for v in onde.values()) + sum(bool(p["altura_m"]) for p in paginas), "foto": foto,
                  "registro_de_muda": "sim" if i in rnc else "", "buscas": buscas[i] or ""}
         linhas.append({**linha, "motivo": motivo(linha)})
     ordem = ["pronta para pesquisar", "foto ainda não procurada", "nenhuma fonte lida dá a altura",

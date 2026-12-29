@@ -23,7 +23,7 @@ from nativas.flora import (load_foreign_vernaculars, load_native_species, load_s
 from nativas.biomas import aplicar_biomas_extra, carregar_biomas_extra  # noqa: E402
 from nativas.fora import carregar_fora, tirar_de_fora  # noqa: E402
 from nativas.ibge import load_municipios  # noqa: E402
-from nativas.nomes import aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_ofensivos  # noqa: E402
+from nativas.nomes import aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_errados, carregar_ofensivos  # noqa: E402
 
 RAW = RAIZ / "data" / "raw"
 IBGE = "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/documentos/"
@@ -68,7 +68,7 @@ def main() -> None:
     for i, nomes in outros_nomes_das_fichas(RAIZ / "curadoria" / "fichas").items():
         so_busca[i] = [*nomes, *so_busca.get(i, [])]
     padrao, das_fichas = carregar_ofensivos(RAIZ / "curadoria" / "nomes-ofensivos.json")
-    especies, ofensivos = arrumar_nomes(especies, padrao)
+    especies, ofensivos = arrumar_nomes(especies, padrao, carregar_errados(RAIZ / "curadoria" / "nomes-errados.json"))
     especies = aplicar_biomas_extra(especies, carregar_biomas_extra(RAIZ / "curadoria" / "biomas-extra.json"))
     for extra in (ofensivos, das_fichas, load_foreign_vernaculars(flora_dir)):
         for i, nomes in extra.items():

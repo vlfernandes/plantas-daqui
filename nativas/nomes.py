@@ -19,7 +19,9 @@ GENERICOS = {"arvore", "arbusto", "bambu", "begonia", "bromelia", "cacto", "capi
 
 # Erros de digitação na lista da Flora → a forma que as outras fontes trazem
 GRAFIAS = {"pararsita-amarela": "parasita-amarela", "espiga-de": "espiga-de-ouro", "fruta-de-paraó": "fruta-de-faraó",
-           "olhio-de-boi": "olho-de-boi", "pao-d'arco": "pau-d'arco"}
+           "olhio-de-boi": "olho-de-boi", "pao-d'arco": "pau-d'arco", "pao-d'arco-amarelo": "pau-d'arco-amarelo",
+           "aipe": "aipé", "buganvilia": "buganvília", "cipo-pincel": "cipó-pincel", "ora-pro-nobis": "ora-pro-nóbis",
+           "amendoinzero": "amendoinzeiro", "caroba-muuda": "caroba-miúda", "largatissa": "lagartixa"}
 
 
 def carregar_ofensivos(path: Path) -> tuple[re.Pattern, dict[int, list[str]]]:
@@ -28,23 +30,32 @@ def carregar_ofensivos(path: Path) -> tuple[re.Pattern, dict[int, list[str]]]:
     return re.compile(dados["padrao"]), {int(i): n for i, n in dados["so_busca"].items()}
 
 
+def carregar_errados(path: Path) -> dict[int, list[str]]:
+    """curadoria/nomes-errados.json: {id: nomes} que a Flora ou as fontes juntadas dão à espécie e não são nome
+    dela no Brasil (outra língua sem aviso, erro de escrita)."""
+    return {int(i): n for i, n in json.loads(Path(path).read_text(encoding="utf-8")).items()}
+
+
 def e_ofensivo(nome: str, padrao: re.Pattern) -> bool:
     return bool(padrao.search(re.sub(r"[^a-z0-9]+", " ", normalizar(nome))))
 
 
 def _grafia(nome: str) -> str:
     """O nome sem os erros de digitação da Flora: grafia trocada e hífen repetido ("pau---rosa")."""
-    nome = re.sub(r"\s*[-–—][-–—\s]*", "-", nome)
+    nome = re.sub(r"\s*[-–—][-–—\s]*", "-", nome).lower()
     return GRAFIAS.get(nome, nome)
 
 
-def arrumar_nomes(especies: list[Especie], padrao: re.Pattern) -> tuple[list[Especie], dict[int, list[str]]]:
-    """Corrige as grafias quebradas e os hífens repetidos e tira os nomes ofensivos da lista mostrada; estes
-    voltam no segundo valor, só para a busca."""
+def arrumar_nomes(especies: list[Especie], padrao: re.Pattern,
+                  errados: dict[int, list[str]] | None = None) -> tuple[list[Especie], dict[int, list[str]]]:
+    """Corrige as grafias quebradas e os hífens repetidos e tira da lista mostrada os nomes ofensivos e os
+    errados; estes voltam no segundo valor, só para a busca."""
     saida, so_busca = [], {}
     for e in especies:
-        nomes = tuple(dict.fromkeys(_grafia(n) for n in e.nomes_populares if not e_ofensivo(n, padrao)))
-        if fora := [n for n in e.nomes_populares if e_ofensivo(n, padrao)]:
+        ruins = {normalizar(n) for n in (errados or {}).get(e.id, [])}
+        fora = [n for n in e.nomes_populares if e_ofensivo(n, padrao) or normalizar(n) in ruins]
+        nomes = tuple(dict.fromkeys(_grafia(n) for n in e.nomes_populares if n not in fora))
+        if fora:
             so_busca[e.id] = fora
         saida.append(e if nomes == e.nomes_populares else replace(e, nomes_populares=nomes))
     return saida, so_busca

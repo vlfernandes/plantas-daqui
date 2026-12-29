@@ -60,7 +60,7 @@ def impressao_curadoria(curadoria: Path) -> str:
     curadoria = Path(curadoria)
     h = hashlib.sha256()
     for arq in [*(curadoria / n for n in ("biomas-extra.json", "fora-do-catalogo.json", "nomes-coletados.json",
-                                      "nomes-ofensivos.json")),
+                                      "nomes-errados.json", "nomes-ofensivos.json")),
                 *sorted((curadoria / "fichas").glob("*.json"))]:
         h.update(f"{arq.name}\0".encode())
         h.update(arq.read_bytes() if arq.exists() else b"")

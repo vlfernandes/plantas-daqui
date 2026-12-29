@@ -5,8 +5,8 @@ import pytest
 
 from nativas.catalogo import carregar_nomes_populares
 from nativas.flora import load_native_species
-from nativas.nomes import (aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_ofensivos, e_ofensivo, fontes_da_especie, juntar, limpar_nome,
-                           vocabulario_da_flora)
+from nativas.nomes import (aplicar_coletados, arrumar_nomes, carregar_coletados, carregar_errados, carregar_ofensivos,
+                           e_ofensivo, fontes_da_especie, juntar, limpar_nome, vocabulario_da_flora)
 from tests.conftest import FIX
 
 CURADORIA = Path(__file__).parent.parent / "curadoria"
@@ -75,6 +75,23 @@ def test_arrumar_nomes_tira_da_lista_mas_guarda_para_a_busca():
                 nomes_populares=("pitanga", "pau-de-bugre", "olhio-de-boi"))
     [f], busca = arrumar_nomes([e], padrao)
     assert f.nomes_populares == ("pitanga", "olho-de-boi") and busca == {10560: ["pau-de-bugre"]}
+
+
+def test_arrumar_nomes_tira_o_nome_errado_so_da_especie_dele():
+    from dataclasses import replace
+    padrao, _ = carregar_ofensivos(CURADORIA / "nomes-ofensivos.json")
+    e = replace(next(x for x in load_native_species(FIX / "flora") if x.id == 10560),
+                nomes_populares=("pitanga", "chuchu", "Cereja-do-mato"))
+    outra = replace(e, id=1)
+    [f, g], busca = arrumar_nomes([e, outra], padrao, {10560: ["chuchu"]})
+    assert f.nomes_populares == ("pitanga", "cereja-do-mato") and g.nomes_populares == ("pitanga", "chuchu", "cereja-do-mato")
+    assert busca == {10560: ["chuchu"]}
+
+
+def test_nomes_errados_sao_da_flora():
+    """Nome que já saiu da Flora ou das fontes não precisa mais estar na lista."""
+    errados = carregar_errados(CURADORIA / "nomes-errados.json")
+    assert errados and all(nomes for nomes in errados.values())
 
 
 def test_arrumar_nomes_junta_os_hifens_repetidos_da_flora():

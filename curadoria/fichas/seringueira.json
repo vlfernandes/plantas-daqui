@@ -272,8 +272,8 @@
     "confianca": "confirmado"
   },
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026. Mudou: rega de 'pouca' para sem_dados. A fonte fala em tolerância à seca e conta que, na seca de 1985 em São Paulo, só os seringais plantados naquele ano precisaram de irrigação (Embrapa Cerrados, Documentos 70, PDF p. 15); é um relato, não orientação de rega. Entrou alerta de alergia ao látex. Fotos: todas conferidas; as originais eram da espécie certa, mas quatro das cinco eram só fruto ou semente. Saíram duas repetitivas (30552279 e 104186800) e entraram duas de folhas, do mesmo comando do iNaturalist (504862381 e 598274501). Várias são de plantas cultivadas fora do Brasil. DIVERGENTE: porte_m — em cultivo até 25 m (usado); IPÊ 20-30 m; na natureza até 40 m (Feedipedia) ou 50 m (Embrapa). Floração: usada a parte comum das duas fontes (Acre, julho a setembro; IPÊ, agosto a novembro). A ficha do IPÊ dá frutificação 'abril a março', provável erro, não usada. Pets: gênero ausente da ASPCA e do MSD, mas a semente é tóxica para animais (Feedipedia), então sem_dados. Calçada: não achei indicação de arborização urbana. Não consta na lista oficial de ameaçadas (Portaria MMA 1.783/2026). Variedades conferidas uma a uma no RNC. Nos plantios comerciais a muda é enxertada, método fora da lista de valores. DIVERGENTE: luz — estudo de Senevirathna et al. 2003 (Tree Physiology), citado na extração e não relido nesta revisão, diz que mudas toleram sombra leve; mantido sol_pleno. | Completar (28/12/2026): poda, abelhas. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto. | DIVERGENTE: raiz — o SelecTree dá grau baixo de dano, sem medir árvores, mas o texto dele pede espaço para a raiz extensa. Nenhuma fonte viu dano. | DIVERGENTE: raiz_texto — medida: o PROSEA dá raiz principal de 1 a 2 m e laterais de uns 10 m.\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 23/12/2026. Mudou: rega de 'pouca' para sem_dados. A fonte fala em tolerância à seca e conta que, na seca de 1985 em São Paulo, só os seringais plantados naquele ano precisaram de irrigação (Embrapa Cerrados, Documentos 70, PDF p. 15); é um relato, não orientação de rega. Entrou alerta de alergia ao látex. Fotos: todas conferidas; as originais eram da espécie certa, mas quatro das cinco eram só fruto ou semente. Saíram duas repetitivas (30552279 e 104186800) e entraram duas de folhas, do mesmo comando do iNaturalist (504862381 e 598274501). Várias são de plantas cultivadas fora do Brasil. DIVERGENTE: porte_m — em cultivo até 25 m (usado); IPÊ 20-30 m; na natureza até 40 m (Feedipedia) ou 50 m (Embrapa). Floração: usada a parte comum das duas fontes (Acre, julho a setembro; IPÊ, agosto a novembro). A ficha do IPÊ dá frutificação 'abril a março', provável erro, não usada. Pets: gênero ausente da ASPCA e do MSD, mas a semente é tóxica para animais (Feedipedia), então sem_dados. Calçada: não achei indicação de arborização urbana. Não consta na lista oficial de ameaçadas (Portaria MMA 1.783/2026). Variedades conferidas uma a uma no RNC. Nos plantios comerciais a muda é enxertada, método fora da lista de valores. DIVERGENTE: luz — estudo de Senevirathna et al. 2003 (Tree Physiology), citado na extração e não relido nesta revisão, diz que mudas toleram sombra leve; mantido sol_pleno. | Completar (28/12/2026): poda, abelhas. | Completar (28/12/2026): raiz, raiz_tipo, raiz_texto. | DIVERGENTE: raiz — o SelecTree dá grau baixo de dano, sem medir árvores, mas o texto dele pede espaço para a raiz extensa. Nenhuma fonte viu dano. | DIVERGENTE: raiz_texto — medida: o PROSEA dá raiz principal de 1 a 2 m e laterais de uns 10 m.\nDIVERGENTE: luz — o WebAmbiente (Embrapa) diz que tolera sombra em todo o ciclo de vida; fica sol pleno, das fontes já citadas. | Completar (29/12/2026): raiz_texto (corrigido).",
   "nomes_populares": [
     {
       "nome": "seringueira-real",
@@ -427,11 +427,19 @@
     "confianca": "confirmado"
   },
   "raiz_texto": {
-    "valor": "A raiz principal pode chegar a 10 m de fundo, e as laterais vão de 6 a 9 m do tronco. A maior parte das raízes que absorvem água fica nos primeiros 40 cm do solo.",
+    "valor": "A raiz principal pode chegar a 10 m de fundo, e as laterais vão de 6 a 9 m do tronco. A maior parte das raízes que absorvem água fica nos primeiros 40 cm do solo. Em pastos do Acre e de Rondônia, a Embrapa viu poucas raízes à mostra debaixo da copa das árvores adultas.",
     "citacoes": [
       {
         "fonte_id": "embrapa-cpac-doc70-seringueira",
         "local": "PDF p. 27: pivotante, até 10 m de fundo e 6 a 9 m para os lados na fase adulta; a maior parte das raízes que absorvem fica nos 40 cm de cima"
+      },
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 301, Seringueira (Hevea brasiliensis): presença de raízes superficiais sob a copa baixa; p. 108, Tabela 6"
+      },
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
       }
     ],
     "confianca": "uma_fonte"

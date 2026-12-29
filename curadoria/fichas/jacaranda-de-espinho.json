@@ -135,13 +135,16 @@
   },
   "floracao_meses": {
     "valor": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
       9,
       10,
       11,
-      12,
-      1,
-      2,
-      3
+      12
     ],
     "citacoes": [
       {
@@ -151,6 +154,10 @@
       {
         "fonte_id": "gbif-etiquetas-machaerium-hirtum",
         "local": "flor em etiquetas de muitos coletores de dezembro a março, em vários estados; ex.: UFPE 67135 (dez.), UEFS 297035 (fev.), UTFPR-CP 22401 (mar.)"
+      },
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 227, Fenologia: no Acre, flor de maio a julho"
       }
     ],
     "confianca": "uma_fonte"
@@ -189,18 +196,10 @@
     "procurado_em": "2026-12-28"
   },
   "pets": {
-    "valor": "sem_relatos",
-    "citacoes": [
-      {
-        "fonte_id": "aspca-plantas",
-        "local": "listas de plantas tóxicas e não tóxicas para cães e para gatos, consultadas em 28/12/2026: gênero Machaerium ausente"
-      },
-      {
-        "fonte_id": "msd-vet-plantas",
-        "local": "tabelas de plantas tóxicas, consultadas em 28/12/2026: gênero Machaerium ausente"
-      }
-    ],
-    "confianca": "confirmado"
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
   },
   "abelhas": {
     "valor": [
@@ -267,8 +266,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 28/12/2026, com as fontes reabertas. Mudou: floração e frutificação de confirmado para uma_fonte, porque nenhuma dupla de fontes independentes cobre todos os meses; saiu Apis mellifera da lista de abelhas, dita por uma etiqueta só. Nome: a Flora do Brasil e o Guia do Cerrado (p. 624) dão jacarandá-de-espinho a esta espécie; a Flora também o dá a outras quatro (Machaerium aculeatum, M. hatschbachii, M. leucopterum e M. nyctitans), e a Prefeitura de São Paulo o usa para M. nyctitans e chama esta de jacarandá-bico-de-pato. Esse outro nome não resolve: a Flora o divide entre sete espécies. DIVERGENTE: porte_m — Guia do Cerrado 6-12 m; viveiros de São Paulo 4-8 m; ficou o maior. DIVERGENTE: floração — São Paulo, setembro a janeiro; etiquetas concentradas de dezembro a março. Agosto, na frutificação, vem só das etiquetas. Pets: busca por toxicidade não achou caso na espécie nem no gênero; em camundongos, dose única de 5.000 mg/kg do extrato dos ramos, pela boca, não causou morte nem sinais de intoxicação (Lopes et al., 2020). Calçada: nenhuma lista achada com a espécie. Fotos: as 5 são do Brasil, com licença e espécie conferidas.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 28/12/2026, com as fontes reabertas. Mudou: floração e frutificação de confirmado para uma_fonte, porque nenhuma dupla de fontes independentes cobre todos os meses; saiu Apis mellifera da lista de abelhas, dita por uma etiqueta só. Nome: a Flora do Brasil e o Guia do Cerrado (p. 624) dão jacarandá-de-espinho a esta espécie; a Flora também o dá a outras quatro (Machaerium aculeatum, M. hatschbachii, M. leucopterum e M. nyctitans), e a Prefeitura de São Paulo o usa para M. nyctitans e chama esta de jacarandá-bico-de-pato. Esse outro nome não resolve: a Flora o divide entre sete espécies. DIVERGENTE: porte_m — Guia do Cerrado 6-12 m; viveiros de São Paulo 4-8 m; ficou o maior. DIVERGENTE: floração — São Paulo, setembro a janeiro; etiquetas concentradas de dezembro a março. Agosto, na frutificação, vem só das etiquetas. Pets: busca por toxicidade não achou caso na espécie nem no gênero; em camundongos, dose única de 5.000 mg/kg do extrato dos ramos, pela boca, não causou morte nem sinais de intoxicação (Lopes et al., 2020). Calçada: nenhuma lista achada com a espécie. Fotos: as 5 são do Brasil, com licença e espécie conferidas. | Completar (29/12/2026): raiz_texto, crescimento (corrigido), floracao_meses (corrigido). | DIVERGENTE: crescimento — Guia do Cerrado: lento (usado); guia Arbopasto, p. 225: moderado, sem medida. | 29/12/2026: pets de sem_relatos para sem_dados: a dalbergiona, achada em Machaerium scleroxylon, sensibilizou cobaias e deu dermatite em flautistas (Hausen 1982, lido só no resumo).",
   "rega_quando": {
     "valor": null,
     "citacoes": [],
@@ -280,5 +279,19 @@
     "citacoes": [],
     "confianca": "sem_dados",
     "procurado_em": "2026-12-28"
+  },
+  "raiz_texto": {
+    "valor": "Em pastos do Acre e de Rondônia, a Embrapa quase não viu raízes à mostra debaixo da copa das árvores adultas.",
+    "citacoes": [
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 225, Jacarandá-de-espinho (Machaerium hirtum): presença de raízes superficiais sob a copa muito baixa; p. 108, Tabela 6"
+      },
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
+      }
+    ],
+    "confianca": "uma_fonte"
   }
 }

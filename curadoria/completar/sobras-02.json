@@ -1,0 +1,73 @@
+{
+ "propostas": [
+  {
+   "slug": "peroba-do-cerrado",
+   "campo": "calcada",
+   "valor": "apta",
+   "citacoes": [
+    {
+     "fonte_id": "limeira-cartilha-arborizacao",
+     "local": "PDF p. 12, Árvores de calçadas sem fiação: Aspidosperma macrocarpon, porte médio (3-18 m)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "Palmas indica só para parques e praças, sem desaconselhar a calçada.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "peroba-do-cerrado",
+   "campo": "sob_fiacao",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "limeira-cartilha-arborizacao",
+     "local": "PDF p. 12: na lista de árvores de calçadas sem fiação"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "revisao": "aprovada"
+  }
+ ],
+ "nao_achado": [],
+ "erros_vistos": [
+  {
+   "slug": "peroba-do-cerrado",
+   "campo": "porte_m",
+   "problema": "Limeira, em lista de calçada, dá 3 a 18 m; pela regra fica a maior altura dita para a espécie.",
+   "fonte": "limeira-cartilha-arborizacao",
+   "valor": 18,
+   "citacoes": [
+    {
+     "fonte_id": "limeira-cartilha-arborizacao",
+     "local": "PDF p. 12: porte médio, 3 a 18 m"
+    },
+    {
+     "fonte_id": "embrapa-recomposicao-cerrado-2023",
+     "local": "p. 76, Plantio: altura quando adulta 3 m a 8 m"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "baga-de-macaco-miudo",
+   "campo": "calcada",
+   "problema": "Faltava a segunda fonte.",
+   "fonte": "joinville-pma-anexos",
+   "valor": "apta",
+   "citacoes": [
+    {
+     "fonte_id": "suzano-diretrizes-compensacao",
+     "local": "PDF p. 3-4, Tabela B.1: Posoqueria acutifolia, para calçadas dos tipos 3 e 4"
+    },
+    {
+     "fonte_id": "joinville-pma-anexos",
+     "local": "Anexo I, espécies para calçada, nº 22: Posoqueria acutifolia"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  }
+ ],
+ "retirar": []
+}

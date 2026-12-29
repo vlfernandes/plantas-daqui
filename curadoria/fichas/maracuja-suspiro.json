@@ -125,10 +125,14 @@
     "confianca": "sem_dados"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "junqueira-2020-maracuya-suspiro",
+        "local": "p. 189 (PDF p. 3): cultivada em pequena escala em quintais; p. 195 (PDF p. 9), Figura 7: cultivo em espaldeira em Terra Nova do Norte (MT)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -171,18 +175,29 @@
   },
   "floracao_meses": {
     "valor": [
-      10,
-      11,
-      12,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
     ],
     "citacoes": [
       {
         "fonte_id": "junqueira-2020-maracuya-suspiro",
         "local": "p. 190 (no Brasil a floração ocorre em geral de outubro a abril)"
+      },
+      {
+        "fonte_id": "junqueira-2020-maracuya-suspiro",
+        "local": "p. 191 (PDF p. 5): cita floradas de maio, em Jaboticabal (SP)"
+      },
+      {
+        "fonte_id": "plantas-futuro-norte",
+        "local": "PDF p. 416: na Embrapa Cerrados (DF), floração e enchimento dos frutos em maio e junho e em setembro e outubro"
       }
     ],
     "confianca": "uma_fonte"
@@ -286,8 +301,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "revisão 22/12/2026: conferidos todos os campos com valor, nenhum alterado. junqueira-2020 (PDF escaneado, conferido por OCR): floração out-abr (p. 190), maturação abr-ago (p. 191), solo ácido (p. 192), estaquia (p. 191), manejo igual ao do maracujá-azedo com condução tutorada e Fig. 7 em espaldeira (p. 195), frutos em feiras/quintais e potencial ornamental (p. 189) — tudo confere. plantas-futuro-norte (pp. 414-417 do PDF): nomes populares, frutos comestíveis, sementes com dormência e estaquia recomendada, uso ornamental, 'não avaliada' quanto a ameaça — confere. junghans-2024 (pp. 213-215): nomes regionais, frutos comestíveis, dormência das sementes — confere. malerbo-souza-2002 (resumo): X. griscenses principal visitante do maracujá-suspiro — confere. Folder BRS Terra Nova: RNC nº 54599 de 03/05/2023, porta-enxerto contra fusariose, ornamental, polpa muito doce — variedade confirmada. Confiança mantida (junqueira e folder = mesmo grupo Embrapa Cerrados). DIVERGENTE: floracao_meses — junqueira-2020 p. 190: out-abr no Brasil; plantas-futuro-norte p. 416 do PDF: dois eventos de floração/enchimento de frutos (mai-jun e set-out) na Embrapa Cerrados; mantido junqueira-2020. Luz segue sem_dados: nenhuma fonte (biblioteca, capítulos Embrapa, busca web) diz a exigência de luz desta espécie; junghans-2024 p. 213 só diz que não se adaptou a telado e foi bem em campo; habitat em capoeiras/beira de estrada (plantas-futuro-norte p. 415 do PDF) não basta. Pets sem_dados mantido (gênero com P. caerulea apontada como tóxica; listas ASPCA/MSD não conferidas). Ameaçada: não consta em ameacadas.csv. Invasora: nenhum registro achado (busca web, GISD lista só outras Passiflora). Fotos: as 5 conferidas a olho (flor, fruto, folhas) — mostram a planta. Ficha não fica curada: falta luz.\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): três etiquetas de herbário, de coletores diferentes, que nomeiam a espécie; combina com Junghans 2024 p. 213 (não se adaptou a telado e foi bem em campo). PETS segue sem_dados: outras Passiflora são cianogênicas (P. foetida, em cabras); nada achado sobre P. nitida. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo. | Completar (28/12/2026): borboletas, abelhas (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "revisão 22/12/2026: conferidos todos os campos com valor, nenhum alterado. junqueira-2020 (PDF escaneado, conferido por OCR): floração out-abr (p. 190), maturação abr-ago (p. 191), solo ácido (p. 192), estaquia (p. 191), manejo igual ao do maracujá-azedo com condução tutorada e Fig. 7 em espaldeira (p. 195), frutos em feiras/quintais e potencial ornamental (p. 189) — tudo confere. plantas-futuro-norte (pp. 414-417 do PDF): nomes populares, frutos comestíveis, sementes com dormência e estaquia recomendada, uso ornamental, 'não avaliada' quanto a ameaça — confere. junghans-2024 (pp. 213-215): nomes regionais, frutos comestíveis, dormência das sementes — confere. malerbo-souza-2002 (resumo): X. griscenses principal visitante do maracujá-suspiro — confere. Folder BRS Terra Nova: RNC nº 54599 de 03/05/2023, porta-enxerto contra fusariose, ornamental, polpa muito doce — variedade confirmada. Confiança mantida (junqueira e folder = mesmo grupo Embrapa Cerrados). DIVERGENTE: floracao_meses — junqueira-2020 p. 190: out-abr no Brasil; plantas-futuro-norte p. 416 do PDF: dois eventos de floração/enchimento de frutos (mai-jun e set-out) na Embrapa Cerrados; mantido junqueira-2020. Luz segue sem_dados: nenhuma fonte (biblioteca, capítulos Embrapa, busca web) diz a exigência de luz desta espécie; junghans-2024 p. 213 só diz que não se adaptou a telado e foi bem em campo; habitat em capoeiras/beira de estrada (plantas-futuro-norte p. 415 do PDF) não basta. Pets sem_dados mantido (gênero com P. caerulea apontada como tóxica; listas ASPCA/MSD não conferidas). Ameaçada: não consta em ameacadas.csv. Invasora: nenhum registro achado (busca web, GISD lista só outras Passiflora). Fotos: as 5 conferidas a olho (flor, fruto, folhas) — mostram a planta. Ficha não fica curada: falta luz.\nResgate (23/12/2026): luz sem_dados → sol_pleno (confirmado): três etiquetas de herbário, de coletores diferentes, que nomeiam a espécie; combina com Junghans 2024 p. 213 (não se adaptou a telado e foi bem em campo). PETS segue sem_dados: outras Passiflora são cianogênicas (P. foetida, em cabras); nada achado sobre P. nitida. | Luz fica em uma_fonte: as provas são etiquetas de herbário, um só tipo de fonte, sem recomendação de cultivo. | Completar (28/12/2026): borboletas, abelhas (corrigido). | Completar (29/12/2026): vaso_ou_chao, floracao_meses (corrigido).",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

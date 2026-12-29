@@ -1,0 +1,901 @@
+{
+ "propostas": [
+  {
+   "slug": "cumaru-verdadeiro",
+   "campo": "aves",
+   "valor": [
+    "Trochilidae (beija-flores; visitam a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-maues-dossel-amazonia",
+     "local": "PDF p. 2: beija-flores visitam Dipteryx odorata, na Floresta Nacional do Tapajós, PA"
+    },
+    {
+     "fonte_id": "embrapa-1999-polinizacao-cumaru",
+     "local": "PDF p. 5 (p. 118 impressa): visitas esporádicas de beija-flores, em Belém (PA)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Ambas também receberam visitas de beija-flores (Florisuga, Glaucis, Hylocharis, Thalurania, Topaza).",
+   "nota": "O resumo de 2007 lista Florisuga, Glaucis, Hylocharis, Thalurania e Topaza para o cumaru e o parapará (Jacaranda copaia) juntos, sem dizer qual visita qual. Trabalhos da mesma autora.",
+   "revisao": "corrigida",
+   "motivo": "A lista de gêneros vale para duas árvores juntas. Para o cumaru, as duas fontes só sustentam \"beija-flores\"; ficou a família, como na ficha anani."
+  },
+  {
+   "slug": "cupui",
+   "campo": "vaso_ou_chao",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "otca-frutales-nativos-amazonicos-1997",
+     "local": "PDF p. 41, Theobroma subincanum: plantio no campo em agrofloresta, com 12 m entre as plantas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Se propone un espaciamiento de 12 x 12 m.",
+   "revisao": "aprovada"
+  },
+  {
+   "slug": "amor-dobrado",
+   "campo": "rega",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-warszewiczia-coccinea",
+     "local": "Plant Care and Propagation, Water Preference: Lots of Water, Moderate Water (Singapura)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "trecho": "Water Preference: Lots of Water, Moderate Water",
+   "nota": "A fonte dá as duas opções. Nas outras fichas com o mesmo texto há muita e media: o revisor decide.",
+   "revisao": "recusada",
+   "motivo": "A revisão da ficha já viu esta mesma página, com as duas opções, e deixou sem_dados. Não há fonte nova (parte 1 e 2: valor recusado não volta pela mesma fonte; na dúvida, sem_dados)."
+  }
+ ],
+ "erros_vistos": [
+  {
+   "slug": "begonia-asa-de-anjo",
+   "campo": "rega_quando",
+   "problema": "só fonte fraca",
+   "fonte": "chicagobotanic-angel-wing-begonia, abs-cane-like-begonias",
+   "valor": "Regue quando a terra de cima estiver quase seca ao toque. Nunca encharque.",
+   "citacoes": [
+    {
+     "fonte_id": "chicagobotanic-angel-wing-begonia",
+     "local": "perfil Begonia coccinea, que trata em boa parte das asas-de-anjo híbridas: regar quando a terra estiver seca"
+    },
+    {
+     "fonte_id": "abs-cane-like-begonias",
+     "local": "texto sobre o grupo de begônias de cana, que inclui B. coccinea: regar quando a superfície do solo estiver quase seca; nunca encharcar"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "motivo": "Chicago diz \"seca\", não \"quase seca\", e fala em boa parte de híbridas. Apoia, mas não confirma: uma_fonte.",
+   "confere": true
+  },
+  {
+   "slug": "barriguda",
+   "campo": "luz",
+   "problema": "só fonte fraca",
+   "fonte": "webambiente-especies, pena-2020-especies-saf-cerrado",
+   "valor": [
+    "sol_pleno"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Ceiba glaziovii (busca pelo nome), Tolerância à sombra: não tolera (pioneira típica)"
+    },
+    {
+     "fonte_id": "pena-2020-especies-saf-cerrado",
+     "local": "PDF p. 5, linha de Ceiba glaziovii: heliófita (planilha para plantio em agroflorestas)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "begonia-negra",
+   "campo": "raiz_tipo",
+   "problema": "a segunda fonte era sociedade de colecionadores",
+   "fonte": "flora-brasil-2020-gesneriaceae, hpwra-chrysothemis-pulchella",
+   "valor": [
+    "tuberosa"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "flora-brasil-2020-gesneriaceae",
+     "local": "PDF p. 41, Chrysothemis pulchella, Descrição: caule tuberoso, que pode faltar"
+    },
+    {
+     "fonte_id": "hpwra-chrysothemis-pulchella",
+     "local": "PDF p. 3, questão 401, citando Whistler 2000: planta que nasce de raízes tuberosas"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "begonia-negra",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca",
+   "fonte": "nparks-chrysothemis-pulchella, plantpono-chrysothemis-pulchella",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-chrysothemis-pulchella",
+     "local": "Landscape Uses: Indoor Plant (planta de interior)"
+    },
+    {
+     "fonte_id": "plantpono-chrysothemis-pulchella",
+     "local": "texto: cultivada como planta de casa ou como destaque em jardins sombreados (Havaí)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "O NParks só sustenta o vaso. O chão continua só no Plant Pono.",
+   "confere": false,
+   "motivo": "A revisão da ficha já recusou o NParks aqui: \"Indoor Plant\" não fala de vaso. E a troca tira a única citação que diz \"de vaso\" com todas as letras (avaliação do Havaí, p. 3). Fica como está."
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campo": "rega",
+   "problema": "só fonte fraca (imprensa)",
+   "fonte": "plantas-futuro-norte, lanacion-nativas-cyperus-giganteus",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 864 (863 impressa), aspectos para o cultivo: necessita de solo bastante úmido"
+    },
+    {
+     "fonte_id": "lanacion-nativas-cyperus-giganteus",
+     "local": "campo Riego: abundante"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "O livro fala da água que a planta cultivada pede, no trecho de cultivo; quem fala de regar é La Nación.",
+   "confere": false,
+   "motivo": "O livro fala de solo bastante úmido, não de regar, e na página anterior diz que a planta resiste à falta de água. Solo úmido não vale (parte 6), e a revisão da ficha já tinha recusado este trecho. Fica como está."
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campo": "porte_m",
+   "problema": "só fonte fraca (imprensa); a fonte melhor dá altura maior",
+   "fonte": "plantas-futuro-norte, lanacion-nativas-cyperus-giganteus",
+   "valor": 4,
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-norte",
+     "local": "PDF p. 862 (861 impressa), características botânicas: de 1,5 a 4 m de altura"
+    },
+    {
+     "fonte_id": "lanacion-nativas-cyperus-giganteus",
+     "local": "campo Medidas: 3 m de altura"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: Plantas para o Futuro (Norte) dá de 1,5 a 4 m; La Nación dá 3 m. Ficou a maior.",
+   "motivo": "Entre alturas ditas para a espécie, fica a maior (parte 4). O livro dá a faixa na descrição da planta, não como máximo na mata. Substitui a decisão de 23/12, que ficou com a guia de jardim.",
+   "confere": true
+  },
+  {
+   "slug": "cumaru-verdadeiro",
+   "campo": "borboletas",
+   "problema": "só imprensa; a fonte melhor dá os gêneros e inclui borboletas",
+   "fonte": "embrapa-maues-dossel-amazonia, embrapa-comtec326-cumaru",
+   "valor": [
+    "Heraclides sp. (borboleta; visita a flor)",
+    "Hamadryas sp. (borboleta; visita a flor)",
+    "Philaethria sp. (borboleta; visita a flor)",
+    "Aguna sp. (borboleta; visita a flor)",
+    "Astraptes sp. (borboleta; visita a flor)",
+    "Proteides sp. (borboleta; visita a flor)"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-maues-dossel-amazonia",
+     "local": "PDF p. 2: visitantes das flores de Dipteryx odorata, na Floresta Nacional do Tapajós, PA (a fonte põe Aguna, Astraptes e Proteides entre as mariposas; os três são borboletas da família Hesperiidae)"
+    },
+    {
+     "fonte_id": "embrapa-comtec326-cumaru",
+     "local": "p. 4: as flores são visitadas por borboletas e mariposas (cita Maués 2007)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "As duas citações vêm da mesma pesquisa (Maués 2007). A fonte grafa Phylaetria e Astrapes; aqui está a grafia aceita. Visita a flor, não quer dizer que poliniza.",
+   "motivo": "Os seis gêneros conferem. \"Borboleta-saltadora\" é nome traduzido e saiu; entrou que visitam a flor.",
+   "confere": true
+  },
+  {
+   "slug": "heliconia-papagaio",
+   "campo": "rega",
+   "problema": "só fonte fraca",
+   "fonte": "embrapa-ct2-heliconias-1998, monaco-nature-heliconia-psittacorum",
+   "valor": "muita",
+   "citacoes": [
+    {
+     "fonte_id": "embrapa-ct2-heliconias-1998",
+     "local": "PDF p. 11, item 2.8: a pacavira é exigente em água e em ambiente úmido (p. 8: pacavira é Heliconia psittacorum)"
+    },
+    {
+     "fonte_id": "monaco-nature-heliconia-psittacorum",
+     "local": "cultivo: em zonas de seca prolongada, rega frequente e abundante; em vaso, 'regular and abundant in summer', mais espaçada no inverno"
+    }
+   ],
+   "confianca": "confirmado",
+   "nota": "A circular da Embrapa é de cultivo para flor de corte. As páginas do NParks são de cultivares e divergem: 'Sassy', muita água; 'Golden Torch Adrian', moderada.",
+   "motivo": "Saiu a página da cultivar Sassy, que não diz valer para a espécie. Embrapa e Monaco bastam para o valor.",
+   "confere": true
+  },
+  {
+   "slug": "heliconia-papagaio",
+   "campo": "rega_quando",
+   "problema": "só fonte fraca",
+   "fonte": "nparks-heliconia-psittacorum-golden-torch-adrian, monaco-nature-heliconia-psittacorum",
+   "valor": "Regue com bastante água e só regue de novo quando a terra secar em parte, sem deixar água parada.",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-heliconia-psittacorum-golden-torch-adrian",
+     "local": "cultivar 'Golden Torch Adrian', Planting Remarks: depois de plantar, regar bem e só regar de novo quando a terra estiver secando"
+    },
+    {
+     "fonte_id": "monaco-nature-heliconia-psittacorum",
+     "local": "texto de cultivo: rega regular e abundante, deixando o substrato secar em parte antes de regar de novo, sem água parada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "O NParks põe esta cultivar em H. psittacorum, mas as do grupo 'Golden Torch' costumam ser tratadas como híbridas. Por isso ficou uma_fonte.",
+   "confere": false,
+   "motivo": "Página de cultivar, de \"origem hortícola\" e talvez híbrida, que não diz valer para a espécie (parte 1). E a frase é sobre a rega logo depois do plantio. Fica como está."
+  },
+  {
+   "slug": "heliconia-papagaio",
+   "campo": "poda",
+   "problema": "só fonte fraca",
+   "fonte": "nparks-heliconia-psittacorum-golden-torch-adrian, monaco-nature-heliconia-psittacorum",
+   "valor": "leve",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-heliconia-psittacorum-golden-torch-adrian",
+     "local": "cultivar 'Golden Torch Adrian', Pruning: cada haste floresce uma vez só; depois da flor, é melhor cortá-la"
+    },
+    {
+     "fonte_id": "monaco-nature-heliconia-psittacorum",
+     "local": "texto de cultivo: depois da florada, cortar na base a haste que já floriu, para estimular brotos e novas flores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "Mesma dúvida da cultivar que está em rega_quando.",
+   "confere": false,
+   "motivo": "Página de cultivar, de \"origem hortícola\" e talvez híbrida, que não diz valer para a espécie (parte 1). Fica como está."
+  },
+  {
+   "slug": "fruta-de-sabia",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca",
+   "fonte": "guitite-acnistus-arborescens-tec-2012, plantpono-hpwra-acnistus-arborescens",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "guitite-acnistus-arborescens-tec-2012",
+     "local": "PDF p. 1 (p. 68 impressa): um dos arbustos mais frequentes em terrenos e cercas da região central da Costa Rica"
+    },
+    {
+     "fonte_id": "plantpono-hpwra-acnistus-arborescens",
+     "local": "p. 6–7, questão 7.02 (citando Francis 2004 e Rauch e Weissich 2009): usada como ornamental, em cercas vivas e mourões vivos, e como arvoreta ao longo de caminhos"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": false,
+   "motivo": "O artigo diz onde o arbusto ocorre na Costa Rica (terrenos, cercas e também pastos abandonados), não que é plantado ali. A citação de hoje, que fala de cerca viva e de plantio ao longo de caminhos, é melhor."
+  },
+  {
+   "slug": "fruta-de-sabia",
+   "campo": "frutifera",
+   "problema": "o valor não muda; falta registrar que outra fonte elogia o sabor do fruto",
+   "fonte": "plantpono-hpwra-acnistus-arborescens",
+   "valor": false,
+   "citacoes": [
+    {
+     "fonte_id": "plantpono-hpwra-acnistus-arborescens",
+     "local": "p. 7, questão 7.04 (citando Francis 2004, USDA): polpa quase sem gosto ou levemente amarga, não comestível para pessoas"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: a avaliação do Havaí (cita Francis 2004, USDA) diz que o fruto não é comestível para pessoas; na mesma avaliação (p. 4), Van den Eynden 2004 põe a planta entre as comestíveis de quintal no Equador; Rojas-Rodríguez e Torres-Córdoba 2012 (Kurú 9(22), p. 68) dizem que é suculento, doce e de bom sabor, sem dizer que gente come. Ficou o mais cauteloso.",
+   "motivo": "O valor não muda. A nota passou a contar também o Equador, que a ficha já registrava, e a citar o artigo por extenso, porque a fonte não entra em nenhuma citação.",
+   "confere": true
+  },
+  {
+   "slug": "buritirana",
+   "campo": "crescimento",
+   "problema": "só fonte fraca, e a fonte melhor diz o contrário (rapido → lento)",
+   "fonte": "webambiente-especies",
+   "valor": "lento",
+   "citacoes": [
+    {
+     "fonte_id": "webambiente-especies",
+     "local": "ficha de Mauritiella armata (busca pelo nome), Plantio, Desenvolvimento da muda no campo: Lento (até 30 cm/ano)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: o WebAmbiente (Embrapa) dá crescimento lento da muda no campo; a Monaco Nature Encyclopedia diz que cresce rápido. Ficou a Embrapa.",
+   "motivo": "Conferido na cópia guardada. Só uma compilação diz rápido; a fonte brasileira dá medida por ano, e na divergência fica o mais cauteloso, como em veludo-branco e bacupari-miudo. Substitui a decisão anterior de manter rápido.",
+   "confere": true
+  },
+  {
+   "slug": "jabuticabinha",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca",
+   "fonte": "plantas-futuro-nordeste",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "plantas-futuro-nordeste",
+     "local": "PDF p. 211 e 212 (210 e 211 impressas): pomares em Alagoas, covas de 30 x 30 x 30 cm, espaçamento de 3 x 3 m, tutor e poda de formação"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca",
+   "fonte": "nparks-norantea-guianensis, monaco-norantea-guianensis",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-norantea-guianensis",
+     "local": "Landscape Uses: General, Focal Plant (planta de destaque); Thematic Landscaping: Naturalistic Garden (Singapura)"
+    },
+    {
+     "fonte_id": "monaco-norantea-guianensis",
+     "local": "texto da página: em árvores, grades e pérgolas; onde não dá para plantar fora, em vasos grandes"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "O NParks sustenta o chão. O vaso grande continua só na Monaco.",
+   "motivo": "Valor certo; a página não fala em \"parques e jardins grandes\", e a citação passou a dizer o que está lá.",
+   "confere": true
+  },
+  {
+   "slug": "maracuja-folha-de-uva",
+   "campo": "crescimento",
+   "problema": "só fonte fraca",
+   "fonte": "passiflora-vitifolia-rbge-2012, plantpono-passiflora-vitifolia",
+   "valor": "rapido",
+   "citacoes": [
+    {
+     "fonte_id": "passiflora-vitifolia-rbge-2012",
+     "local": "texto da página: planta vigorosa, que logo cobre boa parte da estufa onde cresce (Edimburgo)"
+    },
+    {
+     "fonte_id": "plantpono-passiflora-vitifolia",
+     "local": "Origin, Description & Uses: hábito de crescimento rápido (Havaí)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "motivo": "Edimburgo diz que a planta é vigorosa e \"logo cobre\" a estufa, sem a palavra rápido nem medida. Apoia, mas quem diz rápido é só a página do Havaí: uma_fonte.",
+   "confere": true
+  },
+  {
+   "slug": "canafistula",
+   "campo": "aves",
+   "problema": "lista incompleta e só com coluna de imprensa",
+   "fonte": "psitacideos-uberlandia-marques-2012, psitacideos-usp-motta-junior-2025, canafistula-oeco-maitacas",
+   "valor": [
+    "Brotogeris chiriri (periquito-de-encontro-amarelo; come a flor e o botão)",
+    "Diopsittaca nobilis (maracanã-pequena; come a semente)",
+    "Pionus maximiliani (maitaca-verde), abre a vagem e come a semente"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "psitacideos-uberlandia-marques-2012",
+     "local": "PDF p. 30, Tabela 1 (alimentos de Brotogeris chiriri): flor e botão de Peltophorum dubium, em praças de Uberlândia, MG"
+    },
+    {
+     "fonte_id": "psitacideos-usp-motta-junior-2025",
+     "local": "PDF p. 19, apêndice, coluna de D. nobilis: 1 registro comendo a semente de Peltophorum dubium, na cidade de São Paulo"
+    },
+    {
+     "fonte_id": "canafistula-oeco-maitacas",
+     "local": "PDF p. 1 a 3 e 5: coluna assinada por Marcos Rodrigues, doutor em zoologia e professor da UFMG; bando de maitacas em duas árvores do jardim dele, em Minas Gerais"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "Cada ave tem uma fonte só.",
+   "confere": true
+  },
+  {
+   "slug": "manaca-da-serra",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca (texto de faculdade particular)",
+   "fonte": "limeira-cartilha-arborizacao, curitiba-pmau-2026",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "limeira-cartilha-arborizacao",
+     "local": "PDF p. 12, 'Árvores de calçadas sem fiação' (como Tibouchina mutabilis, manacá-da-serra)"
+    },
+    {
+     "fonte_id": "curitiba-pmau-2026",
+     "local": "PDF p. 144, Quadro 6, item 23: espécie indicada para plantio nas ruas"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "jabuticaba-branca",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca",
+   "fonte": "limeira-cartilha-arborizacao, arboretum-pomares-jabuticaba-verde",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "limeira-cartilha-arborizacao",
+     "local": "PDF p. 13, 'Árvores de calçadas com fiação' (como Plinia aureana, jabuticaba-branca)"
+    },
+    {
+     "fonte_id": "arboretum-pomares-jabuticaba-verde",
+     "local": "página da espécie, 2º parágrafo: plantar em pleno sol; porte em áreas abertas (projeto de pomares da Mata Atlântica)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "samambaia-preta",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca",
+   "fonte": "rhs-rumohra-adiantiformis, jardinagem-costeira-uruguai-2024, prosea-rumohra-adiantiformis",
+   "valor": "ambos",
+   "citacoes": [
+    {
+     "fonte_id": "rhs-rumohra-adiantiformis",
+     "local": "seção Cultivation: vasos rasos e cestas suspensas"
+    },
+    {
+     "fonte_id": "jardinagem-costeira-uruguai-2024",
+     "local": "PDF p. 70: cobertura do chão embaixo de árvores e em canteiros sombreados"
+    },
+    {
+     "fonte_id": "prosea-rumohra-adiantiformis",
+     "local": "seção Uses: ornamental para jardins e cestas suspensas; plantas inteiras vendidas como forração"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "flor-de-outubro",
+   "campo": "rega_quando",
+   "problema": "só fonte fraca; a fonte melhor não fala em secar só a camada de cima",
+   "fonte": "nybg-easter-cactus, monaco-nature-hatiora-gaertneri",
+   "valor": "Espere a terra secar antes de regar de novo.",
+   "citacoes": [
+    {
+     "fonte_id": "nybg-easter-cactus",
+     "local": "resposta sobre Rhipsalidopsis gaertneri (sinônimo) e R. rosea: depois da flor, deixar a terra secar entre uma rega e outra"
+    },
+    {
+     "fonte_id": "monaco-nature-hatiora-gaertneri",
+     "local": "texto de cultivo: entre uma rega e outra, deixar secar só as primeiras camadas do substrato"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: o Jardim Botânico de Nova York manda deixar a terra secar entre as regas; a Monaco Nature Encyclopedia, secar só as primeiras camadas. Do outono até a flor abrir, Nova York manda regar só o bastante para a planta não murchar.",
+   "confere": false,
+   "motivo": "Nova York manda deixar a terra secar; a NC State, já citada na rega desta ficha, manda manter a terra úmida sem encharcar. O texto de hoje (secar só a camada de cima) fica entre as duas e não deve mudar por uma só."
+  },
+  {
+   "slug": "flor-de-outubro",
+   "campo": "alertas",
+   "problema": "só fonte fraca",
+   "fonte": "nybg-easter-cactus, monaco-nature-hatiora-gaertneri",
+   "valor": [
+    {
+     "tipo": "outro",
+     "texto": "Se quiser a nativa pura, pergunte a origem da muda. Muitas plantas vendidas com este nome são híbridas com outra espécie, a Hatiora rosea."
+    }
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "nybg-easter-cactus",
+     "local": "resposta: existem muitos híbridos, com flores de formas e cores diferentes (trata de R. gaertneri e R. rosea)"
+    },
+    {
+     "fonte_id": "monaco-nature-hatiora-gaertneri",
+     "local": "texto: a espécie é pouco comum em cultivo; no comércio predominam híbridos e variedades (Hatiora × graeseri, cruzamento com H. rosea)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "Nova York confirma que há muitos híbridos. Que eles predominam à venda, só a Monaco diz.",
+   "confere": true
+  },
+  {
+   "slug": "pau-cigarra",
+   "campo": "alertas",
+   "problema": "só fonte fraca",
+   "fonte": "plantnet-nsw-senna-multijuga, hpwra-senna-multijuga",
+   "valor": [
+    {
+     "tipo": "outro",
+     "texto": "Plantada fora da sua área natural, passou a nascer sozinha em lugares como o Havaí, Porto Rico e a Austrália."
+    }
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "plantnet-nsw-senna-multijuga",
+     "local": "página da espécie: naturalizada em Bellingen e Thora, na costa norte de Nova Gales do Sul, Austrália (cita Hosking et al. 2007)"
+    },
+    {
+     "fonte_id": "hpwra-senna-multijuga",
+     "local": "p. 3 e 4, item 301: naturalizada em Kauai (Havaí), em Porto Rico e em Nova Gales do Sul (Austrália)"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "O PlantNET só fala da Austrália. Havaí e Porto Rico seguem só na avaliação do Havaí.",
+   "motivo": "As duas páginas tiram o dado da Austrália do mesmo artigo (Hosking et al. 2007): conta como uma fonte.",
+   "confere": true
+  },
+  {
+   "slug": "licuri",
+   "campo": "rega",
+   "problema": "só fonte fraca",
+   "fonte": "mobot-syagrus-coronata, monaco-syagrus-coronata",
+   "valor": "media",
+   "citacoes": [
+    {
+     "fonte_id": "mobot-syagrus-coronata",
+     "local": "Water: Medium; tolera seca (Culture: melhor em solo sempre um pouco úmido, arenoso e bem drenado)"
+    },
+    {
+     "fonte_id": "monaco-syagrus-coronata",
+     "local": "texto, cultivo: resiste a longos períodos de seca, mas cresce mais rápido com rega regular em clima de estação seca longa e quente"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "licuri",
+   "campo": "rega_quando",
+   "problema": "só fonte fraca",
+   "fonte": "mobot-syagrus-coronata, monaco-syagrus-coronata",
+   "valor": "Aguenta seca longa, mas cresce mais rápido com rega regular no tempo quente e seco.",
+   "citacoes": [
+    {
+     "fonte_id": "mobot-syagrus-coronata",
+     "local": "Tolerate: Drought; Culture: melhor em solo sempre um pouco úmido e bem drenado"
+    },
+    {
+     "fonte_id": "monaco-syagrus-coronata",
+     "local": "texto, cultivo: resiste à seca longa; cresce mais rápido com rega regular; não suporta água parada"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "O Missouri sustenta que tolera seca e prefere umidade constante. Que cresce mais rápido com rega, só a Monaco diz.",
+   "confere": true
+  },
+  {
+   "slug": "aricuriroba",
+   "campo": "vaso_ou_chao",
+   "problema": "só fonte fraca (clube de colecionadores)",
+   "fonte": "palmeiras-sfwmd-waterwise, nparks-syagrus-schizophylla, palmbeach-syagrus-schizophylla",
+   "valor": "chao",
+   "citacoes": [
+    {
+     "fonte_id": "palmeiras-sfwmd-waterwise",
+     "local": "PDF p. 2, Arikury Palm: palmeira pequena, para plantar isolada no paisagismo do sul da Flórida"
+    },
+    {
+     "fonte_id": "nparks-syagrus-schizophylla",
+     "local": "Landscape Uses: Coastal Plant, General; Naturalistic Garden (Singapura)"
+    },
+    {
+     "fonte_id": "palmbeach-syagrus-schizophylla",
+     "local": "p. 1–2: três plantas no chão do jardim há 23 anos; indicada para jardins de casa (Flórida)"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "cupuacuzeiro",
+   "campo": "crescimento",
+   "problema": "só fonte fraca",
+   "fonte": "nparks-theobroma-grandiflorum, utp-theobroma-grandiflorum",
+   "valor": "medio",
+   "citacoes": [
+    {
+     "fonte_id": "nparks-theobroma-grandiflorum",
+     "local": "Plant Growth Rate: Moderate (Singapura)"
+    },
+    {
+     "fonte_id": "utp-theobroma-grandiflorum",
+     "local": "Cultivation Details, citando Lorenzi, Árvores Brasileiras v. 2: mudas crescem moderadamente bem; Growth Rate: Medium"
+    }
+   ],
+   "confianca": "confirmado",
+   "confere": true
+  },
+  {
+   "slug": "cupui",
+   "campo": "luz",
+   "problema": "só fonte fraca",
+   "fonte": "otca-frutales-nativos-amazonicos-1997, cupui-useful-tropical-plants",
+   "valor": [
+    "meia_sombra"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "otca-frutales-nativos-amazonicos-1997",
+     "local": "PDF p. 41, Theobroma subincanum: hábito umbrófilo; no plantio em agrofloresta, ocupa o andar do meio"
+    },
+    {
+     "fonte_id": "cupui-useful-tropical-plants",
+     "local": "seção Cultivation Details: cresce melhor na sombra filtrada de outras árvores"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "confere": true
+  },
+  {
+   "slug": "cupui",
+   "campo": "solo",
+   "problema": "só fonte fraca, e a fonte melhor diz outra coisa",
+   "fonte": "otca-frutales-nativos-amazonicos-1997",
+   "valor": [
+    "ácido",
+    "rico em matéria orgânica",
+    "bem drenado"
+   ],
+   "citacoes": [
+    {
+     "fonte_id": "otca-frutales-nativos-amazonicos-1997",
+     "local": "PDF p. 40, item 2 (manual de cultivo): prospera em solos que não alagam, ácidos, pobres em nutrientes, ricos em matéria orgânica e com boa drenagem"
+    }
+   ],
+   "confianca": "uma_fonte",
+   "nota": "DIVERGENTE: o manual do Tratado de Cooperação Amazônica diz solo ácido e pobre em nutrientes; a Useful Tropical Plants, relativamente rico e de pH perto do neutro. Ficou o manual.",
+   "confere": false,
+   "motivo": "A seção de solo do manual foi copiada do capítulo anterior: abre com \"Azúcar huayo es una especie nativa\" e repete palavra por palavra o clima e o solo do jatobá. Não dá para dizer que fala do cupuí."
+  }
+ ],
+ "retirar": [],
+ "sem_fonte_melhor": [
+  {
+   "slug": "marmelada-de-bezerro",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "textos do acervo e web; o estudo da UNESP sobre água e substrato é só de muda em viveiro"
+  },
+  {
+   "slug": "rabo-de-raposa",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "solo"
+   ],
+   "onde": "folder da Embrapa de ornamentais da Caatinga (2013), alvarez-2007 e web: nenhum fala da rega, do solo ou do vaso para esta espécie",
+   "confere": true
+  },
+  {
+   "slug": "urumbeba",
+   "campos": [
+    "luz",
+    "solo",
+    "propagacao",
+    "frutifera"
+   ],
+   "onde": "RHS, Flora do Brasil 2020, floras de Boa Nova, Itaúnas e Itacolomi (só habitat e forma); TCC do IFSC diz que se come o fruto, mas apoiado em blogs e viveiristas",
+   "confere": false,
+   "motivo": "Há fonte melhor, já registrada, para dois campos. frutifera: fonseca-kruel-2006-plantas-uteis-restinga (Jardim Botânico do Rio), PDF p. 19: pescadores comem o fruto maduro, depois de tirar bem os espinhos. propagacao: macedo-2014-arboreas-ornamentais-rn (UFRN), PDF p. 106: sementes ou estaquia. Para luz e solo, nada melhor."
+  },
+  {
+   "slug": "butia-jatai",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "RHS (só umidade moderada), banco de plantas da American University of Beirut (sem o dado) e web",
+   "confere": true
+  },
+  {
+   "slug": "biri",
+   "campos": [
+    "raiz_texto"
+   ],
+   "onde": "a fonte atual é a PROSEA, obra acadêmica hospedada no Pl@ntUse, e sustenta o texto; a Flora do Brasil 2020 só diz rizoma curto e tuberoso"
+  },
+  {
+   "slug": "catleia-intermedia",
+   "campos": [
+    "rega_quando",
+    "porte_m"
+   ],
+   "onde": "RHS (regar com regularidade; altura de 0,5 a 1 m), buzatto-2010 (até 35 cm na natureza) e web",
+   "confere": true
+  },
+  {
+   "slug": "begonia-negra",
+   "campos": [
+    "propagacao"
+   ],
+   "onde": "textos do acervo e web; a avaliação do Havaí já cita dois livros (Staples e Herbst 2005; Whistler 2000)"
+  },
+  {
+   "slug": "orelha-de-burro",
+   "campos": [
+    "luz",
+    "crescimento",
+    "propagacao"
+   ],
+   "onde": "acervo, repositórios de universidades e web: só biologia reprodutiva e distribuição",
+   "confere": true
+  },
+  {
+   "slug": "falsa-quina",
+   "campos": [
+    "luz",
+    "crescimento",
+    "solo",
+    "propagacao"
+   ],
+   "onde": "acervo, guia de 100 espécies do ICMBio e web",
+   "confere": true,
+   "motivo": "propagacao não era só fonte fraca: a ficha já cita Pereira 1984."
+  },
+  {
+   "slug": "papiro-brasileiro",
+   "campos": [
+    "borboletas"
+   ],
+   "onde": "guia de mariposas da Universidade de Buenos Aires (p. 103) dá as mesmas borboletas em outros Cyperus, não em C. giganteus"
+  },
+  {
+   "slug": "pitainha",
+   "campos": [
+    "raiz_tipo",
+    "solo"
+   ],
+   "onde": "RHS (sem o dado), Flora do Brasil 2020, jardim botânico de Montreal e carneiro-2016 (só o gênero)"
+  },
+  {
+   "slug": "gloxinia-perennis",
+   "campos": [
+    "abelhas"
+   ],
+   "onde": "a fonte já é artigo revisado (Martel et al. 2019, Plant Biology 21: 723-731, DOI 10.1111/plb.12974), só hospedado em página de colecionador; sugestão: trocar a URL pelo DOI",
+   "confere": true,
+   "motivo": "O DOI 10.1111/plb.12974 é mesmo deste artigo, e o resumo confere (Crossref e PubMed 30734450). A editora recusa robô; a página do PubMed abre."
+  },
+  {
+   "slug": "erva-da-vida",
+   "campos": [
+    "rega",
+    "crescimento"
+   ],
+   "onde": "acervo e web; as páginas de universidade e de sociedade botânica do Texas recusaram acesso"
+  },
+  {
+   "slug": "bico-de-guara",
+   "campos": [
+    "rega",
+    "rega_quando",
+    "vaso_ou_chao",
+    "solo",
+    "propagacao"
+   ],
+   "onde": "castro-2011, embrapa-doc272, NParks e web: nada dito para esta espécie",
+   "confere": true
+  },
+  {
+   "slug": "heliconia-hirsuta",
+   "campos": [
+    "rega_quando"
+   ],
+   "onde": "NParks, Embrapa e web: só a quantidade de água, não quando regar"
+  },
+  {
+   "slug": "heteropterys-glabra",
+   "campos": [
+    "crescimento",
+    "propagacao",
+    "alertas"
+   ],
+   "onde": "extensão da Carolina do Norte (sem velocidade nem propagação), JC Raulston Arboretum e web"
+  },
+  {
+   "slug": "amarilis",
+   "campos": [
+    "solo"
+   ],
+   "onde": "Chicago Botanic Garden, RHS, Universidade da Flórida (só híbridos) e web"
+  },
+  {
+   "slug": "fruta-de-sabia",
+   "campos": [
+    "crescimento",
+    "solo",
+    "alertas"
+   ],
+   "onde": "a avaliação do Havaí cita Francis 2004 (USDA), que recusou acesso; o artigo do TEC da Costa Rica não trata de solo nem de velocidade, e não diz que gente come o fruto"
+  },
+  {
+   "slug": "baga-de-jaboti",
+   "campos": [
+    "luz",
+    "crescimento",
+    "propagacao"
+   ],
+   "onde": "acervo, guia de 100 espécies do ICMBio e web"
+  },
+  {
+   "slug": "iris-da-praia",
+   "campos": [
+    "propagacao"
+   ],
+   "onde": "acervo e web",
+   "confere": true
+  },
+  {
+   "slug": "agarrape-de-papagaio",
+   "campos": [
+    "rega_quando",
+    "solo"
+   ],
+   "onde": "NParks e web: não falam de quando regar nem do solo"
+  },
+  {
+   "slug": "camarao-vermelho",
+   "campos": [
+    "poda"
+   ],
+   "onde": "NParks, RHS e sartin-2014: não falam de podar esta espécie"
+  },
+  {
+   "slug": "maracuja-de-morcego",
+   "campos": [
+    "crescimento"
+   ],
+   "onde": "junghans-2024, Plantas para o Futuro (Sul) e web: não falam da velocidade",
+   "confere": true
+  },
+  {
+   "slug": "casca-branca",
+   "campos": [
+    "propagacao"
+   ],
+   "onde": "acervo, trabalhos da UFLA e da USP sobre Rudgea e web"
+  },
+  {
+   "slug": "rabo-de-cotia",
+   "campos": [
+    "solo"
+   ],
+   "onde": "acervo e web"
+  },
+  {
+   "slug": "cupui",
+   "campos": [
+    "crescimento"
+   ],
+   "onde": "manual da OTCA e trabalhos da Embrapa: não dão a velocidade com esta palavra",
+   "confere": true
+  },
+  {
+   "slug": "amor-dobrado",
+   "campos": [
+    "solo",
+    "aves",
+    "borboletas"
+   ],
+   "onde": "NParks (não diz o solo nem os bichos), Plantas para o Futuro (Norte) e Duncan 2007: só solo do habitat; aves aparecem só como grupo que leva o pólen"
+  }
+ ]
+}

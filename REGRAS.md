@@ -106,13 +106,13 @@ A regra do site é a mais cautelosa entre os manuais, para quem planta sem técn
 
 ## 6. Cultivo
 
-- `luz` (`sol_pleno`, `meia_sombra`, `sombra`): fonte de cultivo que nomeia a espécie. "Tolera sombra" quer dizer que aceita meia-sombra, não que dispensa sol. Estudo de mudas não vale.
+- `luz` (`sol_pleno`, `meia_sombra`, `sombra`): fonte de cultivo que nomeia a espécie. "Tolera sombra" quer dizer que aceita meia-sombra, não que dispensa sol. Estudo de mudas não vale. Guia de plantio que manda plantar a espécie "em área aberta" vale como sol pleno, e "no sub-bosque", como meia-sombra; o mesmo dito da planta na natureza é habitat e não vale.
 - Luz por **etiqueta de herbário**: só com três coletores ou mais usando palavra de luz ("heliófila", "umbrófila", "a pleno sol"), e a citação diz que é habitat. Se sol, meia-sombra e sombra aparecem com peso parecido, `sem_dados`. Etiqueta nunca serve para rega, solo, suporte, nem para dizer que se come.
-- `rega` (`pouca`, `media`, `muita`), depois de a planta pegar: a fonte fala de regar ou da água que a planta cultivada pede. Clima, solo úmido, resistência à seca, viveiro e experimento não valem.
+- `rega` (`pouca`, `media`, `muita`), depois de a planta pegar: a fonte fala de regar ou da água que a planta cultivada pede. Clima, solo úmido, resistência à seca, viveiro e experimento não valem. Quando o NParks marca "Lots of Water" e "Moderate Water" juntos, ele não decide: serve de apoio a outra fonte e, sozinho, fica `sem_dados`.
 - `rega_quando`: frase de até 110 caracteres, só se a fonte disser quando. Nada de estação do ano vinda de fora do Brasil.
 - `suporte`: só se a fonte disser que esta trepadeira precisa de apoio em cultivo.
-- `crescimento` (`lento`, `medio`, `rapido`): a fonte usa a palavra ou dá altura por ano.
-- `vaso_ou_chao` (`vaso`, `chao`, `ambos`): muda em saquinho não é vaso.
+- `crescimento` (`lento`, `medio`, `rapido`): a fonte usa a palavra ou dá altura por ano. As tabelas da Coletânea do MMA de 2026 valem sozinhas para crescimento e para chão ou vaso, sempre como `uma_fonte`; se outra fonte séria discorda, vale a outra.
+- `vaso_ou_chao` (`vaso`, `chao`, `ambos`): muda em saquinho não é vaso. Lista de espécies para calçada prova `chao`.
 - `poda` (`drastica`, `leve`, `evitar`): a fonte fala de podar esta espécie. "Rebrota" e altura de corte de gramado não bastam.
 - `propagacao`: `semente`, `estaquia`, `alporquia`, `divisao`, `rebrota`.
 - Manejo de lavoura, viveiro ou experimento não é conselho para casa.

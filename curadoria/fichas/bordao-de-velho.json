@@ -74,10 +74,14 @@
     "confianca": "sem_dados"
   },
   "crescimento": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 157, Bordão-de-velho (Samanea tubulosa): velocidade de crescimento rápida, até 1,64 m de altura por ano; critério nas p. 79-80 e Tabela 11, p. 114"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "raiz": {
     "valor": "precisa_de_espaco",
@@ -90,9 +94,18 @@
     "confianca": "uma_fonte"
   },
   "raiz_texto": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados"
+    "valor": "Em pastos do Acre e de Rondônia, a Embrapa achou moderada a quantidade de raízes à mostra debaixo da copa das árvores adultas.",
+    "citacoes": [
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 157, Bordão-de-velho (Samanea tubulosa): presença de raízes superficiais sob a copa moderada; p. 108, Tabela 6"
+      },
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 67 e 74-75: busca de pelo menos 10 árvores adultas por espécie e escala usada na avaliação visual"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "calcada": {
     "valor": null,
@@ -173,6 +186,8 @@
   },
   "frutificacao_meses": {
     "valor": [
+      7,
+      8,
       10,
       11
     ],
@@ -180,6 +195,10 @@
       {
         "fonte_id": "sp-svma-viveiros-arvores-s",
         "local": "ficha de Samanea tubulosa: outubro e novembro"
+      },
+      {
+        "fonte_id": "arvores-em-pastagens-guia-arbopasto-embrapa-2012",
+        "local": "PDF p. 159, Fenologia: no Acre e em Rondônia, os frutos caem em julho e agosto"
       }
     ],
     "confianca": "uma_fonte"
@@ -319,8 +338,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 23/12/2026: citações conferidas; fotos olhadas. Mudou: pets de toxica para sem_dados, porque a prova é de um só tipo de criação (critério de uvaia); o risco ficou nos alertas. O alerta sobre pessoas agora diz de onde vem a recomendação. DIVERGENTE: porte_m — São Paulo e SVMA até 18 m (usado); Embrapa v2 (p. 91) até 28 m na natureza. DIVERGENTE: pets — os casos naturais são só de bovinos (abortos relatados por produtores e uma morte); em ratos, só experimento; nada em cães ou gatos; ausente de ASPCA e MSD (23/12/2026). A Embrapa v2 (p. 95) cita a farinha dos frutos como alimento para vacas, cabras e galinhas. frutifera: sem_dados de propósito: a Embrapa v2 (p. 95) diz que a polpa da vagem é comestível, mas o estudo de 2015 não recomenda o consumo prolongado. calcada: sem_dados, porque o manual de São Paulo (p. 36) só a põe entre as 'potenciais'. rega: nenhuma fonte achada. crescimento: Plantas do Pantanal (p. 145) diz rápido, mas com outro nome científico, então não usei. 'Barba-de-velho' e 'árvore-da-chuva' são nomes mais conhecidos de outras plantas. A 5ª foto foi feita fora do Brasil. | Completar (28/12/2026): raiz_tipo. | Raiz, última conferência (28/12/2026): raiz_texto (retirado: repetia o aviso ou o campo raiz). | DIVERGENTE: raiz_tipo — as tabelas do MMA para Goiás e Tocantins dizem profundo; não decidem sozinhas.",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 23/12/2026: citações conferidas; fotos olhadas. Mudou: pets de toxica para sem_dados, porque a prova é de um só tipo de criação (critério de uvaia); o risco ficou nos alertas. O alerta sobre pessoas agora diz de onde vem a recomendação. DIVERGENTE: porte_m — São Paulo e SVMA até 18 m (usado); Embrapa v2 (p. 91) até 28 m na natureza. DIVERGENTE: pets — os casos naturais são só de bovinos (abortos relatados por produtores e uma morte); em ratos, só experimento; nada em cães ou gatos; ausente de ASPCA e MSD (23/12/2026). A Embrapa v2 (p. 95) cita a farinha dos frutos como alimento para vacas, cabras e galinhas. frutifera: sem_dados de propósito: a Embrapa v2 (p. 95) diz que a polpa da vagem é comestível, mas o estudo de 2015 não recomenda o consumo prolongado. calcada: sem_dados, porque o manual de São Paulo (p. 36) só a põe entre as 'potenciais'. rega: nenhuma fonte achada. crescimento: Plantas do Pantanal (p. 145) diz rápido, mas com outro nome científico, então não usei. 'Barba-de-velho' e 'árvore-da-chuva' são nomes mais conhecidos de outras plantas. A 5ª foto foi feita fora do Brasil. | Completar (28/12/2026): raiz_tipo. | Raiz, última conferência (28/12/2026): raiz_texto (retirado: repetia o aviso ou o campo raiz). | DIVERGENTE: raiz_tipo — as tabelas do MMA para Goiás e Tocantins dizem profundo; não decidem sozinhas. | Completar (29/12/2026): raiz_texto, crescimento, frutificacao_meses (corrigido).",
   "raiz_tipo": {
     "valor": [
       "superficial"

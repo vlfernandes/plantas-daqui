@@ -83,7 +83,7 @@
     "valor": null,
     "citacoes": [],
     "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "procurado_em": "2026-12-29"
   },
   "sob_fiacao": {
     "valor": null,
@@ -92,10 +92,14 @@
     "procurado_em": "2026-12-28"
   },
   "vaso_ou_chao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-28"
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "pereira-1984-rubiaceas-ornamentais-df",
+        "local": "p. 76 (PDF p. 4): para jardins e vias públicas pouco espaçosas; plantas cultivadas na reserva do IBGE (DF)"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "solo": {
     "valor": [
@@ -124,15 +128,20 @@
       {
         "fonte_id": "embrapa-recomposicao-cerrado-2023",
         "local": "p. 390: plantio por mudas ou semeadura direta; no viveiro, a semente vai direto no recipiente"
+      },
+      {
+        "fonte_id": "pereira-1984-rubiaceas-ornamentais-df",
+        "local": "p. 76 (PDF p. 4): sementes com certa facilidade para germinar"
       }
     ],
-    "confianca": "uma_fonte"
+    "confianca": "confirmado"
   },
   "floracao_meses": {
     "valor": [
       1,
       2,
       3,
+      9,
       10,
       11,
       12
@@ -141,6 +150,10 @@
       {
         "fonte_id": "gbif-etiquetas-tocoyena-formosa",
         "local": "etiquetas do Brasil que citam flor, sem contar campo em branco nem coleta repetida: entram os meses com 2 coletores ou mais e pelo menos um quarto do mês mais forte (jan 135, fev 101, mar 85, abr 48, mai 21, jun 11, jul 18, ago 11, set 47, out 215, nov 256, dez 152)"
+      },
+      {
+        "fonte_id": "pereira-1984-rubiaceas-ornamentais-df",
+        "local": "p. 76 (PDF p. 4): flor de setembro a novembro (DF)"
       }
     ],
     "confianca": "uma_fonte"
@@ -197,12 +210,17 @@
   },
   "aves": {
     "valor": [
-      "Cyanocorax cyanomelas (gralha-do-pantanal)"
+      "Cyanocorax cyanomelas (gralha-do-pantanal)",
+      "Trochilidae (beija-flores)"
     ],
     "citacoes": [
       {
         "fonte_id": "atlantic-frugivory",
         "local": "registro de Tocoyena formosa: Cyanocorax cyanomelas come o fruto (M. A. Pizo, não publicado)"
+      },
+      {
+        "fonte_id": "pereira-1984-rubiaceas-ornamentais-df",
+        "local": "p. 76 (PDF p. 4): flores muito visitadas por beija-flores"
       }
     ],
     "confianca": "uma_fonte"
@@ -291,8 +309,8 @@
     }
   ],
   "videos": [],
-  "revisado_em": "2026-12-28",
-  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: meses de flor (entraram maio a agosto, com menos registros) e texto do alerta. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. O livro do Pantanal põe a flor na época chuvosa, que concentra a maioria das etiquetas (outubro a março). Nome: a Flora dá 'genipapo-bravo'; usada a grafia atual, com j, que também está em etiquetas (UFPB 64487, IBGE 73158). Nome confirmado na Flora e em etiquetas de coletores diferentes; a Embrapa registra que 'jenipapo-bravo' também é nome do jenipapo comum no Pará. Luz: etiquetas de coletores diferentes também a chamam de heliófila (RB01612477, VIES 67206, HCF 43664); uma a chama de semi-ciófila (VIES 68764). Porte: o livro do Pantanal dá 1 a 4 m na natureza. DIVERGENTE: frutifera — a Embrapa Cerrados põe 'alimentício' entre os usos, sem dizer a parte nem como; o livro do Pantanal diz que o fruto tem péssimo sabor. Ficou sem_dados. Pets: Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Ficou sem_dados porque o livro do Pantanal diz que às vezes é suspeita de tóxica no planalto, embora nada conste contra ela e o gado a coma; em roedores, o extrato da folha teve baixa toxicidade (doi 10.1016/j.sjbs.2018.01.008). Mariposas: os dois trabalhos têm autores em comum (F. Amorim), por isso uma_fonte. Aves: o livro do Pantanal também diz que aves comem o fruto. Fruto o ano todo: o livro do Pantanal diz que frutos velhos ficam meses na planta; a semente é colhida em março e abril. Rega e vaso: nada achado. 'Olho-de-boi' e 'jenipapo-de-cavalo' também são nomes de outras plantas do site. Não consta em ameacadas.csv. No RNC só há registro da espécie. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas. | Completar (28/12/2026): frutifera, alertas (corrigido).",
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente em 24/12/2026. Mudou: meses de flor (entraram maio a agosto, com menos registros) e texto do alerta. Meses: reconferidos lendo etiquetas; muitos exemplos anteriores eram formulários com os campos \"cor da flor\" e \"fruto\" em branco e foram trocados; saiu o corte de 15% e entrou todo mês com 2 coletores que descrevem flor ou fruto. O livro do Pantanal põe a flor na época chuvosa, que concentra a maioria das etiquetas (outubro a março). Nome: a Flora dá 'genipapo-bravo'; usada a grafia atual, com j, que também está em etiquetas (UFPB 64487, IBGE 73158). Nome confirmado na Flora e em etiquetas de coletores diferentes; a Embrapa registra que 'jenipapo-bravo' também é nome do jenipapo comum no Pará. Luz: etiquetas de coletores diferentes também a chamam de heliófila (RB01612477, VIES 67206, HCF 43664); uma a chama de semi-ciófila (VIES 68764). Porte: o livro do Pantanal dá 1 a 4 m na natureza. DIVERGENTE: frutifera — a Embrapa Cerrados põe 'alimentício' entre os usos, sem dizer a parte nem como; o livro do Pantanal diz que o fruto tem péssimo sabor. Ficou sem_dados. Pets: Gênero ausente das listas da ASPCA (cães e gatos) e do MSD Vet, abertas em 24/12/2026. Ficou sem_dados porque o livro do Pantanal diz que às vezes é suspeita de tóxica no planalto, embora nada conste contra ela e o gado a coma; em roedores, o extrato da folha teve baixa toxicidade (doi 10.1016/j.sjbs.2018.01.008). Mariposas: os dois trabalhos têm autores em comum (F. Amorim), por isso uma_fonte. Aves: o livro do Pantanal também diz que aves comem o fruto. Fruto o ano todo: o livro do Pantanal diz que frutos velhos ficam meses na planta; a semente é colhida em março e abril. Rega e vaso: nada achado. 'Olho-de-boi' e 'jenipapo-de-cavalo' também são nomes de outras plantas do site. Não consta em ameacadas.csv. No RNC só há registro da espécie. Meses de flor e fruto recontados em 24/12/2026: a contagem anterior somava formulários em branco e meses com pouquíssimas etiquetas; agora valem os meses das fontes publicadas e os que têm peso real nas etiquetas. | Completar (28/12/2026): frutifera, alertas (corrigido). | Completar (29/12/2026): vaso_ou_chao, floracao_meses (corrigido), propagacao (corrigido), aves (corrigido), crescimento (corrigido). | DIVERGENTE: crescimento — Guia do Cerrado: lento (usado); Pereira 1984 (p. 76): plantas com 2 a 3 m aos 4 anos na reserva do IBGE (DF), cerca de 0,5 a 0,75 m por ano.",
   "rega_quando": {
     "valor": null,
     "citacoes": [],

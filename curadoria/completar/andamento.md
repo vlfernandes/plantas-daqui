@@ -15,8 +15,6 @@ Ordem de cada lote: pesquisa → revisão → `scripts/aplicar_completar.py <lot
 - Lagarta Lonomia: vive em muitas árvores, nativas e de fora; sem alerta só na corticeira-do-banhado. Dois artigos ligam as duas (nota em publicadas-07).
 - 28/12/2026, 13h40: os 48 lotes aplicados. 701 dados novos e 198 corrigidos em 458 fichas; 592 fichas completas. Site exportado, montado e testado, à espera da liberação para publicar. Falta só repetir o que depende da Embrapa.
 - 29/12/2026: embrapa-01 e 02, raiz-11 a 13 e lacunas-01 e 02 aplicados. Fichas novas: cabreúva-vermelha e cabreúva-parda. As 46 ervas e cactos que só esperavam a rega foram conferidas; cabeça-de-frade, banana-do-mato e jericó seguem fora por falta de luz com fonte. Nenhum campo vazio está sem busca.
-- Pistas que justificam reabrir campo já procurado:
-  - Guia Arbopasto (Embrapa 2012) avalia raiz à mostra em árvores adultas; falta usar em babaçu, cedro, jacarandá-de-espinho, jenipapeiro, peroba-do-cerrado e tucumã, só para `raiz_texto`.
-  - Lista de semeadura direta de 2020 (Infoteca, doc 1127494): propagação do aldrago.
-  - flora.ipe.org.br tem campo de raiz por espécie; fora do ar em 28/12/2026.
+- Pista que justifica reabrir campo já procurado: flora.ipe.org.br tem campo de raiz e de luz por espécie; fora do ar em 28 e 29/12/2026.
 - 29/12/2026: WebAmbiente (Embrapa) lido inteiro para as 260 fichas que ele tem, com a busca liberada pelo dono. Lote webambiente-01: 28 dados e a altura da tucumã; tucumã e paxiúba completas. Nomes populares revistos em `curadoria/pesquisa/nomes-webambiente.json`. A base tem mais de 500 espécies que ainda não têm ficha: é uma fonte de luz para as próximas.
+- 29/12/2026, segunda leva: sobras-01 e 02 (raiz à mostra do guia Arbopasto, semeadura direta do aldrago e os documentos novos) e fonte-fraca-01 (dado que só tinha compilação, clube ou imprensa) aplicados. fonte-fraca-02 em revisão. O que não tem fonte melhor está em `sem_fonte_melhor`, no JSON de cada lote.

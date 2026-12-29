@@ -26,7 +26,8 @@ from nativas.flora import load_synonyms  # noqa: E402
 SAIDA = RAIZ / "curadoria" / "pesquisa" / "indice-fontes.json"
 MARCA = re.compile(r"=== página (\d+) ===")
 LUZ = re.compile(r"sol pleno|pleno sol|plena luz|meia[- ]sombra|ensolarad|toler\w+ (?:a|à|ao) (?:sombr|sol)|heli[oó]f[iíl]|"
-                 r"umbr[oó]f|esci[oó]f|sombread|luminosidade|sol direto|full sun|partial shade|semi-?sombra|sol directo")
+                 r"umbr[oó]f|esci[oó]f|sombread|luminosidade|sol direto|full sun|partial shade|semi-?sombra|sol directo|"
+                 r"requiere (?:luz|sombra)|tolera sombra|área aberta")
 ALTURA = re.compile(r"\d ?m(?:etros)?\b(?! ?[²³2])")
 PALAVRA = re.compile(r"[a-zà-ÿ]+(?:-[a-zà-ÿ]+)*")
 

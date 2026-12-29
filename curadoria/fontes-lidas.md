@@ -23,7 +23,10 @@ Os documentos que mais têm planta sem ficha, em ordem:
 6. Espécies Arbóreas Brasileiras (Embrapa, 5 volumes)
 7. Para plantas pequenas: Cores e formas no Bioma Pampa, Jardinagem costeira do Uruguai (2024), Jardins de Cerrado (USP, 2021) e o estudo de campo rupestre em jardins (Xavier, 2024)
 
+Entraram em 29/12/2026 e só foram usados até aqui para os campos que faltavam e para a fila (`fontes.d/documentos-2026-12-29.yaml`): Espécies nativas úteis do Cerrado (Embrapa, 1998), Matas de galeria (Felfili, 2000), Árvores do Xingu e Araguaia (ISA, 2009), Projeto Plantar (UFMG, 2025), paisagismo de Uberlândia (UFU, 2018), guia de espécies e Jardim das Florestas (Apremavi), Pomares da Mata Atlântica (Arboretum), espécies do Noroeste do RS (Embrapa, 2022), espécies do Espírito Santo (TNC/Cedagro, 2022), Fundação Jardim Botânico de Poços de Caldas, sombra em agrofloresta (Santos, 2022), árvores ornamentais do RN (Macedo, 2014) e, de fora do Brasil, 100 árvores do Cerrado (WWF Paraguai, 2025), recarga hídrica (PNUD Costa Rica, 2021), propagação de 120 espécies (ELTI, Panamá, 2012) e o guia dendrológico da Bolívia (BOLFOR, 2003). A luz de Santos, Macedo, ELTI e BOLFOR é de muda ou de mata: não vale para a ficha.
+
 ## O que não foi lido
+- **Achados e não abertos em 29/12/2026:** a tese do Kinupp sobre plantas comestíveis de Porto Alegre, teses da UFRRJ, Epagri, PUCPRESS e o manual da cidade de São Paulo (184 MB). O site da Flora do IPÊ (flora.ipe.org.br), que tem luz de muitas espécies, está fora do ar.
 - **Fontes citadas sem cópia:** o site recusou, estava fora ou proíbe robôs. O motivo de cada uma está em `acervo.json`, em `sem_copia`. Foram lidas na hora de fazer a ficha, mas não estão no índice.
 - **Páginas que são só imagem:** em 29/12/2026, `scripts/ler_imagens.py` tentou todas. O que tinha texto entrou no índice, com a marca `[lido da imagem]`; o resto é foto ou página em branco. Número e acento lidos assim podem estar errados: confira na página do PDF antes de usar.
 - **Banco HOSTS** e os outros sites que recusam acesso (REGRAS.md, 13).

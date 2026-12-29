@@ -3,7 +3,7 @@
   "nome": "Luehea grandiflora",
   "nome_popular_principal": "açoita-cavalo-graúdo",
   "tipo": "arvore",
-  "resumo": "O açoita-cavalo-graúdo é uma árvore de 6 a 15 metros que ocorre em quase todo o Brasil, também chamada de mutamba-preta. Tem copa redonda e flores grandes, de cor creme, que abelhas e morcegos visitam. Os frutos são secos e as sementes são levadas pelo vento. Pode ir em calçada larga, sem fios.",
+  "resumo": "O açoita-cavalo-graúdo é uma árvore de 6 a 15 metros que ocorre em quase todo o Brasil. Tem copa redonda e flores grandes, de cor creme, que abelhas e morcegos visitam. Os frutos são secos e as sementes são levadas pelo vento. Pode ir em calçada larga, sem fios.",
   "fotos": [
     {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317781530/medium.jpeg",
@@ -158,10 +158,16 @@
     "procurado_em": "2026-12-29"
   },
   "propagacao": {
-    "valor": null,
-    "citacoes": [],
-    "confianca": "sem_dados",
-    "procurado_em": "2026-12-29"
+    "valor": [
+      "semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "semeadura-direta-especies-caminhos-da-semente-2020",
+        "local": "PDF p. 76, Lista 2, Luehea grandiflora; p. 5: a lista reúne espécies que vêm sendo usadas em semeadura direta"
+      }
+    ],
+    "confianca": "uma_fonte"
   },
   "floracao_meses": {
     "valor": [
@@ -311,7 +317,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-29",
-  "revisao_notas": "Revisão independente (29/12/2026). Mudou: pets de sem_relatos para sem_dados; meses de flor de 1 a 7 e 12 para 5 a 7, e de fruto de 7 a 12 para 7 a 10; alerta da calçada com a largura; tamanho no resumo.\nPets: sem_dados. A nota da pesquisa dizia que L. divaricata não fez mal a ratos, mas a ficha do açoita-cavalo (L. divaricata) já é sem_dados porque o extrato da casca causou lesão leve no fígado e no rim de ratos (Nunes 2015, UFSM), e a prova vale para o gênero. O gênero não está nas listas da ASPCA nem do MSD.\nMeses: São Paulo, WebAmbiente e a Coletânea MMA em MS e RJ dizem a mesma época. DIVERGENTE: floracao_meses e frutificacao_meses: a Coletânea MMA em GO e DF (PDF p. 362: flor de janeiro a março, fruto em novembro e dezembro) e na tabela da PDF p. 402 (flor de dezembro a abril, fruto de julho a novembro) não bate com nenhuma outra fonte; ficou de fora.\nNome principal: 'açoita-cavalo' já é de outra ficha (L. divaricata); 'açoita-cavalo-graúdo' vem do manual de São Paulo (PDF p. 88) e do registro de cultivares do Ministério da Agricultura. A Flora só dá 'açoita-cavalo' e 'fruta-de-cavalo'.\ncalcada: fica apta: Campo Grande (lista principal) e a Coletânea MMA no RJ, em MT, em MS e em GO e DF. DIVERGENTE: calcada: o guia do IFS (PDF p. 80) a lista para praças e parques; SP a põe no grupo 'potencial'.\nluz: só o WebAmbiente (campo vazio preenchido por ele).\nMorcegos visitam as flores (WebAmbiente, Figueiredo 2024); não há campo para eles, só o resumo.\nProcurado e não achado: rega, crescimento, solo (São Paulo, PDF p. 89, diz só que é de lugar seco), poda, propagação em fonte de cultivo, aves, borboletas, fruto comestível, raiz. Não há capítulo desta espécie na coleção de Carvalho.\nNomes: a pesquisa citava a Flora para nomes que vieram de outra lista (curadoria/nomes-coletados.json); a citação foi trocada pela fonte certa. Saíram 'ivitinga', 'ubatinga', 'papeá-guassu' e 'uvatinga', que para esta espécie só estão no iNaturalist (na Embrapa são de outras do gênero).",
+  "revisao_notas": "Revisão independente (29/12/2026). Mudou: pets de sem_relatos para sem_dados; meses de flor de 1 a 7 e 12 para 5 a 7, e de fruto de 7 a 12 para 7 a 10; alerta da calçada com a largura; tamanho no resumo.\nPets: sem_dados. A nota da pesquisa dizia que L. divaricata não fez mal a ratos, mas a ficha do açoita-cavalo (L. divaricata) já é sem_dados porque o extrato da casca causou lesão leve no fígado e no rim de ratos (Nunes 2015, UFSM), e a prova vale para o gênero. O gênero não está nas listas da ASPCA nem do MSD.\nMeses: São Paulo, WebAmbiente e a Coletânea MMA em MS e RJ dizem a mesma época. DIVERGENTE: floracao_meses e frutificacao_meses: a Coletânea MMA em GO e DF (PDF p. 362: flor de janeiro a março, fruto em novembro e dezembro) e na tabela da PDF p. 402 (flor de dezembro a abril, fruto de julho a novembro) não bate com nenhuma outra fonte; ficou de fora.\nNome principal: 'açoita-cavalo' já é de outra ficha (L. divaricata); 'açoita-cavalo-graúdo' vem do manual de São Paulo (PDF p. 88) e do registro de cultivares do Ministério da Agricultura. A Flora só dá 'açoita-cavalo' e 'fruta-de-cavalo'.\ncalcada: fica apta: Campo Grande (lista principal) e a Coletânea MMA no RJ, em MT, em MS e em GO e DF. DIVERGENTE: calcada: o guia do IFS (PDF p. 80) a lista para praças e parques; SP a põe no grupo 'potencial'.\nluz: só o WebAmbiente (campo vazio preenchido por ele).\nMorcegos visitam as flores (WebAmbiente, Figueiredo 2024); não há campo para eles, só o resumo.\nProcurado e não achado: rega, crescimento, solo (São Paulo, PDF p. 89, diz só que é de lugar seco), poda, propagação em fonte de cultivo, aves, borboletas, fruto comestível, raiz. Não há capítulo desta espécie na coleção de Carvalho.\nNomes: a pesquisa citava a Flora para nomes que vieram de outra lista (curadoria/nomes-coletados.json); a citação foi trocada pela fonte certa. Saíram 'ivitinga', 'ubatinga', 'papeá-guassu' e 'uvatinga', que para esta espécie só estão no iNaturalist (na Embrapa são de outras do gênero). | Completar (29/12/2026): propagacao.",
   "raiz": {
     "valor": null,
     "citacoes": [],
