@@ -35,7 +35,8 @@ FONTES = {
 
 # Registros do RNC com nome científico repetido por dois autores: "Calathea insignis E. Morris" é a
 # maranta-cascavel (Goeppertia insignis), e não a C. insignis Petersen, sinônimo de C. crotalifera.
-RNC_FORA = {"13316"}
+# 23611: "Caesalpinia ferrea var. leiostachya" é hoje a Libidibia leiostachya, e não o jucá (L. ferrea).
+RNC_FORA = {"13316", "23611"}
 
 
 def ids_por_nome(especies, sinonimos) -> dict[str, int]:

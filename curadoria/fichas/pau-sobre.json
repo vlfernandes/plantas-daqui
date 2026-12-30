@@ -1,0 +1,588 @@
+{
+  "especie_id": 8032,
+  "nome": "Emmotum nitens",
+  "nome_popular_principal": "pau-sobre",
+  "tipo": "arvore",
+  "resumo": "O pau-sobre é uma árvore de tronco reto do Cerrado, da Amazônia, da Caatinga e da Mata Atlântica, que mantém as folhas o ano todo. A casca é quase lisa, e as folhas são esbranquiçadas no lado de baixo. Os frutos são carnosos e arredondados, e as sementes têm cheiro parecido com o do gás de cozinha. Morcegos e antas comem os frutos. Na natureza, cresce também em solo pobre e pedregoso.",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331681551/medium.jpeg",
+      "autor": "(c) João Arthur Rabello, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/331681551"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413415531/medium.jpeg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/413415531"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615113071/medium.jpg",
+      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/615113071"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331681428/medium.jpeg",
+      "autor": "(c) João Arthur Rabello, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/331681428"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615113232/medium.jpg",
+      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/615113232"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615113216/medium.jpg",
+      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/615113216"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615113166/medium.jpg",
+      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/615113166"
+    }
+  ],
+  "luz": {
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 714, Tolerância à sombra: sim; tabela da p. 825: sim"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 259, Plantio: tolera sombra"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 21, Tabela 2: sol"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "porte_m": {
+    "valor": 15.0,
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 404 (impressa 372), tabela de Mato Grosso, coluna AM: altura média de 15 m"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "crescimento": {
+    "valor": "medio",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 714, Velocidade relativa de crescimento: moderado (a tabela da p. 825 diz lento)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "calcada": {
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 343, tabela do Espírito Santo: só espaços abertos (EA); raiz não apropriada para calçada (NA)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "sob_fiacao": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "vaso_ou_chao": {
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 404 (impressa 372), tabela de Mato Grosso: calçadas e espaços abertos"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 343, tabela do Espírito Santo: espaços abertos"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "solo": {
+    "valor": [
+      "bem drenado",
+      "aceita solo pobre",
+      "pedregoso"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 714, Solo ou substrato: bem drenado e fértil"
+      },
+      {
+        "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+        "local": "p. 21, Tabela 2: solos pobres"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 259, Onde vive: comum em solos pedregosos"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "poda": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "propagacao": {
+    "valor": [
+      "semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 714, Plantio: por mudas e semeadura direta; no viveiro, semear em sementeira"
+      },
+      {
+        "fonte_id": "embrapa-viveiro-cerrado-2016",
+        "local": "PDF p. 68 (impressa 66), Semeadura e germinação"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 259, Plantio: semente até 3 cm de profundidade"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "floracao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 178 (impressa 167), Floração: outubro a junho, com pico de janeiro a março"
+      },
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "PDF p. 126 (impressa 128): agosto a novembro"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 259: abril e maio"
+      },
+      {
+        "fonte_id": "alves-2012-unb-emmotum-nitens",
+        "local": "PDF p. 37 e 38: flores de novembro à primeira quinzena de abril, e em algumas árvores em maio (Distrito Federal, 2010-2011)"
+      },
+      {
+        "fonte_id": "kutschenko-2009-unb-fenologia-cerrado",
+        "local": "PDF p. 33, Tabela 2: início em julho (1988) e em outubro (2007), em Brasília"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 404, coluna EFl (MT): janeiro a junho"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 468, coluna EFl (TO): janeiro a julho"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutificacao_meses": {
+    "valor": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+        "local": "PDF p. 179 (impressa 168), Frutificação: principalmente julho e agosto, e também em outras épocas"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 714 e tabela da p. 825, coleta de sementes: novembro a janeiro"
+      },
+      {
+        "fonte_id": "embrapa-viveiro-cerrado-2016",
+        "local": "PDF p. 68 (impressa 66): novembro a janeiro"
+      },
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "PDF p. 126 (impressa 128): setembro a dezembro"
+      },
+      {
+        "fonte_id": "isa-arvores-xingu-araguaia-2009",
+        "local": "p. 259: setembro e outubro"
+      },
+      {
+        "fonte_id": "aguiar-2005-emmotum-morcego",
+        "local": "texto: frutos maduros de setembro a dezembro"
+      },
+      {
+        "fonte_id": "alves-2012-unb-emmotum-nitens",
+        "local": "PDF p. 53: maturação e queda dos frutos de outubro a janeiro (Distrito Federal)"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 404, coluna EFr (MT): outubro a dezembro"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 468, coluna EFr (TO): outubro a fevereiro"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutifera": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "pets": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "abelhas": {
+    "valor": [
+      "abelhas (visitam a flor; espécies não identificadas nas fontes)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 714, Polinização: abelhas e moscas"
+      },
+      {
+        "fonte_id": "alves-2012-unb-emmotum-nitens",
+        "local": "PDF p. 33: abelhas, vespas e formigas vistas nas flores"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "aves": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "borboletas": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Depende do estado: um livro do Ministério do Meio Ambiente, de 2026, aceita esta árvore em calçada em Mato Grosso e em ruas no Tocantins. No Espírito Santo, só a indica para espaços abertos.",
+        "para": []
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 343, tabela do Espírito Santo: só espaços abertos; raiz não apropriada"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 404, tabela de Mato Grosso: calçadas e espaços abertos; raiz apropriada"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 468, tabela do Tocantins: ruas, avenidas, praças e parques"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "nomes_populares": [
+    {
+      "nome": "sobre",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 714, Identificação"
+        },
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        },
+        {
+          "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+          "local": "p. 21, Tabela 2"
+        },
+        {
+          "fonte_id": "isa-arvores-xingu-araguaia-2009",
+          "local": "p. 259, título (grafia: sôbre)"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 404, tabela de Mato Grosso"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-sobre",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "alves-2012-unb-emmotum-nitens",
+          "local": "PDF p. 27 (impressa 28)"
+        }
+      ]
+    },
+    {
+      "nome": "faia",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 714, Identificação"
+        },
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        },
+        {
+          "fonte_id": "alves-2012-unb-emmotum-nitens",
+          "local": "PDF p. 27 (impressa 28)"
+        }
+      ]
+    },
+    {
+      "nome": "aderno",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        },
+        {
+          "fonte_id": "embrapa-felfili-2000-matas-de-galeria",
+          "local": "p. 21, Tabela 2"
+        },
+        {
+          "fonte_id": "isa-arvores-xingu-araguaia-2009",
+          "local": "p. 259, título"
+        },
+        {
+          "fonte_id": "tnc-guia-alto-teles-pires-2016",
+          "local": "p. 122"
+        }
+      ]
+    },
+    {
+      "nome": "sobro",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 24022"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+          "local": "PDF p. 343, tabela do Espírito Santo"
+        }
+      ]
+    },
+    {
+      "nome": "fruta-de-anta",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 714, Identificação"
+        }
+      ]
+    },
+    {
+      "nome": "casca-d'anta",
+      "citacoes": [
+        {
+          "fonte_id": "isa-arvores-xingu-araguaia-2009",
+          "local": "p. 259, título"
+        },
+        {
+          "fonte_id": "tnc-guia-alto-teles-pires-2016",
+          "local": "p. 122"
+        }
+      ]
+    },
+    {
+      "nome": "casco-de-anta",
+      "citacoes": [
+        {
+          "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+          "local": "PDF p. 468, tabela do Tocantins"
+        }
+      ]
+    },
+    {
+      "nome": "cabriteiro",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "bapeba-preta",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        }
+      ]
+    },
+    {
+      "nome": "carvalho",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        }
+      ]
+    },
+    {
+      "nome": "carvalho-brasileiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        }
+      ]
+    },
+    {
+      "nome": "carvalho-do-cerrado",
+      "citacoes": [
+        {
+          "fonte_id": "alves-2012-unb-emmotum-nitens",
+          "local": "PDF p. 27 (impressa 28)"
+        }
+      ]
+    },
+    {
+      "nome": "limão-do-mato",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        }
+      ]
+    },
+    {
+      "nome": "pururuca",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-cerrado-especies-uteis-1998",
+          "local": "PDF p. 178 (impressa 167), Nome popular"
+        }
+      ]
+    },
+    {
+      "nome": "salgueiro",
+      "citacoes": [
+        {
+          "fonte_id": "alves-2012-unb-emmotum-nitens",
+          "local": "PDF p. 27 (impressa 28)"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (29/12/2026): citações conferidas uma a uma no texto das fontes. FRUTIFICAÇÃO: a de Alves apontava para a página das flores (PDF p. 37 e 38); a dos frutos maduros é a p. 53, de outubro a janeiro. NOME PRINCIPAL: fica 'pau-sobre'. CALÇADA: fica nao_recomendada, porque a Coletânea MMA conta quando desaconselha, e a raiz é dita não apropriada no Espírito Santo. Pets: busca nova sem caso em bicho. NOME: 'pau-sobre' vem do Guia do Cerrado (p. 714), do guia de viveiro da Embrapa (p. 68) e do WebAmbiente. 'Sobre' sozinho aparece em mais fontes, mas não dá para achar em busca; 'faia' (único da Flora), 'aderno' e 'carvalho' são mais conhecidos em outras plantas. DIVERGENTE: porte_m — 15 m de altura média em MT (usado); 12 m (Embrapa 1998, conferido na imagem da página, e Guia do Cerrado, 6 a 12); 6 m no ES (Coletânea MMA); 3 a 10 m (Pantanal); 6 a 10 m (Aguiar, Alves, Pena); 6 a 25 m na mata (ISA e TNC). DIVERGENTE: crescimento — moderado na ficha do Guia e lento na tabela da p. 825; rápido no WebAmbiente; alto no Tocantins (Coletânea MMA). DIVERGENTE: calcada — a Coletânea MMA é a única fonte e se contradiz: a favor em MT e TO, contra no ES. Sozinha a favor não conta; contra, conta. DIVERGENTE: floração — as fontes juntas dão o ano todo; o pico da Embrapa 1998 é janeiro a março, e o Pantanal dá agosto a novembro. DIVERGENTE: frutificação — julho e agosto (Embrapa 1998) contra setembro a janeiro nas outras. DIVERGENTE: solo — fértil no Guia, pobre em Felfili. Bichos: o morcego Platyrrhinus lineatus come o fruto (Aguiar 2005) e há restos do fruto em fezes de anta (Kutschenko 2009, PDF p. 58); não há campo para eles. Pássaros comem o fruto (ISA), sem espécie dita. Pets: gênero ausente de ASPCA e MSD, mas não achamos estudo; ficou sem_dados. Procurado e não achado: rega, poda, fiação e fruto comido por gente.",
+  "raiz": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_texto": {
+    "valor": "Um livro do Ministério do Meio Ambiente, de 2026, dá a raiz como boa para calçada em Mato Grosso e como não apropriada no Espírito Santo.",
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 404, tabela de Mato Grosso, coluna R: apropriada"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-sudeste-2026",
+        "local": "PDF p. 343, tabela do Espírito Santo, coluna R: não apropriada"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "raiz_tipo": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "rega_quando": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "especie_id": 1394,
+  "nome": "Simarouba versicolor",
+  "nome_popular_principal": "pau-paraíba",
+  "tipo": "arvore",
+  "resumo": "O pau-paraíba é uma árvore do Cerrado, da Caatinga e da Amazônia, que perde parte das folhas na seca e aguenta solo seco e pobre. As folhas são compostas, de cor diferente nas duas faces, e muito amargas. As flores, pequenas e esverdeadas, abrem à noite e são polinizadas por mariposas. Há árvores macho e árvores fêmea, e só as fêmeas dão fruto. Morcegos e aves comem os frutos, que ficam escuros quando maduros.",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538919180/medium.jpg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/538919180"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412982491/medium.jpeg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/412982491"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662155594/medium.jpg",
+      "autor": "(c) Thomaz Ricardo Favreto Sinani, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/662155594"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732814541/medium.jpg",
+      "autor": "(c) Gabriel M. Rolim, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/732814541"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732814430/medium.jpg",
+      "autor": "(c) Gabriel M. Rolim, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/732814430"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412982278/medium.jpeg",
+      "autor": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/412982278"
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732814480/medium.jpg",
+      "autor": "(c) Gabriel M. Rolim, some rights reserved (CC BY)",
+      "licenca": "cc-by",
+      "origem": "https://www.inaturalist.org/photos/732814480"
+    }
+  ],
+  "luz": {
+    "valor": [
+      "sol_pleno",
+      "meia_sombra"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 432: heliófila (de sol); cresce bem em plantio a pleno sol e em sombreamento parcial"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 788, Tolerância à sombra: sim; tabela da p. 832: sim"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "rega": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "porte_m": {
+    "valor": 25.0,
+    "citacoes": [
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 409 (impressa 377), tabela de Mato Grosso, coluna AM: altura média de 25 m"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "suporte": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados"
+  },
+  "crescimento": {
+    "valor": "rapido",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 788 e tabela da p. 832: rápido"
+      },
+      {
+        "fonte_id": "tnc-guia-alto-teles-pires-2016",
+        "local": "p. 217: espécie pioneira, de rápido crescimento"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "calcada": {
+    "valor": "nao_recomendada",
+    "citacoes": [
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 80 e 82, Paraíba (Simarouba versicolor): árvores nativas de grande porte, para praças e parques"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "sob_fiacao": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "vaso_ou_chao": {
+    "valor": "chao",
+    "citacoes": [
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 80 e 82: praças e parques"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 409, tabela de Mato Grosso: calçadas e espaços abertos"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "solo": {
+    "valor": [
+      "bem drenado",
+      "arenoso",
+      "seco",
+      "aceita solo pobre"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 432, Solos: tolera solo seco, arenoso e de fertilidade baixa"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 788, Solo ou substrato: bem drenado, fértil"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "poda": {
+    "valor": "leve",
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 432, Hábito: precisa de poda de condução e dos galhos"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "propagacao": {
+    "valor": [
+      "semente"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 432, Produção de Mudas: semear em sementeira"
+      },
+      {
+        "fonte_id": "tnc-guia-alto-teles-pires-2016",
+        "local": "p. 217: excelente germinação em semeadura direta"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 788, Plantio: mudas e semeadura direta"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "floracao_meses": {
+    "valor": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 430: julho e agosto (MS), julho a novembro (DF), novembro e dezembro (CE), dezembro (PI)"
+      },
+      {
+        "fonte_id": "ferreira-2022-simarouba-polinizacao",
+        "local": "texto: julho a setembro, em Pirenópolis (GO)"
+      },
+      {
+        "fonte_id": "tnc-guia-alto-teles-pires-2016",
+        "local": "p. 217: junho, agosto e setembro"
+      },
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "PDF p. 265 (impressa 267): julho e agosto"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 473, coluna EFl (TO): julho a novembro"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutificacao_meses": {
+    "valor": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 430: outubro a janeiro (DF), novembro e dezembro (MS), dezembro (PI)"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 788 e tabela da p. 832, coleta de sementes: outubro a janeiro"
+      },
+      {
+        "fonte_id": "tnc-guia-alto-teles-pires-2016",
+        "local": "p. 217: setembro a novembro"
+      },
+      {
+        "fonte_id": "embrapa-pantanal-calendario-sementes-2018",
+        "local": "p. 25 e 27: novembro e dezembro"
+      },
+      {
+        "fonte_id": "itapeva-manual-arborizacao-poda-2017",
+        "local": "p. 30: novembro e dezembro"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+        "local": "PDF p. 473, coluna EFr (TO): novembro a março"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "frutifera": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "pets": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "abelhas": {
+    "valor": [
+      "Trigona sp. (visita as flores macho)",
+      "outras abelhas (espécies não identificadas nas fontes)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ferreira-2022-simarouba-polinizacao",
+        "local": "texto, Visitantes florais: Trigona sp. de manhã nas flores macho das duas espécies de Simarouba, em Pirenópolis (GO)"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 430, Vetor de polinização: insetos, abelhas pequenas e dípteros"
+      },
+      {
+        "fonte_id": "embrapa-recomposicao-cerrado-2023",
+        "local": "p. 788, Polinização: abelhas"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "aves": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "borboletas": {
+    "valor": [
+      "mariposas das famílias Crambidae e Geometridae (polinizam as flores à noite)",
+      "Echinargus isola (borboleta, visita as flores macho)"
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "ferreira-2022-simarouba-polinizacao",
+        "local": "texto, Visitantes florais: Crambidae e Geometridae das 19h às 23h; Echynargus isola de manhã, em Pirenópolis (GO)"
+      }
+    ],
+    "confianca": "uma_fonte"
+  },
+  "alertas": {
+    "valor": [
+      {
+        "tipo": "outro",
+        "texto": "Não deixe gado nem ovelhas comerem as folhas. Em Mato Grosso do Sul, bois morreram em pastos com a planta, e em teste as folhas mataram ovelhas, mesmo secas. Não achamos caso em cães ou gatos, mas a planta também é chamada de mata-cachorro.",
+        "para": []
+      },
+      {
+        "tipo": "outro",
+        "texto": "As folhas e a casca são consideradas venenosas em dose alta. Em teste, o extrato da casca matou camundongos. A casca tem uso medicinal popular.",
+        "para": [
+          "remedio"
+        ]
+      },
+      {
+        "tipo": "outro",
+        "texto": "Os livros não concordam sobre o fruto: um da Embrapa diz que se come, e outro diz que isso não se comprovou.",
+        "para": []
+      },
+      {
+        "tipo": "outro",
+        "texto": "Depende do lugar: um guia de Sergipe a indica para praças e parques. Um livro do Ministério do Meio Ambiente, de 2026, a aceita em calçada em Mato Grosso.",
+        "para": []
+      }
+    ],
+    "citacoes": [
+      {
+        "fonte_id": "carvalho-2012-simarouba-bovinos",
+        "local": "PDF p. 7 e 16: mortes de bovinos em Água Clara (MS) entre junho e dezembro de 2011, e intoxicação repetida em experimento"
+      },
+      {
+        "fonte_id": "santos-2013-simarouba-ovinos",
+        "local": "resumo: sete ovelhas morreram depois de receber folhas verdes ou secas"
+      },
+      {
+        "fonte_id": "embrapa-arboreas-v4",
+        "local": "p. 433, Medicinal: folhas e casca consideradas venenosas em altas doses; Aproveitamento alimentar: frutos comestíveis"
+      },
+      {
+        "fonte_id": "fernandes-2004-simarouba-dl50",
+        "local": "p. 48: dose letal média do extrato aquoso da casca em camundongos"
+      },
+      {
+        "fonte_id": "embrapa-plantas-do-pantanal-1994",
+        "local": "PDF p. 265 (impressa 267): fruto dito comestível, mas não se comprovou; casca venenosa"
+      },
+      {
+        "fonte_id": "ifs-arborizacao-urbana-2016",
+        "local": "PDF p. 80 e 82: praças e parques"
+      },
+      {
+        "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+        "local": "PDF p. 409, tabela de Mato Grosso: calçadas e espaços abertos"
+      }
+    ],
+    "confianca": "confirmado"
+  },
+  "nomes_populares": [
+    {
+      "nome": "mata-cachorro",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        },
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 788, Identificação"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-norte-2026",
+          "local": "PDF p. 473, tabela do Tocantins"
+        }
+      ]
+    },
+    {
+      "nome": "paraíba",
+      "citacoes": [
+        {
+          "fonte_id": "flora-brasil",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        },
+        {
+          "fonte_id": "ifs-arborizacao-urbana-2016",
+          "local": "PDF p. 82"
+        }
+      ]
+    },
+    {
+      "nome": "perdiz",
+      "citacoes": [
+        {
+          "fonte_id": "webambiente-especies",
+          "local": "nomes populares"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        },
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "PDF p. 265 (impressa 267)"
+        },
+        {
+          "fonte_id": "embrapa-pantanal-calendario-sementes-2018",
+          "local": "p. 25 e 27"
+        }
+      ]
+    },
+    {
+      "nome": "pé-de-perdiz",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-recomposicao-cerrado-2023",
+          "local": "p. 788, Identificação"
+        }
+      ]
+    },
+    {
+      "nome": "pau-de-perdiz",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        },
+        {
+          "fonte_id": "mma-coletanea-arborizacao-centro-oeste-2026",
+          "local": "PDF p. 409, tabela de Mato Grosso"
+        }
+      ]
+    },
+    {
+      "nome": "marupá-do-campo",
+      "citacoes": [
+        {
+          "fonte_id": "mapa-rnc-2026",
+          "local": "registro nº 25529"
+        },
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "simaruba-do-brasil",
+      "citacoes": [
+        {
+          "fonte_id": "carvalho-2012-simarouba-bovinos",
+          "local": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "nome": "mata-menino",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-plantas-do-pantanal-1994",
+          "local": "PDF p. 265 (impressa 267)"
+        },
+        {
+          "fonte_id": "carvalho-2012-simarouba-bovinos",
+          "local": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "nome": "simaruba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "praíba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "pau-praíba",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "gaxeta",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "mata-vaqueiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "mata-cachorra",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "sabugueiro",
+      "citacoes": [
+        {
+          "fonte_id": "embrapa-arboreas-v4",
+          "local": "p. 429, Nomes vulgares"
+        }
+      ]
+    },
+    {
+      "nome": "caraíba",
+      "citacoes": [
+        {
+          "fonte_id": "carvalho-2012-simarouba-bovinos",
+          "local": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "nome": "paparaúba",
+      "citacoes": [
+        {
+          "fonte_id": "carvalho-2012-simarouba-bovinos",
+          "local": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "nome": "pau-caixeta",
+      "citacoes": [
+        {
+          "fonte_id": "carvalho-2012-simarouba-bovinos",
+          "local": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "nome": "pitombeira-de-marajó",
+      "citacoes": [
+        {
+          "fonte_id": "carvalho-2012-simarouba-bovinos",
+          "local": "PDF p. 19"
+        }
+      ]
+    },
+    {
+      "nome": "morcegueira-do-cerrado",
+      "citacoes": [
+        {
+          "fonte_id": "tnc-guia-alto-teles-pires-2016",
+          "local": "p. 216"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "revisado_em": "2026-12-29",
+  "revisao_notas": "Revisão independente (29/12/2026): citações conferidas uma a uma no texto das fontes. PETS: fica sem_dados com aviso, como nas outras plantas que mataram só gado (sucupira-branca, bolsa-de-pastor, faveiro-do-cerrado); os casos são de boi no pasto e de ovelha em teste, e a busca nova não achou caso em cão, gato, cavalo ou cabra. O aviso agora conta que um dos nomes é mata-cachorro. PORTE: ficam os 25 m da Coletânea MMA, a maior altura dita para a espécie, como em outras fichas; as demais fontes vão até 18 m. CALÇADA: fica nao_recomendada, porque a lista do IFS (PDF p. 80) é de árvores de grande porte 'para praças e parques', e esse caso já decide assim em outras fichas. FRUTO: fica sem_dados. NOME: 'pau-paraíba' é o da Embrapa v. 4, do Guia do Cerrado, de Itapeva e dos três trabalhos de veterinária. Também é outro nome da caixeta (Tabebuia cassinoides). A Flora traz 'mata-cachorro' e 'paraíba'. DIVERGENTE: porte_m — 25 m de altura média em MT (Coletânea MMA; usado, por ser a maior dita para a espécie); 5 a 18 m (TNC); cerca de 12 m nas maiores árvores (Embrapa v. 4); 5 a 12 m (Pantanal); 5 a 11 m (Guia e Itapeva); até 11 m (Carvalho 2012). DIVERGENTE: crescimento — a Embrapa v. 4 (p. 433) cita Lorenzi, 'apenas moderado', 2,5 m aos 2 anos. DIVERGENTE: luz — o WebAmbiente dá 'não tolera sombra'. DIVERGENTE: calcada — a Coletânea MMA põe em calçada em MT, e no Tocantins em avenidas, praças e parques, mas não em ruas; sozinha a favor, não conta. DIVERGENTE: polinização — abelhas na Embrapa v. 4 e no Guia; o estudo de 2022 viu só mariposas noturnas polinizando, e abelhas só nas flores macho. DIVERGENTE: frutifera — comestível na Embrapa v. 4 (cita Berg), na lista de pomar de Itapeva e em Pott 1986 (PDF p. 4: fruto cozido, semente torrada), mas os mesmos autores escreveram em 1994 que não se comprovou; com a planta tóxica para gado e ovelha, ficou sem_dados. A linha de MT na Coletânea MMA dá fruto de julho a setembro, antes da flor; ficou de fora. Pets: casos só em gado e ovelha, por isso sem_dados com aviso; gênero ausente de ASPCA e MSD; no Pantanal a casca é usada contra sarna de cão. Aves e morcegos comem o fruto (Embrapa v. 4, Guia, TNC), sem espécie dita. Procurado e não achado: rega, fiação e dano de raiz.",
+  "raiz": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_texto": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "raiz_tipo": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  },
+  "rega_quando": {
+    "valor": null,
+    "citacoes": [],
+    "confianca": "sem_dados",
+    "procurado_em": "2026-12-29"
+  }
+}

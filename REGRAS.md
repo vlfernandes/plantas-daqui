@@ -37,8 +37,8 @@ O site **nunca diz que uma planta é segura**. `pets` tem quatro situações:
 | Valor | Quando |
 |---|---|
 | `toxica` | A fonte diz que a espécie é tóxica para cães, gatos ou animais em geral, ou há casos em vários tipos de animal. |
-| `nao_toxica` | Uma lista oficial traz a própria espécie entre as não tóxicas. `confirmado` com duas listas. |
-| `sem_relatos` | A espécie e o gênero estão ausentes das duas listas completas (`aspca-plantas` **e** `msd-vet-plantas`, as duas citadas) **e** uma busca própria não achou toxicidade para gente ou bicho na espécie nem no gênero. |
+| `nao_toxica` | Uma lista oficial traz a própria espécie entre as não tóxicas; só o gênero ("Calathea spp.") não basta. `confirmado` com duas listas (a página da espécie na NC State conta como uma). |
+| `sem_relatos` | Nem a espécie nem o gênero estão entre as tóxicas nas duas listas completas (`aspca-plantas` **e** `msd-vet-plantas`, as duas citadas) **e** uma busca própria não achou toxicidade para gente ou bicho na espécie nem no gênero. |
 | `sem_dados` | Todo o resto. É o mais comum, e é de propósito. |
 
 - Derruba `sem_relatos`: caso em animal ou pessoa, substância tóxica conhecida na planta, espécie do mesmo gênero em lista oficial de tóxicas, dano em animal vivo. Não derruba sozinho: ensaio em células, em raiz de cebola ou em larva; pó de madeira em marceneiro.

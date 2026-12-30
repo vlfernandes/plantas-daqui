@@ -168,18 +168,22 @@
     "procurado_em": "2026-12-29"
   },
   "pets": {
-    "valor": "sem_relatos",
+    "valor": "nao_toxica",
     "citacoes": [
       {
+        "fonte_id": "ncsu-toolbox-goeppertia-makoyana",
+        "local": "página da própria espécie, tags: non-toxic for cats, non-toxic for dogs, non-toxic for horses; é a única lista com a espécie pelo nome, porque a ASPCA só traz o gênero"
+      },
+      {
         "fonte_id": "aspca-plantas",
-        "local": "listas 'dogs-plant-list' e 'cats-plant-list', consultadas em 23/12/2026: o gênero 'Calathea spp.' (nome antigo desta planta) só na seção de não tóxicas; Goeppertia ausente"
+        "local": "listas completas para cães e para gatos (dogs-plant-list e cats-plant-list), consultadas em 29/12/2026: G. makoyana (e Calathea makoyana) ausente pelo nome; o gênero, como Calathea spp., está só na parte das não tóxicas"
       },
       {
         "fonte_id": "msd-vet-plantas",
-        "local": "tabela de plantas domésticas e ornamentais tóxicas para animais, consultada em 23/12/2026: Calathea, Goeppertia e Marantaceae ausentes"
+        "local": "tabela 'Plantas domésticas e ornamentais tóxicas para animais', cópia de 28/12/2026: Goeppertia, Calathea e Marantaceae ausentes"
       }
     ],
-    "confianca": "confirmado"
+    "confianca": "uma_fonte"
   },
   "abelhas": {
     "valor": null,
@@ -218,7 +222,7 @@
   ],
   "videos": [],
   "revisado_em": "2026-12-28",
-  "revisao_notas": "NOME (24/12/2026): 'maranta-pavão' → 'Goeppertia makoyana'. \"maranta-pavão\" só no iNaturalist; o RNC (nº 13315) dá \"Calatéia/Marantha Makoyana\", que repete o nome científico. O slug não muda. Revisão independente (23/12/2026): todas as fontes abertas e todos os campos conferidos; nenhum valor mudou, só o resumo, que falava apenas em vaso. SEM FOTOS, confirmado em 23/12/2026: o iNaturalist tem 5 observações com grau de pesquisa e nenhuma com licença livre (4 são CC BY-NC e 1 tem todos os direitos reservados); as 37 com foto livre não têm grau de pesquisa. Por isso não fica curada. DIVERGENTE: rega — NParks (Singapura) dá 'Lots of Water'; NC State e RHS, solo úmido e bem drenado: ficou 'media'. DIVERGENTE: porte_m — NParks 0,3 m; RHS 0,1–0,5 m; NC State 0,3–0,6 m; UF/IFAS 0,6–1,2 m. DIVERGENTE: luz — a NC State diz que não tolera pouca luz; a RHS diz que tolera; NParks e UF/IFAS aceitam sombra. Propagação: só a UF/IFAS cita estacas; não usado. Floração: UF/IFAS 'o ano todo', RHS verão, rara em vaso: sem_dados. Pets: a ASPCA dá 'Calathea spp.' como não tóxica. Nome principal mantido: consta na Flora. Não consta em ameacadas.csv. | Completar (28/12/2026): rega_quando.",
+  "revisao_notas": "NOME (24/12/2026): 'maranta-pavão' → 'Goeppertia makoyana'. \"maranta-pavão\" só no iNaturalist; o RNC (nº 13315) dá \"Calatéia/Marantha Makoyana\", que repete o nome científico. O slug não muda. Revisão independente (23/12/2026): todas as fontes abertas e todos os campos conferidos; nenhum valor mudou, só o resumo, que falava apenas em vaso. SEM FOTOS, confirmado em 23/12/2026: o iNaturalist tem 5 observações com grau de pesquisa e nenhuma com licença livre (4 são CC BY-NC e 1 tem todos os direitos reservados); as 37 com foto livre não têm grau de pesquisa. Por isso não fica curada. DIVERGENTE: rega — NParks (Singapura) dá 'Lots of Water'; NC State e RHS, solo úmido e bem drenado: ficou 'media'. DIVERGENTE: porte_m — NParks 0,3 m; RHS 0,1–0,5 m; NC State 0,3–0,6 m; UF/IFAS 0,6–1,2 m. DIVERGENTE: luz — a NC State diz que não tolera pouca luz; a RHS diz que tolera; NParks e UF/IFAS aceitam sombra. Propagação: só a UF/IFAS cita estacas; não usado. Floração: UF/IFAS 'o ano todo', RHS verão, rara em vaso: sem_dados. Pets: a ASPCA dá 'Calathea spp.' como não tóxica. Nome principal mantido: consta na Flora. Não consta em ameacadas.csv. | Completar (28/12/2026): rega_quando. | Conferência de pets (29/12/2026): de sem_relatos para nao_toxica, uma_fonte: a NC State traz a própria espécie como não tóxica (página lida na cópia de 28/12/2026, sem aviso sobre a seiva); a ASPCA traz só o gênero (Calathea spp.), e o MSD só lista tóxicas. Mesmo valor de calateia-zebra, goeppertia-majestica e goeppertia-roseopicta.",
   "rega_quando": {
     "valor": "Mantenha a terra úmida, sem encharcar e sem deixar secar.",
     "citacoes": [
